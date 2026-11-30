@@ -88,9 +88,68 @@ echo "Checking Prisma..."
   node scripts/usb-runtime-preflight.cjs
 )
 
+BUILD_CUSTOMER=false
+BUILD_WORKER=false
+USB_CONNECT_ARGS=()
+DEVICE_SERIAL=""
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --build|--build-customer)
+      BUILD_CUSTOMER=true
+      shift
+      ;;
+    --build-worker)
+      BUILD_WORKER=true
+      shift
+      ;;
+    --build-all)
+      BUILD_CUSTOMER=true
+      BUILD_WORKER=true
+      shift
+      ;;
+    --device)
+      if [ $# -lt 2 ]; then
+        echo "ERROR: Thiếu serial sau --device"
+        exit 1
+      fi
+      DEVICE_SERIAL="$2"
+      USB_CONNECT_ARGS+=("$1" "$2")
+      shift 2
+      ;;
+    -h|--help)
+      echo "Cách dùng: ./dev-local-usb.sh [tùy chọn]"
+      echo "  --build, --build-customer  Build và cài customer-app qua USB trước khi chạy"
+      echo "  --build-worker             Build và cài worker-app qua USB trước khi chạy"
+      echo "  --build-all                Build và cài cả 2 app qua USB trước khi chạy"
+      echo "  --device <SERIAL>          Chọn thiết bị Android cụ thể (khi cắm nhiều máy)"
+      exit 0
+      ;;
+    *)
+      USB_CONNECT_ARGS+=("$1")
+      shift
+      ;;
+  esac
+done
+
 # ADB Reverse
 echo "Configuring Android USB..."
-bash scripts/dev-usb-connect.sh "$@"
+bash scripts/dev-usb-connect.sh "${USB_CONNECT_ARGS[@]}"
+
+if [ "$BUILD_CUSTOMER" = true ] || [ "$BUILD_WORKER" = true ]; then
+  DEVICE_ARGS=()
+  if [ -n "$DEVICE_SERIAL" ]; then
+    DEVICE_ARGS=(--device "$DEVICE_SERIAL")
+  fi
+  if [ "$BUILD_CUSTOMER" = true ]; then
+    echo "Building and installing customer-app via USB..."
+    (cd customer-app && npx expo run:android --no-bundler "${DEVICE_ARGS[@]}")
+  fi
+  if [ "$BUILD_WORKER" = true ]; then
+    echo "Building and installing worker-app via USB..."
+    (cd worker-app && npx expo run:android --no-bundler "${DEVICE_ARGS[@]}")
+  fi
+fi
 
 echo ""
 echo "=========================================="

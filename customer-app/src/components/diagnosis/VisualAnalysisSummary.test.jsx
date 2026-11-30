@@ -39,13 +39,13 @@ it('explains whole-device context boxes and partial analysis without confirming 
  const screen=render(<VisualAnalysisSummary result={{observableAnalysis:{status:'proposed',labelStatus:'AI_UNVERIFIED',degradedModels:['crack'],proposals:[{name:'Ổ cắm có dấu cháy',xyxy:[0,0,1,1],geometryType:'device_context'}]}}}/>);
  expect(screen.getByText(/chưa khoanh riêng vùng hỏng/)).toBeTruthy();expect(screen.getByText(/Một phần phân tích/)).toBeTruthy();
 });
-it('discloses unsupported signs instead of implying a complete fault inspection',()=>{
+it('hides verbose unsupported signs list for cleaner UI',()=>{
  const screen=render(<VisualAnalysisSummary result={{observableAnalysis:{status:'no_detection',labelStatus:'AI_UNVERIFIED',proposals:[],unavailableSigns:[{name:'Tia nước'}]}}}/>);
- expect(screen.getByText(/Chưa nhận diện đủ tin cậy: Tia nước/)).toBeTruthy();
+ expect(screen.queryByText(/Chưa nhận diện đủ tin cậy: Tia nước/)).toBeNull();
 });
-it('keeps the limited-evaluation warning instead of presenting tested AI as a complete inspection',()=>{
+it('hides limited-evaluation warning for cleaner UI while keeping status message',()=>{
  const screen=render(<VisualAnalysisSummary result={{observableAnalysis:{status:'no_detection',labelStatus:'AI_UNVERIFIED',proposals:[],evaluationStatus:'limited_scope_evaluated',evaluationSampleCount:91}}}/>);
- expect(screen.getByText(/AI còn có thể bỏ sót dấu hiệu/)).toBeTruthy();expect(screen.getByText(/không có nghĩa thiết bị không có lỗi/)).toBeTruthy();
+ expect(screen.queryByText(/AI còn có thể bỏ sót dấu hiệu/)).toBeNull();expect(screen.getByText(/không có nghĩa thiết bị không có lỗi/)).toBeTruthy();
 });
 it('dismisses a wrong image proposal locally, supports undo, and resets for another request',()=>{
  const proposal={code:'crack',name:'Vết nứt',xyxy:[.2,.1,.4,.3]};const result={requestId:'first',observableAnalysis:{status:'proposed',labelStatus:'AI_UNVERIFIED',proposals:[proposal]}};

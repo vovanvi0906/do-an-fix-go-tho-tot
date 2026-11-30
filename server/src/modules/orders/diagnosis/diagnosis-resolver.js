@@ -280,7 +280,16 @@ export async function resolveDiagnosis(prisma, aiClient, input) {
     category,
     answers,
   );
-  if (!service) return result;
+  if (!service) {
+    if (target && scopedServices.length && !result.suggestedServices?.length) {
+      result.suggestedServices = scopedServices.slice(0, 5);
+      if (!result.estimatedPriceRange) {
+        const first = scopedServices[0];
+        result.estimatedPriceRange = formatPriceRange(first.basePrice, first.maxPrice, first.unit);
+      }
+    }
+    return result;
+  }
   const priceRange = formatPriceRange(
     service.basePrice,
     service.maxPrice,

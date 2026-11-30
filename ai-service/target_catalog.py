@@ -281,7 +281,10 @@ TARGET_PROMPTS: Dict[str, Dict[str, Any]] = {
     "may-lanh-dieu-hoa": {
         "name": "Máy lạnh / Điều hòa",
         "category": "dien-lanh",
-        "prompts": ["a photo of a wall mounted indoor air conditioner split unit or outdoor condenser unit"],
+        "prompts": [
+            "a photo of a wall mounted indoor split air conditioner unit",
+            "a photo of an outdoor air conditioner condenser unit with metal fan grille mounted on exterior wall",
+        ],
     },
     "tu-lanh-tu-lanh-side-by-side": {
         "name": "Tủ lạnh",
@@ -306,7 +309,7 @@ TARGET_PROMPTS: Dict[str, Dict[str, Any]] = {
     "may-lam-mat-quat-dieu-hoa": {
         "name": "Máy làm mát / Quạt điều hòa",
         "category": "dien-lanh",
-        "prompts": ["a photo of an evaporative air cooler fan unit with water tank"],
+        "prompts": ["a photo of an indoor portable vertical evaporative air cooler tower with water tank and caster wheels"],
     },
     "may-nuoc-uong-nong-lanh": {
         "name": "Máy nước uống nóng lạnh",
