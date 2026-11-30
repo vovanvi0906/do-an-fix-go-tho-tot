@@ -1,6 +1,6 @@
-import React, { useState } from "react";
+import React, { useCallback, useMemo, useState } from "react";
 import { View, Text, TouchableOpacity } from "react-native";
-import { useRouter } from "expo-router";
+import { useFocusEffect, useRouter } from "expo-router";
 import { Wallet, ArrowDownLeft, ShieldCheck } from "lucide-react-native";
 import {
   Page,
@@ -14,23 +14,56 @@ import {
   u,
 } from "../../../src/features/workbench/WorkerUI";
 import { useWorkerOrders } from "../../../src/features/workbench/useWorkerOrders";
+
+const PERIODS = [
+  { key: "TODAY", label: "Hôm nay" },
+  { key: "WEEK", label: "Tuần này" },
+  { key: "MONTH", label: "Tháng này" },
+];
+
+function inPeriod(dateStr, periodKey, now) {
+  if (!dateStr) return false;
+  const d = new Date(dateStr);
+  if (Number.isNaN(d.getTime())) return false;
+  if (periodKey === "TODAY") {
+    return (
+      d.getDate() === now.getDate() &&
+      d.getMonth() === now.getMonth() &&
+      d.getFullYear() === now.getFullYear()
+    );
+  }
+  if (periodKey === "WEEK") {
+    const start = new Date(now);
+    const day = start.getDay() || 7;
+    start.setDate(start.getDate() - day + 1);
+    start.setHours(0, 0, 0, 0);
+    return d >= start && d <= now;
+  }
+  return d.getMonth() === now.getMonth() && d.getFullYear() === now.getFullYear();
+}
+
 export default function WorkerEarningsScreen() {
   const router = useRouter();
-  const [thisMonth, setThisMonth] = useState(false);
+  const [period, setPeriod] = useState("TODAY");
   const { data, loading, error, reload } = useWorkerOrders({
     status: "COMPLETED",
     limit: 50,
   });
-  const now = new Date();
-  const paid = (data?.data || [])
-    .filter((o) => o.payment?.status === "PAID")
-    .filter(
-      (o) =>
-        !thisMonth ||
-        (new Date(o.payment.paidAt).getMonth() === now.getMonth() &&
-          new Date(o.payment.paidAt).getFullYear() === now.getFullYear()),
-    );
-  const total = paid.reduce(
+
+  useFocusEffect(
+    useCallback(() => {
+      reload();
+    }, [reload]),
+  );
+
+  const paid = useMemo(() => {
+    const now = new Date();
+    return (data?.data || [])
+      .filter((o) => o.payment?.status === "PAID")
+      .filter((o) => inPeriod(o.payment?.paidAt, period, now));
+  }, [data, period]);
+
+  const netTotal = paid.reduce(
     (sum, o) => sum + Number(o.payment.workerPayoutAmount || 0),
     0,
   );
@@ -38,115 +71,98 @@ export default function WorkerEarningsScreen() {
     (sum, o) => sum + Number(o.payment.commissionAmount || 0),
     0,
   );
+  const grossTotal = netTotal + fees;
+
   return (
-    <Page
-      nativeID="worker-earnings-screen"
-      refreshing={loading}
-      onRefresh={reload}
-    >
-      <Heading
-        eyebrow="THÀNH QUẢ CÔNG VIỆC"
-        title="Thu nhập của bạn"
-        subtitle="Rõ ràng từng đơn, an tâm mỗi ngày."
-      />
-      <View style={{ flexDirection: "row", gap: 10 }}>
-        {[
-          ["Hôm nay", false],
-          ["Tháng này", true],
-        ].map(([label, value]) => (
-          <TouchableOpacity
-            key={label}
-            accessibilityRole="button"
-            onPress={() => setThisMonth(value)}
-            style={{
-              borderRadius: 22,
-              paddingHorizontal: 19,
-              paddingVertical: 10,
-              backgroundColor: thisMonth === value ? C.navy : "#FFFFFF",
-            }}
-          >
-            <Text
+    <Page nativeID="worker-earnings-screen" refreshing={loading} onRefresh={reload}>
+      <Heading title="Thu nhập" />
+
+      <View style={{ flexDirection: "row", gap: 8 }}>
+        {PERIODS.map((p) => {
+          const selected = period === p.key;
+          return (
+            <TouchableOpacity
+              key={p.key}
+              accessibilityRole="button"
+              accessibilityState={{ selected }}
+              onPress={() => setPeriod(p.key)}
               style={{
-                fontSize: 13,
-                fontWeight: "600",
-                color: thisMonth === value ? "#FFFFFF" : C.muted,
+                borderRadius: 12,
+                paddingHorizontal: 16,
+                paddingVertical: 10,
+                backgroundColor: selected ? C.navy : "#FFFFFF",
+                borderWidth: 1,
+                borderColor: selected ? C.navy : C.line,
               }}
             >
-              {label}
-            </Text>
-          </TouchableOpacity>
-        ))}
+              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? "#FFFFFF" : C.muted }}>
+                {p.label}
+              </Text>
+            </TouchableOpacity>
+          );
+        })}
       </View>
-      <Card
-        style={{
-          backgroundColor: C.navy,
-          borderWidth: 0,
-          gap: 18,
-          padding: 25,
-        }}
-      >
+
+      <Card style={{ backgroundColor: C.navy, borderWidth: 0, gap: 12, padding: 18 }}>
         <View style={u.heading}>
-          <Text
-            style={{
-              fontSize: 11,
-              fontWeight: "600",
-              color: "#B2D2C9",
-              letterSpacing: 1,
-            }}
-          >
-            THỰC NHẬN TỪ ĐƠN ĐÃ THANH TOÁN
+          <Text style={{ fontSize: 12, fontWeight: "600", color: "#B2D2C9" }}>
+            Thu nhập ròng
           </Text>
-          <Wallet color="#A1E8CA" size={23} />
+          <Wallet color="#A1E8CA" size={20} />
         </View>
-        <Text
-          style={{
-            fontSize: 36,
-            fontWeight: "800",
-            color: "#FFFFFF",
-            letterSpacing: -1,
-          }}
-        >
-          {loading || error ? "—" : money(total)}
+        <Text style={{ fontSize: 30, fontWeight: "800", color: "#FFFFFF", letterSpacing: -0.5 }}>
+          {loading || error ? "—" : money(netTotal)}
         </Text>
-        <View style={{ flexDirection: "row", gap: 8, alignItems: "center" }}>
-          <ShieldCheck color="#A1E8CA" size={15} />
+        <View style={{ flexDirection: "row", gap: 6, alignItems: "center" }}>
+          <ShieldCheck color="#A1E8CA" size={14} />
           <Text style={{ color: "#B2D2C9", fontSize: 12 }}>
-            Tổng hợp từ tối đa 50 đơn hoàn tất gần nhất
+            Từ các đơn đã xác nhận thanh toán
           </Text>
+        </View>
+        <View style={{ flexDirection: "row", borderTopWidth: 1, borderTopColor: "rgba(255,255,255,0.14)", paddingTop: 12, gap: 12 }}>
+          <View style={{ flex: 1 }}>
+            <Text style={{ color: "#B2D2C9", fontSize: 11 }}>Tổng giá trị đơn</Text>
+            <Text style={{ color: "#FFFFFF", fontSize: 15, fontWeight: "700", marginTop: 2 }}>
+              {loading || error ? "—" : money(grossTotal)}
+            </Text>
+          </View>
+          <View style={{ flex: 1 }}>
+            <Text style={{ color: "#B2D2C9", fontSize: 11 }}>Phí nền tảng</Text>
+            <Text style={{ color: "#FFFFFF", fontSize: 15, fontWeight: "700", marginTop: 2 }}>
+              {loading || error ? "—" : money(fees)}
+            </Text>
+          </View>
         </View>
       </Card>
+
       <View style={{ flexDirection: "row", gap: 12 }}>
-        <Card style={{ flex: 1, gap: 8 }}>
+        <Card style={{ flex: 1, gap: 6, padding: 14 }}>
           <Text style={u.body}>Đơn đã thanh toán</Text>
-          <Text style={[u.section, { fontSize: 25 }]}>
+          <Text style={[u.section, { fontSize: 22 }]}>
             {loading || error ? "—" : paid.length}
           </Text>
         </Card>
-        <Card style={{ flex: 1, gap: 8 }}>
+        <Card style={{ flex: 1, gap: 6, padding: 14 }}>
           <Text style={u.body}>Phí nền tảng</Text>
           <Text style={[u.section, { fontSize: 18 }]}>
             {loading || error ? "—" : money(fees)}
           </Text>
         </Card>
       </View>
+
       <Section title="Đối soát công việc" />
       {loading ? (
         <LoadingCards />
       ) : error ? (
-        <Empty
-          title="Chưa tải được thu nhập"
-          description={error}
-          action="Thử lại"
-          onPress={reload}
-        />
+        <Empty title="Chưa tải được thu nhập" description={error} action="Thử lại" onPress={reload} />
       ) : !paid.length ? (
         <Empty
           icon={Wallet}
-          title="Khởi đầu cho thành quả mới"
-          description="Thu nhập sẽ xuất hiện khi công việc hoàn tất và thanh toán đã được xác nhận."
+          title="Chưa có thu nhập trong khoảng thời gian này"
+          description="Thu nhập từ các công việc đã xác nhận thanh toán sẽ xuất hiện tại đây."
         />
       ) : (
-        <Card style={{ paddingVertical: 5 }}>
+        <Card style={{ paddingVertical: 4 }}>
           {paid.map((o, i) => (
             <TouchableOpacity
               key={o.id}
@@ -156,32 +172,29 @@ export default function WorkerEarningsScreen() {
                 flexDirection: "row",
                 alignItems: "center",
                 gap: 12,
-                paddingVertical: 17,
+                paddingVertical: 14,
                 borderBottomWidth: i < paid.length - 1 ? 1 : 0,
                 borderBottomColor: C.line,
               }}
             >
               <View style={u.icon}>
-                <ArrowDownLeft color={C.green} size={21} />
+                <ArrowDownLeft size={18} color={C.green} />
               </View>
-              <View style={{ flex: 1, gap: 4 }}>
-                <Text style={u.rowTitle}>
-                  {o.service?.name || o.category?.name || "Công việc hoàn tất"}
+              <View style={{ flex: 1 }}>
+                <Text style={u.rowTitle} numberOfLines={1}>
+                  {o.service?.name || "Dịch vụ sửa chữa"}
                 </Text>
                 <Text style={u.body}>
-                  #{o.id.slice(-6).toUpperCase()} · Đã thanh toán
+                  #{String(o.id).slice(-6).toUpperCase()} · Đã thanh toán
                 </Text>
               </View>
-              <Text style={{ fontWeight: "700", fontSize: 14, color: C.green }}>
+              <Text style={{ fontSize: 15, fontWeight: "700", color: C.green }}>
                 +{money(o.payment.workerPayoutAmount)}
               </Text>
             </TouchableOpacity>
           ))}
         </Card>
       )}
-      <Text style={[u.body, { fontSize: 11 }]}>
-        Đây là đối soát theo đơn, không phải số dư ví có thể rút.
-      </Text>
     </Page>
   );
 }
