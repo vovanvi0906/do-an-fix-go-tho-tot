@@ -6,6 +6,8 @@ import { render, waitFor, act, fireEvent } from '@testing-library/react-native';
 import WorkerDashboardScreen from '../app/(worker)/(tabs)/index';
 import { orderService } from '../src/services/api/orderService';
 import { socketService } from '../src/services/socket/socketService';
+// Idle card copy changed in 1143934 ("Không có công việc đang thực hiện." → online/offline idle text).
+const IDLE = /^(Đang chờ công việc mới|Đang ngoại tuyến)$/;
 const mockPush = jest.fn();
 jest.mock('expo-router', () => ({
   useRouter: () => ({ push: mockPush }),
@@ -39,7 +41,7 @@ it('restores backend active card on launch, navigates by ID only, clears complet
   const reconnects = socketService.on.mock.calls.filter(([event]) => event === 'connect').map(([, handler]) => handler);
   await act(async () => Promise.all(reconnects.map(handler => handler())));
   expect(ui.queryByText('Dịch vụ backend')).toBeNull();
-  expect(ui.getByText('Không có công việc đang thực hiện.')).toBeTruthy();
+  expect(ui.getByText(IDLE)).toBeTruthy();
 });
 it('shows loading then recoverable error without an active card', async () => {
   let reject;
@@ -49,7 +51,7 @@ it('shows loading then recoverable error without an active card', async () => {
   await act(async () => reject(new Error('Không có mạng')));
   expect(ui.queryByText('Xem chi tiết công việc')).toBeNull();
   fireEvent.press(ui.getByText('Không có mạng — Thử lại'));
-  await waitFor(() => expect(ui.getByText('Không có công việc đang thực hiện.')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
 });
 
 afterEach(() => jest.restoreAllMocks());
@@ -59,7 +61,7 @@ it('online waits for backend ACK and never flips after permission denial', async
   Location.requestForegroundPermissionsAsync.mockResolvedValueOnce({ status: 'denied' });
   const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
   const ui = render(<WorkerDashboardScreen />);
-  await waitFor(() => expect(ui.getByText('Không có công việc đang thực hiện.')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
   fireEvent(ui.getByRole('switch'), 'valueChange', true);
   await waitFor(() => expect(alert).toHaveBeenCalled());
   expect(apiClient.patch).not.toHaveBeenCalled();
@@ -71,7 +73,7 @@ it('requires a matching availability ACK', async () => {
   apiClient.patch.mockResolvedValue({ isOnline: false });
   const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
   const ui = render(<WorkerDashboardScreen />);
-  await waitFor(() => expect(ui.getByText('Không có công việc đang thực hiện.')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
   fireEvent(ui.getByRole('switch'), 'valueChange', true);
   await waitFor(() => expect(apiClient.patch).toHaveBeenCalledWith('/workers/status', { isOnline: true, lat: 10, lng: 106 }));
   await waitFor(() => expect(alert).toHaveBeenCalled());
@@ -86,7 +88,7 @@ it('AC-03 goes online without Daily proof and without starting any face session'
     return { isOnline: true };
   });
   const ui = render(<WorkerDashboardScreen />);
-  await waitFor(() => expect(ui.getByText('Không có công việc đang thực hiện.')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
   fireEvent(ui.getByRole('switch'), 'valueChange', true);
   await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
   expect(apiClient.get).not.toHaveBeenCalledWith('/workers/me/face/status');

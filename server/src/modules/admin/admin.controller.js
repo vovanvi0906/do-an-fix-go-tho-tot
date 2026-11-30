@@ -137,18 +137,18 @@ export class AdminController {
   @ApiOperation({
     summary: 'Phê duyệt hồ sơ thợ (POST - chuyển trạng thái sang APPROVED)',
   })
-  @Bind(Param('id'))
-  async approveWorkerPost(id) {
-    return this.adminService.approveWorker(id);
+  @Bind(Param('id'), Req())
+  async approveWorkerPost(id, req) {
+    return this.adminService.approveWorker(id, req.user?.id);
   }
 
   @Patch('workers/:id/approve')
   @ApiOperation({
     summary: 'Phê duyệt hồ sơ thợ (PATCH - chuyển trạng thái sang APPROVED)',
   })
-  @Bind(Param('id'))
-  async approveWorkerPatch(id) {
-    return this.adminService.approveWorker(id);
+  @Bind(Param('id'), Req())
+  async approveWorkerPatch(id, req) {
+    return this.adminService.approveWorker(id, req.user?.id);
   }
 
   @Post('workers/:id/reject')

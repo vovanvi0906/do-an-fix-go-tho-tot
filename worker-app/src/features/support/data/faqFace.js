@@ -1,0 +1,21 @@
+// FaceID policy kept as-is: one enrolled template per account + a separate verification per order on arrival.
+export const FAQ_FACE = [
+  { id: 'face-why', topic: 'FACE', question: 'Tại sao cần đăng ký khuôn mặt?',
+    answer: 'Mẫu khuôn mặt giúp xác nhận người đến làm việc đúng là đối tác đã được duyệt, bảo vệ khách hàng và chính tài khoản của bạn. Mỗi tài khoản đăng ký một mẫu khuôn mặt.',
+    keywords: ['faceid', 'dang ky khuon mat', 'tai sao'] },
+  { id: 'face-when', topic: 'FACE', question: 'Khi nào cần xác thực khuôn mặt?',
+    answer: 'Bạn xác thực riêng cho từng đơn hàng, khi đã bấm "Đã đến nơi" và trước khi bắt đầu công việc. Không có check-in khuôn mặt đầu ca và một lần xác thực không dùng chung cho nhiều đơn.',
+    keywords: ['khi nao', 'xac thuc', 'check in', 'theo don'] },
+  { id: 'face-failed', topic: 'FACE', question: 'Xác thực khuôn mặt thất bại thì phải làm gì?',
+    answer: 'Đứng nơi đủ sáng, đưa khuôn mặt vào khung oval, bỏ khẩu trang/kính râm, giữ máy ổn định rồi thử lại. Chỉ chính chủ tài khoản được thực hiện xác thực. Nếu thất bại nhiều lần, hãy gửi yêu cầu hỗ trợ loại "Xác thực khuôn mặt" kèm mã đơn. Ảnh khuôn mặt không được tự động đính kèm vào yêu cầu.',
+    keywords: ['that bai', 'khong khop', 'loi faceid'], ticketCategory: 'FACE_VERIFICATION' },
+  { id: 'face-camera', topic: 'FACE', question: 'Ứng dụng không mở được camera?',
+    answer: 'Vào Tài khoản → Cài đặt → Quyền Camera để cấp quyền. Đóng các ứng dụng khác đang dùng camera rồi mở lại màn hình xác thực.',
+    keywords: ['camera', 'quyen camera', 'khong mo'], action: { label: 'Mở Cài đặt', route: '/common/settings' } },
+  { id: 'face-update', topic: 'FACE', question: 'Tôi muốn cập nhật khuôn mặt đã đăng ký?',
+    answer: 'Bạn không thể tự đặt lại mẫu khuôn mặt trong ứng dụng. Hãy gửi yêu cầu hỗ trợ loại "Xác thực khuôn mặt" và nêu lý do; quản trị viên sẽ xem xét. Yêu cầu không được duyệt tự động.',
+    keywords: ['cap nhat', 'doi khuon mat', 'dang ky lai'], ticketCategory: 'FACE_VERIFICATION' },
+  { id: 'face-enroll', topic: 'FACE', question: 'Tôi không thể hoàn tất đăng ký khuôn mặt?',
+    answer: 'Hồ sơ đối tác cần được duyệt và bạn cần lưu đồng ý sử dụng dữ liệu khuôn mặt. Màn hình Xác thực khuôn mặt sẽ hiển thị các điều kiện còn thiếu (ví dụ hệ thống nhận diện chưa sẵn sàng). Nếu điều kiện đã đủ mà vẫn lỗi, hãy gửi yêu cầu hỗ trợ.',
+    keywords: ['khong dang ky duoc', 'dong y', 'dieu kien'], action: { label: 'Mở FaceID', route: '/(worker)/verification/face', params: { mode: 'enrollment' } } },
+];

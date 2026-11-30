@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../../theme';
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import {
   View,
@@ -10,18 +11,18 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 
 // ─── Design Tokens ──────────────────────────────────────────────────────────
-const COLORS = {
-  primary: '#0084FF',
-  primaryDark: '#0066CC',
-  white: '#FFFFFF',
-  bgGray: '#F3F4F6',
-  borderGray: '#E5E7EB',
-  borderFocus: '#0084FF',
-  textDark: '#111827',
-  textSub: '#6B7280',
-  red: '#EF4444',
-  green: '#10B981',
-};
+const createColors = (C) => ({
+  primary: C.primary,
+  primaryDark: C.primary,
+  white: C.paper,
+  bgGray: C.input,
+  borderGray: C.line,
+  borderFocus: C.green,
+  textDark: C.ink,
+  textSub: C.muted,
+  red: C.error,
+  green: C.green,
+});
 
 /**
  * OtpInput – Component nhập mã OTP 6 ô chuẩn
@@ -46,6 +47,9 @@ export function OtpInput({
   targetLabel = '',
   type = 'phone',
 }) {
+  const { colors: C, isDark } = useAppTheme();
+  const COLORS = React.useMemo(() => createColors(C), [C]);
+  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
   const [otp, setOtp] = useState(Array(length).fill(''));
   const [focusedIndex, setFocusedIndex] = useState(null);
   const [countdown, setCountdown] = useState(cooldownSeconds);
@@ -204,7 +208,7 @@ export function OtpInput({
 }
 
 // ─── Styles ─────────────────────────────────────────────────────────────────
-const styles = StyleSheet.create({
+const createStyles = (C, COLORS) => StyleSheet.create({
   container: {
     alignItems: 'center',
     paddingHorizontal: 20,
@@ -262,11 +266,11 @@ const styles = StyleSheet.create({
   },
   otpBoxError: {
     borderColor: COLORS.red,
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
   },
   otpBoxFilled: {
     borderColor: COLORS.green,
-    backgroundColor: '#ECFDF5',
+    backgroundColor: C.mint,
   },
   errorRow: {
     flexDirection: 'row',

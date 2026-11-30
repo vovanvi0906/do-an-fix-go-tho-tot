@@ -1,0 +1,45 @@
+// Forward-only tests on a NEW, EMPTY, explicitly named local test DB. Never reset any DB.
+const { execFileSync } = require('node:child_process');
+const { mkdtempSync, readFileSync, writeFileSync } = require('node:fs');
+const path = require('node:path');
+const { tmpdir } = require('node:os');
+const { PrismaClient } = require('@prisma/client');
+const root = path.resolve(__dirname, '..');
+const url = process.env.BANK_DISPOSABLE_DATABASE_URL;
+if (!url) throw new Error('BANK_DISPOSABLE_DATABASE_URL must be explicit.');
+const target = new URL(url);
+if (!['localhost', '127.0.0.1'].includes(target.hostname) || !/^\/fixgo_bank_disposable_[a-z0-9_]+$/.test(target.pathname)) throw new Error('A new local fixgo_bank_disposable_<suffix> DB is required.');
+const env = { ...process.env, DATABASE_URL: url, BANK_DISPOSABLE_DATABASE_URL: url };
+const prisma = require.resolve('prisma/build/index.js');
+const run = args => execFileSync(process.execPath, args, { cwd: root, env, stdio: 'inherit' });
+const sql = file => run([prisma, 'db', 'execute', '--schema', 'prisma/schema.prisma', '--file', file]);
+(async () => {
+ const db = new PrismaClient({ datasourceUrl: url });
+ const tables = await db.$queryRaw`SELECT table_name FROM information_schema.tables WHERE table_schema='public'`;
+ await db.$disconnect();
+ if (tables.length) throw new Error('Refusing a non-empty database. No reset or cleanup is performed.');
+ const temp = mkdtempSync(path.join(tmpdir(), 'fixgo-bank-forward-'));
+ const baseText = String(execFileSync('git', ['show', '80c9952e1342a97368c3600d7789a034c2d9215c:server/prisma/schema.prisma'], { cwd: root }));
+ const baseline = path.join(temp, 'baseline.prisma'); writeFileSync(baseline, baseText);
+ const source = readFileSync(path.join(root, 'prisma/schema.prisma'), 'utf8');
+ const definitions = ['Bank', 'WorkerBankAccount', 'WorkerBankAccountVersion', 'BankAccountAudit', 'BankAccountStatus', 'BankAccountIdentity', 'BankAccountActionRequest', 'BankAccountEvidence'].map(name => {
+   let start = source.indexOf(`model ${name} {`); if (start < 0) start = source.indexOf(`enum ${name} {`);
+   const end = source.indexOf('\n}', start); if (start < 0 || end < 0) throw new Error('Missing bank schema definition.');
+   return source.slice(start, end + 2);
+ });
+ const expected = path.join(temp, 'expected.prisma');
+ writeFileSync(expected, baseText.replace('model User {', 'model User {\n  bankAccountAudits BankAccountAudit[]').replace('model WorkerProfile {', 'model WorkerProfile {\n  bankAccounts WorkerBankAccount[]\n  bankEvidence BankAccountEvidence[]') + '\n' + definitions.join('\n\n'));
+ run([prisma, 'migrate', 'diff', '--from-empty', '--to-schema-datamodel', baseline, '--script', '--output', path.join(temp, 'baseline.sql')]);
+ sql(path.join(temp, 'baseline.sql'));
+ const before = new PrismaClient({ datasourceUrl: url });
+ const sentinel = await before.user.create({ data: { role: 'CUSTOMER', name: 'Bank migration compatibility fixture' } });
+ await before.$disconnect();
+ sql(path.join(root, 'prisma/migrations/20261130010000_worker_bank_accounts/migration.sql'));
+ sql(path.join(root, 'prisma/migrations/20261130030000_bank_account_management/migration.sql'));
+ run([prisma, 'migrate', 'diff', '--from-schema-datasource', expected, '--to-schema-datamodel', expected, '--exit-code']);
+ const after = new PrismaClient({ datasourceUrl: url });
+ if (!await after.user.findUnique({ where: { id: sentinel.id } })) throw new Error('Compatibility fixture was lost.');
+ await after.$disconnect();
+ run([require.resolve('jest/bin/jest'), '--config', 'test/bank-accounts/jest.config.cjs', '--runInBand']);
+ console.log('PASS: baseline → forward bank migrations → no drift → existing user preserved → integration/security tests. No resets, rollbacks or shared DB changes.');
+})().catch(() => { console.error('Bank forward-only checks failed; see validation output above. Command arguments intentionally omitted.'); process.exitCode = 1; });

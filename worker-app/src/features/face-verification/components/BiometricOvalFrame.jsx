@@ -1,8 +1,11 @@
+import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef } from 'react';
 import { View, Image, StyleSheet, Animated } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
 export const BiometricOvalFrame = ({ imageUri, isAnalyzing }) => {
+  const { colors: C } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   const scanAnim = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
@@ -40,7 +43,7 @@ export const BiometricOvalFrame = ({ imageUri, isAnalyzing }) => {
           <Image source={{ uri: imageUri }} style={styles.image} resizeMode="cover" />
         ) : (
           <View style={styles.placeholder}>
-            <Ionicons name="person-outline" size={84} color="#94A3B8" />
+            <Ionicons name="person-outline" size={84} color={C.muted} />
           </View>
         )}
         {isAnalyzing && (
@@ -53,22 +56,22 @@ export const BiometricOvalFrame = ({ imageUri, isAnalyzing }) => {
   );
 };
 
-const styles = StyleSheet.create({
+const createStyles = (C) => StyleSheet.create({
   outerGlow: {
     alignItems: 'center',
     justifyContent: 'center',
     padding: 12,
     borderRadius: 140,
-    backgroundColor: '#EEF2FF',
+    backgroundColor: C.infoBg,
   },
   frame: {
     width: 240,
     height: 300,
     borderRadius: 120,
     borderWidth: 3,
-    borderColor: '#3B82F6',
+    borderColor: C.green,
     overflow: 'hidden',
-    backgroundColor: '#F8FAFC',
+    backgroundColor: C.bg,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -85,7 +88,7 @@ const styles = StyleSheet.create({
     width: '100%',
     height: 3,
     backgroundColor: '#22C55E',
-    shadowColor: '#22C55E',
+    shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.9,
     shadowRadius: 8,

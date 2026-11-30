@@ -1,4 +1,9 @@
-import { Injectable, Logger, BadRequestException } from '@nestjs/common';
+import {
+  Injectable,
+  Logger,
+  BadRequestException,
+  ServiceUnavailableException,
+} from '@nestjs/common';
 import * as crypto from 'crypto';
 
 /**
@@ -50,7 +55,7 @@ export class EsmsService {
    * @param {string} otpCode - Mã OTP 6 chữ số
    * @returns {Promise<{ success: boolean, smsId: string, codeResult: string, message: string }>}
    */
-  async sendOtpSms(phone, otpCode) {
+  async sendOtpSms(phone, otpCode, purpose = 'register') {
     const apiKey = process.env.ESMS_API_KEY;
     const secretKey = process.env.ESMS_SECRET_KEY;
     const brandname = (process.env.ESMS_BRANDNAME || '').trim();
@@ -66,7 +71,13 @@ export class EsmsService {
     }
 
     // Nội dung tin nhắn khớp 100% từng chữ với template Brandname Baotrixemay đã duyệt (TempId: 458)
-    const content = `${otpCode} la ma xac minh dang ky Baotrixemay cua ban`;
+    let content = `${otpCode} la ma xac minh dang ky Baotrixemay cua ban`;
+    if (purpose === 'bank-account-change') {
+      const template = process.env.ESMS_BANK_ACCOUNT_TEMPLATE;
+      if (template?.includes('{code}')) {
+        content = template.replaceAll('{code}', otpCode);
+      }
+    }
     const requestId = crypto.randomUUID
       ? crypto.randomUUID()
       : crypto.randomBytes(16).toString('hex');
@@ -91,6 +102,9 @@ export class EsmsService {
     let response;
     try {
       response = await fetch(this.apiUrl, {
+        ...(purpose === 'bank-account-change'
+          ? { signal: AbortSignal.timeout(15000) }
+          : {}),
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

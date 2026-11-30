@@ -420,21 +420,7 @@ export default function RegisterCustomerScreen() {
                       <View style={styles.dividerLine} />
                     </View>
 
-                    <TouchableOpacity
-                      style={styles.socialFullBtn}
-                      activeOpacity={0.8}
-                      onPress={() => console.log('Login Facebook')}
-                    >
-                      <FontAwesome
-                        name="facebook"
-                        size={20}
-                        color={COLORS.facebookBlue}
-                        style={styles.socialIcon}
-                      />
-                      <Text style={styles.socialFullText}>
-                        Đăng nhập bằng Facebook
-                      </Text>
-                    </TouchableOpacity>
+
 
                     <TouchableOpacity
                       style={styles.socialFullBtn}

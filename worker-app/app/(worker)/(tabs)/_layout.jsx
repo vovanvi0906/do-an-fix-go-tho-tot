@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../../src/theme';
 import React from "react";
 import { Tabs } from "expo-router";
 import { Pressable } from "react-native";
@@ -6,30 +7,32 @@ import { Home, Briefcase, Wallet, Bell, User } from "lucide-react-native";
 import { StatusBar } from "expo-status-bar";
 const screens = [
   ["index", "Bàn làm việc", "Trang chủ", Home, "workbench"],
-  ["jobs", "Công việc", "Việc làm", Briefcase, "jobs"],
+  ["jobs", "Công việc", "Công việc", Briefcase, "jobs"],
   ["earnings", "Thu nhập", "Thu nhập", Wallet, "earnings"],
   ["notifications", "Thông báo", "Thông báo", Bell, "notifications"],
-  ["profile", "Hồ sơ", "Cá nhân", User, "profile"],
+  ["profile", "Tài khoản", "Tài khoản", User, "profile"],
 ];
 export default function WorkerTabsLayout() {
   const insets = useSafeAreaInsets();
+  const { colors: C, isDark } = useAppTheme();
   return (
     <>
-      <StatusBar style="dark" />
+      <StatusBar style={isDark ? "light" : "dark"} />
       <Tabs
         screenOptions={{
           headerShown: false,
-          tabBarActiveTintColor: "#087F68",
-          tabBarInactiveTintColor: "#8C9A9D",
+          sceneStyle: { backgroundColor: C.bg },
+          tabBarActiveTintColor: C.green,
+          tabBarInactiveTintColor: C.muted,
           tabBarHideOnKeyboard: true,
           tabBarLabelStyle: { fontSize: 10, fontWeight: "600", marginTop: 3 },
           tabBarItemStyle: { paddingTop: 9 },
           tabBarStyle: {
             height: 66 + insets.bottom,
             paddingBottom: Math.max(insets.bottom, 8),
-            backgroundColor: "#FFFFFF",
+            backgroundColor: C.paper,
             borderTopWidth: 1,
-            borderTopColor: "#E5EBEC",
+            borderTopColor: C.line,
             elevation: 0,
           },
         }}

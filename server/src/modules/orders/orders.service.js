@@ -19,6 +19,9 @@ import { OrdersGateway } from './orders.gateway';
 import { RedisService } from '../../infrastructure/redis/redis.service';
 import { FastApiAiClient } from '../../infrastructure/external/ai/fastapi-ai.client';
 import { OrderQueueService } from './order-queue.service';
+import { eligibleServiceSql } from '../worker-services/domain/eligibility';
+import { Prisma } from '@prisma/client';
+import { expandOrderSearch } from './radius-expansion';
 
 /**
  * OrdersService
@@ -73,6 +76,17 @@ export class OrdersService {
     ) {
       this.orderQueueService.setGateway(this.ordersGateway);
     }
+    // The queue cannot depend on OrdersService (circular), so the matcher is injected here.
+    if (typeof this.orderQueueService?.setExpansionHandler === 'function') {
+      this.orderQueueService.setExpansionHandler((orderId, fromKm, toKm) =>
+        this.expandSearch(orderId, fromKm, toKm),
+      );
+    }
+  }
+
+  // Radius expansion step: dispatch to eligible workers in the ring (fromKm, toKm].
+  expandSearch(orderId, fromKm, toKm) {
+    return expandOrderSearch(this, orderId, fromKm, toKm);
   }
 
   /**
@@ -352,7 +366,9 @@ export class OrdersService {
     return this.orderWorkflowService.transition(orderId, userId, 'CANCELLED', { reason, chargeCancellationFee: true });
   }
 
-  async matchNearbyWorkers(orderId, radiusKm = 5) {
+  // minRadiusKm > 0 restricts to the ring (minRadiusKm, radiusKm] so a radius expansion only
+  // reaches workers that were outside the previous radius (no duplicate popups).
+  async matchNearbyWorkers(orderId, radiusKm = 5, minRadiusKm = 0) {
     const order = await this.prisma.order.findUnique({
       where: { id: orderId },
     });
@@ -364,6 +380,17 @@ export class OrdersService {
     const parsedLat = parseFloat(order.lat);
     const parsedLng = parseFloat(order.lng);
     const parsedRadius = parseFloat(radiusKm);
+    const parsedMin = Math.max(0, parseFloat(minRadiusKm) || 0);
+    const ringSql =
+      parsedMin > 0
+        ? Prisma.sql`AND (6371 * acos(
+            LEAST(1.0, GREATEST(-1.0,
+              cos(radians(${parsedLat})) * cos(radians(wp."currentLat")) *
+              cos(radians(wp."currentLng") - radians(${parsedLng})) +
+              sin(radians(${parsedLat})) * sin(radians(wp."currentLat"))
+            ))
+          )) > ${parsedMin}`
+        : Prisma.empty;
 
     try {
       // Query raw SQL sử dụng hàm tính khoảng cách địa lý Haversine chuẩn xác
@@ -393,6 +420,7 @@ export class OrdersService {
           AND wp."currentLat" IS NOT NULL
           AND wp."currentLng" IS NOT NULL
           AND (${order.categoryId} = ANY(wp."serviceCategoryIds") OR cardinality(wp."serviceCategoryIds") = 0)
+          AND ${eligibleServiceSql(order)}
           AND (6371 * acos(
             LEAST(1.0, GREATEST(-1.0, 
               cos(radians(${parsedLat})) * cos(radians(wp."currentLat")) *
@@ -400,6 +428,7 @@ export class OrdersService {
               sin(radians(${parsedLat})) * sin(radians(wp."currentLat"))
             ))
           )) <= ${parsedRadius}
+          ${ringSql}
         ORDER BY distance_km ASC
         LIMIT 20;
       `;

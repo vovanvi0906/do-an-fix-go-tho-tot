@@ -5,7 +5,9 @@ import {
   Dependencies,
   NotFoundException,
   BadRequestException,
+  ConflictException,
 } from '@nestjs/common';
+import { eligibleWorkerServiceWhere } from '../worker-services/domain/eligibility';
 import { PrismaService } from '../../infrastructure/database/prisma.service';
 import { FastApiAiClient } from '../../infrastructure/external/ai/fastapi-ai.client';
 import { AdminGateway } from '../admin/admin.gateway';
@@ -39,6 +41,7 @@ export class WorkersService {
             service: {
               include: {
                 category: true,
+                target: true,
               },
             },
           },
@@ -51,7 +54,20 @@ export class WorkersService {
       throw new NotFoundException('Không tìm thấy thông tin thợ');
     }
 
-    return workerProfile;
+    const reviewAgg = await this.prisma.review.aggregate({
+      where: { workerId: workerProfile.id },
+      _avg: { rating: true },
+      _count: { _all: true },
+    });
+
+    return {
+      ...workerProfile,
+      totalReviews: reviewAgg._count._all,
+      ratingAvg:
+        reviewAgg._count._all > 0
+          ? Number(reviewAgg._avg.rating.toFixed(1))
+          : null,
+    };
   }
 
   async updateProfile(userId, dto) {
@@ -108,7 +124,23 @@ export class WorkersService {
       throw new NotFoundException('Không tìm thấy thông tin thợ');
     }
 
+    // Replace semantics are only safe while the application is editable (DRAFT/REJECTED).
+    // APPROVED partners add services via POST /workers/me/service-requests (reviewed per service);
+    // PENDING profiles are frozen while the admin reviews them.
+    if (!['DRAFT', 'REJECTED'].includes(worker.approvalStatus)) {
+      throw new ConflictException({
+        code: 'SERVICE_LIST_LOCKED',
+        message:
+          worker.approvalStatus === 'APPROVED'
+            ? 'Hồ sơ đã được duyệt. Vui lòng đăng ký thêm dịch vụ trong mục Dịch vụ của tôi.'
+            : 'Hồ sơ đang chờ xét duyệt, chưa thể thay đổi dịch vụ.',
+      });
+    }
+
     const { serviceIds } = dto;
+    if (!Array.isArray(serviceIds)) {
+      throw new BadRequestException('serviceIds phải là một mảng');
+    }
 
     // Kiem tra cac dich vu co ton tai trong Service table khong
     const existingServices = await this.prisma.service.findMany({
@@ -230,9 +262,14 @@ export class WorkersService {
       }
 
       // 3. Phai co it nhat 1 dich vu trong WorkerService
-      if (!worker.workerServices || worker.workerServices.length === 0) {
+      // Same existing rule, but only services that are approved, not paused and still offered count.
+      if (
+        !(await this.prisma.workerService.count({
+          where: eligibleWorkerServiceWhere(worker.id),
+        }))
+      ) {
         throw new BadRequestException(
-          'Bạn chưa đăng ký bất kỳ dịch vụ nào để nhận việc',
+          'Bạn chưa có dịch vụ nào đang hoạt động (đã duyệt và đang nhận) để nhận việc',
         );
       }
     }
@@ -241,7 +278,7 @@ export class WorkersService {
     const updated = this.faceCore?.enabled()
       ? await this.faceCore.workerTx(userId, async (tx, current) => {
           if (isOnline) {
-            if (current.approvalStatus !== 'APPROVED' || !await tx.workerService.count({ where: { workerId: current.id } })) throw new BadRequestException('WORKER_NOT_AVAILABLE');
+            if (current.approvalStatus !== 'APPROVED' || !await tx.workerService.count({ where: eligibleWorkerServiceWhere(current.id) })) throw new BadRequestException('WORKER_NOT_AVAILABLE');
           }
           return tx.workerProfile.update({ where: { id: current.id }, data });
         })

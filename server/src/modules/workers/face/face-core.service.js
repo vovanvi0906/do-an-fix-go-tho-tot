@@ -141,6 +141,14 @@ export class FaceCoreService {
       this.options.nonceKey?.length >= 32
     );
   }
+  padReady(caps) {
+    return Boolean(
+      caps?.padEvaluated ||
+      (this.options.experimentalPad === true &&
+        caps?.padExperimentalReady === true),
+    );
+  }
+  // Fail closed before any biometric capture leaves the device or reaches AI.
   async ready() {
     this.policy();
     const caps = await this.gateway.capabilities();
@@ -149,7 +157,7 @@ export class FaceCoreService {
     if (!this.cryptoReady()) fail('FACE_KEYS_NOT_CONFIGURED');
     if (caps?.identityModelReady !== true) fail('IDENTITY_MODEL_NOT_READY');
     if (
-      !(caps?.padEvaluated || (this.options.experimentalPad === true && caps?.padExperimentalReady === true)) ||
+      !this.padReady(caps) ||
       !text(caps.padModelVersion, 256) ||
       !text(caps.modelVersion, 256)
     )
@@ -174,6 +182,7 @@ export class FaceCoreService {
         where: { workerId: worker.id },
       });
       const template = await this.current(tx, worker.id);
+      // Same gates as createSession/submit so the app never offers a doomed capture.
       const blockers = [];
       if (worker.approvalStatus !== 'APPROVED')
         blockers.push('WORKER_APPROVAL_REQUIRED');
@@ -181,7 +190,8 @@ export class FaceCoreService {
       if (!this.cryptoReady()) blockers.push('FACE_KEYS_NOT_CONFIGURED');
       if (!this.options.captureApproved)
         blockers.push('BIOMETRIC_DATA_POLICY_NOT_APPROVED');
-      if (!(caps?.padEvaluated || (this.options.experimentalPad === true && caps?.padExperimentalReady === true))) blockers.push('PAD_NOT_EVALUATED');
+      if (!this.padReady(caps) || !text(caps.padModelVersion, 256))
+        blockers.push('PAD_NOT_EVALUATED');
       if (caps?.identityModelReady !== true || !text(caps.modelVersion, 256))
         blockers.push('IDENTITY_MODEL_NOT_READY');
       if (template && template.modelVersion !== caps?.modelVersion)

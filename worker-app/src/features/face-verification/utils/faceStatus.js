@@ -70,3 +70,14 @@ export const faceExpiry = (proof) => {
   const time = Date.parse(proof?.expiresAt);
   return Number.isFinite(time) ? new Date(time).toLocaleString("vi-VN") : null;
 };
+// One label for Home and Profile. An API failure is never shown as "not enrolled".
+export function faceShortLabel({ loading, error, status }) {
+  if (loading) return { text: 'Đang kiểm tra trạng thái khuôn mặt…', tone: 'muted' };
+  if (!status) return { text: error ? 'Không tải được trạng thái khuôn mặt' : 'Chưa tải được trạng thái khuôn mặt', tone: 'warning' };
+  if (status.enrollmentStatus === 'ENROLLED')
+    return status.consentRequired || (status.blockers || []).includes('TEMPLATE_MODEL_CHANGED')
+      ? { text: 'Cần kiểm tra lại đăng ký khuôn mặt', tone: 'warning' }
+      : { text: 'Đã đăng ký khuôn mặt', tone: 'success', enrolled: true };
+  if (status.enrollmentStatus === 'WITHDRAWN') return { text: 'Cần đăng ký lại khuôn mặt', tone: 'warning' };
+  return { text: 'Chưa đăng ký khuôn mặt', tone: 'warning' };
+}

@@ -28,14 +28,7 @@ import {
   Wrench,
 } from "lucide-react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import {
-  C,
-  u,
-  Card,
-  Section,
-  money,
-  orderStatus,
-} from "../../../src/features/workbench/WorkerUI";
+import { Card, Section, money, orderStatus, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 const ICONS = {
   radio: Radio,
   "pause-circle": PauseCircle,
@@ -49,9 +42,14 @@ const Ionicons = ({ name, ...props }) => {
 import { orderService } from "../../../src/services/api/orderService";
 import { socketService } from "../../../src/services/socket/socketService";
 import { useOrderRecovery } from "../../../src/features/orders/hooks/useOrderRecovery";
+import { useIncomingOrderAlert } from "../../../src/features/settings/useIncomingOrderAlert";
 import { useAuth } from "../../../src/features/auth";
+import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
+import { faceShortLabel } from "../../../src/features/face-verification/utils/faceStatus";
 
 export default function WorkerDashboardScreen() {
+  const { C, u } = useWorkerUI();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const { user } = useAuth();
@@ -70,6 +68,17 @@ export default function WorkerDashboardScreen() {
     loading: profileLoading,
     reload: reloadProfile,
   } = useOrderRecovery(loadProfile, user?.id);
+  const {
+    status: faceStatus,
+    loading: faceLoading,
+    error: faceError,
+    reload: reloadFaceStatus,
+  } = useWorkerFaceStatus();
+  useFocusEffect(
+    useCallback(() => {
+      reloadFaceStatus();
+    }, [reloadFaceStatus]),
+  );
   useEffect(() => {
     setIsOnline(profile?.isOnline === true);
   }, [profile]);
@@ -77,6 +86,7 @@ export default function WorkerDashboardScreen() {
   const [countdown, setCountdown] = useState(30);
   const [isAccepting, setIsAccepting] = useState(false);
   const [conflictMessage, setConflictMessage] = useState("");
+  useIncomingOrderAlert(conflictMessage || isAccepting ? null : incomingOrder?.orderId, user?.id);
   const loadActive = useCallback(
     () => orderService.getCurrentWorkerOrder(),
     [],
@@ -240,17 +250,9 @@ export default function WorkerDashboardScreen() {
     <View nativeID="worker-home-container" style={styles.container}>
       <View
         nativeID="worker-home-header"
-        style={[styles.header, { paddingTop: insets.top + 18 }]}
+        style={[styles.header, { paddingTop: insets.top + 12 }]}
       >
-        <View style={u.heading}>
-          <View style={{ flex: 1, gap: 7 }}>
-            <Text style={u.eyebrow}>FIXGO / ĐỐI TÁC</Text>
-            <Text style={styles.welcomeText}>
-              Chào {profile?.fullName || user?.fullName || user?.name || "bạn"}{" "}
-              👋
-            </Text>
-            <Text style={styles.subText}>Một ngày làm việc thật hiệu quả.</Text>
-          </View>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
           <TouchableOpacity
             accessibilityRole="button"
             accessibilityLabel="Mở hồ sơ cá nhân"
@@ -260,6 +262,26 @@ export default function WorkerDashboardScreen() {
             <Text style={styles.avatarText}>
               {(profile?.fullName || user?.name || "F").trim().slice(0, 1)}
             </Text>
+          </TouchableOpacity>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.subText}>
+              {new Date().getHours() < 12
+                ? "Chào buổi sáng"
+                : new Date().getHours() < 18
+                  ? "Chào buổi chiều"
+                  : "Chào buổi tối"}
+            </Text>
+            <Text style={styles.welcomeText} numberOfLines={1}>
+              {profile?.fullName || user?.fullName || user?.name || "Đối tác"}
+            </Text>
+          </View>
+          <TouchableOpacity
+            accessibilityRole="button"
+            accessibilityLabel="Mở thông báo"
+            onPress={() => router.push("/(worker)/(tabs)/notifications")}
+            style={styles.avatar}
+          >
+            <Ionicons name="notifications-outline" size={20} color={C.ink} />
           </TouchableOpacity>
         </View>
         <View
@@ -276,6 +298,24 @@ export default function WorkerDashboardScreen() {
                 ? "Sẵn sàng cho công việc tiếp theo"
                 : "Bật nhận việc khi bạn đã sẵn sàng"}
             </Text>
+            <TouchableOpacity
+              onPress={() =>
+                router.push({
+                  pathname: "/(worker)/verification/face",
+                  params: { mode: "enrollment" },
+                })
+              }
+              style={{ marginTop: 4 }}
+              nativeID="worker-home-face-status"
+              accessibilityRole="button"
+            >
+              <Text style={{ color: "#A7F3D0", fontSize: 12, fontWeight: "600" }}>
+                {(() => {
+                  const face = faceShortLabel({ loading: faceLoading, error: faceError, status: faceStatus });
+                  return face.enrolled ? `✓ ${face.text}` : face.tone === "muted" ? face.text : `${face.text} — Bấm để xem ›`;
+                })()}
+              </Text>
+            </TouchableOpacity>
           </View>
           <Switch
             value={isOnline}
@@ -290,7 +330,7 @@ export default function WorkerDashboardScreen() {
                   !!activeError))
             }
             trackColor={{ false: "#42645B", true: "#7EE8BF" }}
-            thumbColor="#FFFFFF"
+            thumbColor={C.paper}
           />
         </View>
       </View>
@@ -315,52 +355,6 @@ export default function WorkerDashboardScreen() {
             onSaved={reloadProfile}
           />
         ) : null}
-        <TouchableOpacity
-          accessibilityRole="button"
-          style={styles.faceShortcut}
-          onPress={() =>
-            router.push({
-              pathname: "/(worker)/verification/face",
-              params: { mode: "enrollment" },
-            })
-          }
-        >
-          <View style={u.icon}>
-            <ScanLine size={23} color={C.green} />
-          </View>
-          <View style={{ flex: 1, gap: 4 }}>
-            <Text style={u.rowTitle}>Quản lý đăng ký khuôn mặt</Text>
-            <Text style={u.body}>Đăng ký một lần · Xác thực theo đơn</Text>
-          </View>
-          <ChevronRight size={18} color={C.muted} />
-        </TouchableOpacity>
-        {/* Banner Trạng thái */}
-        <View
-          nativeID="worker-online-status-banner"
-          style={isOnline ? styles.bannerOnline : styles.bannerOffline}
-        >
-          <Ionicons
-            name={isOnline ? "radio" : "pause-circle"}
-            size={24}
-            color={isOnline ? "#16A34A" : "#64748B"}
-          />
-          <View style={{ flex: 1, marginLeft: 12 }}>
-            <Text
-              style={
-                isOnline ? styles.bannerTitleOnline : styles.bannerTitleOffline
-              }
-            >
-              {isOnline
-                ? "Đang mở nhận công việc mới"
-                : "Đang tắt nhận việc. Bật công tắc để nhận đơn mới"}
-            </Text>
-            <Text style={styles.bannerSub}>
-              {isOnline
-                ? "Công việc phù hợp sẽ được gửi đến bạn"
-                : "Hệ thống sẽ không quét đơn gửi tới bạn"}
-            </Text>
-          </View>
-        </View>
 
         {/* Đơn hàng đang thực hiện (nếu có) */}
         {activeLoading ? (
@@ -375,13 +369,17 @@ export default function WorkerDashboardScreen() {
           </TouchableOpacity>
         ) : null}
         {!activeLoading && !activeError && !activeOrder ? (
-          <Card style={{ alignItems: "center", gap: 10, paddingVertical: 25 }}>
+          <Card style={{ alignItems: "center", gap: 6, paddingVertical: 16 }}>
             <View style={u.icon}>
               <Briefcase size={24} color={C.green} />
             </View>
-            <Text style={u.section}>Sẵn sàng cho việc tiếp theo</Text>
+            <Text style={u.section}>
+              {isOnline ? "Đang chờ công việc mới" : "Đang ngoại tuyến"}
+            </Text>
             <Text style={[u.body, { textAlign: "center" }]}>
-              Không có công việc đang thực hiện.
+              {isOnline
+                ? "Đơn phù hợp sẽ được gửi đến bạn ngay."
+                : "Bật công tắc nhận đơn ở trên để bắt đầu làm việc."}
             </Text>
             <TouchableOpacity
               onPress={() => router.push("/(worker)/(tabs)/jobs")}
@@ -444,33 +442,28 @@ export default function WorkerDashboardScreen() {
           </View>
         ) : null}
 
-        {/* Thống kê nhanh trong ngày */}
-        <View style={{ marginTop: 20, marginBottom: 14 }}>
-          <Section title="Tổng quan của bạn" />
+        {/* Hoạt động hôm nay */}
+        <View style={{ marginTop: 14, marginBottom: 10 }}>
+          <Section title="Hoạt động hôm nay" />
         </View>
         <View nativeID="worker-stats-row" style={styles.statsRow}>
+          <TouchableOpacity
+            style={styles.statCard}
+            onPress={() => router.push("/(worker)/(tabs)/earnings")}
+          >
+            <Briefcase size={18} color={C.green} />
+            <Text style={styles.statNumber}>0 đ</Text>
+            <Text style={styles.statLabel}>Thu nhập hôm nay</Text>
+          </TouchableOpacity>
           <View style={styles.statCard}>
             <Wrench size={18} color={C.green} />
-            <Text style={styles.statNumber}>
-              {profile?.workerServices?.length ?? "—"}
-            </Text>
-            <Text style={styles.statLabel}>Dịch vụ đăng ký</Text>
+            <Text style={styles.statNumber}>0</Text>
+            <Text style={styles.statLabel}>Hoàn thành</Text>
           </View>
           <View style={styles.statCard}>
             <Star size={18} color={C.amber} />
-            <Text style={styles.statNumber}>
-              {profile?.ratingAvg != null
-                ? Number(profile.ratingAvg).toFixed(1)
-                : "—"}
-            </Text>
-            <Text style={styles.statLabel}>Điểm đánh giá</Text>
-          </View>
-          <View style={styles.statCard}>
-            <Briefcase size={18} color={C.green} />
-            <Text style={styles.statNumber}>
-              {profile?.totalReviews ?? "—"}
-            </Text>
-            <Text style={styles.statLabel}>Lượt đánh giá</Text>
+            <Text style={styles.statNumber}>{activeOrder ? 1 : 0}</Text>
+            <Text style={styles.statLabel}>Đang xử lý</Text>
           </View>
         </View>
       </ScrollView>
@@ -488,7 +481,7 @@ export default function WorkerDashboardScreen() {
             {/* Header popup */}
             <View style={styles.incomingHeader}>
               <View style={styles.bellBadge}>
-                <Ionicons name="notifications" size={24} color="#EA580C" />
+                <Ionicons name="notifications" size={24} color={C.amber} />
               </View>
               <View style={{ flex: 1, marginLeft: 10 }}>
                 <Text style={styles.incomingTitle}>CÓ ĐƠN HÀNG MỚI!</Text>
@@ -505,7 +498,7 @@ export default function WorkerDashboardScreen() {
             {/* Thông báo tranh chấp 409 Conflict nếu có */}
             {conflictMessage ? (
               <View style={styles.conflictBox}>
-                <Ionicons name="alert-circle" size={20} color="#DC2626" />
+                <Ionicons name="alert-circle" size={20} color={C.error} />
                 <Text style={styles.conflictText}>{conflictMessage}</Text>
               </View>
             ) : null}
@@ -566,7 +559,7 @@ export default function WorkerDashboardScreen() {
                 activeOpacity={0.85}
               >
                 {isAccepting ? (
-                  <ActivityIndicator color="#FFFFFF" size="small" />
+                  <ActivityIndicator color={C.onPrimary} size="small" />
                 ) : (
                   <Text style={styles.acceptText}>
                     NHẬN ĐƠN NGAY ({countdown}s)
@@ -581,7 +574,7 @@ export default function WorkerDashboardScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const createStyles = (C) => StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: C.bg,
@@ -601,7 +594,7 @@ const styles = StyleSheet.create({
   },
   subText: {
     fontSize: 12,
-    color: "#64748B",
+    color: C.muted,
     marginTop: 2,
   },
   avatar: {
@@ -615,11 +608,11 @@ const styles = StyleSheet.create({
   avatarText: { fontSize: 22, fontWeight: "700", color: C.green },
   heroEyebrow: {
     fontSize: 9,
-    color: "#A1CBBE",
+    color: C.heroMuted,
     fontWeight: "700",
     letterSpacing: 1.4,
   },
-  heroSub: { fontSize: 12, color: "#B5D6CC", lineHeight: 18 },
+  heroSub: { fontSize: 12, color: C.heroMuted, lineHeight: 18 },
   onlineToggleBox: {
     flexDirection: "row",
     alignItems: "center",
@@ -629,13 +622,13 @@ const styles = StyleSheet.create({
     padding: 23,
     marginTop: 22,
   },
-  onlineText: { fontSize: 18, fontWeight: "800", color: "#C8F9DE" },
-  offlineText: { fontSize: 20, fontWeight: "800", color: "#FFFFFF" },
+  onlineText: { fontSize: 18, fontWeight: "800", color: C.onHero },
+  offlineText: { fontSize: 20, fontWeight: "800", color: C.onHero },
   faceShortcut: {
     flexDirection: "row",
     gap: 12,
     alignItems: "center",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: C.paper,
     borderRadius: 20,
     padding: 17,
     marginBottom: 16,
@@ -650,7 +643,7 @@ const styles = StyleSheet.create({
   bannerOnline: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#F0FDF4",
+    backgroundColor: C.mint,
     borderWidth: 0,
     borderRadius: 16,
     padding: 16,
@@ -659,9 +652,9 @@ const styles = StyleSheet.create({
   bannerOffline: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#F1F5F9",
+    backgroundColor: C.input,
     borderWidth: 1.5,
-    borderColor: "#E2E8F0",
+    borderColor: C.line,
     borderRadius: 16,
     padding: 16,
     marginBottom: 16,
@@ -669,26 +662,26 @@ const styles = StyleSheet.create({
   bannerTitleOnline: {
     fontSize: 14,
     fontWeight: "700",
-    color: "#166534",
+    color: C.green,
   },
   bannerTitleOffline: {
     fontSize: 14,
     fontWeight: "700",
-    color: "#475569",
+    color: C.muted,
   },
   bannerSub: {
     fontSize: 11,
-    color: "#64748B",
+    color: C.muted,
     marginTop: 2,
   },
   activeOrderCard: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: C.paper,
     borderRadius: 18,
     padding: 18,
     borderWidth: 1.5,
-    borderColor: "#B5DED0",
+    borderColor: C.line,
     marginBottom: 16,
-    shadowColor: "#2563EB",
+    shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
     shadowRadius: 10,
@@ -701,7 +694,7 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   activeBadge: {
-    backgroundColor: "#DBEAFE",
+    backgroundColor: C.infoBg,
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
@@ -709,22 +702,22 @@ const styles = StyleSheet.create({
   activeBadgeText: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#1D4ED8",
+    color: C.info,
   },
   activeOrderPrice: {
     fontSize: 18,
     fontWeight: "800",
-    color: "#16A34A",
+    color: C.green,
   },
   activeServiceName: {
     fontSize: 16,
     fontWeight: "700",
-    color: "#0F172A",
+    color: C.ink,
     marginBottom: 4,
   },
   activeAddress: {
     fontSize: 13,
-    color: "#64748B",
+    color: C.muted,
     marginBottom: 14,
   },
   viewOrderDetailBtn: {
@@ -737,7 +730,7 @@ const styles = StyleSheet.create({
   viewOrderDetailText: {
     fontSize: 13,
     fontWeight: "800",
-    color: "#FFFFFF",
+    color: C.onPrimary,
   },
   statsRow: {
     flexDirection: "row",
@@ -745,24 +738,24 @@ const styles = StyleSheet.create({
   },
   statCard: {
     flex: 1,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: C.paper,
     borderRadius: 14,
     paddingVertical: 19,
     paddingHorizontal: 8,
     gap: 9,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#E2E8F0",
+    borderColor: C.line,
   },
   statNumber: {
     fontSize: 16,
     fontWeight: "800",
-    color: "#0F172A",
+    color: C.ink,
     marginBottom: 4,
   },
   statLabel: {
     fontSize: 11,
-    color: "#64748B",
+    color: C.muted,
     textAlign: "center",
   },
   modalOverlay: {
@@ -775,10 +768,10 @@ const styles = StyleSheet.create({
   incomingCard: {
     width: "100%",
     maxWidth: 400,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: C.paper,
     borderRadius: 24,
     padding: 22,
-    shadowColor: "#000000",
+    shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 10 },
     shadowOpacity: 0.3,
     shadowRadius: 20,
@@ -793,41 +786,41 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: "#FFEDD5",
+    backgroundColor: C.warningBg,
     justifyContent: "center",
     alignItems: "center",
   },
   incomingTitle: {
     fontSize: 16,
     fontWeight: "800",
-    color: "#EA580C",
+    color: C.amber,
   },
   incomingDistance: {
     fontSize: 12,
-    color: "#64748B",
+    color: C.muted,
     fontWeight: "600",
   },
   countdownBadge: {
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: "#FEE2E2",
+    backgroundColor: C.errorBg,
     justifyContent: "center",
     alignItems: "center",
     borderWidth: 2,
-    borderColor: "#EF4444",
+    borderColor: C.error,
   },
   countdownText: {
     fontSize: 13,
     fontWeight: "800",
-    color: "#DC2626",
+    color: C.error,
   },
   conflictBox: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FEF2F2",
+    backgroundColor: C.errorBg,
     borderWidth: 1.5,
-    borderColor: "#FCA5A5",
+    borderColor: C.line,
     borderRadius: 12,
     padding: 12,
     marginBottom: 14,
@@ -836,16 +829,16 @@ const styles = StyleSheet.create({
     marginLeft: 8,
     fontSize: 13,
     fontWeight: "700",
-    color: "#DC2626",
+    color: C.error,
   },
   orderDetailsBox: {
-    backgroundColor: "#F8FAFC",
+    backgroundColor: C.bg,
     borderRadius: 16,
     padding: 14,
     marginBottom: 18,
     gap: 10,
     borderWidth: 1,
-    borderColor: "#E2E8F0",
+    borderColor: C.line,
   },
   detailRow: {
     flexDirection: "row",
@@ -854,33 +847,33 @@ const styles = StyleSheet.create({
   },
   detailLabel: {
     fontSize: 12,
-    color: "#64748B",
+    color: C.muted,
     width: 100,
   },
   detailValueBold: {
     flex: 1,
     fontSize: 13,
     fontWeight: "700",
-    color: "#0F172A",
+    color: C.ink,
     textAlign: "right",
   },
   detailPrice: {
     flex: 1,
     fontSize: 16,
     fontWeight: "800",
-    color: "#16A34A",
+    color: C.green,
     textAlign: "right",
   },
   detailAddress: {
     flex: 1,
     fontSize: 12,
-    color: "#334155",
+    color: C.ink,
     textAlign: "right",
   },
   detailNote: {
     flex: 1,
     fontSize: 12,
-    color: "#EA580C",
+    color: C.amber,
     fontStyle: "italic",
     textAlign: "right",
   },
@@ -890,7 +883,7 @@ const styles = StyleSheet.create({
   },
   declineBtn: {
     flex: 1,
-    backgroundColor: "#F1F5F9",
+    backgroundColor: C.input,
     height: 48,
     borderRadius: 14,
     justifyContent: "center",
@@ -899,16 +892,16 @@ const styles = StyleSheet.create({
   declineText: {
     fontSize: 14,
     fontWeight: "700",
-    color: "#64748B",
+    color: C.muted,
   },
   acceptBtn: {
     flex: 2,
-    backgroundColor: "#16A34A",
+    backgroundColor: C.primary,
     height: 48,
     borderRadius: 14,
     justifyContent: "center",
     alignItems: "center",
-    shadowColor: "#16A34A",
+    shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.3,
     shadowRadius: 8,
@@ -916,7 +909,7 @@ const styles = StyleSheet.create({
   },
   acceptBtnDisabled: {
     flex: 2,
-    backgroundColor: "#86EFAC",
+    backgroundColor: C.disabled,
     height: 48,
     borderRadius: 14,
     justifyContent: "center",
@@ -925,7 +918,7 @@ const styles = StyleSheet.create({
   acceptText: {
     fontSize: 14,
     fontWeight: "800",
-    color: "#FFFFFF",
+    color: C.onPrimary,
     letterSpacing: 0.5,
   },
 });

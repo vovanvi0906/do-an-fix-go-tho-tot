@@ -5,13 +5,20 @@ describe('Worker one-scan availability and legacy check-in', () => {
   beforeEach(() => {
     worker = { id: 'w1', userId: 'u1', faceProfile: { facePhotoUrl: 'reference' },
       faceVerifiedAt: new Date(), user: { status: 'ACTIVE' }, approvalStatus: 'APPROVED', workerServices: [{}] };
-    prisma = { workerProfile: { findUnique: jest.fn(async () => worker), update: jest.fn(async ({ data }) => data) } };
+    prisma = { workerProfile: { findUnique: jest.fn(async () => worker), update: jest.fn(async ({ data }) => data) },
+      // Eligible = APPROVED + available + offered worker services (see worker-services/domain/eligibility).
+      workerService: { count: jest.fn(async () => 1) } };
     ai = { confidenceThreshold: 0.6, verifyFace: jest.fn(async () => ({ verified: true, confidence: 0.9 })) };
     service = new WorkersService(prisma, {}, ai);
   });
   it('AC-03 permits online without a Daily proof or legacy timestamp', async () => {
     worker.faceVerifiedAt = null;
     await expect(service.updateAvailability('u1', { isOnline: true, lat: 10.8, lng: 106.7 })).resolves.toMatchObject({ isOnline: true });
+  });
+  it('refuses going online when no approved, available service remains', async () => {
+    prisma.workerService.count.mockResolvedValueOnce(0);
+    await expect(service.updateAvailability('u1', { isOnline: true, lat: 10.8, lng: 106.7 })).rejects.toThrow(/dịch vụ nào đang hoạt động/);
+    expect(prisma.workerService.count).toHaveBeenCalledWith({ where: expect.objectContaining({ workerId: 'w1', approvalStatus: 'APPROVED', isAvailable: true }) });
   });
   it('permits going offline without a Daily proof', async () => {
     await expect(service.updateAvailability('u1', { isOnline: false })).resolves.toMatchObject({ isOnline: false });
@@ -20,7 +27,7 @@ describe('Worker one-scan availability and legacy check-in', () => {
     ['GPS', () => {}, { isOnline: true }],
     ['active', () => { worker.user.status = 'BLOCKED'; }, { isOnline: true, lat: 10, lng: 106 }],
     ['approved', () => { worker.approvalStatus = 'PENDING'; }, { isOnline: true, lat: 10, lng: 106 }],
-    ['services', () => { worker.workerServices = []; }, { isOnline: true, lat: 10, lng: 106 }],
+    ['services', () => { worker.workerServices = []; prisma.workerService.count.mockResolvedValue(0); }, { isOnline: true, lat: 10, lng: 106 }],
   ])('AC-03 retains %s gate', async (_name, change, input) => {
     change();
     await expect(service.updateAvailability('u1', input)).rejects.toThrow();

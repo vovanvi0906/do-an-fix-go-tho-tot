@@ -599,7 +599,7 @@ export class AdminService {
     };
   }
 
-  async approveWorker(id) {
+  async approveWorker(id, adminUserId = null) {
     const worker = await this.prisma.workerProfile.findFirst({
       where: {
         OR: [{ id }, { userId: id }],
@@ -610,21 +610,56 @@ export class AdminService {
       throw new NotFoundException('Không tìm thấy hồ sơ thợ');
     }
 
-    const updatedWorker = await this.prisma.workerProfile.update({
-      where: { id: worker.id },
-      data: {
-        approvalStatus: 'APPROVED',
-      },
-      include: {
-        user: {
-          select: {
-            id: true,
-            email: true,
-            phone: true,
-            status: true,
+    const updatedWorker = await this.prisma.$transaction(async (tx) => {
+      const updated = await tx.workerProfile.update({
+        where: { id: worker.id },
+        data: {
+          approvalStatus: 'APPROVED',
+        },
+        include: {
+          user: {
+            select: {
+              id: true,
+              email: true,
+              phone: true,
+              status: true,
+            },
           },
         },
-      },
+      });
+      // Services submitted with the application are reviewed together with the profile.
+      // Only on the transition into APPROVED, so separate per-service requests of an
+      // already approved partner are never auto-approved by re-approving the profile.
+      if (worker.approvalStatus !== 'APPROVED') {
+        const pending = await tx.workerService.findMany({
+          where: { workerId: worker.id, approvalStatus: 'PENDING' },
+          select: { id: true, serviceId: true },
+        });
+        if (pending.length) {
+          await tx.workerService.updateMany({
+            where: {
+              id: { in: pending.map((p) => p.id) },
+              approvalStatus: 'PENDING',
+            },
+            data: {
+              approvalStatus: 'APPROVED',
+              reviewedAt: new Date(),
+              reviewedById: adminUserId,
+              version: { increment: 1 },
+            },
+          });
+          await tx.workerServiceAudit.createMany({
+            data: pending.map((p) => ({
+              workerServiceId: p.id,
+              workerId: worker.id,
+              serviceId: p.serviceId,
+              action: 'PROFILE_APPROVED',
+              actorId: adminUserId,
+            })),
+          });
+        }
+      }
+      return updated;
     });
 
     const res = {

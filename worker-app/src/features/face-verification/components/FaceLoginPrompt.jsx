@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef, useState } from "react";
 import { View, Text, Modal, TouchableOpacity, StyleSheet } from "react-native";
 import { usePathname, useRouter } from "expo-router";
@@ -10,6 +11,8 @@ import { facePrompt } from "../utils/faceStatus";
  * Enrollment guidance is advisory; per-order proof authorization remains server-side.
  */
 export function FaceLoginPrompt() {
+  const { colors: C } = useAppTheme();
+  const s = React.useMemo(() => createStyles(C), [C]);
   const { user, token } = useAuth();
   const router = useRouter();
   const pathname = usePathname();
@@ -109,7 +112,7 @@ export function FaceLoginPrompt() {
     </Modal>
   );
 }
-const s = StyleSheet.create({
+const createStyles = (C) => StyleSheet.create({
   overlay: {
     flex: 1,
     backgroundColor: "#020810CC",
@@ -117,24 +120,24 @@ const s = StyleSheet.create({
     padding: 24,
   },
   card: {
-    backgroundColor: "#101F2B",
-    borderColor: "#2B4A3C",
+    backgroundColor: C.paper,
+    borderColor: C.line,
     borderWidth: 1,
     borderRadius: 24,
     padding: 25,
     gap: 17,
   },
-  eyebrow: { color: "#6EE7B7", fontSize: 11, letterSpacing: 2 },
-  title: { color: "#F1F7FA", fontSize: 23, fontWeight: "700" },
-  message: { color: "#B7C8D5", fontSize: 14, lineHeight: 22 },
-  note: { color: "#8EA4B5", fontSize: 12, lineHeight: 20 },
+  eyebrow: { color: C.green, fontSize: 11, letterSpacing: 2 },
+  title: { color: C.ink, fontSize: 23, fontWeight: "700" },
+  message: { color: C.muted, fontSize: 14, lineHeight: 22 },
+  note: { color: C.muted, fontSize: 12, lineHeight: 20 },
   primary: {
-    backgroundColor: "#6EE7B7",
+    backgroundColor: C.primary,
     borderRadius: 12,
     padding: 15,
     alignItems: "center",
   },
-  primaryText: { color: "#09271C", fontWeight: "700" },
+  primaryText: { color: C.onPrimary, fontWeight: "700" },
   secondary: { padding: 10, alignItems: "center" },
-  secondaryText: { color: "#AABFCC", fontSize: 13 },
+  secondaryText: { color: C.muted, fontSize: 13 },
 });

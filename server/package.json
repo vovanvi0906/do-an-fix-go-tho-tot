@@ -24,7 +24,11 @@
     "db:import-services": "node prisma/import_services.js",
     "test:arc01": "jest --config ./test/jest-arc01.config.cjs --runInBand",
     "test:symptoms:disposable": "node scripts/test-symptoms-disposable.cjs",
-    "test:symptoms:compat": "node scripts/test-symptoms-compatibility.cjs"
+    "test:symptoms:compat": "node scripts/test-symptoms-compatibility.cjs",
+    "test:support:disposable": "node scripts/test-support-disposable.cjs",
+    "test:bank-accounts:disposable": "node scripts/test-bank-accounts-disposable.cjs",
+    "test:worker-services:disposable": "node scripts/test-worker-services-disposable.cjs",
+    "banks:seed": "node scripts/seed-vietnam-banks.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",

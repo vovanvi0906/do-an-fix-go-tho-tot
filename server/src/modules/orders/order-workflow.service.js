@@ -15,6 +15,7 @@ import {
   normalizeOrderStatus,
 } from './constants/order-status';
 import { OrderTransitionValidator } from './validators/order-transition.validator';
+import { eligibleWorkerServiceWhere } from '../worker-services/domain/eligibility';
 
 @Injectable()
 @Dependencies(PrismaService, OrdersGateway, FaceCoreService)
@@ -187,9 +188,12 @@ export class OrderWorkflowService {
         const worker = await tx.workerProfile.findUnique({
           where: { id: actor.workerProfile.id },
         });
-        if (!worker.isOnline || worker.approvalStatus !== 'APPROVED' ||
-            !await tx.workerService.count({ where: { workerId: worker.id } }))
+        if (!worker.isOnline || worker.approvalStatus !== 'APPROVED')
           throw new BadRequestException('WORKER_NOT_AVAILABLE');
+        // Re-checked at accept time (worker row is locked): the order's service must be
+        // approved, not paused and still offered for this worker. Not just "any service".
+        if (!await tx.workerService.count({ where: eligibleWorkerServiceWhere(worker.id, order) }))
+          throw new BadRequestException('WORKER_SERVICE_NOT_ELIGIBLE');
         const busy = await tx.order.findFirst({
           where: { workerId: worker.id, status: { in: ACTIVE_STATUSES } },
         });

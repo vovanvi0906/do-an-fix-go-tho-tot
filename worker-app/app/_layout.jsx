@@ -5,6 +5,8 @@ import { StatusBar } from 'expo-status-bar';
 import * as WebBrowser from 'expo-web-browser';
 import { AuthProvider } from '../src/features/auth';
 import { GlobalErrorBoundary } from '../src/components/GlobalErrorBoundary';
+import { AppThemeProvider, useAppTheme } from '../src/theme';
+import { ThemeProvider as NavigationThemeProvider, DarkTheme, DefaultTheme } from '@react-navigation/native';
 import { initRemoteLogger, setLogRoute } from '../src/utils/remoteLogger';
 
 // Hoàn tất và dọn dẹp phiên đăng nhập WebBrowser ngay tại file root của app
@@ -14,27 +16,39 @@ WebBrowser.maybeCompleteAuthSession();
 initRemoteLogger();
 
 export default function RootLayout() {
+  return <AppThemeProvider><ThemedRootLayout /></AppThemeProvider>;
+}
+
+function ThemedRootLayout() {
+  const { colors: C, isDark } = useAppTheme();
+  const navigationTheme = React.useMemo(() => ({
+    ...(isDark ? DarkTheme : DefaultTheme),
+    colors: { ...(isDark ? DarkTheme.colors : DefaultTheme.colors), primary: C.green, background: C.bg, card: C.paper, text: C.ink, border: C.line, notification: C.error },
+  }), [C, isDark]);
   const pathname = usePathname();
   useEffect(() => { setLogRoute(pathname); }, [pathname]);
   return (
     <GlobalErrorBoundary>
+      <NavigationThemeProvider value={navigationTheme}>
       <AuthProvider>
-        <StatusBar style="light" />
+        <StatusBar style={isDark ? "light" : "dark"} backgroundColor={C.bg} />
         <Stack
           screenOptions={{
             headerShown: false,
-            headerStyle: { backgroundColor: '#111822' },
-            headerTintColor: '#FFFFFF',
+            headerStyle: { backgroundColor: C.paper },
+            headerTintColor: C.ink,
+            contentStyle: { backgroundColor: C.bg },
             headerTitleStyle: { fontWeight: 'bold' },
           }}
         >
           <Stack.Screen name="index" options={{ headerShown: false }} />
           <Stack.Screen name="(auth)" options={{ headerShown: false }} />
           <Stack.Screen name="(worker)" options={{ headerShown: false }} />
-          <Stack.Screen name="common/settings" options={{ presentation: 'modal', headerShown: true, title: 'Cài đặt' }} />
+          <Stack.Screen name="common/settings" options={{ presentation: 'modal', headerShown: false, title: 'Cài đặt' }} />
           <Stack.Screen name="common/help" options={{ presentation: 'modal', headerShown: true, title: 'Trợ giúp & Hỗ trợ' }} />
         </Stack>
       </AuthProvider>
+      </NavigationThemeProvider>
     </GlobalErrorBoundary>
   );
 }

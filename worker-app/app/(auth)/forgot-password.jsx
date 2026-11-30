@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../src/theme';
 import React, { useState, useRef, useEffect } from 'react';
 import {
   View,
@@ -24,29 +25,37 @@ import {
 import { otpService } from '../../src/features/auth/services/otpService';
 import { authService } from '../../src/features/auth/services/authService';
 
-const COLORS = {
-  primary: '#0084FF',
-  primaryDark: '#0066CC',
-  white: '#FFFFFF',
-  bgGray: '#F3F4F6',
-  borderGray: '#E5E7EB',
-  borderFocus: '#0084FF',
-  textDark: '#111827',
-  textSub: '#6B7280',
-  red: '#EF4444',
-  green: '#10B981',
-};
+const createColors = (C) => ({
+  primary: C.primary,
+  primaryDark: C.primary,
+  white: C.paper,
+  bgGray: C.input,
+  borderGray: C.line,
+  borderFocus: C.green,
+  textDark: C.ink,
+  textSub: C.muted,
+  red: C.error,
+  green: C.green,
+});
 
 // ─── Component: Cờ Việt Nam Vector ──────────────────────────────────────────
-const VietnamFlag = () => (
+const VietnamFlag = () => {
+  const { colors: C, isDark } = useAppTheme();
+  const COLORS = React.useMemo(() => createColors(C), [C]);
+  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
+  return (
   <View style={styles.flagBox}>
     <View style={styles.vnFlag}>
       <FontAwesome name="star" size={12} color="#FFEB3B" />
     </View>
   </View>
-);
+  );
+};
 
 export default function ForgotPasswordScreen() {
+  const { colors: C, isDark } = useAppTheme();
+  const COLORS = React.useMemo(() => createColors(C), [C]);
+  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
   const router = useRouter();
 
   const [fontsLoaded] = useFonts({
@@ -212,7 +221,7 @@ export default function ForgotPasswordScreen() {
 
   return (
     <SafeAreaView style={styles.container}>
-      <StatusBar style="dark" />
+      <StatusBar style={isDark ? "light" : "dark"} />
       <KeyboardAvoidingView
         style={styles.flex1}
         behavior={Platform.OS === 'ios' ? 'padding' : undefined}
@@ -271,7 +280,7 @@ export default function ForgotPasswordScreen() {
                 activeOpacity={0.85}
               >
                 {isLoading ? (
-                  <ActivityIndicator color={COLORS.white} />
+                  <ActivityIndicator color={C.onPrimary} />
                 ) : (
                   <Text style={styles.primaryBtnText}>Gửi mã OTP</Text>
                 )}
@@ -357,7 +366,7 @@ export default function ForgotPasswordScreen() {
                 activeOpacity={0.85}
               >
                 {isLoading ? (
-                  <ActivityIndicator color={COLORS.white} />
+                  <ActivityIndicator color={C.onPrimary} />
                 ) : (
                   <Text style={styles.primaryBtnText}>Xác thực OTP</Text>
                 )}
@@ -532,7 +541,7 @@ export default function ForgotPasswordScreen() {
                 activeOpacity={0.85}
               >
                 {isLoading ? (
-                  <ActivityIndicator color={COLORS.white} />
+                  <ActivityIndicator color={C.onPrimary} />
                 ) : (
                   <Text style={styles.primaryBtnText}>Lưu mật khẩu mới</Text>
                 )}
@@ -545,7 +554,7 @@ export default function ForgotPasswordScreen() {
              ══════════════════════════════════════════════════════════════════ */}
           {step === 4 && (
             <View style={styles.card}>
-              <View style={[styles.iconCircle, { backgroundColor: '#ECFDF5' }]}>
+              <View style={[styles.iconCircle, { backgroundColor: C.mint }]}>
                 <Ionicons name="checkmark-circle" size={48} color={COLORS.green} />
               </View>
 
@@ -569,7 +578,7 @@ export default function ForgotPasswordScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const createStyles = (C, COLORS) => StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: COLORS.white,
@@ -593,7 +602,7 @@ const styles = StyleSheet.create({
     width: 68,
     height: 68,
     borderRadius: 34,
-    backgroundColor: '#EBF5FF',
+    backgroundColor: C.infoBg,
     justifyContent: 'center',
     alignItems: 'center',
     alignSelf: 'center',
@@ -718,11 +727,11 @@ const styles = StyleSheet.create({
   },
   otpBoxFilled: {
     borderColor: COLORS.green,
-    backgroundColor: '#ECFDF5',
+    backgroundColor: C.mint,
   },
   otpBoxError: {
     borderColor: COLORS.red,
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
   },
 
   // Resend OTP
@@ -798,7 +807,7 @@ const styles = StyleSheet.create({
     elevation: 4,
   },
   btnDisabled: {
-    backgroundColor: '#94A3B8',
+    backgroundColor: C.disabled,
     shadowOpacity: 0,
     elevation: 0,
   },
@@ -806,7 +815,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
-    color: COLORS.white,
+    color: C.onPrimary,
   },
 
   // Footer / Back
