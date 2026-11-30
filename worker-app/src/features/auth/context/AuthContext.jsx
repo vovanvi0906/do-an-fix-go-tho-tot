@@ -1,10 +1,11 @@
+import { stopBackgroundAvailability } from '../../availability/backgroundAvailability';
 import { AppState } from 'react-native';
 import { sessionEpoch } from '../services/sessionEpoch';
 import { socketService } from '../../../services/socket/socketService';
 import React, { createContext, useContext, useState, useEffect, useCallback, useMemo } from 'react';
 import { authService } from '../services/authService';
 import { tokenStorage } from '../../../services/storage/tokenStorage';
-import { setOnUnauthorizedCallback } from '../../../services/api/apiClient';
+import { apiClient, setOnUnauthorizedCallback } from '../../../services/api/apiClient';
 
 const AuthContext = createContext(null);
 
@@ -18,6 +19,7 @@ export function AuthProvider({ children }) {
     setOnUnauthorizedCallback(() => {
       console.warn('🔒 [AuthContext] Nhận tín hiệu 401 -> Reset phiên đăng nhập về null');
       socketService.disconnect();
+      void stopBackgroundAvailability().catch(() => {});
       setToken(null);
       setUser(null);
     });
@@ -67,6 +69,8 @@ export function AuthProvider({ children }) {
 
   const logout = async () => {
     console.log('👋 [AuthContext] Thực hiện đăng xuất...');
+    await stopBackgroundAvailability().catch(() => {});
+    await apiClient.patch('/workers/status', { isOnline: false }).catch(() => {});
     setToken(null);
     setUser(null);
     socketService.disconnect();

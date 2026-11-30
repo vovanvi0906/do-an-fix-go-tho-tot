@@ -1,25 +1,9 @@
-/**
- * BookingFlowScreen — Đặt lịch nhanh chóng & Quét tìm thợ Radar (FixGo Style)
- * Route: app/(user)/booking/create-booking.jsx
- *
- * Chỉnh sửa theo yêu cầu người dùng:
- * 1. Tông màu XANH DƯƠNG chủ đạo của app (#0284C7 / #0084FF) thay cho màu vàng
- * 2. Khảo sát tư vấn tận nơi KHÔNG tick sẵn (mặc định false)
- * 3. Bổ sung Chọn ngày & giờ:
- *    - Nếu không chọn lịch -> Tự hiểu là cần thợ gấp (Làm ngay)
- *    - Dải chọn ngày dạng thẻ (T5 24, T6 25, T7 26, CN 27, T2 28...)
- *    - Chọn khung giờ (08:00 - 10:00, 10:00 - 12:00, 14:00 - 16:00...)
- * 4. Tạo đơn xong -> Tự động lưu bền vững vào orderStorage (@fixgo_user_orders)
- *    và xuất hiện ngay trong tab "Lịch sử công việc"
- *
- * Logging chuẩn: 🚀 [BookingService], 📡 [SocketService]
- */
+/** Booking form with app theme, contact defaults and a two-hour arrival window. */
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
   View,
   Text,
-  StyleSheet,
   TouchableOpacity,
   ScrollView,
   TextInput,
@@ -27,7 +11,6 @@ import {
   Modal,
   Platform,
   KeyboardAvoidingView,
-  Dimensions,
   ActivityIndicator,
   Switch,
   Alert,
@@ -40,22 +23,18 @@ import { useAuth } from '../../../src/features/auth';
 import { catalogService } from '../../../src/services/api/catalogService';
 import { useBooking } from '../../../src/features/booking/hooks/useBooking';
 import { orderStorage } from '../../../src/services/storage/orderStorage';
+import { orderService } from '../../../src/services/api/orderService';
 import MatchingRadarView from '../../../src/features/booking/components/MatchingRadarView';
 import WorkerFoundView from '../../../src/features/booking/components/WorkerFoundView';
+import ArrivalTimePicker from '../../../src/features/booking/components/ArrivalTimePicker';
+import { createBookingStyles } from '../../../src/features/booking/components/bookingForm.styles';
+import { formatArrivalWindow, scheduledArrivalDate } from '../../../src/features/booking/utils/arrivalWindow';
+import { useAppTheme } from '../../../src/theme';
 
-const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
-// ─── Danh sách khung giờ phục vụ ───────────────────────────────────────────
-const TIME_SLOTS = [
-  '08:00 - 10:00',
-  '10:00 - 12:00',
-  '14:00 - 16:00',
-  '16:00 - 18:00',
-  '18:00 - 20:00',
-];
 
 // ─── Component: Cờ Việt Nam Vector ─────────────────────────────────────────
-const VietnamFlag = () => (
+const VietnamFlag = ({ styles }) => (
   <View style={styles.flagBox}>
     <View style={styles.vnFlag}>
       <FontAwesome name="star" size={11} color="#FFEB3B" />
@@ -68,6 +47,12 @@ export default function BookingFlowScreen() {
   const router = useRouter();
   const params = useLocalSearchParams();
   const { user } = useAuth();
+  const { colors } = useAppTheme();
+  const styles = useMemo(() => createBookingStyles(colors), [colors]);
+  const nameEdited = useRef(false);
+  const phoneEdited = useRef(false);
+  const [completedOrdersUserId, setCompletedOrdersUserId] = useState(null);
+  const canRequestPreviousWorker = !!user?.id && completedOrdersUserId === user.id;
 
   const isCustom = params.isCustomService === 'true' || params.categorySlug === 'dich-vu-khac';
 
@@ -85,7 +70,7 @@ export default function BookingFlowScreen() {
     user?.phone || user?.customerProfile?.phone || ''
   );
   const [customerName, setCustomerName] = useState(
-    user?.fullName || user?.name || user?.customerProfile?.fullName || 'Khách hàng'
+    user?.fullName || user?.name || user?.customerProfile?.fullName || ''
   );
   const [noteText, setNoteText] = useState(
     params.note || ''
@@ -98,10 +83,30 @@ export default function BookingFlowScreen() {
   const [photoActionVisible, setPhotoActionVisible] = useState(false);
 
   // ─── Chọn Ngày & Giờ (Lịch hẹn) ─────────────────────────────────────────
-  // null: Không chọn lịch (Mặc định -> Cần thợ gấp) | number: Đặt theo ngày hẹn
-  const [selectedDayIndex, setSelectedDayIndex] = useState(null);
-  const [selectedTimeSlot, setSelectedTimeSlot] = useState(TIME_SLOTS[0]);
+  const [isScheduled, setIsScheduled] = useState(false);
+  const [selectedDayIndex, setSelectedDayIndex] = useState(0);
+  const [arrivalStart, setArrivalStart] = useState(8 * 60);
+  const selectedTimeSlot = formatArrivalWindow(arrivalStart);
   const [isTimePickerVisible, setIsTimePickerVisible] = useState(false);
+
+  // Auth hydration may finish after the form mounts. Preserve contact edits.
+  useEffect(() => {
+    if (!nameEdited.current) setCustomerName(user?.fullName || user?.name || user?.customerProfile?.fullName || '');
+    if (!phoneEdited.current) setCustomerPhone(user?.phone || user?.customerProfile?.phone || '');
+  }, [user]);
+
+  useEffect(() => {
+    let active = true;
+    setRequestPreviousWorker(false);
+    if (user?.id) {
+      // Filter on the server so older completed orders are found beyond page one.
+      Promise.all(['COMPLETED', 'PAID'].map(status => orderService.getMyOrders({ status, limit: 1 }))).then(pages => {
+        const orders = pages.flatMap(page => Array.isArray(page) ? page : page?.data || []);
+        if (active) setCompletedOrdersUserId(orders.some(order => ['COMPLETED', 'PAID'].includes(order.status)) ? user.id : null);
+      }).catch(() => { if (active) setCompletedOrdersUserId(null); });
+    }
+    return () => { active = false; };
+  }, [user?.id]);
 
   // Tạo danh sách 7 ngày tới
   const upcomingDays = useMemo(() => {
@@ -197,11 +202,18 @@ export default function BookingFlowScreen() {
       return;
     }
 
-    const isUrgent = selectedDayIndex === null;
-    const selectedDay = selectedDayIndex !== null ? upcomingDays[selectedDayIndex] : null;
+    const isUrgent = !isScheduled;
+    const selectedDay = isScheduled ? upcomingDays[selectedDayIndex] : null;
     const scheduleDisplay = isUrgent
       ? 'Cần thợ gấp'
       : `${selectedDay.dateString} (${selectedTimeSlot})`;
+
+    let scheduledAt = null;
+    if (!isUrgent) {
+      try { scheduledAt = scheduledArrivalDate(selectedDay, arrivalStart).toISOString(); }
+      catch (error) { Alert.alert('Lịch hẹn không hợp lệ', error.message); return; }
+    }
+    const bookingNote = [noteText.trim(), !isUrgent ? `Khung giờ thợ đến: ${scheduleDisplay} (+2 tiếng từ giờ bắt đầu).` : ''].filter(Boolean).join('\n');
 
     // Tạo mã đơn hàng dạng #260924110841
     const today = new Date();
@@ -223,9 +235,9 @@ export default function BookingFlowScreen() {
         addressText: customerAddress,
         customerName,
         customerPhone,
-        note: noteText,
+        note: bookingNote,
         isFreeSurvey,
-        requestPreviousWorker,
+        requestPreviousWorker: canRequestPreviousWorker && requestPreviousWorker,
         scheduledAt: scheduleDisplay,
         isUrgent,
         status: 'AWAITING_CONFIRM', // Chờ Admin xác nhận
@@ -258,7 +270,7 @@ export default function BookingFlowScreen() {
                   status: 'AWAITING_CONFIRM',
                   isCustomService: 'true',
                   createdAt: new Date().toISOString(),
-                  note: noteText || '',
+                  note: bookingNote,
                 },
               }),
           },
@@ -285,9 +297,9 @@ export default function BookingFlowScreen() {
       addressText: customerAddress,
       customerName,
       customerPhone,
-      note: noteText,
+      note: bookingNote,
       isFreeSurvey,
-      requestPreviousWorker,
+      requestPreviousWorker: canRequestPreviousWorker && requestPreviousWorker,
       scheduledAt: scheduleDisplay,
       isUrgent,
       status: isUrgent ? 'SEARCHING_WORKER' : 'MATCHED',
@@ -299,19 +311,9 @@ export default function BookingFlowScreen() {
 
     console.log('🚀 [BookingService] Tạo đơn hàng mới:', orderData);
 
-    let scheduledAt = null;
-    if (!isUrgent) {
-      const [hours, minutes] = selectedTimeSlot.split(' - ')[0].split(':').map(Number);
-      const date = new Date(selectedDay.year, selectedDay.month - 1, selectedDay.dayOfMonth, hours, minutes);
-      if (date.getTime() <= Date.now()) {
-        Alert.alert('Lịch hẹn không hợp lệ', 'Vui lòng chọn thời gian trong tương lai.');
-        return;
-      }
-      scheduledAt = date.toISOString();
-    }
     const result = await submitOrder({
       scheduleType: isUrgent ? 'INSTANT' : 'SCHEDULED', scheduledAt,
-      addressText: customerAddress, note: noteText,
+      addressText: customerAddress, note: bookingNote,
       lat: params.lat != null ? Number(params.lat) : undefined,
       lng: params.lng != null ? Number(params.lng) : undefined,
       imageUrl: params.imageUrl || undefined,
@@ -363,11 +365,11 @@ export default function BookingFlowScreen() {
       <SafeAreaView nativeID="booking-timeout-screen" style={styles.fullScreen} edges={['top']}>
         <View nativeID="booking-timeout-card" style={styles.timeoutContainer}>
           <View style={styles.timeoutIcon}>
-            <Ionicons name="time-outline" size={40} color="#0284C7" />
+            <Ionicons name="time-outline" size={40} color={colors.primary} />
           </View>
           <Text style={styles.timeoutTitle}>Chưa tìm được thợ phù hợp</Text>
           <Text style={styles.timeoutSub}>
-            Hệ thống đang mở rộng bán kính quét thợ thêm 5km. Đơn hàng của bạn đã được lưu lại trong mục Đơn hàng.
+            Chưa có thợ nhận đơn. Bạn có thể thử lại hoặc theo dõi trạng thái trong mục Đơn hàng.
           </Text>
           <TouchableOpacity
             nativeID="btn-retry-matching"
@@ -402,7 +404,7 @@ export default function BookingFlowScreen() {
         {/* Header với Gradient Xanh Dương FixGo (#E0F2FE -> #FFFFFF) */}
         <LinearGradient
           nativeID="booking-header-gradient"
-          colors={['#E0F2FE', '#F0F9FF', '#FFFFFF']}
+          colors={[colors.primaryLight, colors.bg, colors.bg]}
           style={styles.headerGradient}
         >
           <View style={styles.headerRow}>
@@ -412,7 +414,7 @@ export default function BookingFlowScreen() {
               style={styles.backBtn}
               activeOpacity={0.7}
             >
-              <Ionicons name="chevron-back" size={24} color="#0284C7" />
+              <Ionicons name="chevron-back" size={24} color={colors.primary} />
             </TouchableOpacity>
 
             <Text style={styles.headerTitle}>Đặt lịch nhanh chóng</Text>
@@ -436,7 +438,7 @@ export default function BookingFlowScreen() {
               onPress={() => setErrorMessage('')}
               activeOpacity={0.85}
             >
-              <Ionicons name="alert-circle" size={18} color="#DC2626" />
+              <Ionicons name="alert-circle" size={18} color={colors.danger} />
               <Text style={styles.errorText}>{errorMessage}</Text>
             </TouchableOpacity>
           ) : null}
@@ -445,7 +447,7 @@ export default function BookingFlowScreen() {
           {isCustom && (
             <View nativeID="booking-custom-notice-card" style={styles.customNoticeCard}>
               <View style={styles.customNoticeIcon}>
-                <Ionicons name="sparkles" size={18} color="#0284C7" />
+                <Ionicons name="sparkles" size={18} color={colors.primary} />
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={styles.customNoticeTitle}>Dịch vụ theo yêu cầu riêng</Text>
@@ -463,7 +465,7 @@ export default function BookingFlowScreen() {
                 setChoosingTarget(value => !value);
               } catch (error) { setErrorMessage(error.message); }
             }}>
-              <Text>Chọn danh mục / đối tượng khác</Text>
+              <Text style={{ color: colors.primary, fontWeight: '600', paddingVertical: 8 }}>Chọn danh mục / đối tượng khác</Text>
             </TouchableOpacity>
           )}
           {choosingTarget && targetChoices.map(target => (
@@ -473,12 +475,12 @@ export default function BookingFlowScreen() {
               setChoosingTarget(false);
               setChangingService(true);
             }}>
-              <Text>{target.category?.name} › {target.name}</Text>
+              <Text style={{ color: colors.textDark }}>{target.category?.name} › {target.name}</Text>
             </TouchableOpacity>
           ))}
           {!isCustom && selectedService && (
             <TouchableOpacity onPress={() => setChangingService(value => !value)}>
-              <Text>Thay đổi dịch vụ ({selectedService.name})</Text>
+              <Text style={{ color: colors.primary, fontWeight: '600', paddingVertical: 8 }}>Thay đổi dịch vụ ({selectedService.name})</Text>
             </TouchableOpacity>
           )}
           {!isCustom && (!selectedService || changingService) && (
@@ -486,17 +488,17 @@ export default function BookingFlowScreen() {
               <Text style={styles.fieldLabel}>Chọn dịch vụ</Text>
               {services.map((service) => (
                 <TouchableOpacity key={service.id} style={styles.inputCard} onPress={() => { setSelectedService(service); setJobTitle(service.name); setChangingService(false); }}>
-                  <Text>{selectedService?.id === service.id ? '✓ ' : ''}{service.name}</Text>
+                  <Text style={{ color: colors.textDark }}>{selectedService?.id === service.id ? '✓ ' : ''}{service.name}</Text>
                 </TouchableOpacity>
               ))}
-              {services.length === 0 && <Text>Chưa tải được dịch vụ. Vui lòng thử lại.</Text>}
+              {services.length === 0 && <Text style={{ color: colors.textSub }}>Chưa tải được dịch vụ. Vui lòng thử lại.</Text>}
             </View>
           )}
           {/* ── Breadcrumb Danh mục > Đối tượng ── */}
           {(selectedService?.category?.name || params.categoryName || params.targetName) && (
-            <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#EFF6FF', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, marginBottom: 14, gap: 6 }}>
-              <Ionicons name="layers-outline" size={16} color="#0084FF" />
-              <Text style={{ fontSize: 13, fontWeight: '700', color: '#0084FF' }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: colors.primaryLight, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, marginBottom: 14, gap: 6 }}>
+              <Ionicons name="layers-outline" size={16} color={colors.primary} />
+              <Text style={{ fontSize: 13, fontWeight: '700', color: colors.primary }}>
                 {selectedService?.category?.name || params.categoryName || ''} › {selectedService?.target?.name || params.targetName || ''}
               </Text>
             </View>
@@ -519,7 +521,7 @@ export default function BookingFlowScreen() {
                     ? 'VD: Chơi với mèo, Chăm sóc cây cảnh, Dọn kho...'
                     : 'Nhập nội dung công việc...'
                 }
-                placeholderTextColor="#94A3B8"
+                placeholderTextColor={colors.textMuted}
                 autoFocus={isCustom}
               />
             </View>
@@ -552,7 +554,7 @@ export default function BookingFlowScreen() {
                 value={customerAddress}
                 onChangeText={setCustomerAddress}
                 placeholder="Nhập địa chỉ nhà của bạn..."
-                placeholderTextColor="#94A3B8"
+                placeholderTextColor={colors.textMuted}
               />
               <TouchableOpacity
                 nativeID="btn-booking-detect-address"
@@ -560,7 +562,7 @@ export default function BookingFlowScreen() {
                 activeOpacity={0.7}
                 onPress={() => Alert.alert('Định vị GPS', `Đã nhận diện tọa độ: ${customerAddress}`)}
               >
-                <Ionicons name="search" size={20} color="#0284C7" />
+                <Ionicons name="search" size={20} color={colors.primary} />
               </TouchableOpacity>
             </View>
           </View>
@@ -573,7 +575,7 @@ export default function BookingFlowScreen() {
             <View style={styles.phoneRow}>
               {/* Box cờ Việt Nam +84 */}
               <View style={styles.flagContainer}>
-                <VietnamFlag />
+                <VietnamFlag styles={styles} />
               </View>
 
               {/* Ô nhập số điện thoại */}
@@ -582,9 +584,9 @@ export default function BookingFlowScreen() {
                   nativeID="input-booking-phone"
                   style={styles.textInput}
                   value={customerPhone}
-                  onChangeText={setCustomerPhone}
+                  onChangeText={(text) => { phoneEdited.current = true; setCustomerPhone(text); }}
                   placeholder="09xx xxx xxx"
-                  placeholderTextColor="#94A3B8"
+                  placeholderTextColor={colors.textMuted}
                   keyboardType="phone-pad"
                 />
               </View>
@@ -601,24 +603,24 @@ export default function BookingFlowScreen() {
                 nativeID="input-booking-customer-name"
                 style={styles.textInput}
                 value={customerName}
-                onChangeText={setCustomerName}
+                onChangeText={(text) => { nameEdited.current = true; setCustomerName(text); }}
                 placeholder="Nhập họ và tên..."
-                placeholderTextColor="#94A3B8"
+                placeholderTextColor={colors.textMuted}
               />
             </View>
           </View>
 
           {/* ── 5. Ghi chú ───────────────────────────────────────────── */}
           <View nativeID="booking-field-note" style={styles.fieldGroup}>
-            <Text style={styles.fieldLabel}>Ghi chú</Text>
+            <Text style={styles.fieldLabel}>Hiện trạng & ghi chú (không bắt buộc)</Text>
             <View style={[styles.inputCard, styles.textareaCard]}>
               <TextInput
                 nativeID="input-booking-note"
                 style={styles.textareaInput}
                 value={noteText}
                 onChangeText={setNoteText}
-                placeholder="Vui lòng nhập ghi chú nếu có"
-                placeholderTextColor="#94A3B8"
+                placeholder="Mô tả tình trạng thiết bị, dấu hiệu hỏng hoặc lưu ý cho thợ..."
+                placeholderTextColor={colors.textMuted}
                 multiline
                 numberOfLines={3}
                 textAlignVertical="top"
@@ -633,9 +635,9 @@ export default function BookingFlowScreen() {
           </View>
 
           {/* ── 6. Card toggle: Yêu cầu thợ cũ ──────────────────────── */}
-          <View nativeID="booking-toggle-previous-worker" style={styles.toggleWorkerCard}>
+          {canRequestPreviousWorker && <View nativeID="booking-toggle-previous-worker" style={styles.toggleWorkerCard}>
             <View style={styles.userIconCircle}>
-              <Ionicons name="person-outline" size={20} color="#0284C7" />
+              <Ionicons name="person-outline" size={20} color={colors.primary} />
             </View>
             <View style={styles.toggleWorkerInfo}>
               <Text style={styles.toggleWorkerTitle}>Yêu cầu thợ cũ</Text>
@@ -644,17 +646,39 @@ export default function BookingFlowScreen() {
             <Switch
               value={requestPreviousWorker}
               onValueChange={setRequestPreviousWorker}
-              trackColor={{ false: '#E2E8F0', true: '#BAE6FD' }}
-              thumbColor={requestPreviousWorker ? '#0284C7' : '#FFFFFF'}
+              trackColor={{ false: colors.border, true: colors.primaryLight }}
+              thumbColor={requestPreviousWorker ? colors.primaryDeep : '#FFFFFF'}
             />
-          </View>
+          </View>}
 
           {/* ── 7. Chọn ngày & giờ (Ảnh 2 - Tông Xanh Dương FixGo) ────── */}
           <View nativeID="booking-schedule-section" style={styles.scheduleSection}>
             <View style={styles.scheduleHeaderRow}>
-              <Text style={styles.scheduleTitle}>Chọn ngày & giờ</Text>
+              <Text style={styles.scheduleTitle}>Thời gian</Text>
             </View>
 
+            <View accessibilityRole="radiogroup" accessibilityLabel="Thời gian đặt lịch" style={styles.timeModeRow}>
+              {[
+                { scheduled: false, label: 'Cần thợ ngay', icon: 'flash-outline' },
+                { scheduled: true, label: 'Đặt thời gian', icon: 'calendar-outline' },
+              ].map(option => {
+                const selected = isScheduled === option.scheduled;
+                return <TouchableOpacity
+                  key={option.label}
+                  accessibilityRole="radio"
+                  accessibilityState={{ checked: selected }}
+                  onPress={() => { setIsScheduled(option.scheduled); setIsTimePickerVisible(false); }}
+                  activeOpacity={0.8}
+                  style={[styles.timeModeButton, selected && styles.timeModeButtonActive]}
+                >
+                  <Ionicons name={option.icon} size={18} color={selected ? colors.primary : colors.textSub} />
+                  <Text style={[styles.timeModeLabel, selected && styles.timeModeLabelActive]}>{option.label}</Text>
+                  <Ionicons name={selected ? 'checkmark-circle' : 'ellipse-outline'} size={18} color={selected ? colors.primary : colors.textMuted} />
+                </TouchableOpacity>;
+              })}
+            </View>
+
+            {isScheduled ? <View nativeID="booking-scheduled-fields">
             {/* Dải chọn 7 ngày dạng thẻ Pills */}
             <ScrollView
               nativeID="booking-schedule-days-scroll"
@@ -673,14 +697,7 @@ export default function BookingFlowScreen() {
                       styles.dayPill,
                       isSelected && styles.dayPillActive,
                     ]}
-                    onPress={() => {
-                      if (selectedDayIndex === day.index) {
-                        // Bấm lại đúng ngày đó 1 lần nữa -> Huỷ chọn lịch (quay về Cần thợ gấp)
-                        setSelectedDayIndex(null);
-                      } else {
-                        setSelectedDayIndex(day.index);
-                      }
-                    }}
+                    onPress={() => setSelectedDayIndex(day.index)}
                     activeOpacity={0.8}
                   >
                     <Text style={[styles.dayPillWeek, isSelected && styles.dayPillWeekActive]}>
@@ -699,16 +716,14 @@ export default function BookingFlowScreen() {
 
             {/* Dòng tóm tắt ngày */}
             <View nativeID="booking-schedule-summary-card" style={styles.scheduleDisplayCard}>
-              <Ionicons name="calendar-outline" size={18} color="#0284C7" style={{ marginRight: 8 }} />
+              <Ionicons name="calendar-outline" size={18} color={colors.primary} style={{ marginRight: 8 }} />
               <Text style={styles.scheduleDisplayText}>
-                {selectedDayIndex !== null
-                  ? upcomingDays[selectedDayIndex].label
-                  : '⚡ Cần thợ ngay (Thợ tới trong 15-30 phút)'}
+                {upcomingDays[selectedDayIndex].label}
               </Text>
             </View>
 
             {/* Khung chọn giờ dropdown - Chỉ hiện khi đã chọn ngày */}
-            {selectedDayIndex !== null && (
+            {isScheduled && (
               <TouchableOpacity
                 nativeID="booking-time-dropdown-btn"
                 style={styles.timeDropdownCard}
@@ -716,17 +731,17 @@ export default function BookingFlowScreen() {
                 activeOpacity={0.8}
               >
                 <View style={styles.timeDropdownLeft}>
-                  <Ionicons name="time-outline" size={18} color="#0284C7" style={{ marginRight: 8 }} />
-                  <Text style={styles.timeDropdownLabel}>Chọn giờ:</Text>
+                  <Ionicons name="time-outline" size={18} color={colors.primary} style={{ marginRight: 8 }} />
+                  <Text style={styles.timeDropdownLabel}>Thợ đến:</Text>
                   <Text style={styles.timeDropdownValue}>{selectedTimeSlot}</Text>
                 </View>
-                <Ionicons name="chevron-down" size={16} color="#64748B" />
+                <Ionicons name="chevron-down" size={16} color={colors.textSub} />
               </TouchableOpacity>
             )}
 
-            <Text style={styles.urgentHint}>
-              * Nếu không chọn lịch, hệ thống sẽ tự hiểu đơn này đang cần thợ đến gấp. Bấm lại ngày đã chọn để huỷ lịch.
-            </Text>
+            {isScheduled && <Text style={styles.urgentHint}>Khung giờ thợ đến = giờ bạn chọn + 2 tiếng.</Text>}
+
+            </View> : <Text style={styles.urgentHint}>Tìm thợ phù hợp ngay sau khi đặt lịch.</Text>}
           </View>
 
           {/* ── 8. Ảnh chụp sự cố (Tùy chọn) ─────────────────────────── */}
@@ -762,7 +777,7 @@ export default function BookingFlowScreen() {
                   onPress={() => setPhotoActionVisible(true)}
                   activeOpacity={0.7}
                 >
-                  <Ionicons name="camera-outline" size={22} color="#0284C7" />
+                  <Ionicons name="camera-outline" size={22} color={colors.primary} />
                   <Text style={styles.photoAddText}>Thêm ảnh</Text>
                 </TouchableOpacity>
               )}
@@ -790,50 +805,7 @@ export default function BookingFlowScreen() {
           </TouchableOpacity>
         </View>
 
-        {/* ── Modal chọn khung giờ ──────────────────────────────────── */}
-        <Modal
-          visible={isTimePickerVisible}
-          transparent
-          animationType="fade"
-          onRequestClose={() => setIsTimePickerVisible(false)}
-        >
-          <TouchableOpacity
-            nativeID="modal-time-picker-overlay"
-            style={styles.actionSheetOverlay}
-            activeOpacity={1}
-            onPress={() => setIsTimePickerVisible(false)}
-          >
-            <View nativeID="modal-booking-time-picker" style={styles.timePickerModal}>
-              <Text style={styles.timePickerTitle}>Chọn khung giờ thợ đến</Text>
-              {TIME_SLOTS.map((slot) => (
-                <TouchableOpacity
-                  key={slot}
-                  nativeID={`time-slot-${slot.replace(/[^a-zA-Z0-9]/g, '-')}`}
-                  style={[
-                    styles.timeSlotOption,
-                    selectedTimeSlot === slot && styles.timeSlotOptionActive,
-                  ]}
-                  onPress={() => {
-                    setSelectedTimeSlot(slot);
-                    setIsTimePickerVisible(false);
-                  }}
-                >
-                  <Text
-                    style={[
-                      styles.timeSlotText,
-                      selectedTimeSlot === slot && styles.timeSlotTextActive,
-                    ]}
-                  >
-                    {slot}
-                  </Text>
-                  {selectedTimeSlot === slot && (
-                    <Ionicons name="checkmark-circle" size={18} color="#0284C7" />
-                  )}
-                </TouchableOpacity>
-              ))}
-            </View>
-          </TouchableOpacity>
-        </Modal>
+        <ArrivalTimePicker visible={isTimePickerVisible} value={arrivalStart} onClose={() => setIsTimePickerVisible(false)} onConfirm={(minutes) => { setArrivalStart(minutes); setIsTimePickerVisible(false); }} />
 
         {/* ── Modal chụp ảnh / chọn ảnh ────────────────────────────── */}
         <Modal
@@ -858,7 +830,7 @@ export default function BookingFlowScreen() {
                   takePhoto();
                 }}
               >
-                <Ionicons name="camera" size={20} color="#0284C7" />
+                <Ionicons name="camera" size={20} color={colors.primary} />
                 <Text style={styles.actionSheetBtnText}>Chụp ảnh mới</Text>
               </TouchableOpacity>
               <TouchableOpacity
@@ -869,7 +841,7 @@ export default function BookingFlowScreen() {
                   pickPhoto();
                 }}
               >
-                <Ionicons name="images" size={20} color="#0284C7" />
+                <Ionicons name="images" size={20} color={colors.primary} />
                 <Text style={styles.actionSheetBtnText}>Chọn ảnh từ thư viện</Text>
               </TouchableOpacity>
             </View>
@@ -879,705 +851,3 @@ export default function BookingFlowScreen() {
     </SafeAreaView>
   );
 }
-
-const styles = StyleSheet.create({
-  fullScreen: {
-    flex: 1,
-    backgroundColor: '#FFFFFF',
-  },
-  headerGradient: {
-    paddingHorizontal: 16,
-    paddingTop: 10,
-    paddingBottom: 16,
-    borderBottomWidth: 1,
-    borderBottomColor: '#E0F2FE',
-  },
-  headerRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-  },
-  backBtn: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: '#FFFFFF',
-    justifyContent: 'center',
-    alignItems: 'center',
-    shadowColor: '#0284C7',
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.1,
-    shadowRadius: 3,
-    elevation: 2,
-  },
-  headerTitle: {
-    fontSize: 18,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0F172A',
-  },
-  formScrollView: {
-    flex: 1,
-    backgroundColor: '#FFFFFF',
-  },
-  scrollContent: {
-    paddingHorizontal: 20,
-    paddingTop: 18,
-  },
-  errorBox: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#FEF2F2',
-    borderWidth: 1,
-    borderColor: '#FECACA',
-    borderRadius: 12,
-    padding: 12,
-    marginBottom: 16,
-    gap: 8,
-  },
-  errorText: {
-    flex: 1,
-    fontSize: 13,
-    color: '#DC2626',
-    fontFamily: 'Inter_500Medium',
-  },
-  fieldGroup: {
-    marginBottom: 18,
-  },
-  fieldLabel: {
-    fontSize: 14.5,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#1E293B',
-    marginBottom: 8,
-  },
-  labelWithSubRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 8,
-  },
-  fieldSubLabel: {
-    fontSize: 12,
-    color: '#94A3B8',
-  },
-  asterisk: {
-    color: '#EF4444',
-  },
-  customNoticeCard: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    backgroundColor: '#EFF6FF',
-    borderWidth: 1.5,
-    borderColor: '#BAE6FD',
-    borderRadius: 14,
-    padding: 13,
-    marginBottom: 16,
-    gap: 10,
-  },
-  customNoticeIcon: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    backgroundColor: '#E0F2FE',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  customNoticeTitle: {
-    fontSize: 14,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0369A1',
-    marginBottom: 3,
-  },
-  customNoticeSub: {
-    fontSize: 12,
-    fontFamily: 'Inter_400Regular',
-    color: '#0284C7',
-    lineHeight: 17,
-  },
-  inputCard: {
-    backgroundColor: '#FFFFFF',
-    borderWidth: 1.5,
-    borderColor: '#E2E8F0',
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    height: 48,
-    justifyContent: 'center',
-  },
-  inputCardCustom: {
-    borderColor: '#0284C7',
-    backgroundColor: '#F8FAFC',
-  },
-  inputCardWithAction: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#FFFFFF',
-    borderWidth: 1.5,
-    borderColor: '#E2E8F0',
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    height: 48,
-  },
-  textInput: {
-    fontSize: 14.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#0F172A',
-  },
-  textInputFlex: {
-    flex: 1,
-    fontSize: 14.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#0F172A',
-  },
-  inputRightAction: {
-    padding: 4,
-  },
-  checkboxRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginTop: 10,
-    gap: 8,
-  },
-  checkboxBox: {
-    width: 20,
-    height: 20,
-    borderRadius: 4,
-    borderWidth: 1.5,
-    borderColor: '#CBD5E1',
-    backgroundColor: '#FFFFFF',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  checkboxBoxChecked: {
-    backgroundColor: '#0284C7', // Xanh dương chủ đạo
-    borderColor: '#0284C7',
-  },
-  checkboxLabel: {
-    fontSize: 13,
-    fontFamily: 'Inter_400Regular',
-    color: '#475569',
-    flex: 1,
-  },
-
-  // Số điện thoại với cờ
-  phoneRow: {
-    flexDirection: 'row',
-    gap: 10,
-  },
-  flagContainer: {
-    width: 90,
-    height: 48,
-    borderWidth: 1.5,
-    borderColor: '#E2E8F0',
-    borderRadius: 12,
-    backgroundColor: '#FFFFFF',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  flagBox: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-  },
-  vnFlag: {
-    width: 22,
-    height: 15,
-    backgroundColor: '#DA251D',
-    borderRadius: 2,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  flagCode: {
-    fontSize: 14,
-    fontFamily: 'Inter_600SemiBold',
-    fontWeight: '600',
-    color: '#0F172A',
-  },
-  phoneInputContainer: {
-    flex: 1,
-    height: 48,
-    borderWidth: 1.5,
-    borderColor: '#E2E8F0',
-    borderRadius: 12,
-    backgroundColor: '#FFFFFF',
-    paddingHorizontal: 14,
-    justifyContent: 'center',
-  },
-
-  // Textarea Ghi chú
-  textareaCard: {
-    height: 84,
-    paddingVertical: 10,
-  },
-  textareaInput: {
-    fontSize: 14,
-    fontFamily: 'Inter_400Regular',
-    color: '#0F172A',
-    height: '100%',
-  },
-  hintContainer: {
-    marginTop: 8,
-  },
-  hintTitle: {
-    fontSize: 11.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#94A3B8',
-    fontStyle: 'italic',
-    marginBottom: 2,
-  },
-  hintLine: {
-    fontSize: 11.5,
-    fontFamily: 'Inter_400Regular',
-    color: '#94A3B8',
-    fontStyle: 'italic',
-    lineHeight: 16,
-  },
-
-  // Toggle card thợ cũ
-  toggleWorkerCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#F8FAFC',
-    borderWidth: 1,
-    borderColor: '#E2E8F0',
-    borderRadius: 14,
-    padding: 14,
-    marginBottom: 20,
-    gap: 12,
-  },
-  userIconCircle: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: '#E0F2FE',
-    borderWidth: 1,
-    borderColor: '#BAE6FD',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  toggleWorkerInfo: {
-    flex: 1,
-  },
-  toggleWorkerTitle: {
-    fontSize: 14.5,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#1E293B',
-    marginBottom: 2,
-  },
-  toggleWorkerSub: {
-    fontSize: 12,
-    fontFamily: 'Inter_400Regular',
-    color: '#64748B',
-  },
-
-  // ─── Chọn ngày & giờ (Ảnh 2) ──────────────────────────────
-  scheduleSection: {
-    marginBottom: 22,
-  },
-  scheduleHeaderRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 12,
-  },
-  scheduleTitle: {
-    fontSize: 15,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#1E293B',
-  },
-  modeToggleBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-    backgroundColor: '#E0F2FE',
-    paddingVertical: 5,
-    paddingHorizontal: 10,
-    borderRadius: 8,
-  },
-  modeToggleBtnActive: {
-    backgroundColor: '#FEF3C7',
-    borderWidth: 1,
-    borderColor: '#FDE68A',
-  },
-  modeToggleText: {
-    fontSize: 11.5,
-    fontFamily: 'Inter_600SemiBold',
-    color: '#0284C7',
-  },
-  daysScroll: {
-    marginBottom: 12,
-  },
-  daysScrollContent: {
-    gap: 8,
-  },
-  dayPill: {
-    width: 64,
-    height: 80,
-    backgroundColor: '#F8FAFC',
-    borderWidth: 1,
-    borderColor: '#E2E8F0',
-    borderRadius: 16,
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingVertical: 8,
-  },
-  dayPillActive: {
-    backgroundColor: '#0284C7', // Xanh dương active
-    borderColor: '#0284C7',
-    shadowColor: '#0284C7',
-    shadowOffset: { width: 0, height: 3 },
-    shadowOpacity: 0.25,
-    shadowRadius: 6,
-    elevation: 3,
-  },
-  dayPillWeek: {
-    fontSize: 12,
-    fontFamily: 'Inter_600SemiBold',
-    color: '#64748B',
-    marginBottom: 2,
-  },
-  dayPillWeekActive: {
-    color: '#E0F2FE',
-  },
-  dayPillNum: {
-    fontSize: 18,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0F172A',
-    marginBottom: 2,
-  },
-  dayPillNumActive: {
-    color: '#FFFFFF',
-  },
-  dayPillMonth: {
-    fontSize: 10,
-    fontFamily: 'Inter_400Regular',
-    color: '#94A3B8',
-  },
-  dayPillMonthActive: {
-    color: '#E0F2FE',
-  },
-  urgentDayPill: {
-    borderColor: '#BAE6FD',
-    backgroundColor: '#F0F9FF',
-  },
-  urgentDayPillActive: {
-    backgroundColor: '#0284C7',
-    borderColor: '#0284C7',
-    shadowColor: '#0284C7',
-    shadowOffset: { width: 0, height: 3 },
-    shadowOpacity: 0.25,
-    shadowRadius: 6,
-    elevation: 3,
-  },
-  urgentDayPillTitle: {
-    fontSize: 12,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0284C7',
-    marginTop: 2,
-  },
-  urgentDayPillTitleActive: {
-    color: '#FFFFFF',
-  },
-  urgentDayPillSub: {
-    fontSize: 9.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#0284C7',
-  },
-  urgentDayPillSubActive: {
-    color: '#E0F2FE',
-  },
-  undoScheduleBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: '#E0F2FE',
-    borderWidth: 1,
-    borderColor: '#BAE6FD',
-    borderRadius: 10,
-    paddingVertical: 9,
-    paddingHorizontal: 12,
-    marginBottom: 10,
-    gap: 6,
-  },
-  undoScheduleText: {
-    fontSize: 13,
-    fontFamily: 'Inter_600SemiBold',
-    fontWeight: '600',
-    color: '#0284C7',
-  },
-  scheduleDisplayCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#FFFFFF',
-    borderWidth: 1,
-    borderColor: '#E2E8F0',
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 12,
-    marginBottom: 8,
-  },
-  scheduleDisplayText: {
-    fontSize: 13.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#1E293B',
-    flex: 1,
-  },
-  timeDropdownCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    backgroundColor: '#FFFFFF',
-    borderWidth: 1,
-    borderColor: '#E2E8F0',
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 12,
-    marginBottom: 8,
-  },
-  timeDropdownLeft: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    flex: 1,
-  },
-  timeDropdownLabel: {
-    fontSize: 13.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#64748B',
-    marginRight: 8,
-  },
-  timeDropdownValue: {
-    fontSize: 14,
-    fontFamily: 'Inter_600SemiBold',
-    fontWeight: '600',
-    color: '#0284C7',
-  },
-  urgentHint: {
-    fontSize: 11.5,
-    fontFamily: 'Inter_400Regular',
-    color: '#94A3B8',
-    fontStyle: 'italic',
-    marginTop: 4,
-    lineHeight: 16,
-  },
-
-  // Photos
-  photoScroll: {
-    flexDirection: 'row',
-  },
-  photoThumb: {
-    width: 68,
-    height: 68,
-    borderRadius: 12,
-    marginRight: 10,
-    position: 'relative',
-    overflow: 'hidden',
-  },
-  photoImage: {
-    width: '100%',
-    height: '100%',
-  },
-  photoRemoveBtn: {
-    position: 'absolute',
-    top: 4,
-    right: 4,
-    width: 20,
-    height: 20,
-    borderRadius: 10,
-    backgroundColor: 'rgba(0,0,0,0.6)',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  photoAddBtn: {
-    width: 68,
-    height: 68,
-    borderRadius: 12,
-    borderWidth: 1.5,
-    borderColor: '#BAE6FD',
-    borderStyle: 'dashed',
-    backgroundColor: '#F0F9FF',
-    justifyContent: 'center',
-    alignItems: 'center',
-    gap: 4,
-  },
-  photoAddText: {
-    fontSize: 10,
-    fontFamily: 'Inter_600SemiBold',
-    color: '#0284C7',
-  },
-
-  // Bottom Fixed Bar
-  bottomBar: {
-    position: 'absolute',
-    bottom: 0,
-    left: 0,
-    right: 0,
-    backgroundColor: '#FFFFFF',
-    borderTopWidth: 1,
-    borderTopColor: '#F1F5F9',
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    paddingBottom: Platform.OS === 'ios' ? 34 : 16,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: -3 },
-    shadowOpacity: 0.06,
-    shadowRadius: 8,
-    elevation: 8,
-  },
-  submitOrderBtn: {
-    backgroundColor: '#0284C7', // XANH DƯƠNG CHỦ ĐẠO FIXGO
-    borderRadius: 14,
-    height: 50,
-    justifyContent: 'center',
-    alignItems: 'center',
-    shadowColor: '#0284C7',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.3,
-    shadowRadius: 8,
-    elevation: 4,
-  },
-  submitBtnDisabled: {
-    opacity: 0.6,
-  },
-  submitOrderBtnText: {
-    fontSize: 16,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#FFFFFF', // Chữ trắng trên nền xanh dương
-  },
-
-  // Timeout state
-  timeoutContainer: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingHorizontal: 30,
-  },
-  timeoutIcon: {
-    width: 80,
-    height: 80,
-    borderRadius: 40,
-    backgroundColor: '#E0F2FE',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginBottom: 20,
-  },
-  timeoutTitle: {
-    fontSize: 18,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0F172A',
-    marginBottom: 8,
-  },
-  timeoutSub: {
-    fontSize: 14,
-    color: '#64748B',
-    textAlign: 'center',
-    lineHeight: 20,
-    marginBottom: 24,
-  },
-  retryBtn: {
-    backgroundColor: '#0284C7',
-    paddingVertical: 14,
-    paddingHorizontal: 32,
-    borderRadius: 14,
-    marginBottom: 12,
-  },
-  retryBtnText: {
-    fontSize: 15,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#FFFFFF',
-  },
-  backLinkBtn: {
-    paddingVertical: 10,
-  },
-  backLinkText: {
-    fontSize: 14,
-    color: '#0284C7',
-    fontFamily: 'Inter_600SemiBold',
-  },
-
-  // Modal chọn giờ
-  timePickerModal: {
-    backgroundColor: '#FFFFFF',
-    borderRadius: 20,
-    padding: 20,
-    marginHorizontal: 24,
-    marginVertical: 'auto',
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.15,
-    shadowRadius: 12,
-    elevation: 10,
-  },
-  timePickerTitle: {
-    fontSize: 16,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0F172A',
-    marginBottom: 14,
-    textAlign: 'center',
-  },
-  timeSlotOption: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingVertical: 14,
-    paddingHorizontal: 12,
-    borderRadius: 10,
-    marginBottom: 6,
-    backgroundColor: '#F8FAFC',
-  },
-  timeSlotOptionActive: {
-    backgroundColor: '#E0F2FE',
-  },
-  timeSlotText: {
-    fontSize: 14.5,
-    fontFamily: 'Inter_500Medium',
-    color: '#334155',
-  },
-  timeSlotTextActive: {
-    fontFamily: 'Inter_700Bold',
-    color: '#0284C7',
-  },
-
-  // Action Sheet
-  actionSheetOverlay: {
-    flex: 1,
-    backgroundColor: 'rgba(0,0,0,0.4)',
-    justifyContent: 'flex-end',
-  },
-  actionSheet: {
-    backgroundColor: '#FFFFFF',
-    borderTopLeftRadius: 20,
-    borderTopRightRadius: 20,
-    padding: 24,
-    paddingBottom: Platform.OS === 'ios' ? 40 : 24,
-  },
-  actionSheetTitle: {
-    fontSize: 16,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: '#0F172A',
-    marginBottom: 16,
-    textAlign: 'center',
-  },
-  actionSheetBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingVertical: 14,
-    gap: 12,
-    borderBottomWidth: 1,
-    borderBottomColor: '#F1F5F9',
-  },
-  actionSheetBtnText: {
-    fontSize: 15,
-    color: '#0F172A',
-    fontFamily: 'Inter_500Medium',
-  },
-});

@@ -1,32 +1,26 @@
-import { useEffect, useRef } from 'react';
-import { Alert } from 'react-native';
-import { useRouter } from 'expo-router';
+import { useEffect, useRef, useState, useCallback } from 'react';
 import { socketService } from '../../../services/socket/socketService';
 import { WORKER_SERVICE_SOCKET_EVENT } from '../constants/serviceStatus';
 
-const MESSAGES = {
-  WORKER_SERVICE_APPROVED: (e) => ['Dịch vụ đã được duyệt', `Dịch vụ ${e.serviceName || ''} đã được duyệt. Bạn có thể nhận công việc thuộc dịch vụ này khi đủ điều kiện.`],
-  WORKER_SERVICE_REJECTED: (e) => ['Dịch vụ bị từ chối', `Dịch vụ ${e.serviceName || ''} chưa được duyệt.${e.reason ? ` Lý do: ${e.reason}` : ''}`],
-};
+const REVIEW_EVENTS = new Set(['WORKER_SERVICE_APPROVED', 'WORKER_SERVICE_REJECTED']);
 
-// In-app notice over the existing /orders socket (user:<id> room), deduplicated by eventId.
+// Queue review notices so bulk decisions never overwrite an earlier notification.
 export function useWorkerServiceNotifications(userId) {
-  const router = useRouter();
+  const [queue, setQueue] = useState([]);
   const seen = useRef(new Set());
   useEffect(() => {
-    if (!userId) return undefined;
+    setQueue([]);
     seen.current = new Set();
+    if (!userId) return undefined;
     const handler = (event) => {
-      const build = MESSAGES[event?.type];
-      if (!build || !event.eventId || seen.current.has(event.eventId)) return;
+      if (!REVIEW_EVENTS.has(event?.type) || !event.eventId || seen.current.has(event.eventId)) return;
       seen.current.add(event.eventId);
-      const [title, message] = build(event);
-      Alert.alert(title, message, [
-        { text: 'Đóng', style: 'cancel' },
-        { text: 'Xem dịch vụ', onPress: () => router.push('/(worker)/services') },
-      ]);
+      setQueue(previous => [...previous, { userId, event }]);
     };
     socketService.on(WORKER_SERVICE_SOCKET_EVENT, handler);
     return () => socketService.off(WORKER_SERVICE_SOCKET_EVENT, handler);
-  }, [userId, router]);
+  }, [userId]);
+  const dismiss = useCallback(() => setQueue(previous => previous.slice(1)), []);
+  const clear = useCallback(() => setQueue([]), []);
+  return { notification: queue[0]?.userId === userId ? queue[0].event : null, dismiss, clear };
 }

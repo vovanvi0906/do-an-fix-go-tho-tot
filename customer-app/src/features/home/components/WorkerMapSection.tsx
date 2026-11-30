@@ -27,6 +27,8 @@ import type { WorkerItem } from '../types/home.types';
 import { getNearbyWorkersApi } from '../../../services/api/workerService';
 import RealLeafletMap, { RealLeafletMapRef } from '../../../components/RealLeafletMap';
 import WorkerFullMapModal from './WorkerFullMapModal';
+import { useAppTheme } from '../../../theme';
+import { useNearbyWorkersRealtime } from '../hooks/useNearbyWorkersRealtime';
 
 const CARD_WIDTH = 215;
 const CARD_GAP = 12;
@@ -46,6 +48,7 @@ export default function WorkerMapSection({
   onOpenMap,
   onSelectWorker,
 }: WorkerMapSectionProps) {
+  const { colors, isDark } = useAppTheme();
   // ── 1. Quản lý trạng thái định vị GPS thật & dữ liệu Backend ─
   const [location, setLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [permissionDenied, setPermissionDenied] = useState<boolean>(false);
@@ -58,6 +61,32 @@ export default function WorkerMapSection({
 
   const mapRef = useRef<RealLeafletMapRef | null>(null);
   const scrollRef = useRef<ScrollView>(null);
+  const coordsRef = useRef<{ lat: number; lng: number }>({ lat: 10.803, lng: 106.711 });
+
+  const fetchNearbyWorkers = useCallback(async (lat: number, lng: number, showSpinner = false) => {
+    if (showSpinner) setLoadingWorkers(true);
+    try {
+      const realWorkers = await getNearbyWorkersApi(lat, lng, 15);
+      setWorkers(realWorkers);
+      setSelectedWorkerId((prev) => {
+        if (realWorkers.length === 0) return null;
+        return prev && realWorkers.some((w) => w.id === prev) ? prev : realWorkers[0].id;
+      });
+    } catch (err) {
+      console.error('❌ [WorkerMapSection] Lỗi truy vấn API Backend:', err);
+      setWorkers([]);
+      setSelectedWorkerId(null);
+    } finally {
+      if (showSpinner) setLoadingWorkers(false);
+    }
+  }, []);
+
+  const refreshRealtimeWorkers = useCallback(() => {
+    const { lat, lng } = coordsRef.current;
+    fetchNearbyWorkers(lat, lng, false);
+  }, [fetchNearbyWorkers]);
+
+  useNearbyWorkersRealtime(refreshRealtimeWorkers);
 
   // ── 2. Vòng đời xin quyền GPS thật & Truy vấn PostGIS ─────
   useEffect(() => {
@@ -69,12 +98,16 @@ export default function WorkerMapSection({
       let userLng = 106.711;
 
       try {
-        const { status } = await Location.requestForegroundPermissionsAsync();
+        const perm = await Location.getForegroundPermissionsAsync();
+        const status = perm.status === 'granted'
+          ? perm.status
+          : (await Location.requestForegroundPermissionsAsync()).status;
         if (status === 'granted') {
           if (isMounted) setPermissionDenied(false);
-          const currentPosition = await Location.getCurrentPositionAsync({
-            accuracy: Location.Accuracy.High,
-          });
+          const cachedPos = await Location.getLastKnownPositionAsync().catch(() => null);
+          const currentPosition = cachedPos || (await Location.getCurrentPositionAsync({
+            accuracy: Location.Accuracy.Balanced,
+          }));
           userLat = currentPosition.coords.latitude;
           userLng = currentPosition.coords.longitude;
           if (isMounted) {
@@ -99,28 +132,9 @@ export default function WorkerMapSection({
       }
 
       // 2. Gọi API Backend thật: GET /api/workers/nearby
-      if (isMounted) setLoadingWorkers(true);
-      try {
-        const realWorkers = await getNearbyWorkersApi(userLat, userLng, 10);
-        if (isMounted) {
-          setWorkers(realWorkers);
-          if (realWorkers.length > 0) {
-            setSelectedWorkerId(realWorkers[0].id);
-          } else {
-            setSelectedWorkerId(null);
-          }
-        }
-      } catch (err) {
-        console.error('❌ [WorkerMapSection] Lỗi truy vấn API Backend:', err);
-        if (isMounted) {
-          setWorkers([]);
-          setSelectedWorkerId(null);
-        }
-      } finally {
-        if (isMounted) {
-          setLoadingWorkers(false);
-        }
-      }
+      coordsRef.current = { lat: userLat, lng: userLng };
+      if (!isMounted) return;
+      await fetchNearbyWorkers(userLat, userLng, true);
     }
 
     initRealGpsAndWorkers();
@@ -128,7 +142,7 @@ export default function WorkerMapSection({
     return () => {
       isMounted = false;
     };
-  }, []);
+  }, [fetchNearbyWorkers]);
 
   const triggerHaptic = (style: Haptics.ImpactFeedbackStyle = Haptics.ImpactFeedbackStyle.Light) => {
     if (Platform.OS !== 'web') {
@@ -186,7 +200,7 @@ export default function WorkerMapSection({
       {/* ── 1. Header & Badge Trạng Thái Thực Tế ────────────────── */}
       <View nativeID="home-worker-section-header" style={styles.headerRow}>
         <View style={styles.headerTitleGroup}>
-          <Text style={styles.title}>Thợ trực tuyến quanh bạn</Text>
+          <Text style={[styles.title, { color: colors.textDark }]}>Thợ trực tuyến quanh bạn</Text>
 
           {workers.length > 0 ? (
             <View style={styles.liveBadge}>
@@ -268,15 +282,15 @@ export default function WorkerMapSection({
         <View style={styles.touchCatchOverlay} pointerEvents="none" />
 
         {/* Nút nổi Định Vị Lại Bản Đồ (Icon visual chỉ báo GPS) */}
-        <View style={styles.recenterBtn} pointerEvents="none">
-          <Ionicons name="locate" size={17} color="#0284C7" />
+        <View style={[styles.recenterBtn, { backgroundColor: colors.surface, borderColor: colors.border }]} pointerEvents="none">
+          <Ionicons name="locate" size={17} color={colors.primary} />
         </View>
 
         {/* Badge thông báo nếu không có thợ trực tuyến trong bán kính */}
         {workers.length === 0 && !loadingWorkers && (
-          <View style={styles.noWorkersMapBanner} pointerEvents="none">
-            <Ionicons name="radio-outline" size={13} color="#64748B" style={{ marginRight: 5 }} />
-            <Text style={styles.noWorkersMapBannerText}>
+          <View style={[styles.noWorkersMapBanner, { backgroundColor: colors.surface, borderColor: colors.border }]} pointerEvents="none">
+            <Ionicons name="radio-outline" size={13} color={colors.textSub} style={{ marginRight: 5 }} />
+            <Text style={[styles.noWorkersMapBannerText, { color: colors.textSub }]}>
               Chưa có thợ trực tuyến trong bán kính 15km
             </Text>
           </View>
@@ -284,10 +298,10 @@ export default function WorkerMapSection({
 
         {/* Nút CTA "Xem bản đồ chi tiết khu vực" (pointerEvents="none" để touch xuyên thấu) */}
         <View style={styles.bottomPillContainer} pointerEvents="none">
-          <View style={styles.mapDetailsPill}>
-            <Ionicons name="location-sharp" size={14} color="#0284C7" style={{ marginRight: 6 }} />
-            <Text style={styles.mapDetailsText}>Xem bản đồ chi tiết khu vực</Text>
-            <Ionicons name="chevron-forward" size={13} color="#0284C7" style={{ marginLeft: 3 }} />
+          <View style={[styles.mapDetailsPill, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+            <Ionicons name="location-sharp" size={14} color={colors.primary} style={{ marginRight: 6 }} />
+            <Text style={[styles.mapDetailsText, { color: colors.textDark }]}>Xem bản đồ chi tiết khu vực</Text>
+            <Ionicons name="chevron-forward" size={13} color={colors.primary} style={{ marginLeft: 3 }} />
           </View>
         </View>
       </Pressable>
@@ -314,21 +328,43 @@ export default function WorkerMapSection({
                 accessibilityLabel={`Thợ ${worker.fullName}, ${worker.specialty}, đã hoàn thành ${worker.completedJobs} đơn, khoảng cách ${worker.distanceKm} km`}
                 style={({ pressed }) => [
                   styles.workerDetailCard,
-                  isSelected && styles.workerDetailCardSelected,
+                  { backgroundColor: colors.surface, borderColor: colors.border },
+                  isSelected && [
+                    styles.workerDetailCardSelected,
+                    {
+                      backgroundColor: isDark ? colors.surfaceMuted : '#F0F9FF',
+                      borderColor: colors.primary,
+                    },
+                  ],
                   pressed && styles.pressedEffect,
                 ]}
                 onPress={() => handleCardPress(worker)}
               >
                 <View style={styles.cardHeaderRow}>
                   <View style={styles.avatarWrap}>
-                    <Image source={{ uri: worker.avatarUrl }} style={styles.cardAvatar} />
+                    {worker.avatarUrl ? (
+                      <Image source={{ uri: worker.avatarUrl }} style={styles.cardAvatar} />
+                    ) : (
+                      <View
+                        style={[
+                          styles.cardAvatar,
+                          {
+                            backgroundColor: colors.primaryLight,
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          },
+                        ]}
+                      >
+                        <Ionicons name="person" size={18} color={colors.primary} />
+                      </View>
+                    )}
                     <View style={styles.cardOnlineDot} />
                   </View>
                   <View style={styles.cardInfoCol}>
-                    <Text style={styles.cardWorkerName} numberOfLines={1}>
+                    <Text style={[styles.cardWorkerName, { color: colors.textDark }]} numberOfLines={1}>
                       {worker.fullName}
                     </Text>
-                    <Text style={styles.cardSpecialtyText} numberOfLines={1}>
+                    <Text style={[styles.cardSpecialtyText, { color: colors.textSub }]} numberOfLines={1}>
                       {worker.specialty}
                     </Text>
                   </View>
@@ -338,23 +374,42 @@ export default function WorkerMapSection({
                 <View style={styles.credibilityRow}>
                   <View style={styles.ratingBadgePill}>
                     <Ionicons name="star" size={11} color="#F59E0B" style={{ marginRight: 2 }} />
-                    <Text style={styles.ratingNumText}>{worker.rating.toFixed(1)}</Text>
+                    <Text style={[styles.ratingNumText, { color: colors.textDark }]}>
+                      {worker.totalReviews > 0 ? worker.rating.toFixed(1) : 'Mới'}
+                    </Text>
                     {worker.completedJobs > 0 && (
-                      <Text style={styles.completedJobsText}>({worker.completedJobs} đơn)</Text>
+                      <Text style={[styles.completedJobsText, { color: colors.textSub }]}>
+                        ({worker.completedJobs} đơn)
+                      </Text>
                     )}
                   </View>
-                  <Text style={styles.distanceBadgeText}>📍 {worker.distanceKm} km</Text>
+                  <Text style={[styles.distanceBadgeText, { color: colors.primary }]}>
+                    📍 {worker.distanceKm} km
+                  </Text>
                 </View>
 
                 {/* Nút Xem hồ sơ & Gọi thợ */}
-                <View nativeID={`btn-quick-call-worker-${worker.id || index}`} style={[styles.quickCallPill, isSelected && styles.quickCallPillActive]}>
-                  <Text style={[styles.quickCallText, isSelected && styles.quickCallTextActive]}>
+                <View
+                  nativeID={`btn-quick-call-worker-${worker.id || index}`}
+                  style={[
+                    styles.quickCallPill,
+                    { backgroundColor: isDark ? colors.surface : '#F0F9FF' },
+                    isSelected && [styles.quickCallPillActive, { backgroundColor: colors.primary }],
+                  ]}
+                >
+                  <Text
+                    style={[
+                      styles.quickCallText,
+                      { color: colors.primary },
+                      isSelected && styles.quickCallTextActive,
+                    ]}
+                  >
                     Xem hồ sơ & Gọi thợ
                   </Text>
                   <Ionicons
                     name="chevron-forward"
                     size={12}
-                    color={isSelected ? '#FFFFFF' : '#0284C7'}
+                    color={isSelected ? '#FFFFFF' : colors.primary}
                   />
                 </View>
               </Pressable>
@@ -363,15 +418,15 @@ export default function WorkerMapSection({
         </ScrollView>
       ) : (
         /* Khối Empty State trang nhã khi CSDL chưa có thợ online */
-        <View style={styles.emptyStateCard}>
-          <View style={styles.emptyIconCircle}>
-            <Ionicons name="radio-outline" size={22} color="#94A3B8" />
+        <View style={[styles.emptyStateCard, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+          <View style={[styles.emptyIconCircle, { backgroundColor: colors.surfaceMuted }]}>
+            <Ionicons name="radio-outline" size={22} color={colors.textMuted} />
           </View>
           <View style={styles.emptyTextCol}>
-            <Text style={styles.emptyTitle}>
+            <Text style={[styles.emptyTitle, { color: colors.textDark }]}>
               Hiện chưa có thợ nào đang trực tuyến quanh vị trí của bạn.
             </Text>
-            <Text style={styles.emptySubtitle}>
+            <Text style={[styles.emptySubtitle, { color: colors.textSub }]}>
               Vui lòng thử lại sau hoặc đặt lịch hẹn trước.
             </Text>
           </View>
@@ -636,7 +691,6 @@ const styles = StyleSheet.create({
   workerDetailCardSelected: {
     borderColor: '#0284C7',
     borderWidth: 2,
-    backgroundColor: '#F8FAFC',
     shadowColor: '#0284C7',
     shadowOpacity: 0.15,
     shadowRadius: 8,

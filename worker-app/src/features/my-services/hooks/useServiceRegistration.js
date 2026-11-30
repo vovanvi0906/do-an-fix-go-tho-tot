@@ -36,10 +36,12 @@ export function useServiceRegistration(onSubmitted) {
     setSubmitting(true);
     setSubmitError('');
     try {
+      const selectedSet = new Set(selected);
+      const submittedNames = services.filter((s) => selectedSet.has(s.id)).map((s) => s.name);
       const res = await workerServicesApi.request(selected);
       if (!res?.requestedCount) throw new Error('Máy chủ chưa xác nhận yêu cầu đăng ký.');
       setSelected([]);
-      onSubmitted(res);
+      onSubmitted({ ...res, submittedNames });
     } catch (error) {
       setSubmitError(error.message || 'Chưa gửi được đăng ký. Vui lòng thử lại.');
       if (error.status === 409) load(); // refresh statuses after a duplicate
@@ -47,6 +49,6 @@ export function useServiceRegistration(onSubmitted) {
       lock.current = false;
       setSubmitting(false);
     }
-  }, [selected, onSubmitted, load]);
+  }, [selected, services, onSubmitted, load]);
   return { ...catalog, reload: load, query, setQuery, categoryId, setCategoryId, categories, visible, selected, toggle, submit, submitting, submitError };
 }

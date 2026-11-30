@@ -42,4 +42,23 @@ describe('Worker one-scan availability and legacy check-in', () => {
     await expect(service.verifyFaceDaily('u1', 'selfie')).rejects.toThrow('Chưa xác thực');
     expect(ai.verifyFace).toHaveBeenCalledWith('w1', 'selfie', 'reference', { allowFallback: false });
   });
+
+  it('broadcasts realtime nearby workers event on availability change and returns real nearby metrics', async () => {
+    const orderGateway = { emitNearbyWorkersChanged: jest.fn() };
+    prisma.$queryRaw = jest.fn(async () => [
+      { id: 'w1', userId: 'u1', fullName: 'Thợ Thật', avatarUrl: null, currentLat: 10.8, currentLng: 106.7, ratingAvg: 4.8, totalReviews: 5, skills: ['Sửa điện'], isOnline: true, distance_km: 1.24 },
+      { id: 'w2', userId: 'u2', fullName: 'Thợ Mới', avatarUrl: '', currentLat: 10.81, currentLng: 106.71, ratingAvg: 0, totalReviews: 0, skills: [], isOnline: true, distance_km: 2.0 },
+    ]);
+    prisma.order = { groupBy: jest.fn(async () => [{ workerId: 'w1', _count: { _all: 7 } }]) };
+
+    const rtService = new WorkersService(prisma, {}, ai, null, orderGateway);
+    await rtService.updateAvailability('u1', { isOnline: true, lat: 10.8, lng: 106.7 });
+    expect(orderGateway.emitNearbyWorkersChanged).toHaveBeenCalledWith(expect.objectContaining({ workerId: 'w1', isOnline: true }));
+
+    const nearby = await rtService.findNearby(10.8, 106.7, 15);
+    expect(nearby).toEqual([
+      expect.objectContaining({ id: 'w1', rating: 4.8, totalReviews: 5, completedJobs: 7, distanceKm: 1.2, avatarUrl: null }),
+      expect.objectContaining({ id: 'w2', rating: 0, totalReviews: 0, completedJobs: 0, distanceKm: 2 }),
+    ]);
+  });
 });

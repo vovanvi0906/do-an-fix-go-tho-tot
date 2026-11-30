@@ -105,9 +105,10 @@ TARGET_PROMPTS: Dict[str, Dict[str, Any]] = {
         "name": "Đường ống cấp / thoát nước",
         "category": "sua-nuoc",
         "prompts": [
-            "a photo of leaking PVC water pipe, cracked pipe plumbing joint, or water pipe fitting in dark corner",
-            "a photo of a broken leaking drainage water pipe or metal plumbing pipe",
-            "a photo of a leaking pipe with water spraying or dripping",
+            "a close-up photo of a metal water supply pipe with a red shutoff ball valve and elbow fitting",
+            "a photo of a leaking plumbing pipe joint or shutoff valve under a sink with dripping water",
+            "a photo of leaking PVC water pipe, cracked pipe plumbing joint, or water pipe fitting",
+            "a photo of a broken leaking drainage water pipe or corroded plumbing pipe",
         ],
     },
     "bon-nuoc-may-bom-phao-nuoc": {
@@ -172,12 +173,18 @@ TARGET_PROMPTS: Dict[str, Dict[str, Any]] = {
     "day-dien-cap-dien": {
         "name": "Dây điện / Cáp điện",
         "category": "sua-dien",
-        "prompts": ["a photo of electrical wiring cables, exposed electrical wires, or cable conduit"],
+        "prompts": [
+            "a close-up photo of burnt tangled electrical wires and melted insulation inside a wall box",
+            "a photo of electrical wiring cables, exposed electrical wires, or cable conduit",
+        ],
     },
     "hop-noi-dien-hop-ky-thuat": {
         "name": "Hộp nối điện / Hộp kỹ thuật",
         "category": "sua-dien",
-        "prompts": ["a photo of an electrical junction box or wiring terminal conduit box"],
+        "prompts": [
+            "a photo of an open recessed wall electrical junction box with tangled wires, wire nut connector, and scorch marks",
+            "a photo of an electrical junction box or wiring terminal conduit box",
+        ],
     },
     "he-thong-dien-phong": {
         "name": "Hệ thống điện phòng",

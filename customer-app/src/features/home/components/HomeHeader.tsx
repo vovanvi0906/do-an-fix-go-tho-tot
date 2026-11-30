@@ -21,6 +21,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { UserProfile } from '../types/home.types';
+import { useAppTheme } from '../../../theme';
 
 interface HomeHeaderProps {
   user: UserProfile;
@@ -60,6 +61,7 @@ export default function HomeHeader({
   onOpenNotifications,
 }: HomeHeaderProps) {
   const insets = useSafeAreaInsets();
+  const { colors } = useAppTheme();
   const [isDistrictModalOpen, setIsDistrictModalOpen] = useState(false);
   const [isRewardsModalOpen, setIsRewardsModalOpen] = useState(false);
 
@@ -84,7 +86,7 @@ export default function HomeHeader({
   return (
     <LinearGradient
       nativeID="home-header-container"
-      colors={['#0284C7', '#0EA5E9']}
+      colors={[colors.homeGradient[0], colors.homeGradient[1]]}
       start={{ x: 0, y: 0 }}
       end={{ x: 0, y: 1 }}
       style={[styles.container, { paddingTop: Math.max(insets.top, 16) }]}
@@ -176,17 +178,17 @@ export default function HomeHeader({
       </View>
 
       {/* ── 2. Search Bar: Input nền trắng phẳng tinh tế (Touch Target 46px) ─ */}
-      <View nativeID="home-header-search-bar" style={styles.searchContainer}>
-        <Ionicons name="search" size={18} color="#0284C7" style={styles.searchIcon} />
+      <View nativeID="home-header-search-bar" style={[styles.searchContainer, { backgroundColor: colors.surface }]}>
+        <Ionicons name="search" size={18} color={colors.primary} style={styles.searchIcon} />
         <TextInput
           nativeID="input-search-service"
           accessible={true}
           accessibilityLabel="Ô tìm kiếm dịch vụ sửa chữa"
-          style={styles.searchInput}
+          style={[styles.searchInput, { color: colors.textDark }]}
           value={searchQuery}
           onChangeText={onSearchChange}
-          placeholder="Hơn 100 dịch vụ Quý Khách đang cần?"
-          placeholderTextColor="#64748B"
+          placeholder="Bạn cần dịch vụ gì hôm nay?"
+          placeholderTextColor={colors.textSub}
           returnKeyType="search"
         />
         {searchQuery.length > 0 && (

@@ -1,3 +1,4 @@
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 import React from 'react';
 import {render,fireEvent,waitFor} from '@testing-library/react-native';
 import DiagnosisChoices from './DiagnosisChoices';

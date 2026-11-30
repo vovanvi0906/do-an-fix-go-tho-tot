@@ -34,6 +34,8 @@ model User {
   supportHistories       SupportTicketHistory[]
   reviewedWorkerServices WorkerService[]        @relation("WorkerServiceReviewer")
   workerServiceAudits    WorkerServiceAudit[]
+  feedbacks              Feedback[]             @relation("UserFeedbacks")
+  feedbackReplies        Feedback[]             @relation("AdminFeedbackReplies")
 
   @@map("users")
 }
@@ -1040,4 +1042,42 @@ model BankAccountEvidence {
 
   @@index([workerId, createdAt])
   @@map("bank_account_evidence")
+}
+
+enum FeedbackCategory {
+  APP_FEEDBACK
+  FEATURE_IDEA
+  BUG_REPORT
+  SERVICE_QUALITY
+  UI_UX
+  OTHER
+}
+
+enum FeedbackStatus {
+  NEW
+  READ
+  REPLIED
+}
+
+model Feedback {
+  id           String           @id @default(uuid())
+  feedbackCode String           @unique @db.VarChar(20)
+  userId       String
+  category     FeedbackCategory
+  title        String           @db.VarChar(150)
+  content      String
+  status       FeedbackStatus   @default(NEW)
+  adminReply   String?
+  repliedById  String?
+  readAt       DateTime?
+  repliedAt    DateTime?
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  user         User             @relation("UserFeedbacks", fields: [userId], references: [id], onDelete: Cascade)
+  repliedBy    User?            @relation("AdminFeedbackReplies", fields: [repliedById], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([status, createdAt])
+  @@index([category, createdAt])
+  @@map("feedbacks")
 }

@@ -11,13 +11,18 @@ Cả `server/.env` và `ai-service/.env` dùng:
 
 ```env
 FACE_PAD_MODE=experimental
-FACE_PAD_THRESHOLD=0.85
+FACE_PAD_THRESHOLD=0.80
 AI_FACE_SERVICE_TOKEN=<cùng một secret riêng>
 ```
 
 AI còn cần `FACE_MODEL_DIR` và `FACE_PAD_MODEL_PATH` trỏ artifact đã kiểm checksum.
 Backend cần Face Core/capture bật và khóa mã hóa, nonce key (đã thiết lập local).
-`0.85` là ngưỡng thử nghiệm ban đầu, không phải ngưỡng đã hiệu chỉnh cho FixGo.
+`0.80` là ngưỡng thử nghiệm hiện tại, không phải ngưỡng đã hiệu chỉnh cho FixGo.
+Ngày 30/11/2026, một lượt camera thật do người dùng yêu cầu kiểm tra có điểm
+PAD 0.83206 và bị ngưỡng cũ 0.85 từ chối. Ngưỡng thử nghiệm được giảm xuống 0.80;
+giữ nguyên crop, model và ngưỡng identity 0.60. Đây là xử lý phản hồi sử dụng,
+không phải kết quả đánh giá độ chính xác hoặc chống giả mạo trên tập độc lập.
+Ảnh chỉ được xử lý trong bộ nhớ khi chẩn đoán, không lưu ảnh hay embedding vào báo cáo.
 Production (`NODE_ENV` hoặc `APP_ENV` là `production`) không cho bật chế độ này.
 Chế độ mặc định `evaluated` giữ cơ chế đánh giá/allowlist cũ. Không thêm record
 phê duyệt giả, không chuyển `padEvaluated` thành true.

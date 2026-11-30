@@ -71,3 +71,30 @@ describe('AI upload failures and multipart contract', () => {
     expect((await diagnoseIssueImage('file:///cache/photo.jpg')).suggestedServiceId).toBeNull();
   });
 });
+
+describe('transient diagnosis upload recovery', () => {
+  const originalFormData = global.FormData;
+  beforeAll(() => { global.FormData = require('react-native/Libraries/Network/FormData'); });
+  afterAll(() => { global.FormData = originalFormData; });
+  beforeEach(() => jest.clearAllMocks());
+  it('retries once with fresh multipart data preserving the photo and focus box', async () => {
+    post.mockRejectedValueOnce(Object.assign(new Error('Network Error'), { code: 'ERR_NETWORK' }))
+      .mockResolvedValueOnce({ status: 'needs_more_info' });
+    const box = { x: 0.1, y: 0.2, w: 0.7, h: 0.6 };
+    await diagnoseIssueImage('file:///cache/photo.jpg', '', {}, box);
+    expect(post).toHaveBeenCalledTimes(2);
+    expect(post.mock.calls[0][1]).not.toBe(post.mock.calls[1][1]);
+    expect(post.mock.calls[1][1].getParts()).toEqual(post.mock.calls[0][1].getParts());
+    expect(post.mock.calls[1][1].getParts()).toContainEqual(expect.objectContaining({ fieldName: 'focusBox', string: JSON.stringify(box) }));
+  });
+  it('stops after the second transport failure', async () => {
+    post.mockRejectedValue(Object.assign(new Error('Network Error'), { code: 'ERR_NETWORK' }));
+    await expect(diagnoseIssueImage('file:///cache/photo.jpg')).rejects.toMatchObject({ code: 'ERR_NETWORK' });
+    expect(post).toHaveBeenCalledTimes(2);
+  });
+  it.each(['IMAGE_READ_FAILED', 'ECONNABORTED'])('does not retry %s', async code => {
+    post.mockRejectedValue(Object.assign(new Error('failed'), { code }));
+    await expect(diagnoseIssueImage('file:///cache/photo.jpg')).rejects.toMatchObject({ code });
+    expect(post).toHaveBeenCalledTimes(1);
+  });
+});

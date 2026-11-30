@@ -2,9 +2,11 @@ import React, { useEffect } from 'react';
 import { Stack, useRouter } from 'expo-router';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
 import { useAuth } from '../../src/features/auth';
+import { useAppTheme } from '../../src/theme';
 
 export default function UserLayout() {
   const { isAuthenticated, user, isLoading } = useAuth();
+  const { colors } = useAppTheme();
   const router = useRouter();
 
   useEffect(() => {
@@ -17,8 +19,8 @@ export default function UserLayout() {
 
   if (isLoading) {
     return (
-      <View style={styles.loadingContainer}>
-        <ActivityIndicator size="large" color="#0084FF" />
+      <View style={[styles.loadingContainer, { backgroundColor: colors.canvas }]}>
+        <ActivityIndicator size="large" color={colors.primary} />
       </View>
     );
   }
@@ -28,7 +30,7 @@ export default function UserLayout() {
   }
 
   return (
-    <Stack screenOptions={{ headerShown: false }}>
+    <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.canvas } }}>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="profile/edit" options={{ headerShown: false }} />
       <Stack.Screen name="profile/edit-field" options={{ headerShown: false }} />

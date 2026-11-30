@@ -23,7 +23,7 @@ const MESSAGES = {
   FACE_QUALITY_REJECTED:
     "Ảnh chưa đạt chất lượng. Giữ một khuôn mặt trong khung, chọn nơi đủ sáng và chụp rõ nét.",
   FACE_PAD_REJECTED:
-    "Chưa xác nhận được người thật. Dùng camera trực tiếp, không dùng ảnh in hoặc màn hình.",
+    "Lần quét chưa đủ tin cậy để xác nhận người thật. Chụp lại trực tiếp, giữ camera ngang tầm mắt và tránh ánh sáng chiếu từ phía sau.",
   IDENTITY_NOT_VERIFIED:
     "Khuôn mặt không khớp mẫu đã đăng ký. Vui lòng thử lại với khuôn mặt đã đăng ký.",
   FACE_RATE_LIMITED:
@@ -33,11 +33,21 @@ const MESSAGES = {
   SESSION_EXPIRED: "Phiên quét đã hết hạn. Vui lòng chụp lại.",
 };
 export function faceErrorMessage(error, fallback) {
+  const code = faceErrorCode(error);
+  return code ? MESSAGES[code] : fallback;
+}
+export function faceErrorCode(error) {
   const data = error?.response?.data;
   const messages = [error?.message, data?.message, data?.error?.message];
   const text = messages.filter((value) => typeof value === "string").join(" ");
   const code = Object.keys(MESSAGES).find((value) =>
     new RegExp(`\\b${value}\\b`).test(text),
   );
-  return code ? MESSAGES[code] : fallback;
+  return code || null;
+}
+
+export function needsNewFaceCapture(error) {
+  const code = faceErrorCode(error);
+  return !!code && (code.startsWith('FACE_QUALITY_REJECTED') ||
+    ['FACE_PAD_REJECTED', 'IDENTITY_NOT_VERIFIED', 'SESSION_EXPIRED', 'SESSION_EXPIRED_OR_REVOKED'].includes(code));
 }

@@ -35,18 +35,16 @@ export const getNearbyWorkersApi = async (
       return data.map((item: any) => ({
         id: item.id || `worker-${Math.random()}`,
         fullName: item.fullName || 'Kỹ thuật viên FixGo',
-        avatarUrl:
-          item.avatarUrl ||
-          'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150',
+        avatarUrl: item.avatarUrl || '',
         specialty:
           item.specialty ||
           (Array.isArray(item.skills) ? item.skills.join(' • ') : item.skills) ||
           'Sửa chữa điện - nước dân dụng',
-        rating: Number(item.rating || item.ratingAvg || 5.0),
+        rating: Number(item.rating ?? item.ratingAvg ?? 0),
         totalReviews: Number(item.totalReviews || 0),
-        distanceKm: Number(item.distanceKm || item.distance_km || 0.5),
+        distanceKm: Number(item.distanceKm ?? item.distance_km ?? 0),
         isOnline: item.isOnline !== undefined ? Boolean(item.isOnline) : true,
-        completedJobs: Number(item.completedJobs || (item.totalReviews ? item.totalReviews * 3 : 0)),
+        completedJobs: Number(item.completedJobs ?? 0),
         latitude: Number(
           item.latitude ??
             item.currentLat ??

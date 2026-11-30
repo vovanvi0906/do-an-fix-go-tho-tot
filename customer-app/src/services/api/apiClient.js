@@ -72,6 +72,13 @@ apiClient.interceptors.response.use(
       return handleTokenRefresh(apiClient, originalRequest, onUnauthorizedCallback);
     }
 
+    const isDiagnosisUpload = originalRequest?.url === '/orders/diagnose-upload';
+    // RN retains native transport failures in _response. Classify locally;
+    // never log the raw value, which can contain private file paths.
+    const nativeFailure = error.request?._response;
+    const imageReadFailed = isDiagnosisUpload && !error.response &&
+      typeof nativeFailure === 'string' && /could not retrieve file|no such file|permission denied|ENOENT/i.test(nativeFailure);
+
     let message = 'Đã có lỗi xảy ra. Vui lòng thử lại sau!';
     if (status === 401) {
       message = 'Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại!';
@@ -85,6 +92,10 @@ apiClient.interceptors.response.use(
       } else if (errorResponse.error) {
         message = errorResponse.error;
       }
+    } else if (imageReadFailed) {
+      message = 'Không đọc được ảnh đã chụp. Vui lòng chụp lại hoặc chọn ảnh khác.';
+    } else if (isDiagnosisUpload && error.code === 'ERR_NETWORK') {
+      message = 'Kết nối bị gián đoạn khi gửi ảnh. Vui lòng thử quét lại.';
     } else if (error.message === 'Network Error') {
       message = `Không thể kết nối đến máy chủ. Vui lòng kiểm tra backend (${API_BASE_URL})!`;
     } else if (error.code === 'ECONNABORTED') {
@@ -94,13 +105,14 @@ apiClient.interceptors.response.use(
     console.error(`❌ [API Error] Status: ${status || 'Network Error'} | Message: ${message}`, {
       url: error.config?.url,
       requestId: error.config?.metadata?.requestId,
-      code: error.code,
+      code: imageReadFailed ? 'IMAGE_READ_FAILED' : error.code,
+      durationMs: Date.now() - (error.config?.metadata?.startedAt || Date.now()),
     });
 
     const failure = new Error(message);
     failure.name = 'ApiError';
     failure.status = status;
-    failure.code = errorResponse?.code || error.code;
+    failure.code = imageReadFailed ? 'IMAGE_READ_FAILED' : errorResponse?.code || error.code;
     failure.url = error.config?.url;
     failure.requestId = error.response?.headers?.['x-request-id'] || error.config?.metadata?.requestId;
     failure.cause = error;

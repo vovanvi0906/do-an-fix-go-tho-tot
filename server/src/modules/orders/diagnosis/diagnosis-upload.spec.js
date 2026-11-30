@@ -4,6 +4,7 @@ import {
   mapDiagnosisUploadError,
   validateDiagnosisImage,
 } from './diagnosis-upload.interceptor';
+import { cropBufferToFocus, parseFocusBox } from './crop-focus-image';
 jest.mock('../../../config/cloudinary.config', () => ({ incidentStorage: {} }));
 describe('Diagnosis upload boundary', () => {
   it.each([
@@ -80,4 +81,13 @@ it('maps decoder rejection of a malformed PNG to safe 400', () => {
       message: 'Invalid PNG file',
     }).getStatus(),
   ).toBe(400);
+});
+
+it('parses and ignores invalid or full-frame focusBox cleanly', async () => {
+  expect(parseFocusBox('{"x":0.2,"y":0.2,"w":0.5,"h":0.5}')).toEqual({
+    x: 0.2, y: 0.2, w: 0.5, h: 0.5,
+  });
+  expect(parseFocusBox('{"x":0,"y":0,"w":1,"h":1}')).toBeNull();
+  const sample = Buffer.from([255, 216, 255]);
+  await expect(cropBufferToFocus(sample, 'image/jpeg', null)).resolves.toBe(sample);
 });

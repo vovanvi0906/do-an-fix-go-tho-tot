@@ -1,5 +1,5 @@
-import React, { useCallback } from 'react';
-import { View, Text, Alert } from 'react-native';
+import React, { useCallback, useState } from 'react';
+import { View, Text } from 'react-native';
 import { useRouter } from 'expo-router';
 import { CloudOff, SearchX } from 'lucide-react-native';
 import * as WorkerUI from '../../../src/features/workbench/WorkerUI';
@@ -8,16 +8,28 @@ import { ServiceScreen } from '../../../src/features/my-services/components/Serv
 import { ServiceSearchInput } from '../../../src/features/my-services/components/ServiceSearchInput';
 import { ChipBar } from '../../../src/features/my-services/components/ChipBar';
 import { ServiceSelector } from '../../../src/features/my-services/components/ServiceSelector';
+import { ServiceRegistrationSuccessModal } from '../../../src/features/my-services/components/ServiceRegistrationSuccessModal';
 
 // SVC-03..06: additive registration. Success is only shown after the backend confirms.
 export default function ServiceRegistrationScreen() {
   const router = useRouter();
   const { C } = WorkerUI.useWorkerUI();
+  const [submittedResult, setSubmittedResult] = useState(null);
   const onSubmitted = useCallback((res) => {
-    Alert.alert('Đã gửi đăng ký', `${res.requestedCount} dịch vụ đang chờ quản trị viên xét duyệt.`);
+    setSubmittedResult({
+      requestedCount: res.requestedCount,
+      serviceNames: res.submittedNames || [],
+    });
+  }, []);
+  const r = useServiceRegistration(onSubmitted);
+  const handleConfirmSuccess = useCallback(() => {
+    setSubmittedResult(null);
     router.back();
   }, [router]);
-  const r = useServiceRegistration(onSubmitted);
+  const handleRegisterMore = useCallback(() => {
+    setSubmittedResult(null);
+    r.reload();
+  }, [r.reload]);
   const chips = [{ key: null, label: 'Tất cả' }, ...r.categories.map((c) => ({ key: c.id, label: c.name }))];
   const footer = r.canRequest ? (
     <View style={{ gap: 8 }}>
@@ -47,6 +59,13 @@ export default function ServiceRegistrationScreen() {
           ) : <WorkerUI.Empty icon={SearchX} title="Không tìm thấy dịch vụ" description="Thử từ khóa hoặc danh mục khác." />}
         </>
       )}
+      <ServiceRegistrationSuccessModal
+        visible={Boolean(submittedResult)}
+        requestedCount={submittedResult?.requestedCount || 0}
+        serviceNames={submittedResult?.serviceNames || []}
+        onConfirm={handleConfirmSuccess}
+        onRegisterMore={handleRegisterMore}
+      />
     </ServiceScreen>
   );
 }

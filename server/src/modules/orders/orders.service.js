@@ -393,6 +393,8 @@ export class OrdersService {
         : Prisma.empty;
 
     try {
+      // Approved worker_services is the dispatch authority; legacy category IDs
+      // may be stale after catalog updates or individual service approval.
       // Query raw SQL sử dụng hàm tính khoảng cách địa lý Haversine chuẩn xác
       const workers = await this.prisma.$queryRaw`
         SELECT 
@@ -419,7 +421,6 @@ export class OrdersService {
           AND wp."approvalStatus" = 'APPROVED'
           AND wp."currentLat" IS NOT NULL
           AND wp."currentLng" IS NOT NULL
-          AND (${order.categoryId} = ANY(wp."serviceCategoryIds") OR cardinality(wp."serviceCategoryIds") = 0)
           AND ${eligibleServiceSql(order)}
           AND (6371 * acos(
             LEAST(1.0, GREATEST(-1.0, 

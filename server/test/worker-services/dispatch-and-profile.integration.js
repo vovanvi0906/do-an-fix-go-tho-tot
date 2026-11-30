@@ -29,6 +29,15 @@ describe('Dispatch eligibility + initial application regression', () => {
     expect(res.order.workerId).toBe(h.wa.profile.id);
   });
 
+  it('dispatches an approved service even when legacy category IDs no longer exist', async () => {
+    await h.db.workerProfile.update({ where: { id: h.wb.profile.id }, data: { serviceCategoryIds: ['deleted-legacy-category'] } });
+    const o = await order(h.s.clean.id);
+    expect(await matched(o)).toContain(h.wb.profile.id);
+    // A stale category never grants access to another, unapproved service.
+    const notRegistered = await order(h.s.maintain.id);
+    expect(await matched(notRegistered)).not.toContain(h.wb.profile.id);
+  });
+
   it('TC-18/19/20: PENDING, REJECTED and INACTIVE services are neither dispatched nor acceptable', async () => {
     await h.db.workerService.create({ data: { workerId: h.wb.profile.id, serviceId: h.s.fix.id, approvalStatus: 'PENDING' } });
     const pendingOrder = await order(h.s.fix.id);

@@ -14,7 +14,14 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "location"
+        ],
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Cho phép FixGo cập nhật vị trí để nhận đơn khi bạn sử dụng ứng dụng khác.",
+        "NSLocationWhenInUseUsageDescription": "FixGo cần vị trí để tìm công việc gần bạn."
+      }
     },
     "android": {
       "package": "com.fixgo.worker",
@@ -48,6 +55,15 @@
         {
           "cameraPermission": "FixGo cần camera để đăng ký và xác thực khuôn mặt khi làm việc.",
           "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Cho phép FixGo cập nhật vị trí khi bạn bật nhận đơn, kể cả khi đang dùng ứng dụng khác.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
         }
       ]
     ],

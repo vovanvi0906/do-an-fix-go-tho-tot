@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { usePendingServiceRequestCount } from '../../worker-services/hooks/usePendingServiceRequestCount';
 import React, { useState, useEffect } from 'react';
 import { workersAdminService } from '../services/workersAdminService';
 import { socketService } from '../../../services/socket/socketService';
@@ -36,6 +38,7 @@ import {
  * - 8pt Grid System và Scroll Lock (Internal scroll)
  */
 export default function WorkersManagementPage() {
+  const pendingServices = usePendingServiceRequestCount();
   // State Management
   const [workers, setWorkers] = useState([]);
   const [pagination, setPagination] = useState({
@@ -309,6 +312,10 @@ export default function WorkersManagementPage() {
         </div>
 
         <div className="flex items-center gap-2 self-start sm:self-center shrink-0">
+          <Link to="/admin/worker-services" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors">
+            <Wrench className="w-4 h-4" />Duyệt dịch vụ
+            {pendingServices != null && <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px]">{pendingServices} chờ duyệt</span>}
+          </Link>
           <button
             type="button"
             onClick={handleRefresh}

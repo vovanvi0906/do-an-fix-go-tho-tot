@@ -18,6 +18,7 @@ import { LogsModule } from './modules/logs/logs.module';
 import { BankAccountsModule } from './modules/bank-accounts/bank-accounts.module';
 import { SupportModule } from './modules/support/support.module';
 import { WorkerServicesModule } from './modules/worker-services/worker-services.module';
+import { FeedbackModule } from './modules/feedback/feedback.module';
 
 @Module({
   imports: [
@@ -40,6 +41,7 @@ import { WorkerServicesModule } from './modules/worker-services/worker-services.
     SupportModule,
     BankAccountsModule,
     WorkerServicesModule,
+    FeedbackModule,
   ],
 })
 export class AppModule {}

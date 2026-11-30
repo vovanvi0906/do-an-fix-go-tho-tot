@@ -46,6 +46,35 @@ it('success response without persisted proof stays failure', async () => {
   const h = await hook(); await act(async () => h.result.current.takeSelfie()); await act(async () => h.result.current.verify());
   expect(h.result.current.result.verified).toBe(false);
 });
+it('PAD rejection discards the rejected image and starts a fresh capture session on retry', async () => {
+  apiClient.post.mockResolvedValueOnce({ data: makeSession() })
+    .mockRejectedValueOnce(new Error('FACE_PAD_REJECTED'))
+    .mockResolvedValueOnce({ data: { ...makeSession(), id: 'session-2' } });
+  const h = await hook();
+  await act(async () => h.result.current.takeSelfie());
+  await act(async () => h.result.current.verify());
+  expect(h.result.current.result).toMatchObject({ verified: false, retryCapture: true });
+  expect(h.result.current.result.message).toContain('Lần quét chưa đủ tin cậy');
+  expect(h.result.current.imageUri).toBeNull();
+  act(() => h.result.current.reset());
+  await act(async () => h.result.current.takeSelfie());
+  expect(apiClient.post.mock.calls[2][0]).toBe('/workers/me/face/sessions');
+  expect(ImagePicker.launchCameraAsync).toHaveBeenCalledTimes(2);
+});
+it('a transport error preserves the capture and reuses its session for upload retry', async () => {
+  apiClient.post.mockResolvedValueOnce({ data: makeSession() })
+    .mockRejectedValueOnce(new Error('Network Error'))
+    .mockRejectedValueOnce(new Error('Network Error'));
+  const h = await hook();
+  await act(async () => h.result.current.takeSelfie());
+  await act(async () => h.result.current.verify());
+  expect(h.result.current.result.retryCapture).toBe(false);
+  expect(h.result.current.imageUri).toBe('file:///synthetic.jpg');
+  act(() => h.result.current.reset());
+  await act(async () => h.result.current.verify());
+  expect(apiClient.post.mock.calls[1][0]).toBe(apiClient.post.mock.calls[2][0]);
+  expect(ImagePicker.launchCameraAsync).toHaveBeenCalledTimes(1);
+});
 it('enrollment success is distinct from a daily verification proof', async () => {
   apiClient.get.mockResolvedValue({ data: { ...ready, enrollmentStatus: 'PENDING_REVIEW', canEnroll: true, canVerifyDaily: false } });
   apiClient.post.mockResolvedValueOnce({ data: makeSession('ENROLLMENT',null,2) }).mockResolvedValueOnce({ data: { enrolled: true } });

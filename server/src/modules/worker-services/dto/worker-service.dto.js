@@ -73,6 +73,10 @@ export class BulkApproveDto {
 
 export class AdminListServiceRequestsDto {
   @IsOptional()
+  @Matches(ID, { message: 'Mã hồ sơ thợ không hợp lệ' })
+  workerId;
+
+  @IsOptional()
   @IsIn([...APPROVAL_STATUSES, 'ALL'], {
     message: 'Trạng thái lọc không hợp lệ',
   })

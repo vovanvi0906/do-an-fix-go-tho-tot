@@ -3,20 +3,23 @@ import { Tabs } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Platform, Pressable } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useAppTheme } from '../../../src/theme';
 
 export default function UserTabsLayout() {
   const insets = useSafeAreaInsets();
+  const { colors } = useAppTheme();
 
   return (
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: '#0284c7',
-        tabBarInactiveTintColor: '#64748b',
+        sceneStyle: { backgroundColor: colors.canvas },
+        tabBarActiveTintColor: colors.primary,
+        tabBarInactiveTintColor: colors.textSub,
         tabBarStyle: {
-          backgroundColor: '#FFFFFF',
+          backgroundColor: colors.tabBg,
           borderTopWidth: 1,
-          borderTopColor: '#F1F5F9',
+          borderTopColor: colors.tabBorder,
           height: Platform.OS === 'ios' ? (insets.bottom > 0 ? 56 + insets.bottom : 64) : 60,
           paddingBottom: Platform.OS === 'ios' ? (insets.bottom > 0 ? insets.bottom : 6) : 6,
           paddingTop: 6,
@@ -73,6 +76,8 @@ export default function UserTabsLayout() {
         options={{
           headerShown: true,
           title: 'Thông báo',
+          headerStyle: { backgroundColor: colors.surface },
+          headerTintColor: colors.textDark,
           tabBarLabel: 'Thông báo',
           tabBarButton: (props) => <Pressable {...props} nativeID="main-bottom-tab-notifications" />,
           tabBarIcon: ({ color, focused }) => (
@@ -87,7 +92,7 @@ export default function UserTabsLayout() {
       <Tabs.Screen
         name="profile"
         options={{
-          headerShown: true,
+          headerShown: false,
           title: 'Cá nhân',
           tabBarLabel: 'Tài khoản',
           tabBarButton: (props) => <Pressable {...props} nativeID="main-bottom-tab-profile" />,

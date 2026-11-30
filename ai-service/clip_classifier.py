@@ -51,7 +51,10 @@ def fetch_targets_from_backend() -> Dict[str, Dict[str, Any]]:
                 name = item.get("name", slug)
                 cat = item.get("category")
                 cat_slug = cat.get("slug") if isinstance(cat, dict) else None
-                prompts = item.get("aiPrompts") or TARGET_PROMPTS.get(slug, {}).get("prompts") or []
+                slug_words = slug.replace("-", " ")
+                raw_prompts = item.get("aiPrompts") or []
+                db_prompts = [p for p in raw_prompts if "home appliance device" not in p and p != f"a photo of {slug_words}"]
+                prompts = db_prompts or TARGET_PROMPTS.get(slug, {}).get("prompts") or raw_prompts
                 if not prompts:
                     prompts = [
                         f"a photo of a {name} device in home repair",

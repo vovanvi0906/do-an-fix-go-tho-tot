@@ -4,12 +4,14 @@
  * Logging prefix: 🚀 [BookingService], 📡 [SocketService]
  */
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { AppState } from 'react-native';
 import * as Location from 'expo-location';
 import { orderStorage } from '../../../services/storage/orderStorage';
 import * as ImagePicker from 'expo-image-picker';
 import { socketService } from '../../../services/socket/socketService';
 import { apiClient } from '../../../services/api/apiClient';
 import { bookingService } from '../services/bookingService';
+import { orderService } from '../../../services/api/orderService';
 
 const MATCHING_TIMEOUT_SECONDS = 120;
 
@@ -48,6 +50,8 @@ export function useBooking(initialService = null, context = {}) {
 
   // Refs
   const countdownRef = useRef(null);
+  const deadlineRef = useRef(null);
+  const syncMatchingRef = useRef(null);
   const matchingStatusRef = useRef(matchingStatus);
   matchingStatusRef.current = matchingStatus;
 
@@ -90,33 +94,108 @@ export function useBooking(initialService = null, context = {}) {
   useEffect(() => {
     socketService.connect();
 
-    const handleOrderAccepted = async (data) => {
-      if (!orderIdRef.current || data.orderId !== orderIdRef.current || matchingStatusRef.current === 'FOUND') return;
+    let disposed = false;
+    let pendingSync = null;
+    const isCurrent = (id) => !disposed && id === orderIdRef.current &&
+      ['SEARCHING', 'TIMEOUT'].includes(matchingStatusRef.current);
+
+    const handleOrderAccepted = (data) => {
+      if (!data?.worker || !isCurrent(data.orderId)) return;
       matchingStatusRef.current = 'FOUND';
       clearInterval(countdownRef.current);
       const worker = data.worker;
-      const orders = await orderStorage.getLocalOrders();
-      const cached = orders.find((order) => order.id === data.orderId) || { id: data.orderId };
-      await orderStorage.saveOrder({ ...cached, status: 'MATCHED', worker, assignedWorker: worker });
       setAssignedWorker(worker);
       setMatchingStatus('FOUND');
+      // Cache failure must not prevent navigation to the accepted order.
+      void (async () => {
+        const orders = await orderStorage.getLocalOrders();
+        const cached = orders.find((order) => order.id === data.orderId) || { id: data.orderId };
+        await orderStorage.saveOrder({ ...cached, status: 'MATCHED', worker, assignedWorker: worker });
+      })().catch(error => console.warn('Không lưu được thợ đã nhận đơn:', error.message));
     };
 
-    const handleOrderTimeout = (data) => {
-      if (data.orderId !== orderIdRef.current) return;
-      console.log('📡 [SocketService] ⏰ Hết thời gian tìm thợ:', data);
-      clearInterval(countdownRef.current);
-      setMatchingStatus('TIMEOUT');
+    const updateCountdown = () => {
+      if (matchingStatusRef.current !== 'SEARCHING' || !deadlineRef.current) return;
+      // Android may suspend JS timers in the background. Count elapsed wall time,
+      // never the number of interval callbacks delivered by the OS.
+      const seconds = Math.max(0, Math.ceil((deadlineRef.current - Date.now()) / 1000));
+      setRemainingSeconds(seconds);
+      return seconds;
     };
+
+    const syncMatching = async () => {
+      const id = orderIdRef.current;
+      if (!id || !isCurrent(id) || pendingSync?.orderId === id) return;
+      const request = { orderId: id };
+      pendingSync = request;
+      try {
+        const order = await orderService.getOrderById(id);
+        // A late response cannot override cancellation, a match or a newer order.
+        if (!isCurrent(id) || pendingSync !== request) return;
+        if (order.worker && !['CANCELLED', 'EXPIRED'].includes(order.status)) {
+          handleOrderAccepted({ orderId: id, worker: order.worker });
+        } else if (['CANCELLED', 'EXPIRED'].includes(order.status)) {
+          clearInterval(countdownRef.current);
+          matchingStatusRef.current = order.status === 'CANCELLED' ? 'CANCELLED' : 'TIMEOUT';
+          setMatchingStatus(matchingStatusRef.current);
+        } else if (['SEARCHING', 'SEARCHING_WORKER'].includes(order.status) && updateCountdown() === 0) {
+          // Read the server first: an acceptance event may have been missed while
+          // the app was suspended. This UI timeout does not cancel server matching.
+          clearInterval(countdownRef.current);
+          matchingStatusRef.current = 'TIMEOUT';
+          setMatchingStatus('TIMEOUT');
+        }
+      } catch (error) {
+        // Keep the order and deadline during a temporary loss of connectivity.
+        console.warn('Chưa đồng bộ được kết quả tìm thợ:', error.message);
+      } finally {
+        if (pendingSync === request) pendingSync = null;
+      }
+    };
+    syncMatchingRef.current = syncMatching;
+
+    const handleOrderTimeout = (data) => {
+      if (data?.orderId === orderIdRef.current) void syncMatching();
+    };
+    const handleStatus = (data) => {
+      if (data?.orderId === orderIdRef.current) void syncMatching();
+    };
+    const resumeMatching = () => {
+      if (!orderIdRef.current || !isCurrent(orderIdRef.current)) return;
+      updateCountdown();
+      socketService.connect();
+      socketService.joinOrderRoom(orderIdRef.current);
+      void syncMatching();
+    };
+    // Polling recovers missed socket events; the search itself runs on the server.
+    const poll = setInterval(() => {
+      if (AppState.currentState === 'active') void syncMatching();
+    }, 5000);
+    const appState = AppState.addEventListener('change', state => {
+      // A suspended request may contain an old snapshot. Fetch a fresh one on
+      // return instead of letting that request block lifecycle recovery.
+      pendingSync = null;
+      if (state === 'active') resumeMatching();
+    });
 
     socketService.on('order:matched', handleOrderAccepted);
     socketService.on('order.accepted', handleOrderAccepted);
     socketService.on('order.timeout', handleOrderTimeout);
+    socketService.on('order:no_worker_found', handleOrderTimeout);
+    socketService.on('order:status_changed', handleStatus);
+    socketService.on('connect', resumeMatching);
 
     return () => {
+      disposed = true;
+      syncMatchingRef.current = null;
+      appState.remove();
+      clearInterval(poll);
       socketService.off('order:matched', handleOrderAccepted);
       socketService.off('order.accepted', handleOrderAccepted);
       socketService.off('order.timeout', handleOrderTimeout);
+      socketService.off('order:no_worker_found', handleOrderTimeout);
+      socketService.off('order:status_changed', handleStatus);
+      socketService.off('connect', resumeMatching);
       clearInterval(countdownRef.current);
     };
   }, []);
@@ -215,24 +294,26 @@ export function useBooking(initialService = null, context = {}) {
       matchingStatusRef.current = 'SEARCHING';
       setMatchingStatus('SEARCHING');
       setRemainingSeconds(MATCHING_TIMEOUT_SECONDS);
+      deadlineRef.current = Date.now() + MATCHING_TIMEOUT_SECONDS * 1000;
 
-      // Start countdown
+      // Only redraw the wall-clock countdown. Do not depend on JS running in background.
+      clearInterval(countdownRef.current);
+      let requestedExpirySnapshot = false;
       countdownRef.current = setInterval(() => {
-        setRemainingSeconds((prev) => {
-          if (prev <= 1) {
-            clearInterval(countdownRef.current);
-            if (matchingStatusRef.current === 'SEARCHING') {
-              setMatchingStatus('TIMEOUT');
-            }
-            return 0;
-          }
-          return prev - 1;
-        });
+        if (matchingStatusRef.current !== 'SEARCHING') return;
+        const seconds = Math.max(0, Math.ceil((deadlineRef.current - Date.now()) / 1000));
+        setRemainingSeconds(seconds);
+        if (seconds === 0 && !requestedExpirySnapshot && AppState.currentState === 'active') {
+          requestedExpirySnapshot = true;
+          void syncMatchingRef.current?.();
+        }
       }, 1000);
 
       // Join socket room for this order
       console.log('📡 [SocketService] Joining order room:', newOrderId);
       socketService.joinOrderRoom(newOrderId);
+      // Covers a worker accepting before this device joined the order room.
+      void syncMatchingRef.current?.();
       return result;
     } catch (err) {
       console.error('🚀 [BookingService] ❌ Lỗi tạo đơn:', err);
@@ -252,6 +333,7 @@ export function useBooking(initialService = null, context = {}) {
     clearInterval(countdownRef.current);
     matchingStatusRef.current = 'CANCELLED';
     orderIdRef.current = null;
+    deadlineRef.current = null;
     setMatchingStatus('CANCELLED');
 
     if (orderId) {
@@ -275,6 +357,9 @@ export function useBooking(initialService = null, context = {}) {
 
   // ─── Reset all ─────────────────────────────────────────────────────
   const resetMatching = useCallback(() => {
+    clearInterval(countdownRef.current);
+    matchingStatusRef.current = 'IDLE';
+    deadlineRef.current = null;
     setMatchingStatus('IDLE');
     orderIdRef.current = null;
     setOrderId(null);

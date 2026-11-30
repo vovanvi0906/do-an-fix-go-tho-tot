@@ -1,4 +1,4 @@
-import { faceErrorMessage } from '../utils/faceErrors';
+import { faceErrorMessage, needsNewFaceCapture } from '../utils/faceErrors';
 import { deleteCaptureFile } from '../utils/captureFiles';
 import * as Crypto from 'expo-crypto';
 import { isCurrentFaceProof } from '../services/proof';
@@ -65,8 +65,8 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
     return () => { ++generation.current; pending.current?.abort(); listener.remove(); void deleteCaptureFile(imageRef.current); };
   }, [refresh, cancel, orderId, mode]);
 
-  const report = useCallback(message => {
-    setResult({ verified: false, message }); setShowModal(true);
+  const report = useCallback((message, retryCapture = false) => {
+    setResult({ verified: false, message, retryCapture }); setShowModal(true);
   }, []);
   const takeSelfie = useCallback(async consent => {
     if (lock.current) return;
@@ -156,7 +156,17 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       captureSession.current = null; requestKey.current = null;
       setResult(result); setShowModal(true); setImageUri(null);
       onSuccess?.(result);
-    } catch (error) { if (attempt === generation.current && !controller.signal.aborted) report(faceErrorMessage(error, 'Chưa xác thực được. Kiểm tra kết nối, ánh sáng và thử lại; phiên hết hạn cần chụp lại.')); }
+    } catch (error) {
+      if (attempt === generation.current && !controller.signal.aborted) {
+        const retryCapture = needsNewFaceCapture(error);
+        if (retryCapture) {
+          // A rejected image must not be sent repeatedly. Network failures keep
+          // the original capture/session for an idempotent transport retry.
+          captureSession.current = null; requestKey.current = null; setImageUri(null);
+        }
+        report(faceErrorMessage(error, 'Chưa xác thực được. Kiểm tra kết nối, ánh sáng và thử lại; phiên hết hạn cần chụp lại.'), retryCapture);
+      }
+    }
     finally { if (attempt === generation.current) { lock.current = false; setIsAnalyzing(false); } }
   }, [imageUri, mode, orderId, report, onSuccess]);
 

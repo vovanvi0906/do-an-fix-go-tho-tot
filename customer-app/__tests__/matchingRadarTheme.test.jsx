@@ -1,0 +1,22 @@
+import React from 'react';
+import { StyleSheet } from 'react-native';
+import { render, fireEvent } from '@testing-library/react-native';
+import MatchingRadarView from '../src/features/booking/components/MatchingRadarView';
+import { useAppTheme } from '../src/theme';
+import { darkColors, lightColors } from '../src/theme/palettes';
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
+jest.mock('../src/theme', () => ({ useAppTheme: jest.fn() }));
+it('uses app theme in both modes and preserves countdown and cancellation', () => {
+  const cancel = jest.fn();
+  useAppTheme.mockReturnValue({ colors: darkColors });
+  const screen = render(<MatchingRadarView remainingSeconds={109} serviceName="Sửa điện" address="Địa chỉ thử" onCancel={cancel} />);
+  expect(StyleSheet.flatten(screen.UNSAFE_getAllByProps({ nativeID: 'matching-radar-container' })[0].props.style).backgroundColor).toBe(darkColors.bg);
+  expect(screen.getByText('1:49')).toBeTruthy();
+  expect(screen.getByText('Sửa điện')).toBeTruthy();
+  fireEvent.press(screen.getByText('Hủy tìm kiếm'));
+  expect(cancel).toHaveBeenCalledTimes(1);
+  useAppTheme.mockReturnValue({ colors: lightColors });
+  screen.rerender(<MatchingRadarView remainingSeconds={60} serviceName="Sửa điện" address="Địa chỉ thử" onCancel={cancel} />);
+  expect(StyleSheet.flatten(screen.UNSAFE_getAllByProps({ nativeID: 'matching-radar-container' })[0].props.style).backgroundColor).toBe(lightColors.bg);
+  expect(screen.getByText('1:00')).toBeTruthy();
+});

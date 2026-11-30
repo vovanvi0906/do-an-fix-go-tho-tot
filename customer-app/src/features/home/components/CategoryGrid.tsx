@@ -17,6 +17,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { CategoryItem } from '../types/home.types';
+import { useAppTheme } from '../../../theme';
 
 const isNative = Platform.OS !== 'web';
 
@@ -137,6 +138,7 @@ function CategoryGridItem({
   entranceAnim,
   onSelect,
 }: CategoryGridItemProps) {
+  const { colors, isDark } = useAppTheme();
   const config = getCategoryVisual(category.slug || category.iconName, index);
 
   // Animated Value cho hiệu ứng chạm lò xo
@@ -217,8 +219,8 @@ function CategoryGridItem({
           style={[
             styles.squircleBox,
             {
-              backgroundColor: isSelected ? '#0284C7' : config.tintBg,
-              borderColor: isSelected ? '#0284C7' : config.borderColor,
+              backgroundColor: isSelected ? colors.primary : (isDark ? colors.surface : config.tintBg),
+              borderColor: isSelected ? colors.primary : (isDark ? colors.border : config.borderColor),
             },
           ]}
         >
@@ -252,7 +254,8 @@ function CategoryGridItem({
         <Text
           style={[
             styles.itemLabel,
-            isSelected && styles.itemLabelSelected,
+            { color: colors.textBody },
+            isSelected && { color: colors.primary, fontWeight: '700' },
           ]}
           numberOfLines={1}
         >
@@ -271,6 +274,7 @@ export default function CategoryGrid({
   selectedCategoryId,
   onSelectCategory,
 }: CategoryGridProps) {
+  const { colors } = useAppTheme();
   const entranceAnims = useRef(
     [...Array(8)].map(() => ({
       opacity: new Animated.Value(0),
@@ -306,8 +310,8 @@ export default function CategoryGrid({
     <View nativeID="home-category-grid" style={styles.container}>
       {/* ── Header ────────────────────────────────────────────── */}
       <View nativeID="home-category-grid-header" style={styles.headerRow}>
-        <Text style={styles.title}>Danh mục dịch vụ</Text>
-        <Text style={styles.subtitle}>8 tiện ích gia đình</Text>
+        <Text style={[styles.title, { color: colors.textDark }]}>Danh mục dịch vụ</Text>
+        <Text style={[styles.subtitle, { color: colors.textSub }]}>{categories.length} danh mục</Text>
       </View>
 
       {/* ── 4x2 Soft-Tint Squircle Grid ───────────────────────── */}
@@ -354,7 +358,7 @@ const styles = StyleSheet.create({
     rowGap: 12,
   },
   gridItem: {
-    width: '25%',
+    width: '33.33%',
     alignItems: 'center',
     paddingHorizontal: 2,
   },

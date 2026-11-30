@@ -1,3 +1,4 @@
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 import React from 'react';
 import { render, fireEvent, waitFor } from '@testing-library/react-native';
 import ServiceRecommendationSection from './ServiceRecommendationSection';
@@ -10,7 +11,7 @@ it('caps initial cards at three and loads only the selected target when browsing
   const screen = render(<ServiceRecommendationSection targetId="fridge" categoryId="cold" suggestedServices={rows} onSelectService={onSelectService} />);
   expect(screen.getAllByText(/^Dịch vụ \d/)).toHaveLength(3);
   expect(catalogService.getServicesPage).not.toHaveBeenCalled();
-  fireEvent.press(screen.getByText('Xem thêm dịch vụ cho thiết bị này'));
+  fireEvent.press(screen.getByText('Xem tất cả dịch vụ'));
   await waitFor(() => expect(catalogService.getServicesPage).toHaveBeenCalledWith('cold', 'fridge', { page: 1, search: '' }));
   await waitFor(() => expect(screen.getByText('Dịch vụ 7')).toBeTruthy());
   expect(screen.queryByText('Máy giặt')).toBeNull();
@@ -23,8 +24,22 @@ it('caps initial cards at three and loads only the selected target when browsing
 it('supports retry after a catalog network failure', async () => {
   catalogService.getServicesPage.mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce({ items: [], hasMore: false });
   const screen = render(<ServiceRecommendationSection targetId="fridge" categoryId="cold" />);
-  fireEvent.press(screen.getByText('Không biết lỗi gì / Chọn dịch vụ thủ công'));
+  fireEvent.press(screen.getByText('Xem tất cả dịch vụ'));
   await waitFor(() => expect(screen.getByText('Thử lại')).toBeTruthy());
   fireEvent.press(screen.getByText('Thử lại'));
   await waitFor(() => expect(screen.getByText('Chưa tìm thấy dịch vụ phù hợp. Thử từ khóa khác hoặc đổi thiết bị.')).toBeTruthy());
+});
+
+it('shows the confirmed device, clears search, and closes the catalog', async () => {
+  catalogService.getServicesPage.mockResolvedValue({ items: rows, hasMore: false });
+  const screen = render(<ServiceRecommendationSection targetId="fridge" categoryId="cold" targetName="Tủ lạnh" onSelectService={jest.fn()} />);
+  fireEvent.press(screen.getByText('Xem tất cả dịch vụ'));
+  await waitFor(() => expect(screen.getByText('Tủ lạnh')).toBeTruthy());
+  await waitFor(() => expect(screen.getByText('8 dịch vụ')).toBeTruthy());
+  fireEvent.changeText(screen.getByPlaceholderText('Tìm tên dịch vụ'), 'sửa');
+  await waitFor(() => expect(catalogService.getServicesPage).toHaveBeenLastCalledWith('cold', 'fridge', { page: 1, search: 'sửa' }));
+  fireEvent.press(screen.getByLabelText('Xóa tìm kiếm'));
+  await waitFor(() => expect(catalogService.getServicesPage).toHaveBeenLastCalledWith('cold', 'fridge', { page: 1, search: '' }));
+  fireEvent.press(screen.getByLabelText('Đóng danh sách dịch vụ'));
+  expect(screen.queryByPlaceholderText('Tìm tên dịch vụ')).toBeNull();
 });

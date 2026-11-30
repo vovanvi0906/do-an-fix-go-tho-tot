@@ -43,12 +43,14 @@ import CategoryDetailModal, { type SubServiceItem } from '../components/Category
 import type { CategoryItem, ServiceItem, WorkerItem } from '../types/home.types';
 import type { AiDiagnosisResponse } from '../../../services/api/aiService';
 import { useAuth } from '../../auth';
+import { useAppTheme } from '../../../theme';
 
 /**
  * Component `HomeScreen`
  */
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
+  const { colors } = useAppTheme();
   const router = useRouter();
   const [isAiScanModalOpen, setIsAiScanModalOpen] = useState(false);
   const [selectedCategoryForModal, setSelectedCategoryForModal] = useState<CategoryItem | null>(null);
@@ -75,10 +77,10 @@ export default function HomeScreen() {
 
   const [refreshing, setRefreshing] = useState(false);
 
-  // Tự động làm mới khi Focus màn hình (Screen Focus / Window Focus)
+  // Tự động làm mới ngầm khi Focus màn hình (không bật skeleton che nội dung cũ)
   useFocusEffect(
     useCallback(() => {
-      refetch().catch((err) => console.warn('⚠️ [HomeScreen] Lỗi refetch khi focus:', err));
+      refetch(false).catch((err) => console.warn('⚠️ [HomeScreen] Lỗi refetch khi focus:', err));
     }, [refetch])
   );
 
@@ -86,7 +88,7 @@ export default function HomeScreen() {
   const onRefresh = useCallback(async () => {
     setRefreshing(true);
     try {
-      await refetch();
+      await refetch(true);
     } catch (err) {
       console.warn('⚠️ [HomeScreen] Lỗi kéo làm mới:', err);
     } finally {
@@ -228,12 +230,12 @@ export default function HomeScreen() {
     Alert.alert('Thành công', 'Đã lưu mã giảm giá vào ví voucher của bạn!');
   };
 
-  // 1. Loading State (Shimmer Skeleton)
+  // 1. Loading State (Shimmer Skeleton - chỉ hiện ở lần tải đầu tiên)
   if (isLoading) {
     return (
-      <View nativeID="home-screen-loading-container" style={styles.rootContainer}>
+      <View nativeID="home-screen-loading-container" style={[styles.rootContainer, { backgroundColor: colors.homeGradient[0] }]}>
         <StatusBar style="light" translucent />
-        <View style={{ paddingTop: insets.top, flex: 1, backgroundColor: '#0284c7' }}>
+        <View style={{ paddingTop: insets.top, flex: 1, backgroundColor: colors.homeGradient[0] }}>
           <HomeSkeleton />
         </View>
       </View>
@@ -241,11 +243,11 @@ export default function HomeScreen() {
   }
 
   return (
-    <View nativeID="home-screen-container" style={styles.rootContainer}>
+    <View nativeID="home-screen-container" style={[styles.rootContainer, { backgroundColor: colors.homeGradient[0] }]}>
       <StatusBar style="light" translucent />
 
       {/* ── 1. Header Gradient & Thanh tìm kiếm với Safe Area Top ─────────── */}
-      <View nativeID="home-header-wrap" style={styles.headerSafeAreaWrap}>
+      <View nativeID="home-header-wrap" style={[styles.headerSafeAreaWrap, { backgroundColor: colors.homeGradient[0] }]}>
         <HomeHeader
           user={data.user}
           searchQuery={searchQuery}
@@ -259,15 +261,15 @@ export default function HomeScreen() {
 
       <ScrollView
         nativeID="home-scroll-container"
-        style={styles.scrollView}
+        style={[styles.scrollView, { backgroundColor: colors.bg }]}
         contentContainerStyle={styles.scrollContainer}
         showsVerticalScrollIndicator={false}
         refreshControl={
           <RefreshControl
             refreshing={refreshing}
             onRefresh={onRefresh}
-            colors={['#0284c7']}
-            tintColor="#0284c7"
+            colors={[colors.primary]}
+            tintColor={colors.primary}
           />
         }
       >
@@ -310,8 +312,8 @@ export default function HomeScreen() {
 
           {/* ── 2. Micro Trust Line (1 dòng tinh tế, chữ xám nhẹ #64748B) ── */}
           <View nativeID="home-micro-trust-row" style={styles.microTrustRow}>
-            <Ionicons name="shield-checkmark" size={13} color="#059669" style={{ marginRight: 4 }} />
-            <Text style={styles.microTrustText}>
+            <Ionicons name="shield-checkmark" size={13} color={colors.emerald} style={{ marginRight: 4 }} />
+            <Text style={[styles.microTrustText, { color: colors.textSub }]}>
               100% thợ xác thực CCCD • Bảo hành dịch vụ 30 ngày
             </Text>
           </View>

@@ -1,5 +1,6 @@
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 import React from 'react';
-import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import { render, fireEvent, waitFor, act } from '@testing-library/react-native';
 import DiagnosisChoices from './DiagnosisChoices';
 import { diagnoseIssueImage } from '../../services/api/aiService';
 
@@ -46,7 +47,7 @@ describe('DiagnosisChoices Target and Flow Tests', () => {
     diagnoseIssueImage.mockResolvedValue({ status: 'needs_more_info', suggestedCategoryId: 'cat-elec' });
     const onResult = jest.fn();
     const screen = render(
-      <DiagnosisChoices result={mockResultWithTarget} imageUrl="file://photo.jpg" onResult={onResult} />
+      <DiagnosisChoices result={{ ...mockResultWithTarget, target: null }} imageUrl="file://photo.jpg" onResult={onResult} />
     );
 
     fireEvent.press(screen.getByText('Đúng thiết bị này'));
@@ -65,7 +66,7 @@ describe('DiagnosisChoices Target and Flow Tests', () => {
       <DiagnosisChoices result={mockResultWithTarget} imageUrl="file://photo.jpg" onResult={jest.fn()} />
     );
 
-    fireEvent.press(screen.getByText('Không đúng thiết bị'));
+    fireEvent.press(screen.getByText('Đổi thiết bị'));
     await waitFor(() => expect(screen.getByText('Ổ cắm điện')).toBeTruthy());
 
     fireEvent.press(screen.getByText('Ổ cắm điện'));
@@ -93,4 +94,39 @@ describe('DiagnosisChoices Target and Flow Tests', () => {
       )
     );
   });
+});
+
+
+it('shows progress then a confirmed state and prevents duplicate confirmations', async () => {
+  jest.clearAllMocks();
+  let finish;
+  diagnoseIssueImage.mockImplementationOnce(() => new Promise(resolve => { finish = resolve; }));
+  function Flow() {
+    const [result, setResult] = React.useState({ ...mockResultWithTarget, target: null });
+    return <DiagnosisChoices result={result} imageUrl="file://photo.jpg" onResult={setResult} />;
+  }
+  const screen = render(<Flow />);
+  fireEvent.press(screen.getByText('Đúng thiết bị này'));
+  expect(screen.getByText('Đang xác nhận...')).toBeTruthy();
+  fireEvent.press(screen.getByText('Đang xác nhận...'));
+  expect(diagnoseIssueImage).toHaveBeenCalledTimes(1);
+  await act(async () => finish(mockResultWithTarget));
+  expect(screen.getByText('✓ Đã xác nhận')).toBeTruthy();
+  expect(screen.queryByText('Đúng thiết bị này')).toBeNull();
+  expect(screen.getByText('Tiếp theo: chọn triệu chứng bên dưới để tìm dịch vụ.')).toBeTruthy();
+  expect(screen.getByText('Không hoạt động')).toBeTruthy();
+  fireEvent.press(screen.getByText('✓ Đã xác nhận'));
+  expect(diagnoseIssueImage).toHaveBeenCalledTimes(1);
+  fireEvent.press(screen.getByText('Đổi thiết bị'));
+  expect(screen.getByLabelText('Tìm thiết bị')).toBeTruthy();
+});
+
+it('keeps the device unconfirmed when confirmation fails and allows retry', async () => {
+  jest.clearAllMocks();
+  diagnoseIssueImage.mockRejectedValueOnce(new Error('Mất kết nối'));
+  const screen = render(<DiagnosisChoices result={{ ...mockResultWithTarget, target: null }} imageUrl="file://photo.jpg" onResult={jest.fn()} />);
+  fireEvent.press(screen.getByText('Đúng thiết bị này'));
+  await waitFor(() => expect(screen.getByText('Mất kết nối')).toBeTruthy());
+  expect(screen.getByText('Đúng thiết bị này')).toBeTruthy();
+  expect(screen.queryByText('✓ Đã xác nhận')).toBeNull();
 });

@@ -16,6 +16,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { ServiceItem } from '../types/home.types';
+import { useAppTheme } from '../../../theme';
 
 interface PopularServicesCarouselProps {
   services: ServiceItem[];
@@ -31,13 +32,14 @@ export default function PopularServicesCarousel({
   onBookService,
   onViewAll,
 }: PopularServicesCarouselProps) {
+  const { colors } = useAppTheme();
   return (
     <View nativeID="home-popular-services-section" style={styles.container}>
       {/* ── 1. Header Row ─────────────────────────────────────── */}
       <View nativeID="home-popular-services-header" style={styles.headerRow}>
         <View>
-          <Text style={styles.title}>Dịch vụ phổ biến</Text>
-          <Text style={styles.subtitle}>Giá tham khảo từ danh mục dịch vụ</Text>
+          <Text style={[styles.title, { color: colors.textDark }]}>Dịch vụ phổ biến</Text>
+          <Text style={[styles.subtitle, { color: colors.textSub }]}>Giá tham khảo từ danh mục dịch vụ</Text>
         </View>
 
         {onViewAll && (
@@ -74,6 +76,7 @@ export default function PopularServicesCarousel({
             accessibilityLabel={`Dịch vụ ${service.name}, giá ${service.basePrice.toLocaleString('vi-VN')} đồng`}
             style={({ pressed }) => [
               styles.serviceCard,
+              { backgroundColor: colors.surface, borderColor: colors.border },
               pressed && styles.cardPressedEffect,
             ]}
             onPress={() => onBookService(service)}
@@ -106,15 +109,15 @@ export default function PopularServicesCarousel({
               </View>
 
               {/* Service Full Name */}
-              <Text style={styles.serviceName} numberOfLines={2}>
+              <Text style={[styles.serviceName, { color: colors.textDark }]} numberOfLines={2}>
                 {service.name}
               </Text>
 
               {/* Price & Action Button */}
               <View style={styles.priceRow}>
                 <View style={styles.priceCol}>
-                  <Text style={styles.pricePrefix}>Giá niêm yết:</Text>
-                  <Text style={styles.priceValue}>
+                  <Text style={[styles.pricePrefix, { color: colors.textSub }]}>Giá niêm yết:</Text>
+                  <Text style={[styles.priceValue, { color: colors.textDark }]}>
                     {service.basePrice.toLocaleString('vi-VN')}
                     <Text style={styles.priceUnit}> đ/{service.unit}</Text>
                   </Text>
