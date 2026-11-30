@@ -35,6 +35,7 @@ import HomeHeader from '../components/HomeHeader';
 import AiBanner from '../components/AiBanner';
 import AiScanModal from '../components/AiScanModal';
 import WorkerMapSection from '../components/WorkerMapSection';
+import WorkerServicesModal from '../components/WorkerServicesModal';
 import CategoryGrid from '../components/CategoryGrid';
 import PopularServicesCarousel from '../components/PopularServicesCarousel';
 import VoucherTickets from '../components/VoucherTickets';
@@ -133,30 +134,11 @@ export default function HomeScreen() {
     });
   };
 
+  const [selectedWorkerForModal, setSelectedWorkerForModal] = useState<WorkerItem | null>(null);
+
   const handleSelectWorker = (worker: WorkerItem) => {
     if (!checkPhoneBeforeAction()) return;
-    Alert.alert(
-      'Hồ sơ Thợ trực tuyến',
-      `Thợ: ${worker.fullName}\nChuyên môn: ${worker.specialty}\nĐánh giá: ⭐ ${worker.rating.toFixed(1)} (${worker.totalReviews} đánh giá)\nĐã hoàn thành: ${worker.completedJobs} đơn\nKhoảng cách: ~${worker.distanceKm} km`,
-      [
-        {
-          text: 'Đặt lịch thợ này',
-          onPress: () => {
-            if (!checkPhoneBeforeAction()) return;
-            router.push({
-              pathname: '/(user)/booking/create-booking',
-              params: {
-                workerId: worker.id,
-                workerName: worker.fullName,
-                serviceName: `Thợ ${worker.fullName} - ${worker.specialty}`,
-                address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
-              },
-            });
-          },
-        },
-        { text: 'Đóng', style: 'cancel' },
-      ]
-    );
+    setSelectedWorkerForModal(worker);
   };
 
   const handleCategorySelect = (catId: string) => {
@@ -348,6 +330,25 @@ export default function HomeScreen() {
           <WorkerMapSection
             userDistrict={selectedDistrict}
             onSelectWorker={handleSelectWorker}
+          />
+          <WorkerServicesModal
+            visible={!!selectedWorkerForModal}
+            worker={selectedWorkerForModal}
+            onClose={() => setSelectedWorkerForModal(null)}
+            onSelectService={(worker, service) => {
+              setSelectedWorkerForModal(null);
+              router.push({
+                pathname: '/(user)/booking/create-booking',
+                params: {
+                  workerId: worker.id,
+                  workerName: worker.fullName,
+                  serviceId: service.id,
+                  serviceName: service.name,
+                  basePrice: String(service.basePrice || 0),
+                  address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
+                },
+              });
+            }}
           />
 
           {/* ── 6. Dịch vụ phổ biến (Horizontal Snap Scroll) ──────────── */}

@@ -403,30 +403,33 @@ export default function AiScanModal({
                   )}
                 </View>
 
-                {/* Khung Báo giá Dự toán */}
-                <View style={styles.priceEstimateCard}>
-                  <View style={styles.priceHeaderRow}>
-                    <Text style={styles.priceEstimateLabel}>Giá tham khảo từ catalog</Text>
-                    <View style={styles.arrivalChip}>
-                      <Ionicons name="flash" size={11} color="#0284C7" style={{ marginRight: 2 }} />
-                      <Text style={styles.arrivalChipText}>Theo lịch đặt</Text>
+                {/* Khung Báo giá Dự toán: chỉ hiện khi đã có giá tham khảo */}
+                {!!diagnosisResult.estimatedPriceRange?.formatted && (
+                  <View style={styles.priceEstimateCard}>
+                    <View style={styles.priceHeaderRow}>
+                      <Text style={styles.priceEstimateLabel}>Giá tham khảo từ catalog</Text>
+                      <View style={styles.arrivalChip}>
+                        <Ionicons name="flash" size={11} color="#0284C7" style={{ marginRight: 2 }} />
+                        <Text style={styles.arrivalChipText}>Theo lịch đặt</Text>
+                      </View>
                     </View>
+
+                    <Text style={styles.priceRangeText}>
+                      {diagnosisResult.estimatedPriceRange.formatted}
+                    </Text>
+                    <Text style={styles.priceNoteText}>
+                      *Giá tham khảo từ catalog. Thợ kiểm tra và báo giá thực tế.
+                    </Text>
                   </View>
+                )}
 
-                  <Text style={styles.priceRangeText}>
-                    {diagnosisResult.estimatedPriceRange?.formatted ||
-                      'Chưa có giá tham khảo'}
-                  </Text>
-                  <Text style={styles.priceNoteText}>
-                    *Giá tham khảo từ catalog. Thợ kiểm tra và báo giá thực tế.
-                  </Text>
-                </View>
-
-                {/* Ghi chú Kỹ thuật */}
-                <View style={styles.notesCard}>
-                  <Ionicons name="information-circle-outline" size={16} color="#0284C7" style={{ marginRight: 6 }} />
-                  <Text style={styles.notesText}>{diagnosisResult.notes}</Text>
-                </View>
+                {/* Ghi chú Kỹ thuật: chỉ hiện khi AI không khả dụng */}
+                {diagnosisResult.status === 'unavailable' && !!diagnosisResult.notes && (
+                  <View style={styles.notesCard}>
+                    <Ionicons name="information-circle-outline" size={16} color="#0284C7" style={{ marginRight: 6 }} />
+                    <Text style={styles.notesText}>{diagnosisResult.notes}</Text>
+                  </View>
+                )}
 
                 <DiagnosisChoices result={diagnosisResult} imageUrl={selectedImageUri}
                   onResult={setDiagnosisResult} onReset={() => setDiagnosisResult(prev => prev ? { ...prev, status: 'needs_more_info', suggestedServiceId: null, suggestedServiceName: null, suggestedServices: [], estimatedPriceRange: null } : prev)} />

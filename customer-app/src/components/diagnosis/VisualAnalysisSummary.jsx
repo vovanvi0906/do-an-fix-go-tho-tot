@@ -37,11 +37,9 @@ export default function VisualAnalysisSummary({ result, imageUri }) {
     <Text style={styles.title}>Dấu hiệu trong ảnh</Text>
     <Text>{message || 'Đây là gợi ý từ ảnh, cần bạn xác nhận và thợ kiểm tra thực tế.'}</Text>
     {!!signs.length && <Text style={styles.signs}>{signs.join(' · ')}</Text>}
-    {raw?.evaluationStatus === 'limited_scope_evaluated' && <Text style={{ marginTop: 6 }}>AI còn có thể bỏ sót dấu hiệu. Bạn kiểm tra lại ảnh và mô tả tình trạng trước khi chọn dịch vụ.</Text>}
     {!!proposals.length && <Text style={styles.signs}>Dấu hiệu AI nghi ngờ: {[...new Set(proposals.map(p => p.name))].join(' · ')}</Text>}
     {proposals.some(p => p.geometryType === 'device_context') && <Text style={{ marginTop: 6 }}>Một số khung bao thiết bị có dấu hiệu, chưa khoanh riêng vùng hỏng.</Text>}
     {!!raw?.degradedModels?.length && <Text style={{ marginTop: 6 }}>Một phần phân tích chưa chạy được. Bạn có thể thử lại hoặc mô tả thêm tình trạng.</Text>}
-    {!!raw?.unavailableSigns?.length && <Text style={{ marginTop: 6 }}>Chưa nhận diện đủ tin cậy: {raw.unavailableSigns.map(s => s.name).join(' · ')}. Bạn mô tả thêm các tình trạng này nếu thấy trong ảnh.</Text>}
     {!!imageUri && <View style={{ height, marginTop: 12, overflow: 'hidden', backgroundColor: '#F1F5F9', borderRadius: 8 }} onLayout={e => setWidth(e.nativeEvent.layout.width)}>
       <Image accessibilityLabel="Ảnh khách hàng gửi để phân tích" source={{ uri: imageUri }} resizeMode="contain" style={StyleSheet.absoluteFillObject}
         onLoad={e => { const { width: w, height: h } = e.nativeEvent.source; if (w > 0 && h > 0) setImageSize({ width: w, height: h }); }} onError={() => setFailed(true)} />
