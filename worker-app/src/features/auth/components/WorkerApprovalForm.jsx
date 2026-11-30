@@ -3,6 +3,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, ActivityIndicator } from 'react-native';
 import { apiClient } from '../../../services/api/apiClient';
 import { catalogService } from '../../../services/api/catalogService';
+import { ServiceSelector } from '../../my-services';
 
 export function WorkerApprovalForm({ profile, onSaved }) {
   const { colors: C } = useAppTheme();
@@ -42,9 +43,9 @@ export function WorkerApprovalForm({ profile, onSaved }) {
     <Text style={{ color: C.ink }}>Kỹ năng tự khai không thay thế dịch vụ đăng ký. Chọn dịch vụ bạn có thể thực hiện:</Text>
     {services === null && !error ? <ActivityIndicator /> : null}
     {services?.length === 0 ? <Text style={{ color: C.ink }}>Chưa có dịch vụ khả dụng. Vui lòng liên hệ hỗ trợ.</Text> : null}
-    {services?.map(service => <TouchableOpacity nativeID={`worker-approval-service-${service.id}`} key={service.id} disabled={pending} accessibilityRole="checkbox" accessibilityState={{ checked: selected.includes(service.id) }} onPress={() => setSelected(ids => ids.includes(service.id) ? ids.filter(id => id !== service.id) : [...ids, service.id])}>
-      <Text style={{ color: C.ink }}>{selected.includes(service.id) ? '☑' : '☐'} {service.name}</Text>
-    </TouchableOpacity>)}
+    {/* Shared selector (Danh mục → Đối tượng → Dịch vụ); submit behaviour below is unchanged. */}
+    {services?.length ? <ServiceSelector services={services} selected={selected} disabled={pending} idPrefix="worker-approval-service"
+      onToggle={id => setSelected(ids => ids.includes(id) ? ids.filter(x => x !== id) : [...ids, id])} /> : null}
     {error ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
     {services === null && error ? <TouchableOpacity nativeID="worker-approval-retry" onPress={() => setRetry(value => value + 1)}><Text style={{ color: C.ink }}>Tải lại dịch vụ</Text></TouchableOpacity> : null}
     <Text style={{ color: C.ink }}>Hồ sơ cần quản trị viên phê duyệt. Chưa có chức năng gửi ảnh giấy tờ hoặc đăng ký ảnh khuôn mặt trong contract hiện tại; liên hệ hỗ trợ nếu cần bổ sung.</Text>

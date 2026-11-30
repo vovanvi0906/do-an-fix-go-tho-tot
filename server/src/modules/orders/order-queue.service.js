@@ -49,6 +49,11 @@ export class OrderQueueService {
     this.ordersGateway = gateway;
   }
 
+  // Injected by OrdersService: (orderId, fromKm, toKm) => dispatch to workers in the new ring.
+  setExpansionHandler(handler) {
+    this.expansionHandler = handler;
+  }
+
   async onModuleInit() {
     try {
       this.queue = new Queue(this.queueName, { connection: this.connection });
@@ -150,12 +155,21 @@ export class OrderQueueService {
         },
       });
 
-      // Bắn tín hiệu WebSocket cho các thợ trong bán kính mới
-      if (
-        this.ordersGateway &&
-        typeof this.ordersGateway.broadcastToNearbyWorkers === 'function'
-      ) {
-        this.ordersGateway.broadcastToNearbyWorkers(order, expandedRadius);
+      // Bắn tín hiệu WebSocket cho các thợ trong vành bán kính mới (trước đây gọi một hàm
+      // broadcastToNearbyWorkers không tồn tại trên gateway nên không ai nhận được đơn).
+      if (typeof this.expansionHandler === 'function') {
+        try {
+          await this.expansionHandler(orderId, currentRadius, expandedRadius);
+        } catch (err) {
+          console.warn(
+            `[BullMQ] Không thể phát đơn mở rộng ${orderId}:`,
+            err.message,
+          );
+        }
+      } else {
+        console.warn(
+          `[BullMQ] Chưa cấu hình expansion handler, bỏ qua phát đơn ${orderId}`,
+        );
       }
 
       // Nếu chưa vượt quá bán kính tối đa 15km, tiếp tục lên lịch cho lần tiếp theo

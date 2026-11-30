@@ -12,7 +12,9 @@ import ServiceManagementPage from '../features/services/pages/ServiceManagementP
 import AnalyticsPage from '../features/analytics/pages/AnalyticsPage';
 import SystemSettingsPage from '../features/settings/pages/SystemSettingsPage';
 import WorkerDashboardPage from '../features/workers/pages/WorkerDashboardPage';
+import BankAccountsPage from '../features/banking/BankAccountsPage';
 import SupportManagementPage from '../features/support/pages/SupportManagementPage';
+import WorkerServiceRequestsPage from '../features/worker-services/pages/WorkerServiceRequestsPage';
 import HomePage from '../pages/HomePage';
 import HomeMobileView from '../features/customer/views/HomeMobileView';
 import ProtectedRoute from '../app/router/ProtectedRoute';
@@ -59,7 +61,9 @@ export default function AppRoutes() {
         <Route path="ai01" element={<AiManagementPage />} />
         <Route path="ai01/:section" element={<AiManagementLegacyRedirect />} />
         <Route path="users" element={<UsersPage />} />
+        <Route path="bank-accounts" element={<BankAccountsPage />} />
         <Route path="workers" element={<WorkersManagementPage />} />
+        <Route path="worker-services" element={<WorkerServiceRequestsPage />} />
         <Route path="categories" element={<CategoryManagementPage />} />
         <Route path="symptoms" element={<SymptomManagementPage />} />
         <Route path="services" element={<ServiceManagementPage />} />

@@ -1,9 +1,9 @@
-import React, { useCallback, useMemo, useState } from "react";
+import React, { useCallback, useState } from "react";
 import { View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
-import { Wallet, ArrowDownLeft, ShieldCheck } from "lucide-react-native";
-import { Page, Heading, Card, Empty, LoadingCards, Section, money, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
-import { useWorkerOrders } from "../../../src/features/workbench/useWorkerOrders";
+import { Wallet, ArrowDownLeft, ShieldCheck, Landmark } from "lucide-react-native";
+import { Page, Heading, Card, Empty, LoadingCards, Section, Row, Button, money, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
+import { useRecordedEarnings } from '../../../src/features/bank-account/useRecordedEarnings';
 
 const PERIODS = [
   { key: "TODAY", label: "Hôm nay" },
@@ -11,58 +11,17 @@ const PERIODS = [
   { key: "MONTH", label: "Tháng này" },
 ];
 
-function inPeriod(dateStr, periodKey, now) {
-  if (!dateStr) return false;
-  const d = new Date(dateStr);
-  if (Number.isNaN(d.getTime())) return false;
-  if (periodKey === "TODAY") {
-    return (
-      d.getDate() === now.getDate() &&
-      d.getMonth() === now.getMonth() &&
-      d.getFullYear() === now.getFullYear()
-    );
-  }
-  if (periodKey === "WEEK") {
-    const start = new Date(now);
-    const day = start.getDay() || 7;
-    start.setDate(start.getDate() - day + 1);
-    start.setHours(0, 0, 0, 0);
-    return d >= start && d <= now;
-  }
-  return d.getMonth() === now.getMonth() && d.getFullYear() === now.getFullYear();
-}
-
 export default function WorkerEarningsScreen() {
   const { C, u } = useWorkerUI();
   const router = useRouter();
   const [period, setPeriod] = useState("TODAY");
-  const { data, loading, error, reload } = useWorkerOrders({
-    status: "COMPLETED",
-    limit: 50,
-  });
-
-  useFocusEffect(
-    useCallback(() => {
-      reload();
-    }, [reload]),
-  );
-
-  const paid = useMemo(() => {
-    const now = new Date();
-    return (data?.data || [])
-      .filter((o) => o.payment?.status === "PAID")
-      .filter((o) => inPeriod(o.payment?.paidAt, period, now));
-  }, [data, period]);
-
-  const netTotal = paid.reduce(
-    (sum, o) => sum + Number(o.payment.workerPayoutAmount || 0),
-    0,
-  );
-  const fees = paid.reduce(
-    (sum, o) => sum + Number(o.payment.commissionAmount || 0),
-    0,
-  );
-  const grossTotal = netTotal + fees;
+  const [page, setPage] = useState(1);
+  const { data, loading, error, reload } = useRecordedEarnings(period, page);
+  useFocusEffect(useCallback(() => { reload(); }, [reload]));
+  const paid = data?.data || [];
+  const netTotal = Number(data?.summary?.net || 0);
+  const fees = Number(data?.summary?.commission || 0);
+  const grossTotal = Number(data?.summary?.gross || 0);
 
   return (
     <Page nativeID="worker-earnings-screen" refreshing={loading} onRefresh={reload}>
@@ -76,7 +35,7 @@ export default function WorkerEarningsScreen() {
               key={p.key}
               accessibilityRole="button"
               accessibilityState={{ selected }}
-              onPress={() => setPeriod(p.key)}
+              onPress={() => { setPeriod(p.key); setPage(1); }}
               style={{
                 borderRadius: 12,
                 paddingHorizontal: 16,
@@ -141,6 +100,8 @@ export default function WorkerEarningsScreen() {
         </Card>
       </View>
 
+      <Card style={{ paddingVertical: 4 }}><Row icon={Landmark} title="Tài khoản ngân hàng" subtitle="Quản lý thông tin nhận thu nhập" onPress={() => router.push('/(worker)/bank-account')} /></Card>
+      <Text style={u.body}>Thu nhập ghi nhận từ toàn bộ đơn đã hoàn tất và có payment PAID trong khoảng chọn. Không phải số dư hoặc tiền đã chuyển vào ngân hàng; hệ thống chưa có dữ liệu chi trả đã đối soát.</Text>
       <Section title="Đối soát công việc" />
       {loading ? (
         <LoadingCards />
@@ -186,6 +147,7 @@ export default function WorkerEarningsScreen() {
           ))}
         </Card>
       )}
+      {!loading && !error && data?.pagination?.totalPages > 1 ? <View style={{ flexDirection: 'row', gap: 12 }}><Button secondary disabled={page <= 1} onPress={() => setPage(page - 1)}>Trước</Button><Button secondary disabled={page >= data.pagination.totalPages} onPress={() => setPage(page + 1)}>Sau</Button></View> : null}
     </Page>
   );
 }

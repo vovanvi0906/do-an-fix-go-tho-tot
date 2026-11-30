@@ -1,3 +1,5 @@
+import BankNotifications from '../../../src/features/bank-account/BankNotifications';
+import { ServiceNotifications } from '../../../src/features/my-services';
 import React, { useCallback, useMemo, useState } from "react";
 import { ScrollView, View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
@@ -60,6 +62,8 @@ export default function WorkerNotificationsScreen() {
   return (
     <Page nativeID="worker-notifications-screen" refreshing={loading} onRefresh={reload}>
       <Heading title="Thông báo" />
+      <BankNotifications />
+      <ServiceNotifications />
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
         {FILTERS.map((item) => {

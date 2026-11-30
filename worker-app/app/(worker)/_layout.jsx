@@ -2,6 +2,7 @@ import React from 'react';
 import { FaceLoginPrompt } from '../../src/features/face-verification/components/FaceLoginPrompt';
 import { Stack, Redirect } from 'expo-router';
 import { SupportNotificationListener } from '../../src/features/support';
+import { WorkerServiceNotificationListener } from '../../src/features/my-services';
 
 import { useAuth } from '../../src/features/auth';
 
@@ -14,12 +15,14 @@ export default function WorkerLayout() {
   return (
     <>
     <Stack key={`worker-stack:${user.id}`} screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="bank-account" options={{ headerShown: false }} />
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="job/[id]" options={{ headerShown: true, title: 'Chi tiết việc làm' }} />
       <Stack.Screen name="verification/face" options={{ headerShown: true, title: 'Xác thực khuôn mặt AI' }} />
     </Stack>
     <FaceLoginPrompt key={`face-login-prompt:${user.id}`} />
     <SupportNotificationListener key={`support-listener:${user.id}`} userId={user.id} />
+    <WorkerServiceNotificationListener key={`service-listener:${user.id}`} userId={user.id} />
     </>
   );
 }

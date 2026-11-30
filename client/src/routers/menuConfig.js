@@ -12,6 +12,7 @@ import {
   Settings,
   BrainCircuit,
   LifeBuoy,
+  BadgeCheck,
 } from 'lucide-react';
 
 /**
@@ -19,6 +20,7 @@ import {
  * Theo đúng quy chuẩn tách biệt giữa Data Menu và UI Render
  */
 export const adminMenuConfig = [
+  { id: "bank-accounts", title: "Ngân hàng của thợ", path: "/admin/bank-accounts", icon: CreditCard },
   { id: 'symptoms', title: 'Triệu chứng & Dịch vụ', path: '/admin/symptoms', icon: Layers },
   {
     id: 'dashboard',
@@ -37,6 +39,12 @@ export const adminMenuConfig = [
     title: 'Đối Tác Thợ (Worker)',
     path: '/admin/workers',
     icon: Briefcase,
+  },
+  {
+    id: 'worker-services',
+    title: 'Yêu Cầu Đăng Ký Dịch Vụ',
+    path: '/admin/worker-services',
+    icon: BadgeCheck,
   },
   {
     id: 'categories',

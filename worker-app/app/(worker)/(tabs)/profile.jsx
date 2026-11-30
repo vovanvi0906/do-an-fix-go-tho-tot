@@ -1,14 +1,19 @@
-import React, { useCallback } from "react";
-import { View, Text, Alert } from "react-native";
+import React, { useCallback, useState } from "react";
+import { View, Text, TouchableOpacity, Modal } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import {
   ScanFace,
+  Landmark,
   Settings,
   LifeBuoy,
   LogOut,
+  Wrench,
+  Pencil,
 } from "lucide-react-native";
+import { countActiveServices } from "../../../src/features/my-services";
 import { useAuth } from "../../../src/features/auth";
 import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
+import { faceShortLabel } from "../../../src/features/face-verification/utils/faceStatus";
 import { Page, Heading, Card, Badge, Row, Section, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 
 const APPROVAL = {
@@ -20,7 +25,8 @@ const APPROVAL = {
 
 export default function WorkerProfileScreen() {
   const { C, u } = useWorkerUI();
-  const { user, logout } = useAuth();
+  const { user, logout, refreshUser } = useAuth();
+  const [logoutModal, setLogoutModal] = useState(false);
   const router = useRouter();
   const { status, profile, loading, error, reload } = useWorkerFaceStatus();
   const name =
@@ -29,16 +35,11 @@ export default function WorkerProfileScreen() {
   useFocusEffect(
     useCallback(() => {
       reload();
-    }, [reload]),
+      refreshUser?.();
+    }, [reload, refreshUser]),
   );
 
-  const faceSubtitle = loading
-    ? "Đang tải trạng thái..."
-    : error
-      ? "Không thể tải trạng thái"
-      : status?.enrollmentStatus === "ENROLLED"
-        ? "Đã đăng ký"
-        : "Chưa đăng ký";
+  const faceSubtitle = faceShortLabel({ loading, error, status }).text;
 
   return (
     <Page
@@ -77,6 +78,18 @@ export default function WorkerProfileScreen() {
               {user?.phone || user?.email || "Tài khoản thợ"}
             </Text>
           </View>
+          <TouchableOpacity
+            accessibilityRole="button"
+            accessibilityLabel="Sửa thông tin tài khoản"
+            onPress={() => router.push("/(worker)/profile/edit")}
+            style={{
+              padding: 10,
+              borderRadius: 12,
+              backgroundColor: C.mint,
+            }}
+          >
+            <Pencil size={18} color={C.green} />
+          </TouchableOpacity>
         </View>
 
         <Badge tone={profile?.approvalStatus === "APPROVED" ? "green" : "amber"}>
@@ -84,6 +97,21 @@ export default function WorkerProfileScreen() {
             ? "Đang tải hồ sơ…"
             : APPROVAL[profile?.approvalStatus] || "Chưa tải được hồ sơ"}
         </Badge>
+        <View
+          style={{
+            height: 54,
+            borderRadius: 10,
+            backgroundColor: C.bg,
+            borderWidth: 1,
+            borderColor: C.line,
+            paddingHorizontal: 12,
+            justifyContent: "center",
+          }}
+        >
+          <Text style={u.body} numberOfLines={2}>
+            {profile?.bio || "Chưa có mô tả giới thiệu."}
+          </Text>
+        </View>
 
         <View
           style={{
@@ -107,11 +135,25 @@ export default function WorkerProfileScreen() {
           </View>
           <View style={{ flex: 1, alignItems: "center" }}>
             <Text style={u.section}>
-              {loading ? "—" : profile?.workerServices?.length ?? "—"}
+              {loading ? "—" : profile ? countActiveServices(profile.workerServices) : "—"}
             </Text>
-            <Text style={u.body}>Dịch vụ</Text>
+            <Text style={u.body}>Dịch vụ hoạt động</Text>
           </View>
         </View>
+      </Card>
+
+      <Section title="Dịch vụ" />
+      <Card style={{ paddingVertical: 4 }}>
+        <Row
+          icon={Wrench}
+          title="Dịch vụ của tôi"
+          subtitle={
+            loading || !profile
+              ? "Xem và đăng ký thêm dịch vụ"
+              : `${countActiveServices(profile.workerServices)} dịch vụ đang hoạt động`
+          }
+          onPress={() => router.push("/(worker)/services")}
+        />
       </Card>
 
       <Section title="Bảo mật và xác thực" />
@@ -128,6 +170,9 @@ export default function WorkerProfileScreen() {
           }
         />
       </Card>
+
+      <Section title="Quản lý tài chính" />
+      <Card style={{ paddingVertical: 4 }}><Row icon={Landmark} title="Tài khoản ngân hàng" subtitle="Thêm, cập nhật và theo dõi xác minh" onPress={() => router.push('/(worker)/bank-account')} /></Card>
 
       <Section title="Cài đặt và hỗ trợ" />
       <Card style={{ paddingVertical: 4 }}>
@@ -148,22 +193,34 @@ export default function WorkerProfileScreen() {
         <Row
           icon={LogOut}
           title="Đăng xuất"
-          onPress={() =>
-            Alert.alert(
-              "Đăng xuất?",
-              "Bạn có thể đăng nhập lại bất cứ lúc nào.",
-              [
-                { text: "Ở lại", style: "cancel" },
-                {
-                  text: "Đăng xuất",
-                  style: "destructive",
-                  onPress: () => logout(),
-                },
-              ],
-            )
-          }
+          onPress={() => setLogoutModal(true)}
         />
       </Card>
+      <Modal visible={logoutModal} transparent animationType="fade">
+        <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.55)", justifyContent: "center", padding: 24 }}>
+          <View style={{ backgroundColor: C.paper, borderRadius: 20, padding: 24, alignItems: "center", gap: 12, borderWidth: 1, borderColor: C.line }}>
+            <View style={{ width: 52, height: 52, borderRadius: 26, backgroundColor: "#FEE2E2", alignItems: "center", justifyContent: "center" }}>
+              <LogOut size={24} color="#DC2626" />
+            </View>
+            <Text style={{ fontSize: 18, fontWeight: "700", color: C.ink }}>Đăng xuất tài khoản?</Text>
+            <Text style={[u.body, { textAlign: "center" }]}>Bạn có thể đăng nhập lại bất cứ lúc nào.</Text>
+            <View style={{ flexDirection: "row", gap: 10, width: "100%", marginTop: 6 }}>
+              <TouchableOpacity
+                onPress={() => setLogoutModal(false)}
+                style={{ flex: 1, paddingVertical: 13, borderRadius: 12, borderWidth: 1, borderColor: C.line, alignItems: "center" }}
+              >
+                <Text style={{ fontSize: 14, fontWeight: "600", color: C.ink }}>Ở lại</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                onPress={() => { setLogoutModal(false); logout(); }}
+                style={{ flex: 1, paddingVertical: 13, borderRadius: 12, backgroundColor: "#DC2626", alignItems: "center" }}
+              >
+                <Text style={{ fontSize: 14, fontWeight: "700", color: "#FFFFFF" }}>Đăng xuất</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </View>
+      </Modal>
     </Page>
   );
 }

@@ -521,26 +521,7 @@ export default function RegisterWorkerScreen() {
                   <View style={styles.dividerLine} />
                 </View>
 
-                {/* Nút Social: Facebook & Google (Figma full width) */}
-                <TouchableOpacity
-                  style={styles.socialFullBtn}
-                  activeOpacity={0.8}
-                  onPress={() => console.log('Login Facebook')}
-                >
-                  <FontAwesome
-                    name="facebook"
-                    size={20}
-                    color={COLORS.facebookBlue}
-                    style={styles.socialIcon}
-                  />
-                  <Text
-                    style={styles.socialFullText}
-                    numberOfLines={1}
-                    allowFontScaling={false}
-                  >
-                    Đăng nhập bằng Facebook
-                  </Text>
-                </TouchableOpacity>
+                {/* Nút Social: Google (Figma full width) */}
 
                 <TouchableOpacity
                   style={styles.socialFullBtn}
@@ -567,21 +548,9 @@ export default function RegisterWorkerScreen() {
                   </Text>
                 </TouchableOpacity>
 
-                {/* Terms Disclaimer Text (Figma) */}
                 <Text style={styles.termsText}>
-                  Bằng cách tiếp tục, bạn đồng ý nhận các cuộc gọi, tin nhắn WhatsApp hoặc SMS, bao gồm cả bằng phương thức tự động, từ FixGo và các công ty liên kết của hãng tới số điện thoại đã cung cấp.
+                  Bằng cách tiếp tục, bạn đồng ý nhận mã xác thực OTP qua SMS và đồng ý với Điều khoản sử dụng của FixGo.
                 </Text>
-
-                {/* Back button circle at bottom left (Figma) */}
-                <View style={styles.bottomNavRow}>
-                  <TouchableOpacity
-                    style={styles.backCircleBtn}
-                    onPress={() => router.back()}
-                    activeOpacity={0.7}
-                  >
-                    <Ionicons name="arrow-back" size={20} color={COLORS.textDark} />
-                  </TouchableOpacity>
-                </View>
               </View>
             )}
 

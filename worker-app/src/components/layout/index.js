@@ -8,7 +8,7 @@ import { useWorkerUI } from '../../features/workbench/WorkerUI';
 export function ScreenContainer({ children, nativeID }) {
   const { C, u } = useWorkerUI();
   const insets = useSafeAreaInsets();
-  return <ScrollView nativeID={nativeID} style={{ flex: 1, backgroundColor: C.bg }} contentContainerStyle={{ paddingHorizontal: 16, paddingTop: insets.top + 8, paddingBottom: insets.bottom + 32, gap: 22 }}>
+  return <ScrollView keyboardShouldPersistTaps="handled" nativeID={nativeID} style={{ flex: 1, backgroundColor: C.bg }} contentContainerStyle={{ paddingHorizontal: 16, paddingTop: insets.top + 8, paddingBottom: insets.bottom + 32, gap: 22 }}>
     {children}
   </ScrollView>;
 }

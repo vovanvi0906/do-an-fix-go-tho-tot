@@ -424,7 +424,7 @@ export class OrderGateway {
     }
   }
 
-  broadcastNewOrderToWorkers(workers, orderData) {
+  broadcastNewOrderToWorkers(workers, orderData, { notifyAdmins = true } = {}) {
     if (!workers || workers.length === 0) return;
     this.logger.log(
       `📡 [Emit order.new] Bắn tín hiệu đơn ${orderData?.id} tới ${workers.length} thợ`,
@@ -446,6 +446,7 @@ export class OrderGateway {
         const workerId = worker.workerId || worker.id;
         if (workerId) this.server.to(`worker:${workerId}`).emit('order.new', payload);
       });
+      if (!notifyAdmins) return; // radius expansion re-dispatch, not a new order
       this.server.to('admin_orders_room').emit('order.created', payload);
       this.server.to('admin_orders_room').emit('order:created', payload);
       this.server.to('admin_orders_room').emit('order.new', payload);

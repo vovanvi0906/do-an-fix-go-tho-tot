@@ -45,6 +45,7 @@ import { useOrderRecovery } from "../../../src/features/orders/hooks/useOrderRec
 import { useIncomingOrderAlert } from "../../../src/features/settings/useIncomingOrderAlert";
 import { useAuth } from "../../../src/features/auth";
 import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
+import { faceShortLabel } from "../../../src/features/face-verification/utils/faceStatus";
 
 export default function WorkerDashboardScreen() {
   const { C, u } = useWorkerUI();
@@ -305,15 +306,14 @@ export default function WorkerDashboardScreen() {
                 })
               }
               style={{ marginTop: 4 }}
+              nativeID="worker-home-face-status"
+              accessibilityRole="button"
             >
               <Text style={{ color: "#A7F3D0", fontSize: 12, fontWeight: "600" }}>
-                {faceLoading
-                  ? "Đang kiểm tra trạng thái khuôn mặt..."
-                  : faceError
-                    ? "Không tải được trạng thái khuôn mặt"
-                    : faceStatus?.enrollmentStatus === "ENROLLED"
-                      ? "✓ Đã đăng ký khuôn mặt"
-                      : "Chưa đăng ký khuôn mặt — Bấm để đăng ký ›"}
+                {(() => {
+                  const face = faceShortLabel({ loading: faceLoading, error: faceError, status: faceStatus });
+                  return face.enrolled ? `✓ ${face.text}` : face.tone === "muted" ? face.text : `${face.text} — Bấm để xem ›`;
+                })()}
               </Text>
             </TouchableOpacity>
           </View>

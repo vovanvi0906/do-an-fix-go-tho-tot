@@ -1,0 +1,26 @@
+import React from 'react';
+import { View, Text, TouchableOpacity } from 'react-native';
+import { Check } from 'lucide-react-native';
+import { useWorkerUI } from '../../workbench/WorkerUI';
+import { ServiceStatusBadge } from './ServiceStatusBadge';
+
+// Already active/pending services are shown with their status and cannot be selected again.
+export function ServiceCheckboxItem({ service, checked, onToggle, disabled, nativeID }) {
+  const { C } = useWorkerUI();
+  const locked = service.selectable === false;
+  const off = disabled || locked;
+  return (
+    <TouchableOpacity nativeID={nativeID} accessibilityRole="checkbox" accessibilityLabel={service.name}
+      accessibilityState={{ checked, disabled: off }} disabled={off} onPress={() => onToggle(service.id)}
+      style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48, paddingVertical: 8, opacity: locked ? 0.75 : 1 }}>
+      <View style={{ width: 24, height: 24, borderRadius: 6, borderWidth: 2, alignItems: 'center', justifyContent: 'center',
+        borderColor: checked ? C.green : C.line, backgroundColor: checked ? C.green : 'transparent' }}>
+        {checked ? <Check size={16} color={C.onPrimary || '#FFFFFF'} /> : null}
+      </View>
+      <View style={{ flex: 1, gap: 4 }}>
+        <Text style={{ fontSize: 15, color: C.ink }}>{service.name}</Text>
+        {service.registration ? <ServiceStatusBadge status={service.registration.status} /> : null}
+      </View>
+    </TouchableOpacity>
+  );
+}

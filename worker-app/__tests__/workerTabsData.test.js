@@ -4,6 +4,7 @@ import Jobs from "../app/(worker)/(tabs)/jobs";
 import Earnings from "../app/(worker)/(tabs)/earnings";
 import Notifications from "../app/(worker)/(tabs)/notifications";
 import { apiClient } from "../src/services/api/apiClient";
+jest.mock("../src/features/bank-account/BankNotifications", () => () => null);
 const mockPush = jest.fn(),
   mockNavigate = jest.fn();
 jest.mock("expo-router", () => ({
@@ -50,30 +51,19 @@ it("jobs uses backend orders and opens the selected order by ID", async () => {
     params: { page: 1, limit: 20 },
   });
 });
-it("earnings sums actual worker payouts and excludes unpaid orders", async () => {
-  apiClient.get.mockResolvedValue(
-    result([
-      order,
-      {
-        ...order,
-        id: "unpaid",
-        payment: {
-          ...order.payment,
-          status: "PENDING",
-          workerPayoutAmount: 900000,
-        },
-      },
-    ]),
-  );
+it("earnings uses the server aggregate instead of summing one page", async () => {
+  apiClient.get.mockResolvedValue({ success: true, data: { summary: { gross: '200000', commission: '30000', net: '170000', count: 55 }, data: [order], pagination: { page: 1, total: 55, totalPages: 3 } } });
   const ui = render(<Earnings />);
   await waitFor(() => expect(ui.getByText("170.000 đ")).toBeTruthy());
-  expect(ui.queryByText("900.000 đ")).toBeNull();
-  expect(ui.getByText(/không phải số dư ví/)).toBeTruthy();
+  expect(ui.getByText(/Không phải số dư hoặc tiền đã chuyển/)).toBeTruthy();
+  expect(apiClient.get).toHaveBeenCalledWith('/workers/me/earnings', expect.objectContaining({ params: expect.objectContaining({ page: 1 }) }));
 });
+
 it("updates show actual order status and a retry after network failure", async () => {
-  apiClient.get.mockRejectedValueOnce(Error("Mất kết nối"));
+  apiClient.get.mockRejectedValue(Error("Mất kết nối"));
   const ui = render(<Notifications />);
   await waitFor(() => expect(ui.getByText("Mất kết nối")).toBeTruthy());
+  apiClient.get.mockResolvedValue(result([order]));
   fireEvent.press(ui.getByText("Thử lại"));
   await waitFor(() => expect(ui.getByText("Hoàn thành")).toBeTruthy());
   fireEvent.press(ui.getByText("Hoàn thành"));
