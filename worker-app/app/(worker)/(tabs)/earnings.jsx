@@ -51,7 +51,7 @@ export default function WorkerEarningsScreen() {
       />
       <View style={{ flexDirection: "row", gap: 10 }}>
         {[
-          ["Gần đây", false],
+          ["Hôm nay", false],
           ["Tháng này", true],
         ].map(([label, value]) => (
           <TouchableOpacity

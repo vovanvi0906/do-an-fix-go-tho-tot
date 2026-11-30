@@ -6,10 +6,10 @@ import { Home, Briefcase, Wallet, Bell, User } from "lucide-react-native";
 import { StatusBar } from "expo-status-bar";
 const screens = [
   ["index", "Bàn làm việc", "Trang chủ", Home, "workbench"],
-  ["jobs", "Công việc", "Việc làm", Briefcase, "jobs"],
+  ["jobs", "Công việc", "Công việc", Briefcase, "jobs"],
   ["earnings", "Thu nhập", "Thu nhập", Wallet, "earnings"],
   ["notifications", "Thông báo", "Thông báo", Bell, "notifications"],
-  ["profile", "Hồ sơ", "Cá nhân", User, "profile"],
+  ["profile", "Tài khoản", "Tài khoản", User, "profile"],
 ];
 export default function WorkerTabsLayout() {
   const insets = useSafeAreaInsets();

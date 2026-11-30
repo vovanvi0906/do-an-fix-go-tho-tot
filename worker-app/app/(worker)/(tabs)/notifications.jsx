@@ -27,7 +27,7 @@ export default function WorkerNotificationsScreen() {
     >
       <Heading
         eyebrow="LUÔN ĐỒNG HÀNH"
-        title="Hộp cập nhật"
+        title="Thông báo"
         subtitle="Những thay đổi quan trọng từ công việc của bạn."
         right={
           <View style={u.icon}>

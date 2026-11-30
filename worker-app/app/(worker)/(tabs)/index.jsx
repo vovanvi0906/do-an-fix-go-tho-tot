@@ -70,6 +70,30 @@ export default function WorkerDashboardScreen() {
     loading: profileLoading,
     reload: reloadProfile,
   } = useOrderRecovery(loadProfile, user?.id);
+  const [faceStatus, setFaceStatus] = useState(null);
+  const [faceLoading, setFaceLoading] = useState(true);
+  const [faceError, setFaceError] = useState(false);
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      setFaceLoading(true);
+      setFaceError(false);
+      apiClient
+        .get("/workers/me/face/status")
+        .then((res) => {
+          if (active) setFaceStatus(res || null);
+        })
+        .catch(() => {
+          if (active) setFaceError(true);
+        })
+        .finally(() => {
+          if (active) setFaceLoading(false);
+        });
+      return () => {
+        active = false;
+      };
+    }, []),
+  );
   useEffect(() => {
     setIsOnline(profile?.isOnline === true);
   }, [profile]);
@@ -240,17 +264,9 @@ export default function WorkerDashboardScreen() {
     <View nativeID="worker-home-container" style={styles.container}>
       <View
         nativeID="worker-home-header"
-        style={[styles.header, { paddingTop: insets.top + 18 }]}
+        style={[styles.header, { paddingTop: insets.top + 12 }]}
       >
-        <View style={u.heading}>
-          <View style={{ flex: 1, gap: 7 }}>
-            <Text style={u.eyebrow}>FIXGO / ĐỐI TÁC</Text>
-            <Text style={styles.welcomeText}>
-              Chào {profile?.fullName || user?.fullName || user?.name || "bạn"}{" "}
-              👋
-            </Text>
-            <Text style={styles.subText}>Một ngày làm việc thật hiệu quả.</Text>
-          </View>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
           <TouchableOpacity
             accessibilityRole="button"
             accessibilityLabel="Mở hồ sơ cá nhân"
@@ -260,6 +276,26 @@ export default function WorkerDashboardScreen() {
             <Text style={styles.avatarText}>
               {(profile?.fullName || user?.name || "F").trim().slice(0, 1)}
             </Text>
+          </TouchableOpacity>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.subText}>
+              {new Date().getHours() < 12
+                ? "Chào buổi sáng"
+                : new Date().getHours() < 18
+                  ? "Chào buổi chiều"
+                  : "Chào buổi tối"}
+            </Text>
+            <Text style={styles.welcomeText} numberOfLines={1}>
+              {profile?.fullName || user?.fullName || user?.name || "Đối tác"}
+            </Text>
+          </View>
+          <TouchableOpacity
+            accessibilityRole="button"
+            accessibilityLabel="Mở thông báo"
+            onPress={() => router.push("/(worker)/(tabs)/notifications")}
+            style={styles.avatar}
+          >
+            <Ionicons name="notifications-outline" size={20} color="#19352C" />
           </TouchableOpacity>
         </View>
         <View
@@ -276,6 +312,25 @@ export default function WorkerDashboardScreen() {
                 ? "Sẵn sàng cho công việc tiếp theo"
                 : "Bật nhận việc khi bạn đã sẵn sàng"}
             </Text>
+            <TouchableOpacity
+              onPress={() =>
+                router.push({
+                  pathname: "/(worker)/verification/face",
+                  params: { mode: "enrollment" },
+                })
+              }
+              style={{ marginTop: 4 }}
+            >
+              <Text style={{ color: "#A7F3D0", fontSize: 12, fontWeight: "600" }}>
+                {faceLoading
+                  ? "Đang kiểm tra trạng thái khuôn mặt..."
+                  : faceError
+                    ? "Không tải được trạng thái khuôn mặt"
+                    : faceStatus?.enrollmentStatus === "ENROLLED"
+                      ? "✓ Đã đăng ký khuôn mặt"
+                      : "Chưa đăng ký khuôn mặt — Bấm để đăng ký ›"}
+              </Text>
+            </TouchableOpacity>
           </View>
           <Switch
             value={isOnline}
@@ -315,25 +370,6 @@ export default function WorkerDashboardScreen() {
             onSaved={reloadProfile}
           />
         ) : null}
-        <TouchableOpacity
-          accessibilityRole="button"
-          style={styles.faceShortcut}
-          onPress={() =>
-            router.push({
-              pathname: "/(worker)/verification/face",
-              params: { mode: "enrollment" },
-            })
-          }
-        >
-          <View style={u.icon}>
-            <ScanLine size={23} color={C.green} />
-          </View>
-          <View style={{ flex: 1, gap: 4 }}>
-            <Text style={u.rowTitle}>Quản lý đăng ký khuôn mặt</Text>
-            <Text style={u.body}>Đăng ký một lần · Xác thực theo đơn</Text>
-          </View>
-          <ChevronRight size={18} color={C.muted} />
-        </TouchableOpacity>
 
         {/* Đơn hàng đang thực hiện (nếu có) */}
         {activeLoading ? (
@@ -352,9 +388,13 @@ export default function WorkerDashboardScreen() {
             <View style={u.icon}>
               <Briefcase size={24} color={C.green} />
             </View>
-            <Text style={u.section}>Sẵn sàng cho việc tiếp theo</Text>
+            <Text style={u.section}>
+              {isOnline ? "Đang chờ công việc mới" : "Đang ngoại tuyến"}
+            </Text>
             <Text style={[u.body, { textAlign: "center" }]}>
-              Không có công việc đang thực hiện.
+              {isOnline
+                ? "Đơn phù hợp sẽ được gửi đến bạn ngay."
+                : "Bật công tắc nhận đơn ở trên để bắt đầu làm việc."}
             </Text>
             <TouchableOpacity
               onPress={() => router.push("/(worker)/(tabs)/jobs")}
@@ -417,33 +457,28 @@ export default function WorkerDashboardScreen() {
           </View>
         ) : null}
 
-        {/* Thống kê nhanh trong ngày */}
-        <View style={{ marginTop: 20, marginBottom: 14 }}>
-          <Section title="Tổng quan của bạn" />
+        {/* Hoạt động hôm nay */}
+        <View style={{ marginTop: 14, marginBottom: 10 }}>
+          <Section title="Hoạt động hôm nay" />
         </View>
         <View nativeID="worker-stats-row" style={styles.statsRow}>
+          <TouchableOpacity
+            style={styles.statCard}
+            onPress={() => router.push("/(worker)/(tabs)/earnings")}
+          >
+            <Briefcase size={18} color={C.green} />
+            <Text style={styles.statNumber}>0 đ</Text>
+            <Text style={styles.statLabel}>Thu nhập hôm nay</Text>
+          </TouchableOpacity>
           <View style={styles.statCard}>
             <Wrench size={18} color={C.green} />
-            <Text style={styles.statNumber}>
-              {profile?.workerServices?.length ?? "—"}
-            </Text>
-            <Text style={styles.statLabel}>Dịch vụ đăng ký</Text>
+            <Text style={styles.statNumber}>0</Text>
+            <Text style={styles.statLabel}>Hoàn thành</Text>
           </View>
           <View style={styles.statCard}>
             <Star size={18} color={C.amber} />
-            <Text style={styles.statNumber}>
-              {profile?.ratingAvg != null
-                ? Number(profile.ratingAvg).toFixed(1)
-                : "—"}
-            </Text>
-            <Text style={styles.statLabel}>Điểm đánh giá</Text>
-          </View>
-          <View style={styles.statCard}>
-            <Briefcase size={18} color={C.green} />
-            <Text style={styles.statNumber}>
-              {profile?.totalReviews ?? "—"}
-            </Text>
-            <Text style={styles.statLabel}>Lượt đánh giá</Text>
+            <Text style={styles.statNumber}>{activeOrder ? 1 : 0}</Text>
+            <Text style={styles.statLabel}>Đang xử lý</Text>
           </View>
         </View>
       </ScrollView>
