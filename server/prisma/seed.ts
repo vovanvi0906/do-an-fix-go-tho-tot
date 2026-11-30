@@ -922,7 +922,7 @@ async function main(): Promise<void> {
       update: {
         fullName: wData.name,
         avatarUrl: wData.avatarUrl,
-        isOnline: true,
+        isOnline: false,
         approvalStatus: 'APPROVED',
         kycStatus: 'APPROVED',
         idCardVerified: true,
@@ -941,7 +941,7 @@ async function main(): Promise<void> {
         userId: user.id,
         fullName: wData.name,
         avatarUrl: wData.avatarUrl,
-        isOnline: true,
+        isOnline: false,
         approvalStatus: 'APPROVED',
         kycStatus: 'APPROVED',
         idCardVerified: true,

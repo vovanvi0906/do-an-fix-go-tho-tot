@@ -13,6 +13,7 @@ export const WORKER_SELECT = {
 // review are approved together with that profile (existing profile approval flow).
 export function baseWhere(dto) {
   const where = { worker: { approvalStatus: 'APPROVED' } };
+  if (dto.workerId) where.workerId = dto.workerId;
   if (dto.categoryId) where.service = { categoryId: dto.categoryId };
   const q = dto.search?.trim();
   if (q) {

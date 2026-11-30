@@ -1,3 +1,4 @@
+import { prepareBackgroundAvailability, startBackgroundAvailability, stopBackgroundAvailability } from '../../../src/features/availability/backgroundAvailability';
 import { WorkerApprovalForm } from "../../../src/features/auth/components/WorkerApprovalForm";
 import { profileRestriction } from "../../../src/features/auth/services/workerEligibility";
 import React, { useState, useEffect, useCallback, useRef } from "react";
@@ -29,6 +30,7 @@ import {
 } from "lucide-react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Card, Section, money, orderStatus, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
+import { useWorkerPresenceLocation } from "../../../src/hooks/useWorkerPresenceLocation";
 const ICONS = {
   radio: Radio,
   "pause-circle": PauseCircle,
@@ -80,7 +82,7 @@ export default function WorkerDashboardScreen() {
     }, [reloadFaceStatus]),
   );
   useEffect(() => {
-    setIsOnline(profile?.isOnline === true);
+    if (typeof profile?.isOnline === 'boolean') setIsOnline(profile.isOnline);
   }, [profile]);
   const [incomingOrder, setIncomingOrder] = useState(null);
   const [countdown, setCountdown] = useState(30);
@@ -97,6 +99,7 @@ export default function WorkerDashboardScreen() {
     error: activeError,
     reload: reloadActive,
   } = useOrderRecovery(loadActive, user?.id);
+  useWorkerPresenceLocation(isOnline, Boolean(activeOrder));
 
   useFocusEffect(
     useCallback(() => {
@@ -124,6 +127,7 @@ export default function WorkerDashboardScreen() {
       }
       let coords = {};
       if (online) {
+        await prepareBackgroundAvailability();
         const permission = await Location.requestForegroundPermissionsAsync();
         if (permission.status !== "granted")
           throw new Error("Cần quyền vị trí để bật nhận đơn");
@@ -143,6 +147,15 @@ export default function WorkerDashboardScreen() {
       const ack = response.data || response;
       if (ack.isOnline !== online)
         throw new Error("Máy chủ chưa xác nhận trạng thái nhận đơn");
+      if (online) {
+        try {
+          if (!await startBackgroundAvailability(user.id)) throw new Error('Chưa khởi động được nhận đơn nền. Kiểm tra quyền vị trí của FixGo.');
+        } catch (error) {
+          await apiClient.patch('/workers/status', { isOnline: false });
+          setIsOnline(false);
+          throw error;
+        }
+      } else await stopBackgroundAvailability();
       setIsOnline(ack.isOnline);
       await reloadProfile();
       if (!online) setIncomingOrder(null);

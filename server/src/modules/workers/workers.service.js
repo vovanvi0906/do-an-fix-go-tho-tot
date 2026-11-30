@@ -1,3 +1,5 @@
+import { WorkerPresenceDto } from './dto/worker-presence.dto';
+import { validateInput } from '../support/domain/validate-input';
 import { FaceCoreService } from './face/face-core.service';
 import { validFaceResult } from '../../infrastructure/external/ai/face-result';
 import {
@@ -11,15 +13,17 @@ import { eligibleWorkerServiceWhere } from '../worker-services/domain/eligibilit
 import { PrismaService } from '../../infrastructure/database/prisma.service';
 import { FastApiAiClient } from '../../infrastructure/external/ai/fastapi-ai.client';
 import { AdminGateway } from '../admin/admin.gateway';
+import { OrderGateway } from '../orders/orders.gateway';
 
 @Injectable()
-@Dependencies(PrismaService, AdminGateway, FastApiAiClient, FaceCoreService)
+@Dependencies(PrismaService, AdminGateway, FastApiAiClient, FaceCoreService, OrderGateway)
 export class WorkersService {
-  constructor(prisma, adminGateway, fastApiAiClient, faceCore) {
+  constructor(prisma, adminGateway, fastApiAiClient, faceCore, orderGateway) {
     this.prisma = prisma;
     this.faceCore = faceCore;
     this.fastApiAiClient = fastApiAiClient;
     this.adminGateway = adminGateway;
+    this.orderGateway = orderGateway;
   }
 
   async getProfile(userId) {
@@ -285,7 +289,7 @@ export class WorkersService {
       : await this.prisma.workerProfile.update({ where: { id: worker.id }, data });
 
     try {
-      this.adminGateway?.emitWorkerStatusChanged({
+      this.adminGateway?.emitWorkerStatusChanged?.({
         id: worker.id,
         workerId: worker.id,
         userId: worker.userId,
@@ -293,13 +297,38 @@ export class WorkersService {
         approvalStatus: worker.approvalStatus,
       });
     } catch (e) {
-      // Ignore socket error
+      // Ignore admin socket error
+    }
+
+    try {
+      this.orderGateway?.emitNearbyWorkersChanged?.({
+        workerId: worker.id,
+        userId: worker.userId,
+        isOnline: updated.isOnline,
+        lat: updated.currentLat ?? worker.currentLat ?? null,
+        lng: updated.currentLng ?? worker.currentLng ?? null,
+      });
+    } catch (e) {
+      // Ignore orders socket error
     }
 
     return {
       message: `Đã ${isOnline ? 'bật' : 'tắt'} trạng thái sẵn sàng nhận việc thành công`,
       isOnline: updated.isOnline,
     };
+  }
+
+  async updatePresence(userId, body) {
+    const { lat, lng } = validateInput(WorkerPresenceDto, body);
+    const worker = await this.prisma.workerProfile.findUnique({ where: { userId }, select: { id: true } });
+    if (!worker) throw new NotFoundException('Không tìm thấy thông tin thợ');
+    // A late background callback must never undo the worker's explicit OFF switch.
+    const { count } = await this.prisma.workerProfile.updateMany({
+      where: { id: worker.id, isOnline: true, approvalStatus: 'APPROVED', user: { status: 'ACTIVE' } },
+      data: { currentLat: lat, currentLng: lng },
+    });
+    if (count) this.orderGateway?.emitNearbyWorkersChanged?.({ workerId: worker.id, userId, isOnline: true, lat, lng });
+    return { success: true, data: { status: count ? 'ok' : 'ignored', isOnline: count > 0 } };
   }
 
   async verifyFaceDaily(userId, photoUrl) {
@@ -347,7 +376,10 @@ export class WorkersService {
             ))
           )) AS distance_km
         FROM "worker_profiles" wp
+        INNER JOIN "users" u ON u.id = wp."userId"
         WHERE wp."isOnline" = true
+          AND wp."approvalStatus" = 'APPROVED'
+          AND u."status" = 'ACTIVE'
           AND wp."currentLat" IS NOT NULL
           AND wp."currentLng" IS NOT NULL
           AND (6371 * acos(
@@ -361,55 +393,43 @@ export class WorkersService {
         LIMIT 30;
       `;
 
+      const workerIds = workers.map((w) => w.id).filter(Boolean);
+      let completedMap = new Map();
+      if (this.prisma.order?.groupBy && workerIds.length > 0) {
+        const counts = await this.prisma.order.groupBy({
+          by: ['workerId'],
+          where: {
+            workerId: { in: workerIds },
+            status: { in: ['COMPLETED', 'PAID'] },
+          },
+          _count: { _all: true },
+        });
+        completedMap = new Map(counts.map((c) => [c.workerId, Number(c._count?._all || 0)]));
+      }
+
       return workers.map((w) => {
         const specialty =
           Array.isArray(w.skills) && w.skills.length > 0
             ? w.skills.join(' • ')
             : 'Sửa điện - nước dân dụng';
+        const totalReviews = Number(w.totalReviews || 0);
         return {
           id: w.id,
           fullName: w.fullName || 'Kỹ thuật viên FixGo',
-          avatarUrl:
-            w.avatarUrl ||
-            'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150',
+          avatarUrl: w.avatarUrl || null,
           specialty,
-          rating: Number(w.ratingAvg || 5.0),
-          totalReviews: Number(w.totalReviews || 0),
-          distanceKm: parseFloat(Number(w.distance_km || 0.5).toFixed(1)),
-          isOnline: true,
-          completedJobs: Number(w.totalReviews ? w.totalReviews * 3 + 15 : 42),
+          rating: totalReviews > 0 ? Number(w.ratingAvg || 0) : 0,
+          totalReviews,
+          distanceKm: parseFloat(Number(w.distance_km ?? 0).toFixed(1)),
+          isOnline: Boolean(w.isOnline),
+          completedJobs: completedMap.get(w.id) || 0,
           latitude: Number(w.currentLat),
           longitude: Number(w.currentLng),
         };
       });
     } catch (err) {
       console.warn('⚠️ [findNearby SQL Warning]:', err.message);
-      const workers = await this.prisma.workerProfile.findMany({
-        where: {
-          isOnline: true,
-          currentLat: { not: null },
-          currentLng: { not: null },
-        },
-        take: 10,
-      });
-      return workers.map((w) => ({
-        id: w.id,
-        fullName: w.fullName || 'Kỹ thuật viên FixGo',
-        avatarUrl:
-          w.avatarUrl ||
-          'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150',
-        specialty:
-          Array.isArray(w.skills) && w.skills.length > 0
-            ? w.skills.join(' • ')
-            : 'Sửa chữa dân dụng',
-        rating: Number(w.ratingAvg || 5.0),
-        totalReviews: Number(w.totalReviews || 0),
-        distanceKm: 1.2,
-        isOnline: true,
-        completedJobs: Number(w.totalReviews ? w.totalReviews * 3 + 12 : 30),
-        latitude: Number(w.currentLat || 10.803),
-        longitude: Number(w.currentLng || 106.711),
-      }));
+      return [];
     }
   }
 }

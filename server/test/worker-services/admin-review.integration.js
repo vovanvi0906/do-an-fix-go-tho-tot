@@ -25,6 +25,18 @@ describe('Admin per-service review', () => {
     await h.call('get', '/admin/worker-service-requests?status=NOPE', h.admin1).expect(400);
   });
 
+  it('filters the review queue and counts by canonical worker ID', async () => {
+    const res = await h.call('get', `/admin/worker-service-requests?workerId=${h.wa.profile.id}`, h.admin1).expect(200);
+    expect(res.body.data).toHaveLength(3);
+    expect(res.body.data.every(row => row.worker.id === h.wa.profile.id)).toBe(true);
+    expect(res.body.stats).toMatchObject({ PENDING: 3, APPROVED: 1 });
+    const other = await h.call('get', `/admin/worker-service-requests?workerId=${h.wb.profile.id}`, h.admin1).expect(200);
+    expect(other.body.data).toEqual([]);
+    expect(other.body.stats.PENDING).toBe(0);
+    await h.call('get', '/admin/worker-service-requests?workerId=invalid%2Fid', h.admin1).expect(400);
+    await h.call('get', `/admin/worker-service-requests?workerId=${h.wa.profile.id}`, h.wb).expect(403);
+  });
+
   it('TC-10: approves once, notifies the right worker once, replay is a no-op', async () => {
     const res = await h.call('patch', `/admin/worker-service-requests/${fixRow.id}/approve`, h.admin1).send({ expectedVersion: fixRow.version }).expect(200);
     expect(res.body).toMatchObject({ changed: true, item: { status: 'ACTIVE' } });

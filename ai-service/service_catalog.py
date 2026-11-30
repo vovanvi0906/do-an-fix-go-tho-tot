@@ -30,8 +30,11 @@ CLASS_PROMPTS: Dict[str, List[str]] = {
         "a photo of stained sofa carpet curtains needing upholstery cleaning",
         "a photo of kitchen grease stove deep cleaning housekeeping",
         "a photo of a messy bathroom needing housekeeping cleaning",
-    ] + CANDIDATE_LABELS["giup_viec"],
+    ],
     "sua_dien": [
+        "a close-up photo of an open electrical junction box in wall with burnt tangled wires and wire connectors",
+        "a photo of scorched electrical wiring cables inside a recessed wall conduit box",
+        "a photo of damaged melted electrical wire insulation and soot inside a wall socket box",
         "a photo of burnt black electrical wall outlet with scorch marks",
         "sparking electrical short circuit hazard with melted copper wires",
         "tripped miniature circuit breaker switch inside home distribution box",
@@ -40,8 +43,15 @@ CLASS_PROMPTS: Dict[str, List[str]] = {
         "a photo of a broken electrical wall outlet",
         "a photo of home power wiring hazard",
         "a photo of an electrical distribution panel",
-    ] + CANDIDATE_LABELS["sua_dien"],
+    ],
     "sua_nuoc": [
+        # Recognize plumbing objects before inferring whether they are damaged.
+        "a photo of household plumbing pipes and water shutoff valves",
+        "a photo of a metal water supply pipe with a red handle ball valve",
+        "a photo of plumbing pipe fittings beneath a sink",
+        "a photo of PVC drain pipes and metal water pipes",
+        "a close-up photo of a plumbing shutoff valve connected to a water pipe elbow fitting",
+        "a photo of water supply plumbing beneath a bathroom sink",
         "a photo of water spraying out from cracked PVC water pipe",
         "puddle of leaking water on floor beneath kitchen sink basin",
         "loose bathroom water faucet dripping droplets continuously",
@@ -50,7 +60,7 @@ CLASS_PROMPTS: Dict[str, List[str]] = {
         "a photo of a dripping faucet or shower head",
         "a photo of water leak damage on wall or floor",
         "a photo of a clogged drainage pipe or toilet",
-    ] + CANDIDATE_LABELS["sua_nuoc"],
+    ],
     "dien_lanh": [
         "water dripping down from wall mounted air conditioner plastic casing",
         "thick white ice and frost buildup on evaporator cooling coils",
@@ -60,7 +70,7 @@ CLASS_PROMPTS: Dict[str, List[str]] = {
         "a photo of a refrigerator appliance interior or exterior",
         "a photo of a washing machine appliance issue",
         "a photo of cooling frost buildup on HVAC equipment",
-    ] + CANDIDATE_LABELS["dien_lanh"],
+    ],
     "thiet_bi": [
         "cracked induction cooker glass top showing error code on digital display",
         "home microwave oven interior sparking or damaged turntable plate",
@@ -69,7 +79,7 @@ CLASS_PROMPTS: Dict[str, List[str]] = {
         "a photo of an electric water heater cylinder",
         "a photo of a malfunctioning household kitchen appliance",
         "a photo of an appliance digital error code",
-    ] + CANDIDATE_LABELS["thiet_bi"],
+    ],
     "lam_vuon": [
         "overgrown messy garden grass weeds needing lawn mower trimming",
         "dense garden shrub hedge fence requiring hedge shear trimming",
@@ -78,7 +88,7 @@ CLASS_PROMPTS: Dict[str, List[str]] = {
         "a photo of pruning garden trees and ornamental plants",
         "a photo of garden weed clearing and landscaping",
         "a photo of backyard garden landscaping maintenance",
-    ] + CANDIDATE_LABELS["lam_vuon"],
+    ],
     "other_unclear": [
         "a photo of an unclear blurry image",
         "a photo of a person portrait or selfie",

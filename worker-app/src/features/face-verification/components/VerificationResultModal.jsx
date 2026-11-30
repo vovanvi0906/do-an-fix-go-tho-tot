@@ -37,7 +37,7 @@ export const VerificationResultModal = ({ visible, result, onClose, onRetry, suc
               </TouchableOpacity>
             ) : (
               <TouchableOpacity nativeID="face-result-retry" accessibilityRole="button" style={styles.btnRetry} onPress={onRetry}>
-                <Text style={styles.btnPrimaryText}>Thử lại</Text>
+                <Text style={styles.btnPrimaryText}>{result.retryCapture ? 'Chụp lại' : 'Thử lại'}</Text>
               </TouchableOpacity>
             )}
           </View>
@@ -85,7 +85,7 @@ const createStyles = (C) => StyleSheet.create({
     alignItems: 'center',
   },
   btnRetry: {
-    backgroundColor: '#2563EB',
+    backgroundColor: C.primary,
     paddingVertical: 14,
     borderRadius: 12,
     alignItems: 'center',

@@ -49,7 +49,10 @@ async function bootstrap() {
   SwaggerModule.setup('api/docs', app, document);
 
   const port = process.env.PORT || 3000;
-  await app.listen(port, '0.0.0.0');
+  const httpServer = await app.listen(port, '0.0.0.0');
+  // Keep sockets open longer than 5s so mobile photo/camera uploads over USB do not hit dead pooled sockets.
+  httpServer.keepAliveTimeout = 65000;
+  httpServer.headersTimeout = 66000;
   console.log(
     `🚀 Backend Server running on: http://localhost:${port}/api and http://0.0.0.0:${port}/api`,
   );

@@ -25,10 +25,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { orderStorage } from '../../../src/services/storage/orderStorage';
+import { useAppTheme } from '../../../src/theme';
 
 export default function OrderHistoryScreen() {
   const router = useRouter();
-  const [activeTab, setActiveTab] = useState('ordered'); // 'ordered' (Đã đặt) | 'done' (Đã làm)
+  const { colors } = useAppTheme();
+  const [activeTab, setActiveTab] = useState('all'); // 'all' | 'active' | 'completed' | 'cancelled'
   const [orders, setOrders] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [isRefreshing, setIsRefreshing] = useState(false);
@@ -92,13 +94,12 @@ export default function OrderHistoryScreen() {
       return { text: 'Từ chối', type: 'expired', isExpired: true };
     }
 
-    if (st === 'MATCHED' || st === 'WORKER_EN_ROUTE' || st === 'ARRIVED') {
-      return { text: 'Đã xác nhận', type: 'success' };
-    }
-
-    if (st === 'IN_PROGRESS') {
-      return { text: 'Đang làm', type: 'progress' };
-    }
+    if (st === 'MATCHED') return { text: 'Đã tìm được thợ', type: 'success' };
+    if (st === 'WORKER_EN_ROUTE') return { text: 'Thợ đang đến', type: 'success' };
+    if (st === 'ARRIVED') return { text: 'Thợ đã đến', type: 'success' };
+    if (st === 'IN_PROGRESS') return { text: 'Đang thực hiện', type: 'progress' };
+    if (st === 'AWAITING_ACCEPTANCE') return { text: 'Chờ bạn nghiệm thu', type: 'pending' };
+    if (st === 'AWAITING_PAYMENT') return { text: 'Chờ thanh toán', type: 'pending' };
 
     if (st === 'COMPLETED' || st === 'PAID') {
       return { text: 'Hoàn thành', type: 'done' };
@@ -111,20 +112,13 @@ export default function OrderHistoryScreen() {
     return { text: 'Đang tìm thợ', type: 'searching' };
   };
 
-  // Lọc theo 2 Tab: Đã đặt vs Đã làm
   const filteredOrders = useMemo(() => {
     return orders.filter((order) => {
-      const badge = getStatusBadge(order);
       const st = String(order.status || '').toUpperCase();
-      const isFinished =
-        st === 'COMPLETED' ||
-        st === 'PAID' ||
-        st === 'CANCELLED' ||
-        st === 'EXPIRED' ||
-        st === 'REJECTED' ||
-        badge.isExpired;
-
-      return activeTab === 'ordered' ? !isFinished : isFinished;
+      if (activeTab === 'all') return true;
+      if (activeTab === 'completed') return st === 'COMPLETED' || st === 'PAID';
+      if (activeTab === 'cancelled') return st === 'CANCELLED' || st === 'EXPIRED' || st === 'REJECTED';
+      return !['COMPLETED', 'PAID', 'CANCELLED', 'EXPIRED', 'REJECTED'].includes(st);
     });
   }, [orders, activeTab]);
 
@@ -179,49 +173,44 @@ export default function OrderHistoryScreen() {
   const dateKeys = Object.keys(groupedOrders);
 
   return (
-    <SafeAreaView nativeID="orders-screen-container" style={styles.container} edges={['top']}>
+    <SafeAreaView nativeID="orders-screen-container" style={[styles.container, { backgroundColor: colors.surface }]} edges={['top']}>
       {/* ── Header VietinBank Style: Lịch sử công việc ─────────────── */}
-      <View nativeID="orders-header" style={styles.header}>
-        <Text style={styles.headerTitle}>Lịch sử công việc</Text>
+      <View nativeID="orders-header" style={[styles.header, { backgroundColor: colors.surface, borderBottomColor: colors.divider }]}>
+        <Text style={[styles.headerTitle, { color: colors.textDark }]}>Đơn hàng của tôi</Text>
       </View>
 
-      {/* ── 2 Tabs Đã đặt vs Đã làm ────────────────────────────────── */}
-      <View nativeID="orders-tab-switcher" style={styles.tabsRow}>
-        <TouchableOpacity
-          nativeID="tab-btn-orders-active"
-          style={[styles.tabBtn, activeTab === 'ordered' && styles.tabBtnActive]}
-          onPress={() => setActiveTab('ordered')}
-          activeOpacity={0.8}
-        >
-          <Text style={[styles.tabText, activeTab === 'ordered' && styles.tabTextActive]}>
-            Đã đặt
-          </Text>
-          {activeTab === 'ordered' && <View style={styles.activeTabIndicator} />}
-        </TouchableOpacity>
-
-        <TouchableOpacity
-          nativeID="tab-btn-orders-done"
-          style={[styles.tabBtn, activeTab === 'done' && styles.tabBtnActive]}
-          onPress={() => setActiveTab('done')}
-          activeOpacity={0.8}
-        >
-          <Text style={[styles.tabText, activeTab === 'done' && styles.tabTextActive]}>
-            Đã làm
-          </Text>
-          {activeTab === 'done' && <View style={styles.activeTabIndicator} />}
-        </TouchableOpacity>
-      </View>
+      {/* ── 4 Bộ lọc trạng thái ──────────────────────────────────────── */}
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ maxHeight: 48, backgroundColor: colors.surface }} contentContainerStyle={{ paddingHorizontal: 16, gap: 8, alignItems: 'center' }}>
+        {[
+          { key: 'all', label: 'Tất cả' },
+          { key: 'active', label: 'Đang thực hiện' },
+          { key: 'completed', label: 'Hoàn thành' },
+          { key: 'cancelled', label: 'Đã hủy' },
+        ].map((tab) => (
+          <TouchableOpacity
+            key={tab.key}
+            style={[styles.tabBtn, activeTab === tab.key && styles.tabBtnActive, { paddingHorizontal: 14, paddingVertical: 8 }]}
+            onPress={() => setActiveTab(tab.key)}
+            activeOpacity={0.8}
+          >
+            <Text style={[styles.tabText, { color: colors.textSub }, activeTab === tab.key && { color: colors.primary, fontWeight: '700' }]}>
+              {tab.label}
+            </Text>
+            {activeTab === tab.key && <View style={[styles.activeTabIndicator, { backgroundColor: colors.primary }]} />}
+          </TouchableOpacity>
+        ))}
+      </ScrollView>
 
       {/* ── Danh sách đơn hàng theo phong cách VietinBank ───────────── */}
       {isLoading ? (
-        <View nativeID="orders-loading-indicator" style={styles.centerContainer}>
-          <ActivityIndicator size="large" color="#0284C7" />
-          <Text style={styles.loadingText}>Đang tải lịch sử đơn hàng...</Text>
+        <View nativeID="orders-loading-indicator" style={[styles.centerContainer, { backgroundColor: colors.canvas }]}>
+          <ActivityIndicator size="large" color={colors.primary} />
+          <Text style={[styles.loadingText, { color: colors.textSub }]}>Đang tải lịch sử đơn hàng...</Text>
         </View>
       ) : (
         <ScrollView
           nativeID="orders-scroll-container"
-          style={styles.scrollList}
+          style={[styles.scrollList, { backgroundColor: colors.canvas }]}
           contentContainerStyle={styles.scrollContent}
           showsVerticalScrollIndicator={false}
           refreshControl={
@@ -241,12 +230,12 @@ export default function OrderHistoryScreen() {
                 style={styles.dateGroupSection}
               >
                 {/* Tiêu đề Ngày tháng phong cách VietinBank (24/09/2026) */}
-                <Text style={styles.dateGroupHeader}>{dateKey}</Text>
+                <Text style={[styles.dateGroupHeader, { color: colors.textSub }]}>{dateKey}</Text>
 
                 {/* Khung Card bọc danh sách giao dịch cùng ngày */}
                 <View
                   nativeID={`orders-card-group-${dateKey.replace(/\//g, '-')}`}
-                  style={styles.groupCardContainer}
+                  style={[styles.groupCardContainer, { backgroundColor: colors.surface, borderColor: colors.border }]}
                 >
                   {groupedOrders[dateKey].map((item, index) => {
                     const badge = getStatusBadge(item);
@@ -256,30 +245,30 @@ export default function OrderHistoryScreen() {
                       <React.Fragment key={item.id}>
                         <TouchableOpacity
                           nativeID={`order-item-${item.id || item.orderCode || index}`}
-                          style={styles.orderRowTouch}
+                          style={[styles.orderRowTouch, { backgroundColor: colors.surface }]}
                           activeOpacity={0.65}
                           onPress={() => handleOpenOrderDetail(item)}
                         >
                           {/* Cột trái: Thông tin dịch vụ & Thời gian */}
                           <View style={styles.leftColumn}>
-                            <Text style={styles.orderCodeText}>
+                            <Text style={[styles.orderCodeText, { color: colors.primary }]}>
                               {item.orderCode || `#${String(item.id).slice(0, 10)}`}
                             </Text>
 
-                            <Text style={styles.serviceTitle} numberOfLines={2}>
+                            <Text style={[styles.serviceTitle, { color: colors.textDark }]} numberOfLines={2}>
                               {item.title || item.serviceName || 'Dịch vụ sửa chữa'}
                             </Text>
 
                             <View style={styles.metaRow}>
-                              <Ionicons name="time-outline" size={13} color="#64748B" style={{ marginRight: 4 }} />
-                              <Text style={styles.metaText} numberOfLines={1}>
+                              <Ionicons name="time-outline" size={13} color={colors.textSub} style={{ marginRight: 4 }} />
+                              <Text style={[styles.metaText, { color: colors.textSub }]} numberOfLines={1}>
                                 {item.scheduledAt || 'Cần thợ gấp'}
                               </Text>
                             </View>
 
                             <View style={styles.metaRow}>
-                              <Ionicons name="location-outline" size={13} color="#94A3B8" style={{ marginRight: 4 }} />
-                              <Text style={styles.addressText} numberOfLines={1}>
+                              <Ionicons name="location-outline" size={13} color={colors.textMuted} style={{ marginRight: 4 }} />
+                              <Text style={[styles.addressText, { color: colors.textMuted }]} numberOfLines={1}>
                                 {item.addressText || '606/20, Hiệp Bình, Hồ Chí Minh'}
                               </Text>
                             </View>
@@ -287,7 +276,7 @@ export default function OrderHistoryScreen() {
 
                           {/* Cột phải: Giá tiền & Status Pill */}
                           <View style={styles.rightColumn}>
-                            <Text style={styles.priceAmount}>
+                            <Text style={[styles.priceAmount, { color: colors.textDark }]}>
                               {item.price ? `${Number(item.price).toLocaleString('vi-VN')} đ` : 'Báo giá sau'}
                             </Text>
 
@@ -328,7 +317,7 @@ export default function OrderHistoryScreen() {
                         </TouchableOpacity>
 
                         {/* Đường kẻ phân cách giữa các item cùng ngày */}
-                        {!isLast && <View style={styles.itemDivider} />}
+                        {!isLast && <View style={[styles.itemDivider, { backgroundColor: colors.divider }]} />}
                       </React.Fragment>
                     );
                   })}
@@ -337,13 +326,13 @@ export default function OrderHistoryScreen() {
             ))
           ) : (
             <View nativeID="orders-empty-container" style={styles.emptyContainer}>
-              <View style={styles.emptyIconBox}>
-                <Ionicons name="receipt-outline" size={44} color="#94A3B8" />
+              <View style={[styles.emptyIconBox, { backgroundColor: colors.surfaceMuted }]}>
+                <Ionicons name="receipt-outline" size={44} color={colors.textMuted} />
               </View>
-              <Text style={styles.emptyTitle}>
+              <Text style={[styles.emptyTitle, { color: colors.textDark }]}>
                 {activeTab === 'ordered' ? 'Chưa có đơn hàng nào' : 'Chưa có đơn hoàn thành'}
               </Text>
-              <Text style={styles.emptySub}>
+              <Text style={[styles.emptySub, { color: colors.textSub }]}>
                 {activeTab === 'ordered'
                   ? 'Mọi yêu cầu đặt thợ của bạn sẽ được lưu trữ và theo dõi tại đây'
                   : 'Lịch sử các công việc đã thực hiện thành công sẽ lưu tại đây'}

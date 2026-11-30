@@ -1,3 +1,4 @@
+import '../src/features/availability/backgroundAvailability';
 import 'react-native-get-random-values';
 import React, { useEffect } from 'react';
 import { Stack, usePathname } from 'expo-router';

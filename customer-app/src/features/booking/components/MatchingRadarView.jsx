@@ -2,7 +2,7 @@
  * MatchingRadarView — Uber-style pulse radar for worker matching
  * Full-screen overlay with concentric pulse rings, countdown timer, and cancel button
  */
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useMemo } from 'react';
 import {
   View,
   Text,
@@ -13,6 +13,7 @@ import {
   Dimensions,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { useAppTheme } from '../../../theme';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 const RADAR_SIZE = SCREEN_WIDTH * 0.65;
@@ -23,6 +24,8 @@ export default function MatchingRadarView({
   address,
   onCancel,
 }) {
+  const { colors } = useAppTheme();
+  const styles = useMemo(() => createStyles(colors), [colors]);
   // ─── Pulse Animations ──────────────────────────────────────────────
   const pulse1 = useRef(new Animated.Value(0)).current;
   const pulse2 = useRef(new Animated.Value(0)).current;
@@ -101,7 +104,7 @@ export default function MatchingRadarView({
   const minutes = Math.floor(remainingSeconds / 60);
   const seconds = remainingSeconds % 60;
   const timeDisplay = `${minutes}:${seconds.toString().padStart(2, '0')}`;
-  const progress = remainingSeconds / 120;
+  const progress = Math.max(0, Math.min(1, remainingSeconds / 120));
 
   // Interpolations
   const makePulseStyle = (animValue) => ({
@@ -125,7 +128,7 @@ export default function MatchingRadarView({
   });
 
   return (
-    <View style={styles.container}>
+    <View nativeID="matching-radar-container" style={styles.container}>
       {/* Background gradient overlay */}
       <View style={styles.bgOverlay} />
 
@@ -194,19 +197,21 @@ export default function MatchingRadarView({
         <View style={styles.progressBarTrack}>
           <View style={[styles.progressBarFill, { width: `${progress * 100}%` }]} />
         </View>
-        <Text style={styles.searchingTitle}>Đang quét tìm thợ gần bạn...</Text>
+        <Text style={styles.searchingTitle}>
+          {remainingSeconds === 0 ? 'Đang cập nhật kết quả tìm thợ...' : 'Đang quét tìm thợ gần bạn...'}
+        </Text>
         <Text style={styles.searchingSub}>
-          Hệ thống đang phát tín hiệu tới các thợ trong bán kính 5km
+          Đang tìm thợ đang nhận đơn và phù hợp với dịch vụ của bạn.
         </Text>
 
         {/* Order details card */}
         <View style={styles.detailsCard}>
           <View style={styles.detailRow}>
-            <Ionicons name="construct-outline" size={16} color="#0F172A" />
+            <Ionicons name="construct-outline" size={16} color={colors.primary} />
             <Text style={styles.detailText} numberOfLines={1}>{serviceName}</Text>
           </View>
           <View style={styles.detailRow}>
-            <Ionicons name="location-outline" size={16} color="#0F172A" />
+            <Ionicons name="location-outline" size={16} color={colors.primary} />
             <Text style={styles.detailText} numberOfLines={1}>{address}</Text>
           </View>
         </View>
@@ -214,7 +219,7 @@ export default function MatchingRadarView({
 
       {/* Cancel button */}
       <View style={styles.bottomSection}>
-        <TouchableOpacity style={styles.cancelBtn} onPress={onCancel} activeOpacity={0.85}>
+        <TouchableOpacity accessibilityRole="button" style={styles.cancelBtn} onPress={onCancel} activeOpacity={0.85}>
           <Text style={styles.cancelBtnText}>Hủy tìm kiếm</Text>
         </TouchableOpacity>
       </View>
@@ -222,10 +227,10 @@ export default function MatchingRadarView({
   );
 }
 
-const styles = StyleSheet.create({
+const createStyles = (colors) => StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: colors.bg,
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingTop: 60,
@@ -233,7 +238,7 @@ const styles = StyleSheet.create({
   },
   bgOverlay: {
     ...StyleSheet.absoluteFillObject,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: colors.bg,
   },
   // ─── Top ─────────────────────────────────────────────────────────
   topSection: {
@@ -243,7 +248,7 @@ const styles = StyleSheet.create({
   statusBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#F0FDF4',
+    backgroundColor: colors.emeraldLight,
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 20,
@@ -253,12 +258,12 @@ const styles = StyleSheet.create({
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: '#22C55E',
+    backgroundColor: colors.emerald,
   },
   statusText: {
     fontSize: 13,
     fontWeight: '600',
-    color: '#166534',
+    color: colors.emerald,
   },
   // ─── Radar ───────────────────────────────────────────────────────
   radarContainer: {
@@ -270,7 +275,7 @@ const styles = StyleSheet.create({
   pulseRing: {
     position: 'absolute',
     borderWidth: 1.5,
-    borderColor: '#0284C7',
+    borderColor: colors.primary,
     backgroundColor: 'transparent',
   },
   scanLine: {
@@ -282,17 +287,17 @@ const styles = StyleSheet.create({
     width: 10,
     height: 10,
     borderRadius: 5,
-    backgroundColor: '#0284C7',
+    backgroundColor: colors.primary,
     marginTop: -5,
   },
   centerDot: {
     width: 64,
     height: 64,
     borderRadius: 32,
-    backgroundColor: '#0284C7',
+    backgroundColor: colors.primaryDeep,
     justifyContent: 'center',
     alignItems: 'center',
-    shadowColor: '#0284C7',
+    shadowColor: colors.primary,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.35,
     shadowRadius: 12,
@@ -307,14 +312,14 @@ const styles = StyleSheet.create({
   countdownText: {
     fontSize: 40,
     fontWeight: '800',
-    color: '#0284C7',
+    color: colors.primary,
     letterSpacing: 2,
     fontVariant: ['tabular-nums'],
   },
   progressBarTrack: {
     width: '60%',
     height: 3,
-    backgroundColor: '#E2E8F0',
+    backgroundColor: colors.border,
     borderRadius: 2,
     marginTop: 12,
     marginBottom: 20,
@@ -322,31 +327,31 @@ const styles = StyleSheet.create({
   },
   progressBarFill: {
     height: '100%',
-    backgroundColor: '#0284C7',
+    backgroundColor: colors.primary,
     borderRadius: 2,
   },
   searchingTitle: {
     fontSize: 17,
     fontWeight: '700',
-    color: '#0F172A',
+    color: colors.textDark,
     marginBottom: 6,
     textAlign: 'center',
   },
   searchingSub: {
     fontSize: 13,
-    color: '#64748B',
+    color: colors.textSub,
     textAlign: 'center',
     lineHeight: 18,
     marginBottom: 20,
   },
   detailsCard: {
     width: '100%',
-    backgroundColor: '#F8FAFC',
+    backgroundColor: colors.surface,
     borderRadius: 14,
     padding: 14,
     gap: 10,
     borderWidth: 1,
-    borderColor: '#F1F5F9',
+    borderColor: colors.border,
   },
   detailRow: {
     flexDirection: 'row',
@@ -356,7 +361,7 @@ const styles = StyleSheet.create({
   detailText: {
     flex: 1,
     fontSize: 13,
-    color: '#334155',
+    color: colors.textBody,
     fontWeight: '500',
   },
   // ─── Bottom ──────────────────────────────────────────────────────
@@ -368,15 +373,15 @@ const styles = StyleSheet.create({
     width: '100%',
     height: 52,
     borderRadius: 14,
-    backgroundColor: '#F8FAFC',
+    backgroundColor: colors.surface,
     borderWidth: 1.5,
-    borderColor: '#E2E8F0',
+    borderColor: colors.border,
     justifyContent: 'center',
     alignItems: 'center',
   },
   cancelBtnText: {
     fontSize: 15,
     fontWeight: '700',
-    color: '#64748B',
+    color: colors.textSub,
   },
 });

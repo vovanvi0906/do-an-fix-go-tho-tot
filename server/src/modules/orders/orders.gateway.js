@@ -45,6 +45,7 @@ export class OrderGateway {
     // Map lưu vết thời điểm gửi GPS gần nhất của thợ (để throttle 3s)
     // Key: `${clientId}:${orderId}` -> Value: timestamp (ms)
     this.throttleMap = new Map();
+    this.workerSockets = new Map();
   }
 
   afterInit(server) {
@@ -128,7 +129,11 @@ export class OrderGateway {
     this.logger.log(`🟢 [Socket Connected] Client ID: ${client.id} on /orders`);
     if (!client.data?.actor) { client.disconnect(true); return; }
     client.join(`user:${client.data.actor.id}`);
-    if (client.data.actor.role === 'WORKER' && client.data.actor.workerProfile) client.join(`worker:${client.data.actor.workerProfile.id}`);
+    if (client.data.actor.role === 'WORKER' && client.data.actor.workerProfile) {
+      const workerId = client.data.actor.workerProfile.id;
+      client.join(`worker:${workerId}`);
+      this.trackWorkerConnect(workerId, client.id);
+    }
     client.authExpiryTimer = setTimeout(() => client.disconnect(true), Math.max(0, client.data.tokenExpiresAt - Date.now()));
     client.orderRooms = new Set();
   }
@@ -136,6 +141,9 @@ export class OrderGateway {
   handleDisconnect(client) {
     clearTimeout(client.authExpiryTimer);
     this.logger.log(`🔴 [Socket Disconnected] Client ID: ${client.id}`);
+    if (client.data?.actor?.role === 'WORKER' && client.data?.actor?.workerProfile?.id) {
+      this.trackWorkerDisconnect(client.data.actor.workerProfile.id, client.id);
+    }
 
     // Dọn dẹp bộ nhớ throttle liên quan đến client này để tránh Memory Leak
     for (const key of this.throttleMap.keys()) {
@@ -147,6 +155,21 @@ export class OrderGateway {
     if (client.orderRooms) {
       client.orderRooms.clear();
     }
+  }
+
+  // Availability is a worker choice, independent from a transient socket connection.
+  trackWorkerConnect(workerId, socketId) {
+    if (!workerId) return;
+    if (!this.workerSockets.has(workerId)) this.workerSockets.set(workerId, new Set());
+    this.workerSockets.get(workerId).add(socketId);
+  }
+
+  trackWorkerDisconnect(workerId, socketId) {
+    if (!workerId) return;
+    const sockets = this.workerSockets.get(workerId);
+    if (!sockets) return;
+    sockets.delete(socketId);
+    if (!sockets.size) this.workerSockets.delete(workerId);
   }
 
   // ==========================================
@@ -271,6 +294,7 @@ export class OrderGateway {
 
     await this.prisma.workerProfile.update({ where: { id: workerId }, data: { currentLat: parsedLat, currentLng: parsedLng } });
     this.emitWorkerLocationUpdate(orderId, parsedLat, parsedLng);
+    this.emitNearbyWorkersChanged({ workerId, isOnline: true, lat: parsedLat, lng: parsedLng });
 
     return {
       status: 'ok',
@@ -279,6 +303,48 @@ export class OrderGateway {
       lng: parsedLng,
       timestamp: new Date().toISOString(),
     };
+  }
+
+  /**
+   * Thợ đang bật trực tuyến gửi GPS định kỳ khi chưa có đơn để bản đồ khách cập nhật realtime
+   */
+  @SubscribeMessage('worker:presence_location')
+  @Bind(ConnectedSocket(), MessageBody())
+  async handleWorkerPresenceLocation(client, data) {
+    const actor = await this.authenticate(client);
+    if (actor.role !== 'WORKER' || !actor.workerProfile?.id) {
+      throw new WsException('FORBIDDEN');
+    }
+    const { lat, lng } = data || {};
+    const parsedLat = parseFloat(lat);
+    const parsedLng = parseFloat(lng);
+    if (!Number.isFinite(parsedLat) || Math.abs(parsedLat) > 90 || !Number.isFinite(parsedLng) || Math.abs(parsedLng) > 180) {
+      return { status: 'error', message: 'Tọa độ GPS không hợp lệ' };
+    }
+
+    const workerId = actor.workerProfile.id;
+    const throttleKey = `presence:${workerId}`;
+    const now = Date.now();
+    const last = this.throttleMap.get(throttleKey) || 0;
+    if (now - last < 5000) {
+      return { status: 'throttled', retryAfterMs: 5000 - (now - last) };
+    }
+    this.throttleMap.set(throttleKey, now);
+
+    const profile = await this.prisma.workerProfile.findUnique({
+      where: { id: workerId },
+      select: { isOnline: true },
+    });
+    if (!profile?.isOnline) {
+      return { status: 'ignored', message: 'Thợ đang ngoại tuyến' };
+    }
+
+    await this.prisma.workerProfile.update({
+      where: { id: workerId },
+      data: { currentLat: parsedLat, currentLng: parsedLng },
+    });
+    this.emitNearbyWorkersChanged({ workerId, isOnline: true, lat: parsedLat, lng: parsedLng });
+    return { status: 'ok', workerId, lat: parsedLat, lng: parsedLng, timestamp: new Date().toISOString() };
   }
 
   // ==========================================
@@ -346,6 +412,17 @@ export class OrderGateway {
     if (this.server) {
       this.server.to(roomName).emit('worker:location_update', payload);
     }
+  }
+
+  /**
+   * Server -> Client: workers:nearby_changed { workerId, userId, isOnline, lat, lng, timestamp }
+   */
+  emitNearbyWorkersChanged(payload = {}) {
+    if (!this.server) return;
+    this.server.emit('workers:nearby_changed', {
+      ...payload,
+      timestamp: new Date().toISOString(),
+    });
   }
 
   /**

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import FaceReviewPanel from './FaceReviewPanel';
 import {
   X,
@@ -166,6 +167,10 @@ export default function WorkerDetailModal({ isOpen, onClose, worker }) {
             )}
           </div>
         </div>
+
+        {isApproved && <Link to={`/admin/worker-services?workerId=${encodeURIComponent(worker.id)}`} onClick={onClose} className="flex items-center justify-center gap-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm py-3 px-4 transition-colors">
+          <Wrench className="w-4 h-4" />Duyệt dịch vụ đăng ký của thợ
+        </Link>}
 
         <FaceReviewPanel key={worker.id} workerId={worker.id} />
 

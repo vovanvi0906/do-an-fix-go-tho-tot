@@ -13,6 +13,7 @@ import {
   BrainCircuit,
   LifeBuoy,
   BadgeCheck,
+  MessageSquarePlus,
 } from 'lucide-react';
 
 /**
@@ -42,7 +43,7 @@ export const adminMenuConfig = [
   },
   {
     id: 'worker-services',
-    title: 'Yêu Cầu Đăng Ký Dịch Vụ',
+    title: 'Duyệt dịch vụ thợ',
     path: '/admin/worker-services',
     icon: BadgeCheck,
   },
@@ -87,6 +88,12 @@ export const adminMenuConfig = [
     title: 'Quản Lý Hỗ Trợ',
     path: '/admin/support',
     icon: LifeBuoy,
+  },
+  {
+    id: 'feedback',
+    title: 'Quản Lý Góp Ý',
+    path: '/admin/feedback',
+    icon: MessageSquarePlus,
   },
   {
     id: 'reports',

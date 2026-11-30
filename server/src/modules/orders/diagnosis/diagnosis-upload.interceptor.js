@@ -8,6 +8,7 @@ import { FileInterceptor } from '@nestjs/platform-express';
 import { Readable } from 'node:stream';
 import { performance } from 'node:perf_hooks';
 import { incidentStorage } from '../../../config/cloudinary.config';
+import { cropBufferToFocus } from './crop-focus-image';
 
 const MAX_BYTES = 10 * 1024 * 1024;
 export function validateDiagnosisImage(buffer, mime) {
@@ -114,11 +115,13 @@ export class DiagnosisImageStorage {
       bytes += chunk.length;
       if (bytes <= MAX_BYTES) chunks.push(chunk);
     });
-    file.stream.on('end', () => {
+    file.stream.on('end', async () => {
       if (finished) return;
       try {
-        const buffer = Buffer.concat(chunks);
-        validateDiagnosisImage(buffer, file.mimetype);
+        const rawBuffer = Buffer.concat(chunks);
+        validateDiagnosisImage(rawBuffer, file.mimetype);
+        const buffer = await cropBufferToFocus(rawBuffer, file.mimetype, req.body?.focusBox);
+        if (finished) return;
         this.storage._handleFile(
           req,
           { ...file, stream: Readable.from(buffer) },

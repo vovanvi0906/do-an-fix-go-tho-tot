@@ -5,7 +5,6 @@ import {
   TextInput,
   TouchableOpacity,
   StyleSheet,
-  SafeAreaView,
   ScrollView,
   Platform,
   Image,
@@ -14,6 +13,7 @@ import {
   TouchableWithoutFeedback,
   ActivityIndicator,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
@@ -27,6 +27,7 @@ import {
 import * as ImagePicker from 'expo-image-picker';
 import { useAuth } from '../../../src/features/auth';
 import { otpService } from '../../../src/features/auth/services/otpService';
+import { useAppTheme } from '../../../src/theme';
 
 const COLORS = {
   primary: '#0084FF',
@@ -46,6 +47,7 @@ const COLORS = {
 export default function EditCustomerProfileScreen() {
   const router = useRouter();
   const params = useLocalSearchParams();
+  const { colors, isDark } = useAppTheme();
   const { user, updateUser, uploadAvatar, updatePhone, refreshProfile } = useAuth();
   const [isSendingOtp, setIsSendingOtp] = useState(false);
   const [actionModal, setActionModal] = useState({ visible: false, type: 'email' });
@@ -320,22 +322,22 @@ export default function EditCustomerProfileScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.safeArea}>
-      <StatusBar style="dark" />
+    <SafeAreaView style={[styles.safeArea, { backgroundColor: colors.canvas }]} edges={['top']}>
+      <StatusBar style={isDark ? 'light' : 'dark'} />
 
       {/* ═════════════════════════════════════════════════════════════════════
           HEADER: Nút đóng ✕ & Tiêu đề "Chỉnh sửa thông tin"
          ═════════════════════════════════════════════════════════════════════ */}
-      <View style={styles.headerBar}>
+      <View style={[styles.headerBar, { backgroundColor: colors.surface, borderBottomColor: colors.border }]}>
         <TouchableOpacity
           style={styles.closeBtn}
           onPress={() => router.back()}
           activeOpacity={0.7}
         >
-          <Ionicons name="close" size={24} color={COLORS.textDark} />
+          <Ionicons name="close" size={24} color={colors.textDark} />
         </TouchableOpacity>
 
-        <Text style={styles.headerTitle}>Chỉnh sửa thông tin</Text>
+        <Text style={[styles.headerTitle, { color: colors.textDark }]}>Chỉnh sửa thông tin</Text>
 
         <View style={styles.headerRightSpacer} />
       </View>
@@ -389,7 +391,7 @@ export default function EditCustomerProfileScreen() {
         {/* ═════════════════════════════════════════════════════════════════════
             FIELDS LIST: Họ, Tên, Số điện thoại, Email (Figma Style)
            ═════════════════════════════════════════════════════════════════════ */}
-        <View style={styles.fieldsCard}>
+        <View style={[styles.fieldsCard, { backgroundColor: colors.surface, borderColor: colors.border }]}>
           {/* Field 1: Họ */}
           <TouchableOpacity
             style={styles.fieldRow}
@@ -402,13 +404,13 @@ export default function EditCustomerProfileScreen() {
             }
           >
             <View style={styles.fieldLeft}>
-              <Text style={styles.fieldLabel}>Họ</Text>
-              <Text style={styles.fieldValue}>{surname}</Text>
+              <Text style={[styles.fieldLabel, { color: colors.textSub }]}>Họ</Text>
+              <Text style={[styles.fieldValue, { color: colors.textDark }]}>{surname}</Text>
             </View>
-            <Ionicons name="chevron-forward" size={20} color="#94A3B8" />
+            <Ionicons name="chevron-forward" size={20} color={colors.textMuted} />
           </TouchableOpacity>
 
-          <View style={styles.divider} />
+          <View style={[styles.divider, { backgroundColor: colors.divider }]} />
 
           {/* Field 2: Tên */}
           <TouchableOpacity
@@ -422,13 +424,13 @@ export default function EditCustomerProfileScreen() {
             }
           >
             <View style={styles.fieldLeft}>
-              <Text style={styles.fieldLabel}>Tên</Text>
-              <Text style={styles.fieldValue}>{firstName}</Text>
+              <Text style={[styles.fieldLabel, { color: colors.textSub }]}>Tên</Text>
+              <Text style={[styles.fieldValue, { color: colors.textDark }]}>{firstName}</Text>
             </View>
-            <Ionicons name="chevron-forward" size={20} color="#94A3B8" />
+            <Ionicons name="chevron-forward" size={20} color={colors.textMuted} />
           </TouchableOpacity>
 
-          <View style={styles.divider} />
+          <View style={[styles.divider, { backgroundColor: colors.divider }]} />
 
           {/* Field 3: Số điện thoại */}
           <TouchableOpacity
@@ -445,10 +447,11 @@ export default function EditCustomerProfileScreen() {
             }}
           >
             <View style={styles.fieldLeft}>
-              <Text style={styles.fieldLabel}>Số điện thoại</Text>
+              <Text style={[styles.fieldLabel, { color: colors.textSub }]}>Số điện thoại</Text>
               <Text
                 style={[
                   styles.fieldValue,
+                  { color: colors.textDark },
                   !hasPhone && styles.fieldValueUnset,
                 ]}
               >
@@ -475,13 +478,13 @@ export default function EditCustomerProfileScreen() {
             </View>
           </TouchableOpacity>
 
-          <View style={styles.divider} />
+          <View style={[styles.divider, { backgroundColor: colors.divider }]} />
 
           {/* Field 4: Email */}
           <View style={styles.emailFieldContainer}>
             <View style={styles.emailHeaderRow}>
               <View style={styles.emailHeaderLeft}>
-                <Text style={styles.fieldLabel}>Email</Text>
+                <Text style={[styles.fieldLabel, { color: colors.textSub }]}>Email</Text>
                 <View
                   style={[
                     styles.badgePill,
@@ -523,7 +526,8 @@ export default function EditCustomerProfileScreen() {
               <Text
                 style={[
                   styles.emailValueFullWidth,
-                  !email && styles.fieldValueUnset,
+                  { color: colors.textDark },
+                  !email && [styles.fieldValueUnset, { color: colors.textMuted }],
                   { flex: 1 },
                 ]}
                 numberOfLines={1}
@@ -536,7 +540,7 @@ export default function EditCustomerProfileScreen() {
                 hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
                 style={{ paddingLeft: 8 }}
               >
-                <Text style={styles.changeEmailText}>
+                <Text style={[styles.changeEmailText, { color: colors.primary }]}>
                   {email ? 'Thay đổi' : 'Thêm email'}
                 </Text>
               </TouchableOpacity>

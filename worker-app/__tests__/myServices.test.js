@@ -92,7 +92,10 @@ it('Registration keeps selection across categories, blocks duplicates and submit
   expect(apiClient.post).toHaveBeenCalledTimes(1);
   expect(apiClient.post).toHaveBeenCalledWith('/workers/me/service-requests', { serviceIds: ['s2', 's3'] });
   await act(async () => resolve({ requestedCount: 2, status: 'PENDING' }));
-  expect(Alert.alert).toHaveBeenCalledWith('Đã gửi đăng ký', expect.stringContaining('chờ quản trị viên'));
+  await waitFor(() => expect(ui.getByText('Đã gửi đăng ký dịch vụ')).toBeTruthy());
+  expect(ui.getByText(/2 dịch vụ đang chờ quản trị viên xét duyệt/)).toBeTruthy();
+  expect(ui.getByText('✓ Sửa chữa máy lạnh')).toBeTruthy();
+  fireEvent.press(ui.getByText('Xem dịch vụ của tôi'));
   expect(mockBack).toHaveBeenCalled();
 });
 
@@ -137,7 +140,7 @@ test('searches registered services without accents and combines category with st
   expect(ui.queryByText('Sửa máy giặt')).toBeNull();
   expect(ui.getByText('Vệ sinh máy lạnh')).toBeTruthy();
   fireEvent.press(ui.getByText('Nhóm dịch vụ'));
-  fireEvent.press(ui.getByText('Điện lạnh'));
+  fireEvent.press(ui.UNSAFE_getByProps({ nativeID: 'my-services-category-c1' }));
   fireEvent.changeText(ui.getByLabelText('Tìm kiếm dịch vụ'), 'khong co dich vu');
   expect(ui.getByText('Không tìm thấy dịch vụ')).toBeTruthy();
 });

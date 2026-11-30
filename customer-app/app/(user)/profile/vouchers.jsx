@@ -5,13 +5,14 @@ import {
   TextInput,
   TouchableOpacity,
   StyleSheet,
-  SafeAreaView,
   ScrollView,
   Alert,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
+import { useAppTheme } from '../../../src/theme';
 import {
   useFonts,
   Inter_400Regular,
@@ -41,6 +42,7 @@ const COLORS = {
 
 export default function VouchersScreen() {
   const router = useRouter();
+  const { colors, isDark } = useAppTheme();
 
   // ─── Font Loading ──────────────────────────────────────────────────────────
   const [fontsLoaded] = useFonts({
@@ -185,21 +187,21 @@ export default function VouchersScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.safeArea}>
-      <StatusBar style="dark" />
+    <SafeAreaView style={[styles.safeArea, { backgroundColor: colors.canvas }]} edges={['top']}>
+      <StatusBar style={isDark ? 'light' : 'dark'} />
 
       {/* ═════════════════════════════════════════════════════════════════════
           HEADER BAR: Nút quay lại ← & Tiêu đề "Ưu đãi của tôi"
          ═════════════════════════════════════════════════════════════════════ */}
-      <View style={styles.headerBar}>
+      <View style={[styles.headerBar, { backgroundColor: colors.surface, borderBottomColor: colors.border }]}>
         <TouchableOpacity
           style={styles.backBtn}
           onPress={() => router.back()}
           activeOpacity={0.7}
         >
-          <Ionicons name="arrow-back" size={22} color={COLORS.textDark} />
+          <Ionicons name="arrow-back" size={22} color={colors.textDark} />
         </TouchableOpacity>
-        <Text style={styles.headerTitle}>Ưu đãi của tôi</Text>
+        <Text style={[styles.headerTitle, { color: colors.textDark }]}>Ưu đãi của tôi</Text>
         <View style={styles.headerRightSpacer} />
       </View>
 
@@ -210,14 +212,14 @@ export default function VouchersScreen() {
         {/* ═════════════════════════════════════════════════════════════════════
             KHUNG NHẬP MÃ KHUYẾN MÃI (Top Promo Input Box)
            ═════════════════════════════════════════════════════════════════════ */}
-        <View style={styles.promoInputCard}>
+        <View style={[styles.promoInputCard, { backgroundColor: colors.surface, borderColor: colors.border }]}>
           <View style={styles.promoInputRow}>
-            <View style={styles.inputInnerWrapper}>
-              <Ionicons name="ticket-outline" size={20} color={COLORS.primary} style={{ marginRight: 8 }} />
+            <View style={[styles.inputInnerWrapper, { backgroundColor: colors.inputBg, borderColor: colors.border }]}>
+              <Ionicons name="ticket-outline" size={20} color={colors.primary} style={{ marginRight: 8 }} />
               <TextInput
-                style={styles.promoTextInput}
+                style={[styles.promoTextInput, { color: colors.textDark }]}
                 placeholder="Nhập mã khuyến mãi"
-                placeholderTextColor={COLORS.textSub}
+                placeholderTextColor={colors.textSub}
                 value={promoCodeInput}
                 onChangeText={setPromoCodeInput}
                 autoCapitalize="characters"
@@ -253,7 +255,8 @@ export default function VouchersScreen() {
                 key={tab.id}
                 style={[
                   styles.tabPill,
-                  isActive && styles.tabPillActive,
+                  { backgroundColor: colors.surface, borderColor: colors.border },
+                  isActive && [styles.tabPillActive, { backgroundColor: colors.primary, borderColor: colors.primary }],
                 ]}
                 onPress={() => setActiveTab(tab.id)}
                 activeOpacity={0.7}
@@ -261,6 +264,7 @@ export default function VouchersScreen() {
                 <Text
                   style={[
                     styles.tabPillText,
+                    { color: colors.textSub },
                     isActive && styles.tabPillTextActive,
                   ]}
                 >
@@ -279,7 +283,7 @@ export default function VouchersScreen() {
             currentVoucherList.map((v) => {
               const isHistory = activeTab === 'history';
               return (
-                <View key={v.id} style={[styles.ticketCard, isHistory && styles.ticketCardDisabled]}>
+                <View key={v.id} style={[styles.ticketCard, { backgroundColor: colors.surface, borderColor: colors.border }, isHistory && styles.ticketCardDisabled]}>
                   {/* Phần bên trái: Badge + Tiêu đề + Hạn dùng */}
                   <View style={styles.ticketLeft}>
                     <View style={styles.ticketTopRow}>
@@ -293,19 +297,19 @@ export default function VouchersScreen() {
                           {v.badge}
                         </Text>
                       </View>
-                      <Text style={styles.codePill}>{v.code}</Text>
+                      <Text style={[styles.codePill, { backgroundColor: colors.surfaceMuted, color: colors.textDark, borderColor: colors.border }]}>{v.code}</Text>
                     </View>
 
-                    <Text style={styles.voucherTitle}>{v.title}</Text>
-                    <Text style={styles.voucherDesc}>{v.description}</Text>
-                    <Text style={styles.voucherExpiry}>{v.expiry}</Text>
+                    <Text style={[styles.voucherTitle, { color: colors.textDark }]}>{v.title}</Text>
+                    <Text style={[styles.voucherDesc, { color: colors.textSub }]}>{v.description}</Text>
+                    <Text style={[styles.voucherExpiry, { color: colors.textMuted }]}>{v.expiry}</Text>
                   </View>
 
                   {/* Đường cắt vé / Răng cưa khuyết tròn */}
                   <View style={styles.ticketDividerContainer}>
-                    <View style={styles.cutoutTop} />
-                    <View style={styles.dashedLine} />
-                    <View style={styles.cutoutBottom} />
+                    <View style={[styles.cutoutTop, { backgroundColor: colors.canvas, borderColor: colors.border }]} />
+                    <View style={[styles.dashedLine, { borderColor: colors.border }]} />
+                    <View style={[styles.cutoutBottom, { backgroundColor: colors.canvas, borderColor: colors.border }]} />
                   </View>
 
                   {/* Phần bên phải: Nút "Dùng ngay" */}

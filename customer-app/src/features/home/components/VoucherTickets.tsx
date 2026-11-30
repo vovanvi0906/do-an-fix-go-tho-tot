@@ -15,6 +15,7 @@ import {
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import type { VoucherItem } from '../types/home.types';
+import { useAppTheme } from '../../../theme';
 
 interface VoucherTicketsProps {
   vouchers: VoucherItem[];
@@ -30,13 +31,14 @@ export default function VoucherTickets({
   onClaimVoucher,
   onOpenWallet,
 }: VoucherTicketsProps) {
+  const { colors } = useAppTheme();
   return (
     <View nativeID="home-voucher-section" style={styles.container}>
       {/* ── 1. Header Row ─────────────────────────────────────── */}
       <View nativeID="home-voucher-header" style={styles.headerRow}>
         <View style={styles.titleGroup}>
           <Ionicons name="pricetag" size={16} color="#EA580C" style={{ marginRight: 6 }} />
-          <Text style={styles.title}>Ưu đãi dành cho bạn</Text>
+          <Text style={[styles.title, { color: colors.textDark }]}>Ưu đãi dành cho bạn</Text>
         </View>
 
         {onOpenWallet && (
@@ -77,9 +79,9 @@ export default function VoucherTickets({
                 style={styles.ticketCard}
               >
                 {/* Left semi-circle cutout notch */}
-                <View style={styles.leftNotch} />
+                <View style={[styles.leftNotch, { backgroundColor: colors.bg }]} />
                 {/* Right semi-circle cutout notch */}
-                <View style={styles.rightNotch} />
+                <View style={[styles.rightNotch, { backgroundColor: colors.bg }]} />
 
                 {/* Left Info Group */}
                 <View style={styles.ticketLeftInfo}>

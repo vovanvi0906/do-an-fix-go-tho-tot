@@ -14,6 +14,7 @@ jest.mock('expo-router', () => ({
   useFocusEffect: cb => require('react').useEffect(cb, [cb]),
 }));
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
+jest.mock('../src/features/availability/backgroundAvailability', () => ({ prepareBackgroundAvailability: jest.fn(async () => {}), startBackgroundAvailability: jest.fn(async () => true), stopBackgroundAvailability: jest.fn(async () => {}) }));
 jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(), getCurrentPositionAsync: jest.fn(), Accuracy: { High: 1 } }));
 jest.mock('expo-image-picker', () => ({}));
 jest.mock('../src/features/auth', () => ({ useAuth: () => ({ user: { id: 'worker-1' } }) }));
@@ -93,4 +94,16 @@ it('AC-03 goes online without Daily proof and without starting any face session'
   await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
   expect(apiClient.get).not.toHaveBeenCalledWith('/workers/me/face/status');
   expect(apiClient.patch).toHaveBeenCalledWith('/workers/status', { isOnline: true, lat: 10, lng: 106 });
+});
+
+
+it('keeps online UI while a reconnect refresh is still loading', async () => {
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });
+  const ui = render(<WorkerDashboardScreen />);
+  await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
+  apiClient.get.mockImplementation(() => new Promise(() => {}));
+  const reconnects = socketService.on.mock.calls.filter(([event]) => event === 'connect').map(([, handler]) => handler);
+  act(() => { reconnects.forEach(handler => { void handler(); }); });
+  expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy();
 });

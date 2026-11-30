@@ -26,6 +26,21 @@ class ThresholdTests(unittest.TestCase):
     def test_low_spoof_and_invalid_scores_never_pass(self):
         self.assertEqual(self.provider(.2).decide_measurement(Measurement(.2,.8)).decision,'FAIL')
         self.assertEqual(self.provider().decide_measurement(Measurement(float('nan'),.1)).decision,'INCONCLUSIVE')
+    def test_revised_experimental_boundary_keeps_lower_scores_rejected(self):
+        # Numeric regression only; this is not a PAD accuracy evaluation.
+        p=ThresholdMn3Pad('/unused',.80,model=Mock(error=None))
+        self.assertEqual(p.decide_measurement(Measurement(.83206,.16794)).decision,'PASS')
+        self.assertEqual(p.decide_measurement(Measurement(.80,.20)).decision,'PASS')
+        self.assertEqual(p.decide_measurement(Measurement(.799,.201)).decision,'FAIL')
+        self.assertEqual(p.decide_measurement(Measurement(.2,.8)).decision,'FAIL')
+        self.assertFalse(p.capabilities()['padEvaluated'])
+    def test_experimental_threshold_sixty_accepts_indoor_real_and_rejects_spoof(self):
+        p=ThresholdMn3Pad('/unused',.60,model=Mock(error=None))
+        self.assertEqual(p.decide_measurement(Measurement(.65,.35)).decision,'PASS')
+        self.assertEqual(p.decide_measurement(Measurement(.60,.40)).decision,'PASS')
+        self.assertEqual(p.decide_measurement(Measurement(.599,.401)).decision,'FAIL')
+        self.assertEqual(p.decide_measurement(Measurement(.2,.8)).decision,'FAIL')
+        self.assertEqual(configured_pad({'FACE_PAD_MODEL_PATH':'/unused','FACE_PAD_MODE':'experimental'}).threshold,.60)
     def test_missing_model_and_exceptions_do_not_pass(self):
         p=self.provider();p.model.error='PAD_MODEL_MISSING'
         self.assertFalse(p.capabilities()['padExperimentalReady'])

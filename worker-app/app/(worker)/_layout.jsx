@@ -1,4 +1,5 @@
 import React from 'react';
+import { WorkerBackgroundAvailability } from '../../src/features/availability/WorkerBackgroundAvailability';
 import { FaceLoginPrompt } from '../../src/features/face-verification/components/FaceLoginPrompt';
 import { Stack, Redirect } from 'expo-router';
 import { SupportNotificationListener } from '../../src/features/support';
@@ -22,6 +23,7 @@ export default function WorkerLayout() {
     </Stack>
     <FaceLoginPrompt key={`face-login-prompt:${user.id}`} />
     <SupportNotificationListener key={`support-listener:${user.id}`} userId={user.id} />
+    <WorkerBackgroundAvailability key={`background-availability:${user.id}`} userId={user.id} />
     <WorkerServiceNotificationListener key={`service-listener:${user.id}`} userId={user.id} />
     </>
   );

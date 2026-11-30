@@ -36,3 +36,16 @@ it('does not log request credentials when request setup fails', async () => {
     expect(JSON.stringify(log.mock.calls)).not.toContain('private-proof');
   } finally { log.mockRestore(); }
 });
+
+it('identifies an unreadable diagnosis image without logging its private path', async () => {
+  const spy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const cause = { code: 'ERR_NETWORK', message: 'Network Error',
+    config: { url: '/orders/diagnose-upload' },
+    request: { _response: 'Could not retrieve file for uri file:///private/photo.jpg' } };
+  try {
+    await expect(apiClient.interceptors.response.handlers[0].rejected(cause)).rejects.toMatchObject({
+      code: 'IMAGE_READ_FAILED', message: expect.stringContaining('Không đọc được ảnh'),
+    });
+    expect(JSON.stringify(spy.mock.calls)).not.toContain('/private/photo.jpg');
+  } finally { spy.mockRestore(); }
+});

@@ -79,6 +79,16 @@ apiClient.interceptors.response.use(
       return handleTokenRefresh(apiClient, originalRequest, onUnauthorizedCallback);
     }
 
+    if (
+      !status &&
+      error.code === 'ERR_NETWORK' &&
+      originalRequest &&
+      !originalRequest._networkRetry
+    ) {
+      originalRequest._networkRetry = true;
+      return apiClient(originalRequest);
+    }
+
     let message = 'Đã có lỗi xảy ra. Vui lòng thử lại sau!';
     if (status === 401) {
       message = 'Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại!';
@@ -106,6 +116,7 @@ apiClient.interceptors.response.use(
       url: error.config?.url,
       requestId: error.config?.metadata?.requestId,
       code: error.code,
+      hasNativeDetail: Boolean(error.request?._response),
     });
 
     const failure = new Error(message);

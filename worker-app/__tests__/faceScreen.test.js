@@ -43,6 +43,14 @@ it('order context stays distinct and returning cancels state', async () => {
   expect(mockBack).toHaveBeenCalled();
   expect(apiClient.post).not.toHaveBeenCalled();
 });
+it('hides first-time enrollment action when account is already enrolled', async () => {
+  mockParams = { orderId: 'synthetic-order' };
+  apiClient.get.mockResolvedValue({ enrollmentStatus: 'ENROLLED', canEnroll: false, canVerifyDaily: true, canVerifyOrder: true, canRequestReset: true });
+  const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByText('Xác thực trước công việc')).toBeTruthy());
+  expect(ui.queryByText('Đăng ký lần đầu')).toBeNull();
+  expect(ui.getByText('Cần cấp lại đăng ký?')).toBeTruthy();
+});
 it('offline status can retry', async () => {
   apiClient.get.mockRejectedValueOnce(new Error('offline'));
   const ui = render(<FaceScreen />);

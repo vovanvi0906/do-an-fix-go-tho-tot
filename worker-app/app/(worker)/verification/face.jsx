@@ -34,6 +34,11 @@ export default function FaceVerificationScreen() {
   const canCapture = (mode !== 'enrollment' || consent) && !hasOrderProof && ( mode === 'enrollment' ? flow.status?.canEnroll || canSaveConsentAndCapture : mode === 'reset' ? false : orderId ? flow.status?.canVerifyOrder : flow.status?.canVerifyDaily);
   const title = mode === 'reset' ? 'Cấp lại đăng ký khuôn mặt' : mode === 'enrollment' ? 'Đăng ký khuôn mặt' : orderId ? 'Xác thực trước công việc' : 'Check-in đầu ca';
   const leave = () => { flow.cancel(); router.back(); };
+  const retry = () => {
+    const retake = flow.result?.retryCapture === true;
+    flow.reset();
+    if (retake) void flow.takeSelfie(consent);
+  };
   const navigate = next => { flow.cancel(); setConsent(true); router.replace({ pathname: '/(worker)/verification/face', params: { mode: next, ...(orderId ? { orderId } : {}) } }); };
   const finishFlow = () => {
     flow.cancel();
@@ -88,13 +93,13 @@ export default function FaceVerificationScreen() {
           </TouchableOpacity> : <Text nativeID="face-reset-guidance" style={styles.message}>Không ghi đè mẫu đang có. Để đăng ký lại, hãy thu hồi và xóa mẫu cũ, sau đó vào Đăng ký lần đầu để lưu đồng ý và quét mẫu mới.</Text>}
           {flow.imageUri ? <TouchableOpacity nativeID="face-submit-button" accessibilityRole="button" disabled={flow.isAnalyzing} onPress={flow.verify} style={styles.primaryBtn}><Text style={styles.primaryBtnText}>{flow.isAnalyzing ? 'Đang xác thực…' : 'Gửi mẫu xác thực'}</Text></TouchableOpacity> : null}
           <View style={styles.links}>
-            <TouchableOpacity nativeID="face-enrollment-button" accessibilityRole="button" onPress={() => navigate('enrollment')} style={styles.link}><Text style={styles.linkText}>Đăng ký lần đầu</Text></TouchableOpacity>
+            {flow.status?.enrollmentStatus !== 'ENROLLED' ? <TouchableOpacity nativeID="face-enrollment-button" accessibilityRole="button" onPress={() => navigate('enrollment')} style={styles.link}><Text style={styles.linkText}>Đăng ký lần đầu</Text></TouchableOpacity> : null}
             <TouchableOpacity nativeID="face-reset-button" accessibilityRole="button" onPress={() => navigate('reset')} style={styles.link}><Text style={styles.linkText}>Cần cấp lại đăng ký?</Text></TouchableOpacity>
           </View>
         </>
       )}
       <LiveFaceCamera visible={flow.cameraVisible} onCapture={flow.acceptCapture} onClose={flow.closeCamera} />
-      <VerificationResultModal visible={flow.showModal} result={flow.result} onClose={flow.result?.enrolled || flow.result?.verified ? finishFlow : flow.reset} onRetry={flow.reset} successLabel={flow.result?.enrolled ? 'Tiếp tục' : 'Về công việc'} />
+      <VerificationResultModal visible={flow.showModal} result={flow.result} onClose={flow.result?.enrolled || flow.result?.verified ? finishFlow : flow.reset} onRetry={retry} successLabel={flow.result?.enrolled ? 'Tiếp tục' : 'Về công việc'} />
     </ScrollView>
   );
 }

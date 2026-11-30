@@ -114,9 +114,9 @@ export const RealLeafletMap = forwardRef<RealLeafletMapRef, RealLeafletMapProps>
             avatar:
               w.avatarUrl ||
               w.avatar ||
-              'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150',
+              'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="%23E0F2FE"/><circle cx="12" cy="9" r="4" fill="%230284C7"/><path d="M5 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5" fill="%230284C7"/></svg>',
             specialty: w.specialty || 'Kỹ thuật viên',
-            rating: typeof w.rating === 'number' ? w.rating : 5.0,
+            rating: typeof w.rating === 'number' ? w.rating : 0,
             lat,
             lng,
             distance: w.distanceKm || w.distance || '1.0',
@@ -276,13 +276,13 @@ export const RealLeafletMap = forwardRef<RealLeafletMapRef, RealLeafletMapProps>
         html: \`
           <div class="worker-marker \${isActive ? 'active' : ''}" id="marker-\${w.id}">
             <div class="worker-avatar-wrap">
-              <img class="worker-avatar" src="\${w.avatar}" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150'" />
+              <img class="worker-avatar" src="\${w.avatar}" />
               <div class="worker-online"></div>
             </div>
             <div class="worker-info-col">
               <span class="worker-name">\${w.name}</span>
               <div class="worker-rating">
-                <span class="worker-rating-star">★</span>\${Number(w.rating).toFixed(1)}
+                <span class="worker-rating-star">★</span>\${w.rating > 0 ? Number(w.rating).toFixed(1) : 'Mới'}
               </div>
             </div>
           </div>

@@ -1,4 +1,5 @@
 import React from 'react';
+import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import WorkerServiceRequestsPage from './WorkerServiceRequestsPage';
@@ -25,7 +26,7 @@ afterEach(cleanup);
 
 describe('Admin worker service review', () => {
   it('shows backend counts and the pending queue by default', async () => {
-    render(<WorkerServiceRequestsPage />);
+    render(<MemoryRouter><WorkerServiceRequestsPage /></MemoryRouter>);
     expect(await screen.findByText('Dịch vụ r1')).toBeTruthy();
     expect(screen.getByText('Chờ duyệt (9)')).toBeTruthy();
     expect(screen.getByText('Tất cả (14)')).toBeTruthy();
@@ -34,7 +35,7 @@ describe('Admin worker service review', () => {
 
   it('approves with the version that was displayed', async () => {
     api.approve.mockResolvedValue({ changed: true });
-    render(<WorkerServiceRequestsPage />);
+    render(<MemoryRouter><WorkerServiceRequestsPage /></MemoryRouter>);
     fireEvent.click((await screen.findAllByText('Duyệt'))[0]);
     await waitFor(() => expect(api.approve).toHaveBeenCalledWith('r1', 3));
     expect(await screen.findByText('Đã duyệt "Dịch vụ r1".')).toBeTruthy();
@@ -42,7 +43,7 @@ describe('Admin worker service review', () => {
 
   it('requires a reason to reject and surfaces a concurrent-review conflict', async () => {
     api.reject.mockRejectedValue({ response: { status: 409, data: { message: 'Yêu cầu vừa được xử lý bởi người khác. Vui lòng tải lại.' } } });
-    render(<WorkerServiceRequestsPage />);
+    render(<MemoryRouter><WorkerServiceRequestsPage /></MemoryRouter>);
     fireEvent.click((await screen.findAllByText('Từ chối'))[0]);
     const confirm = screen.getByText('Xác nhận từ chối');
     expect(confirm.disabled).toBe(true);
@@ -54,7 +55,7 @@ describe('Admin worker service review', () => {
 
   it('bulk approves the checked pending requests and opens the worker history', async () => {
     api.bulkApprove.mockResolvedValue({ approved: 2, results: [{ ok: true }, { ok: true }] });
-    render(<WorkerServiceRequestsPage />);
+    render(<MemoryRouter><WorkerServiceRequestsPage /></MemoryRouter>);
     fireEvent.click(await screen.findByLabelText('Chọn tất cả yêu cầu chờ duyệt'));
     fireEvent.click(screen.getByText('Duyệt 2 yêu cầu'));
     await waitFor(() => expect(api.bulkApprove).toHaveBeenCalledWith(['r1', 'r2']));
@@ -62,4 +63,13 @@ describe('Admin worker service review', () => {
     expect(await screen.findByText(/Thiếu kinh nghiệm/)).toBeTruthy();
     expect(screen.getByText('Vệ sinh máy lạnh')).toBeTruthy();
   });
+});
+
+
+it('opens a selected worker queue and can return to all workers', async () => {
+  render(<MemoryRouter initialEntries={['/admin/worker-services?workerId=w1']}><WorkerServiceRequestsPage /></MemoryRouter>);
+  await waitFor(() => expect(api.list).toHaveBeenCalledWith(expect.objectContaining({ workerId: 'w1', status: 'PENDING' })));
+  await waitFor(() => expect(api.workerDetail).toHaveBeenCalledWith('w1'));
+  fireEvent.click(screen.getByText('Xem tất cả thợ'));
+  await waitFor(() => expect(api.list).toHaveBeenLastCalledWith(expect.objectContaining({ workerId: '' })));
 });

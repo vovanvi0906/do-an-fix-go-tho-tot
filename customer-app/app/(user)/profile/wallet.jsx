@@ -4,16 +4,17 @@ import {
   Text,
   TouchableOpacity,
   StyleSheet,
-  SafeAreaView,
   ScrollView,
   Modal,
   TextInput,
   Alert,
   Platform,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Ionicons, FontAwesome5, MaterialCommunityIcons } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
+import { useAppTheme } from '../../../src/theme';
 import {
   useFonts,
   Inter_400Regular,
@@ -40,6 +41,7 @@ const COLORS = {
 
 export default function CustomerWalletScreen() {
   const router = useRouter();
+  const { colors, isDark } = useAppTheme();
 
   // ─── Font Loading ──────────────────────────────────────────────────────────
   const [fontsLoaded] = useFonts({
@@ -177,22 +179,22 @@ export default function CustomerWalletScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.safeArea}>
-      <StatusBar style="dark" />
+    <SafeAreaView style={[styles.safeArea, { backgroundColor: colors.canvas }]} edges={['top']}>
+      <StatusBar style={isDark ? 'light' : 'dark'} />
 
       {/* ═════════════════════════════════════════════════════════════════════
           HEADER BAR: Nút quay lại ←, Tiêu đề "Ví của tôi", Icon cài đặt ⚙️
          ═════════════════════════════════════════════════════════════════════ */}
-      <View style={styles.headerBar}>
+      <View style={[styles.headerBar, { backgroundColor: colors.surface, borderBottomColor: colors.border }]}>
         <TouchableOpacity
           style={styles.headerIconBtn}
           onPress={() => router.back()}
           activeOpacity={0.7}
         >
-          <Ionicons name="arrow-back" size={22} color={COLORS.textDark} />
+          <Ionicons name="arrow-back" size={22} color={colors.textDark} />
         </TouchableOpacity>
 
-        <Text style={styles.headerTitle}>Ví của tôi</Text>
+        <Text style={[styles.headerTitle, { color: colors.textDark }]}>Ví của tôi</Text>
 
         <TouchableOpacity
           style={styles.headerIconBtn}
@@ -205,7 +207,7 @@ export default function CustomerWalletScreen() {
           }
           activeOpacity={0.7}
         >
-          <Ionicons name="settings-outline" size={21} color={COLORS.textDark} />
+          <Ionicons name="settings-outline" size={21} color={colors.textDark} />
         </TouchableOpacity>
       </View>
 
@@ -276,8 +278,8 @@ export default function CustomerWalletScreen() {
         {/* ═════════════════════════════════════════════════════════════════════
             PHẦN 2: PHƯƠNG THỨC THANH TOÁN (Payment Methods)
            ═════════════════════════════════════════════════════════════════════ */}
-        <View style={styles.methodsCard}>
-          <Text style={styles.cardSectionTitle}>Phương thức thanh toán</Text>
+        <View style={[styles.methodsCard, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+          <Text style={[styles.cardSectionTitle, { color: colors.textDark }]}>Phương thức thanh toán</Text>
 
           {paymentMethods.map((method, index) => (
             <React.Fragment key={method.id}>
@@ -293,8 +295,8 @@ export default function CustomerWalletScreen() {
               >
                 <View style={styles.methodItemLeft}>
                   {method.type === 'bank' ? (
-                    <View style={[styles.methodIconWrapper, { backgroundColor: '#EBF5FF' }]}>
-                      <Ionicons name="card-outline" size={20} color={COLORS.primary} />
+                    <View style={[styles.methodIconWrapper, { backgroundColor: colors.primaryLight }]}>
+                      <Ionicons name="card-outline" size={20} color={colors.primary} />
                     </View>
                   ) : (
                     <View style={[styles.methodIconWrapper, { backgroundColor: '#A50064' }]}>
@@ -303,15 +305,15 @@ export default function CustomerWalletScreen() {
                   )}
 
                   <View style={styles.methodInfoCol}>
-                    <Text style={styles.methodNameText}>{method.name}</Text>
-                    <Text style={styles.methodSubText}>{method.subtitle}</Text>
+                    <Text style={[styles.methodNameText, { color: colors.textDark }]}>{method.name}</Text>
+                    <Text style={[styles.methodSubText, { color: colors.textSub }]}>{method.subtitle}</Text>
                   </View>
                 </View>
 
-                <Ionicons name="chevron-forward" size={18} color="#94A3B8" />
+                <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
               </TouchableOpacity>
 
-              <View style={styles.divider} />
+              <View style={[styles.divider, { backgroundColor: colors.divider }]} />
             </React.Fragment>
           ))}
 
@@ -321,10 +323,10 @@ export default function CustomerWalletScreen() {
             activeOpacity={0.7}
             onPress={() => setShowAddMethodModal(true)}
           >
-            <View style={styles.addIconCircle}>
-              <Ionicons name="add" size={18} color={COLORS.primary} />
+            <View style={[styles.addIconCircle, { backgroundColor: colors.primaryLight }]}>
+              <Ionicons name="add" size={18} color={colors.primary} />
             </View>
-            <Text style={styles.addMethodLabel}>Thêm phương thức mới</Text>
+            <Text style={[styles.addMethodLabel, { color: colors.primary }]}>Thêm phương thức mới</Text>
           </TouchableOpacity>
         </View>
 
@@ -332,18 +334,18 @@ export default function CustomerWalletScreen() {
             PHẦN 3: GIAO DỊCH GẦN ĐÂY (Recent Transactions)
            ═════════════════════════════════════════════════════════════════════ */}
         <View style={styles.txSectionHeader}>
-          <Text style={styles.txSectionTitle}>Giao dịch gần đây</Text>
+          <Text style={[styles.txSectionTitle, { color: colors.textDark }]}>Giao dịch gần đây</Text>
           <TouchableOpacity
             activeOpacity={0.7}
             onPress={() =>
               Alert.alert('Lịch sử giao dịch', 'Hiển thị toàn bộ 24 giao dịch gần nhất của ví FixGo.')
             }
           >
-            <Text style={styles.viewAllLink}>Xem tất cả</Text>
+            <Text style={[styles.viewAllLink, { color: colors.primary }]}>Xem tất cả</Text>
           </TouchableOpacity>
         </View>
 
-        <View style={styles.txCardContainer}>
+        <View style={[styles.txCardContainer, { backgroundColor: colors.surface, borderColor: colors.border }]}>
           {transactions.map((tx, index) => {
             const isPositive = tx.amount > 0;
             return (
@@ -354,8 +356,8 @@ export default function CustomerWalletScreen() {
                       <Ionicons name={tx.icon} size={20} color={tx.iconColor} />
                     </View>
                     <View>
-                      <Text style={styles.txItemTitle}>{tx.title}</Text>
-                      <Text style={styles.txItemTime}>{tx.time}</Text>
+                      <Text style={[styles.txItemTitle, { color: colors.textDark }]}>{tx.title}</Text>
+                      <Text style={[styles.txItemTime, { color: colors.textSub }]}>{tx.time}</Text>
                     </View>
                   </View>
 

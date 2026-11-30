@@ -77,7 +77,7 @@ def configured_pad(environ):
     if mode == 'experimental':
         if environ.get('NODE_ENV') == 'production' or environ.get('APP_ENV') == 'production':
             raise ValueError('EXPERIMENTAL_PAD_NOT_ALLOWED_IN_PRODUCTION')
-        return ThresholdMn3Pad(path, float(environ.get('FACE_PAD_THRESHOLD', '.85')))
+        return ThresholdMn3Pad(path, float(environ.get('FACE_PAD_THRESHOLD', '.60')))
     if mode != 'evaluated':
         raise ValueError('PAD_MODE_INVALID')
     return EvaluatedMn3Pad(path)

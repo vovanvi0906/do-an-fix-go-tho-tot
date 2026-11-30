@@ -1,3 +1,4 @@
+import { WorkerPresenceDto } from './dto/worker-presence.dto';
 import { FaceCaptureBlockedGuard } from './face/face-capture-blocked.guard';
 import { UpdateAvailabilityDto } from './dto/update-availability.dto';
 import { FileInterceptor } from '@nestjs/platform-express';
@@ -118,6 +119,17 @@ export class WorkersController {
   @Bind(Req(), Body())
   async updateStatus(req, body) {
     return this.workersService.updateAvailability(req.user.userId, body);
+  }
+
+  @Patch('presence')
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles('WORKER')
+  @ApiOperation({ summary: 'Cập nhật GPS khi nhận đơn ở nền; không thay đổi lựa chọn bật/tắt nhận đơn' })
+  @ApiBody({ type: WorkerPresenceDto })
+  @ApiResponse({ status: 200, description: 'Đã cập nhật vị trí hoặc bỏ qua nếu thợ đã tắt nhận đơn' })
+  @Bind(Req(), Body())
+  async updatePresence(req, body) {
+    return this.workersService.updatePresence(req.user.userId, body);
   }
 
   @Patch('me/availability')

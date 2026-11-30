@@ -1,3 +1,4 @@
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 import React from 'react';
 import { render, fireEvent, waitFor, act } from '@testing-library/react-native';
 import DiagnosisChoices from './DiagnosisChoices';
@@ -67,6 +68,6 @@ it('uses catalog symptom IDs, preserves them for recommended service validation,
 
 it('offers manual selection when the confirmed target has no approved symptoms', () => {
   const screen = render(<DiagnosisChoices result={{ ...result, symptomCatalogEnabled: true, questions: [] }} onResult={jest.fn()} />);
-  expect(screen.getByText('Chưa có triệu chứng được duyệt cho thiết bị này. Bạn có thể chọn dịch vụ thủ công.')).toBeTruthy();
-  expect(screen.getByText('Không biết lỗi gì / Chọn dịch vụ thủ công')).toBeTruthy();
+  expect(screen.queryByText(/Chưa có triệu chứng được duyệt/)).toBeNull();
+  expect(screen.getByText('Xem tất cả dịch vụ')).toBeTruthy();
 });
