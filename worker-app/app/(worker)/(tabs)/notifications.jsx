@@ -2,15 +2,7 @@ import React, { useCallback, useMemo, useState } from "react";
 import { ScrollView, View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { Bell, Briefcase, Wallet, CheckCircle, ChevronRight } from "lucide-react-native";
-import {
-  Page,
-  Heading,
-  Card,
-  Empty,
-  LoadingCards,
-  C,
-  u,
-} from "../../../src/features/workbench/WorkerUI";
+import { Page, Heading, Card, Empty, LoadingCards, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 import { useWorkerOrders } from "../../../src/features/workbench/useWorkerOrders";
 import { getOrderFsmMeta } from "../../../src/utils/orderFsm";
 
@@ -32,6 +24,7 @@ function groupLabel(dateStr, now) {
 }
 
 export default function WorkerNotificationsScreen() {
+  const { C, u } = useWorkerUI();
   const router = useRouter();
   const [filter, setFilter] = useState("ALL");
   const { data, loading, error, reload } = useWorkerOrders({ limit: 20 });
@@ -81,12 +74,12 @@ export default function WorkerNotificationsScreen() {
                 paddingHorizontal: 16,
                 paddingVertical: 10,
                 borderRadius: 12,
-                backgroundColor: selected ? C.navy : "#FFFFFF",
+                backgroundColor: selected ? C.navy : C.paper,
                 borderWidth: 1,
                 borderColor: selected ? C.navy : C.line,
               }}
             >
-              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? "#FFFFFF" : C.muted }}>
+              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? C.onHero : C.muted }}>
                 {item.label}
               </Text>
             </TouchableOpacity>

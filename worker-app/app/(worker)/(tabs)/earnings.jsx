@@ -2,17 +2,7 @@ import React, { useCallback, useMemo, useState } from "react";
 import { View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { Wallet, ArrowDownLeft, ShieldCheck } from "lucide-react-native";
-import {
-  Page,
-  Heading,
-  Card,
-  Empty,
-  LoadingCards,
-  Section,
-  money,
-  C,
-  u,
-} from "../../../src/features/workbench/WorkerUI";
+import { Page, Heading, Card, Empty, LoadingCards, Section, money, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 import { useWorkerOrders } from "../../../src/features/workbench/useWorkerOrders";
 
 const PERIODS = [
@@ -43,6 +33,7 @@ function inPeriod(dateStr, periodKey, now) {
 }
 
 export default function WorkerEarningsScreen() {
+  const { C, u } = useWorkerUI();
   const router = useRouter();
   const [period, setPeriod] = useState("TODAY");
   const { data, loading, error, reload } = useWorkerOrders({
@@ -90,12 +81,12 @@ export default function WorkerEarningsScreen() {
                 borderRadius: 12,
                 paddingHorizontal: 16,
                 paddingVertical: 10,
-                backgroundColor: selected ? C.navy : "#FFFFFF",
+                backgroundColor: selected ? C.navy : C.paper,
                 borderWidth: 1,
                 borderColor: selected ? C.navy : C.line,
               }}
             >
-              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? "#FFFFFF" : C.muted }}>
+              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? C.onHero : C.muted }}>
                 {p.label}
               </Text>
             </TouchableOpacity>
@@ -105,30 +96,30 @@ export default function WorkerEarningsScreen() {
 
       <Card style={{ backgroundColor: C.navy, borderWidth: 0, gap: 12, padding: 18 }}>
         <View style={u.heading}>
-          <Text style={{ fontSize: 12, fontWeight: "600", color: "#B2D2C9" }}>
+          <Text style={{ fontSize: 12, fontWeight: "600", color: C.heroMuted }}>
             Thu nhập ròng
           </Text>
           <Wallet color="#A1E8CA" size={20} />
         </View>
-        <Text style={{ fontSize: 30, fontWeight: "800", color: "#FFFFFF", letterSpacing: -0.5 }}>
+        <Text style={{ fontSize: 30, fontWeight: "800", color: C.onHero, letterSpacing: -0.5 }}>
           {loading || error ? "—" : money(netTotal)}
         </Text>
         <View style={{ flexDirection: "row", gap: 6, alignItems: "center" }}>
           <ShieldCheck color="#A1E8CA" size={14} />
-          <Text style={{ color: "#B2D2C9", fontSize: 12 }}>
+          <Text style={{ color: C.heroMuted, fontSize: 12 }}>
             Từ các đơn đã xác nhận thanh toán
           </Text>
         </View>
         <View style={{ flexDirection: "row", borderTopWidth: 1, borderTopColor: "rgba(255,255,255,0.14)", paddingTop: 12, gap: 12 }}>
           <View style={{ flex: 1 }}>
-            <Text style={{ color: "#B2D2C9", fontSize: 11 }}>Tổng giá trị đơn</Text>
-            <Text style={{ color: "#FFFFFF", fontSize: 15, fontWeight: "700", marginTop: 2 }}>
+            <Text style={{ color: C.heroMuted, fontSize: 11 }}>Tổng giá trị đơn</Text>
+            <Text style={{ color: C.onHero, fontSize: 15, fontWeight: "700", marginTop: 2 }}>
               {loading || error ? "—" : money(grossTotal)}
             </Text>
           </View>
           <View style={{ flex: 1 }}>
-            <Text style={{ color: "#B2D2C9", fontSize: 11 }}>Phí nền tảng</Text>
-            <Text style={{ color: "#FFFFFF", fontSize: 15, fontWeight: "700", marginTop: 2 }}>
+            <Text style={{ color: C.heroMuted, fontSize: 11 }}>Phí nền tảng</Text>
+            <Text style={{ color: C.onHero, fontSize: 15, fontWeight: "700", marginTop: 2 }}>
               {loading || error ? "—" : money(fees)}
             </Text>
           </View>

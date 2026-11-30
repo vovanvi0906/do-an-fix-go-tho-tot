@@ -1,13 +1,16 @@
+import { useAppTheme } from '../../src/theme';
 import React from 'react';
 import { Stack } from 'expo-router';
 
 export default function AuthLayout() {
+  const { colors: C } = useAppTheme();
   return (
     <Stack
       screenOptions={{
         headerShown: true,
-        headerStyle: { backgroundColor: '#ffffff' },
-        headerTintColor: '#0F172A',
+        headerStyle: { backgroundColor: C.paper },
+        headerTintColor: C.ink,
+        contentStyle: { backgroundColor: C.bg },
         headerBackTitle: 'Quay lại',
       }}
     >

@@ -1,6 +1,7 @@
 import React from 'react';
 import { FaceLoginPrompt } from '../../src/features/face-verification/components/FaceLoginPrompt';
 import { Stack, Redirect } from 'expo-router';
+import { SupportNotificationListener } from '../../src/features/support';
 
 import { useAuth } from '../../src/features/auth';
 
@@ -18,6 +19,7 @@ export default function WorkerLayout() {
       <Stack.Screen name="verification/face" options={{ headerShown: true, title: 'Xác thực khuôn mặt AI' }} />
     </Stack>
     <FaceLoginPrompt key={`face-login-prompt:${user.id}`} />
+    <SupportNotificationListener key={`support-listener:${user.id}`} userId={user.id} />
     </>
   );
 }

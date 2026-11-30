@@ -10,22 +10,27 @@ datasource db {
 }
 
 model User {
-  id               String            @id @default(uuid())
-  phone            String?           @unique
+  id               String                 @id @default(uuid())
+  phone            String?                @unique
   name             String?
-  email            String?           @unique
+  email            String?                @unique
   passwordHash     String?
-  role             UserRole          @default(CUSTOMER)
+  role             UserRole               @default(CUSTOMER)
   avatarUrl        String?
-  status           UserStatus        @default(ACTIVE)
-  createdAt        DateTime          @default(now())
-  updatedAt        DateTime          @updatedAt
-  isEmailVerified  Boolean           @default(false) @map("is_email_verified")
-  googleId         String?           @unique @map("google_id")
+  status           UserStatus             @default(ACTIVE)
+  createdAt        DateTime               @default(now())
+  updatedAt        DateTime               @updatedAt
+  isEmailVerified  Boolean                @default(false) @map("is_email_verified")
+  googleId         String?                @unique @map("google_id")
   customerProfile  CustomerProfile?
-  customerOrders   Order[]           @relation("CustomerOrders")
-  biometricReviews BiometricReview[] @relation("BiometricReviewer")
+  customerOrders   Order[]                @relation("CustomerOrders")
+  biometricReviews BiometricReview[]      @relation("BiometricReviewer")
   workerProfile    WorkerProfile?
+  supportTickets   SupportTicket[]        @relation("SupportTicketRequester")
+  assignedSupport  SupportTicket[]        @relation("SupportTicketAssignee")
+  supportMessages  SupportMessage[]
+  supportUploads   SupportAttachment[]
+  supportHistories SupportTicketHistory[]
 
   @@map("users")
 }
@@ -235,6 +240,7 @@ model Order {
   payment               Payment?
   review                Review?
   walletTransactions    WalletTransaction[]
+  supportTickets        SupportTicket[]
 
   @@index([status])
   @@index([workerId])
@@ -732,4 +738,119 @@ model SymptomCatalogAudit {
 
   @@index([entityId, createdAt])
   @@map("symptom_catalog_audits")
+}
+
+// ===== Support Ticket (Help Center) =====
+// Separate FSM from orders. History rows are never cascaded away from users.
+enum SupportTicketCategory {
+  ORDER
+  PAYMENT
+  FACE_VERIFICATION
+  ACCOUNT
+  TECHNICAL
+  DISPUTE
+  SAFETY
+  OTHER
+}
+
+enum SupportTicketStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+}
+
+enum SupportTicketAction {
+  CREATED
+  STATUS_CHANGED
+  ASSIGNED
+}
+
+model SupportTicket {
+  id                  String                 @id @default(uuid())
+  ticketCode          String                 @unique @db.VarChar(20)
+  requesterId         String
+  requesterRole       UserRole
+  orderId             String?
+  category            SupportTicketCategory
+  subject             String                 @db.VarChar(120)
+  description         String
+  status              SupportTicketStatus    @default(OPEN)
+  assignedAdminId     String?
+  resolutionNote      String?
+  technicalContext    Json?
+  clientRequestId     String                 @db.VarChar(64)
+  version             Int                    @default(0)
+  lastActivityAt      DateTime               @default(now())
+  lastStaffActivityAt DateTime?
+  requesterReadAt     DateTime?
+  createdAt           DateTime               @default(now())
+  updatedAt           DateTime               @updatedAt
+  resolvedAt          DateTime?
+  closedAt            DateTime?
+  requester           User                   @relation("SupportTicketRequester", fields: [requesterId], references: [id], onDelete: Restrict)
+  assignedAdmin       User?                  @relation("SupportTicketAssignee", fields: [assignedAdminId], references: [id], onDelete: SetNull)
+  order               Order?                 @relation(fields: [orderId], references: [id], onDelete: SetNull)
+  messages            SupportMessage[]
+  attachments         SupportAttachment[]
+  histories           SupportTicketHistory[]
+
+  @@unique([requesterId, clientRequestId])
+  @@index([requesterId, lastActivityAt])
+  @@index([status, createdAt])
+  @@index([assignedAdminId])
+  @@index([orderId])
+  @@index([createdAt])
+  @@map("support_tickets")
+}
+
+model SupportMessage {
+  id              String              @id @default(uuid())
+  ticketId        String
+  senderId        String
+  senderRole      UserRole
+  body            String
+  clientRequestId String              @db.VarChar(64)
+  createdAt       DateTime            @default(now())
+  ticket          SupportTicket       @relation(fields: [ticketId], references: [id], onDelete: Restrict)
+  sender          User                @relation(fields: [senderId], references: [id], onDelete: Restrict)
+  attachments     SupportAttachment[]
+
+  @@unique([senderId, clientRequestId])
+  @@index([ticketId, createdAt])
+  @@map("support_messages")
+}
+
+model SupportAttachment {
+  id           String          @id @default(uuid())
+  ticketId     String
+  messageId    String?
+  storageKey   String          @unique
+  fileName     String          @db.VarChar(160)
+  fileType     String          @db.VarChar(40)
+  fileSize     Int
+  uploadedById String
+  createdAt    DateTime        @default(now())
+  ticket       SupportTicket   @relation(fields: [ticketId], references: [id], onDelete: Restrict)
+  message      SupportMessage? @relation(fields: [messageId], references: [id], onDelete: SetNull)
+  uploadedBy   User            @relation(fields: [uploadedById], references: [id], onDelete: Restrict)
+
+  @@index([ticketId])
+  @@map("support_attachments")
+}
+
+model SupportTicketHistory {
+  id         String               @id @default(uuid())
+  ticketId   String
+  action     SupportTicketAction
+  fromStatus SupportTicketStatus?
+  toStatus   SupportTicketStatus?
+  actorId    String
+  note       String?
+  createdAt  DateTime             @default(now())
+  ticket     SupportTicket        @relation(fields: [ticketId], references: [id], onDelete: Restrict)
+  actor      User                 @relation(fields: [actorId], references: [id], onDelete: Restrict)
+
+  @@index([ticketId, createdAt])
+  @@map("support_ticket_histories")
 }

@@ -12,6 +12,7 @@ import ServiceManagementPage from '../features/services/pages/ServiceManagementP
 import AnalyticsPage from '../features/analytics/pages/AnalyticsPage';
 import SystemSettingsPage from '../features/settings/pages/SystemSettingsPage';
 import WorkerDashboardPage from '../features/workers/pages/WorkerDashboardPage';
+import SupportManagementPage from '../features/support/pages/SupportManagementPage';
 import HomePage from '../pages/HomePage';
 import HomeMobileView from '../features/customer/views/HomeMobileView';
 import ProtectedRoute from '../app/router/ProtectedRoute';
@@ -66,6 +67,7 @@ export default function AppRoutes() {
         <Route path="payments" element={<div className="p-4 text-slate-500">Chức năng Thanh toán & Ví tiền đang hoàn thiện.</div>} />
         <Route path="commissions" element={<div className="p-4 text-slate-500">Chức năng Hoa hồng & Chiết khấu đang hoàn thiện.</div>} />
         <Route path="disputes" element={<div className="p-4 text-slate-500">Chức năng Khiếu nại & Tranh chấp đang hoàn thiện.</div>} />
+        <Route path="support" element={<SupportManagementPage />} />
         <Route path="reports" element={<AnalyticsPage />} />
         <Route path="settings" element={<SystemSettingsPage />} />
       </Route>

@@ -16,3 +16,6 @@ jest.mock('./src/features/auth/services/otpService', () => ({ otpService: {
   sendEmailOtp: jest.fn(async () => ({ message: 'sent' })),
   verifyEmailOtp: jest.fn(async () => ({ verified: true })),
 } }));
+
+jest.mock('@react-native-async-storage/async-storage', () =>
+  require('@react-native-async-storage/async-storage/jest/async-storage-mock'));

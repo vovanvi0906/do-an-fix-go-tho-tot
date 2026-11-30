@@ -11,6 +11,7 @@ import {
   FileBarChart,
   Settings,
   BrainCircuit,
+  LifeBuoy,
 } from 'lucide-react';
 
 /**
@@ -72,6 +73,12 @@ export const adminMenuConfig = [
     title: 'Khiếu Nại & Tranh Chấp',
     path: '/admin/disputes',
     icon: ShieldAlert,
+  },
+  {
+    id: 'support',
+    title: 'Quản Lý Hỗ Trợ',
+    path: '/admin/support',
+    icon: LifeBuoy,
   },
   {
     id: 'reports',

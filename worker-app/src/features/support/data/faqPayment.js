@@ -1,0 +1,25 @@
+// Verified against payments.service (gross − commission = workerPayoutAmount) and the Earnings tab.
+// No fee rate, payout schedule or payout promise is stated here on purpose.
+export const FAQ_PAYMENT = [
+  { id: 'pay-net', topic: 'PAYMENT', question: 'Thu nhập ròng được tính như thế nào?',
+    answer: 'Thu nhập ròng của mỗi đơn = số tiền thanh toán của đơn − phí nền tảng của đơn đó. Tab Thu nhập hiển thị tổng giá trị đơn, phí nền tảng và thu nhập ròng theo kỳ.',
+    keywords: ['thu nhap rong', 'cach tinh', 'thuc nhan'], action: { label: 'Mở Thu nhập', route: '/(worker)/(tabs)/earnings' } },
+  { id: 'pay-fee', topic: 'PAYMENT', question: 'Phí nền tảng được tính như thế nào?',
+    answer: 'Phí nền tảng được tính theo tỷ lệ hoa hồng được ghi nhận trên từng đơn tại thời điểm thanh toán. Số tiền phí cụ thể của từng đơn được hiển thị trong tab Thu nhập.',
+    keywords: ['phi', 'hoa hong', 'chiet khau', 'phi nen tang'] },
+  { id: 'pay-when', topic: 'PAYMENT', question: 'Khi nào thu nhập được ghi nhận?',
+    answer: 'Thu nhập được ghi nhận khi thanh toán của đơn ở trạng thái đã thanh toán. Đơn đang "Chờ nghiệm thu" hoặc "Chờ thanh toán" chưa được tính vào thu nhập.',
+    keywords: ['ghi nhan', 'khi nao', 'nhan tien'] },
+  { id: 'pay-missing', topic: 'PAYMENT', question: 'Công việc hoàn thành nhưng chưa có thu nhập?',
+    answer: 'Mở chi tiết công việc để kiểm tra trạng thái: có thể khách chưa nghiệm thu hoặc thanh toán chưa được ghi nhận. Nếu đơn đã thanh toán mà vẫn không xuất hiện trong Thu nhập, hãy gửi yêu cầu loại "Thanh toán và thu nhập" kèm mã đơn.',
+    keywords: ['chua co thu nhap', 'thieu tien', 'hoan thanh'], ticketCategory: 'PAYMENT' },
+  { id: 'pay-unpaid', topic: 'PAYMENT', question: 'Khách hàng chưa thanh toán?',
+    answer: 'Đơn sẽ ở trạng thái "Chờ thanh toán" cho tới khi hệ thống ghi nhận thanh toán. Nếu tình trạng kéo dài, hãy gửi yêu cầu hỗ trợ kèm mã đơn để quản trị viên kiểm tra.',
+    keywords: ['chua thanh toan', 'cho thanh toan', 'no tien'], ticketCategory: 'PAYMENT' },
+  { id: 'pay-wrong', topic: 'PAYMENT', question: 'Số tiền thu nhập hiển thị không chính xác?',
+    answer: 'Đối chiếu tổng giá trị đơn, phí nền tảng và thu nhập ròng của từng đơn trong tab Thu nhập. Nếu vẫn thấy sai, gửi yêu cầu "Thanh toán và thu nhập" kèm mã đơn và ảnh chụp màn hình. Không gửi mật khẩu, mã OTP hay thông tin thẻ ngân hàng.',
+    keywords: ['sai tien', 'khong chinh xac', 'lech'], ticketCategory: 'PAYMENT' },
+  { id: 'pay-statement', topic: 'PAYMENT', question: 'Tôi xem chi tiết đối soát ở đâu?',
+    answer: 'Vào tab Thu nhập, chọn kỳ (Hôm nay/Tuần này/Tháng này) để xem danh sách đơn đã thanh toán; chạm vào một đơn để mở chi tiết công việc.',
+    keywords: ['doi soat', 'lich su', 'chi tiet thu nhap'], action: { label: 'Mở Thu nhập', route: '/(worker)/(tabs)/earnings' } },
+];

@@ -15,6 +15,7 @@ import { CustomerHomeModule } from './modules/customer-home/customer-home.module
 import { Ai01ReviewModule } from './modules/ai01-review/ai01-review.module';
 import { AiModule } from './modules/ai/ai.module';
 import { LogsModule } from './modules/logs/logs.module';
+import { SupportModule } from './modules/support/support.module';
 
 @Module({
   imports: [
@@ -34,6 +35,7 @@ import { LogsModule } from './modules/logs/logs.module';
     AiModule,
     Ai01ReviewModule,
     LogsModule,
+    SupportModule,
   ],
 })
 export class AppModule {}

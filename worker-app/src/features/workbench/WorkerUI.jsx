@@ -9,17 +9,14 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ChevronRight, Briefcase, ArrowUpRight } from "lucide-react-native";
-export const C = {
-  bg: "#F5F7F8",
-  paper: "#FFFFFF",
-  ink: "#172D32",
-  muted: "#74858A",
-  green: "#087F68",
-  mint: "#E5F5EF",
-  line: "#E5EBEC",
-  navy: "#123D36",
-  amber: "#AF701A",
-};
+import { useAppTheme } from '../../theme';
+import { lightColors } from '../../theme/palettes';
+export const C = lightColors;
+export function useWorkerUI() {
+  const { colors } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(colors), [colors]);
+  return { C: colors, u: styles };
+}
 export const money = (n) =>
   Number.isFinite(Number(n)) ? `${Number(n).toLocaleString("vi-VN")} đ` : "—";
 export const orderStatus = {
@@ -38,6 +35,7 @@ export const orderStatus = {
   SEARCHING_WORKER: "Đang tìm thợ",
 };
 export function Page({ children, refreshing = false, onRefresh, nativeID }) {
+  const { C, u } = useWorkerUI();
   const insets = useSafeAreaInsets();
   return (
     <ScrollView
@@ -65,6 +63,7 @@ export function Page({ children, refreshing = false, onRefresh, nativeID }) {
   );
 }
 export function Heading({ eyebrow = "FIXGO PARTNER", title, subtitle, right }) {
+  const { C, u } = useWorkerUI();
   return (
     <View style={u.heading}>
       <View style={{ flex: 1, gap: 7 }}>
@@ -79,6 +78,7 @@ export function Heading({ eyebrow = "FIXGO PARTNER", title, subtitle, right }) {
   );
 }
 export function Card({ children, style, nativeID }) {
+  const { C, u } = useWorkerUI();
   return (
     <View nativeID={nativeID} style={[u.card, style]}>
       {children}
@@ -86,11 +86,12 @@ export function Card({ children, style, nativeID }) {
   );
 }
 export function Badge({ children, tone = "green" }) {
+  const { C, u } = useWorkerUI();
   return (
     <View
       style={[
         u.badge,
-        { backgroundColor: tone === "green" ? C.mint : "#FFF3DE" },
+        { backgroundColor: tone === "green" ? C.mint : C.warningBg },
       ]}
     >
       <View
@@ -114,6 +115,7 @@ export function Badge({ children, tone = "green" }) {
   );
 }
 export function Section({ title, action, onPress }) {
+  const { C, u } = useWorkerUI();
   return (
     <View style={u.heading}>
       <Text style={u.section}>{title}</Text>
@@ -133,6 +135,7 @@ export function Button({
   secondary = false,
   disabled = false,
 }) {
+  const { C, u } = useWorkerUI();
   return (
     <TouchableOpacity
       accessibilityRole="button"
@@ -147,13 +150,13 @@ export function Button({
       <Text
         style={{
           fontWeight: "700",
-          color: secondary ? C.green : "#FFFFFF",
+          color: secondary ? C.green : C.onPrimary,
           fontSize: 14,
         }}
       >
         {children}
       </Text>
-      <ArrowUpRight size={17} color={secondary ? C.green : "#FFFFFF"} />
+      <ArrowUpRight size={17} color={secondary ? C.green : C.onPrimary} />
     </TouchableOpacity>
   );
 }
@@ -164,6 +167,7 @@ export function Row({
   onPress,
   tail,
 }) {
+  const { C, u } = useWorkerUI();
   return (
     <TouchableOpacity
       accessibilityRole="button"
@@ -189,6 +193,7 @@ export function Empty({
   action,
   onPress,
 }) {
+  const { C, u } = useWorkerUI();
   return (
     <Card style={{ alignItems: "center", paddingVertical: 32, gap: 13 }}>
       <View style={[u.icon, { width: 64, height: 64, borderRadius: 22 }]}>
@@ -207,6 +212,7 @@ export function Empty({
   );
 }
 export function LoadingCards() {
+  const { C, u } = useWorkerUI();
   return (
     <View accessibilityLabel="Đang tải dữ liệu" style={{ gap: 14 }}>
       {[0, 1, 2].map((n) => (
@@ -224,7 +230,7 @@ export function LoadingCards() {
               width: "80%",
               height: 10,
               borderRadius: 5,
-              backgroundColor: "#F0F3F4",
+              backgroundColor: C.input,
             }}
           />
         </View>
@@ -233,6 +239,7 @@ export function LoadingCards() {
   );
 }
 export function OrderRow({ order, onPress }) {
+  const { C, u } = useWorkerUI();
   return (
     <TouchableOpacity
       accessibilityRole="button"
@@ -262,7 +269,7 @@ export function OrderRow({ order, onPress }) {
     </TouchableOpacity>
   );
 }
-export const u = StyleSheet.create({
+const createStyles = (C) => StyleSheet.create({
   heading: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -318,7 +325,7 @@ export const u = StyleSheet.create({
     minHeight: 48,
     paddingHorizontal: 18,
     paddingVertical: 13,
-    backgroundColor: C.green,
+    backgroundColor: C.primary,
     borderRadius: 15,
     flexDirection: "row",
     gap: 12,
@@ -326,3 +333,6 @@ export const u = StyleSheet.create({
     justifyContent: "center",
   },
 });
+
+// Static light exports remain available for legacy consumers. Screens use useWorkerUI.
+export const u = createStyles(C);

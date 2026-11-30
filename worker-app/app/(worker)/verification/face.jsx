@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../../src/theme';
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ActivityIndicator, ScrollView, Alert } from 'react-native';
 import { useLocalSearchParams, useRouter, useNavigation } from 'expo-router';
@@ -7,6 +8,8 @@ import { FACE_BLOCKERS } from '../../../src/features/face-verification/utils/fac
 import { BiometricOvalFrame, VerificationResultModal, useFaceVerification } from '../../../src/features/face-verification';
 
 export default function FaceVerificationScreen() {
+  const { colors: C } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   const router = useRouter();
   const navigation = useNavigation();
   const params = useLocalSearchParams();
@@ -74,7 +77,7 @@ export default function FaceVerificationScreen() {
               'Chưa có mẫu khuôn mặt. Tick đồng ý bên dưới để bắt đầu.' : 'Chưa tải được trạng thái.')}
         </Text>
       </View>
-      {hasOrderProof ? <TouchableOpacity accessibilityRole="button" onPress={finishFlow} style={styles.secondary}><Text>Bằng chứng theo đơn còn hiệu lực — tiếp tục công việc</Text></TouchableOpacity> : null}
+      {hasOrderProof ? <TouchableOpacity accessibilityRole="button" onPress={finishFlow} style={styles.secondary}><Text style={{ color: C.ink }}>Bằng chứng theo đơn còn hiệu lực — tiếp tục công việc</Text></TouchableOpacity> : null}
       {(hasOrderProof ? [] : (flow.status?.blockers || []).filter(code => !(canSaveConsentAndCapture && code === 'CONSENT_REQUIRED'))).map(code => <Text key={code} nativeID={`face-blocker-${code.toLowerCase()}`} style={styles.blocker}>{FACE_BLOCKERS[code] || 'Điều kiện xác thực chưa sẵn sàng.'}</Text>)}
       {mode !== 'reset' ? <View nativeID="face-camera-frame"><BiometricOvalFrame imageUri={flow.imageUri} isAnalyzing={flow.isAnalyzing} /></View> : null}
       {registration ? <TouchableOpacity nativeID="face-consent-checkbox" accessibilityRole="checkbox" accessibilityState={{ checked: consent }} onPress={() => setConsent(value => !value)} style={[styles.consentBox, consent && styles.consentBoxActive]}>
@@ -91,22 +94,22 @@ export default function FaceVerificationScreen() {
     </ScrollView>
   );
 }
-const styles = StyleSheet.create({
-  container: { flexGrow: 1, backgroundColor: '#F8FAFC', padding: 20, paddingTop: 20, gap: 12 },
-  title: { fontSize: 22, fontWeight: '700', color: '#0F172A' },
-  message: { fontSize: 14, color: '#475569', lineHeight: 20 },
-  panel: { backgroundColor: '#ECFDF5', borderColor: '#A7F3D0', borderWidth: 1, borderRadius: 12, padding: 14 },
-  statusText: { fontSize: 13, color: '#065F46', fontWeight: '500', lineHeight: 19 },
-  blocker: { fontSize: 12, color: '#B45309', lineHeight: 18 },
-  consentBox: { backgroundColor: '#FFFFFF', borderColor: '#CBD5E1', borderWidth: 1, padding: 14, borderRadius: 12 },
-  consentBoxActive: { backgroundColor: '#F0FDFA', borderColor: '#0F766E' },
-  consentText: { fontSize: 14, fontWeight: '600', color: '#0F172A' },
-  primaryBtn: { backgroundColor: '#0F766E', paddingVertical: 15, borderRadius: 14, alignItems: 'center' },
-  primaryBtnDisabled: { backgroundColor: '#94A3B8' },
-  primaryBtnText: { color: '#FFFFFF', fontSize: 15, fontWeight: '700' },
-  enrolledCard: { backgroundColor: '#FFFFFF', borderRadius: 16, padding: 24, gap: 14, borderWidth: 1, borderColor: '#A7F3D0', marginTop: 12 },
-  enrolledBadge: { alignSelf: 'flex-start', backgroundColor: '#ECFDF5', color: '#065F46', fontSize: 12, fontWeight: '700', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
-  resetLink: { backgroundColor: '#FEF2F2', borderColor: '#FECACA', borderWidth: 1, paddingVertical: 13, borderRadius: 12, alignItems: 'center' },
-  resetLinkText: { color: '#DC2626', fontSize: 14, fontWeight: '700' },
-  secondary: { borderColor: '#BFDBFE', borderWidth: 1, padding: 14, borderRadius: 12 },
+const createStyles = (C) => StyleSheet.create({
+  container: { flexGrow: 1, backgroundColor: C.bg, padding: 20, paddingTop: 20, gap: 12 },
+  title: { fontSize: 22, fontWeight: '700', color: C.ink },
+  message: { fontSize: 14, color: C.muted, lineHeight: 20 },
+  panel: { backgroundColor: C.mint, borderColor: C.line, borderWidth: 1, borderRadius: 12, padding: 14 },
+  statusText: { fontSize: 13, color: C.green, fontWeight: '500', lineHeight: 19 },
+  blocker: { fontSize: 12, color: C.amber, lineHeight: 18 },
+  consentBox: { backgroundColor: C.paper, borderColor: C.line, borderWidth: 1, padding: 14, borderRadius: 12 },
+  consentBoxActive: { backgroundColor: C.mint, borderColor: C.green },
+  consentText: { fontSize: 14, fontWeight: '600', color: C.ink },
+  primaryBtn: { backgroundColor: C.primary, paddingVertical: 15, borderRadius: 14, alignItems: 'center' },
+  primaryBtnDisabled: { backgroundColor: C.disabled },
+  primaryBtnText: { color: C.onPrimary, fontSize: 15, fontWeight: '700' },
+  enrolledCard: { backgroundColor: C.paper, borderRadius: 16, padding: 24, gap: 14, borderWidth: 1, borderColor: C.line, marginTop: 12 },
+  enrolledBadge: { alignSelf: 'flex-start', backgroundColor: C.mint, color: C.green, fontSize: 12, fontWeight: '700', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
+  resetLink: { backgroundColor: C.errorBg, borderColor: C.line, borderWidth: 1, paddingVertical: 13, borderRadius: 12, alignItems: 'center' },
+  resetLinkText: { color: C.error, fontSize: 14, fontWeight: '700' },
+  secondary: { borderColor: C.line, borderWidth: 1, padding: 14, borderRadius: 12 },
 });

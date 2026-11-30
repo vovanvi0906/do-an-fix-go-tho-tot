@@ -2,17 +2,7 @@ import React, { useCallback, useMemo, useState } from "react";
 import { ScrollView, View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { Briefcase, ArrowLeft, ArrowRight } from "lucide-react-native";
-import {
-  Page,
-  Heading,
-  Card,
-  Empty,
-  OrderRow,
-  LoadingCards,
-  C,
-  u,
-  Button,
-} from "../../../src/features/workbench/WorkerUI";
+import { Page, Heading, Card, Empty, OrderRow, LoadingCards, Button, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 import { useWorkerOrders } from "../../../src/features/workbench/useWorkerOrders";
 import { apiClient } from "../../../src/services/api/apiClient";
 import { getOrderFsmMeta } from "../../../src/utils/orderFsm";
@@ -32,6 +22,7 @@ const EMPTY_BY_FILTER = {
 };
 
 export default function WorkerJobsScreen() {
+  const { C, u } = useWorkerUI();
   const router = useRouter();
   const [page, setPage] = useState(1);
   const [filter, setFilter] = useState("ALL");
@@ -79,12 +70,12 @@ export default function WorkerJobsScreen() {
                 paddingHorizontal: 16,
                 paddingVertical: 10,
                 borderRadius: 12,
-                backgroundColor: selected ? C.navy : "#FFFFFF",
+                backgroundColor: selected ? C.navy : C.paper,
                 borderWidth: 1,
                 borderColor: selected ? C.navy : C.line,
               }}
             >
-              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? "#FFFFFF" : C.muted }}>
+              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? C.onHero : C.muted }}>
                 {item.label}
               </Text>
             </TouchableOpacity>

@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../src/theme';
 import React, { useState, useRef, useEffect } from 'react';
 import {
   View,
@@ -27,21 +28,21 @@ import { useAuth, StepIndicator } from '../../src/features/auth';
 import { useGoogleAuth } from '../../src/hooks';
 
 // ─── Design Tokens (Figma FIXGO – Exact Match) ───────────────────────────────
-const COLORS = {
-  primary: '#0084FF',         // Figma blue action button & focus borders
-  primaryDark: '#0066CC',
-  darkBlue: '#1A365D',
-  white: '#FFFFFF',
-  bgGray: '#EAECF0',          // Figma light gray inputs
-  borderGray: '#E5E7EB',      // Border gray
-  textDark: '#111827',
-  textSub: '#6B7280',
-  red: '#EF4444',             // Error state
-  green: '#10B981',           // Success state
+const createColors = (C) => ({
+  primary: C.primary,         // Figma blue action button & focus borders
+  primaryDark: C.primary,
+  darkBlue: C.primary,
+  white: C.paper,
+  bgGray: C.input,          // Figma light gray inputs
+  borderGray: C.line,      // Border gray
+  textDark: C.ink,
+  textSub: C.muted,
+  red: C.error,             // Error state
+  green: C.green,           // Success state
   facebookBlue: '#1877F2',
   googleRed: '#EA4335',
-  modalOverlay: 'rgba(0, 0, 0, 0.45)',
-};
+  modalOverlay: C.overlay,
+});
 
 // Danh sách dịch vụ đăng ký theo chuẩn Figma (Screen 41)
 const AVAILABLE_SERVICES = [
@@ -123,15 +124,23 @@ export function validateVietnameseCCCD(cccd) {
 }
 
 // ─── Component: Lá Cờ Việt Nam ──────────────────────────────────────────────
-const VietnamFlag = () => (
+const VietnamFlag = () => {
+  const { colors: C, isDark } = useAppTheme();
+  const COLORS = React.useMemo(() => createColors(C), [C]);
+  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
+  return (
   <View style={styles.flagBox}>
     <View style={styles.vnFlag}>
       <FontAwesome name="star" size={13} color="#FFEB3B" />
     </View>
   </View>
-);
+  );
+};
 
 export default function RegisterWorkerScreen() {
+  const { colors: C, isDark } = useAppTheme();
+  const COLORS = React.useMemo(() => createColors(C), [C]);
+  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
   const router = useRouter();
   const { registerWorker } = useAuth();
   const { signInWithGoogle, isGoogleLoading } = useGoogleAuth('WORKER');
@@ -432,7 +441,7 @@ export default function RegisterWorkerScreen() {
   if (step === 7 || isLoading) {
     return (
       <View style={styles.loadingScreen}>
-        <StatusBar style="dark" />
+        <StatusBar style={isDark ? "light" : "dark"} />
         <ActivityIndicator size="large" color={COLORS.primary} />
       </View>
     );
@@ -440,7 +449,7 @@ export default function RegisterWorkerScreen() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" />
+      <StatusBar style={isDark ? "light" : "dark"} />
       <SafeAreaView style={styles.safeArea}>
         {step >= 1 && step <= 6 && (
           <StepIndicator currentStep={step} totalSteps={6} />
@@ -660,7 +669,7 @@ export default function RegisterWorkerScreen() {
                     disabled={otp.join('').length !== 6}
                   >
                     <Text style={styles.nextBtnText}>Tiếp</Text>
-                    <Ionicons name="arrow-forward" size={18} color={COLORS.white} />
+                    <Ionicons name="arrow-forward" size={18} color={C.onPrimary} />
                   </TouchableOpacity>
                 </View>
               </View>
@@ -829,7 +838,7 @@ export default function RegisterWorkerScreen() {
                     disabled={!isPasswordValid || !isPasswordMatch}
                   >
                     <Text style={styles.nextBtnText}>Tiếp</Text>
-                    <Ionicons name="arrow-forward" size={18} color={COLORS.white} />
+                    <Ionicons name="arrow-forward" size={18} color={C.onPrimary} />
                   </TouchableOpacity>
                 </View>
               </View>
@@ -944,7 +953,7 @@ export default function RegisterWorkerScreen() {
                     disabled={!firstName.trim() || !lastName.trim() || !email.trim()}
                   >
                     <Text style={styles.nextBtnText}>Tiếp</Text>
-                    <Ionicons name="arrow-forward" size={18} color={COLORS.white} />
+                    <Ionicons name="arrow-forward" size={18} color={C.onPrimary} />
                   </TouchableOpacity>
                 </View>
               </View>
@@ -1004,7 +1013,7 @@ export default function RegisterWorkerScreen() {
                     disabled={!selectedService}
                   >
                     <Text style={styles.nextBtnText}>Tiếp</Text>
-                    <Ionicons name="arrow-forward" size={18} color={COLORS.white} />
+                    <Ionicons name="arrow-forward" size={18} color={C.onPrimary} />
                   </TouchableOpacity>
                 </View>
               </View>
@@ -1074,7 +1083,7 @@ export default function RegisterWorkerScreen() {
                     disabled={!cccdNumber.trim()}
                   >
                     <Text style={styles.nextBtnText}>Tiếp</Text>
-                    <Ionicons name="arrow-forward" size={18} color={COLORS.white} />
+                    <Ionicons name="arrow-forward" size={18} color={C.onPrimary} />
                   </TouchableOpacity>
                 </View>
               </View>
@@ -1138,7 +1147,7 @@ export default function RegisterWorkerScreen() {
 // ═════════════════════════════════════════════════════════════════════════════
 // STYLES – Chuẩn xác 100% Figma FIXGO
 // ═════════════════════════════════════════════════════════════════════════════
-const styles = StyleSheet.create({
+const createStyles = (C, COLORS) => StyleSheet.create({
   loadingScreen: {
     flex: 1,
     backgroundColor: COLORS.white,
@@ -1206,7 +1215,7 @@ const styles = StyleSheet.create({
     borderRadius: 2,
     justifyContent: 'center',
     alignItems: 'center',
-    shadowColor: '#000000',
+    shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.15,
     shadowRadius: 1,
@@ -1229,7 +1238,7 @@ const styles = StyleSheet.create({
   },
   inputWrapperError: {
     borderColor: COLORS.red,
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
   },
   prefixText: {
     fontSize: 15,
@@ -1257,7 +1266,7 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   primaryBtnText: {
-    color: COLORS.white,
+    color: C.onPrimary,
     fontSize: 16,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
@@ -1315,7 +1324,7 @@ const styles = StyleSheet.create({
   termsText: {
     fontSize: 11.5,
     fontFamily: 'Inter_400Regular',
-    color: '#9CA3AF',
+    color: C.muted,
     lineHeight: 16,
     marginTop: 18,
     marginBottom: 24,
@@ -1335,7 +1344,7 @@ const styles = StyleSheet.create({
     width: 48,
     height: 54,
     borderRadius: 12,
-    backgroundColor: '#E5E7EB',
+    backgroundColor: C.line,
     fontSize: 22,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
@@ -1360,7 +1369,7 @@ const styles = StyleSheet.create({
   },
   otpBoxError: {
     borderColor: COLORS.red,
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
   },
   errorOtpRow: {
     flexDirection: 'row',
@@ -1382,7 +1391,7 @@ const styles = StyleSheet.create({
     marginBottom: 36,
   },
   resendBtnDisabled: {
-    backgroundColor: '#D1D5DB',
+    backgroundColor: C.disabled,
   },
   resendBtnActive: {
     backgroundColor: COLORS.primary,
@@ -1393,10 +1402,10 @@ const styles = StyleSheet.create({
     fontWeight: '500',
   },
   resendBtnTextDisabled: {
-    color: '#6B7280',
+    color: C.muted,
   },
   resendBtnTextActive: {
-    color: COLORS.white,
+    color: C.onPrimary,
   },
 
   // ─── Input Wrapper Standard ─────────────────────────────────────────────────
@@ -1425,7 +1434,7 @@ const styles = StyleSheet.create({
 
   // ─── Password Checklist (Figma Screen 73-78) ────────────────────────────────
   checklistContainer: {
-    backgroundColor: '#F9FAFB',
+    backgroundColor: C.bg,
     borderRadius: 12,
     padding: 14,
     marginBottom: 16,
@@ -1496,7 +1505,7 @@ const styles = StyleSheet.create({
     fontFamily: 'Inter_500Medium',
   },
   serviceSelectTextPlaceholder: {
-    color: '#9CA3AF',
+    color: C.muted,
   },
   serviceSelectTextFilled: {
     color: COLORS.textDark,
@@ -1521,7 +1530,7 @@ const styles = StyleSheet.create({
   },
   singleInputWrapperError: {
     borderColor: COLORS.red,
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
   },
   formInput: {
     fontSize: 15,
@@ -1557,7 +1566,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 24,
     paddingTop: 28,
     paddingBottom: 40,
-    shadowColor: '#000',
+    shadowColor: C.shadow,
     shadowOffset: { width: 0, height: -4 },
     shadowOpacity: 0.15,
     shadowRadius: 12,
@@ -1579,13 +1588,13 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingVertical: 16,
     borderBottomWidth: 1,
-    borderBottomColor: '#F3F4F6',
+    borderBottomColor: C.line,
   },
   serviceListItemLast: {
     borderBottomWidth: 0,
   },
   serviceListItemActive: {
-    backgroundColor: '#F8FAFC',
+    backgroundColor: C.bg,
     borderRadius: 8,
     paddingHorizontal: 8,
   },
@@ -1629,10 +1638,10 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.primary,
   },
   nextBtnDisabled: {
-    backgroundColor: '#D1D5DB',
+    backgroundColor: C.disabled,
   },
   nextBtnText: {
-    color: COLORS.white,
+    color: C.onPrimary,
     fontSize: 15,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',

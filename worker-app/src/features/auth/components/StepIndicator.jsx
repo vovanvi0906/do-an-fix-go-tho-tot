@@ -1,7 +1,10 @@
+import { useAppTheme } from '../../../theme';
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
 export const StepIndicator = ({ currentStep, totalSteps = 6 }) => {
+  const { colors: C } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   return (
     <View style={styles.container}>
       <View style={styles.barContainer}>
@@ -26,11 +29,11 @@ export const StepIndicator = ({ currentStep, totalSteps = 6 }) => {
   );
 };
 
-const styles = StyleSheet.create({
+const createStyles = (C) => StyleSheet.create({
   container: {
     paddingHorizontal: 20,
     paddingVertical: 10,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.paper,
   },
   barContainer: {
     flexDirection: 'row',
@@ -44,7 +47,7 @@ const styles = StyleSheet.create({
     borderRadius: 2,
   },
   segmentActive: {
-    backgroundColor: '#0084FF',
+    backgroundColor: C.primary,
   },
   segmentInactive: {
     backgroundColor: '#E2E8F0',
@@ -52,7 +55,7 @@ const styles = StyleSheet.create({
   stepText: {
     fontSize: 12,
     fontWeight: '600',
-    color: '#64748B',
+    color: C.muted,
     textAlign: 'right',
   },
 });

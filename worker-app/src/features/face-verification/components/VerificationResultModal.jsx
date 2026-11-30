@@ -1,8 +1,11 @@
+import { useAppTheme } from '../../../theme';
 import React from 'react';
 import { View, Text, StyleSheet, Modal, TouchableOpacity } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
 export const VerificationResultModal = ({ visible, result, onClose, onRetry, successLabel = 'Hoàn tất' }) => {
+  const { colors: C } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   if (!result) return null;
   const isSuccess = result.verified === true || result.enrolled === true;
   const cosine = Number.isFinite(result.identityScore) ? result.identityScore.toFixed(3) : null;
@@ -44,7 +47,7 @@ export const VerificationResultModal = ({ visible, result, onClose, onRetry, suc
   );
 };
 
-const styles = StyleSheet.create({
+const createStyles = (C) => StyleSheet.create({
   overlay: {
     flex: 1,
     backgroundColor: 'rgba(0,0,0,0.5)',
@@ -54,7 +57,7 @@ const styles = StyleSheet.create({
   },
   card: {
     width: '100%',
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.paper,
     borderRadius: 20,
     padding: 24,
     alignItems: 'center',
@@ -68,15 +71,15 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     marginBottom: 16,
   },
-  successBg: { backgroundColor: '#DCFCE7' },
-  failBg: { backgroundColor: '#FEE2E2' },
-  title: { fontSize: 18, fontWeight: '700', color: '#0F172A', marginBottom: 8 },
-  scoreText: { fontSize: 15, color: '#475569', marginBottom: 6 },
-  boldScore: { fontWeight: '700', color: '#2563EB' },
-  message: { fontSize: 13, color: '#64748B', textAlign: 'center', marginBottom: 20 },
+  successBg: { backgroundColor: C.mint },
+  failBg: { backgroundColor: C.errorBg },
+  title: { fontSize: 18, fontWeight: '700', color: C.ink, marginBottom: 8 },
+  scoreText: { fontSize: 15, color: C.muted, marginBottom: 6 },
+  boldScore: { fontWeight: '700', color: C.info },
+  message: { fontSize: 13, color: C.muted, textAlign: 'center', marginBottom: 20 },
   btnRow: { width: '100%' },
   btnPrimary: {
-    backgroundColor: '#16A34A',
+    backgroundColor: C.primary,
     paddingVertical: 14,
     borderRadius: 12,
     alignItems: 'center',
@@ -87,5 +90,5 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: 'center',
   },
-  btnPrimaryText: { color: '#FFFFFF', fontSize: 15, fontWeight: '700' },
+  btnPrimaryText: { color: C.onPrimary, fontSize: 15, fontWeight: '700' },
 });

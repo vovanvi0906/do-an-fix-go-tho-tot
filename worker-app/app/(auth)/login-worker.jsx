@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../src/theme';
 import React, { useState, useEffect, useRef } from 'react';
 import {
   View,
@@ -24,22 +25,25 @@ import {
 import { useAuth } from '../../src/features/auth';
 
 // ─── Design Tokens (Figma FIXGO – Worker Login) ─────────────────────────────
-const COLORS = {
-  primary: '#0084FF',        // Màu xanh dương thương hiệu
-  primaryDark: '#0066CC',
-  darkBlue: '#1A365D',       // Nút Đăng nhập xanh đậm
-  white: '#FFFFFF',
-  bgGray: '#F9FAFB',         // Nền ô input
-  borderGray: '#E5E7EB',     // Viền xám mặc định
-  textDark: '#111827',
-  textSub: '#6B7280',
-  red: '#EF4444',            // Error state
-  lightBlue: '#3B82F6',
-  badgeWorker: '#FEF3C7',    // Màu badge Thợ (Vàng hổ phách)
-  badgeWorkerText: '#92400E',
-};
+const createColors = (C) => ({
+  primary: C.primary,        // Màu xanh dương thương hiệu
+  primaryDark: C.primary,
+  darkBlue: C.primary,       // Nút Đăng nhập xanh đậm
+  white: C.paper,
+  bgGray: C.input,         // Nền ô input
+  borderGray: C.line,     // Viền xám mặc định
+  textDark: C.ink,
+  textSub: C.muted,
+  red: C.error,            // Error state
+  lightBlue: C.info,
+  badgeWorker: C.warningBg,    // Màu badge Thợ (Vàng hổ phách)
+  badgeWorkerText: C.amber,
+});
 
 export default function WorkerLoginScreen() {
+  const { colors: C, isDark } = useAppTheme();
+  const COLORS = React.useMemo(() => createColors(C), [C]);
+  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
   const router = useRouter();
   const {
     login,
@@ -159,7 +163,7 @@ export default function WorkerLoginScreen() {
   if (isCheckingSession || !fontsLoaded) {
     return (
       <View style={styles.loadingScreen}>
-        <StatusBar style="dark" />
+        <StatusBar style={isDark ? "light" : "dark"} />
         <ActivityIndicator size="large" color={COLORS.primary} />
       </View>
     );
@@ -170,7 +174,7 @@ export default function WorkerLoginScreen() {
   // ═════════════════════════════════════════════════════════════════════════════
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" />
+      <StatusBar style={isDark ? "light" : "dark"} />
       <SafeAreaView nativeID="worker-login-screen-container" style={styles.safeArea}>
         <KeyboardAvoidingView
           style={styles.flex1}
@@ -308,7 +312,7 @@ export default function WorkerLoginScreen() {
                 activeOpacity={0.85}
               >
                 {isLoading ? (
-                  <ActivityIndicator size="small" color={COLORS.white} />
+                  <ActivityIndicator size="small" color={C.onPrimary} />
                 ) : (
                   <Text style={styles.loginBtnText}>Đăng nhập</Text>
                 )}
@@ -343,7 +347,7 @@ export default function WorkerLoginScreen() {
 // ═════════════════════════════════════════════════════════════════════════════
 // STYLES
 // ═════════════════════════════════════════════════════════════════════════════
-const styles = StyleSheet.create({
+const createStyles = (C, COLORS) => StyleSheet.create({
   loadingScreen: {
     flex: 1,
     backgroundColor: COLORS.white,
@@ -443,7 +447,7 @@ const styles = StyleSheet.create({
   },
   inputWrapperError: {
     borderColor: COLORS.red,
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
   },
   inputIcon: {
     marginRight: 10,
@@ -484,7 +488,7 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   loginBtnText: {
-    color: COLORS.white,
+    color: C.onPrimary,
     fontSize: 16,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
@@ -494,7 +498,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.errorBg,
     paddingVertical: 10,
     paddingHorizontal: 12,
     borderRadius: 8,

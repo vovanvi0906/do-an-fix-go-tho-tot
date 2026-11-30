@@ -24,7 +24,8 @@
     "db:import-services": "node prisma/import_services.js",
     "test:arc01": "jest --config ./test/jest-arc01.config.cjs --runInBand",
     "test:symptoms:disposable": "node scripts/test-symptoms-disposable.cjs",
-    "test:symptoms:compat": "node scripts/test-symptoms-compatibility.cjs"
+    "test:symptoms:compat": "node scripts/test-symptoms-compatibility.cjs",
+    "test:support:disposable": "node scripts/test-support-disposable.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",

@@ -1,3 +1,4 @@
+import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef, useState } from 'react';
 import { AppState, View, Text, TouchableOpacity, Modal, Image, Linking, StyleSheet } from 'react-native';
 import { CameraView, useCameraPermissions } from 'expo-camera';
@@ -7,6 +8,8 @@ import { faceErrorMessage } from '../../face-verification/utils/faceErrors';
 
 // Scene camera, never the face detector: the photo must show the work before repair.
 export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejected }) {
+  const { colors: C } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   const camera = useRef(null), lock = useRef(false), alive = useRef(true), generation = useRef(0);
   const localDraft = useRef({ uri: null, url: null, error: '' });
   // The job owns this RAM-only draft so a refetch/proof refresh can remount the panel safely.
@@ -86,37 +89,37 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
     } finally { lock.current = false; if (alive.current) setBusy(false); }
   };
   return <View style={styles.panel} nativeID="worker-before-panel">
-    <Text>Ảnh BEFORE — chụp hiện trạng trước khi làm việc.</Text>
+    <Text style={{ color: C.ink }}>Ảnh BEFORE — chụp hiện trạng trước khi làm việc.</Text>
     <TouchableOpacity nativeID="worker-before-open" disabled={!enabled || busy}
       onPress={() => { if (!allowed.current || lock.current) return; setReady(false); setError(''); setVisible(true); }} style={styles.button}>
-      <Text>{uri ? 'Chụp lại ảnh BEFORE' : 'Chụp ảnh trước khi làm'}</Text>
+      <Text style={{ color: C.ink }}>{uri ? 'Chụp lại ảnh BEFORE' : 'Chụp ảnh trước khi làm'}</Text>
     </TouchableOpacity>
     {uri ? <><Image source={{ uri }} style={styles.preview} />
       <TouchableOpacity nativeID="worker-before-save" disabled={!enabled || busy} onPress={save} style={styles.button}>
-        <Text>{busy ? 'Đang lưu ảnh BEFORE…' : 'Lưu ảnh BEFORE'}</Text>
+        <Text style={{ color: C.ink }}>{busy ? 'Đang lưu ảnh BEFORE…' : 'Lưu ảnh BEFORE'}</Text>
       </TouchableOpacity></> : null}
-    {error ? <Text accessibilityRole="alert">{error}</Text> : null}
+    {error ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
     <Modal visible={visible && enabled} onRequestClose={() => setVisible(false)}>
       <View style={styles.camera}>
-        <TouchableOpacity onPress={() => setVisible(false)}><Text>Đóng camera BEFORE</Text></TouchableOpacity>
+        <TouchableOpacity onPress={() => setVisible(false)}><Text style={{ color: C.ink }}>Đóng camera BEFORE</Text></TouchableOpacity>
         {!permission?.granted ? <TouchableOpacity onPress={async () => {
           try { if (permission?.canAskAgain === false) await Linking.openSettings(); else await askPermission(); }
           catch (_) { setError('Chưa cấp được quyền camera.'); }
-        }}><Text>{permission?.canAskAgain === false ? 'Mở cài đặt camera BEFORE' : 'Cho phép camera BEFORE'}</Text></TouchableOpacity> : visible && enabled ?
+        }}><Text style={{ color: C.ink }}>{permission?.canAskAgain === false ? 'Mở cài đặt camera BEFORE' : 'Cho phép camera BEFORE'}</Text></TouchableOpacity> : visible && enabled ?
           <CameraView ref={camera} style={{ flex: 1 }} facing="back" mode="picture"
             onCameraReady={() => setReady(true)}
             onMountError={() => { setReady(false); setError('Không mở được camera BEFORE.'); }} /> : null}
-        {error ? <Text accessibilityRole="alert">{error}</Text> : null}
+        {error ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
         <TouchableOpacity nativeID="worker-before-shutter" disabled={!ready || busy || !enabled} onPress={take} style={styles.button}>
-          <Text>Chụp BEFORE</Text>
+          <Text style={{ color: C.ink }}>Chụp BEFORE</Text>
         </TouchableOpacity>
       </View>
     </Modal>
   </View>;
 }
-const styles = StyleSheet.create({
-  panel: { gap: 12, padding: 16, backgroundColor: '#FFF', borderRadius: 12 },
-  button: { padding: 16, backgroundColor: '#DBEAFE', borderRadius: 12 },
+const createStyles = (C) => StyleSheet.create({
+  panel: { gap: 12, padding: 16, backgroundColor: C.paper, borderRadius: 12 },
+  button: { padding: 16, backgroundColor: C.infoBg, borderRadius: 12 },
   preview: { width: '100%', height: 180, borderRadius: 12 },
-  camera: { flex: 1, padding: 20, paddingTop: 48, backgroundColor: '#FFF', gap: 16 },
+  camera: { flex: 1, padding: 20, paddingTop: 48, backgroundColor: C.paper, gap: 16 },
 });

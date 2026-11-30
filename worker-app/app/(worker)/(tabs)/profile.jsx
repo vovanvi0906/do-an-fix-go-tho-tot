@@ -9,16 +9,7 @@ import {
 } from "lucide-react-native";
 import { useAuth } from "../../../src/features/auth";
 import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
-import {
-  Page,
-  Heading,
-  Card,
-  Badge,
-  Row,
-  Section,
-  C,
-  u,
-} from "../../../src/features/workbench/WorkerUI";
+import { Page, Heading, Card, Badge, Row, Section, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 
 const APPROVAL = {
   APPROVED: "Đối tác đã duyệt",
@@ -28,6 +19,7 @@ const APPROVAL = {
 };
 
 export default function WorkerProfileScreen() {
+  const { C, u } = useWorkerUI();
   const { user, logout } = useAuth();
   const router = useRouter();
   const { status, profile, loading, error, reload } = useWorkerFaceStatus();
@@ -150,7 +142,7 @@ export default function WorkerProfileScreen() {
           icon={LifeBuoy}
           title="Trung tâm hỗ trợ"
           subtitle="FixGo luôn sẵn sàng đồng hành"
-          onPress={() => router.push("/common/help")}
+          onPress={() => router.push("/(worker)/support")}
         />
         <View style={{ height: 1, backgroundColor: C.line }} />
         <Row
