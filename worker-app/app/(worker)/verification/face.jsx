@@ -35,58 +35,78 @@ export default function FaceVerificationScreen() {
       else router.replace({ pathname: '/(worker)/job/[id]', params: { id: orderId } });
     } else router.replace('/(worker)/(tabs)');
   };
+  const isAlreadyEnrolled = registration && flow.status?.enrollmentStatus === 'ENROLLED';
   return (
     <ScrollView nativeID="face-screen-container" contentContainerStyle={styles.container}>
-      <TouchableOpacity nativeID="face-back-button" accessibilityRole="button" accessibilityLabel="Quay lại và hủy xác thực" onPress={leave}>
-        <Text>← Quay lại</Text>
-      </TouchableOpacity>
-      <Text nativeID="face-title" accessibilityRole="header" style={styles.title}>{title}</Text>
-      <Text nativeID="face-guidance" style={styles.message}>
-        {registration ? 'Lần quét đầu tạo mẫu khuôn mặt cho tài khoản. Các lần sau sẽ đối chiếu với mẫu này. Bạn cần đồng ý sử dụng khuôn mặt để xác thực.' : 'Nhìn thẳng, giữ một khuôn mặt trong khung và chọn nơi đủ sáng. Xác thực chỉ cho công việc hiện tại; còn hiệu lực thì không cần quét lại trước BEFORE và Start.'}
-      </Text>
+      {isAlreadyEnrolled ? (
+        <View style={styles.enrolledCard}>
+          <Text style={styles.enrolledBadge}>✓ ĐÃ ĐĂNG KÝ</Text>
+          <Text style={styles.title}>Khuôn mặt đã được xác thực</Text>
+          <Text style={styles.message}>
+            Mẫu khuôn mặt của bạn đã sẵn sàng để đối chiếu khi nhận và thực hiện đơn hàng.
+          </Text>
+          <TouchableOpacity onPress={leave} style={styles.primaryBtn}>
+            <Text style={styles.primaryBtnText}>Quay lại Trang chủ</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            onPress={() => Alert.alert('Đăng ký lại khuôn mặt?', 'Mẫu cũ sẽ bị xóa để bạn quét lại mẫu mới.', [
+              { text: 'Hủy', style: 'cancel' },
+              { text: 'Xóa & quét lại', style: 'destructive', onPress: flow.withdraw },
+            ])}
+            style={styles.resetLink}
+          >
+            <Text style={styles.resetLinkText}>Xóa mẫu cũ & đăng ký lại</Text>
+          </TouchableOpacity>
+        </View>
+      ) : (
+        <>
+          <Text nativeID="face-title" accessibilityRole="header" style={styles.title}>{title}</Text>
+          <Text nativeID="face-guidance" style={styles.message}>
+            {registration ? 'Đưa khuôn mặt vào khung hình nơi đủ sáng để tạo mẫu xác thực.' : 'Nhìn thẳng, giữ khuôn mặt trong khung và chọn nơi đủ sáng.'}
+          </Text>
       <View nativeID="face-status-panel" accessibilityLiveRegion="polite" style={styles.panel}>
         {flow.loadingStatus ? <ActivityIndicator accessibilityLabel="Đang tải trạng thái" /> : null}
-        <Text nativeID="face-status-text" style={styles.message}>
+        <Text nativeID="face-status-text" style={styles.statusText}>
           {flow.statusError || (flow.loadingStatus ? 'Đang kiểm tra trạng thái…' : flow.status ?
-            flow.status.enrollmentStatus === 'ENROLLED' ? 'Khuôn mặt đã đăng ký. Xác thực riêng cho từng công việc khi đã đến nơi.' :
-            flow.status.enrollmentStatus === 'WITHDRAWN' ? 'Đồng ý đã được thu hồi và mẫu đã xóa. Bạn có thể đồng ý lại và đăng ký mẫu mới.' :
-            flow.status.enrollmentStatus === 'LEGACY_UNTRUSTED' ? 'Ảnh đăng ký cũ cần được kiểm tra lại. Ảnh đại diện không được dùng để xác thực.' :
-              'Chưa có mẫu khuôn mặt. Đồng ý sử dụng khuôn mặt và kiểm tra các điều kiện bên dưới để đăng ký.' : 'Chưa tải được trạng thái.')}
+            flow.status.enrollmentStatus === 'ENROLLED' ? 'Khuôn mặt đã đăng ký. Sẵn sàng xác thực cho công việc.' :
+            flow.status.enrollmentStatus === 'WITHDRAWN' ? 'Mẫu cũ đã xóa. Bạn có thể đồng ý và đăng ký mẫu mới.' :
+            flow.status.enrollmentStatus === 'LEGACY_UNTRUSTED' ? 'Ảnh đăng ký cũ cần được cập nhật lại.' :
+              'Chưa có mẫu khuôn mặt. Tick đồng ý bên dưới để bắt đầu.' : 'Chưa tải được trạng thái.')}
         </Text>
-
-        <TouchableOpacity nativeID="face-refresh-button" accessibilityRole="button" onPress={flow.refresh} disabled={flow.loadingStatus || flow.isAnalyzing} style={styles.secondary}>
-          <Text>Kiểm tra lại trạng thái</Text>
-        </TouchableOpacity>
       </View>
-      {flow.status?.padNotice ? <Text nativeID="face-pad-notice" style={styles.blocker}>{flow.status.padNotice}</Text> : null}
       {hasOrderProof ? <TouchableOpacity accessibilityRole="button" onPress={finishFlow} style={styles.secondary}><Text>Bằng chứng theo đơn còn hiệu lực — tiếp tục công việc</Text></TouchableOpacity> : null}
       {(hasOrderProof ? [] : (flow.status?.blockers || []).filter(code => !(canSaveConsentAndCapture && code === 'CONSENT_REQUIRED'))).map(code => <Text key={code} nativeID={`face-blocker-${code.toLowerCase()}`} style={styles.blocker}>{FACE_BLOCKERS[code] || 'Điều kiện xác thực chưa sẵn sàng.'}</Text>)}
       {mode !== 'reset' ? <View nativeID="face-camera-frame"><BiometricOvalFrame imageUri={flow.imageUri} isAnalyzing={flow.isAnalyzing} /></View> : null}
-      {registration ? <TouchableOpacity nativeID="face-consent-checkbox" accessibilityRole="checkbox" accessibilityState={{ checked: consent }} onPress={() => setConsent(value => !value)} style={styles.secondary}>
-        <Text>{consent ? '☑' : '☐'} {flow.status?.requiredConsentVersion ? `Tôi đồng ý dùng khuôn mặt để xác thực theo bản ${flow.status.requiredConsentVersion}. Đồng ý được lưu khi bấm chụp; có thể thu hồi và xóa mẫu trong ứng dụng.` : 'Tôi đồng ý kiểm tra điều kiện đăng ký. Bước này chưa thu nhận hoặc lưu khuôn mặt.'}</Text>
+      {registration ? <TouchableOpacity nativeID="face-consent-checkbox" accessibilityRole="checkbox" accessibilityState={{ checked: consent }} onPress={() => setConsent(value => !value)} style={[styles.consentBox, consent && styles.consentBoxActive]}>
+        <Text style={styles.consentText}>{consent ? '☑' : '☐'}  Tôi đồng ý dùng khuôn mặt để xác thực</Text>
       </TouchableOpacity> : null}
-      {registration && !flow.status?.requiredConsentVersion ? <TouchableOpacity nativeID="face-preflight-button" accessibilityRole="button" disabled={!consent || flow.isAnalyzing || !flow.status} onPress={() => flow.preflight(consent)} style={styles.secondary}>
-        <Text>Kiểm tra điều kiện {mode === 'reset' ? 'cấp lại' : 'đăng ký'}</Text>
-      </TouchableOpacity> : null}
-
-
-      {hasOrderProof ? null : mode !== 'reset' ? <TouchableOpacity nativeID="face-capture-button" accessibilityRole="button" accessibilityState={{ disabled: !canCapture || flow.isAnalyzing }} disabled={!canCapture || flow.isAnalyzing} onPress={() => flow.takeSelfie(consent)} style={styles.secondary}>
-        <Text>{canCapture ? 'Chụp ảnh bằng camera' : 'Chụp ảnh — chưa sẵn sàng'}</Text>
-      </TouchableOpacity> : <Text nativeID="face-reset-guidance" style={styles.message}>Không ghi đè mẫu đang có. Để đăng ký lại, hãy thu hồi và xóa mẫu cũ, sau đó vào Đăng ký lần đầu để lưu đồng ý và quét mẫu mới.</Text>}
-      {flow.imageUri ? <TouchableOpacity nativeID="face-submit-button" accessibilityRole="button" disabled={flow.isAnalyzing} onPress={flow.verify} style={styles.secondary}><Text>{flow.isAnalyzing ? 'Đang xác thực…' : 'Gửi mẫu cho phiên xác thực'}</Text></TouchableOpacity> : null}
-      {flow.status?.templateVersion ? <TouchableOpacity nativeID="face-withdraw-button" accessibilityRole="button" disabled={flow.isAnalyzing} style={styles.secondary} onPress={() => Alert.alert('Thu hồi và xóa khuôn mặt?', 'Mẫu mã hóa sẽ bị xóa, phiên và bằng chứng bị vô hiệu hóa. Đăng ký lại cần đồng ý và quét mẫu mới.', [{ text: 'Hủy', style: 'cancel' }, { text: 'Thu hồi và xóa', style: 'destructive', onPress: flow.withdraw }])}><Text>Thu hồi đồng ý và xóa mẫu</Text></TouchableOpacity> : null}
-      <TouchableOpacity nativeID="face-enrollment-button" accessibilityRole="button" onPress={() => navigate('enrollment')} style={styles.secondary}><Text>Đăng ký lần đầu</Text></TouchableOpacity>
-      <TouchableOpacity nativeID="face-reset-button" accessibilityRole="button" onPress={() => navigate('reset')} style={styles.secondary}><Text>Cần cấp lại đăng ký?</Text></TouchableOpacity>
-      <LiveFaceCamera visible={flow.cameraVisible} onCapture={flow.acceptCapture} onClose={flow.closeCamera} />
-      <VerificationResultModal visible={flow.showModal} result={flow.result} onClose={flow.result?.enrolled || flow.result?.verified ? finishFlow : flow.reset} onRetry={flow.reset} successLabel={flow.result?.enrolled ? 'Tiếp tục' : 'Về công việc'} />
+      {hasOrderProof ? null : mode !== 'reset' ? <TouchableOpacity nativeID="face-capture-button" accessibilityRole="button" accessibilityState={{ disabled: !canCapture || flow.isAnalyzing }} disabled={!canCapture || flow.isAnalyzing} onPress={() => flow.takeSelfie(consent)} style={[styles.primaryBtn, (!canCapture || flow.isAnalyzing) && styles.primaryBtnDisabled]}>
+        <Text style={styles.primaryBtnText}>Bắt đầu xác thực</Text>
+      </TouchableOpacity> : <Text nativeID="face-reset-guidance" style={styles.message}>Không ghi đè mẫu đang có. Để đăng ký lại, hãy thu hồi và xóa mẫu cũ.</Text>}
+      {flow.imageUri ? <TouchableOpacity nativeID="face-submit-button" accessibilityRole="button" disabled={flow.isAnalyzing} onPress={flow.verify} style={styles.primaryBtn}><Text style={styles.primaryBtnText}>{flow.isAnalyzing ? 'Đang xác thực…' : 'Gửi mẫu xác thực'}</Text></TouchableOpacity> : null}
+          <LiveFaceCamera visible={flow.cameraVisible} onCapture={flow.acceptCapture} onClose={flow.closeCamera} />
+          <VerificationResultModal visible={flow.showModal} result={flow.result} onClose={flow.result?.enrolled || flow.result?.verified ? finishFlow : flow.reset} onRetry={flow.reset} successLabel={flow.result?.enrolled ? 'Tiếp tục' : 'Về công việc'} />
+        </>
+      )}
     </ScrollView>
   );
 }
 const styles = StyleSheet.create({
-  container: { flexGrow: 1, backgroundColor: '#F8FAFC', padding: 24, paddingTop: 48, gap: 16 },
+  container: { flexGrow: 1, backgroundColor: '#F8FAFC', padding: 20, paddingTop: 20, gap: 12 },
   title: { fontSize: 22, fontWeight: '700', color: '#0F172A' },
-  message: { fontSize: 14, color: '#475569', lineHeight: 21 },
-  panel: { backgroundColor: '#EFF6FF', borderRadius: 12, padding: 16, gap: 12 },
-  blocker: { fontSize: 12, color: '#8B5E19', lineHeight: 19 },
+  message: { fontSize: 14, color: '#475569', lineHeight: 20 },
+  panel: { backgroundColor: '#ECFDF5', borderColor: '#A7F3D0', borderWidth: 1, borderRadius: 12, padding: 14 },
+  statusText: { fontSize: 13, color: '#065F46', fontWeight: '500', lineHeight: 19 },
+  blocker: { fontSize: 12, color: '#B45309', lineHeight: 18 },
+  consentBox: { backgroundColor: '#FFFFFF', borderColor: '#CBD5E1', borderWidth: 1, padding: 14, borderRadius: 12 },
+  consentBoxActive: { backgroundColor: '#F0FDFA', borderColor: '#0F766E' },
+  consentText: { fontSize: 14, fontWeight: '600', color: '#0F172A' },
+  primaryBtn: { backgroundColor: '#0F766E', paddingVertical: 15, borderRadius: 14, alignItems: 'center' },
+  primaryBtnDisabled: { backgroundColor: '#94A3B8' },
+  primaryBtnText: { color: '#FFFFFF', fontSize: 15, fontWeight: '700' },
+  enrolledCard: { backgroundColor: '#FFFFFF', borderRadius: 16, padding: 24, gap: 14, borderWidth: 1, borderColor: '#A7F3D0', marginTop: 12 },
+  enrolledBadge: { alignSelf: 'flex-start', backgroundColor: '#ECFDF5', color: '#065F46', fontSize: 12, fontWeight: '700', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
+  resetLink: { backgroundColor: '#FEF2F2', borderColor: '#FECACA', borderWidth: 1, paddingVertical: 13, borderRadius: 12, alignItems: 'center' },
+  resetLinkText: { color: '#DC2626', fontSize: 14, fontWeight: '700' },
   secondary: { borderColor: '#BFDBFE', borderWidth: 1, padding: 14, borderRadius: 12 },
 });

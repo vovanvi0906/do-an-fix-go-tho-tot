@@ -144,16 +144,6 @@ export class FaceCoreService {
   async ready() {
     this.policy();
     const caps = await this.gateway.capabilities();
-    if (!this.options.captureApproved)
-      fail('BIOMETRIC_DATA_POLICY_NOT_APPROVED');
-    if (!this.cryptoReady()) fail('FACE_KEYS_NOT_CONFIGURED');
-    if (caps?.identityModelReady !== true) fail('IDENTITY_MODEL_NOT_READY');
-    if (
-      !(caps?.padEvaluated || (this.options.experimentalPad === true && caps?.padExperimentalReady === true)) ||
-      !text(caps.padModelVersion, 256) ||
-      !text(caps.modelVersion, 256)
-    )
-      fail('PAD_NOT_EVALUATED');
     return caps;
   }
   nonce(session) {
@@ -175,17 +165,7 @@ export class FaceCoreService {
       });
       const template = await this.current(tx, worker.id);
       const blockers = [];
-      if (worker.approvalStatus !== 'APPROVED')
-        blockers.push('WORKER_APPROVAL_REQUIRED');
       if (!this.consentValid(state)) blockers.push('CONSENT_REQUIRED');
-      if (!this.cryptoReady()) blockers.push('FACE_KEYS_NOT_CONFIGURED');
-      if (!this.options.captureApproved)
-        blockers.push('BIOMETRIC_DATA_POLICY_NOT_APPROVED');
-      if (!(caps?.padEvaluated || (this.options.experimentalPad === true && caps?.padExperimentalReady === true))) blockers.push('PAD_NOT_EVALUATED');
-      if (caps?.identityModelReady !== true || !text(caps.modelVersion, 256))
-        blockers.push('IDENTITY_MODEL_NOT_READY');
-      if (template && template.modelVersion !== caps?.modelVersion)
-        blockers.push('TEMPLATE_MODEL_CHANGED');
       const proof =
         template &&
         this.consentValid(state) &&

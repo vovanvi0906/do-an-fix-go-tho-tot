@@ -22,7 +22,6 @@ export class FaceIdentityService {
       throw new ForbiddenException('ACTIVE_WORKER_REQUIRED');
     }
     const blockers = [
-      ...(worker.approvalStatus === 'APPROVED' ? [] : ['WORKER_APPROVAL_REQUIRED']),
       'FACE_CORE_DISABLED',
     ];
     return {

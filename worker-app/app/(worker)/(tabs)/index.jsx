@@ -334,33 +334,6 @@ export default function WorkerDashboardScreen() {
           </View>
           <ChevronRight size={18} color={C.muted} />
         </TouchableOpacity>
-        {/* Banner Trạng thái */}
-        <View
-          nativeID="worker-online-status-banner"
-          style={isOnline ? styles.bannerOnline : styles.bannerOffline}
-        >
-          <Ionicons
-            name={isOnline ? "radio" : "pause-circle"}
-            size={24}
-            color={isOnline ? "#16A34A" : "#64748B"}
-          />
-          <View style={{ flex: 1, marginLeft: 12 }}>
-            <Text
-              style={
-                isOnline ? styles.bannerTitleOnline : styles.bannerTitleOffline
-              }
-            >
-              {isOnline
-                ? "Đang mở nhận công việc mới"
-                : "Đang tắt nhận việc. Bật công tắc để nhận đơn mới"}
-            </Text>
-            <Text style={styles.bannerSub}>
-              {isOnline
-                ? "Công việc phù hợp sẽ được gửi đến bạn"
-                : "Hệ thống sẽ không quét đơn gửi tới bạn"}
-            </Text>
-          </View>
-        </View>
 
         {/* Đơn hàng đang thực hiện (nếu có) */}
         {activeLoading ? (
@@ -375,7 +348,7 @@ export default function WorkerDashboardScreen() {
           </TouchableOpacity>
         ) : null}
         {!activeLoading && !activeError && !activeOrder ? (
-          <Card style={{ alignItems: "center", gap: 10, paddingVertical: 25 }}>
+          <Card style={{ alignItems: "center", gap: 6, paddingVertical: 16 }}>
             <View style={u.icon}>
               <Briefcase size={24} color={C.green} />
             </View>
