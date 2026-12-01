@@ -1,9 +1,8 @@
 import { useAppTheme } from '../../../src/theme';
 import { deleteCaptureFile } from '../../../src/features/face-verification/utils/captureFiles';
 import { faceErrorMessage } from '../../../src/features/face-verification/utils/faceErrors';
-import { FACE_BLOCKERS } from '../../../src/features/face-verification/utils/faceStatus';
 import { jobReadiness } from '../../../src/features/orders/jobReadiness';
-import { BeforePhotoCapture } from '../../../src/features/orders/components/BeforePhotoCapture';
+import { ArrivedStepSection, formatProofRemaining } from '../../../src/features/orders/components/ArrivedStepSection';
 import { socketService } from '../../../src/services/socket/socketService';
 import { orderService } from '../../../src/services/api/orderService';
 import { apiClient } from '../../../src/services/api/apiClient';
@@ -114,6 +113,14 @@ export default function WorkerJobDetailScreen() {
         <Text style={styles.price}>{order ? `${Number(order.finalPrice ?? order.estimatedPrice).toLocaleString('vi-VN')} đ` : '—'}</Text>
       </View>
 
+      {jobStatus === 'ARRIVED' ? (
+        <ArrivedStepSection id={id} userId={user?.id} pending={pending} isFaceChecked={isFaceChecked}
+          hasBefore={hasBefore} step={step} face={data?.face} faceError={data?.faceError} now={now}
+          draft={draft} reload={reload} rejectBefore={rejectBefore}
+          onOpenFace={() => router.push({ pathname: '/(worker)/verification/face', params: { orderId: id, mode: 'order' } })}
+          onStartWork={() => changeStage('IN_PROGRESS')} />
+      ) : null}
+
       {imageUrl ? (
         <View style={styles.aiCard}>
           <View style={styles.aiBadge}>
@@ -141,7 +148,7 @@ export default function WorkerJobDetailScreen() {
           <Ionicons name="scan-circle" size={18} color={isFaceChecked ? C.green : C.amber} />
           <Text style={styles.label}>Face ID:</Text>
           <Text style={[styles.val, { color: isFaceChecked ? C.green : C.amber }]}>
-            {isFaceChecked ? 'Bằng chứng riêng cho đơn còn hiệu lực' : jobStatus === 'IN_PROGRESS' ? 'Bằng chứng được kiểm và tiêu thụ khi bắt đầu' : 'Cần xác thực riêng cho đơn khi đã đến nơi'}
+            {isFaceChecked ? `Bằng chứng riêng cho đơn còn hiệu lực (${formatProofRemaining(data?.face?.orderProof?.expiresAt, now) || '5:00'})` : jobStatus === 'IN_PROGRESS' ? 'Bằng chứng được kiểm và tiêu thụ khi bắt đầu' : 'Cần xác thực riêng cho đơn khi đã đến nơi (hiệu lực 5 phút)'}
           </Text>
         </View>
         <View style={styles.row}>
@@ -164,18 +171,6 @@ export default function WorkerJobDetailScreen() {
         {jobStatus === 'DISPUTED' ? <Text style={{ color: C.ink }}>Đơn đang được xử lý tranh chấp.</Text> : null}
       </View>
       <View style={styles.actionContainer}>
-        {!isFaceChecked && jobStatus === 'ARRIVED' && (
-          <TouchableOpacity
-            style={styles.btnFace}
-            disabled={pending}
-            onPress={() => router.push({ pathname: '/(worker)/verification/face', params: { orderId: id, mode: 'order' } })}
-            activeOpacity={0.8}
-          >
-            <Ionicons name="finger-print" size={18} color={C.onPrimary} style={{ marginRight: 6 }} />
-            <Text style={styles.btnText}>CHECK-IN KHUÔN MẶT THỢ (AI FACE)</Text>
-          </TouchableOpacity>
-        )}
-
         {['ASSIGNED', 'MATCHED'].includes(jobStatus) && (
           <TouchableOpacity style={styles.btnPrimary} disabled={pending} onPress={handleStartMoving} activeOpacity={0.8}>
             <Ionicons name="navigate" size={18} color={C.onPrimary} style={{ marginRight: 6 }} />
@@ -190,21 +185,6 @@ export default function WorkerJobDetailScreen() {
           </TouchableOpacity>
         )}
 
-        {jobStatus === 'ARRIVED' ? <View style={{ gap: 12 }}>
-          <Text nativeID="worker-job-step" style={{ color: C.ink }}>{step === 'FACE' ? 'Bước 1/3 — Xác minh khuôn mặt'
-            : step === 'BEFORE' ? 'Bước 2/3 — Chụp ảnh BEFORE' : 'Bước 3/3 — Bắt đầu công việc'}</Text>
-          {data?.faceError ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{data.faceError}</Text> : null}
-          {!isFaceChecked ? (data?.face?.blockers || []).map(code => <Text key={code} style={{ color: C.ink }}>{FACE_BLOCKERS[code] || 'Điều kiện xác thực chưa sẵn sàng.'}</Text>) : null}
-          <TouchableOpacity nativeID="worker-job-refresh" disabled={pending} onPress={reload}><Text style={{ color: C.ink }}>Tải lại trạng thái đơn</Text></TouchableOpacity>
-          {isFaceChecked && !hasBefore ? <BeforePhotoCapture key={`${user?.id}:${id}`}
-            orderId={id} enabled={isFaceChecked && !pending} onSaved={reload} draft={draft} onRejected={rejectBefore} /> : null}
-          {hasBefore ? <Text style={{ color: C.ink }}>Máy chủ đã lưu ảnh BEFORE.</Text> : null}
-          <TouchableOpacity nativeID="worker-job-start-button" accessibilityRole="button" style={styles.btnPrimary}
-            disabled={pending || !isFaceChecked || !hasBefore} onPress={() => changeStage('IN_PROGRESS')}>
-            <Text style={styles.btnText}>{!isFaceChecked ? 'CHỜ XÁC THỰC THEO ĐƠN'
-              : !hasBefore ? 'CHỜ ẢNH BEFORE' : 'BẮT ĐẦU CÔNG VIỆC'}</Text>
-          </TouchableOpacity>
-        </View> : null}
         {jobStatus === 'IN_PROGRESS' && (
           <Text style={{ color: C.ink }}>Đang thực hiện công việc.</Text>
         )}
