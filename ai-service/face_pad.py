@@ -34,11 +34,16 @@ class EvaluatedMn3Pad:
             x, y, fw, fh = map(float, faces[0][:4])
             if not all(math.isfinite(v) for v in (x, y, fw, fh)) or min(fw, fh) < 80 or x < 0 or y < 0 or x + fw > w or y + fh > h:
                 return PadEvidence('INCONCLUSIVE', VERSION, 'PAD_CROP_INVALID')
-            crop = image[max(0, math.floor(y)):min(h, math.ceil(y + fh)), max(0, math.floor(x)):min(w, math.ceil(x + fw))]
-            measured = self.model.measure(cv2.resize(crop, (128, 128), interpolation=cv2.INTER_LINEAR))
+            crop = self._crop_face(image, x, y, fw, fh)
+            measured = self.model.measure(crop)
             return self.decide_measurement(measured)
         except Exception:
             return PadEvidence('INCONCLUSIVE', VERSION, 'PAD_PROCESSING_FAILED')
+
+    def _crop_face(self, image, x, y, fw, fh):
+        h, w = image.shape[:2]
+        crop = image[max(0, math.floor(y)):min(h, math.ceil(y + fh)), max(0, math.floor(x)):min(w, math.ceil(x + fw))]
+        return cv2.resize(crop, (128, 128), interpolation=cv2.INTER_LINEAR)
 
 
     def decide_measurement(self, measured):
@@ -53,6 +58,14 @@ class ThresholdMn3Pad(EvaluatedMn3Pad):
             raise ValueError('PAD_THRESHOLD_INVALID')
         super().__init__(path, model=model)
         self.threshold = threshold
+
+    def _crop_face(self, image, x, y, fw, fh):
+        # Match upstream OMZ/kprokofi anti-spoof-mn3 demo preprocessing (expand 1.1x1.05 + cubic resize).
+        h, w = image.shape[:2]
+        dw, dh = fw * 0.05, fh * 0.025
+        crop = image[max(0, math.floor(y - dh)):min(h, math.ceil(y + fh + dh)),
+                     max(0, math.floor(x - dw)):min(w, math.ceil(x + fw + dw))]
+        return cv2.resize(crop, (128, 128), interpolation=cv2.INTER_CUBIC)
 
     def capabilities(self):
         ready = self.model.error is None

@@ -138,6 +138,7 @@ it('AC-07 valid proof without BEFORE enables camera but never Start or a second 
   } });
   const ui = render(<WorkerJobDetailScreen />);
   await waitFor(() => expect(ui.getByText('Chụp ảnh trước khi làm')).toBeTruthy());
+  expect(ui.getByText(/Đã check-in khuôn mặt thành công \(còn 00:0[23]\)/)).toBeTruthy();
   expect(ui.getByText('CHỜ ẢNH BEFORE')).toBeDisabled();
   expect(ui.queryByText('CHECK-IN KHUÔN MẶT THỢ (AI FACE)')).toBeNull();
   act(() => jest.advanceTimersByTime(4000));

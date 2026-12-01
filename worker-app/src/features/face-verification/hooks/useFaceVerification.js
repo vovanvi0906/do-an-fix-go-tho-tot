@@ -151,7 +151,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       } else {
         const proof = orderId ? current.orderProof : current.dailyProof;
         if (!outcome.verified || outcome.proof?.id !== proof?.id || proof?.templateVersion !== session.templateVersion || !isCurrentFaceProof(proof, orderId ? 'ORDER' : 'DAILY', orderId || null)) throw new Error('PROOF_NOT_CONFIRMED');
-        result = { verified: true, proof, message: orderId ? 'Máy chủ đã xác nhận bằng chứng riêng cho công việc này.' : 'Máy chủ đã xác nhận check-in đầu ca.' };
+        result = { verified: true, proof, message: orderId ? 'Máy chủ đã xác nhận bằng chứng riêng cho công việc này (hiệu lực 5 phút). Quay lại đơn để chụp ảnh BEFORE và bấm Bắt đầu công việc.' : 'Máy chủ đã xác nhận check-in đầu ca.' };
       }
       captureSession.current = null; requestKey.current = null;
       setResult(result); setShowModal(true); setImageUri(null);

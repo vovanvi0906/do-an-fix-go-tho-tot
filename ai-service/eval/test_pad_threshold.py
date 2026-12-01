@@ -41,6 +41,14 @@ class ThresholdTests(unittest.TestCase):
         self.assertEqual(p.decide_measurement(Measurement(.599,.401)).decision,'FAIL')
         self.assertEqual(p.decide_measurement(Measurement(.2,.8)).decision,'FAIL')
         self.assertEqual(configured_pad({'FACE_PAD_MODEL_PATH':'/unused','FACE_PAD_MODE':'experimental'}).threshold,.60)
+    def test_experimental_crop_matches_upstream_expansion_without_mutating_evaluated(self):
+        import cv2
+        img=np.random.default_rng(3).integers(0,256,(160,160,3),dtype=np.uint8)
+        p=self.provider()
+        self.assertEqual(p.assess((img,Detector())).decision,'PASS')
+        # Detector yields (10.2, 12.7, 100.4, 102.1) -> expanded (1.1, 1.05) + INTER_CUBIC
+        expected=cv2.resize(img[10:118,5:116],(128,128),interpolation=cv2.INTER_CUBIC)
+        np.testing.assert_array_equal(p.model.measure.call_args.args[0],expected)
     def test_missing_model_and_exceptions_do_not_pass(self):
         p=self.provider();p.model.error='PAD_MODEL_MISSING'
         self.assertFalse(p.capabilities()['padExperimentalReady'])
