@@ -1,7 +1,9 @@
+import { EvidenceCameraModal } from './EvidenceCameraModal';
 import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef, useState } from 'react';
-import { AppState, View, Text, TouchableOpacity, Modal, Image, Linking, StyleSheet } from 'react-native';
-import { CameraView, useCameraPermissions } from 'expo-camera';
+import { AppState, View, Text, TouchableOpacity, Image, StyleSheet } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { useCameraPermissions } from 'expo-camera';
 import { orderService } from '../../../services/api/orderService';
 import { deleteCaptureFile } from '../../face-verification/utils/captureFiles';
 import { faceErrorMessage } from '../../face-verification/utils/faceErrors';
@@ -18,6 +20,7 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
   const request = useRef(null);
   const allowed = useRef(enabled); allowed.current = enabled;
   const [permission, askPermission] = useCameraPermissions();
+  const [reviewing, setReviewing] = useState(false);
   const [visible, setVisible] = useState(false), [ready, setReady] = useState(false);
   const [uri, setUri] = useState(captureDraft.uri), [busy, setBusy] = useState(false);
   const [error, setError] = useState(captureDraft.error || '');
@@ -46,7 +49,7 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
       if (!photo?.uri) throw new Error('CAMERA_CAPTURE_EMPTY');
       const previous = captureDraft.uri;
       captureDraft.uri = photo.uri; captureDraft.url = null;
-      setUri(photo.uri); setVisible(false); setReady(false);
+      setUri(photo.uri); setReviewing(true); setReady(false);
       void deleteCaptureFile(previous);
     } catch (_) {
       if (alive.current && attempt === generation.current) {
@@ -77,6 +80,7 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
       const previous = captureDraft.uri;
       captureDraft.uri = null; captureDraft.url = null; captureDraft.error = ''; setUri(null);
       void deleteCaptureFile(previous);
+      setVisible(false);
       await onSaved(); // Only a new backend snapshot may enable Start.
     } catch (error) {
       if (isCurrent()) {
@@ -89,37 +93,30 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
     } finally { lock.current = false; if (alive.current) setBusy(false); }
   };
   return <View style={styles.panel} nativeID="worker-before-panel">
-    <Text style={{ color: C.ink }}>Ảnh BEFORE — chụp hiện trạng trước khi làm việc.</Text>
-    <TouchableOpacity nativeID="worker-before-open" disabled={!enabled || busy}
-      onPress={() => { if (!allowed.current || lock.current) return; setReady(false); setError(''); setVisible(true); }} style={styles.button}>
-      <Text style={{ color: C.ink }}>{uri ? 'Chụp lại ảnh BEFORE' : 'Chụp ảnh trước khi làm'}</Text>
+    <Text style={styles.instruction}>{uri ? 'Kiểm tra ảnh hiện trạng trước khi bắt đầu công việc.' : 'Chụp rõ vị trí hư hỏng, đủ ánh sáng và thấy toàn bộ khu vực cần sửa.'}</Text>
+    <TouchableOpacity nativeID="worker-before-open" accessibilityRole="button" disabled={!enabled || busy}
+      onPress={() => { if (!allowed.current || lock.current) return; setReady(false); setReviewing(!!uri); setError(''); setVisible(true); }} style={[styles.captureButton, uri && styles.retakeButton, (!enabled || busy) && styles.disabled]}>
+      <Ionicons name="camera-outline" size={24} color={uri ? C.ink : C.onPrimary} />
+      <Text style={[styles.buttonText, uri && { color: C.ink }]}>{uri ? 'Xem lại ảnh đã chụp' : 'Chụp ảnh trước khi làm'}</Text>
     </TouchableOpacity>
-    {uri ? <><Image source={{ uri }} style={styles.preview} />
-      <TouchableOpacity nativeID="worker-before-save" disabled={!enabled || busy} onPress={save} style={styles.button}>
-        <Text style={{ color: C.ink }}>{busy ? 'Đang lưu ảnh BEFORE…' : 'Lưu ảnh BEFORE'}</Text>
+    {uri && !visible ? <><Image source={{ uri }} style={styles.preview} />
+      <TouchableOpacity nativeID="worker-before-save" accessibilityRole="button" disabled={!enabled || busy} onPress={save} style={[styles.captureButton, (!enabled || busy) && styles.disabled]}>
+        <Text style={styles.buttonText}>{busy ? 'Đang lưu ảnh…' : 'Lưu ảnh trước khi làm'}</Text>
       </TouchableOpacity></> : null}
-    {error ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
-    <Modal visible={visible && enabled} onRequestClose={() => setVisible(false)}>
-      <View style={styles.camera}>
-        <TouchableOpacity onPress={() => setVisible(false)}><Text style={{ color: C.ink }}>Đóng camera BEFORE</Text></TouchableOpacity>
-        {!permission?.granted ? <TouchableOpacity onPress={async () => {
-          try { if (permission?.canAskAgain === false) await Linking.openSettings(); else await askPermission(); }
-          catch (_) { setError('Chưa cấp được quyền camera.'); }
-        }}><Text style={{ color: C.ink }}>{permission?.canAskAgain === false ? 'Mở cài đặt camera BEFORE' : 'Cho phép camera BEFORE'}</Text></TouchableOpacity> : visible && enabled ?
-          <CameraView ref={camera} style={{ flex: 1 }} facing="back" mode="picture"
-            onCameraReady={() => setReady(true)}
-            onMountError={() => { setReady(false); setError('Không mở được camera BEFORE.'); }} /> : null}
-        {error ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
-        <TouchableOpacity nativeID="worker-before-shutter" disabled={!ready || busy || !enabled} onPress={take} style={styles.button}>
-          <Text style={{ color: C.ink }}>Chụp BEFORE</Text>
-        </TouchableOpacity>
-      </View>
-    </Modal>
+    {error && !visible ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
+    <EvidenceCameraModal visible={visible && enabled} title="Ảnh trước khi làm" uri={uri} reviewing={reviewing}
+      busy={busy} ready={ready} permission={permission} askPermission={askPermission} cameraRef={camera}
+      onReady={() => setReady(true)} onError={() => { setReady(false); setError('Không mở được máy ảnh. Vui lòng thử lại.'); }} error={error}
+      onClose={() => setVisible(false)} onCapture={take} onRetake={() => { setReviewing(false); setReady(false); setError(''); }}
+      onConfirm={save} confirmLabel="Dùng ảnh này" />
   </View>;
 }
 const createStyles = (C) => StyleSheet.create({
-  panel: { gap: 12, padding: 16, backgroundColor: C.paper, borderRadius: 12 },
-  button: { padding: 16, backgroundColor: C.infoBg, borderRadius: 12 },
+  panel: { gap: 12, paddingVertical: 8 },
+  instruction: { color: C.muted, fontSize: 13, lineHeight: 20 },
+  captureButton: { minHeight: 60, padding: 16, gap: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: C.primary, borderRadius: 14 },
+  retakeButton: { backgroundColor: C.infoBg },
+  buttonText: { flexShrink: 1, color: C.onPrimary, fontSize: 16, fontWeight: '800', textAlign: 'center' },
+  disabled: { opacity: 0.5 },
   preview: { width: '100%', height: 180, borderRadius: 12 },
-  camera: { flex: 1, padding: 20, paddingTop: 48, backgroundColor: C.paper, gap: 16 },
 });

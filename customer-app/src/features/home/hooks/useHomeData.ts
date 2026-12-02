@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import type { CategoryItem, HomeDataState, ServiceItem, UserProfile, VoucherItem } from '../types/home.types';
 import { MOCK_USER, MOCK_VOUCHERS } from '../data/homeFallbackData';
 import { fetchHomeSnapshot } from '../services/homeDataLoader';
+import { useCatalogRealtime } from '../../services/hooks/useCatalogRealtime';
 
 const FOCUS_REFRESH_TTL_MS = 15000;
 
@@ -69,9 +70,8 @@ export function useHomeData(): UseHomeDataReturn {
     return request;
   }, []);
 
-  useEffect(() => {
-    void fetchData(true);
-  }, [fetchData]);
+  useEffect(() => { void fetchData(true); }, [fetchData]);
+  useCatalogRealtime(() => { void fetchData(true); });
 
   const filteredPopularServices = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();

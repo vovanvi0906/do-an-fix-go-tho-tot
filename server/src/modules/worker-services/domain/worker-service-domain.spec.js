@@ -136,4 +136,24 @@ describe('review rules', () => {
       ),
     ).toBe(false);
   });
+
+  it('includes live DB basePrice (including 0), maxPrice, and unit in workerServiceView', () => {
+    const priced = workerServiceView(
+      row({
+        service: { ...offered, name: 'Khảo sát', basePrice: 0, maxPrice: 500000, unit: 'lần' },
+      }),
+    );
+    expect(priced.basePrice).toBe(0);
+    expect(priced.maxPrice).toBe(500000);
+    expect(priced.unit).toBe('lần');
+
+    const unpriced = workerServiceView(
+      row({
+        service: { ...offered, name: 'Báo giá', basePrice: null, maxPrice: null, unit: null },
+      }),
+    );
+    expect(unpriced.basePrice).toBeNull();
+    expect(unpriced.maxPrice).toBeNull();
+    expect(unpriced.unit).toBeNull();
+  });
 });

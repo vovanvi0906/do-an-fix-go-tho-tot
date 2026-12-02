@@ -1,7 +1,10 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useMemo, useRef, useState } from 'react';
+import { useFocusEffect } from 'expo-router';
+import { socketService } from '../../../services/socket/socketService';
 import { workerServicesApi } from '../services/workerServicesApi';
 import { filterServices, uniqueCategories } from '../utils/buildServiceTree';
-import { REQUEST_MAX } from '../constants/serviceStatus';
+import { REQUEST_MAX, WORKER_SERVICE_SOCKET_EVENT } from '../constants/serviceStatus';
+import { useCatalogRealtime } from './useCatalogRealtime';
 
 // Selection survives category/search changes; it is only cleared after a confirmed success.
 export function useServiceRegistration(onSubmitted) {
@@ -22,7 +25,14 @@ export function useServiceRegistration(onSubmitted) {
       setCatalog((c) => ({ ...c, loading: false, error: error.message || 'Không thể tải dịch vụ' }));
     }
   }, []);
-  useEffect(() => { load(); }, [load]);
+  useFocusEffect(useCallback(() => {
+    load();
+    socketService?.on?.(WORKER_SERVICE_SOCKET_EVENT, load);
+    return () => {
+      socketService?.off?.(WORKER_SERVICE_SOCKET_EVENT, load);
+    };
+  }, [load]));
+  useCatalogRealtime(load);
   const services = catalog.data || [];
   const categories = useMemo(() => uniqueCategories(services), [services]);
   const visible = useMemo(() => filterServices(services, query, categoryId), [services, query, categoryId]);

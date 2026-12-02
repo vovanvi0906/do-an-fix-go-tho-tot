@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy booking screen exceeds line limit; edits scoped strictly to live price sync.
 /** Booking form with app theme, contact defaults and a two-hour arrival window. */
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
@@ -241,7 +242,7 @@ export default function BookingFlowScreen() {
         scheduledAt: scheduleDisplay,
         isUrgent,
         status: 'AWAITING_CONFIRM', // Chờ Admin xác nhận
-        price: params.basePrice ? Number(params.basePrice) : 150000,
+        price: params.basePrice != null && params.basePrice !== '' ? Number(params.basePrice) : 0,
         createdAt: new Date().toISOString(),
         submittedAt: new Date().toISOString(),
         expiresAt: new Date(Date.now() + 20 * 60 * 1000).toISOString(),
@@ -266,7 +267,7 @@ export default function BookingFlowScreen() {
                   serviceName: jobTitle.trim(),
                   addressText: customerAddress,
                   scheduledAt: scheduleDisplay,
-                  price: String(params.basePrice ? Number(params.basePrice) : 150000),
+                  price: String(params.basePrice != null && params.basePrice !== '' ? Number(params.basePrice) : 0),
                   status: 'AWAITING_CONFIRM',
                   isCustomService: 'true',
                   createdAt: new Date().toISOString(),
@@ -303,7 +304,14 @@ export default function BookingFlowScreen() {
       scheduledAt: scheduleDisplay,
       isUrgent,
       status: isUrgent ? 'SEARCHING_WORKER' : 'MATCHED',
-      price: params.price ? Number(params.price) : params.basePrice ? Number(params.basePrice) : 150000,
+      price:
+        selectedService?.basePrice != null
+          ? Number(selectedService.basePrice)
+          : params.price != null && params.price !== ''
+            ? Number(params.price)
+            : params.basePrice != null && params.basePrice !== ''
+              ? Number(params.basePrice)
+              : 0,
       imageUrl: params.imageUrl || null,
       aiConfidence: params.confidence ? Number(params.confidence) : null,
       createdAt: new Date().toISOString(),
@@ -488,7 +496,12 @@ export default function BookingFlowScreen() {
               <Text style={styles.fieldLabel}>Chọn dịch vụ</Text>
               {services.map((service) => (
                 <TouchableOpacity key={service.id} style={styles.inputCard} onPress={() => { setSelectedService(service); setJobTitle(service.name); setChangingService(false); }}>
-                  <Text style={{ color: colors.textDark }}>{selectedService?.id === service.id ? '✓ ' : ''}{service.name}</Text>
+                  <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <Text style={{ color: colors.textDark, flex: 1 }}>{selectedService?.id === service.id ? '✓ ' : ''}{service.name}</Text>
+                    <Text style={{ color: colors.primary, fontWeight: '600', fontSize: 13 }}>
+                      {service.basePrice != null ? `${Number(service.basePrice).toLocaleString('vi-VN')}đ${service.unit ? ` / ${service.unit}` : ''}` : 'Báo giá'}
+                    </Text>
+                  </View>
                 </TouchableOpacity>
               ))}
               {services.length === 0 && <Text style={{ color: colors.textSub }}>Chưa tải được dịch vụ. Vui lòng thử lại.</Text>}
@@ -496,11 +509,18 @@ export default function BookingFlowScreen() {
           )}
           {/* ── Breadcrumb Danh mục > Đối tượng ── */}
           {(selectedService?.category?.name || params.categoryName || params.targetName) && (
-            <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: colors.primaryLight, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, marginBottom: 14, gap: 6 }}>
-              <Ionicons name="layers-outline" size={16} color={colors.primary} />
-              <Text style={{ fontSize: 13, fontWeight: '700', color: colors.primary }}>
-                {selectedService?.category?.name || params.categoryName || ''} › {selectedService?.target?.name || params.targetName || ''}
-              </Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: colors.primaryLight, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, marginBottom: 14, gap: 6 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, flex: 1 }}>
+                <Ionicons name="layers-outline" size={16} color={colors.primary} />
+                <Text style={{ fontSize: 13, fontWeight: '700', color: colors.primary }}>
+                  {selectedService?.category?.name || params.categoryName || ''} › {selectedService?.target?.name || params.targetName || ''}
+                </Text>
+              </View>
+              {!isCustom && selectedService?.basePrice != null && (
+                <Text style={{ fontSize: 13, fontWeight: '700', color: colors.primary }}>
+                  {Number(selectedService.basePrice).toLocaleString('vi-VN')}đ{selectedService.unit ? `/${selectedService.unit}` : ''}
+                </Text>
+              )}
             </View>
           )}
 

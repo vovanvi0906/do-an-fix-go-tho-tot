@@ -1,3 +1,4 @@
+import { OrderAfterMediaService } from './order-after-media.service';
 import { OrderAccessGuard } from './order-access.guard';
 import { Writable } from 'stream';
 import { Test } from '@nestjs/testing';
@@ -82,6 +83,7 @@ test('disguised/empty images and missing storage configuration fail closed', asy
 });
 test('multipart proof guard runs before uploader; successful HTTP request carries actual bytes', async () => {
   const module = await Test.createTestingModule({ controllers: [OrdersController], providers: [
+    { provide: OrderAfterMediaService, useValue: {} },
     { provide: OrdersService, useValue: { beforeMedia: media } },
     { provide: OrderBeforeMediaService, useValue: media },
   ] }).overrideGuard(OrderAccessGuard).useValue({ canActivate: () => false }).overrideGuard(JwtAuthGuard).useValue({ canActivate(ctx) { ctx.switchToHttp().getRequest().user = { userId: 'user' }; return true; } })
@@ -114,4 +116,24 @@ test('AC-13 customer ISSUE and worker AFTER keep their existing URL/stage author
   flow.actor = async () => ({ role: 'CUSTOMER' });
   await service.uploadImage('order', { type: 'ISSUE', url: 'https://existing.invalid/issue.jpg' }, 'customer');
   expect(tx.orderImage.create).toHaveBeenCalledTimes(2);
+});
+
+test('AFTER upload checks active assigned job instead of consumed face proof', async () => {
+  const workflow = { access: jest.fn(async () => ({ order: { workerId: 'worker', status: 'IN_PROGRESS', startedAt: new Date('2026-12-02T07:00:00Z') } })) };
+  const after = new OrderAfterMediaService(workflow);
+  const result = await after.upload('user', 'order', file);
+  expect(result.url).toContain('/fixgo/order-after/worker/order/');
+  expect(workflow.access).toHaveBeenCalledWith('order', 'user', ['WORKER']);
+  expect(workflow.access).toHaveBeenCalledTimes(2);
+  expect(core.requireOrderProof).not.toHaveBeenCalled();
+});
+test.each(['ARRIVED', 'AWAITING_ACCEPTANCE', 'COMPLETED'])('AFTER upload rejects %s before storage', async status => {
+  const after = new OrderAfterMediaService({ access: jest.fn(async () => ({ order: { status, startedAt: new Date() } })) });
+  await expect(after.upload('user', 'order', file)).rejects.toThrow('AFTER_PHOTO_STAGE_REQUIRED');
+  expect(cloudinary.uploader.upload_stream).not.toHaveBeenCalled();
+});
+test('AFTER upload cannot acknowledge storage after work has ended', async () => {
+  const workflow = { access: jest.fn().mockResolvedValueOnce({ order: { workerId: 'worker', status: 'IN_PROGRESS', startedAt: new Date() } })
+    .mockResolvedValueOnce({ order: { status: 'AWAITING_ACCEPTANCE' } }) };
+  await expect(new OrderAfterMediaService(workflow).upload('user', 'order', file)).rejects.toThrow('AFTER_PHOTO_STAGE_REQUIRED');
 });

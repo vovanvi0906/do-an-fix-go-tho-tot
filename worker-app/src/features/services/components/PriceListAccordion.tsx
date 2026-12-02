@@ -6,7 +6,7 @@ interface PriceListAccordionProps {
   targets: any[];
   expandedTargetIds: Record<string, boolean>;
   onToggleTarget: (targetId: string) => void;
-  onSelectService: (service: any, target: any) => void;
+  onSelectService?: (service: any, target: any) => void;
 }
 
 export const PriceListAccordion: React.FC<PriceListAccordionProps> = ({
@@ -49,15 +49,19 @@ export const PriceListAccordion: React.FC<PriceListAccordionProps> = ({
                     <View style={styles.serviceInfo}>
                       <Text style={styles.serviceName}>{svc.name}</Text>
                       <Text style={styles.servicePrice}>
-                        {Number(svc.basePrice).toLocaleString('vi-VN')} đ / {svc.unit || 'lần'}
+                        {svc.basePrice != null
+                          ? `${Number(svc.basePrice).toLocaleString('vi-VN')} đ / ${svc.unit || 'lần'}`
+                          : 'Báo giá sau kiểm tra'}
                       </Text>
                     </View>
-                    <Pressable
-                      style={styles.bookNowBtn}
-                      onPress={() => onSelectService(svc, tgt)}
-                    >
-                      <Text style={styles.bookNowText}>Đặt ngay</Text>
-                    </Pressable>
+                    {onSelectService ? (
+                      <Pressable
+                        style={styles.bookNowBtn}
+                        onPress={() => onSelectService(svc, tgt)}
+                      >
+                        <Text style={styles.bookNowText}>Đặt ngay</Text>
+                      </Pressable>
+                    ) : null}
                   </View>
                 ))}
               </View>

@@ -46,8 +46,18 @@ export const catalogService = {
     return Array.isArray(res) ? res : (res as any)?.data || [];
   },
 
-  async getServicesPage(categoryId: string, targetId: string, options: { page?: number; limit?: number; search?: string } = {}) {
-    const params = new URLSearchParams({ categoryId, targetId, page: String(options.page || 1), limit: String(options.limit || 20), search: options.search || '' });
+  async getServicesPage(
+    categoryId?: string,
+    targetId?: string,
+    options: { page?: number; limit?: number; search?: string } = {},
+  ) {
+    const params = new URLSearchParams({
+      page: String(options.page || 1),
+      limit: String(options.limit || 20),
+      search: options.search || '',
+    });
+    if (categoryId) params.set('categoryId', categoryId);
+    if (targetId) params.set('targetId', targetId);
     const res: any = await apiClient.get(`/services?${params.toString()}`);
     if (!res || !Array.isArray(res.items)) throw new Error('Danh sách dịch vụ không hợp lệ. Vui lòng thử lại.');
     return res as { items: BackendService[]; hasMore: boolean; total: number; page: number };

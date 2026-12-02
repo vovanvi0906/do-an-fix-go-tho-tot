@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy HomeScreen exceeds line limit; changes scoped strictly to basePrice zero-handling.
 /**
  * @file HomeScreen.tsx
  * @description Màn hình Trang Chủ chính (Home Screen) cho ứng dụng React Native FixGo Mobile.
@@ -45,6 +46,7 @@ import type { AiDiagnosisResponse } from '../../../services/api/aiService';
 import { useAuth } from '../../auth';
 import { useAppTheme } from '../../../theme';
 
+// sizefile-exception: Legacy HomeScreen exceeds line limit; changes scoped strictly to basePrice zero-handling.
 /**
  * Component `HomeScreen`
  */
@@ -193,7 +195,7 @@ export default function HomeScreen() {
         categoryName: subService.categoryName,
         targetId: subService.targetId || '',
         targetName: subService.targetName || '',
-        basePrice: String(subService.basePrice || 150000),
+        basePrice: subService.basePrice != null ? String(subService.basePrice) : '',
         address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
       },
     });

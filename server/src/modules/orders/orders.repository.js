@@ -1,3 +1,4 @@
+import { getMinimumBalance } from '../worker-wallet/wallet.domain';
 import { OrderWorkflowService } from './order-workflow.service';
 import { ACTIVE_STATUSES } from './constants/order-status';
 import { Injectable, Dependencies } from '@nestjs/common';
@@ -131,6 +132,7 @@ export class OrdersRepository {
    * Sử dụng công thức Haversine/PostGIS tính khoảng cách địa lý
    */
   async findNearbyOnlineWorkers(serviceId, lat, lng, radiusKm = 5) {
+    const minimumBalance = await getMinimumBalance(this.prisma);
     const parsedLat = parseFloat(lat);
     const parsedLng = parseFloat(lng);
     const parsedRadius = parseFloat(radiusKm);
@@ -156,6 +158,7 @@ export class OrdersRepository {
           )) AS distance_km
         FROM "worker_profiles" wp
         WHERE wp."isOnline" = true
+          AND EXISTS (SELECT 1 FROM worker_wallets ww WHERE ww."workerId" = wp.id AND ww.balance > ${minimumBalance})
           AND wp."currentLat" IS NOT NULL
           AND wp."currentLng" IS NOT NULL
           AND (6371 * acos(
@@ -179,6 +182,7 @@ export class OrdersRepository {
       return this.prisma.workerProfile.findMany({
         where: {
           isOnline: true,
+          workerWallet: { balance: { gt: minimumBalance } },
           currentLat: { not: null },
           currentLng: { not: null },
         },

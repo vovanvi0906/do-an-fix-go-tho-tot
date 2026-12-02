@@ -2,6 +2,7 @@ export const THEME_PREFERENCES = ['light', 'dark', 'system'];
 
 export const lightColors = Object.freeze({
   primary: '#0284C7',
+  onPrimary: '#FFFFFF',
   primaryBright: '#0EA5E9',
   primaryDeep: '#0369A1',
   primaryLight: '#E0F2FE',
@@ -36,6 +37,7 @@ export const lightColors = Object.freeze({
 
 export const darkColors = Object.freeze({
   primary: '#38BDF8',
+  onPrimary: '#082F49',
   primaryBright: '#0EA5E9',
   primaryDeep: '#0284C7',
   primaryLight: '#172E47',

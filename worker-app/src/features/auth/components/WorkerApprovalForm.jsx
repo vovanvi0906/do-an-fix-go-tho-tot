@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, ActivityIndicator } from 'react-native';
 import { apiClient } from '../../../services/api/apiClient';
 import { catalogService } from '../../../services/api/catalogService';
-import { ServiceSelector } from '../../my-services';
+import { ServiceSelector, useCatalogRealtime } from '../../my-services';
 
 export function WorkerApprovalForm({ profile, onSaved }) {
   const { colors: C } = useAppTheme();
@@ -15,6 +15,7 @@ export function WorkerApprovalForm({ profile, onSaved }) {
   const [pending, setPending] = useState(false);
   const lock = useRef(false);
   const [retry, setRetry] = useState(0);
+  useCatalogRealtime(() => setRetry(value => value + 1));
   useEffect(() => {
     let current = true;
     catalogService.getServices().then(items => {

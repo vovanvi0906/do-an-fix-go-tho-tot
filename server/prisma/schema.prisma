@@ -91,6 +91,7 @@ model WorkerProfile {
   user               User                     @relation(fields: [userId], references: [id], onDelete: Cascade)
   workerServices     WorkerService[]
   workerWallet       WorkerWallet?
+  walletRequests     WorkerWalletRequest[]
   bankAccounts       WorkerBankAccount[]
   bankEvidence       BankAccountEvidence[]
 
@@ -443,6 +444,9 @@ model WalletTransaction {
   orderId        String?
   amount         Decimal               @db.Decimal(12, 2)
   type           WalletTransactionType @default(PAYOUT)
+  idempotencyKey String?               @unique
+  actorId        String?
+  note           String?
   createdAt      DateTime              @default(now())
   description    String?
   balanceBefore  Decimal?              @db.Decimal(12, 2)
@@ -473,20 +477,23 @@ model Review {
 }
 
 model SystemSetting {
-  id                    String   @id @default(uuid())
-  siteName              String   @default("FixGo - Nền tảng Dịch vụ Cứu hộ & Sửa chữa")
-  supportEmail          String   @default("support@fixgo.vn")
-  supportHotline        String   @default("1900-8888")
-  maxSearchRadiusKm     Float    @default(15.0)
-  defaultCommissionRate Float    @default(15.0)
-  orderTimeoutSeconds   Int      @default(60)
-  autoMatching          Boolean  @default(true)
-  notifyOnArrival       Boolean  @default(true)
-  smsOtpEnabled         Boolean  @default(true)
-  maintenanceMode       Boolean  @default(false)
-  maintenanceMessage    String?  @default("Hệ thống đang bảo trì nâng cấp định kỳ. Xin vui lòng quay lại sau ít phút!")
-  createdAt             DateTime @default(now())
-  updatedAt             DateTime @updatedAt
+  workerMinimumBalance  Int       @default(500000)
+  walletPolicyUpdatedBy String?
+  walletPolicyUpdatedAt DateTime?
+  id                    String    @id @default(uuid())
+  siteName              String    @default("FixGo - Nền tảng Dịch vụ Cứu hộ & Sửa chữa")
+  supportEmail          String    @default("support@fixgo.vn")
+  supportHotline        String    @default("1900-8888")
+  maxSearchRadiusKm     Float     @default(15.0)
+  defaultCommissionRate Float     @default(15.0)
+  orderTimeoutSeconds   Int       @default(60)
+  autoMatching          Boolean   @default(true)
+  notifyOnArrival       Boolean   @default(true)
+  smsOtpEnabled         Boolean   @default(true)
+  maintenanceMode       Boolean   @default(false)
+  maintenanceMessage    String?   @default("Hệ thống đang bảo trì nâng cấp định kỳ. Xin vui lòng quay lại sau ít phút!")
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
 
   @@map("system_settings")
 }
@@ -574,6 +581,11 @@ enum OrderImageType {
 enum WalletTransactionType {
   PAYOUT
   WITHDRAW
+  DEPOSIT
+  COMMISSION
+  BONUS
+  FEE
+  WITHDRAW_REFUND
 }
 
 // Opaque registration credentials: only SHA-256 digests are persisted.
@@ -946,32 +958,33 @@ model WorkerBankAccount {
 }
 
 model WorkerBankAccountVersion {
-  id                     String               @id @default(uuid())
+  walletRequests         WorkerWalletRequest[]
+  id                     String                @id @default(uuid())
   bankAccountId          String
   version                Int
   bankId                 String
-  bankCode               String               @db.VarChar(20)
-  bankName               String               @db.VarChar(120)
+  bankCode               String                @db.VarChar(20)
+  bankName               String                @db.VarChar(120)
   encryptedAccountNumber String
-  lastFour               String               @db.VarChar(4)
-  holderName             String               @db.VarChar(100)
-  workerNameAtSubmission String               @db.VarChar(100)
-  status                 BankAccountStatus    @default(PENDING)
-  rejectionReason        String?              @db.VarChar(500)
+  lastFour               String                @db.VarChar(4)
+  holderName             String                @db.VarChar(100)
+  workerNameAtSubmission String                @db.VarChar(100)
+  status                 BankAccountStatus     @default(PENDING)
+  rejectionReason        String?               @db.VarChar(500)
   reviewedBy             String?
   reviewedAt             DateTime?
-  clientRequestId        String               @unique
+  clientRequestId        String                @unique
   requestHash            String
-  createdAt              DateTime             @default(now())
-  updatedAt              DateTime             @updatedAt
-  bankAccount            WorkerBankAccount    @relation("BankAccountVersions", fields: [bankAccountId], references: [id], onDelete: Restrict)
-  bank                   Bank                 @relation(fields: [bankId], references: [id], onDelete: Restrict)
-  currentFor             WorkerBankAccount?   @relation("CurrentBankVersion")
-  latestFor              WorkerBankAccount?   @relation("LatestBankVersion")
+  createdAt              DateTime              @default(now())
+  updatedAt              DateTime              @updatedAt
+  bankAccount            WorkerBankAccount     @relation("BankAccountVersions", fields: [bankAccountId], references: [id], onDelete: Restrict)
+  bank                   Bank                  @relation(fields: [bankId], references: [id], onDelete: Restrict)
+  currentFor             WorkerBankAccount?    @relation("CurrentBankVersion")
+  latestFor              WorkerBankAccount?    @relation("LatestBankVersion")
   audits                 BankAccountAudit[]
-  defaultRequested       Boolean              @default(false)
-  verificationMethod     String?              @db.VarChar(40)
-  evidenceReviewNote     String?              @db.VarChar(500)
+  defaultRequested       Boolean               @default(false)
+  verificationMethod     String?               @db.VarChar(40)
+  evidenceReviewNote     String?               @db.VarChar(500)
   evidence               BankAccountEvidence?
 
   @@unique([bankAccountId, version])
@@ -1080,4 +1093,50 @@ model Feedback {
   @@index([status, createdAt])
   @@index([category, createdAt])
   @@map("feedbacks")
+}
+
+// FixGo receiving accounts are published to workers for manual bank top-ups.
+// Account details are immutable; deactivate and create a replacement to preserve history.
+model PlatformBankAccount {
+  id            String                @id @default(uuid())
+  bankName      String
+  bankCode      String
+  accountNumber String
+  holderName    String
+  isActive      Boolean               @default(true)
+  createdBy     String
+  updatedBy     String?
+  createdAt     DateTime              @default(now())
+  updatedAt     DateTime              @updatedAt
+  requests      WorkerWalletRequest[]
+
+  @@unique([bankCode, accountNumber])
+  @@map("platform_bank_accounts")
+}
+
+model WorkerWalletRequest {
+  id                    String                    @id @default(uuid())
+  workerId              String
+  kind                  String
+  amount                Decimal                   @db.Decimal(12, 2)
+  status                String                    @default("PENDING")
+  clientRequestId       String
+  requestHash           String
+  transferCode          String                    @unique
+  platformBankAccountId String?
+  bankAccountVersionId  String?
+  note                  String?
+  reviewedBy            String?
+  reviewNote            String?
+  bankTransferRef       String?                   @unique
+  reviewedAt            DateTime?
+  createdAt             DateTime                  @default(now())
+  updatedAt             DateTime                  @updatedAt
+  worker                WorkerProfile             @relation(fields: [workerId], references: [id], onDelete: Restrict)
+  platformBankAccount   PlatformBankAccount?      @relation(fields: [platformBankAccountId], references: [id], onDelete: Restrict)
+  bankAccountVersion    WorkerBankAccountVersion? @relation(fields: [bankAccountVersionId], references: [id], onDelete: Restrict)
+
+  @@unique([workerId, clientRequestId])
+  @@index([status, createdAt])
+  @@map("worker_wallet_requests")
 }

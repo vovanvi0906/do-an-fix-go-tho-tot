@@ -1,3 +1,6 @@
+import { DirectPaymentDto } from '../worker-wallet/dto/wallet.dto';
+import { validateInput } from '../support/domain/validate-input';
+import { OrderAfterMediaService } from './order-after-media.service';
 import { memoryStorage } from 'multer';
 import { OrderBeforeMediaGuard } from './order-before-media.guard';
 import { DiagnosisUploadInterceptor } from './diagnosis/diagnosis-upload.interceptor';
@@ -50,9 +53,10 @@ import { AdjustPriceDto } from './dto/adjust-price.dto';
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
 @Controller('orders')
-@Dependencies(OrdersService)
+@Dependencies(OrdersService, OrderAfterMediaService)
 export class OrdersController {
-  constructor(ordersService) {
+  constructor(ordersService, afterMedia) {
+    this.afterMedia = afterMedia;
     this.ordersService = ordersService;
   }
 
@@ -357,6 +361,21 @@ export class OrdersController {
     return { success: true, data: await this.ordersService.beforeMedia.upload(req.user.userId, id, file) };
   }
 
+  @Post(':id/after-media')
+  @Roles('WORKER')
+  @UseGuards(OrderAccessGuard)
+  @UseInterceptors(FileInterceptor('image', { storage: memoryStorage(),
+    limits: { fileSize: 5 * 1024 * 1024, files: 1, fields: 0 } }))
+  @ApiConsumes('multipart/form-data')
+  @ApiOperation({ summary: 'Tải ảnh sau khi làm của thợ được phân công; công việc phải đang thực hiện' })
+  @ApiBody({ schema: { type: 'object', required: ['image'], properties: { image: { type: 'string', format: 'binary' } } } })
+  @ApiResponse({ status: 201, description: 'URL HTTPS ảnh sau khi làm đã lưu trên storage' })
+  @ApiResponse({ status: 409, description: 'Công việc không còn ở bước đang thực hiện' })
+  @Bind(Req(), Param('id'), UploadedFile())
+  async uploadAfterMedia(req, id, file) {
+    return { success: true, data: await this.afterMedia.upload(req.user.userId, id, file) };
+  }
+
   @Post(':id/images')
   @ApiOperation({
     summary:
@@ -444,7 +463,7 @@ export class OrdersController {
   @Roles('CUSTOMER', 'ADMIN')
   @ApiOperation({
     summary:
-      'Xác nhận hoàn tất đơn đã có payment PAID và payout hợp lệ; không tự thu tiền/cộng ví',
+      'Khách xác nhận đã trả tiền mặt/chuyển khoản trực tiếp; trừ phí FixGo trong ví thợ và hoàn tất đơn',
   })
   @ApiParam({ name: 'id', description: 'Order UUID' })
   @ApiResponse({
@@ -455,9 +474,11 @@ export class OrdersController {
     status: 400,
     description: 'Đơn hàng chưa có thợ hoặc không hợp lệ',
   })
-  @Bind(Req(), Param('id'))
-  async payOrder(req, id) {
-    return this.ordersService.processPayment(id, req.user.userId);
+  @ApiBody({ type: DirectPaymentDto })
+  @Bind(Req(), Param('id'), Body())
+  async payOrder(req, id, body) {
+    const dto = validateInput(DirectPaymentDto, body);
+    return this.ordersService.processPayment(id, req.user.userId, dto.method);
   }
 
   /**

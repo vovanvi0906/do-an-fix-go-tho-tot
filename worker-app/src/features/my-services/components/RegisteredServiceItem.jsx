@@ -21,7 +21,11 @@ export function RegisteredServiceItem({ item, busy, onDeactivate, onReactivate, 
         <View style={{ flex: 1, gap: 4 }}>
           <Text style={{ fontSize: 16, fontWeight: '700', color: C.ink }}>{item.serviceName}</Text>
           <Text style={{ fontSize: 13, color: C.muted }}>{[item.category?.name, item.target?.name].filter(Boolean).join(' · ')}</Text>
-
+          {item.basePrice !== undefined ? (
+            <Text style={{ fontSize: 13, fontWeight: '600', color: C.green }}>
+              {item.basePrice != null ? `${Number(item.basePrice).toLocaleString('vi-VN')}đ / ${item.unit || 'lần'}` : 'Báo giá sau kiểm tra'}
+            </Text>
+          ) : null}
         </View>
       </View>
       {item.status === 'PENDING' ? <Text style={{ fontSize: 13, color: C.muted }}>Gửi ngày {fmt(item.requestedAt)} · Đang chờ quản trị viên xét duyệt.</Text> : null}

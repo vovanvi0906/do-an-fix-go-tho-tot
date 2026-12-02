@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   FlatList,
@@ -10,12 +10,13 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { catalogService } from '../../../services/api/catalogService';
+import { useCatalogRealtime } from '../../services/hooks/useCatalogRealtime';
 import type { WorkerItem } from '../types/home.types';
 
 interface WorkerServiceItem {
   id: string;
   name: string;
-  basePrice?: number;
+  basePrice?: number | string | null;
   unit?: string;
 }
 
@@ -34,31 +35,38 @@ export default function WorkerServicesModal({
 }: WorkerServicesModalProps) {
   const [services, setServices] = useState<WorkerServiceItem[]>([]);
   const [loading, setLoading] = useState(false);
+  const mountedRef = useRef(true);
 
   useEffect(() => {
+    mountedRef.current = true;
+    return () => { mountedRef.current = false; };
+  }, []);
+
+  const loadServices = useCallback(async (quiet = false) => {
     if (!visible || !worker) return;
-    let active = true;
-    const load = async () => {
-      setLoading(true);
-      try {
-        const res = await catalogService.getServicesPage(
-          undefined,
-          undefined,
-          { page: 1, search: worker.specialty || '' },
-        );
-        const items = Array.isArray(res?.items) ? res.items : [];
-        if (active) setServices(items.slice(0, 10));
-      } catch {
-        if (active) setServices([]);
-      } finally {
-        if (active) setLoading(false);
-      }
-    };
-    load();
-    return () => {
-      active = false;
-    };
+    if (!quiet) setLoading(true);
+    try {
+      const res = await catalogService.getServicesPage(
+        undefined,
+        undefined,
+        { page: 1, search: worker.specialty || '' },
+      );
+      const items = Array.isArray(res?.items) ? res.items : [];
+      if (mountedRef.current) setServices(items.slice(0, 10));
+    } catch {
+      if (!quiet && mountedRef.current) setServices([]);
+    } finally {
+      if (!quiet && mountedRef.current) setLoading(false);
+    }
   }, [visible, worker]);
+
+  useEffect(() => {
+    void loadServices(false);
+  }, [loadServices]);
+
+  useCatalogRealtime(() => {
+    void loadServices(true);
+  }, Boolean(visible && worker));
 
   if (!worker) return null;
 
@@ -97,7 +105,7 @@ export default function WorkerServicesModal({
                 >
                   <Text style={styles.serviceName}>{item.name}</Text>
                   <Text style={styles.servicePrice}>
-                    {item.basePrice ? `${item.basePrice.toLocaleString('vi-VN')}đ` : 'Báo giá'}
+                    {item.basePrice != null ? `${Number(item.basePrice).toLocaleString('vi-VN')}đ` : 'Báo giá'}
                   </Text>
                 </Pressable>
               )}

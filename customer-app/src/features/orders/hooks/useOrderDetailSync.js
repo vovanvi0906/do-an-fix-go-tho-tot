@@ -68,11 +68,13 @@ export function useOrderDetailSync(orderId) {
     socketService.on('connect', onReconnect);
     if (orderId) socketService.on(`order:${orderId}:status`, onStatus);
     socketService.on('order:status_changed', onStatus);
+    socketService.on('order:price_adjusted', onStatus);
     const sub = AppState.addEventListener('change', (st) => { if (st === 'active') fetchSnapshot(); });
     return () => {
       socketService.off('connect', onReconnect);
       if (orderId) socketService.off(`order:${orderId}:status`, onStatus);
       socketService.off('order:status_changed', onStatus);
+      socketService.off('order:price_adjusted', onStatus);
       sub.remove();
     };
   }, [orderId, fetchSnapshot]);

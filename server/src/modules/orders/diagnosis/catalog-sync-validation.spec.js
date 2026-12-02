@@ -55,4 +55,41 @@ describe('Catalog Sync and Server-side Commercial Invariants', () => {
     global.fetch = jest.fn().mockRejectedValue(new Error('AI service offline'));
     expect(() => adminService.notifyAiServiceSync()).not.toThrow();
   });
+
+  it('emits realtime catalog sync events on OrdersGateway after service update', async () => {
+    const updatedService = {
+      id: 'srv-live',
+      name: 'Sửa ổ cắm',
+      basePrice: 220000,
+      unit: 'lần',
+      category: { id: 'cat-1' },
+      target: { id: 'tgt-1' },
+    };
+    const svc = Object.create(AdminService.prototype);
+    svc.prisma = {
+      service: {
+        findUnique: jest.fn().mockResolvedValue({ id: 'srv-live', basePrice: 120000 }),
+        update: jest.fn().mockResolvedValue(updatedService),
+      },
+    };
+    svc.adminGateway = { emitServiceUpdated: jest.fn(), emitCategoryUpdated: jest.fn() };
+    svc.ordersGateway = { emitCatalogUpdated: jest.fn() };
+    svc.notifyAiServiceSync = jest.fn();
+
+    await svc.updateService('srv-live', { basePrice: 220000 });
+
+    expect(svc.adminGateway.emitServiceUpdated).toHaveBeenCalledWith('update', updatedService);
+    expect(svc.ordersGateway.emitCatalogUpdated).toHaveBeenCalledWith('update', { service: updatedService });
+  });
+
+  it('does not emit delete event if deleted service does not exist in DB', async () => {
+    const svc = Object.create(AdminService.prototype);
+    svc.prisma = { service: { findUnique: jest.fn().mockResolvedValue(null) } };
+    svc.adminGateway = { emitServiceUpdated: jest.fn() };
+    svc.ordersGateway = { emitCatalogUpdated: jest.fn() };
+
+    await expect(svc.deleteService('missing-srv')).rejects.toThrow();
+    expect(svc.adminGateway.emitServiceUpdated).not.toHaveBeenCalled();
+    expect(svc.ordersGateway.emitCatalogUpdated).not.toHaveBeenCalled();
+  });
 });

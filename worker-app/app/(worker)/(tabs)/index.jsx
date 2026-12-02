@@ -1,4 +1,6 @@
+// sizefile-exception: Legacy dashboard screen exceeds line limit; edits scoped strictly to realtime wallet threshold banner.
 import { prepareBackgroundAvailability, startBackgroundAvailability, stopBackgroundAvailability } from '../../../src/features/availability/backgroundAvailability';
+import { WalletStatusBanner } from '../../../src/features/wallet';
 import { WorkerApprovalForm } from "../../../src/features/auth/components/WorkerApprovalForm";
 import { profileRestriction } from "../../../src/features/auth/services/workerEligibility";
 import React, { useState, useEffect, useCallback, useRef } from "react";
@@ -193,14 +195,22 @@ export default function WorkerDashboardScreen() {
       }
     };
 
+    const handleWalletSync = () => {
+      reloadProfile();
+    };
+
     socketService.on("order.new", handleNewOrder);
     socketService.on("order.taken", handleOrderTaken);
+    socketService.on("wallet:policy_updated", handleWalletSync);
+    socketService.on("wallet:updated", handleWalletSync);
 
     return () => {
       socketService.off("order.new", handleNewOrder);
       socketService.off("order.taken", handleOrderTaken);
+      socketService.off("wallet:policy_updated", handleWalletSync);
+      socketService.off("wallet:updated", handleWalletSync);
     };
-  }, [isOnline, incomingOrder, activeLoading, activeError, activeOrder]);
+  }, [isOnline, incomingOrder, activeLoading, activeError, activeOrder, reloadProfile]);
 
   // Bộ đếm ngược 30 giây cho đơn hàng đến
   useEffect(() => {
@@ -366,6 +376,16 @@ export default function WorkerDashboardScreen() {
             key={`${user?.id}:${profile.approvalStatus}`}
             profile={profile}
             onSaved={reloadProfile}
+          />
+        ) : null}
+
+        {profile ? (
+          <WalletStatusBanner
+            balance={profile.walletBalance ?? profile.workerWallet?.balance ?? 0}
+            minimumBalance={profile.minimumBalance}
+            canAcceptOrders={profile.canAcceptOrders}
+            loading={profileLoading}
+            onPress={() => router.push("/(worker)/wallet")}
           />
         ) : null}
 

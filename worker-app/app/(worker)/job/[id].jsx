@@ -1,3 +1,4 @@
+import { WorkTimerSection } from '../../../src/features/orders/components/WorkTimerSection';
 import { useAppTheme } from '../../../src/theme';
 import { deleteCaptureFile } from '../../../src/features/face-verification/utils/captureFiles';
 import { faceErrorMessage } from '../../../src/features/face-verification/utils/faceErrors';
@@ -15,6 +16,8 @@ import { useAuth } from '../../../src/features/auth';
 import { useWorkerLocationTracker } from '../../../src/hooks/useWorkerLocationTracker';
 import { suggestCategoryForOrder } from '../../../src/features/support';
 
+const statusLabel = status => ({ IN_PROGRESS: 'Đang thực hiện', ARRIVED: 'Đã đến nơi', MATCHED: 'Đã nhận việc', ASSIGNED: 'Đã phân công', WORKER_EN_ROUTE: 'Đang di chuyển', SEARCHING_WORKER: 'Đang tìm thợ', AWAITING_ACCEPTANCE: 'Chờ khách nghiệm thu', AWAITING_CONFIRMATION: 'Chờ khách xác nhận', AWAITING_PAYMENT: 'Chờ thanh toán', COMPLETED: 'Đã hoàn tất', CANCELLED: 'Đã hủy', DISPUTED: 'Đang xử lý phản hồi' }[status] || status);
+
 export default function WorkerJobDetailScreen() {
   const { colors: C } = useAppTheme();
   const styles = React.useMemo(() => createStyles(C), [C]);
@@ -23,6 +26,7 @@ export default function WorkerJobDetailScreen() {
   const router = useRouter();
   const { user } = useAuth();
 
+  const [showHistory, setShowHistory] = useState(false);
   const [pending, setPending] = useState(false);
   const [actionError, setActionError] = useState('');
   const scope = `${user?.id}:${id}`;
@@ -48,7 +52,7 @@ export default function WorkerJobDetailScreen() {
   const jobStatus = order?.status;
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
-    if (jobStatus !== 'ARRIVED') return;
+    if (!['ARRIVED', 'IN_PROGRESS'].includes(jobStatus)) return;
     setNow(Date.now());
     const timer = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(timer);
@@ -113,6 +117,8 @@ export default function WorkerJobDetailScreen() {
         <Text style={styles.price}>{order ? `${Number(order.finalPrice ?? order.estimatedPrice).toLocaleString('vi-VN')} đ` : '—'}</Text>
       </View>
 
+      {['IN_PROGRESS', 'AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION', 'AWAITING_PAYMENT', 'COMPLETED', 'PAID'].includes(jobStatus) ? <WorkTimerSection key={scope} order={order} now={now} pending={pending} reload={reload} onFinish={() => changeStage('AWAITING_ACCEPTANCE')} /> : null}
+
       {jobStatus === 'ARRIVED' ? (
         <ArrivedStepSection id={id} userId={user?.id} pending={pending} isFaceChecked={isFaceChecked}
           hasBefore={hasBefore} step={step} face={data?.face} faceError={data?.faceError} now={now}
@@ -121,12 +127,12 @@ export default function WorkerJobDetailScreen() {
           onStartWork={() => changeStage('IN_PROGRESS')} />
       ) : null}
 
-      {imageUrl ? (
+      {imageUrl && !['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION', 'AWAITING_PAYMENT', 'COMPLETED', 'PAID'].includes(jobStatus) ? (
         <View style={styles.aiCard}>
           <View style={styles.aiBadge}>
             <Ionicons name="sparkles" size={14} color={C.info} />
             <Text style={styles.aiBadgeText}>
-              🤖 AI Đề xuất dịch vụ (Điểm nhận diện nhóm: {confidence ? `${Math.round(Number(confidence) * 100)}%` : 'Chưa xác định'})
+              Ảnh khách gửi · AI nhận diện: {confidence ? `${Math.round(Number(confidence) * 100)}%` : 'Chưa xác định'}
             </Text>
           </View>
           <Image source={{ uri: imageUrl }} style={styles.incidentImg} />
@@ -144,6 +150,7 @@ export default function WorkerJobDetailScreen() {
           <Text style={styles.label}>Khách hàng:</Text>
           <Text style={styles.val}>{order?.customer?.name || '—'}</Text>
         </View>
+        {jobStatus === 'ARRIVED' ? <>
         <View style={styles.row}>
           <Ionicons name="scan-circle" size={18} color={isFaceChecked ? C.green : C.amber} />
           <Text style={styles.label}>Face ID:</Text>
@@ -158,14 +165,18 @@ export default function WorkerJobDetailScreen() {
             {isTracking ? 'Đang phát sóng tọa độ (3 giây/lần)' : 'Đang tạm dừng'}
           </Text>
         </View>
+        </> : null}
       </View>
 
       <View nativeID="worker-job-timeline" style={styles.card}>
-        <Text style={{ color: C.ink }}>Trạng thái: {jobStatus}</Text>
-        <Text nativeID="worker-job-timeline-title" style={{ color: C.ink }}>Tiến trình đơn hàng</Text>
-        {order.statusHistory?.length ? order.statusHistory.map(item => (
-          <Text nativeID={`worker-job-history-${item.id}`} key={item.id} style={{ color: C.ink }}>{item.status} · {new Date(item.createdAt).toLocaleString('vi-VN')}</Text>
-        )) : <Text style={{ color: C.ink }}>Chưa có lịch sử trạng thái.</Text>}
+        <Text style={{ color: C.ink }}>Trạng thái: {statusLabel(jobStatus)}</Text>
+        <TouchableOpacity accessibilityRole="button" accessibilityState={{ expanded: showHistory }} onPress={() => setShowHistory(value => !value)} style={styles.row}>
+          <Text nativeID="worker-job-timeline-title" style={{ flex: 1, color: C.ink, fontWeight: '700' }}>Tiến trình đơn hàng</Text>
+          <Ionicons name={showHistory ? 'chevron-up' : 'chevron-down'} size={18} color={C.muted} />
+        </TouchableOpacity>
+        {showHistory ? order.statusHistory?.length ? order.statusHistory.map(item => (
+          <Text nativeID={`worker-job-history-${item.id}`} key={item.id} style={{ color: C.ink }}>{statusLabel(item.status)} · {new Date(item.createdAt).toLocaleString('vi-VN')}</Text>
+        )) : <Text style={{ color: C.ink }}>Chưa có lịch sử trạng thái.</Text> : null}
         {['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION'].includes(jobStatus) ? <Text style={{ color: C.ink }}>Đang chờ khách nghiệm thu.</Text> : null}
         {jobStatus === 'AWAITING_PAYMENT' ? <Text style={{ color: C.ink }}>Đang chờ thanh toán.</Text> : null}
         {jobStatus === 'DISPUTED' ? <Text style={{ color: C.ink }}>Đơn đang được xử lý tranh chấp.</Text> : null}
@@ -185,9 +196,7 @@ export default function WorkerJobDetailScreen() {
           </TouchableOpacity>
         )}
 
-        {jobStatus === 'IN_PROGRESS' && (
-          <Text style={{ color: C.ink }}>Đang thực hiện công việc.</Text>
-        )}
+
         <TouchableOpacity nativeID="worker-job-support-button" accessibilityRole="button" disabled={pending}
           onPress={() => router.push({ pathname: '/(worker)/support/new', params: { orderId: id, category: suggestCategoryForOrder(jobStatus), source: 'job-detail' } })}
           style={{ minHeight: 48, borderRadius: 14, borderWidth: 1, borderColor: C.line, flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 6 }}>
@@ -208,7 +217,7 @@ const createStyles = (C) => StyleSheet.create({
   price: { fontSize: 17, fontWeight: '800', color: C.green },
   aiCard: { backgroundColor: C.infoBg, borderRadius: 16, padding: 14, marginBottom: 12, borderWidth: 1, borderColor: C.line },
   aiBadge: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 8 },
-  aiBadgeText: { fontSize: 12.5, fontWeight: '700', color: C.info },
+  aiBadgeText: { flex: 1, fontSize: 12.5, fontWeight: '700', color: C.info },
   incidentImg: { width: '100%', height: 160, borderRadius: 10, backgroundColor: '#E2E8F0' },
   card: { backgroundColor: C.paper, borderRadius: 16, padding: 16, gap: 12, borderWidth: 1, borderColor: C.line, marginBottom: 16 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 8 },

@@ -26,7 +26,7 @@ export default function ServiceFormModal({
       setFormData({
         name: initialData.name || '',
         categoryId: initialData.category?.id || initialData.categoryId || categories[0]?.id || '',
-        basePrice: initialData.basePrice || '',
+        basePrice: initialData.basePrice !== undefined && initialData.basePrice !== null ? initialData.basePrice : '',
         unit: initialData.unit || 'lần',
         estimatedDurationMin: initialData.estimatedDurationMin || 60,
         description: initialData.description || '',
@@ -51,7 +51,7 @@ export default function ServiceFormModal({
     e.preventDefault();
     onSave({
       ...formData,
-      basePrice: Number(formData.basePrice) || 100000,
+      basePrice: formData.basePrice === '' ? 100000 : Number(formData.basePrice),
       estimatedDurationMin: Number(formData.estimatedDurationMin) || 60,
     });
   };
@@ -133,8 +133,8 @@ export default function ServiceFormModal({
                 <input
                   type="number"
                   required
-                  min="10000"
-                  step="5000"
+                  min="0"
+                  step="any"
                   value={formData.basePrice}
                   onChange={(e) => setFormData({ ...formData, basePrice: e.target.value })}
                   placeholder="150000"

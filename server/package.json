@@ -28,7 +28,8 @@
     "test:support:disposable": "node scripts/test-support-disposable.cjs",
     "test:bank-accounts:disposable": "node scripts/test-bank-accounts-disposable.cjs",
     "test:worker-services:disposable": "node scripts/test-worker-services-disposable.cjs",
-    "banks:seed": "node scripts/seed-vietnam-banks.cjs"
+    "banks:seed": "node scripts/seed-vietnam-banks.cjs",
+    "test:wallet:disposable": "node scripts/test-worker-wallet-disposable.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",

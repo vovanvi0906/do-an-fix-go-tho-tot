@@ -782,3 +782,27 @@ Các mục dưới đây **không đủ dữ liệu trong mô tả hiện có**;
 6. Các acceptance criteria trọng yếu được kiểm thử và ghi kết quả rõ ràng, các giới hạn còn lại được mô tả trung thực trong báo cáo.
 
 **Nguyên tắc hoàn tất:** Ưu tiên chất lượng luồng xuyên suốt và chứng cứ kiểm thử hơn số lượng màn hình. Tất cả các đề xuất trong file này cần được map sang source code thực tế trong audit trước khi AI tiến hành triển khai.
+
+## 16. Chính sách ví vận hành đã triển khai (02/12/2026)
+
+Phần này thay thế giả định cũ rằng tiền khách thanh toán được cộng vào ví thợ.
+
+- Ví FixGo là tiền thợ nạp để trả phí nền tảng, nhận thưởng và các khoản điều chỉnh có ghi sổ. Khách trả tiền công trực tiếp cho thợ, bằng tiền mặt hoặc chuyển khoản riêng.
+- Số dư **trên 500.000đ** mới được bật nhận việc/nhận đơn. Đúng 500.000đ chưa đủ điều kiện. Backend kiểm tra lại khi nhận đơn và lọc khi phát đơn.
+- Mỗi đơn dùng `commissionPercent` đã lưu trên đơn; phí là số tiền cuối cùng nhân tỷ lệ này, làm tròn VND. Nếu chưa có giá cuối thì dùng giá dự kiến.
+- Sau khi nghiệm thu, khách chọn phương thức và xác nhận đã trả đủ tiền. `POST /orders/:id/pay` với `{ method: 'CASH' | 'BANK_TRANSFER' }` ghi `Payment`, `CommissionRecord`, bút toán âm `COMMISSION` và `COMPLETED` trong cùng transaction. Đây là xác nhận của khách, không phải webhook ngân hàng hay thao tác tự chuyển tiền.
+- Ví không được cộng toàn bộ tiền công. Thu nhập ròng chỉ phục vụ báo cáo: tiền công trừ phí FixGo.
+- Nếu trừ phí làm ví xuống 500.000đ hoặc thấp hơn, thợ được chuyển offline và cần nạp thêm trước khi nhận đơn tiếp theo.
+- Thợ mở **Thu nhập → Ví FixGo · Nạp / Rút**. Tạo yêu cầu nạp, chuyển đúng tài khoản FixGo và nội dung `FG…`. Admin chỉ duyệt sau khi đối chiếu sao kê; khi duyệt mới cộng ví.
+- Rút về tài khoản ngân hàng của chính thợ đã xác minh, còn hoạt động. Không rút khi đang có đơn chưa giải quyết; sau khi giữ tiền rút phải còn ít nhất 500.000đ. Duyệt rút không trừ lần nữa; từ chối hoàn giữ chỗ đúng một lần.
+- Admin mở `/admin/payments`: thêm/bật/tắt tài khoản nhận tiền FixGo, duyệt/từ chối nạp/rút, cộng thưởng/thu phí có lý do, tìm thợ và xem lịch sử ví. Nút duyệt không tự chuyển khoản ngân hàng. Mã giao dịch ngân hàng bắt buộc khi duyệt, không được tái sử dụng.
+- Các lần ghi sổ có khóa chống gửi trùng, người thao tác, số dư trước/sau và mô tả. Số dư được bảo vệ bằng transaction và khóa hàng worker; không cho âm ví.
+
+API mới: `/workers/me/wallet`, `/workers/me/wallet/requests`, `/admin/wallet`, `/admin/wallet/accounts`, `/admin/wallet/requests/:id/review`, `/admin/wallet/requests/:id/reveal`, `/admin/wallet/workers`, `/admin/wallet/workers/:id`, `/admin/wallet/adjustments`.
+
+Migration thêm dữ liệu: `server/prisma/migrations/20261202000000_worker_operating_wallet/migration.sql`. Không tự cấp tiền cho các ví hiện có. Kiểm thử PostgreSQL riêng: `node server/scripts/test-worker-wallet-disposable.cjs` (chỉ dùng DB local tên `fixgo_wallet_disposable`, không dùng DB chính).
+
+
+### Cấu hình ngưỡng nhận việc
+
+Admin vào **Thanh toán & Ví tiền → Ngưỡng nhận việc → nút bút chỉnh sửa** để đặt mức VND chung (0–100.000.000đ, số nguyên). `PATCH /admin/wallet/policy` nhận `{ minimumBalance }`, chỉ ADMIN được gọi. Mặc định vẫn 500.000đ; số dư phải **lớn hơn** ngưỡng để bật nhận việc/nhận đơn. Danh sách phát đơn, nhận đơn, trạng thái ví, tự tắt online sau ghi sổ và giới hạn rút đều đọc cùng cấu hình trong `SystemSetting.workerMinimumBalance`; không cache ngưỡng trong app. Thay đổi không hủy đơn đã nhận, không trừ tiền ví; lưu người và thời điểm sửa cấu hình. Migration: `20261202010000_wallet_minimum_policy`.

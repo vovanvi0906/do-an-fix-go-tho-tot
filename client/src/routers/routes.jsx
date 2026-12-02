@@ -1,3 +1,4 @@
+import PaymentsWalletPage from '../features/payments/PaymentsWalletPage';
 import React, { lazy, Suspense } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import LoginPage from '../features/auth/pages/LoginPage';
@@ -69,7 +70,7 @@ export default function AppRoutes() {
         <Route path="symptoms" element={<SymptomManagementPage />} />
         <Route path="services" element={<ServiceManagementPage />} />
         <Route path="orders" element={<OrdersManagementPage />} />
-        <Route path="payments" element={<div className="p-4 text-slate-500">Chức năng Thanh toán & Ví tiền đang hoàn thiện.</div>} />
+        <Route path="payments" element={<PaymentsWalletPage />} />
         <Route path="commissions" element={<div className="p-4 text-slate-500">Chức năng Hoa hồng & Chiết khấu đang hoàn thiện.</div>} />
         <Route path="disputes" element={<div className="p-4 text-slate-500">Chức năng Khiếu nại & Tranh chấp đang hoàn thiện.</div>} />
         <Route path="support" element={<SupportManagementPage />} />

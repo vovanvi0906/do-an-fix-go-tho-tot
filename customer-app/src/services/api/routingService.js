@@ -1,67 +1,37 @@
-/**
- * @file routingService.js
- * @description Dich vu dinh tuyen lo trinh di chuyen OSRM (Open Source Routing Machine).
- * Tinh toan duong di thuc te, khoang cach va uoc tinh thoi gian di chuyen (ETA).
- */
+// OSRM returns the recommended fastest road route, not a straight-line estimate.
+export const isValidCoordinate = point => !!point &&
+  typeof point.latitude === 'number' && Number.isFinite(point.latitude) && Math.abs(point.latitude) <= 90 &&
+  typeof point.longitude === 'number' && Number.isFinite(point.longitude) && Math.abs(point.longitude) <= 180;
 
-const OSRM_BASE_URL = 'https://router.project-osrm.org/route/v1/driving';
+export function coordinateFrom(latitude, longitude) {
+  if (latitude == null || longitude == null || latitude === '' || longitude === '') return null;
+  const point = { latitude: Number(latitude), longitude: Number(longitude) };
+  return isValidCoordinate(point) ? point : null;
+}
 
 export const routingService = {
-  /**
-   * Lay lo trinh chi tiet giua 2 diem toa do GPS
-   * @param {{ latitude: number, longitude: number }} origin - Toa do diem xuat phat (Tho)
-   * @param {{ latitude: number, longitude: number }} destination - Toa do diem den (Khach hang)
-   * @returns {Promise<{ coordinates: [number, number][], distanceKm: number, durationMin: number, formattedEta: string }>}
-   */
-  async getRoute(origin, destination) {
-    if (!origin?.latitude || !origin?.longitude || !destination?.latitude || !destination?.longitude) {
-      return null;
-    }
-
-    const { longitude: oLng, latitude: oLat } = origin;
-    const { longitude: dLng, latitude: dLat } = destination;
-
+  async getRoute(origin, destination, signal) {
+    if (!isValidCoordinate(origin) || !isValidCoordinate(destination) || signal?.aborted) return null;
+    const controller = new AbortController();
+    const abort = () => controller.abort();
+    signal?.addEventListener('abort', abort);
+    const timeout = setTimeout(abort, 8000);
     try {
-      const url = `${OSRM_BASE_URL}/${oLng},${oLat};${dLng},${dLat}?overview=full&geometries=geojson`;
-      const res = await fetch(url);
-      if (!res.ok) {
-        throw new Error(`OSRM HTTP ${res.status}`);
-      }
-
-      const data = await res.json();
-      if (data.code === 'Ok' && data.routes && data.routes.length > 0) {
-        const route = data.routes[0];
-        const distanceMeters = route.distance || 0;
-        const durationSeconds = route.duration || 0;
-
-        const distanceKm = Math.round((distanceMeters / 1000) * 10) / 10;
-        const durationMin = Math.max(1, Math.round(durationSeconds / 60));
-
-        // Chu y: OSRM tra ve [lng, lat] -> chuyen ve [lat, lng] cho Leaflet map
-        const leafletCoords = (route.geometry?.coordinates || []).map(([lng, lat]) => [lat, lng]);
-
-        return {
-          coordinates: leafletCoords,
-          distanceKm,
-          durationMin,
-          formattedEta: `~${durationMin} phut (${distanceKm} km)`,
-        };
-      }
-    } catch (err) {
-      console.warn('⚠️ [RoutingService] Khong the tai OSRM route, dung fallback:', err.message);
-    }
-
-    // Fallback duong thang neu mat mang hoac OSRM bi loi
-    const fallbackCoords = [
-      [origin.latitude, origin.longitude],
-      [destination.latitude, destination.longitude],
-    ];
-    return {
-      coordinates: fallbackCoords,
-      distanceKm: 1.5,
-      durationMin: 8,
-      formattedEta: '~8 - 12 phut (1.5 km)',
-    };
+      const base = process.env.EXPO_PUBLIC_ROUTING_URL || 'https://router.project-osrm.org/route/v1/driving';
+      const url = `${base}/${origin.longitude},${origin.latitude};${destination.longitude},${destination.latitude}?overview=full&geometries=geojson&alternatives=false&steps=false`;
+      const response = await fetch(url, { signal: controller.signal });
+      if (!response.ok) return null;
+      const data = await response.json();
+      const route = data.code === 'Ok' ? data.routes?.[0] : null;
+      const points = route?.geometry?.coordinates;
+      if (!Array.isArray(points) || points.length < 2 ||
+        !points.every(p => Array.isArray(p) && isValidCoordinate({ longitude: p[0], latitude: p[1] })) ||
+        !Number.isFinite(route.distance) || route.distance < 0 || !Number.isFinite(route.duration) || route.duration < 0) return null;
+      const distanceKm = Math.round(route.distance / 100) / 10;
+      const durationMin = Math.max(1, Math.ceil(route.duration / 60));
+      return { coordinates: points.map(([lng, lat]) => [lat, lng]), distanceKm, durationMin,
+        formattedEta: `Khoảng ${durationMin} phút · ${distanceKm.toLocaleString('vi-VN')} km` };
+    } catch (_) { return null; }
+    finally { clearTimeout(timeout); signal?.removeEventListener('abort', abort); }
   },
 };
-

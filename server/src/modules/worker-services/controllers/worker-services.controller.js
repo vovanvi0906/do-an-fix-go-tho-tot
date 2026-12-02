@@ -4,6 +4,7 @@ import {
   Controller,
   Dependencies,
   Get,
+  Header,
   HttpCode,
   Param,
   Patch,
@@ -39,6 +40,7 @@ export class WorkerServicesController {
   }
 
   @Get('services')
+  @Header('Cache-Control', 'no-cache, no-store, must-revalidate')
   @ApiOperation({
     summary: 'Dịch vụ đã đăng ký của tôi kèm trạng thái và thống kê',
   })
@@ -48,6 +50,7 @@ export class WorkerServicesController {
   }
 
   @Get('service-catalog')
+  @Header('Cache-Control', 'no-cache, no-store, must-revalidate')
   @ApiOperation({
     summary:
       'Danh mục → Đối tượng → Dịch vụ đang cung cấp, kèm trạng thái đăng ký của tôi',

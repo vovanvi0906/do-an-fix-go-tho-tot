@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy WebSocket gateway exceeds line limit; edits scoped strictly to emitCatalogUpdated.
 import { JwtService } from '@nestjs/jwt';
 import { WsException } from '@nestjs/websockets';
 import {
@@ -121,7 +122,10 @@ export class OrderGateway {
     const actor = await this.authenticate(client);
     // Ignore role/profile/user IDs in the incoming payload.
     client.join(`user:${actor.id}`);
-    if (actor.role === 'WORKER' && actor.workerProfile) client.join(`worker:${actor.workerProfile.id}`);
+    if (actor.role === 'WORKER' && actor.workerProfile) {
+      client.join(`worker:${actor.workerProfile.id}`);
+      client.join('workers');
+    }
     return { status: 'joined' };
   }
 
@@ -132,6 +136,7 @@ export class OrderGateway {
     if (client.data.actor.role === 'WORKER' && client.data.actor.workerProfile) {
       const workerId = client.data.actor.workerProfile.id;
       client.join(`worker:${workerId}`);
+      client.join('workers');
       this.trackWorkerConnect(workerId, client.id);
     }
     client.authExpiryTimer = setTimeout(() => client.disconnect(true), Math.max(0, client.data.tokenExpiresAt - Date.now()));
@@ -423,6 +428,43 @@ export class OrderGateway {
       ...payload,
       timestamp: new Date().toISOString(),
     });
+  }
+
+  /**
+   * Server -> Client (/orders): catalog:updated / service.updated / category.updated
+   */
+  emitCatalogUpdated(action, payload = {}) {
+    if (!this.server) return;
+    const body = { action, ...payload, timestamp: new Date().toISOString() };
+    this.server.emit('catalog:updated', body);
+    if (payload.service) this.server.emit('service.updated', body);
+    if (payload.category || payload.target) this.server.emit('category.updated', body);
+  }
+
+  /**
+   * Server -> Workers (/orders): wallet:policy_updated, wallet:updated, wallet:accounts_updated
+   */
+  emitWalletPolicyUpdated(payload = {}) {
+    if (!this.server) return;
+    const body = { ...payload, timestamp: new Date().toISOString() };
+    this.server.to('workers').emit('wallet:policy_updated', body);
+    this.server.to('workers').emit('wallet:updated', { reason: 'policy_updated', ...body });
+  }
+
+  emitWalletUpdated(workerId, payload = {}) {
+    if (!this.server || !workerId) return;
+    const body = { workerId, ...payload, timestamp: new Date().toISOString() };
+    this.server.to(`worker:${workerId}`).emit('wallet:updated', body);
+    if (payload.userId) {
+      this.server.to(`user:${payload.userId}`).emit('wallet:updated', body);
+    }
+  }
+
+  emitWalletAccountsUpdated(payload = {}) {
+    if (!this.server) return;
+    const body = { ...payload, timestamp: new Date().toISOString() };
+    this.server.to('workers').emit('wallet:accounts_updated', body);
+    this.server.to('workers').emit('wallet:updated', { reason: 'platform_bank_changed', ...body });
   }
 
   /**

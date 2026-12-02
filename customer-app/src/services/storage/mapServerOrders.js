@@ -17,7 +17,7 @@ export function mapServerOrders(serverOrders = [], localList = []) {
       status: so.status || 'SEARCHING_WORKER',
       createdAt: so.createdAt || new Date().toISOString(),
       scheduledAt: so.scheduledAt || 'Cần thợ gấp',
-      price: Number(so.estimatedPrice || so.finalPrice || 150000),
+      price: Number(so.finalPrice ?? so.estimatedPrice ?? 0),
       isCustomService: so.isCustomService || false,
       worker: so.worker || cached?.worker,
       assignedWorker: so.worker || cached?.assignedWorker,

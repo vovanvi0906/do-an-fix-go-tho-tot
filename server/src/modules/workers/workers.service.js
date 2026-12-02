@@ -1,3 +1,5 @@
+// sizefile-exception: Legacy WorkersService; edits expose live workerWallet balance and minimumBalance in getProfile.
+import { getMinimumBalance } from '../worker-wallet/wallet.domain';
 import { WorkerPresenceDto } from './dto/worker-presence.dto';
 import { validateInput } from '../support/domain/validate-input';
 import { FaceCoreService } from './face/face-core.service';
@@ -51,6 +53,7 @@ export class WorkersService {
           },
         },
         wallet: true,
+        workerWallet: true,
       },
     });
 
@@ -58,14 +61,21 @@ export class WorkersService {
       throw new NotFoundException('Không tìm thấy thông tin thợ');
     }
 
-    const reviewAgg = await this.prisma.review.aggregate({
-      where: { workerId: workerProfile.id },
-      _avg: { rating: true },
-      _count: { _all: true },
-    });
+    const [reviewAgg, minimumBalance] = await Promise.all([
+      this.prisma.review.aggregate({
+        where: { workerId: workerProfile.id },
+        _avg: { rating: true },
+        _count: { _all: true },
+      }),
+      getMinimumBalance(this.prisma),
+    ]);
+    const walletBalance = Number(workerProfile.workerWallet?.balance ?? 0);
 
     return {
       ...workerProfile,
+      walletBalance,
+      minimumBalance,
+      canAcceptOrders: walletBalance > minimumBalance,
       totalReviews: reviewAgg._count._all,
       ratingAvg:
         reviewAgg._count._all > 0
@@ -265,6 +275,11 @@ export class WorkersService {
         );
       }
 
+      const wallet = await this.prisma.workerWallet.findUnique({ where: { workerId: worker.id } });
+      const minimum = await getMinimumBalance(this.prisma);
+      if (Number(wallet?.balance || 0) <= minimum)
+        throw new BadRequestException(`Ví phải trên ${minimum.toLocaleString('vi-VN')}đ để bật nhận việc. Vui lòng nạp thêm tiền.`);
+
       // 3. Phai co it nhat 1 dich vu trong WorkerService
       // Same existing rule, but only services that are approved, not paused and still offered count.
       if (
@@ -282,6 +297,9 @@ export class WorkersService {
     const updated = this.faceCore?.enabled()
       ? await this.faceCore.workerTx(userId, async (tx, current) => {
           if (isOnline) {
+            const wallet = await tx.workerWallet.findUnique({ where: { workerId: current.id } });
+            const minimum = await getMinimumBalance(tx);
+            if (Number(wallet?.balance || 0) <= minimum) throw new BadRequestException(`Ví phải trên ${minimum.toLocaleString('vi-VN')}đ để bật nhận việc.`);
             if (current.approvalStatus !== 'APPROVED' || !await tx.workerService.count({ where: eligibleWorkerServiceWhere(current.id) })) throw new BadRequestException('WORKER_NOT_AVAILABLE');
           }
           return tx.workerProfile.update({ where: { id: current.id }, data });
