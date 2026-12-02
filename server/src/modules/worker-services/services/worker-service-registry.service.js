@@ -69,6 +69,9 @@ export class WorkerServiceRegistryService {
         return {
           id: s.id,
           name: s.name,
+          basePrice: s.basePrice == null ? null : Number(s.basePrice),
+          maxPrice: s.maxPrice == null ? null : Number(s.maxPrice),
+          unit: s.unit || null,
           category: { id: s.category.id, name: s.category.name },
           target: s.target ? { id: s.target.id, name: s.target.name } : null,
           registration: row

@@ -31,7 +31,7 @@ export const useOrderStore = create((set, get) => ({
   aiVerification: null, // { matchScore, passed, notes }
 
   // 6. Thanh toán & Đánh giá
-  paymentMethod: 'VNPAY',
+  paymentMethod: 'CASH',
   paymentSuccess: false,
   reviewSubmitted: false,
 

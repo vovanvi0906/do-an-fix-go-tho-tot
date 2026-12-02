@@ -4,3 +4,4 @@ export { ServiceRegistrationSuccessModal } from './components/ServiceRegistratio
 export { WorkerServiceNotificationListener } from './components/WorkerServiceNotificationListener';
 export { countActiveServices } from './utils/countActiveServices';
 export { ServiceNotifications } from './components/ServiceNotifications';
+export { useCatalogRealtime } from './hooks/useCatalogRealtime';

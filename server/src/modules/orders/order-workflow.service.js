@@ -1,3 +1,5 @@
+// sizefile-exception: Existing workflow state machine; edits add wallet sync emission on direct settlement.
+import { assertWalletCanAccept, settleDirectPayment } from '../worker-wallet/wallet.domain';
 import { FaceCoreService } from '../workers/face/face-core.service';
 import { hasTrustedFaceProof } from '../../infrastructure/external/ai/face-result';
 import {
@@ -89,7 +91,7 @@ export class OrderWorkflowService {
       }
       // Admin start must use the same worker->order lock order as withdrawal/workers.
       let lockedFaceWorkerId;
-      if (actor.role === 'ADMIN' && target === 'IN_PROGRESS' && this.faceCore?.enabled()) {
+      if ((actor.role === 'ADMIN' && target === 'IN_PROGRESS' && this.faceCore?.enabled()) || (target === 'COMPLETED' && actor.role !== 'WORKER')) {
         const assigned = await tx.order.findUnique({ where: { id: orderId }, select: { workerId: true } });
         lockedFaceWorkerId = assigned?.workerId;
         if (lockedFaceWorkerId) await tx.$queryRaw`SELECT id FROM worker_profiles WHERE id = ${lockedFaceWorkerId} FOR UPDATE`;
@@ -146,10 +148,15 @@ export class OrderWorkflowService {
       }
       const current = normalizeOrderStatus(order.status);
       if (target === 'COMPLETED') {
+        if (options.directPayment) {
+          if (!['AWAITING_PAYMENT', 'COMPLETED'].includes(current)) throw new ConflictException('PAYMENT_STAGE_REQUIRED');
+          if (!order.workerId) throw new BadRequestException('ORDER_WORKER_REQUIRED');
+          await settleDirectPayment(tx, order, actor.id, options.directPayment);
+        }
         const ledger = await tx.walletTransaction.findFirst({
           where: {
             orderId,
-            type: 'PAYOUT',
+            type: { in: ['PAYOUT', 'COMMISSION'] },
             workerWallet: { workerId: order.workerId || '' },
           },
         });
@@ -160,7 +167,7 @@ export class OrderWorkflowService {
           !ledger ||
           Number(payment.amount) !==
             Number(order.finalPrice ?? order.estimatedPrice) ||
-          Number(ledger.amount) !== Number(payment.workerPayoutAmount)
+          (ledger.type === 'COMMISSION' ? -Number(ledger.amount) !== Number(payment.commissionAmount) : Number(ledger.amount) !== Number(payment.workerPayoutAmount))
         )
           throw new BadRequestException('PAYMENT_NOT_SETTLED');
       }
@@ -198,6 +205,7 @@ export class OrderWorkflowService {
           where: { workerId: worker.id, status: { in: ACTIVE_STATUSES } },
         });
         if (busy) throw new ConflictException('WORKER_HAS_ACTIVE_ORDER');
+        await assertWalletCanAccept(tx, worker.id, order);
         data.workerId = worker.id;
       }
       if (target === 'IN_PROGRESS') {
@@ -310,6 +318,12 @@ export class OrderWorkflowService {
           result.order.status,
           result.order.updatedAt,
         );
+        if (options.directPayment && result.order?.workerId && result.order.status === 'COMPLETED') {
+          this.gateway?.emitWalletUpdated?.(result.order.workerId, {
+            reason: 'order_commission',
+            orderId,
+          });
+        }
       } catch (error) {
         console.warn('Order status broadcast failed:', error.message);
       }

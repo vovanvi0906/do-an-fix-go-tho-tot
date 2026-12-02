@@ -1,5 +1,6 @@
-import { useState, useEffect, useMemo, useCallback } from 'react';
+import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { serviceCatalogService } from '../services/serviceCatalog.service';
+import { useCatalogRealtime } from '../../my-services';
 
 export function usePriceList() {
   const [tree, setTree] = useState<any[]>([]);
@@ -8,17 +9,19 @@ export function usePriceList() {
   const [searchQuery, setSearchQuery] = useState('');
   const [loading, setLoading] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
+  const selectedCatIdRef = useRef(selectedCatId);
+  selectedCatIdRef.current = selectedCatId;
 
-  const loadData = useCallback(async (force = false) => {
+  const loadData = useCallback(async (mode: 'initial' | 'refresh' | 'quiet' = 'initial') => {
     try {
-      if (force) setRefreshing(true);
-      else setLoading(true);
+      if (mode === 'refresh') setRefreshing(true);
+      else if (mode === 'initial') setLoading(true);
 
-      const data = await serviceCatalogService.getServicesTree(force);
+      const data = await serviceCatalogService.getServicesTree(true);
       setTree(data);
-      if (data.length > 0 && !selectedCatId) {
+      const current = selectedCatIdRef.current;
+      if (data.length > 0 && (!current || !data.some((c: any) => c.id === current))) {
         setSelectedCatId(data[0].id);
-        // Mở sẵn đối tượng đầu tiên
         if (data[0].targets?.length > 0) {
           setExpandedTargetIds({ [data[0].targets[0].id]: true });
         }
@@ -29,11 +32,15 @@ export function usePriceList() {
       setLoading(false);
       setRefreshing(false);
     }
-  }, [selectedCatId]);
+  }, []);
 
   useEffect(() => {
-    loadData();
+    loadData('initial');
   }, [loadData]);
+
+  useCatalogRealtime(() => {
+    void loadData('quiet');
+  });
 
   const toggleTarget = (targetId: string) => {
     setExpandedTargetIds((prev) => ({
@@ -77,9 +84,9 @@ export function usePriceList() {
     filteredTargets,
     loading,
     refreshing,
-    onRefresh: () => loadData(true),
+    onRefresh: () => loadData('refresh'),
+    refreshQuietly: () => loadData('quiet'),
   };
 }
 
 export default usePriceList;
-

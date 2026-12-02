@@ -1,3 +1,6 @@
+import { DirectPaymentCard } from '../../../src/features/orders/components/DirectPaymentCard';
+import { useAppTheme } from '../../../src/theme';
+import { OrderFeedbackCard } from '../../../src/features/orders/components/OrderFeedbackCard';
 // File vượt giới hạn dòng do chứa UI component màn hình theo dõi chi tiết và StyleSheet lớn được kế thừa từ thiết kế gốc của dự án.
 /**
  * @file [id].jsx
@@ -23,11 +26,15 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { orderService } from '../../../src/services/api/orderService';
 import { socketService } from '../../../src/services/socket/socketService';
-import { routingService } from '../../../src/services/api/routingService';
+import { coordinateFrom } from '../../../src/services/api/routingService';
+import { useWorkerRoute } from '../../../src/features/orders/hooks/useWorkerRoute';
+import { OrderAcceptanceCard } from '../../../src/features/orders/components/OrderAcceptanceCard';
 import WorkerTrackingMapView from '../../../src/components/WorkerTrackingMapView';
 import { useOrderDetailSync } from '../../../src/features/orders/hooks/useOrderDetailSync';
 
 export default function UserOrderDetailScreen() {
+  const { colors: C } = useAppTheme();
+  const styles = React.useMemo(() => createStyles(C), [C]);
   const params = useLocalSearchParams();
   const router = useRouter();
   const id = params?.id;
@@ -35,27 +42,22 @@ export default function UserOrderDetailScreen() {
   const { order, loading, refreshing, error, isOffline, refetch } = useOrderDetailSync(id);
 
   const [workerLocation, setWorkerLocation] = useState(null);
-  const [routeInfo, setRouteInfo] = useState({ coordinates: [], formattedEta: '~8 - 12 phút (1.5 km)' });
+  const tracking = ['WORKER_EN_ROUTE', 'WORKER_ARRIVING'].includes(order?.status);
+  const customerCoord = coordinateFrom(order?.lat, order?.lng);
+  const workerCoord = (workerLocation?.orderId === id ? workerLocation.point : null) || coordinateFrom(order?.worker?.currentLat, order?.worker?.currentLng);
+  const routeInfo = useWorkerRoute(workerCoord, customerCoord, tracking, id);
 
   useEffect(() => {
-    // Lắng nghe vị trí GPS của thợ thời gian thực từ Socket
-    const handleLocationUpdate = async (locData) => {
-      if (locData && locData.lat && locData.lng) {
-        const wCoord = { latitude: Number(locData.lat), longitude: Number(locData.lng) };
-        setWorkerLocation(wCoord);
-
-        const cLat = Number(order?.lat || 10.7769);
-        const cLng = Number(order?.lng || 106.7009);
-        const rData = await routingService.getRoute(wCoord, { latitude: cLat, longitude: cLng });
-        if (rData) setRouteInfo(rData);
-      }
+    setWorkerLocation(null);
+    if (!tracking) return;
+    const handleLocationUpdate = data => {
+      if (data?.orderId !== id) return;
+      const point = coordinateFrom(data.lat, data.lng);
+      if (point) setWorkerLocation({ orderId: id, point });
     };
-
     socketService.on('worker:location_update', handleLocationUpdate);
-    return () => {
-      socketService.off('worker:location_update', handleLocationUpdate);
-    };
-  }, [order?.lat, order?.lng]);
+    return () => socketService.off('worker:location_update', handleLocationUpdate);
+  }, [id, tracking]);
 
   const handleCancelOrder = () => {
     Alert.alert('Xác nhận hủy đơn', 'Bạn có chắc chắn muốn hủy yêu cầu đặt dịch vụ này?', [
@@ -79,7 +81,7 @@ export default function UserOrderDetailScreen() {
   if (loading && !order) {
     return (
       <View nativeID="order-detail-loading-container" style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#0284C7" />
+        <ActivityIndicator size="large" color={C.primary} />
         <Text style={styles.loadingText}>Đang tải chi tiết đơn hàng...</Text>
       </View>
     );
@@ -94,11 +96,11 @@ export default function UserOrderDetailScreen() {
     return (
       <SafeAreaView nativeID="order-detail-error-container" style={styles.centerContainer} edges={['top']}>
         <View style={styles.errorCard}>
-          <View style={[styles.errorIconCircle, (isForbidden || isNotFound) && { backgroundColor: '#FEE2E2' }]}>
+          <View style={[styles.errorIconCircle, (isForbidden || isNotFound) && { backgroundColor: C.dangerLight }]}>
             <Ionicons
               name={isForbidden ? 'shield-outline' : isNotFound ? 'alert-circle-outline' : isAuth ? 'log-in-outline' : isOfflineErr ? 'cloud-offline-outline' : 'warning-outline'}
               size={36}
-              color={isForbidden || isNotFound ? '#DC2626' : '#0284C7'}
+              color={isForbidden || isNotFound ? C.danger : C.primary}
             />
           </View>
           <Text style={styles.errorTitle}>
@@ -209,7 +211,7 @@ export default function UserOrderDetailScreen() {
           style={styles.backBtn}
           activeOpacity={0.7}
         >
-          <Ionicons name="chevron-back" size={22} color="#0F172A" />
+          <Ionicons name="chevron-back" size={22} color={C.textDark} />
         </TouchableOpacity>
         <Text style={styles.headerTitle}>Chi Tiết Đơn Hàng</Text>
         <View style={{ width: 40 }} />
@@ -223,7 +225,7 @@ export default function UserOrderDetailScreen() {
       >
         {isOffline && (
           <View nativeID="order-detail-offline-banner" style={styles.offlineBanner}>
-            <Ionicons name="cloud-offline" size={18} color="#D97706" />
+            <Ionicons name="cloud-offline" size={18} color={C.amber} />
             <Text style={styles.offlineBannerText}>
               Đang ngoại tuyến — hiển thị dữ liệu lưu tạm thời trên máy.
             </Text>
@@ -233,11 +235,14 @@ export default function UserOrderDetailScreen() {
           </View>
         )}
 
+        {isAwaitingAcceptance ? <OrderAcceptanceCard key={`acceptance:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} /> : null}
+        {isAwaitingPayment ? <><View style={styles.awaitingBanner}><Text style={styles.awaitingTitle}>Đã nghiệm thu · Chờ thanh toán</Text></View><DirectPaymentCard key={`payment:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} /></> : null}
+
         {/* ── 1. BANNER TRẠNG THÁI: CHỜ ADMIN DUYỆT ──────────────────── */}
         {isAwaitingConfirm && (
           <View nativeID="order-detail-awaiting-banner" style={styles.awaitingBanner}>
             <View style={styles.bannerIconCircle}>
-              <Ionicons name="time" size={24} color="#D97706" />
+              <Ionicons name="time" size={24} color={C.amber} />
             </View>
             <View style={{ flex: 1 }}>
               <View style={styles.awaitingTitleRow}>
@@ -256,8 +261,8 @@ export default function UserOrderDetailScreen() {
         {/* ── BANNER NẾU ĐƠN ĐÃ HỦY / HẾT HẠN ───────────────────────── */}
         {isCancelled && (
           <View nativeID="order-detail-cancelled-banner" style={styles.cancelledBanner}>
-            <View style={[styles.bannerIconCircle, { backgroundColor: '#FEE2E2' }]}>
-              <Ionicons name="close-circle" size={24} color="#DC2626" />
+            <View style={[styles.bannerIconCircle, { backgroundColor: C.dangerLight }]}>
+              <Ionicons name="close-circle" size={24} color={C.danger} />
             </View>
             <View style={{ flex: 1 }}>
               <Text style={styles.cancelledTitle}>Đơn hàng đã kết thúc</Text>
@@ -306,7 +311,7 @@ export default function UserOrderDetailScreen() {
           {order?.imageUrl && (
             <View style={styles.aiIncidentCard}>
               <View style={styles.aiIncidentBadge}>
-                <Ionicons name="sparkles" size={14} color="#0284C7" />
+                <Ionicons name="sparkles" size={14} color={C.primary} />
                 <Text style={styles.aiIncidentBadgeText}>
                   AI Chẩn đoán sự cố • Điểm nhận diện nhóm: {order?.aiConfidence ? `${Math.round(Number(order.aiConfidence) * 100)}%` : 'Chưa xác định'}
                 </Text>
@@ -318,7 +323,7 @@ export default function UserOrderDetailScreen() {
           <View style={styles.divider} />
 
           <View style={styles.infoRow}>
-            <Ionicons name="calendar-outline" size={17} color="#0284C7" style={styles.infoIcon} />
+            <Ionicons name="calendar-outline" size={17} color={C.primary} style={styles.infoIcon} />
             <Text style={styles.infoLabel}>Thời gian:</Text>
             <Text style={styles.infoValue}>
               {order?.scheduledAt || 'Cần thợ gấp (Làm ngay)'}
@@ -326,7 +331,7 @@ export default function UserOrderDetailScreen() {
           </View>
 
           <View style={styles.infoRow}>
-            <Ionicons name="location-outline" size={17} color="#0284C7" style={styles.infoIcon} />
+            <Ionicons name="location-outline" size={17} color={C.primary} style={styles.infoIcon} />
             <Text style={styles.infoLabel}>Địa chỉ:</Text>
             <Text style={styles.infoValue} numberOfLines={2}>
               {order?.addressText || 'Địa chỉ khách hàng'}
@@ -334,7 +339,7 @@ export default function UserOrderDetailScreen() {
           </View>
 
           <View style={styles.infoRow}>
-            <Ionicons name="person-outline" size={17} color="#0284C7" style={styles.infoIcon} />
+            <Ionicons name="person-outline" size={17} color={C.primary} style={styles.infoIcon} />
             <Text style={styles.infoLabel}>Người đặt:</Text>
             <Text style={styles.infoValue}>
               {order?.customer?.name || order?.customerName || 'Khách hàng'}{order?.customer?.phone || order?.customerPhone ? ` • ${order?.customer?.phone || order?.customerPhone}` : ''}
@@ -343,7 +348,7 @@ export default function UserOrderDetailScreen() {
 
           {order?.note ? (
             <View style={styles.infoRow}>
-              <Ionicons name="document-text-outline" size={17} color="#0284C7" style={styles.infoIcon} />
+              <Ionicons name="document-text-outline" size={17} color={C.primary} style={styles.infoIcon} />
               <Text style={styles.infoLabel}>Ghi chú:</Text>
               <Text style={styles.infoValue}>{order.note}</Text>
             </View>
@@ -365,15 +370,8 @@ export default function UserOrderDetailScreen() {
         {!isAwaitingConfirm && !isCancelled && (order?.worker || isMatched || isEnRoute || isArrived || isInProgress || isAwaitingAcceptance || isAwaitingPayment) && (
           <>
             {/* Bản đồ định vị và lộ trình thời gian thực OSRM */}
-            <WorkerTrackingMapView
-              customerCoord={{
-                latitude: Number(order?.lat || 10.7769),
-                longitude: Number(order?.lng || 106.7009),
-              }}
-              workerCoord={workerLocation}
-              routeCoordinates={routeInfo.coordinates}
-              formattedEta={routeInfo.formattedEta}
-            />
+            {isEnRoute ? <WorkerTrackingMapView customerCoord={customerCoord} workerCoord={workerCoord}
+              routeCoordinates={routeInfo?.coordinates || []} formattedEta={routeInfo?.formattedEta} /> : null}
 
             <View nativeID="order-detail-worker-card" style={styles.workerCard}>
               <View style={styles.workerAvatarCircle}>
@@ -393,11 +391,13 @@ export default function UserOrderDetailScreen() {
                 style={styles.callBtn}
                 activeOpacity={0.8}
               >
-                <Ionicons name="call" size={18} color="#FFFFFF" />
+                <Ionicons name="call" size={18} color={C.onPrimary} />
               </TouchableOpacity>
             </View>
           </>
         )}
+
+        <OrderFeedbackCard key={`feedback:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} />
 
         {/* ── 4. TIẾN TRÌNH THỰC HIỆN ĐƠN HÀNG ───────────────────────── */}
         <View nativeID="order-detail-timeline-card" style={styles.timelineCard}>
@@ -436,9 +436,9 @@ export default function UserOrderDetailScreen() {
           </View>
 
           <View style={styles.timelineItem}>
-            <View style={isCompleted ? styles.dotCompleted : styles.dotPending} />
+            <View style={isCompleted ? styles.dotCompleted : isAwaitingAcceptance || isAwaitingPayment ? styles.dotPendingActive : styles.dotPending} />
             <View style={styles.timelineContent}>
-              <Text style={isCompleted ? styles.stepTitleActive : styles.stepTitle}>
+              <Text style={isCompleted ? styles.stepTitleActive : isAwaitingAcceptance || isAwaitingPayment ? styles.stepTitleAmber : styles.stepTitle}>
                 4. Nghiệm thu & Hoàn tất
               </Text>
               <Text style={styles.stepSub}>Khách hàng nghiệm thu, thanh toán và bảo hành</Text>
@@ -464,21 +464,21 @@ export default function UserOrderDetailScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const createStyles = C => StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#F8FAFC',
+    backgroundColor: C.bg,
   },
   centerContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#F8FAFC',
+    backgroundColor: C.bg,
   },
   loadingText: {
     marginTop: 12,
     fontSize: 14,
-    color: '#64748B',
+    color: C.textSub,
     fontFamily: 'Inter_500Medium',
   },
   header: {
@@ -487,15 +487,15 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingHorizontal: 16,
     paddingVertical: 12,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.surface,
     borderBottomWidth: 1,
-    borderBottomColor: '#E2E8F0',
+    borderBottomColor: C.border,
   },
   backBtn: {
     width: 40,
     height: 40,
     borderRadius: 12,
-    backgroundColor: '#F1F5F9',
+    backgroundColor: C.surfaceMuted,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -503,7 +503,7 @@ const styles = StyleSheet.create({
     fontSize: 17.5,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#0F172A',
+    color: C.textDark,
   },
   scrollContent: {
     padding: 16,
@@ -515,9 +515,9 @@ const styles = StyleSheet.create({
   awaitingBanner: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    backgroundColor: '#FFFBEB',
+    backgroundColor: C.amberLight,
     borderWidth: 1,
-    borderColor: '#FDE68A',
+    borderColor: C.amberLight,
     borderRadius: 16,
     padding: 14,
     gap: 12,
@@ -526,7 +526,7 @@ const styles = StyleSheet.create({
     width: 42,
     height: 42,
     borderRadius: 21,
-    backgroundColor: '#FEF3C7',
+    backgroundColor: C.amberLight,
     justifyContent: 'center',
     alignItems: 'center',
     marginTop: 2,
@@ -541,33 +541,33 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#B45309',
+    color: C.amber,
   },
   countdownBadge: {
-    backgroundColor: '#FEF3C7',
+    backgroundColor: C.amberLight,
     paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: '#FDE68A',
+    borderColor: C.amberLight,
   },
   countdownText: {
     fontSize: 11.5,
     fontFamily: 'Inter_600SemiBold',
-    color: '#D97706',
+    color: C.amber,
   },
   awaitingSub: {
     fontSize: 12.5,
     fontFamily: 'Inter_400Regular',
-    color: '#92400E',
+    color: C.amber,
     lineHeight: 18,
   },
   cancelledBanner: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.dangerLight,
     borderWidth: 1,
-    borderColor: '#FECACA',
+    borderColor: C.dangerBorder,
     borderRadius: 16,
     padding: 14,
     gap: 12,
@@ -576,24 +576,24 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#DC2626',
+    color: C.danger,
     marginBottom: 2,
   },
   cancelledSub: {
     fontSize: 12.5,
     fontFamily: 'Inter_400Regular',
-    color: '#EF4444',
+    color: C.danger,
     lineHeight: 17,
   },
 
   // Card thông tin đơn hàng
   card: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.surface,
     borderRadius: 16,
     padding: 16,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
-    shadowColor: '#0F172A',
+    borderColor: C.border,
+    shadowColor: C.textDark,
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.04,
     shadowRadius: 4,
@@ -608,61 +608,61 @@ const styles = StyleSheet.create({
   orderCodeBadge: {
     fontSize: 13,
     fontFamily: 'Inter_700Bold',
-    color: '#0284C7',
+    color: C.primary,
   },
   statusPill: {
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 12,
-    backgroundColor: '#F1F5F9',
+    backgroundColor: C.surfaceMuted,
   },
   pillAmber: {
-    backgroundColor: '#FEF3C7',
+    backgroundColor: C.amberLight,
     borderWidth: 1,
-    borderColor: '#FDE68A',
+    borderColor: C.amberLight,
   },
   pillGreen: {
-    backgroundColor: '#ECFDF5',
+    backgroundColor: C.emeraldLight,
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: C.emeraldLight,
   },
   pillBlue: {
-    backgroundColor: '#E0F2FE',
+    backgroundColor: C.primaryLight,
     borderWidth: 1,
-    borderColor: '#BAE6FD',
+    borderColor: C.primaryLight,
   },
   pillRed: {
-    backgroundColor: '#FEF2F2',
+    backgroundColor: C.dangerLight,
     borderWidth: 1,
-    borderColor: '#FECACA',
+    borderColor: C.dangerBorder,
   },
   statusPillText: {
     fontSize: 11.5,
     fontFamily: 'Inter_600SemiBold',
-    color: '#64748B',
+    color: C.textSub,
   },
   textAmber: {
-    color: '#D97706',
+    color: C.amber,
   },
   textGreen: {
-    color: '#059669',
+    color: C.emerald,
   },
   textBlue: {
-    color: '#0284C7',
+    color: C.primary,
   },
   textRed: {
-    color: '#DC2626',
+    color: C.danger,
   },
   serviceMainTitle: {
     fontSize: 17.5,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#0F172A',
+    color: C.textDark,
     marginBottom: 10,
   },
   divider: {
     height: 1,
-    backgroundColor: '#F1F5F9',
+    backgroundColor: C.surfaceMuted,
     marginVertical: 10,
   },
   infoRow: {
@@ -677,14 +677,14 @@ const styles = StyleSheet.create({
   infoLabel: {
     fontSize: 13,
     fontFamily: 'Inter_500Medium',
-    color: '#64748B',
+    color: C.textSub,
     width: 80,
   },
   infoValue: {
     flex: 1,
     fontSize: 13.5,
     fontFamily: 'Inter_600SemiBold',
-    color: '#1E293B',
+    color: C.textBody,
   },
   priceRow: {
     flexDirection: 'row',
@@ -695,30 +695,30 @@ const styles = StyleSheet.create({
   priceLabel: {
     fontSize: 14,
     fontFamily: 'Inter_500Medium',
-    color: '#475569',
+    color: C.textBody,
   },
   priceValue: {
     fontSize: 17,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#0284C7',
+    color: C.primary,
   },
 
   // Worker Card
   workerCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.surface,
     borderRadius: 16,
     padding: 16,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: C.border,
   },
   workerAvatarCircle: {
     width: 48,
     height: 48,
     borderRadius: 24,
-    backgroundColor: '#E0F2FE',
+    backgroundColor: C.primaryLight,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -728,40 +728,40 @@ const styles = StyleSheet.create({
   workerName: {
     fontSize: 15,
     fontFamily: 'Inter_700Bold',
-    color: '#0F172A',
+    color: C.textDark,
   },
   workerPhone: {
     fontSize: 13,
-    color: '#0284C7',
+    color: C.primary,
     marginTop: 2,
   },
   workerRating: {
     fontSize: 11.5,
-    color: '#64748B',
+    color: C.textSub,
     marginTop: 2,
   },
   callBtn: {
     width: 38,
     height: 38,
     borderRadius: 19,
-    backgroundColor: '#059669',
+    backgroundColor: C.emerald,
     justifyContent: 'center',
     alignItems: 'center',
   },
 
   // Timeline
   timelineCard: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.surface,
     borderRadius: 16,
     padding: 18,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: C.border,
   },
   timelineHeading: {
     fontSize: 15,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#0F172A',
+    color: C.textDark,
     marginBottom: 16,
   },
   timelineItem: {
@@ -773,7 +773,7 @@ const styles = StyleSheet.create({
     width: 12,
     height: 12,
     borderRadius: 6,
-    backgroundColor: '#059669',
+    backgroundColor: C.emerald,
     marginTop: 4,
     marginRight: 12,
   },
@@ -781,7 +781,7 @@ const styles = StyleSheet.create({
     width: 12,
     height: 12,
     borderRadius: 6,
-    backgroundColor: '#F59E0B',
+    backgroundColor: C.amber,
     marginTop: 4,
     marginRight: 12,
   },
@@ -789,7 +789,7 @@ const styles = StyleSheet.create({
     width: 12,
     height: 12,
     borderRadius: 6,
-    backgroundColor: '#CBD5E1',
+    backgroundColor: C.border,
     marginTop: 4,
     marginRight: 12,
   },
@@ -799,23 +799,23 @@ const styles = StyleSheet.create({
   stepTitle: {
     fontSize: 13,
     fontFamily: 'Inter_500Medium',
-    color: '#64748B',
+    color: C.textSub,
   },
   stepTitleAmber: {
     fontSize: 13.5,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#D97706',
+    color: C.amber,
   },
   stepTitleActive: {
     fontSize: 13.5,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#059669',
+    color: C.emerald,
   },
   stepSub: {
     fontSize: 11.5,
-    color: '#94A3B8',
+    color: C.textMuted,
     marginTop: 2,
   },
 
@@ -828,7 +828,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#059669',
+    backgroundColor: C.emerald,
     paddingVertical: 13,
     borderRadius: 14,
   },
@@ -836,30 +836,30 @@ const styles = StyleSheet.create({
     fontSize: 14,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
-    color: '#FFFFFF',
+    color: C.onPrimary,
   },
   cancelOrderBtn: {
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.surface,
     borderWidth: 1,
-    borderColor: '#FECACA',
+    borderColor: C.dangerBorder,
     paddingVertical: 12,
     borderRadius: 14,
   },
   cancelOrderBtnText: {
     fontSize: 13.5,
     fontFamily: 'Inter_600SemiBold',
-    color: '#DC2626',
+    color: C.danger,
   },
   aiIncidentCard: {
     marginTop: 8,
     marginBottom: 6,
-    backgroundColor: '#F0F9FF',
+    backgroundColor: C.primaryLight,
     borderRadius: 12,
     padding: 10,
     borderWidth: 1,
-    borderColor: '#BAE6FD',
+    borderColor: C.primaryLight,
   },
   aiIncidentBadge: {
     flexDirection: 'row',
@@ -870,29 +870,29 @@ const styles = StyleSheet.create({
   aiIncidentBadgeText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#0284C7',
+    color: C.primary,
   },
   aiIncidentImg: {
     width: '100%',
     height: 140,
     borderRadius: 8,
-    backgroundColor: '#E2E8F0',
+    backgroundColor: C.border,
   },
   errorCard: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: C.surface,
     borderRadius: 16,
     padding: 24,
     alignItems: 'center',
     marginHorizontal: 24,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: C.border,
     width: '88%',
   },
   errorIconCircle: {
     width: 64,
     height: 64,
     borderRadius: 32,
-    backgroundColor: '#E0F2FE',
+    backgroundColor: C.primaryLight,
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 16,
@@ -901,14 +901,14 @@ const styles = StyleSheet.create({
     fontSize: 17,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
-    color: '#0F172A',
+    color: C.textDark,
     marginBottom: 8,
     textAlign: 'center',
   },
   errorSub: {
     fontSize: 13.5,
     fontFamily: 'Inter_400Regular',
-    color: '#64748B',
+    color: C.textSub,
     textAlign: 'center',
     lineHeight: 20,
     marginBottom: 20,
@@ -921,28 +921,28 @@ const styles = StyleSheet.create({
   },
   primaryBtn: {
     flex: 1,
-    backgroundColor: '#0284C7',
+    backgroundColor: C.primary,
     paddingVertical: 12,
     borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
   },
   primaryBtnText: {
-    color: '#FFFFFF',
+    color: C.onPrimary,
     fontSize: 14,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
   secondaryBtn: {
     flex: 1,
-    backgroundColor: '#F1F5F9',
+    backgroundColor: C.surfaceMuted,
     paddingVertical: 12,
     borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
   },
   secondaryBtnText: {
-    color: '#334155',
+    color: C.textBody,
     fontSize: 14,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
@@ -950,28 +950,28 @@ const styles = StyleSheet.create({
   offlineBanner: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#FEF3C7',
+    backgroundColor: C.amberLight,
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 10,
     gap: 8,
     borderWidth: 1,
-    borderColor: '#FDE68A',
+    borderColor: C.amberLight,
   },
   offlineBannerText: {
     flex: 1,
     fontSize: 12,
-    color: '#92400E',
+    color: C.amber,
     fontFamily: 'Inter_500Medium',
   },
   offlineRetryBtn: {
-    backgroundColor: '#D97706',
+    backgroundColor: C.amber,
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 6,
   },
   offlineRetryText: {
-    color: '#FFFFFF',
+    color: C.onPrimary,
     fontSize: 11.5,
     fontWeight: '600',
   },

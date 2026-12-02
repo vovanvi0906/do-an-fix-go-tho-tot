@@ -4,6 +4,7 @@ import { BeforePhotoCapture } from '../src/features/orders/components/BeforePhot
 import { jobReadiness } from '../src/features/orders/jobReadiness';
 import { orderService } from '../src/services/api/orderService';
 
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 const mockTake = jest.fn();
 jest.mock('expo-camera', () => {
   const React = require('react'), { View } = require('react-native');
@@ -42,13 +43,13 @@ it.each([
 async function capture(ui) {
   fireEvent.press(ui.getByText('Chụp ảnh trước khi làm'));
   fireEvent(ui.getByTestId('before-camera'), 'cameraReady');
-  await act(async () => fireEvent.press(ui.getByText('Chụp BEFORE')));
+  await act(async () => fireEvent.press(ui.getByLabelText('Chụp ảnh')));
 }
 it('AC-07/11 double tap uploads bytes once, then persists URL and awaits refetch', async () => {
   const saved = jest.fn(async () => {});
   const ui = render(<BeforePhotoCapture orderId="o" enabled onSaved={saved} />);
   await capture(ui);
-  await act(async () => { fireEvent.press(ui.getByText('Lưu ảnh BEFORE')); fireEvent.press(ui.getByText('Lưu ảnh BEFORE')); });
+  await act(async () => { fireEvent.press(ui.getByText('Dùng ảnh này')); fireEvent.press(ui.getByText('Dùng ảnh này')); });
   expect(orderService.uploadBeforeMedia).toHaveBeenCalledTimes(1);
   expect(orderService.uploadImage).toHaveBeenCalledWith('o', { type: 'BEFORE', url: 'https://storage.invalid/before.jpg' }, expect.anything());
   expect(saved).toHaveBeenCalledTimes(1);
@@ -56,17 +57,17 @@ it('AC-07/11 double tap uploads bytes once, then persists URL and awaits refetch
 it('AC-09 failed storage does not persist image/start; same capture can retry', async () => {
   orderService.uploadBeforeMedia.mockRejectedValueOnce(Error('Storage unavailable'));
   const ui = render(<BeforePhotoCapture orderId="o" enabled onSaved={jest.fn()} />);
-  await capture(ui); await act(async () => fireEvent.press(ui.getByText('Lưu ảnh BEFORE')));
+  await capture(ui); await act(async () => fireEvent.press(ui.getByText('Dùng ảnh này')));
   expect(orderService.uploadImage).not.toHaveBeenCalled();
   expect(ui.getByText(/Storage unavailable/)).toBeTruthy();
-  await act(async () => fireEvent.press(ui.getByText('Lưu ảnh BEFORE')));
+  await act(async () => fireEvent.press(ui.getByText('Dùng ảnh này')));
   expect(mockTake).toHaveBeenCalledTimes(1); expect(orderService.uploadImage).toHaveBeenCalledTimes(1);
 });
 it('AC-10 DB save retry reuses uploaded URL rather than uploading again', async () => {
   orderService.uploadImage.mockRejectedValueOnce(Error('Timeout'));
   const ui = render(<BeforePhotoCapture orderId="o" enabled onSaved={jest.fn()} />);
-  await capture(ui); await act(async () => fireEvent.press(ui.getByText('Lưu ảnh BEFORE')));
-  await act(async () => fireEvent.press(ui.getByText('Lưu ảnh BEFORE')));
+  await capture(ui); await act(async () => fireEvent.press(ui.getByText('Dùng ảnh này')));
+  await act(async () => fireEvent.press(ui.getByText('Dùng ảnh này')));
   expect(orderService.uploadBeforeMedia).toHaveBeenCalledTimes(1);
   expect(orderService.uploadImage).toHaveBeenCalledTimes(2);
 });
@@ -74,7 +75,7 @@ it('AC-12 expired proof closes the scene camera and prevents persistence', async
   const ui = render(<BeforePhotoCapture orderId="o" enabled onSaved={jest.fn()} />);
   await capture(ui);
   ui.rerender(<BeforePhotoCapture orderId="o" enabled={false} onSaved={jest.fn()} />);
-  expect(ui.getByText('Lưu ảnh BEFORE')).toBeDisabled();
-  fireEvent.press(ui.getByText('Lưu ảnh BEFORE'));
+  expect(ui.getByText('Lưu ảnh trước khi làm')).toBeDisabled();
+  fireEvent.press(ui.getByText('Lưu ảnh trước khi làm'));
   expect(orderService.uploadBeforeMedia).not.toHaveBeenCalled();
 });

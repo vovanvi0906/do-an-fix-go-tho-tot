@@ -1,4 +1,6 @@
+// sizefile-exception: Legacy monolithic AdminService exceeds line limit; changes scoped strictly to realtime catalog sync.
 import { OrderWorkflowService } from '../orders/order-workflow.service';
+import { OrdersGateway } from '../orders/orders.gateway';
 import {
   Injectable,
   Dependencies,
@@ -11,12 +13,25 @@ import { PrismaService } from '../../infrastructure/database/prisma.service';
 import { AdminGateway } from './admin.gateway';
 
 @Injectable()
-@Dependencies(PrismaService, AdminGateway, OrderWorkflowService)
+@Dependencies(PrismaService, AdminGateway, OrderWorkflowService, OrdersGateway)
 export class AdminService {
-  constructor(prisma, adminGateway, orderWorkflowService) {
+  constructor(prisma, adminGateway, orderWorkflowService, ordersGateway = null) {
     this.orderWorkflowService = orderWorkflowService;
     this.prisma = prisma;
     this.adminGateway = adminGateway;
+    this.ordersGateway = ordersGateway;
+  }
+
+  _emitCatalogSync(kind, action, entity) {
+    try {
+      if (kind === 'service') {
+        this.adminGateway?.emitServiceUpdated?.(action, entity);
+        this.ordersGateway?.emitCatalogUpdated?.(action, { service: entity });
+      } else {
+        this.adminGateway?.emitCategoryUpdated?.(action, entity);
+        this.ordersGateway?.emitCatalogUpdated?.(action, { [kind]: entity });
+      }
+    } catch (e) {}
   }
 
   // ==========================================
@@ -467,9 +482,7 @@ export class AdminService {
       },
     });
 
-    try {
-      this.adminGateway?.emitCategoryUpdated('create', category);
-    } catch (e) {}
+    this._emitCatalogSync('category', 'create', category);
 
     return category;
   }
@@ -494,9 +507,7 @@ export class AdminService {
       },
     });
 
-    try {
-      this.adminGateway?.emitCategoryUpdated('update', updated);
-    } catch (e) {}
+    this._emitCatalogSync('category', 'update', updated);
 
     return updated;
   }
@@ -988,8 +999,8 @@ export class AdminService {
       },
     });
 
+    this._emitCatalogSync('target', 'target_created', created);
     try {
-      this.adminGateway?.emitCategoryUpdated('target_created', created);
       this.notifyAiServiceSync();
     } catch (e) {}
 
@@ -1039,8 +1050,8 @@ export class AdminService {
       },
     });
 
+    this._emitCatalogSync('target', 'target_updated', updated);
     try {
-      this.adminGateway?.emitCategoryUpdated('target_updated', updated);
       this.notifyAiServiceSync();
     } catch (e) {}
 
@@ -1066,8 +1077,8 @@ export class AdminService {
       },
     });
 
+    this._emitCatalogSync('target', 'target_toggled', updated);
     try {
-      this.adminGateway?.emitCategoryUpdated('target_toggled', updated);
       this.notifyAiServiceSync();
     } catch (e) {}
 
@@ -1093,6 +1104,7 @@ export class AdminService {
         where: { id },
         data: { isActive: false },
       });
+      this._emitCatalogSync('target', 'target_toggled', updated);
       this.notifyAiServiceSync();
       return {
         success: true,
@@ -1102,6 +1114,7 @@ export class AdminService {
     }
 
     await this.prisma.serviceTarget.delete({ where: { id } });
+    this._emitCatalogSync('target', 'target_deleted', { id });
     this.notifyAiServiceSync();
     return {
       success: true,
@@ -1160,6 +1173,7 @@ export class AdminService {
       },
     });
 
+    this._emitCatalogSync('category', 'create', newCategory);
     this.notifyAiServiceSync();
     return {
       success: true,
@@ -1231,6 +1245,7 @@ export class AdminService {
       },
     });
 
+    this._emitCatalogSync('category', 'update', updated);
     this.notifyAiServiceSync();
     return {
       success: true,
@@ -1257,9 +1272,8 @@ export class AdminService {
       },
     });
 
-    try {
-      this.adminGateway?.emitCategoryUpdated('toggle', updated);
-    } catch (e) {}
+    this._emitCatalogSync('category', 'toggle', updated);
+    this.notifyAiServiceSync();
 
     return {
       success: true,
@@ -1283,10 +1297,6 @@ export class AdminService {
     if (!existing) {
       throw new NotFoundException('Không tìm thấy danh mục để xóa');
     }
-
-    try {
-      this.adminGateway?.emitCategoryUpdated('delete', { id });
-    } catch (e) {}
 
     const hasServices = (existing._count?.services || 0) > 0;
 
@@ -1335,6 +1345,8 @@ export class AdminService {
       await this.prisma.serviceCategory.delete({
         where: { id },
       });
+      this._emitCatalogSync('category', 'delete', { id });
+      this.notifyAiServiceSync();
 
       return {
         success: true,
@@ -1353,6 +1365,8 @@ export class AdminService {
           _count: { select: { services: true } },
         },
       });
+      this._emitCatalogSync('category', 'toggle', updated);
+      this.notifyAiServiceSync();
       return {
         success: true,
         message: `Danh mục "${existing.name}" đang có ${existing._count.services} dịch vụ liên kết. Đã chuyển sang trạng thái tạm ngưng. Bật "Xóa vĩnh viễn" nếu muốn xóa bỏ hoàn toàn.`,
@@ -1366,6 +1380,8 @@ export class AdminService {
     await this.prisma.serviceCategory.delete({
       where: { id },
     });
+    this._emitCatalogSync('category', 'delete', { id });
+    this.notifyAiServiceSync();
 
     return {
       success: true,
@@ -1468,7 +1484,10 @@ export class AdminService {
       data: {
         name: data.name,
         description: data.description || '',
-        basePrice: data.basePrice || 100000,
+        basePrice:
+          data.basePrice !== undefined && data.basePrice !== null
+            ? data.basePrice
+            : 100000,
         unit: data.unit || 'lần',
         estimatedDurationMin: data.estimatedDurationMin
           ? parseInt(data.estimatedDurationMin, 10)
@@ -1483,10 +1502,7 @@ export class AdminService {
       },
     });
 
-    try {
-      this.adminGateway?.emitServiceUpdated('create', newService);
-    } catch (e) {}
-
+    this._emitCatalogSync('service', 'create', newService);
     this.notifyAiServiceSync();
     return {
       success: true,
@@ -1524,10 +1540,7 @@ export class AdminService {
       },
     });
 
-    try {
-      this.adminGateway?.emitServiceUpdated('update', updated);
-    } catch (e) {}
-
+    this._emitCatalogSync('service', 'update', updated);
     this.notifyAiServiceSync();
     return {
       success: true,
@@ -1549,13 +1562,11 @@ export class AdminService {
       },
       include: {
         category: true,
+        target: true,
       },
     });
 
-    try {
-      this.adminGateway?.emitServiceUpdated('toggle', updated);
-    } catch (e) {}
-
+    this._emitCatalogSync('service', 'toggle', updated);
     this.notifyAiServiceSync();
     return {
       success: true,
@@ -1566,10 +1577,6 @@ export class AdminService {
 
   async deleteService(id, force = false) {
     const isForce = force === true || force === 'true';
-
-    try {
-      this.adminGateway?.emitServiceUpdated('delete', { id });
-    } catch (e) {}
 
     const existing = await this.prisma.service.findUnique({
       where: { id },
@@ -1620,6 +1627,7 @@ export class AdminService {
       });
 
       await this.prisma.service.delete({ where: { id } });
+      this._emitCatalogSync('service', 'delete', { id });
       this.notifyAiServiceSync();
 
       return {
@@ -1635,8 +1643,9 @@ export class AdminService {
       const updated = await this.prisma.service.update({
         where: { id },
         data: { isActive: false },
-        include: { category: true },
+        include: { category: true, target: true },
       });
+      this._emitCatalogSync('service', 'toggle', updated);
       this.notifyAiServiceSync();
       return {
         success: true,
@@ -1649,6 +1658,7 @@ export class AdminService {
 
     // 3. Nếu không có dữ liệu liên kết -> Xóa vĩnh viễn bình thường
     await this.prisma.service.delete({ where: { id } });
+    this._emitCatalogSync('service', 'delete', { id });
     this.notifyAiServiceSync();
 
     return {

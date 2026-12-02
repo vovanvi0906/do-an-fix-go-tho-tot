@@ -1,3 +1,4 @@
+import { WorkerWalletModule } from './modules/worker-wallet/worker-wallet.module';
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { HealthModule } from './health/health.module';
@@ -42,6 +43,7 @@ import { FeedbackModule } from './modules/feedback/feedback.module';
     BankAccountsModule,
     WorkerServicesModule,
     FeedbackModule,
+    WorkerWalletModule,
   ],
 })
 export class AppModule {}

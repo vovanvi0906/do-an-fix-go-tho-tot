@@ -16,6 +16,7 @@ export default function WorkerLayout() {
   return (
     <>
     <Stack key={`worker-stack:${user.id}`} screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="wallet" options={{ headerShown: false }} />
       <Stack.Screen name="bank-account" options={{ headerShown: false }} />
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="job/[id]" options={{ headerShown: true, title: 'Chi tiết việc làm' }} />

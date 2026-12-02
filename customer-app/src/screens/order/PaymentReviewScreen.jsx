@@ -51,7 +51,7 @@ export default function PaymentReviewScreen({ navigation, onComplete }) {
 
   // 1. Mutation Thanh toán đơn hàng
   const payMutation = useMutation({
-    mutationFn: () => orderService.payOrder(orderId),
+    mutationFn: () => orderService.payOrder(orderId, paymentMethod),
     onSuccess: (data) => {
       console.log('💳 [PaymentReviewScreen] Thanh toán thành công:', data);
       setPaymentSuccess(true);
@@ -110,24 +110,8 @@ export default function PaymentReviewScreen({ navigation, onComplete }) {
   };
 
   const paymentMethodsList = [
-    {
-      id: 'VNPAY',
-      name: 'VNPAY QR / Thẻ ATM / Thẻ Quốc tế',
-      icon: 'card-outline',
-      badge: 'Khuyên dùng',
-    },
-    {
-      id: 'CASH',
-      name: 'Tiền mặt (Thanh toán trực tiếp cho thợ)',
-      icon: 'cash-outline',
-      badge: null,
-    },
-    {
-      id: 'MOMO',
-      name: 'Ví điện tử MoMo',
-      icon: 'wallet-outline',
-      badge: null,
-    },
+    { id: 'CASH', name: 'Tiền mặt — trả trực tiếp cho thợ', icon: 'cash-outline', badge: null },
+    { id: 'BANK_TRANSFER', name: 'Chuyển khoản riêng cho thợ', icon: 'card-outline', badge: null },
   ];
 
   const quickReviewTags = [

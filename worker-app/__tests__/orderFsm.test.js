@@ -24,6 +24,7 @@ jest.mock('../src/services/api/orderService', () => ({ orderService: { getOrderB
 jest.mock('../src/services/socket/socketService', () => ({ socketService: {
   joinOrderRoom: jest.fn(), leaveOrderRoom: jest.fn(), on: jest.fn(), off: jest.fn(), emit: jest.fn(),
 } }));
+const statusText = status => ({ MATCHED: 'Đã nhận việc', WORKER_EN_ROUTE: 'Đang di chuyển', ARRIVED: 'Đã đến nơi', IN_PROGRESS: 'Đang thực hiện', AWAITING_ACCEPTANCE: 'Chờ khách nghiệm thu', AWAITING_PAYMENT: 'Chờ thanh toán', COMPLETED: 'Đã hoàn tất' }[status] || status);
 const snapshot = status => ({ id: 'order-1', status, estimatedPrice: 100000,
   service: { name: 'Dịch vụ từ server' }, customer: { name: 'Khách từ server' }, addressText: 'Địa chỉ server' });
 beforeEach(() => {
@@ -84,10 +85,11 @@ it('order event triggers a backend reload rather than trusting event status', as
 it.each(['MATCHED', 'WORKER_EN_ROUTE', 'ARRIVED', 'IN_PROGRESS', 'AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT', 'COMPLETED'])('renders backend %s and its history on reopening', async status => {
   orderService.getOrderById.mockResolvedValue({ ...snapshot(status), statusHistory: [{ id: 'h1', status, createdAt: '2026-11-12T00:00:00Z' }] });
   const ui = render(<WorkerJobDetailScreen />);
-  await waitFor(() => expect(ui.getByText(`Trạng thái: ${status}`)).toBeTruthy());
-  expect(ui.getByText(new RegExp(`^${status} ·`))).toBeTruthy();
+  await waitFor(() => expect(ui.getByText(`Trạng thái: ${statusText(status)}`)).toBeTruthy());
+  fireEvent.press(ui.getByText('Tiến trình đơn hàng'));
+  expect(ui.getByText(new RegExp(`^${statusText(status)} ·`))).toBeTruthy();
   if (['AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT', 'COMPLETED'].includes(status)) {
-    expect(ui.queryByText('BẮT ĐẦU CÔNG VIỆC')).toBeNull();
+    expect(ui.queryByText('BẮT ĐẦU LÀM & ĐẾM GIỜ')).toBeNull();
     expect(ui.queryByText('BẮT ĐẦU DI CHUYỂN ĐẾN KHÁCH')).toBeNull();
   }
   expect(apiClient.patch).not.toHaveBeenCalled();
@@ -111,9 +113,9 @@ it('AC-08 current proof plus persisted BEFORE enables start once and waits for b
     issuedAt: new Date(Date.now()-1000).toISOString(), expiresAt: new Date(Date.now()+300000).toISOString() } });
   let finish; apiClient.patch.mockImplementation(() => new Promise(resolve => { finish = resolve; }));
   const ui = render(<WorkerJobDetailScreen />);
-  await waitFor(() => expect(ui.getByText('BẮT ĐẦU CÔNG VIỆC')).toBeTruthy());
-  fireEvent.press(ui.getByText('BẮT ĐẦU CÔNG VIỆC'));
-  fireEvent.press(ui.getByText('BẮT ĐẦU CÔNG VIỆC'));
+  await waitFor(() => expect(ui.getByText('BẮT ĐẦU LÀM & ĐẾM GIỜ')).toBeTruthy());
+  fireEvent.press(ui.getByText('BẮT ĐẦU LÀM & ĐẾM GIỜ'));
+  fireEvent.press(ui.getByText('BẮT ĐẦU LÀM & ĐẾM GIỜ'));
   expect(apiClient.patch).toHaveBeenCalledTimes(1);
   expect(apiClient.patch).toHaveBeenCalledWith('/orders/order-1/status', { status: 'IN_PROGRESS' });
   expect(ui.queryByText('Đang thực hiện công việc.')).toBeNull();
@@ -155,9 +157,62 @@ it('AC-10 start failure refetches persisted BEFORE and never fabricates IN_PROGR
   } });
   apiClient.patch.mockRejectedValueOnce(Error('QUOTE_NOT_APPROVED'));
   const ui = render(<WorkerJobDetailScreen />);
-  await waitFor(() => expect(ui.getByText('BẮT ĐẦU CÔNG VIỆC')).toBeTruthy());
-  await act(async () => fireEvent.press(ui.getByText('BẮT ĐẦU CÔNG VIỆC')));
+  await waitFor(() => expect(ui.getByText('BẮT ĐẦU LÀM & ĐẾM GIỜ')).toBeTruthy());
+  await act(async () => fireEvent.press(ui.getByText('BẮT ĐẦU LÀM & ĐẾM GIỜ')));
   expect(ui.getByText('Máy chủ đã lưu ảnh BEFORE.')).toBeTruthy();
   expect(ui.queryByText('Đang thực hiện công việc.')).toBeNull();
   expect(Alert.alert).toHaveBeenCalledWith('Chưa cập nhật trạng thái', 'Báo giá điều chỉnh chưa được khách duyệt. Ảnh BEFORE đã lưu vẫn được giữ.');
+});
+
+it('restores work timer from server start and advances without another start request', async () => {
+  orderService.getOrderById.mockResolvedValue({ ...snapshot('IN_PROGRESS'), startedAt: new Date(Date.now() - 65000).toISOString() });
+  const ui = render(<WorkerJobDetailScreen />);
+  await waitFor(() => expect(ui.getByText('00:01:05')).toBeTruthy());
+  act(() => jest.advanceTimersByTime(2000));
+  expect(ui.getByText('00:01:07')).toBeTruthy();
+  expect(apiClient.patch).not.toHaveBeenCalled();
+  expect(ui.queryByText('BẮT ĐẦU LÀM & ĐẾM GIỜ')).toBeNull();
+});
+
+it('finish requires AFTER and does not send a transition when opening capture', async () => {
+  orderService.getOrderById.mockResolvedValue({ ...snapshot('IN_PROGRESS'), startedAt: new Date(Date.now() - 60000).toISOString() });
+  const ui = render(<WorkerJobDetailScreen />);
+  await waitFor(() => expect(ui.getByText('Kết thúc công việc')).toBeTruthy());
+  fireEvent.press(ui.getByText('Kết thúc công việc'));
+  expect(ui.getByText('Chụp ảnh sau khi làm')).toBeTruthy();
+  expect(apiClient.patch).not.toHaveBeenCalled();
+});
+it('finish persists acceptance before stopping time and survives reopening', async () => {
+  const start = new Date(Date.now() - 65000).toISOString();
+  const end = new Date().toISOString();
+  orderService.getOrderById.mockResolvedValue({ ...snapshot('IN_PROGRESS'), startedAt: start,
+    images: [{ type: 'AFTER', uploadedAt: end }] });
+  const ui = render(<WorkerJobDetailScreen />);
+  await waitFor(() => expect(ui.getByText('Dừng giờ & gửi nghiệm thu')).toBeTruthy());
+  orderService.getOrderById.mockResolvedValue({ ...snapshot('AWAITING_ACCEPTANCE'), startedAt: start,
+    statusHistory: [{ id: 'finish', status: 'AWAITING_ACCEPTANCE', createdAt: end }] });
+  apiClient.patch.mockResolvedValue({ success: true, order: snapshot('AWAITING_ACCEPTANCE') });
+  fireEvent.press(ui.getByText('Dừng giờ & gửi nghiệm thu'));
+  await waitFor(() => expect(ui.getByText('Đã kết thúc công việc')).toBeTruthy());
+  expect(apiClient.patch).toHaveBeenCalledWith('/orders/order-1/status', { status: 'AWAITING_ACCEPTANCE' });
+  expect(ui.getByText('00:01:05')).toBeTruthy();
+  act(() => jest.advanceTimersByTime(5000));
+  expect(ui.getByText('00:01:05')).toBeTruthy();
+  ui.unmount();
+  const reopened = render(<WorkerJobDetailScreen />);
+  await waitFor(() => expect(reopened.getByText('00:01:05')).toBeTruthy());
+});
+
+it('failed finish keeps active timer and allows retry', async () => {
+  orderService.getOrderById.mockResolvedValue({ ...snapshot('IN_PROGRESS'), startedAt: new Date(Date.now() - 65000).toISOString(),
+    images: [{ type: 'AFTER', uploadedAt: new Date().toISOString() }] });
+  apiClient.patch.mockRejectedValueOnce(new Error('Network unavailable'));
+  const ui = render(<WorkerJobDetailScreen />);
+  await waitFor(() => expect(ui.getByText('Dừng giờ & gửi nghiệm thu')).toBeTruthy());
+  fireEvent.press(ui.getByText('Dừng giờ & gửi nghiệm thu'));
+  await waitFor(() => expect(Alert.alert).toHaveBeenCalledWith('Chưa cập nhật trạng thái', 'Network unavailable'));
+  await waitFor(() => expect(ui.getByText('Dừng giờ & gửi nghiệm thu')).toBeEnabled());
+  act(() => jest.advanceTimersByTime(2000));
+  expect(ui.getByText('00:01:07')).toBeTruthy();
+  expect(ui.queryByText('Đã kết thúc công việc')).toBeNull();
 });

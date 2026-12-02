@@ -85,8 +85,8 @@ export const orderService = {
   /**
    * 11. Thanh toán đơn hàng (POST /orders/:id/pay)
    */
-  async payOrder(orderId) {
-    return apiClient.post(`/orders/${orderId}/pay`);
+  async payOrder(orderId, method) {
+    return apiClient.post(`/orders/${orderId}/pay`, { method });
   },
 
   /**

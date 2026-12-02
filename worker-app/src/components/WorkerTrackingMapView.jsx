@@ -7,31 +7,29 @@ import React, { useMemo } from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { WebView } from 'react-native-webview';
 import { Ionicons } from '@expo/vector-icons';
+import { isValidCoordinate } from '../services/api/routingService';
 import { getTrackingMapHtml } from './trackingMapHtml';
 
 export default function WorkerTrackingMapView({
   customerCoord,
   workerCoord,
   routeCoordinates = [],
-  formattedEta = '~8 - 10 phut (1.5 km)',
+  formattedEta,
 }) {
-  const custLat = customerCoord?.latitude || 10.7769;
-  const custLng = customerCoord?.longitude || 106.7009;
-  const workLat = workerCoord?.latitude || (custLat + 0.008);
-  const workLng = workerCoord?.longitude || (custLng - 0.009);
-
-  const polylineJson = useMemo(() => {
-    if (routeCoordinates && routeCoordinates.length > 0) {
-      return JSON.stringify(routeCoordinates);
-    }
-    return JSON.stringify([[workLat, workLng], [custLat, custLng]]);
-  }, [routeCoordinates, workLat, workLng, custLat, custLng]);
+  const validCustomer = isValidCoordinate(customerCoord);
+  const validWorker = isValidCoordinate(workerCoord);
+  const custLat = validCustomer ? customerCoord.latitude : null;
+  const custLng = validCustomer ? customerCoord.longitude : null;
+  const workLat = validWorker ? workerCoord.latitude : null;
+  const workLng = validWorker ? workerCoord.longitude : null;
+  const polylineJson = useMemo(() => JSON.stringify(routeCoordinates.length >= 2 ? routeCoordinates : []), [routeCoordinates]);
 
   const mapHtml = useMemo(
     () => getTrackingMapHtml(custLat, custLng, workLat, workLng, polylineJson),
     [custLat, custLng, workLat, workLng, polylineJson]
   );
 
+  if (!validCustomer) return <View style={styles.container}><Text style={styles.etaText}>Chưa có tọa độ địa chỉ khách hàng.</Text></View>;
   return (
     <View style={styles.container}>
       <WebView
@@ -44,7 +42,7 @@ export default function WorkerTrackingMapView({
       />
       <View style={styles.floatingEtaBadge}>
         <Ionicons name="bicycle" size={16} color="#0284C7" />
-        <Text style={styles.etaText}>Tho dang den: {formattedEta}</Text>
+        <Text style={styles.etaText}>{!validWorker ? 'Đang chờ vị trí GPS của thợ' : formattedEta ? `Thợ đang đến: ${formattedEta}` : 'Chưa tải được tuyến đường · Đang thử lại'}</Text>
       </View>
     </View>
   );

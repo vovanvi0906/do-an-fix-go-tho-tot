@@ -1,38 +1,54 @@
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useRouter } from 'expo-router';
 import { serviceCatalogService } from '../services/serviceCatalog.service';
+import { useCatalogRealtime } from './useCatalogRealtime';
 
 export function useSelectServiceWizard() {
   const router = useRouter();
   const [tree, setTree] = useState<any[]>([]);
   const [step, setStep] = useState<1 | 2 | 3>(1);
-  const [selectedCategory, setSelectedCategory] = useState<any | null>(null);
-  const [selectedTarget, setSelectedTarget] = useState<any | null>(null);
+  const [selectedCatId, setSelectedCatId] = useState<string | null>(null);
+  const [selectedTgtId, setSelectedTgtId] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
-  useEffect(() => {
-    async function loadTree() {
-      try {
-        setLoading(true);
-        const data = await serviceCatalogService.getServicesTree();
-        setTree(data);
-      } catch (err) {
-        console.warn('⚠️ [useSelectServiceWizard] Lỗi tải dữ liệu dịch vụ:', err);
-      } finally {
-        setLoading(false);
-      }
+  const loadTree = useCallback(async (quiet = false) => {
+    try {
+      if (!quiet) setLoading(true);
+      const data = await serviceCatalogService.getServicesTree(true);
+      setTree(data);
+    } catch (err) {
+      console.warn('⚠️ [useSelectServiceWizard] Lỗi tải dữ liệu dịch vụ:', err);
+    } finally {
+      if (!quiet) setLoading(false);
     }
-    loadTree();
   }, []);
 
+  useEffect(() => {
+    void loadTree(false);
+  }, [loadTree]);
+
+  useCatalogRealtime(() => {
+    void loadTree(true);
+  });
+
+  const selectedCategory = useMemo(
+    () => tree.find((c) => c.id === selectedCatId) || null,
+    [tree, selectedCatId],
+  );
+
+  const selectedTarget = useMemo(
+    () => selectedCategory?.targets?.find((t: any) => t.id === selectedTgtId) || null,
+    [selectedCategory, selectedTgtId],
+  );
+
   const handleSelectCategory = (cat: any) => {
-    setSelectedCategory(cat);
-    setSelectedTarget(null);
+    setSelectedCatId(cat?.id || null);
+    setSelectedTgtId(null);
     setStep(2);
   };
 
   const handleSelectTarget = (tgt: any) => {
-    setSelectedTarget(tgt);
+    setSelectedTgtId(tgt?.id || null);
     setStep(3);
   };
 
@@ -46,7 +62,7 @@ export function useSelectServiceWizard() {
         categoryName: selectedCategory?.name || '',
         targetId: selectedTarget?.id || '',
         targetName: selectedTarget?.name || '',
-        basePrice: String(service.basePrice || 150000),
+        basePrice: service.basePrice != null ? String(service.basePrice) : '',
       },
     });
   };
@@ -67,8 +83,8 @@ export function useSelectServiceWizard() {
     handleSelectTarget,
     handleSelectService,
     handleBackStep,
+    refreshQuietly: () => loadTree(true),
   };
 }
 
 export default useSelectServiceWizard;
-

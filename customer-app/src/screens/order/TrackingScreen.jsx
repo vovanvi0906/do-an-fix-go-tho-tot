@@ -20,7 +20,9 @@ import { useOrderStore } from '../../store/useOrderStore';
 import { socketService } from '../../services/socket/socketService';
 import { orderService } from '../../services/api/orderService';
 
-import { WebView } from 'react-native-webview';
+import WorkerTrackingMapView from '../../components/WorkerTrackingMapView';
+import { coordinateFrom } from '../../services/api/routingService';
+import { useWorkerRoute } from '../../features/orders/hooks/useWorkerRoute';
 
 /**
  * Screen 4: TrackingScreen
@@ -46,34 +48,11 @@ export default function TrackingScreen({ navigation, onNext, onCancel }) {
   const [isAdjustmentModalVisible, setIsAdjustmentModalVisible] = useState(false);
   const mapRef = useRef(null);
 
-  // Tọa độ khách hàng
-  const customerCoord = useMemo(() => {
-    return {
-      latitude: parseFloat(currentOrder?.lat || selectedAddress?.lat || 10.7769),
-      longitude: parseFloat(currentOrder?.lng || selectedAddress?.lng || 106.7009),
-    };
-  }, [currentOrder, selectedAddress]);
-
-  // Tọa độ thợ
-  const currentWorkerCoord = useMemo(() => {
-    if (workerLocation?.lat && workerLocation?.lng) {
-      return {
-        latitude: parseFloat(workerLocation.lat),
-        longitude: parseFloat(workerLocation.lng),
-      };
-    }
-    if (matchedWorker?.lat && matchedWorker?.lng) {
-      return {
-        latitude: parseFloat(matchedWorker.lat),
-        longitude: parseFloat(matchedWorker.lng),
-      };
-    }
-    // Default vị trí thợ cách khách ~800m
-    return {
-      latitude: customerCoord.latitude + 0.0065,
-      longitude: customerCoord.longitude + 0.0055,
-    };
-  }, [workerLocation, matchedWorker, customerCoord]);
+  const customerCoord = coordinateFrom(currentOrder?.lat ?? selectedAddress?.lat, currentOrder?.lng ?? selectedAddress?.lng);
+  const currentWorkerCoord = coordinateFrom(workerLocation?.lat, workerLocation?.lng) ||
+    coordinateFrom(matchedWorker?.currentLat ?? matchedWorker?.lat, matchedWorker?.currentLng ?? matchedWorker?.lng);
+  const isTraveling = ['WORKER_EN_ROUTE', 'WORKER_ARRIVING'].includes(orderStatus);
+  const routeInfo = useWorkerRoute(currentWorkerCoord, customerCoord, isTraveling, orderId);
 
   // 1. React Query gọi GET /orders/:id để đồng bộ dữ liệu
   const {
@@ -338,98 +317,8 @@ export default function TrackingScreen({ navigation, onNext, onCancel }) {
         </View>
       )}
 
-      {/* Khu vực Bản đồ Leaflet OpenStreetMap qua WebView */}
-      <View style={styles.mapContainer}>
-        <WebView
-          originWhitelist={['*']}
-          source={{
-            html: `<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body, html, #map { width: 100%; height: 100%; background: #0F172A; overflow: hidden; }
-    .customer-pin {
-      width: 32px; height: 32px; background: #EF4444;
-      border: 3px solid #FFFFFF; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.4); font-size: 14px; text-align: center; line-height: 26px;
-    }
-    .worker-pin-wrap {
-      position: relative; width: 36px; height: 36px;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .worker-pulse {
-      position: absolute; width: 36px; height: 36px; border-radius: 50%;
-      background: rgba(2, 132, 199, 0.45); animation: pulse 2s infinite ease-out;
-    }
-    .worker-pin {
-      position: relative; width: 32px; height: 32px; background: #0284C7;
-      border: 3px solid #FFFFFF; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.4); font-size: 15px; text-align: center; line-height: 26px; z-index: 2;
-    }
-    @keyframes pulse {
-      0% { transform: scale(0.6); opacity: 0.9; }
-      100% { transform: scale(2.4); opacity: 0; }
-    }
-    .leaflet-control-attribution { display: none !important; }
-  </style>
-</head>
-<body>
-  <div id="map"></div>
-  <script>
-    const custLat = ${customerCoord.latitude};
-    const custLng = ${customerCoord.longitude};
-    const workLat = ${currentWorkerCoord.latitude};
-    const workLng = ${currentWorkerCoord.longitude};
-    const midLat = (custLat + workLat) / 2;
-    const midLng = (custLng + workLng) / 2;
-
-    const map = L.map('map', { zoomControl: false, attributionControl: false }).setView([midLat, midLng], 14);
-    
-    // 1. Lớp ảnh vệ tinh độ nét cao Esri World Imagery
-    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 19,
-      attribution: 'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community'
-    }).addTo(map);
-
-    // 2. Lớp nhãn đường phố & địa danh (Satellite Hybrid Labels)
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png', {
-      maxZoom: 19,
-      subdomains: 'abcd'
-    }).addTo(map);
-
-    const custIcon = L.divIcon({ className: '', html: '<div class="customer-pin">🏠</div>', iconSize: [32, 32], iconAnchor: [16, 16] });
-    L.marker([custLat, custLng], { icon: custIcon }).addTo(map);
-
-    const workIcon = L.divIcon({ className: '', html: '<div class="worker-pin-wrap"><div class="worker-pulse"></div><div class="worker-pin">🛵</div></div>', iconSize: [36, 36], iconAnchor: [18, 18] });
-    L.marker([workLat, workLng], { icon: workIcon }).addTo(map);
-
-    L.polyline([[custLat, custLng], [workLat, workLng]], { color: '#0284C7', weight: 4, dashArray: '6, 8', opacity: 0.9 }).addTo(map);
-
-    const bounds = L.latLngBounds([[custLat, custLng], [workLat, workLng]]);
-    map.fitBounds(bounds, { padding: [40, 40] });
-  </script>
-</body>
-</html>`
-          }}
-          style={styles.map}
-          javaScriptEnabled={true}
-          domStorageEnabled={true}
-          scrollEnabled={false}
-        />
-
-        {/* Floating Tag khoảng cách & thời gian */}
-        <View style={styles.etaFloatingBadge}>
-          <Ionicons name="time" size={16} color="#0284C7" />
-          <Text style={styles.etaText}>Ước tính đến nơi: ~8 - 12 phút (1.2 km)</Text>
-        </View>
-      </View>
+      {isTraveling ? <WorkerTrackingMapView customerCoord={customerCoord} workerCoord={currentWorkerCoord}
+        routeCoordinates={routeInfo?.coordinates || []} formattedEta={routeInfo?.formattedEta} /> : null}
 
       {/* Thông tin thợ & Tiến trình đơn hàng */}
       <ScrollView style={styles.sheetContainer} showsVerticalScrollIndicator={false}>

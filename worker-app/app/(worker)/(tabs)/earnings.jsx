@@ -26,6 +26,7 @@ export default function WorkerEarningsScreen() {
   return (
     <Page nativeID="worker-earnings-screen" refreshing={loading} onRefresh={reload}>
       <Heading title="Thu nhập" />
+      <Card><Row icon={Wallet} title="Ví FixGo · Nạp / Rút" subtitle="Xem điều kiện nhận đơn, nạp/rút và phí ví" onPress={() => router.push('/(worker)/wallet')} /></Card>
 
       <View style={{ flexDirection: "row", gap: 8 }}>
         {PERIODS.map((p) => {

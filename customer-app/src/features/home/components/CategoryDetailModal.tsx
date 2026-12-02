@@ -1,9 +1,14 @@
-import React from 'react';
-import { View, Text, Modal, Pressable, TextInput, ScrollView, FlatList, ActivityIndicator } from 'react-native';
+import React, { useMemo } from 'react';
+import { View, Text, Modal, Pressable, TextInput, ScrollView, FlatList, KeyboardAvoidingView, Platform } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import type { CategoryItem } from '../types/home.types';
 import { useCategoryDetailModal } from '../hooks/useCategoryDetailModal';
-import { styles } from './CategoryDetailModal.styles';
+import { useAppTheme } from '../../../theme';
+import { createCategoryDetailStyles } from './CategoryDetailModal.styles';
+import { CategoryEmptyState, CategoryServiceCard, CategorySkeletonList } from './CategoryDetailParts';
+
+export type { CategoryItem };
 
 export interface SubServiceItem {
   id: string;
@@ -25,86 +30,64 @@ interface CategoryDetailModalProps {
 }
 
 export const CategoryDetailModal: React.FC<CategoryDetailModalProps> = ({
-  visible,
-  category,
-  onClose,
-  onSelectSubService,
+  visible, category, onClose, onSelectSubService,
 }) => {
-  const {
-    targets,
-    selectedTargetId,
-    setSelectedTargetId,
-    searchQuery,
-    setSearchQuery,
-    filteredServices,
-    loading,
-  } = useCategoryDetailModal(category, visible);
+  const { colors, isDark } = useAppTheme();
+  const insets = useSafeAreaInsets();
+  const bottomInset = Math.max(insets.bottom, 16);
+  const styles = useMemo(() => createCategoryDetailStyles(colors, bottomInset, isDark), [colors, bottomInset, isDark]);
+  const { targets, selectedTargetId, setSelectedTargetId, searchQuery, setSearchQuery, filteredServices, totalCount, loading } =
+    useCategoryDetailModal(category, visible);
 
   if (!category) return null;
 
-  const renderServiceItem = ({ item }: { item: any }) => (
-    <Pressable
-      style={styles.serviceCard}
-      onPress={() =>
-        onSelectSubService({
-          id: item.id,
-          name: item.name,
-          basePrice: Number(item.basePrice),
-          unit: item.unit || (category as any).unit || 'lần',
-          categorySlug: category.slug,
-          categoryName: category.name,
-          categoryId: category.id,
-          targetId: item.targetId,
-          targetName: item.targetName,
-        })
-      }
-    >
-      <View style={styles.cardLeft}>
-        <Text style={styles.serviceName}>{item.name}</Text>
-        <View style={styles.badgeRow}>
-          {item.targetName && <Text style={styles.targetBadge}>#{item.targetName}</Text>}
-          <Text style={styles.priceText}>
-            {Number(item.basePrice).toLocaleString('vi-VN')} đ / {item.unit || 'lần'}
-          </Text>
-        </View>
-      </View>
-      <View style={styles.bookBtn}>
-        <Text style={styles.bookBtnText}>Đặt</Text>
-        <Ionicons name="chevron-forward" size={14} color="#0084FF" />
-      </View>
-    </Pressable>
-  );
+  const hasFilter = selectedTargetId !== 'ALL' || searchQuery.trim().length > 0;
+  const resetFilter = () => {
+    setSelectedTargetId('ALL');
+    setSearchQuery('');
+  };
 
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
-      <Pressable style={styles.backdrop} onPress={onClose}>
-        <Pressable style={styles.sheet} onPress={(e) => e.stopPropagation()}>
+    <Modal visible={visible} transparent statusBarTranslucent animationType="slide" onRequestClose={onClose}>
+      <KeyboardAvoidingView style={styles.backdrop} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+        <Pressable style={styles.backdropDismiss} onPress={onClose} />
+        <View nativeID="category-detail-sheet" style={styles.sheet}>
           <View style={styles.dragHandle} />
           <View style={styles.header}>
-            <Text style={styles.title}>{category.name}</Text>
-            <Pressable onPress={onClose} style={styles.closeBtn}>
-              <Ionicons name="close" size={20} color="#64748B" />
+            <View style={styles.headerMeta}>
+              <Text style={styles.eyebrow}>FIXGO · DANH MỤC DỊCH VỤ</Text>
+              <Text style={styles.title} numberOfLines={1}>{category.name}</Text>
+              <Text style={styles.subtitle}>{targets.length} nhóm thiết bị · {filteredServices.length} dịch vụ</Text>
+            </View>
+            <Pressable accessibilityRole="button" accessibilityLabel="Đóng danh mục" onPress={onClose} style={styles.closeBtn}>
+              <Ionicons name="close" size={20} color={colors.textDark} />
             </Pressable>
           </View>
 
           <View style={styles.searchBox}>
-            <Ionicons name="search" size={18} color="#94A3B8" />
+            <Ionicons name="search-outline" size={18} color={colors.textMuted} />
             <TextInput
               style={styles.searchInput}
               placeholder="Tìm kiếm dịch vụ, thiết bị..."
               value={searchQuery}
               onChangeText={setSearchQuery}
-              placeholderTextColor="#94A3B8"
+              placeholderTextColor={colors.textMuted}
+              returnKeyType="search"
             />
+            {searchQuery.length > 0 ? (
+              <Pressable accessibilityLabel="Xóa từ khóa" onPress={() => setSearchQuery('')} style={styles.clearBtn}>
+                <Ionicons name="close-circle" size={18} color={colors.textSub} />
+              </Pressable>
+            ) : null}
           </View>
 
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipsScroll}>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipsWrap} contentContainerStyle={styles.chipsContent}>
             <Pressable
               style={[styles.chip, selectedTargetId === 'ALL' && styles.chipActive]}
               onPress={() => setSelectedTargetId('ALL')}
             >
               <Text style={[styles.chipText, selectedTargetId === 'ALL' && styles.chipTextActive]}>
-                Tất cả ({filteredServices.length})
+                Tất cả ({totalCount})
               </Text>
             </Pressable>
             {targets.map((tgt) => (
@@ -113,28 +96,38 @@ export const CategoryDetailModal: React.FC<CategoryDetailModalProps> = ({
                 style={[styles.chip, selectedTargetId === tgt.id && styles.chipActive]}
                 onPress={() => setSelectedTargetId(tgt.id)}
               >
-                <Text style={[styles.chipText, selectedTargetId === tgt.id && styles.chipTextActive]}>
-                  {tgt.name}
-                </Text>
+                <Text style={[styles.chipText, selectedTargetId === tgt.id && styles.chipTextActive]}>{tgt.name}</Text>
               </Pressable>
             ))}
           </ScrollView>
 
           {loading ? (
-            <ActivityIndicator size="large" color="#0084FF" style={styles.loading} />
+            <CategorySkeletonList styles={styles} />
           ) : (
             <FlatList
+              style={styles.list}
               data={filteredServices}
               keyExtractor={(item) => item.id}
-              renderItem={renderServiceItem}
+              keyboardShouldPersistTaps="handled"
+              keyboardDismissMode="on-drag"
+              showsVerticalScrollIndicator={false}
               contentContainerStyle={styles.listContent}
+              renderItem={({ item }) => (
+                <CategoryServiceCard
+                  item={item}
+                  category={category}
+                  colors={colors}
+                  styles={styles}
+                  onSelectSubService={onSelectSubService}
+                />
+              )}
               ListEmptyComponent={
-                <Text style={styles.emptyText}>Không tìm thấy dịch vụ phù hợp</Text>
+                <CategoryEmptyState hasFilter={hasFilter} onResetFilter={resetFilter} colors={colors} styles={styles} />
               }
             />
           )}
-        </Pressable>
-      </Pressable>
+        </View>
+      </KeyboardAvoidingView>
     </Modal>
   );
 };

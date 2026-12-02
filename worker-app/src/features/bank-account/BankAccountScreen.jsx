@@ -542,7 +542,7 @@ function Content() {
               </Text>
               <Text style={u.body}>
                 {confirmation?.type === "DEFAULT"
-                  ? "Thay đổi này không chuyển tiền. Tài khoản đã xác minh sẽ là thông tin nhận chi trả mặc định khi nghiệp vụ được hỗ trợ."
+                  ? "Thay đổi này không chuyển tiền. Tài khoản đã xác minh có thể dùng để nhận tiền rút từ Ví FixGo sau khi admin đối soát."
                   : "Lịch sử vẫn được giữ lại. Nếu ngừng tài khoản mặc định, bạn sẽ chưa có mặc định cho tới khi tự chọn lại tài khoản đã xác minh."}
               </Text>
               <Button

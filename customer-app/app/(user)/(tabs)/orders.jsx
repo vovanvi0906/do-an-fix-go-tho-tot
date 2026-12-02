@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy screen exceeds line limit; edits scoped strictly to realtime order sync.
 /**
  * @file orders.jsx
  * @description Màn hình Lịch sử công việc (Đơn hàng của khách hàng)
@@ -22,9 +23,10 @@ import {
   ActivityIndicator,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useRouter } from 'expo-router';
+import { useRouter, useFocusEffect } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { orderStorage } from '../../../src/services/storage/orderStorage';
+import { socketService } from '../../../src/services/socket/socketService';
 import { useAppTheme } from '../../../src/theme';
 
 export default function OrderHistoryScreen() {
@@ -47,13 +49,32 @@ export default function OrderHistoryScreen() {
     }
   }, []);
 
+  useFocusEffect(
+    useCallback(() => {
+      loadOrders();
+    }, [loadOrders]),
+  );
+
   useEffect(() => {
     loadOrders();
+    try {
+      socketService?.connect?.();
+      socketService?.on?.('order:status_changed', loadOrders);
+      socketService?.on?.('order:price_adjusted', loadOrders);
+      socketService?.on?.('connect', loadOrders);
+    } catch {}
     // Tự động kiểm tra cập nhật trạng thái đếm ngược 20 phút mỗi 10 giây
     const interval = setInterval(() => {
       loadOrders();
     }, 10000);
-    return () => clearInterval(interval);
+    return () => {
+      clearInterval(interval);
+      try {
+        socketService?.off?.('order:status_changed', loadOrders);
+        socketService?.off?.('order:price_adjusted', loadOrders);
+        socketService?.off?.('connect', loadOrders);
+      } catch {}
+    };
   }, [loadOrders]);
 
   const handleRefresh = () => {

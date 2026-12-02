@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy booking hook exceeds line limit; edits scoped strictly to realtime service price sync.
 /**
  * useBooking — Custom hook for BookingFlowScreen
  * Manages form state, photo picking, order submission, and matching state
@@ -57,25 +58,41 @@ export function useBooking(initialService = null, context = {}) {
 
   // Resolve the selected ID first; never fabricate price/unit from route defaults.
   const { serviceId, categoryId, targetId } = context;
-  useEffect(() => {
-    let active = true;
-    (async () => {
-      try {
-        let selected = initialService;
-        if (serviceId) selected = await apiClient.get(`/services/${encodeURIComponent(serviceId)}`);
-        const category = selected?.categoryId || categoryId;
-        const target = selected?.targetId || targetId;
-        const fetched = category || target
-          ? await bookingService.getAvailableServices(category, target) : [];
-        if (!active) return;
-        setServices(fetched);
-        if (selected) setSelectedService(selected);
-      } catch (error) {
-        if (active) { setSelectedService(null); setServices([]); setErrorMessage(error.message); }
+  const initialServiceRef = useRef(initialService);
+  initialServiceRef.current = initialService;
+  const selectedIdRef = useRef(initialService?.id || serviceId || null);
+  selectedIdRef.current = selectedService?.id || serviceId || null;
+
+  const loadCatalogContext = useCallback(async (preferredServiceId) => {
+    try {
+      let selected = initialServiceRef.current;
+      if (preferredServiceId) {
+        selected = await apiClient.get(`/services/${encodeURIComponent(preferredServiceId)}`);
       }
-    })();
-    return () => { active = false; };
-  }, [serviceId, categoryId, targetId]);
+      const category = selected?.categoryId || categoryId;
+      const target = selected?.targetId || targetId;
+      const fetched = category || target
+        ? await bookingService.getAvailableServices(category, target)
+        : [];
+      setServices(fetched);
+      if (selected) setSelectedService(selected);
+    } catch (error) {
+      setSelectedService(null);
+      setServices([]);
+      setErrorMessage(error.message);
+    }
+  }, [categoryId, targetId]);
+
+  useEffect(() => {
+    void loadCatalogContext(serviceId);
+  }, [serviceId, loadCatalogContext]);
+
+  const loadCatalogContextRef = useRef(null);
+  loadCatalogContextRef.current = () => {
+    if (matchingStatusRef.current === 'IDLE') {
+      void loadCatalogContext(selectedIdRef.current);
+    }
+  };
 
   useEffect(() => {
     let active = true;
@@ -160,8 +177,15 @@ export function useBooking(initialService = null, context = {}) {
     const handleStatus = (data) => {
       if (data?.orderId === orderIdRef.current) void syncMatching();
     };
+    const handleCatalogEvent = () => {
+      loadCatalogContextRef.current?.();
+    };
     const resumeMatching = () => {
-      if (!orderIdRef.current || !isCurrent(orderIdRef.current)) return;
+      if (!orderIdRef.current) {
+        loadCatalogContextRef.current?.();
+        return;
+      }
+      if (!isCurrent(orderIdRef.current)) return;
       updateCountdown();
       socketService.connect();
       socketService.joinOrderRoom(orderIdRef.current);
@@ -184,6 +208,9 @@ export function useBooking(initialService = null, context = {}) {
     socketService.on('order:no_worker_found', handleOrderTimeout);
     socketService.on('order:status_changed', handleStatus);
     socketService.on('connect', resumeMatching);
+    socketService.on('catalog:updated', handleCatalogEvent);
+    socketService.on('service.updated', handleCatalogEvent);
+    socketService.on('category.updated', handleCatalogEvent);
 
     return () => {
       disposed = true;
@@ -196,6 +223,9 @@ export function useBooking(initialService = null, context = {}) {
       socketService.off('order:no_worker_found', handleOrderTimeout);
       socketService.off('order:status_changed', handleStatus);
       socketService.off('connect', resumeMatching);
+      socketService.off('catalog:updated', handleCatalogEvent);
+      socketService.off('service.updated', handleCatalogEvent);
+      socketService.off('category.updated', handleCatalogEvent);
       clearInterval(countdownRef.current);
     };
   }, []);

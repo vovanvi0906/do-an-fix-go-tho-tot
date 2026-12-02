@@ -19,6 +19,11 @@ export function ServiceCheckboxItem({ service, checked, onToggle, disabled, nati
       </View>
       <View style={{ flex: 1, gap: 4 }}>
         <Text style={{ fontSize: 15, color: C.ink }}>{service.name}</Text>
+        {service.basePrice !== undefined ? (
+          <Text style={{ fontSize: 12, color: C.muted }}>
+            {service.basePrice != null ? `${Number(service.basePrice).toLocaleString('vi-VN')}đ / ${service.unit || 'lần'}` : 'Báo giá sau kiểm tra'}
+          </Text>
+        ) : null}
         {service.registration ? <ServiceStatusBadge status={service.registration.status} /> : null}
       </View>
     </TouchableOpacity>

@@ -1,8 +1,10 @@
+// sizefile-exception: Legacy modal component exceeds line limit; edits scoped strictly to realtime catalog reload.
 import React, { useEffect, useState } from 'react';
 import { View, Text, Pressable, Modal, FlatList, TextInput, KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { catalogService } from '../../services/api/catalogService';
+import { useCatalogRealtime } from '../../features/services/hooks/useCatalogRealtime';
 import { useAppTheme } from '../../theme';
 
 export default function ServiceCatalogModal({ visible, targetId, categoryId, targetName, onClose, onSelectService, busy }) {
@@ -36,6 +38,11 @@ export default function ServiceCatalogModal({ visible, targetId, categoryId, tar
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, [visible, targetId, categoryId, page, search, attempt]);
+
+  useCatalogRealtime(() => {
+    setPage(1);
+    setAttempt(v => v + 1);
+  }, Boolean(visible && targetId));
 
   const skeleton = (
     <View accessibilityLabel="Đang tải dịch vụ" style={s.skeletonList}>

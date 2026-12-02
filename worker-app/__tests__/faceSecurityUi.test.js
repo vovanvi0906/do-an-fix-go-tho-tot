@@ -12,6 +12,13 @@ const mockReplace = jest.fn();
 let mockParams = {};
 jest.mock('expo-router', () => ({ useNavigation: () => ({ getState: () => ({ routes: [], index: 0 }) }), useLocalSearchParams: () => mockParams, useRouter: () => ({ back: mockBack, replace: mockReplace }) }));
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
+jest.mock('../src/features/face-verification/components/LiveFaceCamera', () => ({
+  LiveFaceCamera: ({ visible, onCapture }) => visible ? require('react').createElement(mockCaptureButton, { onCapture }) : null,
+}));
+function mockCaptureButton({ onCapture }) {
+  const { TouchableOpacity, Text } = require('react-native');
+  return <TouchableOpacity onPress={() => onCapture('file:///face.jpg')}><Text>Chụp thử</Text></TouchableOpacity>;
+}
 jest.mock('expo-crypto', () => ({ randomUUID: () => 'synthetic-request-key' }));
 jest.mock('../src/services/api/apiClient', () => ({ apiClient: { get: jest.fn(), post: jest.fn(), delete: jest.fn() } }));
 jest.mock('expo-image-picker', () => ({ requestCameraPermissionsAsync: jest.fn(), launchCameraAsync: jest.fn(), CameraType: { front: 'front' } }));
@@ -28,8 +35,8 @@ afterEach(() => { act(() => jest.runOnlyPendingTimers()); jest.useRealTimers(); 
 it('camera permission denied: explains, opens no backend session', async () => {
   ImagePicker.requestCameraPermissionsAsync.mockResolvedValue({ granted: false });
   const ui = render(<FaceScreen />);
-  await waitFor(() => expect(ui.getByText('Bắt đầu xác thực')).toBeEnabled());
-  fireEvent.press(ui.getByText('Bắt đầu xác thực'));
+  await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
+  fireEvent.press(ui.getByText('Chụp khuôn mặt'));
   await waitFor(() => expect(ui.getByText(/Cần quyền camera/)).toBeTruthy());
   expect(sessionPosts()).toHaveLength(0);
 });
@@ -38,8 +45,8 @@ it('cancel while the permission dialog is open: leaves and never creates a sessi
   let grant;
   ImagePicker.requestCameraPermissionsAsync.mockReturnValue(new Promise(resolve => { grant = resolve; }));
   const ui = render(<FaceScreen />);
-  await waitFor(() => expect(ui.getByText('Bắt đầu xác thực')).toBeEnabled());
-  fireEvent.press(ui.getByText('Bắt đầu xác thực'));
+  await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
+  fireEvent.press(ui.getByText('Chụp khuôn mặt'));
   fireEvent.press(ui.getByLabelText('Quay lại và hủy xác thực'));
   expect(mockBack).toHaveBeenCalled();
   await act(async () => grant({ granted: true }));
@@ -53,7 +60,7 @@ it('status API error is shown as an error with retry, never as "not enrolled"', 
   expect(ui.queryByText(/Chưa có mẫu khuôn mặt/)).toBeNull();
   expect(ui.getByText('Chụp ảnh — chưa sẵn sàng')).toBeDisabled();
   fireEvent.press(ui.getByText('Kiểm tra lại trạng thái'));
-  await waitFor(() => expect(ui.getByText('Bắt đầu xác thực')).toBeEnabled());
+  await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
 });
 
 it.each([
@@ -103,4 +110,23 @@ describe('faceShortLabel keeps Home and Profile consistent', () => {
     expect(faceShortLabel({ status: { enrollmentStatus: 'WITHDRAWN' } }).text).toBe('Cần đăng ký lại khuôn mặt');
     expect(faceShortLabel({ status: { enrollmentStatus: 'NOT_ENROLLED' } }).text).toBe('Chưa đăng ký khuôn mặt');
   });
+});
+
+it('after order face capture shows one submit action and removes the camera start button', async () => {
+  mockParams = { orderId: 'synthetic-order' };
+  apiClient.get.mockResolvedValue({ ...ready, enrollmentStatus: 'ENROLLED', canEnroll: false, canVerifyOrder: true });
+  ImagePicker.requestCameraPermissionsAsync.mockResolvedValue({ granted: true });
+  apiClient.post.mockResolvedValue({ id: 'session-1', nonce: 'nonce-1', purpose: 'ORDER', orderId: 'synthetic-order', expiresAt: new Date(Date.now() + 60000).toISOString() });
+  const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
+  fireEvent.press(ui.getByText('Chụp khuôn mặt'));
+  await waitFor(() => expect(ui.getByText('Chụp thử')).toBeTruthy());
+  fireEvent.press(ui.getByText('Chụp thử'));
+  expect(ui.queryByText('Chụp khuôn mặt')).toBeNull();
+  expect(ui.queryByText('Bắt đầu xác thực')).toBeNull();
+  expect(ui.getByText('Gửi ảnh để xác thực')).toBeEnabled();
+  expect(ui.getByText(/Chụp ảnh xong chưa hoàn tất xác thực/)).toBeTruthy();
+  expect(apiClient.post.mock.calls.filter(([url]) => url.endsWith('/capture'))).toHaveLength(0);
+  fireEvent.press(ui.getByText('Gửi ảnh để xác thực'));
+  await waitFor(() => expect(apiClient.post).toHaveBeenCalledWith('/workers/me/face/sessions/session-1/capture', expect.anything(), expect.anything()));
 });

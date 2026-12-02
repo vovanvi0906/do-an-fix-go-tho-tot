@@ -4,10 +4,14 @@ describe('Worker one-scan availability and legacy check-in', () => {
   let prisma, ai, service, worker;
   beforeEach(() => {
     worker = { id: 'w1', userId: 'u1', faceProfile: { facePhotoUrl: 'reference' },
-      faceVerifiedAt: new Date(), user: { status: 'ACTIVE' }, approvalStatus: 'APPROVED', workerServices: [{}] };
+      faceVerifiedAt: new Date(), user: { status: 'ACTIVE' }, approvalStatus: 'APPROVED', workerServices: [{}],
+      workerWallet: { balance: 600000 } };
     prisma = { workerProfile: { findUnique: jest.fn(async () => worker), update: jest.fn(async ({ data }) => data) },
       // Eligible = APPROVED + available + offered worker services (see worker-services/domain/eligibility).
-      workerService: { count: jest.fn(async () => 1) } };
+      workerService: { count: jest.fn(async () => 1) },
+      workerWallet: { findUnique: jest.fn(async () => worker.workerWallet) },
+      systemSetting: { findFirst: jest.fn(async () => ({ workerMinimumBalance: 500000 })) },
+      review: { aggregate: jest.fn(async () => ({ _avg: { rating: 5 }, _count: { _all: 0 } })) } };
     ai = { confidenceThreshold: 0.6, verifyFace: jest.fn(async () => ({ verified: true, confidence: 0.9 })) };
     service = new WorkersService(prisma, {}, ai);
   });
@@ -60,5 +64,19 @@ describe('Worker one-scan availability and legacy check-in', () => {
       expect.objectContaining({ id: 'w1', rating: 4.8, totalReviews: 5, completedJobs: 7, distanceKm: 1.2, avatarUrl: null }),
       expect.objectContaining({ id: 'w2', rating: 0, totalReviews: 0, completedJobs: 0, distanceKm: 2 }),
     ]);
+  });
+
+  it('includes live walletBalance, minimumBalance and canAcceptOrders in getProfile and gates low balance online', async () => {
+    const profile = await service.getProfile('u1');
+    expect(profile).toMatchObject({
+      walletBalance: 600000,
+      minimumBalance: 500000,
+      canAcceptOrders: true,
+    });
+
+    worker.workerWallet.balance = 500000;
+    await expect(
+      service.updateAvailability('u1', { isOnline: true, lat: 10.8, lng: 106.7 }),
+    ).rejects.toThrow(/500\.000đ|500,000đ|Ví phải trên/);
   });
 });

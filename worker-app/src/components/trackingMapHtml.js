@@ -32,16 +32,18 @@ export const getTrackingMapHtml = (custLat, custLng, workLat, workLng, polylineJ
 <body>
   <div id="map"></div>
   <script>
-    var map = L.map('map', { zoomControl: false, attributionControl: false });
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(map);
+    var map = L.map('map', { zoomControl: false, attributionControl: true });
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
     var custIcon = L.divIcon({ className: '', html: '<div class="customer-pin">🏠</div>', iconSize: [34, 34], iconAnchor: [17, 17] });
     L.marker([${custLat}, ${custLng}], { icon: custIcon }).addTo(map);
     var workIcon = L.divIcon({ className: '', html: '<div class="worker-pin-wrap"><div class="worker-pulse"></div><div class="worker-pin">🛵</div></div>', iconSize: [40, 40], iconAnchor: [20, 20] });
-    L.marker([${workLat}, ${workLng}], { icon: workIcon }).addTo(map);
+    if (${workLat} !== null && ${workLng} !== null) L.marker([${workLat}, ${workLng}], { icon: workIcon }).addTo(map);
     var coords = ${polylineJson};
-    L.polyline(coords, { color: '#0284C7', weight: 5, opacity: 0.9, lineJoin: 'round' }).addTo(map);
-    var bounds = L.latLngBounds(coords);
-    map.fitBounds(bounds, { padding: [40, 40] });
+    if (coords.length >= 2) L.polyline(coords, { color: '#0284C7', weight: 5, opacity: 0.9, lineJoin: 'round' }).addTo(map);
+    var points = [[${custLat}, ${custLng}]];
+    if (${workLat} !== null && ${workLng} !== null) points.push([${workLat}, ${workLng}]);
+    var bounds = L.latLngBounds(coords.length >= 2 ? coords : points);
+    map.fitBounds(bounds, { padding: [48, 48], maxZoom: 16 });
   </script>
 </body>
 </html>

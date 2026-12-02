@@ -4,6 +4,7 @@ import { useFocusEffect } from 'expo-router';
 import { socketService } from '../../../services/socket/socketService';
 import { workerServicesApi } from '../services/workerServicesApi';
 import { DEACTIVATE_CONFIRM, WORKER_SERVICE_SOCKET_EVENT } from '../constants/serviceStatus';
+import { useCatalogRealtime } from './useCatalogRealtime';
 
 // Single source: GET /workers/me/services. Refetches on focus, reconnect and review events.
 export function useMyServices() {
@@ -32,6 +33,7 @@ export function useMyServices() {
       socketService.off('connect', load);
     };
   }, [load]));
+  useCatalogRealtime(load);
   const items = useMemo(() => {
     const rows = state.data?.data || [];
     return filter === 'ALL' ? rows : rows.filter((r) => r.status === filter || (filter === 'INACTIVE' && r.status === 'DISABLED'));

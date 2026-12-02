@@ -25,12 +25,14 @@ export function useOrderRecovery(load, identity) {
     const subscription = AppState.addEventListener('change', status => { if (status === 'active') reload(); });
     socketService.on('connect', reload);
     socketService.on('order:status_changed', reload);
+    socketService.on('order:price_adjusted', reload);
     return () => {
       focused.current = false;
       ++generation.current;
       subscription.remove();
       socketService.off('connect', reload);
       socketService.off('order:status_changed', reload);
+      socketService.off('order:price_adjusted', reload);
     };
   }, [reload]));
   return { ...state, reload };

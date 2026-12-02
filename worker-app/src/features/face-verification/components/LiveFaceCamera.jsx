@@ -326,7 +326,7 @@ export function LiveFaceCamera({ visible, onCapture, onClose }) {
             <Text style={s.buttonText}>{capturing ? "Đang chụp…" : "Chụp khuôn mặt"}</Text>
           </TouchableOpacity>
           <Text style={s.note}>
-            Chụp thành công sẽ quay về trang đăng ký để xem ảnh và bấm Gửi mẫu.
+            Chụp xong, xem lại ảnh rồi bấm nút Gửi ảnh để hoàn tất.
             Chọn nơi đủ sáng và giữ đầu thẳng.
           </Text>
         </View>

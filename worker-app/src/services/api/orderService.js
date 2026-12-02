@@ -85,6 +85,16 @@ export const orderService = {
     return apiClient.post(`/orders/${encodeURIComponent(orderId)}/before-media`, body,
       { signal, timeout: 30000, headers: { 'Content-Type': 'multipart/form-data' } });
   },
+  async uploadAfterMedia(orderId, uri, signal) {
+    const body = new FormData();
+    if (uri.startsWith('blob:') || uri.startsWith('data:'))
+      body.append('image', await (await fetch(uri)).blob(), 'after.jpg');
+    else if (/^(file|content):/.test(uri))
+      body.append('image', { uri, name: 'after.jpg', type: 'image/jpeg' });
+    else throw new Error('LOCAL_CAPTURE_REQUIRED');
+    return apiClient.post(`/orders/${encodeURIComponent(orderId)}/after-media`, body,
+      { signal, timeout: 30000, headers: { 'Content-Type': 'multipart/form-data' } });
+  },
   async uploadImage(orderId, payload, signal) {
     return apiClient.post(`/orders/${orderId}/images`, payload, { signal });
   },
@@ -113,8 +123,8 @@ export const orderService = {
   /**
    * 11. Thanh toán đơn hàng (POST /orders/:id/pay)
    */
-  async payOrder(orderId) {
-    return apiClient.post(`/orders/${orderId}/pay`);
+  async payOrder(orderId, method) {
+    return apiClient.post(`/orders/${orderId}/pay`, { method });
   },
 
   /**

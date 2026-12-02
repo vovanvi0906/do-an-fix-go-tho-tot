@@ -1,3 +1,4 @@
+import { OrderAfterMediaService } from './order-after-media.service';
 import { OrderBeforeMediaService } from './order-before-media.service';
 import { OrderBeforeMediaGuard } from './order-before-media.guard';
 import { FaceCoreModule } from '../workers/face/face-core.module';
@@ -20,6 +21,7 @@ import { RedisModule } from '../../infrastructure/redis/redis.module';
   controllers: [OrdersController],
   providers: [
     OrderBeforeMediaService,
+    OrderAfterMediaService,
     OrderBeforeMediaGuard,
     OrderAccessGuard,
     FaceCaptureBlockedGuard,

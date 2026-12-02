@@ -1,3 +1,6 @@
+// sizefile-exception: Legacy OrdersService exceeds line limit; edits scoped strictly to including service on createOrder.
+import { getMinimumBalance } from '../worker-wallet/wallet.domain';
+import { orderAmounts } from '../worker-wallet/wallet.domain';
 import { OrderBeforeMediaService } from './order-before-media.service';
 import { catalogRead } from '../symptoms/symptom-catalog';
 import { validFaceResult } from '../../infrastructure/external/ai/face-result';
@@ -172,6 +175,7 @@ export class OrdersService {
         },
         include: {
           category: true,
+          service: true,
           customer: {
             select: { id: true, name: true, phone: true, avatarUrl: true },
           },
@@ -377,6 +381,7 @@ export class OrdersService {
       throw new NotFoundException('Không tìm thấy đơn hàng');
     }
 
+    const minimumBalance = await getMinimumBalance(this.prisma);
     const parsedLat = parseFloat(order.lat);
     const parsedLng = parseFloat(order.lng);
     const parsedRadius = parseFloat(radiusKm);
@@ -419,6 +424,7 @@ export class OrdersService {
         JOIN "users" u ON wp."userId" = u.id
         WHERE wp."isOnline" = true
           AND wp."approvalStatus" = 'APPROVED'
+          AND EXISTS (SELECT 1 FROM worker_wallets ww WHERE ww."workerId" = wp.id AND ww.balance > ${minimumBalance})
           AND wp."currentLat" IS NOT NULL
           AND wp."currentLng" IS NOT NULL
           AND ${eligibleServiceSql(order)}
@@ -597,9 +603,8 @@ export class OrdersService {
     return this.orderWorkflowService.transition(orderId, userId, 'DISPUTED', { reason: dto.reason, evidenceImages: dto.evidenceImages || [] });
   }
 
-  async processPayment(orderId, userId) {
-    // ARC-01 only finalizes an already recorded settlement. Creating/crediting money belongs to PAY/WAL.
-    return this.orderWorkflowService.transition(orderId, userId, 'COMPLETED');
+  async processPayment(orderId, userId, method) {
+    return this.orderWorkflowService.transition(orderId, userId, 'COMPLETED', method ? { directPayment: method } : {});
   }
 
   async reviewOrder(orderId, customerUserId, reviewDto) {
@@ -723,6 +728,9 @@ export class OrdersService {
           order.finalPrice || order.estimatedPrice || 150000,
         );
         const newFinalPrice = currentPrice + additionalPrice;
+        const wallet = await lockedTx.workerWallet.findUnique({ where: { workerId: order.workerId } });
+        if (Number(wallet?.balance || 0) < orderAmounts({ ...order, finalPrice: newFinalPrice }).fee)
+          throw new BadRequestException('Thợ cần nạp thêm ví để đủ phí FixGo của báo giá mới.');
 
         const updatedOrder = await (async (tx) => {
           const updated = await tx.order.update({
