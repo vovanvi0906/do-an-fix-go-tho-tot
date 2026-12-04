@@ -1,3 +1,4 @@
+// sizefile-exception: Existing OrdersController exceeds line limit; scoped edit updates accept-completion docs.
 import { DirectPaymentDto } from '../worker-wallet/dto/wallet.dto';
 import { validateInput } from '../support/domain/validate-input';
 import { OrderAfterMediaService } from './order-after-media.service';
@@ -413,18 +414,18 @@ export class OrdersController {
   }
 
   /**
-   * 12. POST /orders/:id/accept-completion: Khách xác nhận nghiệm thu -> status AWAITING_PAYMENT
+   * 12. POST /orders/:id/accept-completion: Khách xác nhận nghiệm thu -> status COMPLETED
    */
   @Post(':id/accept-completion')
   @Roles('CUSTOMER')
   @ApiOperation({
     summary:
-      'Khách hàng xác nhận nghiệm thu kết quả công việc -> chuyển status AWAITING_PAYMENT',
+      'Khách hàng xác nhận nghiệm thu kết quả công việc -> thanh toán trực tiếp & hoàn tất đơn COMPLETED',
   })
   @ApiParam({ name: 'id', description: 'Order UUID' })
   @ApiResponse({
     status: 200,
-    description: 'Nghiệm thu thành công, sẵn sàng thanh toán',
+    description: 'Nghiệm thu thành công, đơn hàng đã hoàn tất',
   })
   @ApiResponse({
     status: 403,

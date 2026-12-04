@@ -592,10 +592,13 @@ export class OrdersService {
   }
 
   /**
-   * 12. Khách xác nhận nghiệm thu -> AWAITING_PAYMENT (chưa hoàn tất đơn)
+   * 12. Khách xác nhận nghiệm thu -> thanh toán trực tiếp (CASH) và hoàn tất đơn (COMPLETED)
    */
   async acceptCompletion(orderId, userId) {
-    return this.orderWorkflowService.transition(orderId, userId, 'AWAITING_PAYMENT');
+    return this.orderWorkflowService.transition(orderId, userId, 'COMPLETED', {
+      directPayment: 'CASH',
+      note: 'Khách xác nhận nghiệm thu & hoàn tất đơn',
+    });
   }
 
   async disputeOrder(orderId, userId, dto) {

@@ -435,6 +435,11 @@ run(
         'post',
       );
       expect((await call(w1, `/orders/${order.id}/finish`)).status).toBe(200);
+      await db.workerWallet.upsert({
+        where: { workerId: w1.workerProfile.id },
+        create: { workerId: w1.workerProfile.id, balance: 600000 },
+        update: { balance: 600000 },
+      });
       expect(
         (
           await call(
@@ -444,16 +449,17 @@ run(
             'post',
           )
         ).body.order.status,
-      ).toBe('AWAITING_PAYMENT');
+      ).toBe('COMPLETED');
+      const unpaid = await makeOrder('AWAITING_PAYMENT');
       expect(
-        (await call(customer, `/orders/${order.id}/pay`, {}, 'post')).body
+        (await call(customer, `/orders/${unpaid.id}/pay`, {}, 'post')).body
           .message,
       ).toBe('PAYMENT_NOT_SETTLED');
       await expect(
-        workflow.transition(order.id, admin.id, 'COMPLETED'),
+        workflow.transition(unpaid.id, admin.id, 'COMPLETED'),
       ).rejects.toThrow('PAYMENT_NOT_SETTLED');
       expect(
-        (await db.order.findUnique({ where: { id: order.id } })).completedAt,
+        (await db.order.findUnique({ where: { id: unpaid.id } })).completedAt,
       ).toBeNull();
     });
     it('socket rejects cross-owner order room and forged profile identity', async () => {

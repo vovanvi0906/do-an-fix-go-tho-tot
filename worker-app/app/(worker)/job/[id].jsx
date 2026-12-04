@@ -1,3 +1,4 @@
+// sizefile-exception: Existing worker job detail screen; scoped edit updates completion status message.
 import { WorkTimerSection } from '../../../src/features/orders/components/WorkTimerSection';
 import { useAppTheme } from '../../../src/theme';
 import { deleteCaptureFile } from '../../../src/features/face-verification/utils/captureFiles';
@@ -179,6 +180,7 @@ export default function WorkerJobDetailScreen() {
         )) : <Text style={{ color: C.ink }}>Chưa có lịch sử trạng thái.</Text> : null}
         {['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION'].includes(jobStatus) ? <Text style={{ color: C.ink }}>Đang chờ khách nghiệm thu.</Text> : null}
         {jobStatus === 'AWAITING_PAYMENT' ? <Text style={{ color: C.ink }}>Đang chờ thanh toán.</Text> : null}
+        {['COMPLETED', 'PAID'].includes(jobStatus) ? <Text style={{ color: C.green }}>Đơn hàng đã hoàn tất.</Text> : null}
         {jobStatus === 'DISPUTED' ? <Text style={{ color: C.ink }}>Đơn đang được xử lý tranh chấp.</Text> : null}
       </View>
       <View style={styles.actionContainer}>

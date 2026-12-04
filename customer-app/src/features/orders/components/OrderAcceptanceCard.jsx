@@ -21,7 +21,7 @@ export function OrderAcceptanceCard({ order, disabled, onUpdated }) {
     lock.current = true; setPending(true); setError('');
     try {
       const result = dispute ? await orderService.disputeOrder(order.id, { reason: reason.trim() }) : await orderService.acceptCompletion(order.id);
-      const expected = dispute ? 'DISPUTED' : 'AWAITING_PAYMENT';
+      const expected = dispute ? 'DISPUTED' : 'COMPLETED';
       if (result?.success !== true || result?.order?.id !== order.id || result.order.status !== expected)
         throw new Error('Chưa xác nhận được kết quả. Vui lòng tải lại đơn hàng.');
       setConfirming(false);
@@ -46,7 +46,7 @@ export function OrderAcceptanceCard({ order, disabled, onUpdated }) {
     {error && !confirming ? <Text accessibilityRole="alert" style={s.error}>{error}</Text> : null}
     {disabled ? <Text style={s.error}>Kết nối lại để gửi xác nhận nghiệm thu.</Text> : null}
     {reporting ? <>
-      <View style={s.reportNotice}><Text style={s.reportTitle}>Kết quả chưa đạt yêu cầu</Text><Text style={s.reportDescription}>Mô tả phần chưa đạt. Khi gửi, đơn chuyển sang xử lý khiếu nại và chưa sang bước thanh toán. Thao tác này chưa tạo lịch thợ quay lại.</Text></View>
+      <View style={s.reportNotice}><Text style={s.reportTitle}>Kết quả chưa đạt yêu cầu</Text><Text style={s.reportDescription}>Mô tả phần chưa đạt. Khi gửi, đơn chuyển sang xử lý khiếu nại và chưa hoàn tất đơn. Thao tác này chưa tạo lịch thợ quay lại.</Text></View>
       <TextInput placeholderTextColor={C.textMuted} accessibilityLabel="Nội dung cần kiểm tra lại" value={reason} onChangeText={setReason} editable={!pending} multiline placeholder="Mô tả vấn đề bạn chưa hài lòng…" style={s.input} />
       <TouchableOpacity accessibilityRole="button" disabled={pending || disabled} onPress={() => submit(true)} style={[s.primary, (pending || disabled) && s.disabled]}><Text style={s.primaryText}>{pending ? 'Đang gửi…' : 'Gửi yêu cầu kiểm tra lại'}</Text></TouchableOpacity>
       <TouchableOpacity accessibilityRole="button" disabled={pending} onPress={() => setReporting(false)} style={s.secondary}><Text style={s.secondaryText}>Quay lại nghiệm thu</Text></TouchableOpacity>
@@ -69,7 +69,7 @@ export function OrderAcceptanceCard({ order, disabled, onUpdated }) {
             <Text style={s.modalDescription}>Bạn đã kiểm tra và hài lòng với kết quả công việc?</Text>
             <View style={s.modalNotice}>
               <Ionicons name="information-circle-outline" size={21} color={C.primary} />
-              <Text style={s.modalNoticeText}>Sau khi nghiệm thu, đơn chuyển sang chờ thanh toán. Thao tác này chưa trừ tiền của bạn.</Text>
+              <Text style={s.modalNoticeText}>Sau khi đồng ý nghiệm thu, đơn hàng sẽ hoàn tất ngay. Bạn thanh toán trực tiếp cho thợ bằng tiền mặt hoặc chuyển khoản.</Text>
             </View>
             {error ? <Text accessibilityRole="alert" style={s.error}>{error}</Text> : null}
             {disabled ? <Text style={s.error}>Kết nối lại để xác nhận nghiệm thu.</Text> : null}

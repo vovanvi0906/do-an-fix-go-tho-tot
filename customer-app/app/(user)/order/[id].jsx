@@ -441,7 +441,7 @@ export default function UserOrderDetailScreen() {
               <Text style={isCompleted ? styles.stepTitleActive : isAwaitingAcceptance || isAwaitingPayment ? styles.stepTitleAmber : styles.stepTitle}>
                 4. Nghiệm thu & Hoàn tất
               </Text>
-              <Text style={styles.stepSub}>Khách hàng nghiệm thu, thanh toán và bảo hành</Text>
+              <Text style={styles.stepSub}>Khách hàng nghiệm thu hoàn tất dịch vụ và bảo hành</Text>
             </View>
           </View>
         </View>

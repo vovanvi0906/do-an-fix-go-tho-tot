@@ -15,7 +15,7 @@ jest.mock('expo-router', () => ({
 }));
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 jest.mock('../src/features/availability/backgroundAvailability', () => ({ prepareBackgroundAvailability: jest.fn(async () => {}), startBackgroundAvailability: jest.fn(async () => true), stopBackgroundAvailability: jest.fn(async () => {}) }));
-jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(), getCurrentPositionAsync: jest.fn(), Accuracy: { High: 1 } }));
+jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(), getLastKnownPositionAsync: jest.fn(async () => null), getCurrentPositionAsync: jest.fn(), Accuracy: { High: 1, Balanced: 2 } }));
 jest.mock('expo-image-picker', () => ({}));
 jest.mock('../src/features/auth', () => ({ useAuth: () => ({ user: { id: 'worker-1' } }) }));
 jest.mock('../src/services/api/apiClient', () => ({ apiClient: { get: jest.fn(), patch: jest.fn() } }));
@@ -106,4 +106,23 @@ it('keeps online UI while a reconnect refresh is still loading', async () => {
   const reconnects = socketService.on.mock.calls.filter(([event]) => event === 'connect').map(([, handler]) => handler);
   act(() => { reconnects.forEach(handler => { void handler(); }); });
   expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy();
+});
+
+it('can toggle online, offline, then online again without duplicate status requests', async () => {
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  apiClient.patch.mockImplementation(async (url, body) => {
+    apiClient.get.mockResolvedValue({ ...eligible, isOnline: body.isOnline });
+    return { isOnline: body.isOnline };
+  });
+  const ui = render(<WorkerDashboardScreen />);
+  await waitFor(() => expect(ui.getByRole('switch').props.disabled).toBe(false));
+  for (const online of [true, false, true]) {
+    fireEvent(ui.getByRole('switch'), 'valueChange', online);
+    fireEvent(ui.getByRole('switch'), 'valueChange', online);
+    await waitFor(() => {
+      expect(ui.getByRole('switch').props.value).toBe(online);
+      expect(ui.getByRole('switch').props.disabled).toBe(false);
+    });
+  }
+  expect(apiClient.patch).toHaveBeenCalledTimes(3);
 });

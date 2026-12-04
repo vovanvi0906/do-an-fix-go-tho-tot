@@ -48,6 +48,7 @@ apiClient.interceptors.request.use(
     return config;
   },
   (error) => {
+    if (axios.isCancel(error) || error.code === 'ERR_CANCELED') return Promise.reject(error);
     console.error('❌ [API Request Error]:', error);
     return Promise.reject(error);
   }
@@ -63,6 +64,9 @@ apiClient.interceptors.response.use(
     return response.data;
   },
   async (error) => {
+    // Cancellation is expected on reload/blur. Preserve its identity for callers
+    // without reporting it as a network failure or retrying the request.
+    if (axios.isCancel(error) || error.code === 'ERR_CANCELED') return Promise.reject(error);
     const originalRequest = error.config;
     if (originalRequest?.sessionEpoch !== undefined) sessionEpoch.assert(originalRequest.sessionEpoch);
     const status = error.response?.status;

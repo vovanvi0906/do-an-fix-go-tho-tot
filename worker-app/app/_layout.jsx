@@ -1,6 +1,7 @@
 import '../src/features/availability/backgroundAvailability';
 import 'react-native-get-random-values';
 import React, { useEffect } from 'react';
+import { LogBox } from 'react-native';
 import { Stack, usePathname } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import * as WebBrowser from 'expo-web-browser';
@@ -9,6 +10,9 @@ import { GlobalErrorBoundary } from '../src/components/GlobalErrorBoundary';
 import { AppThemeProvider, useAppTheme } from '../src/theme';
 import { ThemeProvider as NavigationThemeProvider, DarkTheme, DefaultTheme } from '@react-navigation/native';
 import { initRemoteLogger, setLogRoute } from '../src/utils/remoteLogger';
+
+// Keep diagnostics in Metro/remote logging without covering the worker UI.
+if (__DEV__) LogBox.ignoreAllLogs();
 
 // Hoàn tất và dọn dẹp phiên đăng nhập WebBrowser ngay tại file root của app
 WebBrowser.maybeCompleteAuthSession();

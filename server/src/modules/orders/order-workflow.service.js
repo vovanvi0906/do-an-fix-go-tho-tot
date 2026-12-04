@@ -149,7 +149,7 @@ export class OrderWorkflowService {
       const current = normalizeOrderStatus(order.status);
       if (target === 'COMPLETED') {
         if (options.directPayment) {
-          if (!['AWAITING_PAYMENT', 'COMPLETED'].includes(current)) throw new ConflictException('PAYMENT_STAGE_REQUIRED');
+          if (!['AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT', 'COMPLETED'].includes(current)) throw new ConflictException('PAYMENT_STAGE_REQUIRED');
           if (!order.workerId) throw new BadRequestException('ORDER_WORKER_REQUIRED');
           await settleDirectPayment(tx, order, actor.id, options.directPayment);
         }
@@ -355,7 +355,7 @@ export class OrderWorkflowService {
     return (await this.transition(id, userId, 'AWAITING_ACCEPTANCE')).order;
   }
   async confirmCompletion(id, ignoredProfileId, userId) {
-    return (await this.transition(id, userId, 'AWAITING_PAYMENT')).order;
+    return (await this.transition(id, userId, 'COMPLETED', { directPayment: 'CASH' })).order;
   }
   async markPaidAndComplete(id, userId) {
     return (await this.transition(id, userId, 'COMPLETED')).order;
