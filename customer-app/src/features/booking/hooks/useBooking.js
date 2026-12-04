@@ -6,7 +6,7 @@
  */
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { AppState } from 'react-native';
-import * as Location from 'expo-location';
+import { resolveBookingLocation, validBookingCoordinates } from '../services/bookingLocation';
 import { orderStorage } from '../../../services/storage/orderStorage';
 import * as ImagePicker from 'expo-image-picker';
 import { socketService } from '../../../services/socket/socketService';
@@ -53,6 +53,16 @@ export function useBooking(initialService = null, context = {}) {
   const countdownRef = useRef(null);
   const deadlineRef = useRef(null);
   const syncMatchingRef = useRef(null);
+  const locationRequest = useRef(null);
+  const submitLock = useRef(false);
+  const getBookingLocation = useCallback(() => {
+    if (!locationRequest.current) {
+      locationRequest.current = resolveBookingLocation().finally(() => {
+        locationRequest.current = null;
+      });
+    }
+    return locationRequest.current;
+  }, []);
   const matchingStatusRef = useRef(matchingStatus);
   matchingStatusRef.current = matchingStatus;
 
@@ -98,13 +108,12 @@ export function useBooking(initialService = null, context = {}) {
     let active = true;
     (async () => {
       try {
-        if ((await Location.requestForegroundPermissionsAsync()).status !== 'granted') return;
-        const position = await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High });
-        if (active) { setLat(position.coords.latitude); setLng(position.coords.longitude); }
+        const position = await getBookingLocation();
+        if (active) { setLat(position.lat); setLng(position.lng); }
       } catch (error) { console.warn('Không lấy được GPS đặt đơn:', error.message); }
     })();
     return () => { active = false; };
-  }, []);
+  }, [getBookingLocation]);
 
   const orderIdRef = useRef(null);
   // ─── Socket listeners ─────────────────────────────────────────────
@@ -288,14 +297,22 @@ export function useBooking(initialService = null, context = {}) {
 
   // ─── Submit order ──────────────────────────────────────────────────
   const submitOrder = useCallback(async (options = {}) => {
+    if (submitLock.current) return null;
+    submitLock.current = true;
     setErrorMessage('');
     setIsSubmitting(true);
 
     try {
       if (!selectedService?.id) throw new Error('Vui lòng chọn dịch vụ hợp lệ');
-      const bookingLat = options.lat ?? lat;
-      const bookingLng = options.lng ?? lng;
-      if (!Number.isFinite(bookingLat) || !Number.isFinite(bookingLng)) throw new Error('Vui lòng bật GPS hoặc chọn vị trí trên bản đồ');
+      let bookingLat = options.lat ?? lat;
+      let bookingLng = options.lng ?? lng;
+      if (!validBookingCoordinates(bookingLat, bookingLng)) {
+        const position = await getBookingLocation();
+        bookingLat = position.lat;
+        bookingLng = position.lng;
+        setLat(bookingLat);
+        setLng(bookingLng);
+      }
       const requestedSchedule = options.scheduleType ?? scheduleType;
       const payload = {
         serviceId: selectedService.id,
@@ -350,11 +367,12 @@ export function useBooking(initialService = null, context = {}) {
       setErrorMessage(err.message || 'Không thể tạo đơn hàng. Vui lòng thử lại!');
       return null;
     } finally {
+      submitLock.current = false;
       setIsSubmitting(false);
     }
   }, [
     selectedService, lat, lng, address, note, evidencePhotos,
-    scheduleType, scheduledDate, urgency, proposedPrice, voucherCode,
+    scheduleType, scheduledDate, urgency, proposedPrice, voucherCode, getBookingLocation,
   ]);
 
   // ─── Cancel matching ──────────────────────────────────────────────

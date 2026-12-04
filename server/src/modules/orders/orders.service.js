@@ -310,6 +310,15 @@ export class OrdersService {
       where.status = query.status;
     }
 
+    if (query.fromDate || query.toDate) {
+      const from = query.fromDate ? new Date(query.fromDate) : null;
+      const to = query.toDate ? new Date(query.toDate) : null;
+      if ((from && !Number.isFinite(from.getTime())) || (to && !Number.isFinite(to.getTime())) || (from && to && from > to)) {
+        throw new BadRequestException('Khoảng ngày không hợp lệ');
+      }
+      where.createdAt = { ...(from ? { gte: from } : {}), ...(to ? { lt: to } : {}) };
+    }
+
     if (userRole === 'CUSTOMER') {
       where.customerId = userId;
     } else if (userRole === 'WORKER') {

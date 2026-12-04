@@ -238,7 +238,7 @@ export function LoadingCards() {
     </View>
   );
 }
-export function OrderRow({ order, onPress }) {
+export function OrderRow({ order, onPress, showJobDetails = false }) {
   const { C, u } = useWorkerUI();
   return (
     <TouchableOpacity
@@ -257,6 +257,8 @@ export function OrderRow({ order, onPress }) {
           <Text style={u.section}>
             {order.service?.name || order.category?.name || "Dịch vụ tại nhà"}
           </Text>
+          {showJobDetails && <Text style={u.body}>Nhóm dịch vụ: {order.category?.name || order.service?.category?.name || "Chưa phân nhóm"}</Text>}
+          {showJobDetails && order.createdAt && <Text style={u.body}>Ngày tạo: {new Date(order.createdAt).toLocaleString("vi-VN")}</Text>}
           <Text numberOfLines={2} style={u.body}>
             {order.addressText || "Xem địa chỉ trong chi tiết đơn"}
           </Text>

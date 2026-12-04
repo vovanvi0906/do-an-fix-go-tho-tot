@@ -1,3 +1,4 @@
+import * as Location from 'expo-location';
 import { act, renderHook } from '@testing-library/react-native';
 import { AppState } from 'react-native';
 import { useBooking } from '../src/features/booking/hooks/useBooking';
@@ -6,7 +7,7 @@ import { orderService } from '../src/services/api/orderService';
 import { orderStorage } from '../src/services/storage/orderStorage';
 import { socketService } from '../src/services/socket/socketService';
 
-jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(async () => ({ status: 'denied' })) }));
+jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(async () => ({ status: 'denied' })), getCurrentPositionAsync: jest.fn(), Accuracy: { High: 1 } }));
 jest.mock('expo-image-picker', () => ({}));
 jest.mock('../src/services/api/apiClient', () => ({ apiClient: { get: jest.fn() } }));
 jest.mock('../src/features/booking/services/bookingService', () => ({ bookingService: {
@@ -153,4 +154,25 @@ it('cleans up timers and lifecycle listeners without cancelling server-side matc
   expect(listener.remove).toHaveBeenCalled();
   expect(jest.getTimerCount()).toBe(0);
   expect(bookingService.cancelBooking).not.toHaveBeenCalled();
+});
+
+it('waits for initial GPS on the first submit and blocks duplicate submissions', async () => {
+  Location.requestForegroundPermissionsAsync.mockResolvedValue({ status: 'granted' });
+  let resolvePosition;
+  Location.getCurrentPositionAsync.mockImplementation(() => new Promise(resolve => { resolvePosition = resolve; }));
+  const { result } = renderHook(() => useBooking(service));
+  await act(async () => {});
+  let submission;
+  act(() => { submission = result.current.submitOrder(); });
+  expect(result.current.isSubmitting).toBe(true);
+  expect(bookingService.createBooking).not.toHaveBeenCalled();
+  await act(async () => { expect(await result.current.submitOrder()).toBeNull(); });
+  await act(async () => {
+    resolvePosition({ coords: { latitude: 10.8397724, longitude: 106.6792366 } });
+    await submission;
+  });
+  expect(Location.getCurrentPositionAsync).toHaveBeenCalledTimes(1);
+  expect(bookingService.createBooking).toHaveBeenCalledTimes(1);
+  expect(bookingService.createBooking).toHaveBeenCalledWith(expect.objectContaining({ lat: 10.8397724, lng: 106.6792366 }));
+  expect(result.current.errorMessage).toBe('');
 });

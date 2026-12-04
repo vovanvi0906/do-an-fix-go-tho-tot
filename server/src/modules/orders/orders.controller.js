@@ -142,6 +142,8 @@ export class OrdersController {
   })
   @ApiQuery({ name: 'page', required: false, type: Number, example: 1 })
   @ApiQuery({ name: 'limit', required: false, type: Number, example: 10 })
+  @ApiQuery({ name: 'fromDate', required: false, type: String, description: 'Ngày tạo từ thời điểm ISO 8601 (bao gồm)' })
+  @ApiQuery({ name: 'toDate', required: false, type: String, description: 'Ngày tạo trước thời điểm ISO 8601 (không bao gồm)' })
   @ApiQuery({
     name: 'status',
     required: false,

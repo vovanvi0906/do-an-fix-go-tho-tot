@@ -1,3 +1,5 @@
+import { JobDatePicker } from '../../../src/features/workbench/JobDatePicker';
+import { DATE_FILTERS, jobDateRange, jobDay } from '../../../src/features/workbench/jobDates';
 import React, { useCallback, useMemo, useState } from "react";
 import { ScrollView, View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
@@ -26,10 +28,15 @@ export default function WorkerJobsScreen() {
   const router = useRouter();
   const [page, setPage] = useState(1);
   const [filter, setFilter] = useState("ALL");
+  const [dateFilter, setDateFilter] = useState("ALL");
+  const [customDay, setCustomDay] = useState(null);
+  const [customRange, setCustomRange] = useState({});
+  const dateRange = dateFilter === "CUSTOM" ? customRange : jobDateRange(dateFilter);
   const [profile, setProfile] = useState(null);
   const activeFilter = FILTERS.find((f) => f.key === filter) || FILTERS[0];
   const { data, loading, error, reload } = useWorkerOrders({
     page,
+    ...dateRange,
     status: activeFilter.apiStatus,
   });
 
@@ -41,7 +48,7 @@ export default function WorkerJobsScreen() {
   );
 
   const visibleOrders = useMemo(() => {
-    const list = data?.data || [];
+    const list = [...(data?.data || [])].sort((a, b) => (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0));
     if (filter === "ACTIVE") {
       return list.filter((o) => getOrderFsmMeta(o.status).group === "active");
     }
@@ -83,6 +90,23 @@ export default function WorkerJobsScreen() {
         })}
       </ScrollView>
 
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
+        {DATE_FILTERS.map(item => (
+          <TouchableOpacity key={item.key} accessibilityRole="button" accessibilityState={{ selected: dateFilter === item.key }}
+            onPress={() => { setDateFilter(item.key); setPage(1); }}
+            style={{ padding: 10, borderRadius: 12, backgroundColor: dateFilter === item.key ? C.mint : C.paper, borderWidth: 1, borderColor: C.line }}>
+            <Text style={{ color: C.ink }}>{item.label}</Text>
+          </TouchableOpacity>
+        ))}
+      </ScrollView>
+      <JobDatePicker selected={dateFilter === "CUSTOM" ? customDay : null} onSelect={date => {
+        setCustomDay(date);
+        setCustomRange(jobDateRange("TODAY", date));
+        setDateFilter("CUSTOM");
+        setPage(1);
+      }} />
+      <Text style={u.body}>Theo ngày tạo · Mới nhất trước</Text>
+
       {profile && profile.isOnline === false ? (
         <Card style={{ backgroundColor: C.mint, borderWidth: 0, gap: 8 }}>
           <Text style={u.rowTitle}>Bạn đang tắt nhận đơn</Text>
@@ -100,12 +124,14 @@ export default function WorkerJobsScreen() {
       ) : visibleOrders.length ? (
         <>
           <Text style={u.eyebrow}>{visibleOrders.length} CÔNG VIỆC</Text>
-          {visibleOrders.map((order) => {
+          {visibleOrders.map((order, index) => {
             const meta = getOrderFsmMeta(order.status);
             return (
               <View key={order.id} style={{ gap: 4 }}>
+                {(index === 0 || jobDay(visibleOrders[index - 1]) !== jobDay(order)) && <Text style={[u.eyebrow, { marginBottom: 8 }]}>Ngày {jobDay(order)}</Text>}
                 <OrderRow
                   order={order}
+                  showJobDetails
                   onPress={() => router.push(`/(worker)/job/${order.id}`)}
                 />
                 <TouchableOpacity
@@ -127,7 +153,7 @@ export default function WorkerJobsScreen() {
           })}
         </>
       ) : (
-        <Empty icon={Briefcase} title={emptyTitle} description={emptyDesc} />
+        <Empty icon={Briefcase} title={emptyTitle} description={dateFilter === "ALL" ? emptyDesc : "Không có công việc phù hợp với ngày và trạng thái đã chọn."} />
       )}
 
       {data?.pagination?.totalPages > 1 ? (
