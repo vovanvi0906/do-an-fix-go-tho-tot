@@ -2,6 +2,8 @@ import { Injectable, Dependencies, BadRequestException, ForbiddenException, Conf
 import { PrismaService } from '../../../infrastructure/database/prisma.service';
 import { FaceEvidenceGateway } from './face-evidence.gateway';
 import { FaceCoreService } from './face-core.service';
+import { Prisma } from '@prisma/client';
+import { REMOTE_REVIEW_MS, EVIDENCE_CONSENT_VERSION, imageDigest, validateReviewImage, sealEnrollmentImages, openEnrollmentImages } from './enrollment-evidence-crypto';
 
 export const SUPERVISION_WINDOW_MS = 15 * 60 * 1000;
 const fail = code => { throw new BadRequestException(code); };
@@ -12,12 +14,49 @@ const kindOf = template => template.version === 1 ? 'ENROLLMENT' : 'REENROLLMENT
 @Injectable()
 @Dependencies(PrismaService, FaceEvidenceGateway)
 export class SupervisedFaceCoreService extends FaceCoreService {
+  onModuleInit() {
+    const purge = () => this.purgeExpiredEvidence().catch(() => console.error('Face review evidence cleanup failed; retrying in one minute.'));
+    void purge(); this.evidenceCleanup = setInterval(purge, 60000); this.evidenceCleanup.unref();
+  }
+  onModuleDestroy() { clearInterval(this.evidenceCleanup); }
+  async purgeExpiredEvidence() {
+    const now = await this.now(this.prisma);
+    return this.prisma.biometricEnrollmentEvidence.updateMany({
+      where: { deletedAt: null, expiresAt: { lte: now } }, data: { encrypted: Prisma.DbNull, deletedAt: now },
+    });
+  }
+  async validateEnrollmentCapture(tx, session, capture) {
+    if (session.purpose !== 'ENROLLMENT') {
+      if (capture.identityDocument || capture.evidenceConsent) fail('ENROLLMENT_EVIDENCE_NOT_ALLOWED');
+      return;
+    }
+    if (capture.evidenceConsent !== true) fail('REMOTE_EVIDENCE_CONSENT_REQUIRED');
+    try { validateReviewImage(capture.photo); validateReviewImage(capture.identityDocument); }
+    catch (_) { fail('IDENTITY_DOCUMENT_AND_SELFIE_REQUIRED'); }
+    if (session.state === 'SUCCEEDED') {
+      const stored = await tx.biometricEnrollmentEvidence.findUnique({ where: { sessionId: session.id } });
+      if (!stored || stored.documentDigest !== imageDigest(capture.identityDocument)) throw new ConflictException('REPLAY_PAYLOAD_CHANGED');
+    }
+  }
+  async persistEnrollmentEvidence(tx, worker, session, template, capture, now) {
+    const record = { workerId: worker.id, sessionId: session.id, templateId: template.id,
+      epoch: session.epoch, templateVersion: template.version, captureDigest: session.captureDigest,
+      documentDigest: imageDigest(capture.identityDocument), keyId: this.options.currentKeyId,
+      consentVersion: EVIDENCE_CONSENT_VERSION, consentedAt: now, createdAt: now, expiresAt: new Date(+now + REMOTE_REVIEW_MS) };
+    if (record.captureDigest !== imageDigest(capture.photo)) fail('REVIEW_CAPTURE_BINDING_MISMATCH');
+    await tx.biometricEnrollmentEvidence.create({ data: { ...record,
+      encrypted: sealEnrollmentImages({ selfie: capture.photo, identityDocument: capture.identityDocument }, record, this.options.keys[record.keyId]) } });
+  }
+  async revoke(tx, workerId, actorId, now, withdraw) {
+    await super.revoke(tx, workerId, actorId, now, withdraw);
+    await tx.biometricEnrollmentEvidence.updateMany({ where: { workerId, deletedAt: null }, data: { encrypted: Prisma.DbNull, deletedAt: now } });
+  }
   async current(tx, workerId) {
     const template = await super.current(tx, workerId);
     if (!template?.reviewId) return null;
     const review = await tx.biometricReview.findUnique({ where: { id: template.reviewId } });
     return review && !review.revokedAt && review.workerId === workerId && review.epoch === template.epoch &&
-      review.kind === kindOf(template) && review.evidenceReference?.startsWith('supervised:')
+      review.kind === kindOf(template) && /^(supervised|remote):/.test(review.evidenceReference || '')
       ? template : null;
   }
 
@@ -36,14 +75,16 @@ export class SupervisedFaceCoreService extends FaceCoreService {
           }
         }
       }
-      if (!raw || trusted) return { ...status, enrollmentMethod: 'SUPERVISED_INITIAL_ENROLLMENT', trusted: !!trusted };
-      return { ...status, enrollmentMethod: 'SUPERVISED_INITIAL_ENROLLMENT',
+      if (!raw || trusted) return { ...status, enrollmentMethod: 'REMOTE_IDENTITY_REVIEW', evidenceConsentVersion: EVIDENCE_CONSENT_VERSION, trusted: !!trusted };
+      const media = await tx.biometricEnrollmentEvidence.findUnique({ where: { templateId: raw.id } });
+      const deadline = media?.expiresAt || new Date(+raw.createdAt + SUPERVISION_WINDOW_MS);
+      return { ...status, enrollmentMethod: 'REMOTE_IDENTITY_REVIEW', evidenceConsentVersion: EVIDENCE_CONSENT_VERSION,
         enrollmentStatus: 'PENDING_IDENTITY_REVIEW', trusted: false,
         template: { id: raw.id, version: raw.version, modelVersion: raw.modelVersion },
         templateVersion: raw.version, canEnroll: false, canVerifyDaily: false,
         canVerifyOrder: false, canUseOrderProof: false, dailyProof: null, orderProof: null,
-        reviewWindowExpiresAt: new Date(+raw.createdAt + SUPERVISION_WINDOW_MS),
-        reviewWindowExpired: +raw.createdAt + SUPERVISION_WINDOW_MS <= +now,
+        reviewWindowExpiresAt: deadline,
+        reviewWindowExpired: deadline <= now, reviewEvidenceMissing: !media || !!media.deletedAt,
         blockers: [...new Set([...status.blockers, 'INITIAL_IDENTITY_REVIEW_REQUIRED'])] };
     });
   }
@@ -105,40 +146,65 @@ export class SupervisedFaceCoreService extends FaceCoreService {
       const candidate = await this.candidate(tx, worker.id);
       if (!candidate) return { request: null };
       const { template: t, session: s } = candidate;
-      const expiresAt = new Date(+t.createdAt + SUPERVISION_WINDOW_MS);
+      const media = await tx.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } });
+      const expiresAt = media?.expiresAt || new Date(+t.createdAt + SUPERVISION_WINDOW_MS);
       const state = await tx.biometricState.findUnique({ where: { workerId } });
       return { request: { id: s.id, kind: kindOf(t), templateId: t.id, templateVersion: t.version,
         createdAt: t.createdAt, expiresAt, evidenceDigest: s.captureDigest,
-        canApprove: !t.reviewId && expiresAt > now && this.consentValid(state) &&
+        canApprove: !!media?.encrypted && !media.deletedAt && !t.reviewId && expiresAt > now && this.consentValid(state) &&
           worker.approvalStatus === 'APPROVED' && worker.user.role === 'WORKER' && worker.user.status === 'ACTIVE',
-        supervisionRequired: true }, serverTime: now.toISOString() };
+        reviewMethod: 'REMOTE_IMAGES', evidenceAvailable: !!media?.encrypted && !media.deletedAt && expiresAt > now,
+        supervisionRequired: false }, serverTime: now.toISOString() };
     });
   }
 
   async review(adminId, workerId, dto) {
-    if (dto?.reviewedIdentity !== true || !dto.requestId || !/^[a-f0-9]{64}$/.test(dto.evidenceDigest || '') ||
-        !/^[a-zA-Z0-9:_-]{1,110}$/.test(dto.evidenceReference || '') || !dto.reason?.trim()) fail('SUPERVISED_REVIEW_REQUIRED');
+    if (dto?.reviewedIdentity !== true || dto.reviewedImages !== true || !dto.requestId || !/^[a-f0-9]{64}$/.test(dto.evidenceDigest || '') ||
+        !dto.reason?.trim()) fail('REMOTE_REVIEW_REQUIRED');
     return this.adminTx(adminId, workerId, async (tx, worker, now) => {
       if (worker.user.role !== 'WORKER' || worker.user.status !== 'ACTIVE' || worker.approvalStatus !== 'APPROVED')
         fail('APPROVED_ACTIVE_WORKER_REQUIRED');
       const candidate = await this.candidate(tx, worker.id);
       if (!candidate) fail('PENDING_ENROLLMENT_REQUIRED');
       const { template: t, session: s } = candidate;
+      const media = await tx.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } });
+      if (!media?.encrypted || media.deletedAt || media.expiresAt <= now || media.templateId !== t.id ||
+          media.workerId !== workerId || media.epoch !== t.epoch || media.captureDigest !== s.captureDigest) fail('REMOTE_REVIEW_EVIDENCE_REQUIRED');
+      if (!await tx.biometricAudit.findFirst({ where: { actorId: adminId, workerId, action: 'IDENTITY_EVIDENCE_VIEWED', targetId: s.id } })) fail('REVIEW_IMAGES_NOT_VIEWED');
       const state = await tx.biometricState.findUnique({ where: { workerId } });
       if (!this.consentValid(state) || state.epoch !== t.epoch || t.reviewId ||
-          +t.createdAt + SUPERVISION_WINDOW_MS <= +now) fail('SUPERVISION_WINDOW_EXPIRED_OR_REVOKED');
+          media.expiresAt <= now) fail('REVIEW_WINDOW_EXPIRED_OR_REVOKED');
       if (s.id !== dto.requestId || dto.kind !== kindOf(t) || s.captureDigest !== dto.evidenceDigest)
         fail('SUPERVISED_CAPTURE_BINDING_MISMATCH');
       const review = await tx.biometricReview.create({ data: { workerId, reviewerId: adminId, kind: kindOf(t),
-        evidenceReference: `supervised:${dto.evidenceReference}`, evidenceDigest: s.captureDigest,
-        reason: dto.reason.trim(), approvedAt: now, expiresAt: new Date(+now + SUPERVISION_WINDOW_MS), epoch: state.epoch } });
+        evidenceReference: `remote:${s.id}`, evidenceDigest: s.captureDigest,
+        reason: dto.reason.trim(), approvedAt: now, expiresAt: media.expiresAt, epoch: state.epoch } });
       // The DB permits precisely one null -> supervised review attachment. No
       // ciphertext/model/version edit or later review rebinding is permitted.
       const changed = await tx.biometricTemplate.updateMany({ where: { id: t.id, workerId, reviewId: null,
         epoch: state.epoch, revokedAt: null, deletedAt: null }, data: { reviewId: review.id } });
       if (changed.count !== 1) throw new ConflictException('ENROLLMENT_REVIEW_CONFLICT');
-      await this.audit(tx, adminId, workerId, 'INITIAL_IDENTITY_APPROVED', 'SUPERVISED_CAPTURE_BOUND', t.id);
+      await this.audit(tx, adminId, workerId, 'INITIAL_IDENTITY_APPROVED', 'REMOTE_IMAGES_CAPTURE_BOUND', t.id);
+      await tx.biometricEnrollmentEvidence.update({ where: { sessionId: s.id }, data: { encrypted: Prisma.DbNull, deletedAt: now } });
       return { id: review.id, templateId: t.id, trusted: true };
+    });
+  }
+
+  async adminReviewImages(adminId, workerId, requestId) {
+    return this.adminTx(adminId, workerId, async (tx, worker, now) => {
+      if (worker.approvalStatus !== 'APPROVED' || worker.user.role !== 'WORKER' || worker.user.status !== 'ACTIVE') fail('APPROVED_ACTIVE_WORKER_REQUIRED');
+      const candidate = await this.candidate(tx, workerId);
+      if (!candidate || candidate.session.id !== requestId) fail('PENDING_ENROLLMENT_REQUIRED');
+      const record = await tx.biometricEnrollmentEvidence.findUnique({ where: { sessionId: requestId } });
+      const state = await tx.biometricState.findUnique({ where: { workerId } });
+      if (!this.consentValid(state) || !record?.encrypted || record.deletedAt || record.expiresAt <= now ||
+          record.workerId !== workerId || record.templateId !== candidate.template.id || record.epoch !== state.epoch ||
+          record.captureDigest !== candidate.session.captureDigest) fail('REMOTE_REVIEW_EVIDENCE_UNAVAILABLE');
+      let images;
+      try { images = openEnrollmentImages(record, this.options.keys[record.keyId]); }
+      catch (_) { fail('REMOTE_REVIEW_EVIDENCE_UNAVAILABLE'); }
+      await this.audit(tx, adminId, workerId, 'IDENTITY_EVIDENCE_VIEWED', 'REMOTE_REVIEW', requestId);
+      return { requestId, ...images, expiresAt: record.expiresAt };
     });
   }
 

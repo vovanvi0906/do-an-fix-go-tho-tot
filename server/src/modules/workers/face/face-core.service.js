@@ -451,7 +451,9 @@ export class FaceCoreService {
       return true;
     });
   }
-  async submit(userId, sessionId, { nonce, photo }) {
+  async validateEnrollmentCapture() {}
+  async persistEnrollmentEvidence() {}
+  async submit(userId, sessionId, { nonce, photo, identityDocument, evidenceConsent }) {
     if (
       !text(nonce) ||
       typeof photo !== 'string' ||
@@ -491,6 +493,7 @@ export class FaceCoreService {
       if (worker.approvalStatus !== 'APPROVED')
         fail('WORKER_APPROVAL_REQUIRED');
       await this.orderAccess(tx, worker, session.purpose, session.orderId);
+      await this.validateEnrollmentCapture(tx, session, { photo, identityDocument, evidenceConsent });
       if (session.state === 'SUCCEEDED') {
         if (session.captureDigest !== captureDigest)
           throw new ConflictException('REPLAY_PAYLOAD_CHANGED');
@@ -573,7 +576,7 @@ export class FaceCoreService {
           );
         }),
       ]);
-      return await this.finish(userId, session.id, claimId, caps, evidence);
+      return await this.finish(userId, session.id, claimId, caps, evidence, { photo, identityDocument, evidenceConsent });
     } catch (error) {
       await this.workerTx(userId, async (tx, worker) => {
         await tx.biometricSession.updateMany({
@@ -643,7 +646,7 @@ export class FaceCoreService {
       fail('PROOF_EXPIRED_OR_CONSUMED');
     return { verified: true, proof: metaProof(proof) };
   }
-  async finish(userId, id, claimId, caps, evidence) {
+  async finish(userId, id, claimId, caps, evidence, capture) {
     return this.workerTx(userId, async (tx, worker, now) => {
       const s = await tx.biometricSession.findUnique({ where: { id } });
       const state = await this.state(tx, worker.id);
@@ -713,6 +716,7 @@ export class FaceCoreService {
           where: { id },
           data: { state: 'SUCCEEDED', consumedAt: now },
         });
+        await this.persistEnrollmentEvidence(tx, worker, s, template, capture, now);
         await this.audit(
           tx,
           userId,

@@ -1,5 +1,5 @@
 export const FACE_BLOCKERS = {
-  INITIAL_IDENTITY_REVIEW_REQUIRED: 'Mẫu đang chờ Admin đối chiếu danh tính có giám sát trước khi được tin cậy.',
+  INITIAL_IDENTITY_REVIEW_REQUIRED: 'Mẫu đang chờ Admin đối chiếu ảnh khuôn mặt và giấy tờ trước khi được tin cậy.',
   PROOF_POLICY_NOT_APPROVED: 'Bằng chứng thử nghiệm không được dùng khi chính sách hiện tại chưa cho phép.',
   FACE_CORE_DISABLED:
     'Chức năng xác thực khuôn mặt chưa được mở trên máy chủ. Vui lòng liên hệ quản trị viên.',
@@ -36,7 +36,7 @@ export function faceSummary(status, profile) {
       mode: "enrollment",
       tone: "warning",
     };
-  if (status.enrollmentStatus === 'PENDING_IDENTITY_REVIEW') return { title: 'Chờ đối chiếu danh tính', message: 'Admin cần xác nhận lượt đăng ký có giám sát. Chưa thể xác thực theo đơn.', action: 'Xem mẫu chờ xác nhận', mode: 'enrollment', tone: 'warning' };
+  if (status.enrollmentStatus === 'PENDING_IDENTITY_REVIEW') return { title: 'Chờ đối chiếu danh tính', message: 'Admin cần duyệt ảnh của lượt đăng ký. Chưa thể xác thực theo đơn.', action: 'Xem mẫu chờ xác nhận', mode: 'enrollment', tone: 'warning' };
   const enrolled = status.enrollmentStatus === "ENROLLED";
   if (enrolled && !status.consentRequired && !(status.blockers || []).includes('TEMPLATE_MODEL_CHANGED'))
     return {

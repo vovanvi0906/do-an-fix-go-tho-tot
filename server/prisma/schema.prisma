@@ -614,7 +614,7 @@ model BiometricState {
   @@map("biometric_states")
 }
 
-// Legacy manual-review history only. New self-enrollment does not create or require a review.
+// Initial identity review, bound to a successful enrollment capture.
 model BiometricReview {
   id                String              @id @default(uuid())
   workerId          String
@@ -638,22 +638,23 @@ model BiometricReview {
 }
 
 model BiometricTemplate {
-  id             String             @id @default(uuid())
-  workerId       String
-  version        Int
-  epoch          Int
-  reviewId       String?
-  modelVersion   String
-  keyId          String
-  encrypted      Json?
-  consentVersion String
-  createdAt      DateTime           @default(now())
-  revokedAt      DateTime?
-  deletedAt      DateTime?
-  worker         WorkerProfile      @relation(fields: [workerId], references: [id], onDelete: Cascade)
-  review         BiometricReview?   @relation(fields: [reviewId, workerId, epoch], references: [id, workerId, epoch], onDelete: Restrict, onUpdate: Restrict)
-  sessions       BiometricSession[]
-  proofs         BiometricProof[]
+  id                 String                       @id @default(uuid())
+  workerId           String
+  version            Int
+  epoch              Int
+  reviewId           String?
+  modelVersion       String
+  keyId              String
+  encrypted          Json?
+  consentVersion     String
+  createdAt          DateTime                     @default(now())
+  revokedAt          DateTime?
+  deletedAt          DateTime?
+  worker             WorkerProfile                @relation(fields: [workerId], references: [id], onDelete: Cascade)
+  review             BiometricReview?             @relation(fields: [reviewId, workerId, epoch], references: [id, workerId, epoch], onDelete: Restrict, onUpdate: Restrict)
+  sessions           BiometricSession[]
+  proofs             BiometricProof[]
+  enrollmentEvidence BiometricEnrollmentEvidence?
 
   @@unique([id, workerId, version, epoch, modelVersion], map: "biometric_template_binding_key")
   @@unique([workerId, version])
@@ -661,38 +662,63 @@ model BiometricTemplate {
 }
 
 model BiometricSession {
-  id               String             @id @default(uuid())
-  workerId         String
-  userId           String
-  purpose          String
-  orderId          String?
-  requestKey       String
-  epoch            Int
-  templateId       String?
-  templateVersion  Int
-  modelVersion     String
-  reviewId         String?
-  nonceHash        String
-  state            String             @default("PENDING")
-  attempts         Int                @default(0)
-  captureDigest    String?
-  claimId          String?
-  errorCode        String?
-  createdAt        DateTime           @default(now())
-  expiresAt        DateTime
-  consumedAt       DateTime?
-  worker           WorkerProfile      @relation(fields: [workerId, userId], references: [id, userId], onDelete: Cascade, onUpdate: Restrict)
-  order            Order?             @relation(fields: [orderId], references: [id], onDelete: Restrict, onUpdate: Restrict)
-  template         BiometricTemplate? @relation(fields: [templateId, workerId, templateVersion, epoch, modelVersion], references: [id, workerId, version, epoch, modelVersion], onDelete: Restrict, onUpdate: Restrict)
-  review           BiometricReview?   @relation(fields: [reviewId, workerId, epoch], references: [id, workerId, epoch], onDelete: Restrict, onUpdate: Restrict)
-  proof            BiometricProof?    @relation("BiometricProofSession")
-  orderBoundProofs BiometricProof[]   @relation("BiometricProofOrder")
+  id                 String                       @id @default(uuid())
+  workerId           String
+  userId             String
+  purpose            String
+  orderId            String?
+  requestKey         String
+  epoch              Int
+  templateId         String?
+  templateVersion    Int
+  modelVersion       String
+  reviewId           String?
+  nonceHash          String
+  state              String                       @default("PENDING")
+  attempts           Int                          @default(0)
+  captureDigest      String?
+  claimId            String?
+  errorCode          String?
+  createdAt          DateTime                     @default(now())
+  expiresAt          DateTime
+  consumedAt         DateTime?
+  worker             WorkerProfile                @relation(fields: [workerId, userId], references: [id, userId], onDelete: Cascade, onUpdate: Restrict)
+  order              Order?                       @relation(fields: [orderId], references: [id], onDelete: Restrict, onUpdate: Restrict)
+  template           BiometricTemplate?           @relation(fields: [templateId, workerId, templateVersion, epoch, modelVersion], references: [id, workerId, version, epoch, modelVersion], onDelete: Restrict, onUpdate: Restrict)
+  review             BiometricReview?             @relation(fields: [reviewId, workerId, epoch], references: [id, workerId, epoch], onDelete: Restrict, onUpdate: Restrict)
+  proof              BiometricProof?              @relation("BiometricProofSession")
+  orderBoundProofs   BiometricProof[]             @relation("BiometricProofOrder")
+  enrollmentEvidence BiometricEnrollmentEvidence?
 
   @@unique([id, workerId, templateId, templateVersion, epoch, purpose, modelVersion], map: "biometric_session_binding_key")
   @@unique([id, orderId], map: "biometric_session_order_key")
   @@unique([workerId, requestKey])
   @@index([workerId, createdAt])
   @@map("biometric_sessions")
+}
+
+// Encrypted source images for remote initial identity review. Never public media.
+model BiometricEnrollmentEvidence {
+  sessionId       String            @id
+  templateId      String            @unique
+  workerId        String
+  epoch           Int
+  templateVersion Int
+  captureDigest   String
+  documentDigest  String
+  keyId           String
+  encrypted       Json?
+  consentVersion  String
+  consentedAt     DateTime
+  createdAt       DateTime          @default(now())
+  expiresAt       DateTime
+  deletedAt       DateTime?
+  session         BiometricSession  @relation(fields: [sessionId], references: [id], onDelete: Cascade, onUpdate: Restrict)
+  template        BiometricTemplate @relation(fields: [templateId], references: [id], onDelete: Cascade, onUpdate: Restrict)
+
+  @@index([expiresAt, deletedAt], map: "biometric_enrollment_evidence_expiry_idx")
+  @@index([workerId, deletedAt], map: "biometric_enrollment_evidence_worker_idx")
+  @@map("biometric_enrollment_evidence")
 }
 
 model BiometricProof {

@@ -14,6 +14,10 @@ if [ -s "$NVM_DIR/nvm.sh" ]; then
   set -u
 fi
 
+# Chỉ kiểm tra các service do script này chạy; Metro được chạy ở terminal riêng.
+# Dừng trước Docker/Prisma/ADB khi một stack khác đang giữ cổng.
+node scripts/assert-usb-ports-free.cjs 3000 8000 5173
+
 echo "Starting PostgreSQL and Redis..."
 if docker inspect ondemand_postgres ondemand_redis >/dev/null 2>&1; then
   for container in ondemand_postgres ondemand_redis; do

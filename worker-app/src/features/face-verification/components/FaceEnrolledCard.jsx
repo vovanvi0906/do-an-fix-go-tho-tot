@@ -21,7 +21,7 @@ export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw, 
       <Text accessibilityRole="header" style={s.title}>{pending ? 'Mẫu đang chờ xác nhận' : 'Đã đăng ký khuôn mặt'}</Text>
       <Text style={s.message}>
         {pending
-          ? status.reviewWindowExpired ? 'Lượt đăng ký đã hết thời gian đối chiếu. Thu hồi và xóa mẫu, sau đó đăng ký lại khi Admin có thể giám sát.' : 'Admin cần đối chiếu người đăng ký với giấy tờ trong lượt đăng ký có giám sát. Mẫu này chưa được dùng để xác thực theo đơn.'
+          ? status.reviewWindowExpired ? 'Lượt đăng ký đã hết thời gian đối chiếu. Thu hồi và xóa mẫu, sau đó đăng ký lại.' : status.reviewEvidenceMissing ? 'Mẫu này chưa có đủ ảnh để duyệt từ xa. Thu hồi và xóa mẫu, sau đó đăng ký lại kèm ảnh giấy tờ có chân dung.' : 'Admin sẽ đối chiếu ảnh khuôn mặt với ảnh giấy tờ đã gửi. Mẫu này chưa được dùng để xác thực theo đơn cho đến khi được duyệt.'
           : usable
           ? 'Mẫu khuôn mặt đã sẵn sàng. Mỗi công việc vẫn cần xác thực riêng khi bạn đã đến nơi.'
           : 'Mẫu đã lưu nhưng hiện chưa dùng được để xác thực:'}

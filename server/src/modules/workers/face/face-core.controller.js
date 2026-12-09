@@ -1,6 +1,6 @@
-import { FileInterceptor } from '@nestjs/platform-express';
+import { FileFieldsInterceptor } from '@nestjs/platform-express';
 import { memoryStorage } from 'multer';
-import { UseInterceptors, UploadedFile } from '@nestjs/common';
+import { UseInterceptors, UploadedFiles, Header } from '@nestjs/common';
 import { ApiConsumes } from '@nestjs/swagger';
 import { FaceReadyGuard } from './face-ready.guard';
 import {
@@ -122,9 +122,9 @@ export class FaceCoreController {
   @Post('sessions/:id/capture')
   @UseGuards(FaceReadyGuard)
   @UseInterceptors(
-    FileInterceptor('image', {
+    FileFieldsInterceptor([{ name: 'image', maxCount: 1 }, { name: 'identityDocument', maxCount: 1 }], {
       storage: memoryStorage(),
-      limits: { fileSize: 5 * 1024 * 1024, fields: 1, files: 1 },
+      limits: { fileSize: 5 * 1024 * 1024, fields: 2, files: 2 },
     }),
   )
   @ApiOperation({
@@ -138,21 +138,27 @@ export class FaceCoreController {
       properties: {
         nonce: { type: 'string' },
         image: { type: 'string', format: 'binary' },
+        identityDocument: { type: 'string', format: 'binary', description: 'Mặt giấy tờ có chân dung; bắt buộc khi đăng ký mẫu' },
+        evidenceConsent: { type: 'string', enum: ['true'] },
       },
       required: ['nonce', 'image'],
     },
   })
   @ApiResponse({ status: 201 })
-  @Bind(Req(), Param('id'), Body(), UploadedFile())
-  async capture(req, id, body, file) {
+  @Bind(Req(), Param('id'), Body(), UploadedFiles())
+  async capture(req, id, body, files) {
     const dto = bodyAs(FaceUploadDto, body);
+    const file = files?.image?.[0], document = files?.identityDocument?.[0];
     if (!file?.buffer || !['image/jpeg', 'image/png'].includes(file.mimetype))
       throw new BadRequestException('JPEG_OR_PNG_REQUIRED');
+    if (document && !['image/jpeg', 'image/png'].includes(document.mimetype)) throw new BadRequestException('JPEG_OR_PNG_REQUIRED');
     return {
       success: true,
       data: await this.core.submit(req.user.userId, id, {
         nonce: dto.nonce,
         photo: `data:${file.mimetype};base64,${file.buffer.toString('base64')}`,
+        ...(document ? { identityDocument: `data:${document.mimetype};base64,${document.buffer.toString('base64')}` } : {}),
+        evidenceConsent: dto.evidenceConsent === 'true',
       }),
     };
   }
@@ -193,6 +199,16 @@ export class FaceCoreController {
 export class FaceReviewController {
   constructor(core) {
     this.core = core;
+  }
+  @Get(':id/face/review-request/:requestId/images')
+  @Header('Cache-Control', 'no-store, private')
+  @Header('Pragma', 'no-cache')
+  @Header('Vary', 'Authorization')
+  @ApiOperation({ summary: 'Ảnh đăng ký và giấy tờ cho admin đối chiếu đúng phiên; có audit, không cache' })
+  @ApiResponse({ status: 200, description: 'Hai ảnh JPEG/PNG inline đã giải mã, không có vector khuôn mặt' })
+  @Bind(Req(), Param('id'), Param('requestId'))
+  async images(req, id, requestId) {
+    return { success: true, data: await this.core.adminReviewImages(req.user.userId, id, requestId) };
   }
   @Get(':id/face/review-request')
   @ApiOperation({ summary: 'Đọc mẫu chờ đối chiếu danh tính ban đầu có giám sát' })

@@ -13,6 +13,7 @@ import {
   BrainCircuit,
   LifeBuoy,
   BadgeCheck,
+  ScanFace,
   MessageSquarePlus,
 } from 'lucide-react';
 
@@ -47,6 +48,7 @@ export const adminMenuConfig = [
     path: '/admin/worker-services',
     icon: BadgeCheck,
   },
+  { id: 'face-reviews', title: 'Duyệt xác thực FaceID', path: '/admin/face-reviews', icon: ScanFace },
   {
     id: 'categories',
     title: 'Quản Lý Danh Mục',

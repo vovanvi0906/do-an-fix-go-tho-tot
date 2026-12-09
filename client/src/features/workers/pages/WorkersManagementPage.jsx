@@ -312,6 +312,9 @@ export default function WorkersManagementPage() {
         </div>
 
         <div className="flex items-center gap-2 self-start sm:self-center shrink-0">
+          <Link to="/admin/face-reviews" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-emerald-300 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">
+            <ShieldCheck className="w-4 h-4" />Duyệt xác thực FaceID
+          </Link>
           <Link to="/admin/worker-services" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors">
             <Wrench className="w-4 h-4" />Duyệt dịch vụ
             {pendingServices != null && <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px]">{pendingServices} chờ duyệt</span>}

@@ -7,6 +7,7 @@ import SymptomManagementPage from '../features/symptoms/pages/SymptomManagementP
 import DashboardPage from '../features/dashboard/pages/DashboardPage';
 import UsersPage from '../features/users/pages/UsersPage';
 import WorkersManagementPage from '../features/workers/pages/WorkersManagementPage';
+import FaceReviewsPage from '../features/workers/pages/FaceReviewsPage';
 import OrdersManagementPage from '../features/orders/pages/OrdersManagementPage';
 import CategoryManagementPage from '../features/services/pages/CategoryManagementPage';
 import ServiceManagementPage from '../features/services/pages/ServiceManagementPage';
@@ -65,6 +66,7 @@ export default function AppRoutes() {
         <Route path="users" element={<UsersPage />} />
         <Route path="bank-accounts" element={<BankAccountsPage />} />
         <Route path="workers" element={<WorkersManagementPage />} />
+        <Route path="face-reviews" element={<FaceReviewsPage />} />
         <Route path="worker-services" element={<WorkerServiceRequestsPage />} />
         <Route path="categories" element={<CategoryManagementPage />} />
         <Route path="symptoms" element={<SymptomManagementPage />} />

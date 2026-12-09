@@ -3,6 +3,7 @@
 import { PrismaClient, Prisma } from '@prisma/client';
 import { randomBytes, randomUUID } from 'crypto';
 import { SupervisedFaceCoreService, SUPERVISION_WINDOW_MS } from '../../src/modules/workers/face/supervised-face-core.service';
+import { REMOTE_REVIEW_MS } from '../../src/modules/workers/face/enrollment-evidence-crypto';
 import { FaceCoreService } from '../../src/modules/workers/face/face-core.service';
 import { faceCoreConfig } from '../../src/modules/workers/face/face-core.config';
 import { OrderWorkflowService } from '../../src/modules/orders/order-workflow.service';
@@ -17,7 +18,8 @@ const parsed = new URL(url);
 if (parsed.hostname !== '127.0.0.1' || parsed.pathname !== '/fixgo_face_test' || !parsed.port)
   throw new Error('Disposable DB required');
 const db = new PrismaClient({ datasources: { db: { url } } });
-const photo = 'data:image/jpeg;base64,c3ludGhldGlj';
+const jpeg = Buffer.from([255,216, ...Buffer.from('synthetic-image-only'),255,217]);
+const photo = `data:image/jpeg;base64,${jpeg.toString('base64')}`;
 const vector = Array(128).fill(.125);
 let core, gateway, options, admin, worker, user, order, customer;
 
@@ -30,11 +32,12 @@ function evidence(input, enrollment = false) {
 async function session(purpose, orderId = order.id) {
   return core.createSession(user.id, { purpose, requestKey: randomUUID(), ...(purpose === 'ORDER' ? { orderId } : {}) });
 }
-async function submit(s, capture = photo) { return core.submit(user.id, s.id, { nonce: s.nonce, photo: capture }); }
+async function submit(s, capture = photo) { return core.submit(user.id, s.id, { nonce: s.nonce, photo: capture, ...(s.purpose === 'ENROLLMENT' ? { identityDocument: photo, evidenceConsent: true } : {}) }); }
 async function candidate() { const s = await session('ENROLLMENT'); await submit(s); return s; }
 async function approvalBody() {
   const { request } = await core.adminReviewRequest(admin.id, worker.id);
-  return { requestId: request.id, kind: request.kind, reviewedIdentity: true,
+  await core.adminReviewImages(admin.id, worker.id, request.id);
+  return { requestId: request.id, kind: request.kind, reviewedIdentity: true, reviewedImages: true,
     evidenceReference: 'synthetic:supervision', evidenceDigest: request.evidenceDigest,
     reason: 'synthetic supervised test only', expiresAt: request.expiresAt.toISOString() };
 }
@@ -130,9 +133,9 @@ test('supervision expires for initial capture, not for every subsequent order', 
 });
 test('stale initial capture requires a new supervised enrollment instead of late approval',async()=>{
   await candidate();const body=await approvalBody();
-  jest.spyOn(core,'now').mockResolvedValue(new Date(Date.now()+SUPERVISION_WINDOW_MS+1000));
+  jest.spyOn(core,'now').mockResolvedValue(new Date(Date.now()+REMOTE_REVIEW_MS+1000));
   expect((await core.adminReviewRequest(admin.id,worker.id)).request.canApprove).toBe(false);
-  await expect(core.review(admin.id,worker.id,body)).rejects.toThrow('SUPERVISION_WINDOW_EXPIRED_OR_REVOKED');
+  await expect(core.review(admin.id,worker.id,body)).rejects.toThrow('REMOTE_REVIEW_EVIDENCE_REQUIRED');
   expect(await db.biometricReview.count()).toBe(0);
 });
 test('approval audit failure rolls back review creation and trust attachment atomically',async()=>{
@@ -258,11 +261,16 @@ test('real Nest HTTP binds initial Admin approval, then issues scoped proof with
   try {
     const enrollSession=await http.post('/workers/me/face/sessions').set('x-test-user',user.id).send({purpose:'ENROLLMENT',requestKey:randomUUID()});
     expect(enrollSession.status).toBe(201);
-    const capture=await http.post(`/workers/me/face/sessions/${enrollSession.body.data.id}/capture`).set('x-test-user',user.id).field('nonce',enrollSession.body.data.nonce).attach('image',Buffer.from('synthetic supervised gateway seam'),{filename:'synthetic.jpg',contentType:'image/jpeg'});
+    const capture=await http.post(`/workers/me/face/sessions/${enrollSession.body.data.id}/capture`).set('x-test-user',user.id).field('nonce',enrollSession.body.data.nonce).field('evidenceConsent','true').attach('identityDocument',jpeg,{filename:'document.jpg',contentType:'image/jpeg'}).attach('image',jpeg,{filename:'synthetic.jpg',contentType:'image/jpeg'});
     expect(capture.status).toBe(201);expect(capture.body.data).toMatchObject({enrolled:true,pendingIdentityReview:true,trusted:false,verified:false});
     const pending=await http.get('/workers/me/face/capabilities').set('x-test-user',user.id);
     expect(pending.body.data.enrollmentStatus).toBe('PENDING_IDENTITY_REVIEW');
     const body=await approvalBody();
+    const mediaUrl=`/admin/workers/${worker.id}/face/review-request/${body.requestId}/images`;
+    expect((await http.get(mediaUrl).set('x-test-user',user.id)).status).toBe(403);
+    const media=await http.get(mediaUrl).set('x-test-user',admin.id);
+    expect(media.status).toBe(200); expect(media.headers['cache-control']).toContain('no-store');
+    expect(media.body.data).toMatchObject({requestId:body.requestId,identityDocument:photo});
     expect((await http.post(`/admin/workers/${worker.id}/face/identity-reviews`).set('x-test-user',user.id).send(body)).status).toBe(403);
     expect((await http.post(`/admin/workers/${worker.id}/face/identity-reviews`).set('x-test-user',admin.id).send(body)).status).toBe(201);
     const s=await http.post('/workers/me/face/sessions').set('x-test-user',user.id).send({purpose:'ORDER',orderId:order.id,requestKey:randomUUID()});expect(s.status).toBe(201);
@@ -270,4 +278,51 @@ test('real Nest HTTP binds initial Admin approval, then issues scoped proof with
     expect(response.status).toBe(201);expect(response.body.data.verified).toBe(true);
     expect(await db.biometricReview.count()).toBe(1);
   } finally {await app.close();}
+});
+
+test('remote review retains exact encrypted images and requires the reviewing admin to view them', async () => {
+  const s = await candidate();
+  const record = await db.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } });
+  expect(record.encrypted.ciphertext).toBeDefined();
+  expect(JSON.stringify(record.encrypted)).not.toContain(photo);
+  const { request } = await core.adminReviewRequest(admin.id, worker.id);
+  expect(request).toMatchObject({ reviewMethod: 'REMOTE_IMAGES', evidenceAvailable: true, canApprove: true });
+  const body = { requestId: request.id, kind: request.kind, reviewedIdentity: true, reviewedImages: true, evidenceDigest: request.evidenceDigest, reason: 'Synthetic comparison', expiresAt: request.expiresAt.toISOString() };
+  await expect(core.review(admin.id, worker.id, body)).rejects.toThrow('REVIEW_IMAGES_NOT_VIEWED');
+  await expect(core.adminReviewImages(user.id, worker.id, s.id)).rejects.toThrow('ACTIVE_ADMIN_REQUIRED');
+  await expect(core.adminReviewImages(admin.id, worker.id, randomUUID())).rejects.toThrow('PENDING_ENROLLMENT_REQUIRED');
+  expect(await core.adminReviewImages(admin.id, worker.id, s.id)).toMatchObject({ requestId: s.id, selfie: photo, identityDocument: photo });
+  await core.review(admin.id, worker.id, body);
+  expect((await db.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } })).encrypted).toBeNull();
+  expect((await db.biometricTemplate.findFirst()).encrypted).not.toBeNull();
+  await expect(core.adminReviewImages(admin.id, worker.id, s.id)).rejects.toThrow('PENDING_ENROLLMENT_REQUIRED');
+});
+
+test('missing explicit image consent or document never reaches inference or stores a template', async () => {
+  const s = await session('ENROLLMENT');
+  await expect(core.submit(user.id, s.id, { nonce: s.nonce, photo })).rejects.toThrow('REMOTE_EVIDENCE_CONSENT_REQUIRED');
+  await expect(core.submit(user.id, s.id, { nonce: s.nonce, photo, evidenceConsent: true })).rejects.toThrow('IDENTITY_DOCUMENT_AND_SELFIE_REQUIRED');
+  expect(gateway.enroll).not.toHaveBeenCalled();
+  expect(await db.biometricEnrollmentEvidence.count()).toBe(0);
+  expect(await db.biometricTemplate.count()).toBe(0);
+});
+
+test('changed document on transport retry is rejected and source images cannot be rebound in SQL', async () => {
+  const s = await candidate();
+  const changed = `data:image/jpeg;base64,${Buffer.from([255,216,...Buffer.from('another-document'),255,217]).toString('base64')}`;
+  await expect(core.submit(user.id, s.id, { nonce: s.nonce, photo, identityDocument: changed, evidenceConsent: true })).rejects.toThrow('REPLAY_PAYLOAD_CHANGED');
+  await expect(db.biometricEnrollmentEvidence.update({ where: { sessionId: s.id }, data: { documentDigest: 'b'.repeat(64) } })).rejects.toThrow('ENROLLMENT_EVIDENCE_IMMUTABLE');
+  await core.withdraw(user.id);
+  expect((await db.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } })).encrypted).toBeNull();
+});
+
+test('expired remote images are unavailable and approval cannot revive them', async () => {
+  await candidate(); const body = await approvalBody();
+  const realNow = core.now.bind(core);
+  core.now = async tx => new Date(+(await realNow(tx)) + 25 * 60 * 60 * 1000);
+  await expect(core.adminReviewImages(admin.id, worker.id, body.requestId)).rejects.toThrow('REMOTE_REVIEW_EVIDENCE_UNAVAILABLE');
+  await expect(core.review(admin.id, worker.id, body)).rejects.toThrow('REMOTE_REVIEW_EVIDENCE_REQUIRED');
+  expect((await db.biometricTemplate.findFirst()).reviewId).toBeNull();
+  await core.purgeExpiredEvidence();
+  expect((await db.biometricEnrollmentEvidence.findFirst()).encrypted).toBeNull();
 });
