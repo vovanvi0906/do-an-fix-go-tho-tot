@@ -1,0 +1,222 @@
+[
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.2f219491fecd2c854cb1541cde0091a2.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-00",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.5afbba44cec39cc24ecafef57e55b82e.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-01",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.b8243fdf88469af58263847eca5c9e27.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-02",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.d7a764c3d7c43c54c2afba9f3ccdefbb.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-03",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.ecf24f4737bcc20787a30ea97f4da10a.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-04",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.fa74374a1c2d9b7b18817851440c46ef.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-05",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/retro-old-air-conditioner-air-conditioning-cooling-C74RE3_jpg.rf.a32779cf5c06dbfcd8c93310174ecbfd.jpg",
+    "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW",
+    "sourceId": "air",
+    "id": "legacy-06",
+    "boxes": [],
+    "existingLabelText": "",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.0d268757329f262731acd8bda978d845.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-07",
+    "boxes": [],
+    "existingLabelText": "0 0.4172433990384615 0.7241215120192308 0.5949519206730769 0.7271634975961538 0.5935767596153846 0.570300923076923 0.4188465264423077 0.557482610576923 0.4172433990384615 0.7241215120192308",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.1b14690b9c5f4645efb7252ae7fc6bc0.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-08",
+    "boxes": [],
+    "existingLabelText": "0 0.46373139903846156 0.6936779471153846 0.4621283317307692 0.6968824927884616 0.6169871778846154 0.6991186274038461 0.612813125 0.5478687235576923 0.44930411057692304 0.546266451923077 0.46373139903846156 0.6936779471153846",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.2ccd0f7e882050aa6670a9aba37bb6fe.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-09",
+    "boxes": [],
+    "existingLabelText": "0 0.40504807932692305 0.7271634975961538 0.5827566009615385 0.7241215120192308 0.5811534735576923 0.557482610576923 0.4064232403846154 0.570300923076923 0.40504807932692305 0.7271634975961538",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.34c83feaefe96fcdb4514ea5d7251ec4.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-10",
+    "boxes": [],
+    "existingLabelText": "0 0.30311750721153846 0.5378716682692308 0.3063220528846154 0.5362686009615385 0.45373354807692307 0.5506958894230769 0.4521312764423077 0.387186875 0.30088137259615383 0.3830128221153846 0.30311750721153846 0.5378716682692308",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.3c494011245151899f5b012accf398c1.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-11",
+    "boxes": [],
+    "existingLabelText": "0 0.7271634975961538 0.5949519206730769 0.7241215120192308 0.4172433990384615 0.557482610576923 0.4188465264423077 0.570300923076923 0.5935767596153846 0.7271634975961538 0.5949519206730769",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.a4705446c01fe1f80320d738f990f89c.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-12",
+    "boxes": [],
+    "existingLabelText": "0 0.5843594855769231 0.2518440168269231 0.42708333413461536 0.2588140649038462 0.40482023557692304 0.4168806442307692 0.573138326923077 0.4216875889423077 0.5843594855769231 0.2518440168269231",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.deb7490851680ddcedb70b19a3e7d09e.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-13",
+    "boxes": [],
+    "existingLabelText": "0 0.5729166658653846 0.2588140649038462 0.4156405144230769 0.2518440168269231 0.4268616730769231 0.4216875889423077 0.595179764423077 0.4168806442307692 0.5729166658653846 0.2588140649038462",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.e9b04cf77341ce7d9925eb0408cf91bf.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-14",
+    "boxes": [],
+    "existingLabelText": "0 0.5843594855769231 0.2518440168269231 0.42708333413461536 0.2588140649038462 0.40482023557692304 0.4168806442307692 0.573138326923077 0.4216875889423077 0.5843594855769231 0.2518440168269231",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.ee17f3a53370eeb9d93ae57e58070085.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-15",
+    "boxes": [],
+    "existingLabelText": "0 0.46373139903846156 0.6936779471153846 0.4621283317307692 0.6968824927884616 0.6169871778846154 0.6991186274038461 0.612813125 0.5478687235576923 0.44930411057692304 0.546266451923077 0.46373139903846156 0.6936779471153846",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.3bd1999341113df6b13a01838fb71299.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-16",
+    "boxes": [],
+    "existingLabelText": "0 0.6235771201923076 0.17358303125000002 0.43450589903846154 0.2729708076923077 0.4457220576923077 0.7811312187499999 0.6331908822115384 0.6945676033653847 0.6267816658653846 0.1767890408653846 0.6235771201923076 0.17358303125000002",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.4ec16a6191ef6ebe5349dc306ab7f816.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-17",
+    "boxes": [],
+    "existingLabelText": "0 0.6412023725961539 0.8087836682692308 0.6572253533653847 0.29260817307692305 0.4713588028846154 0.2092506298076923 0.4651441947115385 0.6975160264423077 0.6412023725961539 0.8087836682692308",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.5fab1023fba879f2107eb753251c3605.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-18",
+    "boxes": [],
+    "existingLabelText": "0 0.6975160264423077 0.4651441947115385 0.2092506298076923 0.4713588028846154 0.29260817307692305 0.6572253533653847 0.8087836682692308 0.6412023725961539 0.6975160264423077 0.4651441947115385",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.74e83a3ce661d45d022624266e3cd24b.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-19",
+    "boxes": [],
+    "existingLabelText": "0 0.6975160264423077 0.4651441947115385 0.2092506298076923 0.4713588028846154 0.29260817307692305 0.6572253533653847 0.8087836682692308 0.6412023725961539 0.6975160264423077 0.4651441947115385",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.7bf3e0fb66bf4cd930da0646993fba4a.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-20",
+    "boxes": [],
+    "existingLabelText": "0 0.6235771201923076 0.17358303125000002 0.43450589903846154 0.2729708076923077 0.4457220576923077 0.7811312187499999 0.6331908822115384 0.6945676033653847 0.6267816658653846 0.1767890408653846 0.6235771201923076 0.17358303125000002",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  },
+  {
+    "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.7d0418c35517500fa2df92da2182cb68.jpg",
+    "reason": "INVALID_YOLO_BOX",
+    "sourceId": "outlet",
+    "id": "legacy-21",
+    "boxes": [],
+    "existingLabelText": "0 0.5654941009615384 0.2729708076923077 0.3764228798076923 0.17358303125000002 0.37321833413461536 0.1767890408653846 0.36680911778846154 0.6945676033653847 0.5542779423076923 0.7811312187499999 0.5654941009615384 0.2729708076923077",
+    "decision": "EXCLUDED_FROM_MAIN",
+    "proposedCorrection": "Quarantine whole image; no guessed bbox, never a negative"
+  }
+]

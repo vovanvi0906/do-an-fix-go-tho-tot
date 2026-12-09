@@ -1,0 +1,26 @@
+{
+  "status": "TRAINED_EXPERIMENTAL",
+  "durationSeconds": 5.883936530000028,
+  "datasetVersion": "565626a7a5de043af9375f458975b08ba00b99d31bb999873fd482abed1ad2e9",
+  "ontologyVersion": "ee90b86ee98f6725fc3099d1473169d25e1e45014701a37bf6ac384b0b7705be",
+  "purpose": "SMOKE",
+  "configuration": {
+    "purpose": "SMOKE",
+    "pretrainedPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/ai-service/weights/yolov8n.pt",
+    "pretrainedSha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "pretrainedSourceVerified": true,
+    "pretrainedSource": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt",
+    "experimentRoot": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/experiments",
+    "epochs": 1,
+    "imageSize": 320,
+    "batch": 2,
+    "device": "cpu",
+    "cpuThreads": 2,
+    "seed": 42,
+    "patience": 5,
+    "selectionSplit": "val"
+  },
+  "bestSha256": "3289688b37bdbb12fecdda0ba56077f302b4718368add79402d8a6db8b2d6d20",
+  "lastSha256": "2dd73654158f3c75363ccc4ba6da518bd5dbdbc8139961493e6b29d9f39dc216",
+  "releaseStatus": "EXPERIMENTAL"
+}

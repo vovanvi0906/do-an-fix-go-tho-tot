@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-07T09:16:31.315301+00:00",
+  "catalogUnchanged": true,
+  "readOnlyBeforeAfter": true,
+  "catalogRowsVerified": 70,
+  "protectedFileHashesUnchanged": {
+    "ai-service/clip_classifier.py": "3b85e461d4335c9a2651e6aa84c4467949461d2c0ff50cf6e9a48a920e835c87",
+    "ai-service/main.py": "df1dad15c09df0999c9f8fc8a2d9ede1718cacff42ac900c0a36d8b3409ba915",
+    "ai-service/recommendation/target_matcher.py": "2500fd214424850bfbeff8f2e8c4ff14db70ceeddfc95f2e2e892003043edd1c",
+    "ai-service/weights/yolov8n-cls-fixgo.pt": "959d3e9823c55ae0948ce08d75261dca630678d22228404ae03dd4ee7dc7532d",
+    ".detector-data/models/fixgo-mc10-v2-experimental/best.pt": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+    ".detector-data/models/fixgo-mc10-stage2-v1-experimental/best.pt": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+    "customer-app/src/features/home/hooks/useAiScanFlow.ts": "efafcf241e71b5c7d0e2cd1c2b77057c26289825a837378abe28006204e94ae3",
+    "ai-service/face_core.py": "ec75d8dd36ab8d0a76684b958701c7f0a8452259a766675121c277993b4ae0cc",
+    "ai-service/face_pad.py": "36e5cc6562a9507e8b7365e3ba943d6d0ff4258ab1ce2124ba00e3ee06ac8dab",
+    "ai-service/face_test_app.py": "3f9368ed4bad0199bca457d5adcbe26974a422ec67b60a7b47c65cf617b119ef",
+    "ai-service/face_router.py": "985bb7717c7638dbbcf35c49ba761cf1e2faaa25dd39f85cdb7f56eb33cde353",
+    "ai-service/face_research_app.py": "c160272bb84a83c2bf6a57765dc23d50694c8cc53a9de3446852a836d51ec11f",
+    "ai-service/face_research.py": "4f24086f5912534e6f2869d72b1ddb28cce71858faa79944745a283eddedf71b",
+    "ai-service/face_app.py": "227dd5bbe4c39e9234fbabbb55b15a7f0af2a9724756bc1c280efffc12587d72",
+    "ai-service/face_models.py": "834691c0885bd87a8439ded5056573a057b0081e2c6ff55b069f154a326d9d0d"
+  },
+  "metricValuesRecomputed": 30,
+  "referenceCalibrationEvaluationIdHashAuthorOverlap": 0,
+  "cropDhashCrossRolePairs": 0,
+  "protectedHoldoutPixelsOpenedByThisValidator": false,
+  "newTrainingPerformed": false,
+  "dependencyRollbackVerified": {
+    "clip": true,
+    "ftfy": true,
+    "wcwidth": true
+  },
+  "trackedGitStatusUnchanged": true,
+  "servingHealth": {
+    "status": "online",
+    "clip": true,
+    "objectDetector": {
+      "status": "EXPERIMENTAL_PREVIEW",
+      "modelVersion": "fixgo-mc10-v2-experimental"
+    }
+  },
+  "diskFreeGiB": 7.654350280761719,
+  "diskReserveGiB": 6,
+  "scope": "Evidence consistency, not a production quality gate; no exhaustive full-frame labels"
+}

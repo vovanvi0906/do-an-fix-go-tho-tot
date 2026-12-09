@@ -1,0 +1,172 @@
+[
+  {
+    "path": "01-executive-summary.md",
+    "bytes_read": 6528,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "02-current-architecture.md",
+    "bytes_read": 5080,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "03-ai-model-inventory.md",
+    "bytes_read": 7092,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "04-business-flow.md",
+    "bytes_read": 7237,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "05-face-verification-evaluation.md",
+    "bytes_read": 6074,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "06-pad-current-status.md",
+    "bytes_read": 4797,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "07-biometric-security.md",
+    "bytes_read": 5914,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "08-integration-test-results.md",
+    "bytes_read": 6407,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "09-conference-feedback-mapping.md",
+    "bytes_read": 4175,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "10-limitations-and-blockers.md",
+    "bytes_read": 5003,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "11-improvement-roadmap.md",
+    "bytes_read": 5017,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "12-evidence-index.md",
+    "bytes_read": 8860,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "README.md",
+    "bytes_read": 3007,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "TASK-CHECKLIST.md",
+    "bytes_read": 3058,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/admin-tests.log",
+    "bytes_read": 230,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/audit-context.json",
+    "bytes_read": 250,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/backend-tests.log",
+    "bytes_read": 21974,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/evaluation-search.txt",
+    "bytes_read": 3939,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/face-file-inventory.txt",
+    "bytes_read": 15267,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/git-end.txt",
+    "bytes_read": 7476,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/git-start.txt",
+    "bytes_read": 7446,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/integrity-final.json",
+    "bytes_read": 526,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/local-config-redacted.json",
+    "bytes_read": 2380,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/order-tests-corrected.log",
+    "bytes_read": 378,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/order-tests.log",
+    "bytes_read": 610,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/python-face-tests.log",
+    "bytes_read": 8395,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/python-pad-tests.log",
+    "bytes_read": 3715,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/read-only-readiness.json",
+    "bytes_read": 182,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/real-model-smoke.json",
+    "bytes_read": 1782,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/real-model-smoke.log",
+    "bytes_read": 353,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/run-model-smoke.py",
+    "bytes_read": 3465,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/source-anchors.json",
+    "bytes_read": 38758,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/source-sha256-start.json",
+    "bytes_read": 37330,
+    "matches_audit_hash": true
+  },
+  {
+    "path": "evidence/worker-tests.log",
+    "bytes_read": 6233,
+    "matches_audit_hash": true
+  }
+]

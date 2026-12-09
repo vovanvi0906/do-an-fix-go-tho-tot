@@ -1,0 +1,52 @@
+{
+  "className": "junction_box",
+  "query": "junction box",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Raychem junction box",
+      "url": "https://universe.roboflow.com/defect-welding-l6iji/raychem-junction-box",
+      "type": "object-detection",
+      "classes": [
+        "damage",
+        "dent",
+        "powder coating"
+      ],
+      "classCount": 3,
+      "images": 187,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "junction",
+      "url": "https://universe.roboflow.com/king-1onbf/junction-xlpis",
+      "type": "object-detection",
+      "classes": [
+        "Crossroad",
+        "Roundabout",
+        "T-Junction"
+      ],
+      "classCount": 3,
+      "images": 4785,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "junction",
+      "url": "https://universe.roboflow.com/qq-kwjnk/junction-krybl",
+      "type": "object-detection",
+      "classes": [
+        "junction"
+      ],
+      "classCount": 1,
+      "images": 177,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    }
+  ]
+}

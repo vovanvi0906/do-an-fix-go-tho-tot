@@ -1,0 +1,66 @@
+{
+  "schema": "fixgo.targeted-ai-readiness.v1",
+  "scope": "RESEARCH_ONLY",
+  "status": "WORK_COMPLETED_WITH_QUALITY_AND_DEVICE_BLOCKERS",
+  "sourceCheckpoint": "../full-catalog-validation/checkpoint.json",
+  "phases": [
+    {
+      "phase": "01",
+      "status": "DONE",
+      "evidence": "Descriptive failure analysis from frozen predictions; no final-test inference"
+    },
+    {
+      "phase": "02",
+      "status": "PARTIAL_BLOCKED",
+      "evidence": "Exact19 gaps; bounded3 source queries, one AC reference added;19 still lack test"
+    },
+    {
+      "phase": "03",
+      "status": "DONE",
+      "evidence": "All70 audited;66 insufficient evidence,4 manual; gate unchanged"
+    },
+    {
+      "phase": "04",
+      "status": "DONE_DEVELOPMENT_ONLY",
+      "evidence": "Real calibration framing ablation; letterbox rejected; native candidate locked"
+    },
+    {
+      "phase": "05",
+      "status": "DONE_HISTORICAL_RECOMPUTATION",
+      "evidence": "A/B/C metrics separated; no new independent benchmark"
+    },
+    {
+      "phase": "06",
+      "status": "DONE",
+      "evidence": "Evidence-backed decision for70 targets; no training class justified"
+    },
+    {
+      "phase": "07",
+      "status": "PREPARED_ACTIVATION_BLOCKED",
+      "evidence": "Pure adapter/config/tests; default false, no serving import/route"
+    },
+    {
+      "phase": "08",
+      "status": "DONE_WITH_DEVICE_LIMITS",
+      "evidence": "116 software tests; TypeScript;350 immutable inputs; real calibration inference; no phone/HTTP comparison"
+    },
+    {
+      "phase": "09",
+      "status": "DONE",
+      "evidence": "Coverage, evidence, handover and checkpoint updated in this continuation version"
+    }
+  ],
+  "summary": "evidence/results-summary.json",
+  "candidateLock": "evidence/candidate-lock.json",
+  "blockers": [
+    "Every visual target has <30 independent positive test samples",
+    "Accepted precision, coverage and accepted availability below unchanged gate",
+    "No fresh independent test pool; owner adjudication and device lineage incomplete",
+    "Full-catalog internal activation prohibited under current quality/data policy",
+    "No phone, HTTP comparison, E2E latency or load evidence"
+  ],
+  "nextDecision": "Keep current serving and manual fallback; no training or further broad collection. Full-catalog activation requires fresh evidence and policy gate review.",
+  "independentTestUsedForTuning": false,
+  "existingArtifactsPreserved": true,
+  "minimumDiskReserveGiB": 6
+}

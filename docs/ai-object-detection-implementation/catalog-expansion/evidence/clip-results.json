@@ -1,0 +1,6419 @@
+{
+  "fullFrameTargetPresence": [
+    {
+      "id": "bba20806674cede8",
+      "role": "calibration",
+      "expected": "may-pha-ca-phe-am-sieu-toc",
+      "rawTop3": [
+        "may-pha-ca-phe-am-sieu-toc",
+        "may-xay-may-ep-may-danh-trung",
+        "noi-com-dien-noi-ap-suat-dien"
+      ],
+      "negative": false
+    },
+    {
+      "id": "d39ad8f98ceb04ee",
+      "role": "calibration",
+      "expected": "may-pha-ca-phe-am-sieu-toc",
+      "rawTop3": [
+        "may-pha-ca-phe-am-sieu-toc",
+        "may-xay-may-ep-may-danh-trung",
+        "noi-com-dien-noi-ap-suat-dien"
+      ],
+      "negative": false
+    },
+    {
+      "id": "10fb73ee47a33a83",
+      "role": "calibration",
+      "expected": "bep-gas-bep-gas-am",
+      "rawTop3": [
+        "may-pha-ca-phe-am-sieu-toc",
+        "bep-tu-bep-hong-ngoai",
+        "bep-gas-bep-gas-am"
+      ],
+      "negative": false
+    },
+    {
+      "id": "88269e4e82af0450",
+      "role": "calibration",
+      "expected": "bong-den-den-led",
+      "rawTop3": [
+        "den-trang-tri-den-chum",
+        "den-ngoai-troi-san-vuon",
+        "bong-den-den-led"
+      ],
+      "negative": false
+    },
+    {
+      "id": "8ec72435b470128e",
+      "role": "calibration",
+      "expected": "bong-den-den-led",
+      "rawTop3": [
+        "bong-den-den-led",
+        "den-ngoai-troi-san-vuon",
+        "cam-bien-thiet-bi-tu-dong"
+      ],
+      "negative": false
+    },
+    {
+      "id": "b71b30e84967fdbd",
+      "role": "calibration",
+      "expected": "cong-tac-dien",
+      "rawTop3": [
+        "cong-tac-dien",
+        "o-cam-dien",
+        "o-cam-thong-minh-hen-gio"
+      ],
+      "negative": false
+    },
+    {
+      "id": "4c8d29126f5f6154",
+      "role": "calibration",
+      "expected": "cay-canh-chau-cay",
+      "rawTop3": [
+        "cay-canh-chau-cay",
+        "quat-dien-quat-dung-quat-ban",
+        "den-ngoai-troi-san-vuon"
+      ],
+      "negative": false
+    },
+    {
+      "id": "18b50c75f51f1d6c",
+      "role": "calibration",
+      "expected": "cay-canh-chau-cay",
+      "rawTop3": [
+        "cay-canh-chau-cay",
+        "tham-co-bai-co",
+        "cay-bong-mat-cay-lon"
+      ],
+      "negative": false
+    },
+    {
+      "id": "9d22b143ebbbb5c5",
+      "role": "calibration",
+      "expected": "sofa-nem-tham-rem",
+      "rawTop3": [
+        "cua-kinh-cua-so-ban-cong",
+        "may-lanh-dieu-hoa",
+        "tu-dien-bang-dien"
+      ],
+      "negative": false
+    },
+    {
+      "id": "a69949b51e300ed8",
+      "role": "calibration",
+      "expected": "sofa-nem-tham-rem",
+      "rawTop3": [
+        "van-phong-cua-hang",
+        "san-nha-tuong-tran-noi-that",
+        "den-trang-tri-den-chum"
+      ],
+      "negative": false
+    },
+    {
+      "id": "4babec5c7441cf9a",
+      "role": "calibration",
+      "expected": "cua-kinh-cua-so-ban-cong",
+      "rawTop3": [
+        "lo-vi-song",
+        "cam-bien-thiet-bi-tu-dong",
+        "may-loc-khong-khi-may-hut-am"
+      ],
+      "negative": false
+    },
+    {
+      "id": "53656964f20fb288",
+      "role": "calibration",
+      "expected": "cay-bong-mat-cay-lon",
+      "rawTop3": [
+        "may-loc-khong-khi-may-hut-am",
+        "quat-tran-quat-treo-tuong",
+        "cay-bong-mat-cay-lon"
+      ],
+      "negative": false
+    },
+    {
+      "id": "2ccf2343d8d6b899",
+      "role": "calibration",
+      "expected": "cay-bong-mat-cay-lon",
+      "rawTop3": [
+        "may-nuoc-uong-nong-lanh",
+        "quat-dien-quat-dung-quat-ban",
+        "san-nha-tuong-tran-noi-that"
+      ],
+      "negative": false
+    },
+    {
+      "id": "074524fc2d1b38c5",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "ban-ui-ban-la-hoi-nuoc",
+        "may-loc-khong-khi-may-hut-am",
+        "may-say-quan-ao"
+      ],
+      "negative": true
+    },
+    {
+      "id": "f4d85ca24e0d2d5c",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "lo-vi-song",
+        "may-loc-khong-khi-may-hut-am",
+        "tham-co-bai-co"
+      ],
+      "negative": true
+    },
+    {
+      "id": "93d9a890f082e9e8",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "tham-co-bai-co",
+        "may-say-quan-ao",
+        "tu-lanh-tu-lanh-side-by-side"
+      ],
+      "negative": true
+    },
+    {
+      "id": "8b6ac601acee807e",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "tham-co-bai-co",
+        "may-say-quan-ao",
+        "tiep-dia-chong-set"
+      ],
+      "negative": true
+    },
+    {
+      "id": "5ec353bbf3a3f2f5",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "cam-bien-thiet-bi-tu-dong",
+        "cay-bong-mat-cay-lon",
+        "cua-kinh-cua-so-ban-cong"
+      ],
+      "negative": true
+    },
+    {
+      "id": "7c448c53f405f135",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "tham-co-bai-co",
+        "hang-rao-cay-bon-hoa-vuon-rau",
+        "den-ngoai-troi-san-vuon"
+      ],
+      "negative": true
+    },
+    {
+      "id": "662bf0ac81e57758",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "tiep-dia-chong-set",
+        "ban-ui-ban-la-hoi-nuoc",
+        "may-bom-nuoc-phan-dien"
+      ],
+      "negative": true
+    },
+    {
+      "id": "0ee38e79c504fe1c",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "he-thong-tuoi-san-vuon-tong-the",
+        "tiep-dia-chong-set",
+        "may-say-quan-ao"
+      ],
+      "negative": true
+    },
+    {
+      "id": "e8764046138cd63b",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "lo-vi-song",
+        "on-ap-ups-bo-luu-dien",
+        "tu-dong-tu-mat"
+      ],
+      "negative": true
+    },
+    {
+      "id": "8b031007bf62947a",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "lo-vi-song",
+        "may-loc-khong-khi-may-hut-am",
+        "tu-lanh-tu-lanh-side-by-side"
+      ],
+      "negative": true
+    },
+    {
+      "id": "5339d7acea25b7ed",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "khu-vuc-bep-thiet-bi-bep-ben-ngoai",
+        "may-rua-chen-may-rua-bat",
+        "tu-lanh-tu-lanh-side-by-side"
+      ],
+      "negative": true
+    },
+    {
+      "id": "14be91e9e9170798",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "lo-vi-song",
+        "thiet-bi-do-dien-cong-to-dien",
+        "cong-tac-thong-minh-relay"
+      ],
+      "negative": true
+    },
+    {
+      "id": "b0a6eb74f9722e8b",
+      "role": "calibration",
+      "expected": null,
+      "rawTop3": [
+        "lo-vi-song",
+        "o-cam-thong-minh-hen-gio",
+        "tu-lanh-tu-lanh-side-by-side"
+      ],
+      "negative": true
+    },
+    {
+      "id": "1e2c50b991a82ee8",
+      "role": "evaluation",
+      "expected": "may-pha-ca-phe-am-sieu-toc",
+      "rawTop3": [
+        "may-pha-ca-phe-am-sieu-toc",
+        "may-xay-may-ep-may-danh-trung",
+        "may-loc-nuoc-ro-nano"
+      ],
+      "negative": false
+    },
+    {
+      "id": "aa9b35d1bee25627",
+      "role": "evaluation",
+      "expected": "may-pha-ca-phe-am-sieu-toc",
+      "rawTop3": [
+        "may-pha-ca-phe-am-sieu-toc",
+        "may-nuoc-uong-nong-lanh",
+        "may-loc-nuoc-ro-nano"
+      ],
+      "negative": false
+    },
+    {
+      "id": "460475ca9d34e13e",
+      "role": "evaluation",
+      "expected": "may-pha-ca-phe-am-sieu-toc",
+      "rawTop3": [
+        "may-pha-ca-phe-am-sieu-toc",
+        "may-xay-may-ep-may-danh-trung",
+        "may-rua-chen-may-rua-bat"
+      ],
+      "negative": false
+    },
+    {
+      "id": "bef1d1b7146ead5d",
+      "role": "evaluation",
+      "expected": "bep-gas-bep-gas-am",
+      "rawTop3": [
+        "bep-tu-bep-hong-ngoai",
+        "lo-nuong-noi-chien-khong-dau",
+        "bep-gas-bep-gas-am"
+      ],
+      "negative": false
+    },
+    {
+      "id": "13959d4be0ed2e5e",
+      "role": "evaluation",
+      "expected": "lo-nuong-noi-chien-khong-dau",
+      "rawTop3": [
+        "lo-nuong-noi-chien-khong-dau",
+        "tu-dong-tu-mat",
+        "may-nuoc-uong-nong-lanh"
+      ],
+      "negative": false
+    },
+    {
+      "id": "258d4b14b0a13e52",
+      "role": "evaluation",
+      "expected": "lo-nuong-noi-chien-khong-dau",
+      "rawTop3": [
+        "bep-gas-bep-gas-am",
+        "bep-tu-bep-hong-ngoai",
+        "lo-nuong-noi-chien-khong-dau"
+      ],
+      "negative": false
+    },
+    {
+      "id": "688b68d6f8fdb47c",
+      "role": "evaluation",
+      "expected": "bong-den-den-led",
+      "rawTop3": [
+        "bong-den-den-led",
+        "den-ngoai-troi-san-vuon",
+        "cam-bien-thiet-bi-tu-dong"
+      ],
+      "negative": false
+    },
+    {
+      "id": "62596926e01e5398",
+      "role": "evaluation",
+      "expected": "bong-den-den-led",
+      "rawTop3": [
+        "bong-den-den-led",
+        "den-trang-tri-den-chum",
+        "den-su-co-den-thoat-hiem"
+      ],
+      "negative": false
+    },
+    {
+      "id": "803f1fb3af0e2309",
+      "role": "evaluation",
+      "expected": "cong-tac-dien",
+      "rawTop3": [
+        "cong-tac-dien",
+        "o-cam-dien",
+        "o-cam-thong-minh-hen-gio"
+      ],
+      "negative": false
+    },
+    {
+      "id": "acbde44d15c33442",
+      "role": "evaluation",
+      "expected": "cay-canh-chau-cay",
+      "rawTop3": [
+        "tham-co-bai-co",
+        "he-thong-tuoi-san-vuon-tong-the",
+        "cay-canh-chau-cay"
+      ],
+      "negative": false
+    },
+    {
+      "id": "64685fb20bec41db",
+      "role": "evaluation",
+      "expected": "cay-canh-chau-cay",
+      "rawTop3": [
+        "cay-canh-chau-cay",
+        "hang-rao-cay-bon-hoa-vuon-rau",
+        "he-thong-tuoi-san-vuon-tong-the"
+      ],
+      "negative": false
+    },
+    {
+      "id": "e538d42a14bc07ca",
+      "role": "evaluation",
+      "expected": "sofa-nem-tham-rem",
+      "rawTop3": [
+        "cua-kinh-cua-so-ban-cong",
+        "may-lanh-dieu-hoa",
+        "quat-dien-quat-dung-quat-ban"
+      ],
+      "negative": false
+    },
+    {
+      "id": "b965c3310317652e",
+      "role": "evaluation",
+      "expected": "sofa-nem-tham-rem",
+      "rawTop3": [
+        "sofa-nem-tham-rem",
+        "cua-kinh-cua-so-ban-cong",
+        "quat-dien-quat-dung-quat-ban"
+      ],
+      "negative": false
+    },
+    {
+      "id": "d529a2f765685e11",
+      "role": "evaluation",
+      "expected": "sofa-nem-tham-rem",
+      "rawTop3": [
+        "cua-kinh-cua-so-ban-cong",
+        "sofa-nem-tham-rem",
+        "san-nha-tuong-tran-noi-that"
+      ],
+      "negative": false
+    },
+    {
+      "id": "2cf07a7afa4af69b",
+      "role": "evaluation",
+      "expected": "cua-kinh-cua-so-ban-cong",
+      "rawTop3": [
+        "nha-o-can-ho",
+        "san-nha-tuong-tran-noi-that",
+        "van-phong-cua-hang"
+      ],
+      "negative": false
+    },
+    {
+      "id": "64169d255fb97579",
+      "role": "evaluation",
+      "expected": "cay-bong-mat-cay-lon",
+      "rawTop3": [
+        "he-thong-tuoi-san-vuon-tong-the",
+        "voi-nuoc-voi-sen",
+        "bon-nuoc-may-bom-phao-nuoc"
+      ],
+      "negative": false
+    },
+    {
+      "id": "7b082f7da69e2859",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "tham-co-bai-co",
+        "may-loc-khong-khi-may-hut-am",
+        "cam-bien-thiet-bi-tu-dong"
+      ],
+      "negative": true
+    },
+    {
+      "id": "d6d0e2cb7dfdc556",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "sofa-nem-tham-rem",
+        "may-loc-khong-khi-may-hut-am",
+        "ban-ui-ban-la-hoi-nuoc"
+      ],
+      "negative": true
+    },
+    {
+      "id": "a23c8951dc4fe78a",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "o-cam-thong-minh-hen-gio",
+        "may-loc-khong-khi-may-hut-am",
+        "may-hut-bui-robot-hut-bui"
+      ],
+      "negative": true
+    },
+    {
+      "id": "6734c320b449681f",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "may-loc-khong-khi-may-hut-am",
+        "may-hut-bui-robot-hut-bui",
+        "cua-kinh-cua-so-ban-cong"
+      ],
+      "negative": true
+    },
+    {
+      "id": "176d2c39513a0d6a",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "sofa-nem-tham-rem",
+        "may-loc-khong-khi-may-hut-am",
+        "may-hut-bui-robot-hut-bui"
+      ],
+      "negative": true
+    },
+    {
+      "id": "64a73e4068f7238e",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "may-loc-khong-khi-may-hut-am",
+        "cam-bien-thiet-bi-tu-dong",
+        "tiep-dia-chong-set"
+      ],
+      "negative": true
+    },
+    {
+      "id": "439a120a7bc6a73d",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "quat-dien-quat-dung-quat-ban",
+        "may-loc-khong-khi-may-hut-am",
+        "cam-bien-thiet-bi-tu-dong"
+      ],
+      "negative": true
+    },
+    {
+      "id": "aa085b73c1df05f1",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "cam-bien-thiet-bi-tu-dong",
+        "quat-dien-quat-dung-quat-ban",
+        "tiep-dia-chong-set"
+      ],
+      "negative": true
+    },
+    {
+      "id": "ad9059a0b496feeb",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "cam-bien-thiet-bi-tu-dong",
+        "may-loc-khong-khi-may-hut-am",
+        "tiep-dia-chong-set"
+      ],
+      "negative": true
+    },
+    {
+      "id": "a05995ab9ab9f534",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "cua-kinh-cua-so-ban-cong",
+        "tiep-dia-chong-set",
+        "tham-co-bai-co"
+      ],
+      "negative": true
+    },
+    {
+      "id": "d37f32ac947f41ed",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "cua-kinh-cua-so-ban-cong",
+        "tiep-dia-chong-set",
+        "tham-co-bai-co"
+      ],
+      "negative": true
+    },
+    {
+      "id": "bfe2b5e1d62a4968",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "cua-kinh-cua-so-ban-cong",
+        "tiep-dia-chong-set",
+        "cam-bien-thiet-bi-tu-dong"
+      ],
+      "negative": true
+    },
+    {
+      "id": "ed451f022b96c25d",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "may-loc-khong-khi-may-hut-am",
+        "nguon-dien-adapter-bo-nguon",
+        "may-loc-nuoc-ro-nano"
+      ],
+      "negative": true
+    },
+    {
+      "id": "dbcf1866b9c54b9c",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "cam-bien-thiet-bi-tu-dong",
+        "cong-tac-thong-minh-relay",
+        "may-xay-may-ep-may-danh-trung"
+      ],
+      "negative": true
+    },
+    {
+      "id": "bc052e81ba63c54b",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "den-su-co-den-thoat-hiem",
+        "o-cam-thong-minh-hen-gio",
+        "cong-tac-dien"
+      ],
+      "negative": true
+    },
+    {
+      "id": "ee3d2c89a8ff0ce4",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "den-su-co-den-thoat-hiem",
+        "cong-tac-dien",
+        "cong-tac-thong-minh-relay"
+      ],
+      "negative": true
+    },
+    {
+      "id": "defb4911c2df3880",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "den-su-co-den-thoat-hiem",
+        "lo-vi-song",
+        "cam-bien-thiet-bi-tu-dong"
+      ],
+      "negative": true
+    },
+    {
+      "id": "cf5a7db2da4df56c",
+      "role": "evaluation",
+      "expected": null,
+      "rawTop3": [
+        "lo-vi-song",
+        "den-su-co-den-thoat-hiem",
+        "o-cam-dien"
+      ],
+      "negative": true
+    }
+  ],
+  "CLIP_full66_candidates": {
+    "policy": {
+      "threshold": 0.2,
+      "margin": 0,
+      "selectionSplit": "calibration",
+      "selectionObjective": "existing .20 cosine; candidates no margin, selection .01 margin"
+    },
+    "evaluation": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.8125,
+      "top1": 0.625,
+      "top3": 0.8125,
+      "unknownRejection": 0.4444444444444444,
+      "falseSuggestionImageRate": 0.7647058823529411,
+      "positiveCoverage": 1.0,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.51078056256451,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "sharedUniverseEvaluation": {
+      "positiveImages": 12,
+      "oodImages": 18,
+      "rawTop1": 0.75,
+      "rawTop3": 0.9166666666666666,
+      "top1": 0.75,
+      "top3": 0.9166666666666666,
+      "unknownRejection": 0.4444444444444444,
+      "falseSuggestionImageRate": 0.7333333333333333,
+      "positiveCoverage": 1.0,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 62.22178636914274,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "perTarget": {
+      "may-pha-ca-phe-am-sieu-toc": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.6666666666666666,
+        "rawTop3": 1.0,
+        "top1": 0.6666666666666666,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 55.04224133134509,
+        "latencyP95Ms": 56.3244289951399
+      },
+      "may-rua-chen-may-rua-bat": {
+        "positiveImages": 0,
+        "oodImages": 0,
+        "rawTop1": null,
+        "rawTop3": null,
+        "top1": null,
+        "top3": null,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": null,
+        "positiveCoverage": null,
+        "mappingCorrectness": null,
+        "latencyMeanMs": null,
+        "latencyP95Ms": null
+      },
+      "bong-den-den-led": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.5,
+        "rawTop3": 0.5,
+        "top1": 0.5,
+        "top3": 0.5,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.23318249813747,
+        "latencyP95Ms": 54.998297011479735
+      },
+      "cong-tac-dien": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.480727994814515,
+        "latencyP95Ms": 54.480727994814515
+      },
+      "cay-canh-chau-cay": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.5,
+        "rawTop3": 1.0,
+        "top1": 0.5,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.210386995691806,
+        "latencyP95Ms": 55.22231801296584
+      },
+      "sofa-nem-tham-rem": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 116.15219700615853,
+        "latencyP95Ms": 234.55264497897588
+      },
+      "cay-bong-mat-cay-lon": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 76.12178899580613,
+        "latencyP95Ms": 76.12178899580613
+      }
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.692831996362656,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.70356101472862,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 59.01629402069375,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "bep-tu-bep-hong-ngoai"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "bep-tu-bep-hong-ngoai"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 56.97798798792064,
+        "raw": [
+          "den-trang-tri-den-chum",
+          "den-ngoai-troi-san-vuon",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "den-trang-tri-den-chum",
+          "den-ngoai-troi-san-vuon",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 61.08503497671336,
+        "raw": [
+          "bong-den-den-led",
+          "den-ngoai-troi-san-vuon",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "den-ngoai-troi-san-vuon",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 57.9359479888808,
+        "raw": [
+          "o-cam-dien",
+          "cong-tac-dien",
+          "hop-noi-dien-hop-ky-thuat"
+        ],
+        "accepted": [
+          "o-cam-dien",
+          "cong-tac-dien",
+          "hop-noi-dien-hop-ky-thuat"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.79075503232889,
+        "raw": [
+          "cay-canh-chau-cay",
+          "tiep-dia-chong-set",
+          "bon-nuoc-may-bom-phao-nuoc"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "tiep-dia-chong-set",
+          "bon-nuoc-may-bom-phao-nuoc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.48882700572722,
+        "raw": [
+          "cay-canh-chau-cay",
+          "tham-co-bai-co",
+          "he-thong-tuoi-san-vuon-tong-the"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "tham-co-bai-co",
+          "he-thong-tuoi-san-vuon-tong-the"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 57.492611987981945,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "sofa-nem-tham-rem",
+          "may-lanh-dieu-hoa"
+        ],
+        "accepted": [
+          "cua-kinh-cua-so-ban-cong",
+          "sofa-nem-tham-rem",
+          "may-lanh-dieu-hoa"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 56.91387798287906,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "sofa-nem-tham-rem",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "accepted": [
+          "cua-kinh-cua-so-ban-cong",
+          "sofa-nem-tham-rem",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 56.70481998822652,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "accepted": [
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 56.75717396661639,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cam-bien-thiet-bi-tu-dong",
+          "quat-tran-quat-treo-tuong"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "cam-bien-thiet-bi-tu-dong",
+          "quat-tran-quat-treo-tuong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 58.640026953071356,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "san-nha-tuong-tran-noi-that",
+          "may-nuoc-uong-nong-lanh"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "san-nha-tuong-tran-noi-that",
+          "may-nuoc-uong-nong-lanh"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.65384902083315,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "lo-vi-song"
+        ],
+        "accepted": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "lo-vi-song"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.83699101489037,
+        "raw": [
+          "lo-vi-song",
+          "cua-kinh-cua-so-ban-cong",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.97532998258248,
+        "raw": [
+          "tham-co-bai-co",
+          "may-rua-chen-may-rua-bat",
+          "may-say-quan-ao"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.467079991009086,
+        "raw": [
+          "tham-co-bai-co",
+          "ban-ui-ban-la-hoi-nuoc",
+          "may-say-quan-ao"
+        ],
+        "accepted": [
+          "tham-co-bai-co"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.764085999224335,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "quat-dien-quat-dung-quat-ban",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "quat-dien-quat-dung-quat-ban",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 77.03392600524239,
+        "raw": [
+          "tham-co-bai-co",
+          "may-loc-nuoc-ro-nano",
+          "hang-rao-cay-bon-hoa-vuon-rau"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.52121000154875,
+        "raw": [
+          "tiep-dia-chong-set",
+          "ban-ui-ban-la-hoi-nuoc",
+          "may-bom-nuoc-phan-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.33616397972219,
+        "raw": [
+          "ban-ui-ban-la-hoi-nuoc",
+          "he-thong-tuoi-san-vuon-tong-the",
+          "may-say-quan-ao"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.97104298369959,
+        "raw": [
+          "lo-vi-song",
+          "cam-bien-thiet-bi-tu-dong",
+          "cong-tac-thong-minh-relay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.259824013570324,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "tu-lanh-tu-lanh-side-by-side",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.299039020203054,
+        "raw": [
+          "lo-vi-song",
+          "may-rua-chen-may-rua-bat",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [
+          "lo-vi-song",
+          "may-rua-chen-may-rua-bat",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.59252101718448,
+        "raw": [
+          "cong-tac-dien",
+          "dien-cua-cuon-cong-tu-dong",
+          "lo-vi-song"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.85977898933925,
+        "raw": [
+          "tu-lanh-tu-lanh-side-by-side",
+          "o-cam-thong-minh-hen-gio",
+          "lo-vi-song"
+        ],
+        "accepted": [
+          "tu-lanh-tu-lanh-side-by-side",
+          "o-cam-thong-minh-hen-gio",
+          "lo-vi-song"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.514518997166306,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "may-loc-nuoc-ro-nano"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "may-loc-nuoc-ro-nano"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.28777600172907,
+        "raw": [
+          "may-nuoc-uong-nong-lanh",
+          "lo-nuong-noi-chien-khong-dau",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "may-nuoc-uong-nong-lanh",
+          "lo-nuong-noi-chien-khong-dau",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.3244289951399,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 56.73008502344601,
+        "raw": [
+          "lo-nuong-noi-chien-khong-dau",
+          "bep-tu-bep-hong-ngoai",
+          "bep-gas-bep-gas-am"
+        ],
+        "accepted": [
+          "lo-nuong-noi-chien-khong-dau",
+          "bep-tu-bep-hong-ngoai",
+          "bep-gas-bep-gas-am"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.462487023556605,
+        "raw": [
+          "tu-dong-tu-mat",
+          "tu-lanh-tu-lanh-side-by-side",
+          "lo-vi-song"
+        ],
+        "accepted": [
+          "tu-dong-tu-mat",
+          "tu-lanh-tu-lanh-side-by-side",
+          "lo-vi-song"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.78012198000215,
+        "raw": [
+          "lo-vi-song",
+          "may-lanh-dieu-hoa",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "accepted": [
+          "lo-vi-song",
+          "may-lanh-dieu-hoa",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 53.4680679847952,
+        "raw": [
+          "den-ngoai-troi-san-vuon",
+          "den-su-co-den-thoat-hiem",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "accepted": [
+          "den-ngoai-troi-san-vuon",
+          "den-su-co-den-thoat-hiem",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 54.998297011479735,
+        "raw": [
+          "bong-den-den-led",
+          "den-trang-tri-den-chum",
+          "den-su-co-den-thoat-hiem"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "den-trang-tri-den-chum",
+          "den-su-co-den-thoat-hiem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 54.480727994814515,
+        "raw": [
+          "cong-tac-dien",
+          "o-cam-dien",
+          "o-cam-thong-minh-hen-gio"
+        ],
+        "accepted": [
+          "cong-tac-dien",
+          "o-cam-dien",
+          "o-cam-thong-minh-hen-gio"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 55.22231801296584,
+        "raw": [
+          "tham-co-bai-co",
+          "he-thong-tuoi-san-vuon-tong-the",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [
+          "tham-co-bai-co",
+          "he-thong-tuoi-san-vuon-tong-the",
+          "cay-canh-chau-cay"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 53.19845597841777,
+        "raw": [
+          "cay-canh-chau-cay",
+          "tham-co-bai-co",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "tham-co-bai-co",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 54.28695701994002,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cua-kinh-cua-so-ban-cong",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "cua-kinh-cua-so-ban-cong",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 234.55264497897588,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "may-say-quan-ao",
+          "san-nha-tuong-tran-noi-that"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "may-say-quan-ao",
+          "san-nha-tuong-tran-noi-that"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 59.616989019559696,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cua-kinh-cua-so-ban-cong",
+          "san-nha-tuong-tran-noi-that"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "cua-kinh-cua-so-ban-cong",
+          "san-nha-tuong-tran-noi-that"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 58.740254025906324,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "quat-dien-quat-dung-quat-ban",
+          "den-su-co-den-thoat-hiem"
+        ],
+        "accepted": [
+          "cua-kinh-cua-so-ban-cong",
+          "quat-dien-quat-dung-quat-ban",
+          "den-su-co-den-thoat-hiem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 76.12178899580613,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "tham-co-bai-co"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "tham-co-bai-co"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.58306402317248,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "tham-co-bai-co"
+        ],
+        "accepted": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "tham-co-bai-co"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.199734998401254,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.23708797711879,
+        "raw": [
+          "o-cam-thong-minh-hen-gio",
+          "may-loc-khong-khi-may-hut-am",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.32247800147161,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "cua-kinh-cua-so-ban-cong",
+          "may-hut-bui-robot-hut-bui"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.10789599409327,
+        "raw": [
+          "may-hut-bui-robot-hut-bui",
+          "may-loc-khong-khi-may-hut-am",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [
+          "may-hut-bui-robot-hut-bui",
+          "may-loc-khong-khi-may-hut-am",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.308733011363074,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "may-say-quan-ao",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.845128015382215,
+        "raw": [
+          "tiep-dia-chong-set",
+          "may-bom-nuoc-phan-dien",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [
+          "tiep-dia-chong-set",
+          "may-bom-nuoc-phan-dien",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.486261011334136,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "quat-dien-quat-dung-quat-ban",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [
+          "cam-bien-thiet-bi-tu-dong",
+          "quat-dien-quat-dung-quat-ban",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.909078986383975,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.28042998816818,
+        "raw": [
+          "tiep-dia-chong-set",
+          "cua-kinh-cua-so-ban-cong",
+          "day-dien-cap-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.21876399870962,
+        "raw": [
+          "tiep-dia-chong-set",
+          "cua-kinh-cua-so-ban-cong",
+          "tham-co-bai-co"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.73910002224147,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [
+          "cua-kinh-cua-so-ban-cong",
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.476175009971485,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "lo-vi-song",
+          "may-loc-nuoc-ro-nano"
+        ],
+        "accepted": [
+          "cam-bien-thiet-bi-tu-dong",
+          "lo-vi-song",
+          "may-loc-nuoc-ro-nano"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.086519005475566,
+        "raw": [
+          "bep-tu-bep-hong-ngoai",
+          "may-xay-may-ep-may-danh-trung",
+          "nguon-dien-adapter-bo-nguon"
+        ],
+        "accepted": [
+          "bep-tu-bep-hong-ngoai",
+          "may-xay-may-ep-may-danh-trung",
+          "nguon-dien-adapter-bo-nguon"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.92788801388815,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "o-cam-thong-minh-hen-gio",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "den-su-co-den-thoat-hiem",
+          "o-cam-thong-minh-hen-gio",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.59833398042247,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "cong-tac-thong-minh-relay",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [
+          "den-su-co-den-thoat-hiem",
+          "cong-tac-thong-minh-relay",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.570302025647834,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "lo-vi-song",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.68364602024667,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "lo-vi-song",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [
+          "den-su-co-den-thoat-hiem",
+          "lo-vi-song",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "mappingValid": true
+      }
+    ]
+  },
+  "CLIP_full66_selected": {
+    "policy": {
+      "threshold": 0.2,
+      "margin": 0.01,
+      "selectionSplit": "calibration",
+      "selectionObjective": "existing .20 cosine; candidates no margin, selection .01 margin"
+    },
+    "evaluation": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.8125,
+      "top1": 0.5625,
+      "top3": 0.5625,
+      "unknownRejection": 0.8888888888888888,
+      "falseSuggestionImageRate": 0.08823529411764706,
+      "positiveCoverage": 0.625,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.51078056256451,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "sharedUniverseEvaluation": {
+      "positiveImages": 12,
+      "oodImages": 18,
+      "rawTop1": 0.75,
+      "rawTop3": 0.9166666666666666,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "unknownRejection": 0.8888888888888888,
+      "falseSuggestionImageRate": 0.06666666666666667,
+      "positiveCoverage": 0.6666666666666666,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 62.22178636914274,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "perTarget": {
+      "may-pha-ca-phe-am-sieu-toc": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.6666666666666666,
+        "rawTop3": 1.0,
+        "top1": 0.6666666666666666,
+        "top3": 0.6666666666666666,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.6666666666666666,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 55.04224133134509,
+        "latencyP95Ms": 56.3244289951399
+      },
+      "may-rua-chen-may-rua-bat": {
+        "positiveImages": 0,
+        "oodImages": 0,
+        "rawTop1": null,
+        "rawTop3": null,
+        "top1": null,
+        "top3": null,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": null,
+        "positiveCoverage": null,
+        "mappingCorrectness": null,
+        "latencyMeanMs": null,
+        "latencyP95Ms": null
+      },
+      "bong-den-den-led": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.5,
+        "rawTop3": 0.5,
+        "top1": 0.5,
+        "top3": 0.5,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.5,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.23318249813747,
+        "latencyP95Ms": 54.998297011479735
+      },
+      "cong-tac-dien": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.480727994814515,
+        "latencyP95Ms": 54.480727994814515
+      },
+      "cay-canh-chau-cay": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.5,
+        "rawTop3": 1.0,
+        "top1": 0.5,
+        "top3": 0.5,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.5,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.210386995691806,
+        "latencyP95Ms": 55.22231801296584
+      },
+      "sofa-nem-tham-rem": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.6666666666666666,
+        "top3": 0.6666666666666666,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.6666666666666666,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 116.15219700615853,
+        "latencyP95Ms": 234.55264497897588
+      },
+      "cay-bong-mat-cay-lon": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 76.12178899580613,
+        "latencyP95Ms": 76.12178899580613
+      }
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.692831996362656,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.70356101472862,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 59.01629402069375,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "bep-tu-bep-hong-ngoai"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 56.97798798792064,
+        "raw": [
+          "den-trang-tri-den-chum",
+          "den-ngoai-troi-san-vuon",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "den-trang-tri-den-chum"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 61.08503497671336,
+        "raw": [
+          "bong-den-den-led",
+          "den-ngoai-troi-san-vuon",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 57.9359479888808,
+        "raw": [
+          "o-cam-dien",
+          "cong-tac-dien",
+          "hop-noi-dien-hop-ky-thuat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.79075503232889,
+        "raw": [
+          "cay-canh-chau-cay",
+          "tiep-dia-chong-set",
+          "bon-nuoc-may-bom-phao-nuoc"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.48882700572722,
+        "raw": [
+          "cay-canh-chau-cay",
+          "tham-co-bai-co",
+          "he-thong-tuoi-san-vuon-tong-the"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 57.492611987981945,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "sofa-nem-tham-rem",
+          "may-lanh-dieu-hoa"
+        ],
+        "accepted": [
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 56.91387798287906,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "sofa-nem-tham-rem",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 56.70481998822652,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 56.75717396661639,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cam-bien-thiet-bi-tu-dong",
+          "quat-tran-quat-treo-tuong"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 58.640026953071356,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "san-nha-tuong-tran-noi-that",
+          "may-nuoc-uong-nong-lanh"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.65384902083315,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "lo-vi-song"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.83699101489037,
+        "raw": [
+          "lo-vi-song",
+          "cua-kinh-cua-so-ban-cong",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.97532998258248,
+        "raw": [
+          "tham-co-bai-co",
+          "may-rua-chen-may-rua-bat",
+          "may-say-quan-ao"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.467079991009086,
+        "raw": [
+          "tham-co-bai-co",
+          "ban-ui-ban-la-hoi-nuoc",
+          "may-say-quan-ao"
+        ],
+        "accepted": [
+          "tham-co-bai-co"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.764085999224335,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "quat-dien-quat-dung-quat-ban",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 77.03392600524239,
+        "raw": [
+          "tham-co-bai-co",
+          "may-loc-nuoc-ro-nano",
+          "hang-rao-cay-bon-hoa-vuon-rau"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.52121000154875,
+        "raw": [
+          "tiep-dia-chong-set",
+          "ban-ui-ban-la-hoi-nuoc",
+          "may-bom-nuoc-phan-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.33616397972219,
+        "raw": [
+          "ban-ui-ban-la-hoi-nuoc",
+          "he-thong-tuoi-san-vuon-tong-the",
+          "may-say-quan-ao"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.97104298369959,
+        "raw": [
+          "lo-vi-song",
+          "cam-bien-thiet-bi-tu-dong",
+          "cong-tac-thong-minh-relay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.259824013570324,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "tu-lanh-tu-lanh-side-by-side",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.299039020203054,
+        "raw": [
+          "lo-vi-song",
+          "may-rua-chen-may-rua-bat",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.59252101718448,
+        "raw": [
+          "cong-tac-dien",
+          "dien-cua-cuon-cong-tu-dong",
+          "lo-vi-song"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.85977898933925,
+        "raw": [
+          "tu-lanh-tu-lanh-side-by-side",
+          "o-cam-thong-minh-hen-gio",
+          "lo-vi-song"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.514518997166306,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "may-loc-nuoc-ro-nano"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.28777600172907,
+        "raw": [
+          "may-nuoc-uong-nong-lanh",
+          "lo-nuong-noi-chien-khong-dau",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.3244289951399,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-xay-may-ep-may-danh-trung",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 56.73008502344601,
+        "raw": [
+          "lo-nuong-noi-chien-khong-dau",
+          "bep-tu-bep-hong-ngoai",
+          "bep-gas-bep-gas-am"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.462487023556605,
+        "raw": [
+          "tu-dong-tu-mat",
+          "tu-lanh-tu-lanh-side-by-side",
+          "lo-vi-song"
+        ],
+        "accepted": [
+          "tu-dong-tu-mat"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.78012198000215,
+        "raw": [
+          "lo-vi-song",
+          "may-lanh-dieu-hoa",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 53.4680679847952,
+        "raw": [
+          "den-ngoai-troi-san-vuon",
+          "den-su-co-den-thoat-hiem",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 54.998297011479735,
+        "raw": [
+          "bong-den-den-led",
+          "den-trang-tri-den-chum",
+          "den-su-co-den-thoat-hiem"
+        ],
+        "accepted": [
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 54.480727994814515,
+        "raw": [
+          "cong-tac-dien",
+          "o-cam-dien",
+          "o-cam-thong-minh-hen-gio"
+        ],
+        "accepted": [
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 55.22231801296584,
+        "raw": [
+          "tham-co-bai-co",
+          "he-thong-tuoi-san-vuon-tong-the",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 53.19845597841777,
+        "raw": [
+          "cay-canh-chau-cay",
+          "tham-co-bai-co",
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 54.28695701994002,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cua-kinh-cua-so-ban-cong",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 234.55264497897588,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "may-say-quan-ao",
+          "san-nha-tuong-tran-noi-that"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 59.616989019559696,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cua-kinh-cua-so-ban-cong",
+          "san-nha-tuong-tran-noi-that"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 58.740254025906324,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "quat-dien-quat-dung-quat-ban",
+          "den-su-co-den-thoat-hiem"
+        ],
+        "accepted": [
+          "cua-kinh-cua-so-ban-cong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 76.12178899580613,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "tham-co-bai-co"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.58306402317248,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "tham-co-bai-co"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.199734998401254,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "ban-ui-ban-la-hoi-nuoc",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.23708797711879,
+        "raw": [
+          "o-cam-thong-minh-hen-gio",
+          "may-loc-khong-khi-may-hut-am",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.32247800147161,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "cua-kinh-cua-so-ban-cong",
+          "may-hut-bui-robot-hut-bui"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.10789599409327,
+        "raw": [
+          "may-hut-bui-robot-hut-bui",
+          "may-loc-khong-khi-may-hut-am",
+          "noi-com-dien-noi-ap-suat-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.308733011363074,
+        "raw": [
+          "may-loc-khong-khi-may-hut-am",
+          "may-say-quan-ao",
+          "ban-ui-ban-la-hoi-nuoc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.845128015382215,
+        "raw": [
+          "tiep-dia-chong-set",
+          "may-bom-nuoc-phan-dien",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.486261011334136,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "quat-dien-quat-dung-quat-ban",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.909078986383975,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am",
+          "quat-dien-quat-dung-quat-ban"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.28042998816818,
+        "raw": [
+          "tiep-dia-chong-set",
+          "cua-kinh-cua-so-ban-cong",
+          "day-dien-cap-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.21876399870962,
+        "raw": [
+          "tiep-dia-chong-set",
+          "cua-kinh-cua-so-ban-cong",
+          "tham-co-bai-co"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.73910002224147,
+        "raw": [
+          "cua-kinh-cua-so-ban-cong",
+          "cam-bien-thiet-bi-tu-dong",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.476175009971485,
+        "raw": [
+          "cam-bien-thiet-bi-tu-dong",
+          "lo-vi-song",
+          "may-loc-nuoc-ro-nano"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.086519005475566,
+        "raw": [
+          "bep-tu-bep-hong-ngoai",
+          "may-xay-may-ep-may-danh-trung",
+          "nguon-dien-adapter-bo-nguon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.92788801388815,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "o-cam-thong-minh-hen-gio",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.59833398042247,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "cong-tac-thong-minh-relay",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [
+          "den-su-co-den-thoat-hiem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.570302025647834,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "lo-vi-song",
+          "cam-bien-thiet-bi-tu-dong"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.68364602024667,
+        "raw": [
+          "den-su-co-den-thoat-hiem",
+          "lo-vi-song",
+          "may-loc-khong-khi-may-hut-am"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      }
+    ]
+  },
+  "CLIP_shared_reference_universe": {
+    "policy": {
+      "threshold": 0.2,
+      "margin": 0.01,
+      "selectionSplit": "calibration",
+      "selectionObjective": "existing .20 cosine; candidates no margin, selection .01 margin"
+    },
+    "evaluation": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.75,
+      "rawTop3": 0.75,
+      "top1": 0.75,
+      "top3": 0.75,
+      "unknownRejection": 0.9444444444444444,
+      "falseSuggestionImageRate": 0.47058823529411764,
+      "positiveCoverage": 1.0,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.51078056256451,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "sharedUniverseEvaluation": {
+      "positiveImages": 12,
+      "oodImages": 18,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "unknownRejection": 0.9444444444444444,
+      "falseSuggestionImageRate": 0.4,
+      "positiveCoverage": 1.0,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 62.22178636914274,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "perTarget": {
+      "may-pha-ca-phe-am-sieu-toc": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 55.04224133134509,
+        "latencyP95Ms": 56.3244289951399
+      },
+      "may-rua-chen-may-rua-bat": {
+        "positiveImages": 0,
+        "oodImages": 0,
+        "rawTop1": null,
+        "rawTop3": null,
+        "top1": null,
+        "top3": null,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": null,
+        "positiveCoverage": null,
+        "mappingCorrectness": null,
+        "latencyMeanMs": null,
+        "latencyP95Ms": null
+      },
+      "bong-den-den-led": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.23318249813747,
+        "latencyP95Ms": 54.998297011479735
+      },
+      "cong-tac-dien": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.480727994814515,
+        "latencyP95Ms": 54.480727994814515
+      },
+      "cay-canh-chau-cay": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.210386995691806,
+        "latencyP95Ms": 55.22231801296584
+      },
+      "sofa-nem-tham-rem": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.6666666666666666,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 116.15219700615853,
+        "latencyP95Ms": 234.55264497897588
+      },
+      "cay-bong-mat-cay-lon": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 1.0,
+        "top3": 1.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 76.12178899580613,
+        "latencyP95Ms": 76.12178899580613
+      }
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.692831996362656,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.70356101472862,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 59.01629402069375,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 56.97798798792064,
+        "raw": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 61.08503497671336,
+        "raw": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 57.9359479888808,
+        "raw": [
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.79075503232889,
+        "raw": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.48882700572722,
+        "raw": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 57.492611987981945,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cong-tac-dien",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "cong-tac-dien",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 56.91387798287906,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 56.70481998822652,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 56.75717396661639,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 58.640026953071356,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.65384902083315,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.83699101489037,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.97532998258248,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.467079991009086,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.764085999224335,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 77.03392600524239,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.52121000154875,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "sofa-nem-tham-rem",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.33616397972219,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.97104298369959,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.259824013570324,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.299039020203054,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.59252101718448,
+        "raw": [
+          "cong-tac-dien",
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.85977898933925,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.514518997166306,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.28777600172907,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.3244289951399,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 56.73008502344601,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "may-rua-chen-may-rua-bat"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.462487023556605,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.78012198000215,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 53.4680679847952,
+        "raw": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 54.998297011479735,
+        "raw": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 54.480727994814515,
+        "raw": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 55.22231801296584,
+        "raw": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 53.19845597841777,
+        "raw": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 54.28695701994002,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 234.55264497897588,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 59.616989019559696,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 58.740254025906324,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "cong-tac-dien"
+        ],
+        "accepted": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "cong-tac-dien"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 76.12178899580613,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.58306402317248,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.199734998401254,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.23708797711879,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cong-tac-dien",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.32247800147161,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.10789599409327,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.308733011363074,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.845128015382215,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.486261011334136,
+        "raw": [
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.909078986383975,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.28042998816818,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.21876399870962,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.73910002224147,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "cong-tac-dien",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.476175009971485,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.086519005475566,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.92788801388815,
+        "raw": [
+          "cong-tac-dien",
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "cong-tac-dien",
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.59833398042247,
+        "raw": [
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.570302025647834,
+        "raw": [
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.68364602024667,
+        "raw": [
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      }
+    ]
+  },
+  "Hybrid": {
+    "policy": {
+      "threshold": 0.9,
+      "margin": 0.1,
+      "selectionSplit": "calibration",
+      "selectionObjective": "min OOD FP, then wrong top1, then maximize correct top1; conservative tie break"
+    },
+    "evaluation": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.75,
+      "top1": 0.0,
+      "top3": 0.0,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.0,
+      "positiveCoverage": 0.0,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 61.579764794099475,
+      "latencyP95Ms": 76.24217399279587
+    },
+    "sharedUniverseEvaluation": {
+      "positiveImages": 12,
+      "oodImages": 18,
+      "rawTop1": 0.8333333333333334,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.0,
+      "positiveCoverage": 0.0,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 62.291684699205994,
+      "latencyP95Ms": 76.24217399279587
+    },
+    "perTarget": {
+      "may-pha-ca-phe-am-sieu-toc": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.6666666666666666,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 55.1022796619994,
+        "latencyP95Ms": 56.40257499180734
+      },
+      "may-rua-chen-may-rua-bat": {
+        "positiveImages": 0,
+        "oodImages": 0,
+        "rawTop1": null,
+        "rawTop3": null,
+        "top1": null,
+        "top3": null,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": null,
+        "positiveCoverage": null,
+        "mappingCorrectness": null,
+        "latencyMeanMs": null,
+        "latencyP95Ms": null
+      },
+      "bong-den-den-led": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 54.28402899997309,
+        "latencyP95Ms": 55.04950802423991
+      },
+      "cong-tac-dien": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 54.530131979845464,
+        "latencyP95Ms": 54.530131979845464
+      },
+      "cay-canh-chau-cay": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 54.26358149270527,
+        "latencyP95Ms": 55.27211300795898
+      },
+      "sofa-nem-tham-rem": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 116.22347567269269,
+        "latencyP95Ms": 234.60549797164276
+      },
+      "cay-bong-mat-cay-lon": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 76.24217399279587,
+        "latencyP95Ms": 76.24217399279587
+      }
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.74632699042559,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.75600201357156,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 59.14017904433422,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 57.10364700644277,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 61.208764993352816,
+        "raw": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 58.0549789883662,
+        "raw": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.92309303069487,
+        "raw": [
+          "cay-canh-chau-cay",
+          "bong-den-den-led",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.60774001828395,
+        "raw": [
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 57.613006996689364,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 57.04062897711992,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 56.83228399720974,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 56.879429961554706,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 58.773215947439894,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.7829980251845,
+        "raw": [
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.961026039673015,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 58.103517978452146,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.58545298199169,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.88547100382857,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 77.15204200940207,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.63540400261991,
+        "raw": [
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.393165985355154,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.02270798711106,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.32728200685233,
+        "raw": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.35413102875464,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.64518902590498,
+        "raw": [
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.91090696887113,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.565497004659846,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.338766989530995,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.40257499180734,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 56.784057029290125,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.522955004358664,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.83271795674227,
+        "raw": [
+          "bong-den-den-led",
+          "may-rua-chen-may-rua-bat",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 53.518549975706264,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 55.04950802423991,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 54.530131979845464,
+        "raw": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 55.27211300795898,
+        "raw": [
+          "cay-canh-chau-cay",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 53.25504997745156,
+        "raw": [
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 54.38922700705007,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 234.60549797164276,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 59.675702039385214,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 58.82173203281127,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 76.24217399279587,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.70140200224705,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.31810400215909,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.289220970124006,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.380236997734755,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.158924001967534,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.357736993348226,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.89760300749913,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.536629002541304,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.97638398082927,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.33338597929105,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.27288999292068,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.807330023730174,
+        "raw": [
+          "bong-den-den-led",
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.53120301919989,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.20374801219441,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.979023007443175,
+        "raw": [
+          "cong-tac-dien",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.67006997484714,
+        "raw": [
+          "cong-tac-dien",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.685897026909515,
+        "raw": [
+          "bong-den-den-led",
+          "cong-tac-dien",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.805960019119084,
+        "raw": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      }
+    ]
+  },
+  "Visual_retrieval": {
+    "policy": {
+      "threshold": 0.8,
+      "margin": 0.05,
+      "selectionSplit": "calibration",
+      "selectionObjective": "min OOD FP, then wrong top1, then maximize correct top1; conservative tie break"
+    },
+    "evaluation": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.375,
+      "rawTop3": 0.625,
+      "top1": 0.125,
+      "top3": 0.125,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.058823529411764705,
+      "positiveCoverage": 0.25,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.52357408513233,
+      "latencyP95Ms": 76.15650800289586
+    },
+    "sharedUniverseEvaluation": {
+      "positiveImages": 12,
+      "oodImages": 18,
+      "rawTop1": 0.5,
+      "rawTop3": 0.8333333333333334,
+      "top1": 0.16666666666666666,
+      "top3": 0.16666666666666666,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.03333333333333333,
+      "positiveCoverage": 0.25,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 62.23505989764817,
+      "latencyP95Ms": 76.15650800289586
+    },
+    "perTarget": {
+      "may-pha-ca-phe-am-sieu-toc": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.3333333333333333,
+        "rawTop3": 0.6666666666666666,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 55.053550992549084,
+        "latencyP95Ms": 56.34906099294312
+      },
+      "may-rua-chen-may-rua-bat": {
+        "positiveImages": 0,
+        "oodImages": 0,
+        "rawTop1": null,
+        "rawTop3": null,
+        "top1": null,
+        "top3": null,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": null,
+        "positiveCoverage": null,
+        "mappingCorrectness": null,
+        "latencyMeanMs": null,
+        "latencyP95Ms": null
+      },
+      "bong-den-den-led": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.5,
+        "rawTop3": 1.0,
+        "top1": 0.5,
+        "top3": 0.5,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.5,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.23793400404975,
+        "latencyP95Ms": 55.00327402842231
+      },
+      "cong-tac-dien": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 54.48490197886713,
+        "latencyP95Ms": 54.48490197886713
+      },
+      "cay-canh-chau-cay": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.5,
+        "rawTop3": 1.0,
+        "top1": 0.5,
+        "top3": 0.5,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.5,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 54.207120003411546,
+        "latencyP95Ms": 55.22130100871436
+      },
+      "sofa-nem-tham-rem": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.6666666666666666,
+        "rawTop3": 1.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 116.16747099712181,
+        "latencyP95Ms": 234.55694896983914
+      },
+      "cay-bong-mat-cay-lon": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 1.0,
+        "positiveCoverage": 1.0,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 76.15650800289586,
+        "latencyP95Ms": 76.15650800289586
+      }
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.66302498825826,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.707042997004464,
+        "raw": [
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 59.05394404544495,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 57.017704006284475,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 61.12831900827587,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 57.97999899368733,
+        "raw": [
+          "cong-tac-dien",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.83896101638675,
+        "raw": [
+          "cay-canh-chau-cay",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 57.53140200977214,
+        "raw": [
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 57.53752400050871,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 56.96315999375656,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 56.743836001260206,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 56.794971984345466,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 58.69192097452469,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.7060130094178,
+        "raw": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.882268018554896,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 58.02856499212794,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.51072898460552,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.810290018096566,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 77.07647400093265,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.554462000960484,
+        "raw": [
+          "bong-den-den-led",
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.341852992773056,
+        "raw": [
+          "bong-den-den-led",
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.97724099364132,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.27775700809434,
+        "raw": [
+          "cong-tac-dien",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.305099019780755,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.59269802668132,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.86531797214411,
+        "raw": [
+          "cay-canh-chau-cay",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.518846998689696,
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc",
+          "may-rua-chen-may-rua-bat",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 54.29274498601444,
+        "raw": [
+          "bong-den-den-led",
+          "may-rua-chen-may-rua-bat",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "latencyMs": 56.34906099294312,
+        "raw": [
+          "bong-den-den-led",
+          "may-pha-ca-phe-am-sieu-toc",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "latencyMs": 56.737358012469485,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.473181982757524,
+        "raw": [
+          "may-rua-chen-may-rua-bat",
+          "cay-canh-chau-cay",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "latencyMs": 54.78678995859809,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 53.472593979677185,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "latencyMs": 55.00327402842231,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [
+          "bong-den-den-led"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "latencyMs": 54.48490197886713,
+        "raw": [
+          "cong-tac-dien",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 55.22130100871436,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "latencyMs": 53.19293899810873,
+        "raw": [
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "cay-canh-chau-cay"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 54.32312499033287,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 234.55694896983914,
+        "raw": [
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "latencyMs": 59.622339031193405,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "latencyMs": 58.75239201122895,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "latencyMs": 76.15650800289586,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [
+          "sofa-nem-tham-rem"
+        ],
+        "mappingValid": true
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.62799699045718,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 59.24275700817816,
+        "raw": [
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 52.242310979636386,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.31925498507917,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.11393300164491,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.312988980906084,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 53.85080201085657,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.49164300807752,
+        "raw": [
+          "bong-den-den-led",
+          "cay-canh-chau-cay",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 54.92563798907213,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "cay-canh-chau-cay",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.277985994005576,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.22430199198425,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.74475702107884,
+        "raw": [
+          "cay-bong-mat-cay-lon",
+          "bong-den-den-led",
+          "sofa-nem-tham-rem"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 55.476651003118604,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.127902993466705,
+        "raw": [
+          "sofa-nem-tham-rem",
+          "bong-den-den-led",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.92723300307989,
+        "raw": [
+          "cong-tac-dien",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 57.61113198241219,
+        "raw": [
+          "cong-tac-dien",
+          "sofa-nem-tham-rem",
+          "bong-den-den-led"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.60978000378236,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "cay-canh-chau-cay"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "latencyMs": 56.730144016910344,
+        "raw": [
+          "bong-den-den-led",
+          "sofa-nem-tham-rem",
+          "cong-tac-dien"
+        ],
+        "accepted": [],
+        "mappingValid": true
+      }
+    ]
+  },
+  "classificationCategoryOnly": {
+    "names": {
+      "0": "dien_lanh",
+      "1": "lam_vuon",
+      "2": "other_unclear",
+      "3": "sua_dien",
+      "4": "sua_nuoc",
+      "5": "thiet_bi"
+    },
+    "targetMetrics": null,
+    "reason": "6 category classes; no target head",
+    "evaluation": {
+      "accuracy": 0.4117647058823529,
+      "latencyMeanMs": 11.352655116591931
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 24.856968986568972
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 12.681141000939533
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 11.540766980033368
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "sua_dien",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.443345006322488
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "sua_dien",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 11.94106598268263
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "sua_dien",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 9.357681992696598
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 8.492480003042147
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 8.664755994686857
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 8.897466002963483
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 8.087816007900983
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 7.470776996342465
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.492195989470929
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 10.054598009446636
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 12.983419001102448
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 11.900327022885904
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 10.242164018563926
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 10.33406300120987
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 8.807167003396899
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 8.720578014617786
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 10.329910001019016
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 5.574954993790016
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 4.91004201467149
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "sua_nuoc",
+        "latencyMs": 7.416795997414738
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 4.754361987579614
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 7.829273003153503
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 8.638015016913414
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "lam_vuon",
+        "latencyMs": 7.397660985589027
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "thiet_bi",
+        "latencyMs": 7.52631199429743
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 7.931375002954155
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 7.768495997879654
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 5.896026996197179
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "thiet_bi",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 6.2303009908646345
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "sua_dien",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 4.7655790112912655
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "sua_dien",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 4.94845601497218
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "sua_dien",
+        "predictedCategory": "thiet_bi",
+        "latencyMs": 6.519813992781565
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 7.529688009526581
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 4.997749987524003
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 18.27717400738038
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 6.4833030046429485
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 12.19347698497586
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "giup_viec",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.0335179916583
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expectedCategory": "lam_vuon",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 119.82468600035645
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 11.619560013059527
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 9.740998008055612
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.63206699048169
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.281464000698179
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 6.922924017999321
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 6.482599012088031
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 5.5887750058900565
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 6.917094986420125
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 6.6931460169143975
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.021741999778897
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.803323998814449
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 7.268954999744892
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 4.9530069809407
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "sua_dien",
+        "latencyMs": 7.798593986080959
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 8.497133007040247
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "other_unclear",
+        "latencyMs": 14.452363975578919
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "thiet_bi",
+        "latencyMs": 11.096850008470938
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expectedCategory": "other_unclear",
+        "predictedCategory": "dien_lanh",
+        "latencyMs": 12.89605998317711
+      }
+    ]
+  },
+  "runtime": {
+    "maxRssKiB": 1418920,
+    "referenceUniverseSlugs": [
+      "may-pha-ca-phe-am-sieu-toc",
+      "may-rua-chen-may-rua-bat",
+      "bong-den-den-led",
+      "cong-tac-dien",
+      "cay-canh-chau-cay",
+      "sofa-nem-tham-rem",
+      "cay-bong-mat-cay-lon"
+    ],
+    "allCatalogVisualTargetCount": 66,
+    "wallSeconds": 12.501718712010188,
+    "torchThreads": 2,
+    "device": "cpu",
+    "diskFreeGiB": 7.700572967529297,
+    "modelLoadIncludedInLatency": false,
+    "firstInferenceIncluded": true,
+    "manifestSha256": "e11114ecd721dbc2029aef59758faf453af9e21a7e2580059a5b12a7123a32ed"
+  }
+}

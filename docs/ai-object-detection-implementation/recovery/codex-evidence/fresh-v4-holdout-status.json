@@ -1,0 +1,14 @@
+{
+  "schema": "fixgo.fresh_holdout_v4.status.v1",
+  "scope": "RESEARCH_ONLY",
+  "v3Status": "V3_SEALED_DO_NOT_REUSE",
+  "v3LockedPath": ".detector-data/fresh-independent-v3-locked.json",
+  "v3ImageCount": 529,
+  "v4Status": "RESERVED_CANDIDATE_POOL_ISOLATED_FROM_V2_TRAINING",
+  "v4ReservedPath": ".detector-data/v2-recovery-20261206/fresh-v4-reserved-candidates.json",
+  "v4ReservedCount": 24,
+  "v2ToV3OverlapCount": 0,
+  "v2ToV4OverlapCount": 0,
+  "modelInferencePerformedOnV3OrV4": false,
+  "nextMilestone": "After running V2 Colab GPU training, expand and visually lock independent V4 (>=50/class + OOD) prior to final release evaluation."
+}

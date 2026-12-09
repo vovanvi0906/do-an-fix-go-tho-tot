@@ -1,0 +1,86 @@
+{
+  "httpStatus": 200,
+  "imageId": "cc51ce301afb5595",
+  "result": {
+    "recognitionStatus": "RECOGNIZED",
+    "suggestedCategoryId": "sua-nuoc",
+    "suggestedCategoryName": "Sửa nước",
+    "suggestedTargetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+    "suggestedTargetName": "Vòi nước / Vòi sen",
+    "categoryCandidates": [
+      {
+        "id": "dien-lanh",
+        "slug": "dien-lanh",
+        "name": "Điện lạnh",
+        "confidence": 0.6367987394332886,
+        "provenance": "yolo_category_support_only"
+      },
+      {
+        "id": "sua-nuoc",
+        "slug": "sua-nuoc",
+        "name": "Sửa nước",
+        "confidence": 0.14666305482387543,
+        "provenance": "yolo_category_support_only"
+      }
+    ],
+    "targetCandidates": [
+      {
+        "targetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "targetName": "Vòi nước / Vòi sen",
+        "targetCategory": "sua-nuoc",
+        "similarity": 0.289346,
+        "detectionConfidence": null,
+        "detectionId": null,
+        "rankingScore": 0.289346,
+        "margin": 0.011550307273864746,
+        "comparisons": 66,
+        "provenance": "clip_global_cosine"
+      },
+      {
+        "targetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "targetName": "Lavabo / Chậu rửa / Bồn rửa",
+        "targetCategory": "sua-nuoc",
+        "similarity": 0.277795,
+        "detectionConfidence": null,
+        "detectionId": null,
+        "rankingScore": 0.277795,
+        "margin": null,
+        "comparisons": 66,
+        "provenance": "clip_global_cosine"
+      },
+      {
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "targetName": "Đường ống cấp / thoát nước",
+        "targetCategory": "sua-nuoc",
+        "similarity": 0.26962,
+        "detectionConfidence": null,
+        "detectionId": null,
+        "rankingScore": 0.26962,
+        "margin": null,
+        "comparisons": 66,
+        "provenance": "clip_global_cosine"
+      }
+    ],
+    "similarity": 0.289346,
+    "confidence": null,
+    "detectedLabels": [
+      "Vòi nước / Vòi sen"
+    ],
+    "requiresConfirmation": true,
+    "decision_source": "clip_global_cosine",
+    "engine": "model",
+    "model_version": "fixgo-object-v1",
+    "modelInfo": {
+      "objectRecognition": "CLIP ViT-B/32",
+      "categoryClassification": "YOLOv8n-cls FixGo",
+      "modelsLoaded": {
+        "clip": true,
+        "yoloClassifier": true
+      }
+    },
+    "recognitionSource": "clip_global_cosine",
+    "detectorSupportStatus": "DISABLED",
+    "detections": [],
+    "notes": "Xác nhận đối tượng để xem dịch vụ."
+  }
+}

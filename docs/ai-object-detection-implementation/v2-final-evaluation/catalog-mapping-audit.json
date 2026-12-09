@@ -1,0 +1,49 @@
+{
+  "schema": "fixgo.catalog-mapping-audit.v1",
+  "scope": "READ_ONLY_VERIFICATION",
+  "liveDatabaseVerified": true,
+  "databaseCounts": {
+    "serviceCategory": 6,
+    "activeServiceCategory": 6,
+    "serviceTarget": 70,
+    "activeServiceTarget": 70,
+    "visualTargets": 66,
+    "nonVisualTargets": 4,
+    "service": 693,
+    "activeService": 693
+  },
+  "categoryBreakdown": {
+    "sua-dien": 29,
+    "thiet-bi": 15,
+    "dien-lanh": 7,
+    "sua-nuoc": 7,
+    "giup-viec": 7,
+    "lam-vuon": 5
+  },
+  "yoloCoverage": {
+    "supportedClasses": 10,
+    "mappedActiveTargets": 10,
+    "unmappedCatalogVisualTargets": 56,
+    "mappedActiveServices": 119,
+    "percentageOfVisualCatalog": 0.1515,
+    "percentageOfServices": 0.1717,
+    "classToTargetServices": [
+      {"className": "air_conditioner", "targetSlug": "may-lanh-dieu-hoa", "activeServices": 17, "basePriceRangeVnd": [180000, 180000]},
+      {"className": "blender", "targetSlug": "may-xay-may-ep-may-danh-trung", "activeServices": 8, "basePriceRangeVnd": [120000, 120000]},
+      {"className": "ceiling_fan", "targetSlug": "quat-tran-quat-treo-tuong", "activeServices": 11, "basePriceRangeVnd": [100000, 100000]},
+      {"className": "faucet", "targetSlug": "voi-nuoc-voi-sen", "activeServices": 10, "basePriceRangeVnd": [150000, 150000]},
+      {"className": "microwave", "targetSlug": "lo-vi-song", "activeServices": 8, "basePriceRangeVnd": [120000, 120000]},
+      {"className": "power_outlet", "targetSlug": "o-cam-dien", "activeServices": 11, "basePriceRangeVnd": [100000, 100000]},
+      {"className": "refrigerator", "targetSlug": "tu-lanh-tu-lanh-side-by-side", "activeServices": 16, "basePriceRangeVnd": [180000, 180000]},
+      {"className": "sink", "targetSlug": "lavabo-chau-rua-bon-rua", "activeServices": 9, "basePriceRangeVnd": [150000, 150000]},
+      {"className": "toilet", "targetSlug": "bon-cau-ket-nuoc", "activeServices": 10, "basePriceRangeVnd": [150000, 150000]},
+      {"className": "washing_machine", "targetSlug": "may-giat-may-giat-say", "activeServices": 19, "basePriceRangeVnd": [180000, 180000]}
+    ]
+  },
+  "safetyGuardsVerified": {
+    "noFaultInference": true,
+    "noFabricatedServiceOrPrice": true,
+    "customerConfirmationAlwaysRequired": true,
+    "clipFullCatalogRequiredForRemaining56VisualTargets": true
+  }
+}

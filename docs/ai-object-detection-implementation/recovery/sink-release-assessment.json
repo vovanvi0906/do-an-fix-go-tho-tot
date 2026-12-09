@@ -1,0 +1,42 @@
+{
+  "acceptancePassed": false,
+  "releaseStatus": "EXPERIMENTAL",
+  "detectorActivation": "DISABLED",
+  "releaseBlockers": [
+    "METRIC_TARGETS_FAILED",
+    "CRITERIA_NOT_APPROVED"
+  ],
+  "failedMetrics": [
+    {
+      "metric": "precision",
+      "actual": 0.2222222222222222,
+      "minimum": 0.85
+    },
+    {
+      "metric": "recall",
+      "actual": 0.08333333333333333,
+      "minimum": 0.8
+    },
+    {
+      "metric": "mAP50",
+      "actual": 0.12290144141785841,
+      "minimum": 0.85
+    },
+    {
+      "metric": "mAP50_95",
+      "actual": 0.06706312578647647,
+      "minimum": 0.6
+    },
+    {
+      "metric": "falsePositiveImageRate",
+      "actual": 0.23809523809523808,
+      "maximum": 0.05
+    }
+  ],
+  "baselineComparison": {
+    "status": "MEASURED",
+    "path": "clip-baseline.json",
+    "caveat": "Presence retrieval vs one-class localization, no score or fair equal-resource latency comparison"
+  },
+  "rawEvaluationSha256": "7898922285ee3284983250be499f8b85af53e6b7f05773fdfb4abe9e95552776"
+}

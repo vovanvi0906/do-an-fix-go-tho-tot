@@ -1,0 +1,62 @@
+{
+  "status": "SOURCE_SCREENING_NO_UNVERIFIED_IMAGES_ADMITTED",
+  "records": [
+    {
+      "source": "BiNAR/PARID",
+      "primaryURL": "https://github.com/jankin-wang/BiNAR",
+      "datasetURL": "https://huggingface.co/datasets/jankinkin/BiNAR_data",
+      "status": "QUARANTINE_NO_IMAGE_LICENSE_AND_CORRELATED_RENDERED_VIEWS",
+      "evidence": "HF metadata has219 aircon RGB files but no README/license; paper describes reconstructed views from a shared scene. Do not count219 independent photos.",
+      "imagesDownloaded": 0
+    },
+    {
+      "source": "Residential AC fine-grained dataset",
+      "primaryURL": "https://ore.eu/article/view/1584",
+      "status": "RESTRICTED_IMAGE_DATA_NOT_PUBLIC",
+      "evidence": "Publisher distinguishes openly licensed numerical supporting data from restricted/raw and third-party copyrighted photos.",
+      "imagesDownloaded": 0
+    },
+    {
+      "source": "Smart Air Conditioner classification",
+      "primaryURL": "https://huggingface.co/datasets/Mobiusi/Smart-Air-Conditioner-Image-Classification-Dataset",
+      "status": "HTTP401_NO_AUTH_ACCESS",
+      "evidence": "Prior indexed description focuses on remote/control interfaces, not necessarily canonical AC units.",
+      "imagesDownloaded": 0
+    },
+    {
+      "source": "SDU-Haier-AQD",
+      "primaryURL": "https://pnixsoft.github.io/mqzhang/datasets.html",
+      "downloadLandingURL": "https://ieee-dataport.org/documents/sdu-haier-aqd-dataset-appearance-quality-detection",
+      "httpStatus": 200,
+      "status": "LICENSE_VERIFIED_FREE_IMAGE_DOWNLOAD_NOT_ESTABLISHED",
+      "evidence": "DataPort schema.org Dataset explicitly grants CC BY4.0 and describes original photographs. Page states subscription required, no uploaded dataset files, and provides an author Baidu share link. No subscription or access bypass attempted.",
+      "imagesDownloaded": 0,
+      "imageLicense": "CC BY 4.0",
+      "imageLicenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": "Mingqiang Zhang and dataset coauthors; original production-line photographs described by publisher",
+      "publicAuthorShare": "https://pan.baidu.com/s/1wjBBjWby4BkQvnFd7R7XDA",
+      "publicShareProbe": {
+        "httpStatus": 200,
+        "responseBytes": 15239,
+        "imageArchiveDownloaded": false,
+        "authenticatedSessionAvailable": false
+      },
+      "publicShareVerification": {
+        "httpStatus": 200,
+        "publisherPublicCodeSubmitted": true,
+        "personalBrowserAccessed": false,
+        "imageArchiveDownloaded": false,
+        "providerErrorCode": 2,
+        "captchaRequested": false
+      },
+      "normalizedPublicShareVerification": {
+        "httpStatus": 200,
+        "normalizedPublicShareId": true,
+        "personalBrowserAccessed": false,
+        "imageArchiveDownloaded": false,
+        "providerErrorCode": 2,
+        "captchaRequested": false
+      }
+    }
+  ]
+}

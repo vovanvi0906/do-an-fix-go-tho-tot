@@ -1,0 +1,103 @@
+[
+  {
+    "name": "detector",
+    "command": "ai-service/.venv-detector/bin/python -m unittest discover -s ai-service/eval -p 'test_detection*.py'",
+    "exitCode": 0,
+    "seconds": 0.26
+  },
+  {
+    "name": "pipeline",
+    "command": "ai-service/.venv-detector/bin/python -m unittest discover -s ai-service/eval -p 'test_multiclass_pipeline.py'",
+    "exitCode": 1,
+    "seconds": 0.08
+  },
+  {
+    "name": "runtime",
+    "command": "ai-service/.venv-detector/bin/python -m unittest discover -s ai-service/eval -p 'test_detector_runtime.py'",
+    "exitCode": 0,
+    "seconds": 1.84
+  },
+  {
+    "name": "ai",
+    "command": "cd ai-service && .venv/bin/python -m unittest eval/test_diagnose_contract.py eval/test_visual_detector.py eval/test_target_matcher.py",
+    "exitCode": 0,
+    "seconds": 1.92
+  },
+  {
+    "name": "backend",
+    "command": "cd server && npx jest src/modules/orders/diagnosis/ --runInBand",
+    "exitCode": 0,
+    "seconds": 2.57
+  },
+  {
+    "name": "customer",
+    "command": "cd customer-app && npx jest --runInBand --silent",
+    "exitCode": 0,
+    "seconds": 62.09
+  },
+  {
+    "name": "typecheck",
+    "command": "cd customer-app && npx tsc --noEmit",
+    "exitCode": 0,
+    "seconds": 4.43
+  },
+  {
+    "name": "web",
+    "command": "cd customer-app && npx expo export --platform web --output-dir /tmp/fixgo-customer-web-codex",
+    "exitCode": 0,
+    "seconds": 18.02
+  },
+  {
+    "name": "detection-final",
+    "command": "PYTHONPATH=ai-service ai-service/.venv-detector/bin/python -m unittest eval.test_detection_data eval.test_detection_download eval.test_detector_runtime eval.test_detection_recovery eval.test_multiclass_pipeline eval.test_detection_metrics eval.test_colab_resume",
+    "exitCode": 0,
+    "testsPassed": 53,
+    "evidence": "detection-final.txt"
+  },
+  {
+    "name": "notebook-local",
+    "command": "ai-service/.venv-detector/bin/python ai-service/eval/verify_colab_handover.py",
+    "exitCode": 0,
+    "evidence": "notebook-validation.txt",
+    "gpuExecuted": false
+  },
+  {
+    "name": "customer-correctness-lint",
+    "command": "cd customer-app && ../server/node_modules/.bin/eslint --no-config-lookup --config ../docs/ai-object-detection-implementation/recovery/codex-evidence/customer-lint.config.mjs 'app/**/*.{js,jsx,ts,tsx}' 'src/**/*.{js,jsx,ts,tsx}' '__tests__/**/*.{js,jsx,ts,tsx}'",
+    "exitCode": 0,
+    "evidence": "customer-lint-final.txt",
+    "scope": "Correctness rules; TypeScript names checked by tsc, not full style lint"
+  },
+  {
+    "name": "normalized-comparison-historical",
+    "command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=ai-service ai-service/.venv/bin/python -m training.detection.mc_clip_bench --policy docs/ai-object-detection-implementation/recovery/fixgo-mc10-stage2-v1-val-policy.json --out docs/ai-object-detection-implementation/recovery/codex-evidence/clip-yolo-normalized-historical.json",
+    "exitCode": 0,
+    "evidence": "clip-yolo-normalized-historical.json"
+  },
+  {
+    "name": "validation-only-review",
+    "command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=ai-service ai-service/.venv-detector/bin/python -m training.detection.mc_select_threshold --weights .detector-data/experiments/fixgo-mc10-stage2-v1/weights/best.pt --run-name fixgo-mc10-stage2-v1-codex-review",
+    "exitCode": 0,
+    "evidence": "validation-threshold-review.txt"
+  },
+  {
+    "name": "fresh-candidates",
+    "command": "PYTHONPATH=ai-service ai-service/.venv-detector/bin/python -m training.detection.mc_holdout_candidates",
+    "exitCode": 0,
+    "evidence": "fresh-holdout-candidates.json",
+    "note": "301 REVIEW_REQUIRED candidates; not final holdout. Do not infer on these for tuning."
+  },
+  {
+    "name": "catalog-readonly",
+    "command": "node server/scripts/snapshot-detector-catalog.cjs docs/ai-object-detection-implementation/recovery/codex-evidence/catalog-readonly.json",
+    "exitCode": 0,
+    "evidence": "catalog-readonly.json"
+  },
+  {
+    "name": "device-inventory",
+    "command": "adb devices -l",
+    "exitCode": 0,
+    "evidence": "device-inventory.txt",
+    "deviceConnected": false
+  }
+]

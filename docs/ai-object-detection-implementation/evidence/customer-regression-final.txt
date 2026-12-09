@@ -1,0 +1,140 @@
+
+> customer-app@1.0.0 test:ci
+> jest --runInBand --watch=false --testPathPattern=diagnosis|aiScanUi|objectRecognitionFlow|aiService
+
+PASS __tests__/aiScanUi.test.js
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/ServiceRecommendationSection.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+    console.log
+      📡 [Socket.IO] Khởi tạo kết nối tới Gateway: http://localhost:3000/orders
+
+      at SocketService.log [as connect] (src/services/socket/socketService.js:19:13)
+
+    console.warn
+      ⚠️ [Socket.IO Error]: UNAUTHORIZED
+
+      51 |
+      52 |     this.socket.on('connect_error', (error) => {
+    > 53 |       console.warn(`⚠️ [Socket.IO Error]: ${error.message}`);
+         |               ^
+      54 |     });
+      55 |
+      56 |     return this.socket;
+
+      at Socket.warn (src/services/socket/socketService.js:53:15)
+      at Socket.Object.<anonymous>.Emitter.emit (node_modules/@socket.io/component-emitter/lib/cjs/index.js:143:20)
+      at Socket.onpacket (node_modules/socket.io-client/build/cjs/socket.js:527:22)
+      at Manager.Object.<anonymous>.Emitter.emit (node_modules/@socket.io/component-emitter/lib/cjs/index.js:143:20)
+      at node_modules/socket.io-client/build/cjs/manager.js:246:18
+
+    console.warn
+      ⚠️ [Socket.IO Error]: UNAUTHORIZED
+
+      51 |
+      52 |     this.socket.on('connect_error', (error) => {
+    > 53 |       console.warn(`⚠️ [Socket.IO Error]: ${error.message}`);
+         |               ^
+      54 |     });
+      55 |
+      56 |     return this.socket;
+
+      at Socket.warn (src/services/socket/socketService.js:53:15)
+      at Socket.Object.<anonymous>.Emitter.emit (node_modules/@socket.io/component-emitter/lib/cjs/index.js:143:20)
+      at Socket.onpacket (node_modules/socket.io-client/build/cjs/socket.js:527:22)
+      at Manager.Object.<anonymous>.Emitter.emit (node_modules/@socket.io/component-emitter/lib/cjs/index.js:143:20)
+      at node_modules/socket.io-client/build/cjs/manager.js:246:18
+
+    console.warn
+      ⚠️ [Socket.IO Error]: UNAUTHORIZED
+
+      51 |
+      52 |     this.socket.on('connect_error', (error) => {
+    > 53 |       console.warn(`⚠️ [Socket.IO Error]: ${error.message}`);
+         |               ^
+      54 |     });
+      55 |
+      56 |     return this.socket;
+
+      at Socket.warn (src/services/socket/socketService.js:53:15)
+      at Socket.Object.<anonymous>.Emitter.emit (node_modules/@socket.io/component-emitter/lib/cjs/index.js:143:20)
+      at Socket.onpacket (node_modules/socket.io-client/build/cjs/socket.js:527:22)
+      at Manager.Object.<anonymous>.Emitter.emit (node_modules/@socket.io/component-emitter/lib/cjs/index.js:143:20)
+      at node_modules/socket.io-client/build/cjs/manager.js:246:18
+
+PASS __tests__/objectRecognitionFlow.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/DiagnosisChoices.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/DiagnosisChoicesTargetFlow.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/SymptomQuestionSection.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/VisualServiceSuggestions.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/VisualAnalysisSummary.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/TargetCandidateSection.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/DetectionPreview.test.jsx
+PASS src/services/api/aiService.test.js
+
+Test Suites: 11 passed, 11 total
+Tests:       55 passed, 55 total
+Snapshots:   0 total
+Time:        6.036 s
+Ran all test suites matching /diagnosis|aiScanUi|objectRecognitionFlow|aiService/i.

@@ -38,3 +38,17 @@ it('adds a request ID without logging credentials or body', async () => {
     expect(JSON.stringify(spy.mock.calls)).not.toContain('secret-token');
   } finally { spy.mockRestore(); }
 });
+
+it('syncs verification time from the authenticated face-status response', async () => {
+  const { sessionEpoch } = require('../src/features/auth/services/sessionEpoch');
+  const { serverNow, syncServerClock } = require('../src/utils/serverClock');
+  jest.useFakeTimers({ now: new Date('2026-12-04T09:44:08Z') });
+  try {
+    const body = { success: true, data: { serverTime: '2026-12-04T09:44:09.500Z' } };
+    expect(apiClient.interceptors.response.handlers[0].fulfilled({ status: 200, config: { url: '/workers/me/face/status', sessionEpoch: sessionEpoch.current() }, data: body })).toBe(body);
+    expect(serverNow()).toBe(Date.parse(body.data.serverTime));
+  } finally {
+    syncServerClock(new Date().toISOString());
+    jest.useRealTimers();
+  }
+});

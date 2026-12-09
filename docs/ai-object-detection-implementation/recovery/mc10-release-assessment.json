@@ -1,0 +1,23 @@
+{
+  "modelVersion": "fixgo-mc10-stage2-v1-experimental",
+  "releaseStatus": "EXPERIMENTAL",
+  "activated": false,
+  "objectDetectorEnabled": false,
+  "activeServingModels": [
+    "CLIP ViT-B/32",
+    "YOLOv8n-cls FixGo"
+  ],
+  "acceptancePassed": false,
+  "releaseBlocker": "METRIC_TARGETS_FAILED; CRITERIA_NOT_APPROVED",
+  "promotionGuardError": "CANDIDATE_ACCEPTANCE_REQUIRED",
+  "runtimeGuardError": "DETECTOR_RELEASE_NOT_APPROVED",
+  "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+  "macroMetrics": {
+    "precision": 0.6697,
+    "recall": 0.5995,
+    "f1": 0.6241,
+    "mAP50": 0.6492,
+    "mAP50_95": 0.428
+  },
+  "oodOnlyFpr": 0.09166666666666666
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "path": "ai-service/weights/blaze_face_short_range.tflite",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/face_detection_yunet_2023mar.onnx",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/yolov8n-cls-fixgo.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/face_recognition_sface_2021dec.onnx",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/yolov8n.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v3/crack/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v3/general/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v2-gated/crack/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v2-gated/general/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v1/crack/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v1/general/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v2-tested/crack/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v2-tested/general/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v2/crack/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/weights/multiservice-observer-v2/general/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/runs/classify/fixgo_cls_v1/weights/best.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/runs/classify/fixgo_cls_v1/weights/last.pt",
+    "unchanged": true
+  },
+  {
+    "path": "ai-service/yolov8n-cls.pt",
+    "unchanged": true
+  },
+  {
+    "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/c237dc49a33fc61debc9276459120b7eac67e7ef/model.safetensors",
+    "unchanged": true
+  },
+  {
+    "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+    "unchanged": true
+  }
+]

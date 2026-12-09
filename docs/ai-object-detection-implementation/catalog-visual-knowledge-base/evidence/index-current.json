@@ -1,0 +1,18 @@
+{
+  "version": "58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+  "directory": ".detector-data/catalog-visual-knowledge-base/indexes/58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+  "references": 129,
+  "targetCount": 13,
+  "subtypes": 27,
+  "cacheHits": 129,
+  "cacheMisses": 0,
+  "vectorsSha256": "dd1d07dc36b65dc8bb3f95c75659f5d2e28075f47dd2ddf979d2d3ba0420db05",
+  "model": {
+    "modelId": "openai/clip-vit-base-patch32",
+    "localRevision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "configSha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+    "preprocess": "CLIPProcessor RGB center-crop 224, native local config; GT/user-focused crop before processor"
+  },
+  "matrixBytes": 264192,
+  "immutable": true
+}

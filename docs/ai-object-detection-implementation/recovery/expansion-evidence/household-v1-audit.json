@@ -1,0 +1,140 @@
+{
+  "sourceId": "household-appliances-v1",
+  "url": "https://universe.roboflow.com/household-appliances/household-appliances-3zh8e/dataset/1",
+  "license": "CC BY 4.0",
+  "dataYamlCorrupted": true,
+  "dataYamlFinding": "data.yaml names field accidentally contains 16 lines from README.roboflow.txt instead of true class names; true cid 0..15 recovered via count matching and full visual contact-sheet inspection",
+  "totalImages": 3821,
+  "emptyLabelImagesQuarantined": 1080,
+  "emptyLabelNote": "Contains microwaves, washing machines, hand mixers, electric cooktops, solar lights; NEVER use as negative images",
+  "classes": {
+    "0": {
+      "sdkName": "hot water shower machine",
+      "fixgoClass": "water_heater",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified tank electric water heaters (Rossi, Ariston, Ferroli, Rapido, Olympic)",
+      "images": 183,
+      "boxes": 202
+    },
+    "1": {
+      "sdkName": "blender",
+      "fixgoClass": "blender",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified blenders/choppers",
+      "images": 83,
+      "boxes": 92
+    },
+    "2": {
+      "sdkName": "electriccooker",
+      "fixgoClass": "electric_pressure_cooker",
+      "status": "SMALL_COUNT",
+      "note": "Visually verified electric pressure cookers (41 imgs)",
+      "images": 41,
+      "boxes": 41
+    },
+    "3": {
+      "sdkName": "electric cooker",
+      "fixgoClass": "rice_cooker",
+      "status": "SMALL_COUNT",
+      "note": "Visually verified rice cookers (50 imgs)",
+      "images": 50,
+      "boxes": 52
+    },
+    "4": {
+      "sdkName": "moden wifi",
+      "fixgoClass": null,
+      "status": "OUT_OF_ONTOLOGY",
+      "note": "WiFi routers/APs; not in FixGo catalog",
+      "images": 264,
+      "boxes": 294
+    },
+    "5": {
+      "sdkName": "microwave oven",
+      "fixgoClass": "microwave",
+      "status": "REJECTED_MISLABELED_MIX",
+      "note": "CRITICAL CATCH: Visually contains sandwich makers, panini presses, BBQ grill racks, and electric toaster ovens, NOT microwaves",
+      "images": 246,
+      "boxes": 250
+    },
+    "6": {
+      "sdkName": "air purifier",
+      "fixgoClass": "air_purifier",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified air purifiers (196/228 real-world indoor photos; filter cartridge/screen photos to screen out)",
+      "images": 228,
+      "boxes": 233
+    },
+    "7": {
+      "sdkName": "hair dryer",
+      "fixgoClass": null,
+      "status": "OUT_OF_ONTOLOGY",
+      "note": "Hair dryers; not in FixGo catalog (usable only as negative after verification)",
+      "images": 73,
+      "boxes": 85
+    },
+    "8": {
+      "sdkName": "super kettle",
+      "fixgoClass": "electric_kettle",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified electric kettles",
+      "images": 170,
+      "boxes": 210
+    },
+    "9": {
+      "sdkName": "vacuum cleaner",
+      "fixgoClass": "vacuum_cleaner",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified vacuum cleaners (exclude IMG_3499..3513 screen photos)",
+      "images": 250,
+      "boxes": 262
+    },
+    "10": {
+      "sdkName": "water purifier",
+      "fixgoClass": "water_filter",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Mostly RO water purifier cabinets; ~3 water dispensers & rotated images require screening",
+      "images": 182,
+      "boxes": 199
+    },
+    "11": {
+      "sdkName": "air",
+      "fixgoClass": "air_conditioner",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Mostly white-bg split AC catalog images + some portable ACs; requires real/split screening",
+      "images": 112,
+      "boxes": 130
+    },
+    "12": {
+      "sdkName": "electric toothbrush",
+      "fixgoClass": null,
+      "status": "OUT_OF_ONTOLOGY",
+      "note": "Electric toothbrushes; not in FixGo catalog",
+      "images": 235,
+      "boxes": 516
+    },
+    "13": {
+      "sdkName": "iron",
+      "fixgoClass": "iron",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified clothes irons (~42% real bg; 3 duplicate high-IoU boxes to deduplicate)",
+      "images": 283,
+      "boxes": 290
+    },
+    "14": {
+      "sdkName": "shaver",
+      "fixgoClass": null,
+      "status": "OUT_OF_ONTOLOGY",
+      "note": "Electric shavers; not in FixGo catalog",
+      "images": 163,
+      "boxes": 213
+    },
+    "15": {
+      "sdkName": "juicer",
+      "fixgoClass": "juicer",
+      "status": "USABLE_WITH_REVIEW",
+      "note": "Visually verified juicers",
+      "images": 179,
+      "boxes": 183
+    }
+  }
+}

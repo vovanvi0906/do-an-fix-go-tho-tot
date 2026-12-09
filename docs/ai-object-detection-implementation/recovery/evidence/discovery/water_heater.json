@@ -1,0 +1,50 @@
+{
+  "className": "water_heater",
+  "query": "water heater",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "water heater",
+      "url": "https://universe.roboflow.com/ysk-q8gtz/water-heater-ld6bs",
+      "type": "object-detection",
+      "classes": [],
+      "classCount": 0,
+      "images": 1782,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "heater-detection",
+      "url": "https://universe.roboflow.com/rex-jy68d/heater-detection",
+      "type": "object-detection",
+      "classes": [
+        "boiler",
+        "microwave",
+        "socket",
+        "tap",
+        "water-heater"
+      ],
+      "classCount": 5,
+      "images": 1813,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "20221021gas heater",
+      "url": "https://universe.roboflow.com/project-be6od/20221021gas-heater",
+      "type": "object-detection",
+      "classes": [
+        "gas-heater"
+      ],
+      "classCount": 1,
+      "images": 25,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

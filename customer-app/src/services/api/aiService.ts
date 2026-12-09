@@ -50,14 +50,14 @@ export async function diagnoseIssueImage(
     response = await apiClient.post('/orders/diagnose', { imageUrl: imageUri, description, answers }, { timeout: 30000 });
   }
   if (!response || !['suggested', 'needs_more_info', 'manual_selection', 'unavailable'].includes(response.status)) {
-    throw new Error('Kết quả chẩn đoán chưa hợp lệ. Vui lòng thử lại.');
+    throw new Error('Kết quả nhận diện chưa hợp lệ. Vui lòng thử lại.');
   }
   return {
     ...response,
     categoryName: response.suggestedCategoryName ?? 'Chọn dịch vụ',
     notes: response.message ?? '',
-    confidence: response.confidence ?? null,
-    estimatedPrice: { min: response.estimatedPriceMin ?? 0, max: response.estimatedPriceMax ?? null },
+    confidence: null,
+    estimatedPrice: { min: response.estimatedPriceMin ?? null, max: response.estimatedPriceMax ?? null },
     imageUrl: response.imageUrl ?? imageUri,
   };
 }

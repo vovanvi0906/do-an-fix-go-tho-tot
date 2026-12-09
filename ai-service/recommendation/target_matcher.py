@@ -1,78 +1,50 @@
+"""Object-first cosine ranking. Category is supporting telemetry, never a hard filter."""
 from typing import Any, Dict, List, Optional
+import math
 import torch
+from recommendation.object_prompts import NON_VISUAL
 
+TARGET_MIN_SIMILARITY = .20
+TARGET_MIN_MARGIN = .01
+NON_VISUAL_TARGET_SLUGS = NON_VISUAL
 
-TARGET_MIN_SIMILARITY = 0.20
-# CLIP logit scale is 100: a 0.01 cosine gap means top-1 is ~e (2.7x) as likely as top-2.
-# Smaller gaps are reported as ambiguous options for the user, never auto-selected.
-TARGET_MIN_MARGIN = 0.01
-# Service tasks without a visible physical object must never be matched from pixels.
-NON_VISUAL_TARGET_SLUGS = frozenset({"kiem-tra-khao-sat-su-co-dien"})
+def is_visual_target(key, meta):
+    return meta.get('visual', True) is not False and key not in NON_VISUAL and meta.get('slug') not in NON_VISUAL
 
+def select_target(candidates, min_margin=TARGET_MIN_MARGIN):
+    if not candidates: return None
+    first = candidates[0]
+    # A single catalog entry or a truncated list is not independent evidence.
+    margin = first.get('margin')
+    if first.get('comparisons', 0) < 2 or margin is None or not math.isfinite(margin): return None
+    return first if first['similarity'] >= TARGET_MIN_SIMILARITY and margin >= min_margin else None
 
-def is_visual_target(key: str, meta: Dict[str, Any]) -> bool:
-    if meta.get("visual") is False:
-        return False
-    return key not in NON_VISUAL_TARGET_SLUGS and meta.get("slug") not in NON_VISUAL_TARGET_SLUGS
-
-
-def select_target(candidates: List[Dict[str, Any]], min_margin: float = TARGET_MIN_MARGIN) -> Optional[Dict[str, Any]]:
-    """Auto-select only a clear winner; ties stay as options for the user."""
-    if not candidates:
-        return None
-    if len(candidates) > 1 and candidates[0]["similarity"] - candidates[1]["similarity"] < min_margin:
-        return None
-    return candidates[0]
-
-
-def match_targets(
-    img_feat: Optional[torch.Tensor],
-    category_slug: Optional[str],
-    targets_dict: Dict[str, Dict[str, Any]],
-    target_embeddings: Optional[Any],
-    top_k: int = 3,
-    min_similarity: float = TARGET_MIN_SIMILARITY,
-) -> List[Dict[str, Any]]:
-    if img_feat is None or not targets_dict or not category_slug:
+def match_targets(img_feat, category_slug, targets_dict, target_embeddings, top_k=3,
+                  min_similarity=TARGET_MIN_SIMILARITY, category_scores=None, prior_weight=0.0, negative_similarity=None):
+    if img_feat is None or not isinstance(target_embeddings, tuple): return []
+    keys, features = target_embeddings
+    indices = [i for i,k in enumerate(keys) if k in targets_dict and is_visual_target(k, targets_dict[k])]
+    if not indices: return []
+    with torch.no_grad(): sims = (img_feat @ features[indices].T).squeeze(0).tolist()
+    ranked = []
+    for idx, sim in zip(indices, sims):
+        if not math.isfinite(sim): continue
+        meta = targets_dict[keys[idx]]
+        support = (category_scores or {}).get(meta.get('category','').replace('-','_'),0.0)
+        ranked.append((float(sim) + prior_weight * support, float(sim), idx))
+    ranked.sort(reverse=True, key=lambda x:x[0])
+    if not ranked: return []
+    if negative_similarity is not None and math.isfinite(negative_similarity) and negative_similarity >= max(v[1] for v in ranked):
         return []
-
-    norm_cat = category_slug.replace("_", "-")
-    filtered_keys = [
-        k for k, meta in targets_dict.items()
-        if (not meta.get("category") or meta.get("category") == norm_cat) and is_visual_target(k, meta)
-    ]
-    if not filtered_keys:
-        return []
-
-    if target_embeddings is not None and isinstance(target_embeddings, tuple):
-        keys, feats = target_embeddings
-        key_to_idx = {k: i for i, k in enumerate(keys)}
-        valid_indices = [key_to_idx[k] for k in filtered_keys if k in key_to_idx]
-        if valid_indices:
-            sub_feats = feats[valid_indices]
-            with torch.no_grad():
-                cos_sim = (img_feat @ sub_feats.T).squeeze(0)
-            ranked_pairs = sorted(
-                zip(valid_indices, cos_sim.tolist()),
-                key=lambda p: p[1],
-                reverse=True,
-            )
-            if not ranked_pairs or ranked_pairs[0][1] < min_similarity:
-                return []
-
-            candidates = []
-            for idx, sim in ranked_pairs[:top_k]:
-                key = keys[idx]
-                meta = targets_dict.get(key, {})
-                conf = max(0.0, min(1.0, (sim + 1.0) / 2.0))
-                candidates.append({
-                    "targetId": meta.get("id") or key,
-                    "targetName": meta.get("name", key),
-                    "targetCategory": meta.get("category", norm_cat),
-                    "similarity": round(sim, 4),
-                    "confidence": round(conf, 4),
-                    "provenance": "clip_target_similarity",
-                })
-            return candidates
-
-    return []
+    # Margin compares the untruncated pool, even when runner-up is below output gate.
+    margin = ranked[0][0]-ranked[1][0] if len(ranked)>1 else None
+    candidates=[]
+    for score,sim,idx in ranked:
+        if sim < min_similarity: continue
+        meta=targets_dict[keys[idx]]
+        candidates.append({'targetId':meta.get('id') or keys[idx], 'targetName':meta.get('name',keys[idx]),
+                           'targetCategory':meta.get('category') or '', 'similarity':round(sim,6),
+                           'rankingScore':round(score,6), 'margin':margin if not candidates else None,
+                           'comparisons':len(ranked), 'provenance':'clip_global_cosine' if prior_weight==0 else 'clip_soft_category'})
+        if len(candidates)>=top_k: break
+    return candidates

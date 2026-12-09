@@ -1,0 +1,234 @@
+# Executive summary
+
+**Chưa đủ bằng chứng công bố Face Verification production-ready hoặc feedback hội nghị đã được giải quyết.** Phần kỹ thuật nghiệp vụ đã tiến triển: self-enrollment, camera guidance, Order Proof và BEFORE đã có; dữ liệu đánh giá và vận hành người thật vẫn thiếu. Cấu hình local cho phép experimental PAD tham gia cấp template/proof nếu các gate khác đạt; không thể kết luận toàn hệ thống bị khóa chỉ vì registry đánh giá đang rỗng. Nguồn: [cấu hình đã che secret](evidence/local-config-redacted.json), [FaceCoreService](../../server/src/modules/workers/face/face-core.service.js), [PAD adapter](../../ai-service/face_pad.py).
+
+| Chức năng | Đã triển khai | Đã kiểm thử | Kết quả | Hạn chế | Evidence | Việc cần làm |
+|---|---|---|---|---|---|---|
+| YuNet detection + SFace embedding/matching | Có | Model thật, ảnh trống/noise; unit fixtures | REAL_MODEL_VERIFIED về load/shape/no-face | Chưa genuine/impostor thật | E02, E09, E13 | Dataset và đánh giá độc lập |
+| Guided camera native/web | Có ML Kit/BlazeFace | Worker unit/UI mocks | MOCK_TEST_PASS | Chưa thiết bị/camera thật | E05, E11 | Native/browser QA |
+| Consent + self-enrollment | Có, worker APPROVED | Backend memory fixture + UI mocks | MOCK_TEST_PASS | Consent tick sẵn; không đối chiếu danh tính độc lập | E03, E05, E10 | Hoàn thiện consent và enrollment assurance |
+| Admin FaceID review | UI còn, API bị bỏ | UI mock pass | SOURCE_VERIFIED về bất đồng contract | UI gọi API luôn báo removed | E07, E12 | Đồng bộ giao diện/API |
+| Encrypted template / revoke | Có AES-256-GCM, epoch, xóa ciphertext | Crypto/unit và mock flow | UNIT_TEST_PASS / MOCK_TEST_PASS | DB thực và key lifecycle chưa kiểm | E03, E08, E10 | KMS/rotation/retention và isolated DB QA |
+| PAD evaluated | Adapter + registry gate có | Logic synthetic pass | BLOCKED_DATA | Registry và allowlist đều rỗng | E04, E13 | Thu dữ liệu, đánh giá và approval |
+| PAD experimental MN3 | Có, local `.60` | MN3 thật synthetic + mock decision | REAL_MODEL_VERIFIED về inference | Không APCER/BPCER; không production approval | E04, E13, E14 | Đánh giá đúng crop/threshold/version |
+| Daily FaceID | API còn | Unit/mock | SOURCE_VERIFIED | Không còn gate online/accept | E03, E06 | Làm rõ tài liệu và UI |
+| One-Scan Order Proof | Có, ARRIVED, TTL 5 phút | Unit/mock + transport negative | MOCK_TEST_PASS | Chưa DB/device/positive person E2E | E03, E06, E09–E11 | Kiểm chứng chuỗi thật sau PAD approval |
+| BEFORE → start consume | Có, server kiểm proof và ảnh sau arrival | 18 media tests pass; validator pass | MOCK_TEST_PASS / UNIT_TEST_PASS | Atomic rollback DB chưa chạy | E06, E15 | Disposable DB integration |
+| Capture gate HTTP regression | Có guard source | 6 cases không qua setup | BLOCKED | Test thiếu provider OrderAfterMediaService | E10 | Sửa test wiring rồi chạy lại |
+| Face Research / Sandbox | Có, không có quyền proof | Synthetic tests pass | MOCK_TEST_PASS | Research review cũ; sandbox template chỉ RAM | E16, E09 | Đồng bộ contract, không trộn kết quả với Core |
+| Verification/PAD accuracy | Có script/protocol | Test công thức pass | NOT_VERIFIED về chất lượng model | Chưa manifest/trials thật kiểm chứng được | E17, E18 | Dữ liệu thật, báo cáo có CI |
+
+**10 câu trả lời bắt buộc:**
+
+1. **Đang hoạt động thế nào?** Worker chụp sau khi backend cấp session; AI kiểm YuNet/quality, SFace, MN3; backend mã hóa template hoặc cấp proof. Đơn ARRIVED cần proof rồi BEFORE trước start. Local chọn experimental PAD; production evaluated vẫn thiếu approval. E02–E06, E14.
+2. **Đăng ký khuôn mặt thật được chưa?** Source có khả năng với các gate hợp lệ và experimental mode local; model load được. **Chưa xác minh thành công bằng người thật/DB thật**; không được báo đã triển khai vận hành. E03, E13, E14.
+3. **Xác minh chính chủ thật được chưa?** Có SFace 1:1 so với mẫu đăng ký, nhưng chưa kiểm chất lượng người thật; cũng chưa chứng minh mẫu đầu thuộc đúng danh tính hồ sơ. E02, E03, E17.
+4. **Chống giả mạo được chưa?** MN3 inference có, nhưng **chưa đủ bằng chứng** chống print/screen/video replay ở FixGo; evaluated gate blocked. E04, E13, E18.
+5. **Cấp Order Proof thật được chưa?** Issuer bền vững có trong source; experimental mode có thể đi qua khi các điều kiện đạt. **Chưa cấp/kiểm proof DB thật trong audit**, chưa có positive E2E. E03, E06, E10.
+6. **Dùng trên Worker App thật được chưa?** UI, API, camera và recovery có; 80 tests pass ở mock/unit. **REAL_DEVICE_VERIFIED chưa đạt**. E05, E11, E19.
+7. **FNMR 26,84% cải thiện chưa?** **Chưa có bằng chứng**. Không tìm được raw report/pairs nguồn của 26,84% hoặc báo cáo FaceID mới tái lập được trong repo khảo sát. E17, E18.
+8. **Feedback hội nghị giải quyết đến đâu?** Cơ chế kỹ thuật có và được kiểm ở unit/mock; 5 mục thực nghiệm/chất lượng chưa đóng; quản lý khóa/dữ liệu mới giải quyết một phần. [Bảng chi tiết](09-conference-feedback-mapping.md).
+9. **Cần train lại không?** **Chưa đủ evidence để quyết định.** Đo baseline, acquisition, score/PAD distribution, calibrate trên split riêng trước; chỉ đổi/fine-tune nếu held-out cho thấy model hiện tại không đáp ứng. [Roadmap](11-improvement-roadmap.md).
+10. **Tiếp theo?** Sửa regression test và Admin mismatch; quyết định enrollment assurance/consent; chuẩn hóa khóa/retention; thu dữ liệu có quyền; đánh giá identity/PAD đúng pipeline; chạy DB và mobile E2E rồi mới quyết định release/model. E07, E10, E17 và [blockers](10-limitations-and-blockers.md).
+
+Kết quả chạy hiện tại: 398 pass, 6 fail trên 404 test cases của năm nhóm chính cộng nhóm Orders; đây là số kiểm thử phần mềm, **không phải độ chính xác AI**. Chi tiết, phân loại và một lệnh phụ nhập sai tên file được công khai ở [test report](08-integration-test-results.md).
+# Current architecture
+
+Audit source ngày 06/12/2026, branch `feat/object-detection-pipeline`, HEAD `bb32c0e2788735a64ed616cedffc966a76a1bd98`. Working tree đang dirty với nhiều thay đổi Object Detection và app/backend có trước. [Git snapshot ban đầu](evidence/git-start.txt) giữ danh sách đầy đủ; [291 hashes ban đầu](evidence/source-sha256-start.json) định danh các file Face/PAD liên quan và một số call site. File inventory là danh sách ứng viên đã search, không có nghĩa mọi dòng trong mọi file đã đọc.
+
+Các thay đổi FaceID chưa commit có trước audit gồm `face-core.service.js` thêm `serverTime`, hook chuyển kiểm expiry sang `serverNow`, `proof.js` dùng clock offset; cùng các test/app/API files được liệt kê trong git-start. Audit dùng source trên đĩa, không quy các thay đổi đó cho audit. Không có `AGENTS.md` được tìm thấy ở repo/chuỗi thư mục cha đã kiểm tra.
+
+```mermaid
+flowchart LR
+  W[Worker App: ML Kit native / BlazeFace web] -->|JWT + consent + sessions + capture| C[Nest Face Core]
+  C -->|capabilities / enroll / verify + service token| G[FaceEvidenceGateway / FastApiAiClient]
+  G --> A[FastAPI face_router]
+  A --> I[YuNet + quality + SFace]
+  A --> P[MN3 evaluated hoặc experimental]
+  C --> D[(Prisma PostgreSQL: encrypted template/session/proof/audit)]
+  W --> O[Workers / Orders workflow / BEFORE]
+  O -->|requireOrderProof / consumeOrder| C
+  M[Admin FaceReviewPanel] -->|API removed: lỗi contract| C
+  R[Research UI] --> RN[Standalone Nest Research + DB cô lập]
+  RN --> RP[face_research_app: số đo, không proof]
+  S[Admin AI Studio dev] --> V[Vite loopback bridge]
+  V --> SP[face_test_app: template RAM, testOnly]
+```
+
+Nguồn E02–E08, E16. `main.py` và `face_app.py` đều load loader YuNet/SFace, `configured_pad()` và router chung. Không có yêu cầu dùng YOLO/CLIP cho nhận diện danh tính trong pipeline FaceID này. `face_app` là entrypoint Face-only, không phải model mới.
+
+Face CoreModule được WorkersModule và OrdersModule import. Controller có JWT + role WORKER; FaceIdentityController `/workers/me/face/status` chuyển sang core khi enabled, nếu tắt trả NOT_ENROLLED/LEGACY_UNTRUSTED và blocker. `/capabilities` của Core cũng trả trạng thái nghiệp vụ. Captures mới qua `FaceReadyGuard` trước multipart memory interceptor; endpoint JSON `/submit` tự kiểm readiness. Không gọi AI bằng ảnh URL trong đường template mới.
+
+**Ba phạm vi quyền:** Core có thể tạo template/proof; Research chỉ số đo whitelist, `verified=false`, `proof=null`; Sandbox chỉ RAM workspace và `TEST_*`, không có quyền Worker/Order. Pure helper `face-proof-policy.js` còn comment “proposed”; issuer thật ở FaceCoreService, nên không dùng comment cũ kết luận issuer chưa tồn tại.
+
+Research thật còn kiểm participant consentReference/reviewId và review hiện hành (`ResearchService.participant()`), trong khi Core đã bỏ tạo manual review mới. Vì vậy synthetic research pass không chứng minh participant mới theo self-enrollment đi được research real-capture; cần đồng bộ quy trình nghiên cứu riêng, không bỏ kiểm consent/review. E16.
+
+**Cấu hình quan sát, không thay đổi:** server `.env` đặt core enabled, capture approved, NODE_ENV development, PAD experimental 0,60. AI `.env` cũng experimental 0,60 và trỏ MN3 cache. Identity threshold nếu không được override dùng 0,60; sandbox PAD dùng hằng 0,85 riêng. Key active giải mã đủ 32 bytes, nonce key ít nhất 32 bytes, token server/AI bằng nhau được kiểm chỉ qua boolean. `.env` là cấu hình trên đĩa; shell overrides, process launch environment và deployment có thể khác. Existing loopback AI GET không kết nối được tại thời điểm kiểm; không khởi động dịch vụ thật. E14.
+
+**DB:** Prisma có legacy FaceProfile/FaceVerification và 6 model BiometricState, Review, Template, Session, Proof, Audit. Review hiện là lịch sử; template/session reviewId nullable. Template giữ keyId/ciphertext, modelVersion, version, epoch, consentVersion. Proof ràng buộc session/worker/template/purpose/order, thời gian, policy/PAD/model, identityScore. Session có idempotency requestKey, nonceHash, captureDigest, claimId. E08.
+
+Migration `20261113190000_face_core_v2` tạo bảng, constraints/triggers; `20261113200000_face_binding_hardening` bổ sung composite lineage, order FK RESTRICT và envelope/immutability; `20261115000000_face_self_enrollment` bỏ bắt buộc review và thay insert-authority kiểm worker/consent/epoch/order ARRIVED. Migration registration_proof 12/11 thuộc signup proof, không phải Order Proof sinh trắc học. **Chỉ đọc SQL/schema**, không kết luận DB triển khai đã có migration/trigger. Runner isolated hiện hữu có migrate diff/DDL/rollback, đã không chạy theo giới hạn người dùng.
+# AI model inventory
+
+Inventory dựa loader, call site, file thật và hash mới; không tải/thay weights. E02, E04, E05, E13. Ba model server có inference tổng hợp mới; ML Kit/BlazeFace chưa chạy thiết bị/browser thật trong audit.
+
+| Model / version | Nhiệm vụ và nơi dùng | Weights / SHA-256 thực đo | Input → output | Trạng thái / giới hạn |
+|---|---|---|---|---|
+| YuNet `2023mar` | Detector server Core, Research, Sandbox | `ai-service/weights/face_detection_yunet_2023mar.onnx`, 232589 bytes; `8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4` | BGR image qua OpenCV FaceDetectorYN → Nx15: bbox, 5 landmarks, confidence | REAL_MODEL_VERIFIED load/no-face; không có accuracy dataset thật |
+| SFace `2021dec` | Embedding + 1:1 cosine server | `ai-service/weights/face_recognition_sface_2021dec.onnx`, 38696353 bytes; `0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79` | YuNet landmarks → `alignCrop` 112×112 → `feature` 1×128; `match` cosine [-1,1] | REAL_MODEL_VERIFIED finite shape trên noise; chưa chứng minh genuine/impostor accuracy |
+| anti-spoof-mn3 / MobileNetV3, distributor 2022.1 | PAD server, Research/Sandbox; OpenVINO CPU | `/home/vanvi/.cache/fixgo-pad-mn3/anti-spoof-mn3.onnx`, 12270179 bytes; `c4c99af04603b62d7e44f6f4daeb33e0daeccc696008c0b1d62f6f5cebbb3262` | RGB normalized NCHW float32 1×3×128×128 → 1×2 real/spoof | REAL_MODEL_VERIFIED synthetic; evaluated provider PAD_BLOCKED_DATA; experimental có decision nhưng chưa accuracy |
+| Google ML Kit Face Detection; RN wrapper 2.0.1; Android SDK dependency 16.1.7 | Native Worker camera guidance | SDK đóng gói; source không expose standalone weights/version hash → **NOT_AVAILABLE**, không gán SHA giả | Ảnh camera local → faces/frame/rotation/landmarks tùy option | SOURCE_VERIFIED, MOCK_TEST_PASS; model version bên trong SDK chưa biết; không identity/PAD |
+| BlazeFace Short Range float16/1; MediaPipe Tasks Vision 0.10.32 | Web Worker và AI Studio camera guidance | `ai-service/weights/blaze_face_short_range.tflite` và `worker-app/public/faceid/...`, 229746 bytes; `b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f` | Video qua Tasks API → bbox + 6 keypoints; tensor nội bộ chưa inspect | Hash thật khớp prepare script; browser inference NOT_VERIFIED |
+
+YuNet/SFace version string runtime ghép `yunet-sface:<detector SHA>:<recognizer SHA>`. Loader kiểm hai hash trước/sau load; mismatch/missing/exception trả unavailable. MN3 version là `experimental:anti-spoof-mn3:<SHA>`; loader hash bytes rồi OpenVINO đọc chính bytes đã kiểm và kiểm input/output shape. Không có evidence repo đang fine-tune SFace/YuNet hoặc MN3 cho FixGo.
+
+**Preprocessing / threshold:**
+
+- Decode chỉ inline JPEG/PNG, tối đa 5 MiB và 12 triệu pixels; PIL kiểm kích thước trước OpenCV decode. BGR giữ nguyên cho OpenCV YuNet/SFace wrappers. YuNet ban đầu 320×320, `setInputSize(w,h)` theo ảnh; confidence 0,60, NMS 0,30, top_k 5000. Chính xác một face, bbox không cắt, ít nhất 80 px; brightness gray [40,220], variance Laplacian ≥60. Không có head-pose gate server tương ứng mọi góc guidance client. E02.
+- SFace align bằng landmarks từ cùng detection, feature kiểm đủ 128 số hữu hạn và norm không zero; cosine ≥0,60 mặc định. Đây là ngưỡng tương thích **chưa calibrated**, không là xác suất 60% hay accuracy. Backend kiểm MATCH, method, score và threshold riêng; threshold giữa AI/backend cần đồng bộ. E02, E03.
+- MN3 crop evaluated/research: tight bbox floor/ceil/clamped + INTER_LINEAR resize 128. Experimental Core: nới bbox tổng 1,10 ngang và 1,05 dọc + INTER_CUBIC. Cả hai chuyển BGR→RGB, trừ mean `[151.2405,119.5950,107.8395]`, chia `[63.0105,56.4570,55.0035]`, NCHW. Output đúng 1×2, [0,1], tổng gần 1. Experimental PASS khi real≥threshold `.60` local; evaluated chỉ dùng threshold từ record đã duyệt. Khác crop là khác pipeline cần đánh giá riêng. E04.
+- ML Kit dùng `performanceMode: fast`; `assessNativeFaces` kiểm đúng một mặt, khoảng cách/tâm, yaw≤25°, roll≤22°, brightness [40,220], stability lấy nhiều sample trước auto capture. BlazeFace web minDetectionConfidence 0,60, GPU rồi CPU fallback, derives pose heuristic từ keypoints, cùng quality guidance. Không dùng pose/stability làm PAD. E05.
+
+**Nguồn gốc và license:** YuNet/SFace được khai báo từ OpenCV Zoo commit `48b10fa505aeb51fbd127fc60a5c660040e823b7`; bytes local khớp pin nhưng audit không tải lại artifact upstream. [YuNet license MIT](https://raw.githubusercontent.com/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/LICENSE), [SFace Apache-2.0](https://raw.githubusercontent.com/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_recognition_sface/LICENSE) được đọc trực tiếp. Local provenance: `docs/implementation/face-id/identity-model-manifest.json`.
+
+MN3 distributor xác nhận MobileNetV3/CelebA-Spoof, input RGB và 2 classes; original model MIT theo [model card](https://raw.githubusercontent.com/openvinotoolkit/open_model_zoo/2c9b5c563ab3a202d085a42e2bbfc48f77961f4b/models/public/anti-spoof-mn3/README.md) và [upstream MIT](https://raw.githubusercontent.com/kprokofi/light-weight-face-anti-spoofing/82a2c26bacff5462c6f9320c34ae0363ccbed497/LICENSE). [Descriptor](https://raw.githubusercontent.com/openvinotoolkit/open_model_zoo/2c9b5c563ab3a202d085a42e2bbfc48f77961f4b/models/public/anti-spoof-mn3/model.yml) trỏ thêm license training_extensions; không đồng nhất license mã nguồn với quyền dữ liệu CelebA-Spoof hoặc tự tuyên bố đã clearance triển khai. Không lấy metric upstream làm kết quả FixGo.
+
+ML Kit wrapper package local MIT, MediaPipe package Apache-2.0; **không suy hai license package thành license riêng weights/SDK**. ML Kit internal model/terms chưa được inventory độc lập đầy đủ. [Google ML Kit](https://developers.google.com/ml-kit/vision/face-detection) xác nhận detector không nhận diện cá nhân; [MediaPipe Face Detector](https://developers.google.com/edge/mediapipe/solutions/vision/face_detector) mô tả bbox/keypoints. PDF model card BlazeFace truy cập không thành công, license artifact riêng còn NOT_VERIFIED. Model assets AI Studio được dev bridge phục vụ động; không tìm thấy bản ở `client/public/test-face-assets` không tự chứng minh dev route hỏng.
+
+**Model khác:** MiniFASNetV2/V1SE chỉ có candidate metadata trong `pad-candidate-metadata.json`, chưa thấy runtime import/load trong Face pipeline. Cache có MN3 FP32 IR và BGR-baked IR dùng benchmark cũ; runtime `pad_mn3.py` load ONNX, không các IR đó. YOLO/CLIP/Object Detection là chức năng khác, không dùng để xác thực khuôn mặt. Không khảo sát/đụng weights detector cho nhiệm vụ này.
+# Face verification evaluation
+
+**Không thể tái tính hoặc xác nhận cải thiện FNMR 26,84% từ evidence tìm được.** Con số được người dùng cung cấp như phản hồi bài báo cũ; search literal `26.84`, `26,84` trong Face source/docs/eval không tìm được report gốc, raw pairs, threshold/model/protocol/split hoặc denominator. Không đổi threshold, không tạo metric mới từ fixtures. [Search evidence](evidence/evaluation-search.txt), E17–E19.
+
+Phạm vi tìm: Face files trong worker/server/client/AI, docs/faceid, face-security, implementation/face-id, ai-labs, các audit Face trước, doc; danh sách repo paths ở [inventory](evidence/face-file-inventory.txt). Đã xem các JSON research/Android/PAD benchmark liên quan và eval scripts. Không quét private DB hay toàn bộ dataset nằm ngoài repo; không suy “không tìm thấy” thành dữ liệu không tồn tại ở nơi khác. Không lấy dữ liệu Object Detection làm Face dataset.
+
+| Dataset / artifact | Nguồn / thực hay tổng hợp | Người / ảnh | Genuine / impostor / FTA | Giá trị sử dụng |
+|---|---|---|---|---|
+| Raw dataset của FNMR 26,84% | Chưa xác định trong repo | UNKNOWN / UNKNOWN | UNKNOWN | BLOCKED provenance; chưa tái lập |
+| FixGo held-out identity/PAD dataset có manifest/trials thật | Không tìm thấy bộ có thể kiểm chứng | UNKNOWN, không ghi 0 như số người thực tế | UNKNOWN | NOT_VERIFIED |
+| `eval/test_face_evaluation.py`, `test_face_metrics.py` | Fixture Python tạo score/manifest synthetic | Không đại diện người/ảnh thực; pseudonym chỉ fixture | Cặp/số lỗi do test tạo | UNIT_TEST_PASS cho công thức, không accuracy |
+| `test_face_models.py`, `test_face_live_bridge.py` | Blank/noise được tạo tại runtime | 0 người được audit thu nhận; không lưu ảnh | Không genuine/impostor | Model/transport smoke negative |
+| `docs/implementation/face-id/research-e2e-results.json` | Historical, `syntheticOnly=true`, `realPositiveFaceTest=false` | Không có cohort người thật trong report | Sample NO_FACE, không đủ denominator | Historical transport; không metric identity |
+| `pad-mn3-benchmark.json`, cache benchmark | Historical, 6 synthetic input patterns | Không người thật | Không bona fide/attack trials thật | Latency/parity plumbing, không PAD accuracy |
+| Android research result/export | Historical build/module test, `physicalDeviceTest=false` | Không cohort | Không genuine/impostor | Build không là device/identity evaluation |
+| `eval/images/sample_face.jpg` | File minh họa có sẵn, không manifest consent/identity label/split kiểm chứng | Không suy số người từ tên file | Không pair protocol | Không dùng làm dataset hoặc mở ảnh cá nhân |
+| `eval/dataset_manifest.json`, `benchmark_report.json` | Pipeline category/target/service, không FaceID | Không áp dụng | Không áp dụng | Không dùng để đáp feedback Face |
+
+| Chỉ số cần báo | Hiện trạng mới | Phương pháp/source hiện có |
+|---|---|---|
+| FMR | NOT_MEASURED trên dữ liệu người thật được kiểm chứng | `face_evaluation.identity_metrics`, `face_metrics.summarize`: false matches/scored impostor |
+| FNMR | NOT_MEASURED; 26,84% cũ chưa tái lập | false nonmatches/scored genuine; không trộn acquisition failures |
+| FAR / FRR | NOT_MEASURED | Cần định nghĩa whole authentication transaction, gồm PAD/acquisition/retry; không tự đồng nhất FMR/FNMR |
+| TAR | NOT_MEASURED | `face_metrics` có TAR ở threshold khai báo; cần achieved FMR và dataset thật |
+| EER | NOT_MEASURED | Chưa thấy pipeline Face xuất EER/score sweep đã chạy |
+| ROC / DET | Không tìm được curve Face thật | Chưa thấy report/curve đã sinh từ genuine/impostor raw scores |
+| Confidence intervals | Chỉ có implementation Wilson/test | `face_evaluation.wilson`, `rate` có ci95; chưa CI thực nghiệm |
+| Acquisition failures / quality rejection | Có mã lỗi và bộ đếm trong evaluator | Chưa observed counts người thật theo device/condition |
+
+`face_evaluation.py` kiểm manifest fields/pseudonym/consent/hash, subject-disjoint calibration/evaluation, genuine cùng subject, impostor khác subject và không cross-split. Chọn threshold từ calibration rồi đo evaluation; default tối thiểu 300 genuine/3000 impostor, 8 subjects/split, 30 samples/condition. Đây là **mức tối thiểu trong công cụ**, không có nghĩa đã thu đủ hoặc đã phê duyệt protocol. PAD registry còn đòi ≥30 bona fide subjects; đáp mức evaluator không tự đáp approval registry.
+
+Hạn chế evaluator cần review trước dùng chính thức: chưa thể hiện kiểm duplicate/reversed identity pair đầy đủ hoặc đảm bảo subject/session-independent CI; Wilson trên correlated pairs có thể quá lạc quan. `calibrate_and_evaluate` có thể trả EVALUATED_NOT_APPROVED sau kiểm số lượng và calibration; không là acceptance tất cả targets trên held-out. Cần báo cụ thể held-out FMR/FNMR, worst attack, missing groups và tiêu chí approval độc lập.
+
+**Nguyên nhân FNMR cao:** chưa có evidence để gán cho threshold 0,60, blur, góc mặt, detector, demographics hay model. Source cho biết các gate có thể gây acquisition rejection, nhưng đó không giải thích denominator và failure breakdown của bài báo cũ. Cần lấy score/outcome/pair provenance của phép đo cũ, tái lập đúng version/crop/threshold, rồi so sánh pipeline mới trên held-out cùng định nghĩa. Không hạ threshold theo ví dụ LFW hoặc theo một selfie thành công.
+
+**Chưa cần quyết định train lại.** Có thể điểm nghẽn là acquisition/quality, threshold calibration, enrollment hoặc PAD; chỉ raw evidence mới tách được. Thứ tự đề xuất ở [roadmap](11-improvement-roadmap.md).
+# Test results — current audit
+
+Chạy trực tiếp trên working tree hiện tại, ngày 06/12/2026. Không install dependencies, không sửa tests để làm pass, không truy cập project DB, không migration/DDL, không lấy ảnh người thật. Existing mock gateway/memory fixtures chỉ tồn tại trong tiến trình test; không cấp proof DB thật. Các nhóm độc lập chạy đồng thời rồi kiểm log/exit code.
+
+| Nhóm | Kết quả mới | Mức bằng chứng | Log |
+|---|---|---|---|
+| Python Face discovery | **64/64 pass**, không skipped | UNIT_TEST_PASS / MOCK_TEST_PASS; có 2 real model smoke cases và 1 real transport case | [python-face-tests.log](evidence/python-face-tests.log) |
+| Python PAD discovery | **30/30 pass** | UNIT_TEST_PASS / MOCK_TEST_PASS; không attack dataset | [python-pad-tests.log](evidence/python-pad-tests.log) |
+| Backend Face/Research/AI contracts | **176 pass, 6 fail**, 10 suites pass, 1 fail | Crypto/pure UNIT_TEST_PASS; gateway/DB mock MOCK_TEST_PASS; một số local Nest HTTP tests pass | [backend-tests.log](evidence/backend-tests.log) |
+| Worker App Face/camera/order/API/clock | **80/80 pass**, 12 suites | UNIT_TEST_PASS / MOCK_TEST_PASS, không camera thật | [worker-tests.log](evidence/worker-tests.log) |
+| Admin FaceReviewPanel + quality utils | **5/5 pass**, 2 files | MOCK_TEST_PASS / UNIT_TEST_PASS | [admin-tests.log](evidence/admin-tests.log) |
+| BEFORE media + status validator | **43/43 pass**, 2 suites | MOCK_TEST_PASS / UNIT_TEST_PASS | [order-tests-corrected.log](evidence/order-tests-corrected.log) |
+| YuNet/SFace/MN3 trực tiếp | PASS hash/load/synthetic inference; evaluated PAD remains blocked | REAL_MODEL_VERIFIED **chỉ plumbing**, không accuracy | [JSON](evidence/real-model-smoke.json), [log](evidence/real-model-smoke.log), [script](evidence/run-model-smoke.py) |
+| GET existing loopback AI capabilities | Không kết nối được tại thời điểm chạy | BLOCKED về process hiện hữu; không suy toàn bộ deployment down | [read-only-readiness.json](evidence/read-only-readiness.json) |
+| PostgreSQL full integration | **Không chạy** | BLOCKED bởi phạm vi không migration/DB write | `server/test/face/run-isolated.cjs` có DDL, migration diff, rollback |
+| Physical Android/iOS/web camera, positive human identity/PAD E2E | **Không chạy** | NOT_VERIFIED / chưa REAL_DEVICE_VERIFIED | Chưa fixture cohort/protocol/device run |
+
+Tổng chính: **404 cases, 398 pass, 6 fail**; không tính lần chạy phụ trùng 18 media cases. “Pass” của mock chỉ chứng minh logic trên fixture, không xác nhận DB constraints, khả năng chống spoof, identity accuracy hoặc deployment readiness.
+
+**Lỗi backend được xác định:** `face-capture-blocked.spec.js` tạo Nest TestingModule chứa OrdersController nhưng thiếu provider `OrderAfterMediaService` ở constructor index 1. Cả 6 cases fail ở beforeAll, không chạy được assertion capture guard. Module thật `orders.module.js` có provider đó; evidence hiện tại chỉ xác nhận **test wiring regression**, không đủ kết luận ứng dụng thật thiếu dependency hoặc guard bị bypass. Không sửa source/test vì audit-only.
+
+**Sai sót lệnh audit được giữ công khai:** lệnh Orders phụ đầu tiên nhập `order-workflow.service.spec.js` không tồn tại → 1 suite ENOENT và 18 media tests pass. Đã dùng `rg --files` xác định file validator thật và chạy lệnh đúng, 43/43 pass. [Log lần đầu](evidence/order-tests.log) được giữ, không giấu lỗi và không gọi nó là lỗi sản phẩm.
+
+Smoke MN3 đầu tiên qua stdin có subprocess forkserver warning do `<stdin>` không tồn tại; kết quả main inference vẫn thành công. Đã chuyển thành script evidence có `__main__` guard và chạy lại sạch (còn warning OpenCV engine target), exit 0; JSON/log chính thức là lần chạy lại. Không benchmark/training script chuyển đổi model vì script benchmark hiện có ghi IR vào cache, vượt phạm vi chỉ tạo audit docs.
+
+**Lệnh tái lập** (từ thư mục ứng dụng tương ứng; redirect vào evidence như log hiện hữu). Python dùng `PYTHONDONTWRITEBYTECODE=1`, Jest `--no-cache`, Vitest `--no-cache` để tránh tạo cache source:
+
+```bash
+# cwd ai-service; absolute weights path của repo hiện tại
+PYTHONDONTWRITEBYTECODE=1 FACE_TEST_MODEL_DIR="$PWD/weights" .venv/bin/python -m unittest discover -s eval -p 'test_face*.py' -v
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s eval -p 'test_pad*.py' -v
+
+# cwd server
+node node_modules/jest/bin/jest.js --runInBand --no-cache --testPathPattern='(modules/workers/face/.*spec|infrastructure/external/ai/face.*spec|face-research/research.spec)'
+node node_modules/jest/bin/jest.js --runInBand --no-cache --runTestsByPath src/modules/orders/order-before-media.spec.js src/modules/orders/validators/order-transition.validator.spec.js
+
+# cwd worker-app
+node node_modules/jest/bin/jest.js --runInBand --no-cache --watch=false --testPathPattern='(face.*|liveFaceCamera|workerActiveOrder|apiClient|serverClock)\.test\.js$'
+
+# cwd client
+node node_modules/vitest/vitest.mjs run --no-cache src/features/workers/components/FaceReviewPanel.test.jsx src/pages/test-ai/utils/faceQuality.test.js
+
+# cwd repo; synthetic input only, no experimental decision adapter
+PYTHONDONTWRITEBYTECODE=1 ai-service/.venv/bin/python docs/faceid-current-audit/evidence/run-model-smoke.py
+```
+
+**INTEGRATION_TEST_PASS có giới hạn:** `test_face_live_bridge` thực sự khởi động FastAPI loopback ở port tạm, gọi Nest FastApiAiClient qua bridge, load YuNet/SFace thật và gửi ảnh trống; xác nhận NO_FACE, INCONCLUSIVE, no embedding/proof, PAD_NOT_EVALUATED. Nó là integration transport **negative**, không positive biometric enrollment/verification và không PostgreSQL. TestClient/router + Nest HTTP fixture khác cũng không có DB thật.
+
+Runtime smoke mới: Python 3.14.4, OpenCV 5.0.0, NumPy 2.5.4, OpenVINO 2026.4.1 (full string trong JSON). Versions khác lockfile research lịch sử; không suy kết quả hiện tại là tái lập môi trường paper. Không thu latency p50/p95 mới và không đưa latency benchmark cũ thành kết quả lần chạy này.
+# Conference feedback mapping
+
+“Hiện trạng cũ” lấy từ feedback người dùng cung cấp; audit không có raw paper dataset/report để xác thực số liệu cũ. “Hiện trạng mới” dựa source hiện tại, cấu hình đã che secret và tests mới, không mặc định tài liệu cũ là hiện trạng.
+
+| Feedback | Hiện trạng cũ | Hiện trạng mới | Đã giải quyết chưa | Evidence | Giải pháp |
+|---|---|---|---|---|---|
+| 1. FNMR 26,84% | Người dùng cho biết reviewer nêu 26,84% | YuNet/SFace cosine .60; có evaluator/split/CI code; không raw pairs/report nguồn hoặc kết quả mới kiểm chứng | **Chưa chứng minh**; không được ghi đã cải thiện | E02, E17, E18; 05-evaluation | Khôi phục provenance phép đo cũ, thu calibration/held-out, đo FNMR/FMR/FTA đúng định nghĩa |
+| 2. PAD chưa đánh giá thực nghiệm | Không PAD evaluation | MN3 thật load/infer; registry/allowlist rỗng; local experimental .60 | **Chưa** | E04, E13, E14 | Bona fide + print/screen/video replay cùng pipeline/crop; APCER/BPCER + CI |
+| 3. Thiếu bằng chứng chống giả mạo | Chưa đủ evidence | Có fail-closed, model hash, experimental decisions; synthetic/mocks không chứng minh spoof resistance | **Chưa** | E04, E09, E13 | Protocol attacks độc lập, thiết bị/instrument đa dạng, injection/capture threat test |
+| 4. Chưa chứng minh sẵn sàng thực tế | Chưa production evidence | Order Proof/BEFORE/start/recovery có; capture HTTP suite fail setup; chưa DB/device/positive E2E; existing local AI chưa reachable | **Một phần engineering, chưa readiness** | E03, E06, E10, E11, E14, E15 | Sửa regression, DB concurrency/rollback, device E2E, operations/release criteria |
+| 5. Chưa kiểm chứng dữ liệu bài toán | Thiếu in-domain validation | Không tìm thấy cohort FixGo có manifest/trials thật đủ kiểm chứng | **Chưa** | E17–E19 | Dataset có consent, subjects/devices/sessions, splits độc lập, acquisition breakdown |
+| 6. Làm rõ quản lý khóa | AES-GCM được ghi nhận nhưng custody chưa rõ | Env keyring, keyId, nonce key riêng, size check; chưa KMS/rotation/retirement drill | **Một phần** | E03, E08, E14 | Threat model/key custody/runbook, secret manager, rotation thiết kế phù hợp immutable template, backup recovery |
+| 7. Bảo vệ dữ liệu cá nhân nhạy cảm | Reviewer yêu cầu rõ | Versioned consent/withdraw, ciphertext deletion/revoke, metadata-only response/log có; checkbox tick sẵn, retention/backup/legacy media purge chưa thấy | **Một phần** | E03, E05, E08, E10 | Notice/affirmative consent, retention/purge/backup policy, access audit, độc lập enrollment assurance |
+
+Các điểm tích cực được bảo toàn ở source: AES-GCM/AAD; hash-pin YuNet/SFace/MN3; session/epoch/order/template proof binding; one-use consumption cùng transaction start; inference failure không auto-authorize. Unit/mocks và negative real-model transport tăng bằng chứng kỹ thuật cho các điểm này. Tuy vậy, **fail-closed có ngoại lệ experimental opt-in** và consumption existing proof chưa lọc policy approval mới; cần mô tả đúng giới hạn, không khẳng định “mọi PAD chưa đánh giá đều không thể cấp proof”. E03, E04, E06.
+
+Thay đổi so với báo cáo FaceID 15/11 trong `doc/bao-cao-face-id-hien-tai.md`: manual review đã bị bỏ; Daily không còn bắt buộc online/accept; BEFORE capture/upload hiện có; local experimental có đường cấp template/proof. Những thay đổi này cải thiện hoặc thay đổi nghiệp vụ, **không tự giải quyết feedback FMR/FNMR/PAD**, và bỏ review tạo yêu cầu làm rõ assurance danh tính ban đầu.
+
+Để trả lời hội nghị nên đính kèm artifact version/hash, protocol approval, dataset provenance/split, raw deidentified outcomes/scores, evaluation report + CI, attack breakdown, device E2E, key/retention runbook. Không thay paper metric bằng số lượng unit tests hoặc model card upstream.
+# Evidence index
+
+Các ID E01–E20 được trích trong báo cáo là evidence groups sau. Đường dẫn source tương đối tính từ thư mục audit; symbol locator chính xác ở [source anchors](evidence/source-anchors.json). Hash cho selected source tại đầu/cuối ở evidence; line numbers có thể đổi sau audit.
+
+| ID | Evidence / source | Điều chứng minh và giới hạn |
+|---|---|---|
+| E01 | [audit context](evidence/audit-context.json), [git-start](evidence/git-start.txt), [source hashes](evidence/source-sha256-start.json), [inventory](evidence/face-file-inventory.txt) | Branch/HEAD/dirty tree; không quy thay đổi cũ cho audit |
+| E02 | [face_models.py](../../ai-service/face_models.py), [face_core.py](../../ai-service/face_core.py), [face_router.py](../../ai-service/face_router.py), [face_app.py](../../ai-service/face_app.py); `main.py` lifespan/router | Model pin/load, decode, quality, align/feature/cosine, auth; SOURCE_VERIFIED |
+| E03 | [FaceCoreService](../../server/src/modules/workers/face/face-core.service.js), [config](../../server/src/modules/workers/face/face-core.config.js), [crypto](../../server/src/modules/workers/face/template-crypto.js), [controllers](../../server/src/modules/workers/face/face-core.controller.js), [ready guard](../../server/src/modules/workers/face/face-ready.guard.js) | Readiness, consent, self-enroll, sessions, claim/finish, proofs, epoch/revoke, crypto; source khác DB deployment |
+| E04 | [MN3](../../ai-service/pad_mn3.py), [PAD adapters](../../ai-service/face_pad.py), [policy registry](../../ai-service/pad_policy.py), [contract](../../ai-service/pad_contract.py), [gateway allowlist](../../server/src/modules/workers/face/face-evidence.gateway.js) | Empty approval vs experimental opt-in; crop/mode/threshold/hash; SOURCE_VERIFIED |
+| E05 | [Face screen](../../worker-app/app/(worker)/verification/face.jsx), [hook](../../worker-app/src/features/face-verification/hooks/useFaceVerification.js), [native camera](../../worker-app/src/features/face-verification/components/LiveFaceCamera.jsx), [web camera](../../worker-app/src/features/face-verification/components/LiveFaceCamera.web.jsx), [capture quality](../../worker-app/src/features/face-verification/utils/captureQuality.js), [cleanup](../../worker-app/src/features/face-verification/utils/captureFiles.js) | Consent mặc định true, capture conditions, guidance/recovery; chưa thiết bị thật |
+| E06 | [workflow](../../server/src/modules/orders/order-workflow.service.js), [BEFORE media](../../server/src/modules/orders/order-before-media.service.js), [WorkersService](../../server/src/modules/workers/workers.service.js), [OrdersService](../../server/src/modules/orders/orders.service.js), [Arrived UI](../../worker-app/src/features/orders/components/ArrivedStepSection.jsx), [job screen](../../worker-app/app/(worker)/job/[id].jsx), [proof helper](../../worker-app/src/features/face-verification/services/proof.js), [clock](../../worker-app/src/utils/serverClock.js) | No mandatory Daily online/accept; ARRIVED proof → BEFORE → atomic start; source/mock |
+| E07 | [Admin panel](../../client/src/features/workers/components/FaceReviewPanel.jsx), [mounted modal](../../client/src/features/workers/components/WorkerDetailModal.jsx), [review client](../../client/src/features/workers/services/faceReviewService.js), [identity service](../../server/src/modules/workers/face/face-identity.service.js), Core requestReview/adminReviewRequest/review tombstones | UI/backend mismatch; tự enrollment khác professional approval |
+| E08 | [Prisma schema](../../server/prisma/schema.prisma), [core migration](../../server/prisma/migrations/20261113190000_face_core_v2/migration.sql), [binding hardening](../../server/prisma/migrations/20261113200000_face_binding_hardening/migration.sql), [self-enrollment migration](../../server/prisma/migrations/20261115000000_face_self_enrollment/migration.sql), [request logging](../../server/src/common/middleware/request-logging.js) | Storage/constraints/triggers/keyId/immutability; chỉ source, không deployed schema |
+| E09 | [Python Face log](evidence/python-face-tests.log), `ai-service/eval/test_face*.py` | 64 pass; unit/mock + real negative transport và synthetic model smoke |
+| E10 | [Backend log](evidence/backend-tests.log), `face-security.spec.js`, `face-worker-flow.spec.js`, `face-proof-policy.spec.js`, `face-capture-blocked.spec.js`, AI `face*.spec.js`, Research spec | 176 pass/6 fail, mock DB/gateway/crypto/Nest; lỗi provider ở capture HTTP suite |
+| E11 | [Worker log](evidence/worker-tests.log), `worker-app/__tests__/face*.test.js`, `liveFaceCamera`, `workerActiveOrder`, `apiClient`, `serverClock` | 80 pass, mocks; không REAL_DEVICE_VERIFIED |
+| E12 | [Admin log](evidence/admin-tests.log), `FaceReviewPanel.test.jsx`, `faceQuality.test.js` | 5 pass; mocked success không chứng minh backend review endpoint hoạt động |
+| E13 | [Model smoke JSON](evidence/real-model-smoke.json), [log](evidence/real-model-smoke.log), [repro script](evidence/run-model-smoke.py) | Actual weights/hash/shape/load; blank/noise; MN3 real inference, evaluated PAD_BLOCKED_DATA |
+| E14 | [Config redacted](evidence/local-config-redacted.json), [read-only readiness](evidence/read-only-readiness.json) | Safe local env flags, key/token presence/validity booleans; existing loopback GET failed; không khẳng định process env/deployment |
+| E15 | [Order corrected log](evidence/order-tests-corrected.log), [initial invocation error](evidence/order-tests.log), `order-before-media.spec.js`, `order-transition.validator.spec.js` | 43 pass, BEFORE proof policy và FSM; không SQL transaction integration |
+| E16 | [research app](../../ai-service/face_research_app.py), [measurement pipeline](../../ai-service/face_research.py), [sandbox](../../ai-service/face_test_app.py), [Nest Research](../../server/src/face-research/research.service.js), [dev bridge](../../client/scripts/faceTestPlugin.js), [debug inspector](../../server/src/modules/workers/face/face-lab-inspector.service.js) | Research/sandbox isolation và no-proof contracts; source + mocked tests |
+| E17 | [evaluation engine](../../ai-service/eval/face_evaluation.py), [metric aggregator](../../ai-service/eval/face_metrics.py), [metric/eval tests](evidence/python-face-tests.log), [search evidence](evidence/evaluation-search.txt) | Formula/split/CI implemented; chưa provenance/pairs của FNMR 26,84% |
+| E18 | [PAD historical benchmark](../implementation/face-id/pad-mn3-benchmark.json), [research historical results](../implementation/face-id/research-e2e-results.json), [pilot protocol](../implementation/face-id/participant-test-protocol.md), [old report](../../doc/bao-cao-face-id-hien-tai.md), [lab protocol](../ai-labs/faceid-pad-evaluation-protocol.md) | Secondary/historical evidence chỉ để đối chiếu; không thay source hoặc metric mới |
+| E19 | [Android historical result](../implementation/face-id/android-research-qa-01-results.json), [research architecture](../implementation/face-id/research-architecture.md), [Android checklist](../implementation/face-id/research-android-checklist.md) | Build/exports không chứng minh physical device; historical physical pending |
+| E20 | [isolated runner](../../server/test/face/run-isolated.cjs), [integration suite](../../server/test/face/core.integration.js), [PAD test log](evidence/python-pad-tests.log) | Runner DDL/migration/rollback không chạy; 30 PAD logic tests đã chạy riêng |
+
+Primary upstream sources đã đọc qua web trong audit (không tải model): OpenCV Zoo pinned YuNet MIT / SFace Apache license; pinned OMZ MN3 descriptor/card; pinned original MN3 MIT license; Google ML Kit và MediaPipe detector docs. Link cụ thể cạnh từng claim trong [model inventory](03-ai-model-inventory.md). License card BlazeFace PDF fetch thất bại được ghi rõ, không giả xác nhận.
+
+**Evidence integrity:** [integrity-final.json](evidence/integrity-final.json) so selected source đầu/cuối và Git status; [artifact SHA-256](evidence/artifact-sha256.json) định danh tài liệu/log/evidence khác (không hash chính manifest để tránh tự tham chiếu). Audit artifacts có thể chứa local paths và metadata source; không chứa secret thật hoặc dữ liệu khuôn mặt cá nhân. Log test có fixture IDs/score/capture giả, không phải account/face/token thật.
+
+Mốc quyết định: lời yêu cầu kèm tệp cấm sửa source/database/migration và các vùng Object Detection. Vì vậy audit không sửa lỗi phát hiện, không chạy destructive isolated runner, không bật PAD, không tạo dữ liệu Face thật. Những mục NOT_VERIFIED được nêu thành blocker/roadmap thay vì đánh dấu hoàn tất thực nghiệm.

@@ -1,0 +1,100 @@
+{
+  "Blender": {
+    "id": "/m/02pjr4",
+    "positiveImages": 8,
+    "boxes": 10,
+    "humanPositiveLabels": 8,
+    "humanNegativeLabels": 8
+  },
+  "Ceiling fan": {
+    "id": "/m/03ldnb",
+    "positiveImages": 11,
+    "boxes": 11,
+    "humanPositiveLabels": 11,
+    "humanNegativeLabels": 26
+  },
+  "Coffeemaker": {
+    "id": "/m/07xyvk",
+    "positiveImages": 20,
+    "boxes": 21,
+    "humanPositiveLabels": 20,
+    "humanNegativeLabels": 12
+  },
+  "Houseplant": {
+    "id": "/m/03fp41",
+    "positiveImages": 296,
+    "boxes": 520,
+    "humanPositiveLabels": 296,
+    "humanNegativeLabels": 156
+  },
+  "Light bulb": {
+    "id": "/m/0h8l4fh",
+    "positiveImages": 17,
+    "boxes": 46,
+    "humanPositiveLabels": 17,
+    "humanNegativeLabels": 14
+  },
+  "Light switch": {
+    "id": "/m/03jbxj",
+    "positiveImages": 10,
+    "boxes": 12,
+    "humanPositiveLabels": 10,
+    "humanNegativeLabels": 2
+  },
+  "Microwave oven": {
+    "id": "/m/0fx9l",
+    "positiveImages": 25,
+    "boxes": 30,
+    "humanPositiveLabels": 25,
+    "humanNegativeLabels": 12
+  },
+  "Oven": {
+    "id": "/m/029bxz",
+    "positiveImages": 35,
+    "boxes": 36,
+    "humanPositiveLabels": 35,
+    "humanNegativeLabels": 18
+  },
+  "Power plugs and sockets": {
+    "id": "/m/03bbps",
+    "positiveImages": 16,
+    "boxes": 21,
+    "humanPositiveLabels": 16,
+    "humanNegativeLabels": 11
+  },
+  "Refrigerator": {
+    "id": "/m/040b_t",
+    "positiveImages": 25,
+    "boxes": 26,
+    "humanPositiveLabels": 25,
+    "humanNegativeLabels": 26
+  },
+  "Sink": {
+    "id": "/m/0130jx",
+    "positiveImages": 49,
+    "boxes": 57,
+    "humanPositiveLabels": 49,
+    "humanNegativeLabels": 99
+  },
+  "Tap": {
+    "id": "/m/02jz0l",
+    "positiveImages": 40,
+    "boxes": 63,
+    "humanPositiveLabels": 40,
+    "humanNegativeLabels": 73
+  },
+  "Toilet": {
+    "id": "/m/09g1w",
+    "positiveImages": 28,
+    "boxes": 37,
+    "humanPositiveLabels": 28,
+    "humanNegativeLabels": 46
+  },
+  "Washing machine": {
+    "id": "/m/0174k2",
+    "positiveImages": 27,
+    "boxes": 40,
+    "humanPositiveLabels": 27,
+    "humanNegativeLabels": 10
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "className": "air_conditioner",
+  "query": "air conditioner",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "AIR CONDITIONER",
+      "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp",
+      "type": "object-detection",
+      "classes": [
+        "CASSETTE TYPE",
+        "CELLING TYPE",
+        "ROOM AIR"
+      ],
+      "classCount": 3,
+      "images": 106,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Air Conditioner ",
+      "url": "https://universe.roboflow.com/sidd-zj6ca/air-conditioner-i0thq",
+      "type": "object-detection",
+      "classes": [
+        "AC"
+      ],
+      "classCount": 1,
+      "images": 40,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Air Conditioner",
+      "url": "https://universe.roboflow.com/vinit-yadav-idyrd/air-conditioner-cj2le",
+      "type": "object-detection",
+      "classes": [
+        "AC"
+      ],
+      "classCount": 1,
+      "images": 27,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

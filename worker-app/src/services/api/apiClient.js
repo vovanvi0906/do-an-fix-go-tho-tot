@@ -5,6 +5,7 @@ import { tokenStorage } from '../storage/tokenStorage';
 import { API_BASE_URL } from './apiConfig';
 import { handleTokenRefresh } from './tokenRefreshHandler';
 import { sendErrorToLog } from '../../utils/remoteLogger';
+import { syncServerClock } from '../../utils/serverClock';
 
 export { API_BASE_URL };
 console.log(`🌐 [API Client] Đã khởi tạo kết nối Base URL: ${API_BASE_URL} (Platform: ${Platform.OS})`);
@@ -61,6 +62,10 @@ apiClient.interceptors.response.use(
       durationMs: Date.now() - (response.config.metadata?.startedAt || Date.now()),
     });
     sessionEpoch.assert(response.config.sessionEpoch);
+    if (response.config.url === '/workers/me/face/status') {
+      const status = response.data?.data || response.data;
+      syncServerClock(status?.serverTime);
+    }
     return response.data;
   },
   async (error) => {

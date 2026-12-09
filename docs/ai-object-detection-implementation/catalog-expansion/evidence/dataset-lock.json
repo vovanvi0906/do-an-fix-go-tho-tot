@@ -1,0 +1,41 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "manifestSha256": "e11114ecd721dbc2029aef59758faf453af9e21a7e2580059a5b12a7123a32ed",
+  "lockedAt": "2026-12-07T08:06:24.784043+00:00",
+  "records": 71,
+  "splitCounts": {
+    "reference": 11,
+    "calibration": 26,
+    "evaluation": 34
+  },
+  "referenceEvaluationShaOverlap": 0,
+  "crossRoleAuthorOverlap": 0,
+  "crossRoleDhashDistance4Pairs": [],
+  "oldExactHashIdOverlap": 0,
+  "oldPerceptualOverlap": "Not exhaustively verified; old manifests incomplete for dHash",
+  "worldPolicy": {
+    "conf": 0.25,
+    "imgsz": 640,
+    "vocabulary": "only slugs with retained reference images; matching noun from sourceLabel"
+  },
+  "calibrationGrid": {
+    "threshold": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "margin": [
+      0,
+      0.02,
+      0.05,
+      0.1
+    ]
+  },
+  "evaluationIntent": "exploratory crop target recognition, not production or final acceptance",
+  "modelTrainingPerformed": false,
+  "v3v4Tuning": false
+}

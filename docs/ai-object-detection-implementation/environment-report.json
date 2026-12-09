@@ -1,0 +1,24 @@
+{
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "cuda": false,
+  "xpu": false,
+  "versions": {
+    "roboflow": "1.7.5",
+    "torch": "2.14.1",
+    "ultralytics": "8.4.188",
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.3",
+    "pillow-avif-plugin": "1.6.0",
+    "typer": "0.25.1",
+    "requests-toolbelt": "1.0.0",
+    "filetype": "1.2.0"
+  },
+  "resources": {
+    "freeBytes": 16302477312,
+    "availableRamBytes": 5395337216,
+    "cpuCount": 12,
+    "plannedBytes": 0
+  },
+  "environmentIsolation": "SDK in .venv-detector, heavy inference packages reused read-only via .pth"
+}

@@ -1,0 +1,18 @@
+docs/implementation/face-id/research-e2e-report.md:13:| Kế hoạch accuracy | DONE về protocol; MISSING dữ liệu/metric | Có split, ground truth, calibration/frozen thresholds và outcome mapping; FMR/FNMR/TAR/APCER/BPCER chưa đo |
+docs/implementation/face-id/research-e2e-report.md:54:3. Calibration riêng theo người, freeze cosine/PAD/crop/quality policy; held-out ground truth có consent cả người tham chiếu lẫn probe. Đo FMR/FNMR/TAR, APCER từng print/screen/video và BPCER, outcome/no-face và operational rejection, CPU + Android p50/p95, confidence intervals theo người/phiên. Không tự gán nhãn từ model score.
+docs/implementation/face-id/test-report.md:51:no Android build/device camera, accessibility or injection test. FAR/FMR, FRR/FNMR,
+docs/implementation/face-id/pad-experiment-handoff.md:52:- No actual FMR/FNMR/TAR, APCER/BPCER, CPU model benchmark or device result exists yet.
+docs/implementation/face-id/pad-evaluation.md:39:Compute FMR = false matches / impostor comparisons; FNMR = rejected genuine matches /
+docs/implementation/face-id/pad-evaluation.md:40:genuine comparisons; TAR = 1-FNMR at declared validation-selected FAR/FMR target.
+docs/implementation/face-id/pad-technical-experiment.md:56:Chưa có FMR/FNMR/TAR/APCER/BPCER thực đo, chưa có bằng chứng chống print/screen/video replay trên Android, chưa chọn ngưỡng hoặc crop policy, chưa đánh giá camera injection/deepfake/mask hay fairness. Không dùng input tổng hợp làm bằng chứng real/spoof. Chưa bật chuỗi thành công. [Dự thảo consent/pilot](consent-and-android-pilot-draft.md) cần duyệt riêng trước tuyển người, thu ảnh, tạo template hoặc chạy phiên đánh giá có người. Chỉ sau đánh giá chấp nhận được mới đề xuất gate/version/policy và pilot proof trên DB cô lập; production và migration vẫn cần phê duyệt khác.
+docs/implementation/face-id/limitations-and-blockers.md:23:| 6 Tests/evaluation | PARTIAL | PostgreSQL/Nest HTTP integration plus unit/UI tests pass. Real FMR/FNMR/PAD/latency metrics NOT MEASURED. |
+docs/implementation/face-id/test-report-v2.md:56:Biometric FMR/FNMR/TAR, APCER/BPCER/ACER, Android latency p50/p95, camera/PAD attacks:
+docs/implementation/face-id/real-model-integration.md:50:was used. FMR/FNMR, PAD accuracy, CPU/Android latency and camera origin remain unmeasured.
+docs/implementation/face-id/research-android-checklist.md:33:- [ ] Calibration/held-out độc lập theo người; freeze threshold/crop/quality, đo FMR/FNMR/TAR/APCER/BPCER và uncertainty.
+docs/implementation/face-id/consent-and-android-pilot-draft.md:42:6. Pilot nhỏ chỉ kiểm feasibility, không thể chứng minh FMR thấp: ví dụ 0 lỗi trong khoảng 299 phép thử độc lập mới cho cận trên một phía 95% gần1%; phép so cặp cùng người/phiên thường tương quan nên không được coi là 299 mẫu độc lập. Nếu CI chưa đạt hoặc thiếu attack coverage, kết luận thiếu bằng chứng, không mở gate. Báo cáo FMR/FNMR/TAR, APCER riêng print-matte/glossy, screen-static và video replay, BPCER; không gộp để che một loại tấn công yếu.
+docs/implementation/face-id/participant-test-protocol.md:83:- FMR = accepted impostor / scored impostor; FNMR = rejected genuine / scored genuine.
+docs/implementation/face-id/participant-test-protocol.md:90:  inconclusive failures; this is not the same as conditional FNMR/BPCER.
+docs/implementation/face-id/participant-test-protocol.md:151:counted as attempts and denominator rules specified in advance. FMR/FNMR/TAR and APCER/
+ai-service/eval/test_live_inference.py:39:        data=self.scan('sample_face.jpg')
+ai-service/eval/benchmark.py:89:    cv2.imwrite(str(IMAGES_DIR / "sample_face.jpg"), face_img)
+ai-service/eval/benchmark.py:305:        face_path = IMAGES_DIR / "sample_face.jpg"

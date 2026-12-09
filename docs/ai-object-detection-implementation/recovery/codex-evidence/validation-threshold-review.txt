@@ -1,0 +1,19 @@
+{
+  "selectedThreshold": 0.3,
+  "selected": {
+    "precision": 0.6261491317671093,
+    "recall": 0.6081349206349206,
+    "f1": 0.6170105686965273,
+    "truePositives": 613,
+    "falsePositives": 366,
+    "falseNegatives": 395,
+    "images": 581,
+    "recognitionCoverage": 0.7900172117039587,
+    "falsePositiveImages": 15,
+    "meanLatencyMs": 49.959878566278505,
+    "threshold": 0.3,
+    "valNegFpr": 0.2344,
+    "macroF1": 0.6284
+  },
+  "policy": "docs/ai-object-detection-implementation/recovery/fixgo-mc10-stage2-v1-codex-review-val-policy.json"
+}

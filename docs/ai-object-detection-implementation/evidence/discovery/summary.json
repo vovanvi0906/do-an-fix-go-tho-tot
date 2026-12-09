@@ -1,0 +1,473 @@
+{
+  "queries": 78,
+  "results": [
+    {
+      "className": "air_conditioner",
+      "query": "air conditioner",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "air_fryer",
+      "query": "air fryer",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "air_purifier",
+      "query": "air purifier",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "automatic_gate",
+      "query": "automatic gate",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "blender",
+      "query": "blender",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "carpet",
+      "query": "carpet",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "ceiling_fan",
+      "query": "ceiling fan",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "chandelier",
+      "query": "chandelier",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "circuit_breaker",
+      "query": "circuit breaker",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "coffee_machine",
+      "query": "coffee machine",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "dehumidifier",
+      "query": "dehumidifier",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "dishwasher",
+      "query": "dishwasher",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "display_refrigerator",
+      "query": "display refrigerator",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "doorbell",
+      "query": "doorbell",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "electric_kettle",
+      "query": "electric kettle",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "electric_meter",
+      "query": "electric meter",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "electric_pressure_cooker",
+      "query": "electric pressure cooker",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "electrical_panel",
+      "query": "electrical panel",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "electrical_wire",
+      "query": "electrical wire",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "emergency_light",
+      "query": "emergency light",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "ev_charger",
+      "query": "ev charger",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "evaporative_cooler",
+      "query": "evaporative cooler",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "exit_sign",
+      "query": "exit sign",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "faucet",
+      "query": "faucet",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "float_valve",
+      "query": "float valve",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "floor_drain",
+      "query": "floor drain",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "flower_bed",
+      "query": "flower bed",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "food_mixer",
+      "query": "food mixer",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "freezer",
+      "query": "freezer",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "gas_stove",
+      "query": "gas stove",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "hedge",
+      "query": "hedge",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "induction_cooktop",
+      "query": "induction cooktop",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "infrared_cooktop",
+      "query": "infrared cooktop",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "inverter",
+      "query": "inverter",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "iron",
+      "query": "iron",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "irrigation_sprinkler",
+      "query": "irrigation sprinkler",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "juicer",
+      "query": "juicer",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "junction_box",
+      "query": "junction box",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "lawn",
+      "query": "lawn",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "light_bulb",
+      "query": "light bulb",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "light_switch",
+      "query": "light switch",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "lightning_rod",
+      "query": "lightning rod",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "manhole",
+      "query": "manhole",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "microwave",
+      "query": "microwave",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "outdoor_light",
+      "query": "outdoor light",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "oven",
+      "query": "oven",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "potted_plant",
+      "query": "potted plant",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "power_adapter",
+      "query": "power adapter",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "power_outlet",
+      "query": "power outlet",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "range_hood",
+      "query": "range hood",
+      "status": "METADATA_FOUND",
+      "data": []
+    },
+    {
+      "className": "refrigerator",
+      "query": "refrigerator",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "relay",
+      "query": "relay",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "rice_cooker",
+      "query": "rice cooker",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "robot_vacuum",
+      "query": "robot vacuum",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "roller_shutter",
+      "query": "roller shutter",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "sensor",
+      "query": "sensor",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "septic_tank",
+      "query": "septic tank",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "shower_head",
+      "query": "shower head",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "sink",
+      "query": "sink",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "solar_panel",
+      "query": "solar panel",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "standing_fan",
+      "query": "standing fan",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "toilet",
+      "query": "toilet",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "toilet_cistern",
+      "query": "toilet cistern",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "tree",
+      "query": "tree",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "tumble_dryer",
+      "query": "tumble dryer",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "ups",
+      "query": "ups",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "vacuum_cleaner",
+      "query": "vacuum cleaner",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "vegetable_garden",
+      "query": "vegetable garden",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "ventilation_fan",
+      "query": "ventilation fan",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "voltage_stabilizer",
+      "query": "voltage stabilizer",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "wall_fan",
+      "query": "wall fan",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "washing_machine",
+      "query": "washing machine",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "water_dispenser",
+      "query": "water dispenser",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "water_filter",
+      "query": "water filter",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "water_heater",
+      "query": "water heater",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "water_pipe",
+      "query": "water pipe",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "water_pump",
+      "query": "water pump",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    },
+    {
+      "className": "water_tank",
+      "query": "water tank",
+      "status": "ACCESS_OR_SEARCH_FAILED",
+      "returnCode": 1
+    }
+  ]
+}

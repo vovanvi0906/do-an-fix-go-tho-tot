@@ -1,0 +1,11 @@
+{
+  "dataset": "FEI original part1, not morphed/aligned derivatives",
+  "source_url": "https://fei.edu.br/~cet/originalimages_part1.zip",
+  "rights_source_url": "https://fei.edu.br/~cet/facedatabase.html",
+  "research_use_permitted": true,
+  "redistribution_permitted": false,
+  "archive_sha256": "1d0b0ebe94278a5677edc450251f91450dadb821d9774edc111ad1be0e7475ed",
+  "bytes": 86857988,
+  "cache_path": "/home/vanvi/.cache/fixgo-faceid-evaluation/fei-original-part1/originalimages_part1.zip",
+  "download_seconds": 38.89924685101141
+}

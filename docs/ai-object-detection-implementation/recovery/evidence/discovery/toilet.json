@@ -1,0 +1,48 @@
+{
+  "className": "toilet",
+  "query": "toilet",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "TOILET",
+      "url": "https://universe.roboflow.com/data-sets-ufvph/toilet-ydj8f",
+      "type": "object-detection",
+      "classes": [
+        "toilet"
+      ],
+      "classCount": 1,
+      "images": 1000,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Toilet",
+      "url": "https://universe.roboflow.com/z-toilet-woman/toilet-zoq42",
+      "type": "object-detection",
+      "classes": [
+        "toilet"
+      ],
+      "classCount": 1,
+      "images": 500,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Toilet",
+      "url": "https://universe.roboflow.com/pruebas-0f3uc/toilet-loogr",
+      "type": "object-detection",
+      "classes": [
+        "Toilet"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

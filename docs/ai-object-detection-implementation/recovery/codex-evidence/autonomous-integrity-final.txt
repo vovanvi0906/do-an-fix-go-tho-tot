@@ -1,0 +1,10 @@
+{
+  "stage1BestPt": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+  "stage2BestPt": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+  "stage2LastPt": "fd8ff59c7402b8b0b709b775ad4fe1f4a5ac89e4fa0cfb1b2a238a831415073d",
+  "colabBundleZip": "a2bc65ca36ba7bf675bd1da2c8e50f455627c4bd45da10d03a0cb2f1f23dda14",
+  "gpuKitUnchanged": true,
+  "notebookUnchanged": true,
+  "manualAnnotationStructuralChecks": "5 images / 6 boxes PASS",
+  "freshHoldoutInferencePerformed": false
+}

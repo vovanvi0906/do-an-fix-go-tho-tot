@@ -1,0 +1,36 @@
+{
+  "newStructurallyValidImages": 350,
+  "bySource": {
+    "openimages": 240,
+    "lvisPermissiveAc": 29,
+    "lvisResearchOnlyAc": 81
+  },
+  "newImageBytes": 83777380,
+  "exactV3OverlapIds": [],
+  "imagesScreenedAtThumbnailOrFrameLevel": 350,
+  "manualReviewedAndCorrectedImages": 5,
+  "manualCorrectedBoxes": 13,
+  "allNewCandidatesModelInferencePerformed": true,
+  "researchScopeApproved": true,
+  "newTrainingPerformed": false,
+  "exportPerformed": false,
+  "existingV2HardNegativeImagesRescreened": 63,
+  "newAndCachedFramesScreened": 413,
+  "existingNegativeQuarantineCases": 8,
+  "confirmedIncorrectLegacyNegativeIds": [
+    "oi-train-05d342a7271a3336"
+  ],
+  "additionalFullImageVerifiedNegatives": 2,
+  "reviewedSubsetImages": 7,
+  "researchReviewVersion": "3e5784b0ca068575f8ea92570a49278fe5dfec004f86ff50dd6976c6327fb858",
+  "researchPoolImages": 1946,
+  "postGroupingTrainingAcCandidates": 125,
+  "acCollectionMilestoneAchieved": false,
+  "laterTrainingReviewInferenceDisclosure": {
+    "images": 8,
+    "purpose": "User-authorized offline annotation-assist pilot on training-review only",
+    "evidence": "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-annotation-assist-pilot.json",
+    "inferenceOnReservedV4OrV3": false,
+    "automaticApprovals": 0
+  }
+}

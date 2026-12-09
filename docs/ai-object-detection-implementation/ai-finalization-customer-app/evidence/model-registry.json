@@ -1,0 +1,634 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "activeHealth": {
+    "status": "EXPERIMENTAL_PREVIEW",
+    "modelVersion": "fixgo-mc10-v2-experimental"
+  },
+  "detectorManifests": [
+    {
+      "manifest": ".detector-data/models/ac-smoke-v1/model-manifest.json",
+      "manifestSha256": "b05ccbeae5c95ebf229ca8832f3a75d18a687881de5829c5779ad50f9e938f9e",
+      "modelVersion": "fixgo-ac-smoke-v1",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL",
+      "task": "detect",
+      "artifact": ".detector-data/models/ac-smoke-v1/best.pt",
+      "sha256": "3289688b37bdbb12fecdda0ba56077f302b4718368add79402d8a6db8b2d6d20",
+      "expectedSha256": "3289688b37bdbb12fecdda0ba56077f302b4718368add79402d8a6db8b2d6d20",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "LOCAL_TRAINED",
+      "license": "AGPL-3.0",
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": ".detector-data/models/fixgo-mc10-stage2-v1-experimental/model-manifest.json",
+      "manifestSha256": "4a6252ccb7f12d801da42a9730bacf7a4844e2b641daf6895c1ef3c9bb1d6031",
+      "modelVersion": "fixgo-mc10-stage2-v1-experimental",
+      "role": "BENCHMARK_EXPERIMENTAL",
+      "releaseStatus": "EXPERIMENTAL",
+      "task": "detect",
+      "artifact": ".detector-data/models/fixgo-mc10-stage2-v1-experimental/best.pt",
+      "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+      "expectedSha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": true,
+      "acceptancePassed": false,
+      "qualityGateStatus": "FAILED",
+      "provenance": "LOCAL_TRAINED",
+      "license": "AGPL-3.0",
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": ".detector-data/models/fixgo-mc10-v2-experimental/model-manifest.json",
+      "manifestSha256": "e7b2730cafd3bb22f7f89bd5ef985a02c51bcf589fef61843ae263bdab8fca86",
+      "modelVersion": "fixgo-mc10-v2-experimental",
+      "role": "SERVING_EXPERIMENTAL",
+      "releaseStatus": "EXPERIMENTAL",
+      "task": "detect",
+      "artifact": ".detector-data/models/fixgo-mc10-v2-experimental/best.pt",
+      "sha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+      "expectedSha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": true,
+      "acceptancePassed": false,
+      "qualityGateStatus": "FAILED",
+      "provenance": "LOCAL_TRAINED",
+      "license": "RESEARCH_ONLY (AGPL-3.0 baseline + CC-BY/NC dataset)",
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": ".detector-data/models/fixgo-sink-main-v1-experimental/model-manifest.json",
+      "manifestSha256": "d69b79abf865be7cf80017617421c1e3d4ab87e61eea3ed82c6e4542b11da601",
+      "modelVersion": "fixgo-sink-main-v1-experimental",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL",
+      "task": "detect",
+      "artifact": ".detector-data/models/fixgo-sink-main-v1-experimental/best.pt",
+      "sha256": "a5e519348e0a6c4b867e94da72743fc03a2b9feb2403ec4dee61dbb758bdb96f",
+      "expectedSha256": "a5e519348e0a6c4b867e94da72743fc03a2b9feb2403ec4dee61dbb758bdb96f",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": true,
+      "acceptancePassed": false,
+      "qualityGateStatus": "FAILED",
+      "provenance": "LOCAL_TRAINED",
+      "license": "AGPL-3.0",
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v1/crack/model-manifest.json",
+      "manifestSha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "modelVersion": "multiservice-observer-v1/crack",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v1/crack/weights/best.pt",
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "expectedSha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "Crack-only research candidate; not a main device/category model replacement. Independent test, if run, contains only positive source-mask envelopes.",
+      "license": null,
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v1/general/model-manifest.json",
+      "manifestSha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "modelVersion": "multiservice-observer-v1/general",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v1/general/weights/best.pt",
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "expectedSha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "New class codes require the bundled experimental ontology. Do not silently load into an older Studio ontology. Confidence selected on development validation; not calibrated probability.",
+      "license": null,
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v2/crack/model-manifest.json",
+      "manifestSha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "modelVersion": "multiservice-observer-v2/crack",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v2/crack/weights/best.pt",
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "expectedSha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "Crack-only research candidate; not a main device/category model replacement. Independent test, if run, contains only positive source-mask envelopes.",
+      "license": null,
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v2/general/model-manifest.json",
+      "manifestSha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "modelVersion": "multiservice-observer-v2/general",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v2/general/weights/best.pt",
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "expectedSha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "New class codes require the bundled experimental ontology. Do not silently load into an older Studio ontology. Confidence selected on development validation; not calibrated probability.",
+      "license": null,
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v2-gated/crack/model-manifest.json",
+      "manifestSha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "modelVersion": "multiservice-observer-v2-gated/crack",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v2-gated/crack/weights/best.pt",
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "expectedSha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "Crack-only research candidate; not a main device/category model replacement. Independent test, if run, contains only positive source-mask envelopes.",
+      "license": null,
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v2-gated/general/model-manifest.json",
+      "manifestSha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "modelVersion": "multiservice-observer-v2-gated/general",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v2-gated/general/weights/best.pt",
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "expectedSha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "New class codes require the bundled experimental ontology. Do not silently load into an older Studio ontology. Confidence selected on development validation; not calibrated probability.",
+      "license": null,
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v2-tested/crack/model-manifest.json",
+      "manifestSha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "modelVersion": "multiservice-observer-v2-tested/crack",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v2-tested/crack/weights/best.pt",
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "expectedSha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "Crack-only research candidate; not a main device/category model replacement. Independent test, if run, contains only positive source-mask envelopes.",
+      "license": null,
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v2-tested/general/model-manifest.json",
+      "manifestSha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "modelVersion": "multiservice-observer-v2-tested/general",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v2-tested/general/weights/best.pt",
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "expectedSha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "New class codes require the bundled experimental ontology. Do not silently load into an older Studio ontology. Confidence selected on development validation; not calibrated probability.",
+      "license": null,
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v3/crack/model-manifest.json",
+      "manifestSha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "modelVersion": "multiservice-observer-v3/crack",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v3/crack/weights/best.pt",
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "expectedSha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "Crack-only research candidate; not a main device/category model replacement. Independent test, if run, contains only positive source-mask envelopes.",
+      "license": null,
+      "classCount": 1,
+      "defaultActivationAllowed": false
+    },
+    {
+      "manifest": "ai-service/weights/multiservice-observer-v3/general/model-manifest.json",
+      "manifestSha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "modelVersion": "multiservice-observer-v3/general",
+      "role": "NOT_IN_OBJECT_FLOW",
+      "releaseStatus": "EXPERIMENTAL_NOT_DEPLOYED",
+      "task": "detect",
+      "artifact": "ai-service/weights/multiservice-observer-v3/general/weights/best.pt",
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "expectedSha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "checksumStatus": "PASS",
+      "evaluationIntegrity": null,
+      "acceptancePassed": false,
+      "qualityGateStatus": "INSUFFICIENT_EVIDENCE",
+      "provenance": "New class codes require the bundled experimental ontology. Do not silently load into an older Studio ontology. Confidence selected on development validation; not calibrated probability.",
+      "license": null,
+      "classCount": 10,
+      "defaultActivationAllowed": false
+    }
+  ],
+  "standaloneArtifacts": [
+    {
+      "artifact": "ai-service/weights/blaze_face_short_range.tflite",
+      "sha256": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f",
+      "role": "PROTECTED_OTHER_FLOW",
+      "provenance": "Existing local artifact; prior evidence only, no new source authenticity claim"
+    },
+    {
+      "artifact": "ai-service/weights/face_detection_yunet_2023mar.onnx",
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "role": "PROTECTED_OTHER_FLOW",
+      "provenance": "Existing local artifact; prior evidence only, no new source authenticity claim"
+    },
+    {
+      "artifact": "ai-service/weights/face_recognition_sface_2021dec.onnx",
+      "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+      "role": "PROTECTED_OTHER_FLOW",
+      "provenance": "Existing local artifact; prior evidence only, no new source authenticity claim"
+    },
+    {
+      "artifact": "ai-service/weights/yolov8n-cls-fixgo.pt",
+      "sha256": "959d3e9823c55ae0948ce08d75261dca630678d22228404ae03dd4ee7dc7532d",
+      "role": "SERVING_SUPPORT_TELEMETRY",
+      "provenance": "Existing local artifact; prior evidence only, no new source authenticity claim"
+    },
+    {
+      "artifact": "ai-service/weights/yolov8n.pt",
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "role": "BENCHMARK_BASE_NOT_IN_OBJECT_INFERENCE",
+      "provenance": "Existing local artifact; prior evidence only, no new source authenticity claim"
+    }
+  ],
+  "archivedArtifacts": [
+    {
+      "artifact": ".detector-data/catalog-expansion/yolov8s-worldv2.pt",
+      "sha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/ac-smoke-v1/weights/best.pt",
+      "sha256": "3289688b37bdbb12fecdda0ba56077f302b4718368add79402d8a6db8b2d6d20",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/ac-smoke-v1/weights/epoch0.pt",
+      "sha256": "bc618673dcc710f7bd0d687e9e650470076d7e44be594305317055c3be09654a",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/ac-smoke-v1/weights/last.pt",
+      "sha256": "2dd73654158f3c75363ccc4ba6da518bd5dbdbc8139961493e6b29d9f39dc216",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/diag-sink-v1-cpu-bench/weights/best.pt",
+      "sha256": "bec6dfc153fbacde63d2989fddce9d34ca9d8e3ca6f938b39ad30201aa977646",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/diag-sink-v1-cpu-bench/weights/last.pt",
+      "sha256": "2706bc80c644169db67487015a1574cfcc2501c7db4cf6779b2a85ff4865ec09",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/diag-sink-v1-freeze10/weights/best.pt",
+      "sha256": "de3eaba99f58c9d6c346eb130e97c5a9a76c51b436432a825c4bee0ce2c6f220",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/diag-sink-v1-freeze10/weights/last.pt",
+      "sha256": "33f3e3e57fe85293c2b98161d8760ccf5ca55008d7a73a2495d52fa286765888",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-probe-e1/weights/best.pt",
+      "sha256": "955e759766745b434d7772cf5b4dd64fe87636a1ebf5a6ccb85ced253cdd25fd",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-probe-e1/weights/epoch0.pt",
+      "sha256": "a2bb5066bb75364e42b48cd11067a400cf24ec3c777ec73e6a9b983c1b4947d7",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-probe-e1/weights/last.pt",
+      "sha256": "050f0c716933689e30f2bb2e8aa394725874400e028a8d4da75f56be5bba43f8",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/best.pt",
+      "sha256": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/epoch0.pt",
+      "sha256": "9a751c3c2bc6e273a576cb2e92fbb582333e5f68f0ab868a3f5251e0c14720ce",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/epoch1.pt",
+      "sha256": "e05a2616ac54597439de28869570bdfbea76e893b9b3db9067c7b21aefee7059",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/epoch2.pt",
+      "sha256": "bf17a2f456dda848d3067361592a829116133b99715ee30edd82c620d952d8c7",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/epoch3.pt",
+      "sha256": "761a4e2fc0e9ebc8f9641bd119c99df4ddda586a1ba141c9fefad3cb608b0fca",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/last.pt",
+      "sha256": "22b33ac0fa49e928d6c52c788c566d7620d64bad1e025517c1acbcd9de1c64d4",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/best.pt",
+      "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/epoch0.pt",
+      "sha256": "8a3401bb42cb2d8704df6d7b458935876d78e1fcc656de17dc34093bf49a99a5",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/epoch1.pt",
+      "sha256": "254ab826059776d74252c56ca1ce72c0319e272ed66b11868c1553bef6817184",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/epoch2.pt",
+      "sha256": "b05a3be8f3f4b80dced90cf7a26a66e068c9063def5b3cc668eea0f7d91257e9",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/epoch3.pt",
+      "sha256": "54a88ad58ca0c227dac8cafdb9cb42084cb7fa300bbc114f89ca43370d4a7fd0",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/last.pt",
+      "sha256": "fd8ff59c7402b8b0b709b775ad4fe1f4a5ac89e4fa0cfb1b2a238a831415073d",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/best.pt",
+      "sha256": "a5e519348e0a6c4b867e94da72743fc03a2b9feb2403ec4dee61dbb758bdb96f",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch0.pt",
+      "sha256": "e41bd8e23a937e9cb3353bc5989fb628514aeb4f2a7215e625e35b37625741cd",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch1.pt",
+      "sha256": "50d8d3025abe88425db59e03cb78d26b43a7668a4b02b6d85d83b6566dd5b2c5",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch2.pt",
+      "sha256": "ecb84ca07379e988a9fc1169ad68fd18970465e7e8e51dad56044ddaddbdddbf",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch3.pt",
+      "sha256": "5bbd79e54cae98c32e9dc5718916d021be05372830d09c98b2dd7ccb6e8a4d79",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch4.pt",
+      "sha256": "d09cecd3f121e2f1677eb0e6f5d437a4a8c61f28a3175177b300f5a8a40e8382",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch5.pt",
+      "sha256": "2db9e96625af16ee00dfb5f400bd621d136e8160e79dd3337933a91a453a9bdd",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch6.pt",
+      "sha256": "1da0595691a20f97efddbb42b28f955e88c98cf973db3d036f740d0572ca6753",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch7.pt",
+      "sha256": "c81d1fd91a4fa17e1ea1b9fe8517caa8eee4626fb89f025d2213ef086d83ccff",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/epoch8.pt",
+      "sha256": "c7bc80b637937db754d3cf510d7d962d698c7df0f4bf54b228404567d9d533f6",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/experiments/sink-main-v1/weights/last.pt",
+      "sha256": "7d3d21a82ff3acbeb3b89edcdaa4847e7c416919c589a4a473d5a3d37fea2a0d",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/gpu-final/gpu-mc10-stage2-v1-eval/registry-experimental/best.pt",
+      "sha256": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/gpu-final/gpu-mc10-stage2-v1-eval/selected-run/weights/best.pt",
+      "sha256": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/gpu-imports/e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7/run/weights/best.pt",
+      "sha256": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/gpu-imports/e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7/run/weights/last.pt",
+      "sha256": "8e46a91a30ca24ae31ca26ab8d1abcb7f7532060f6cfeec0485491b7dc892a0c",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/weights/best.pt",
+      "sha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/weights/last.pt",
+      "sha256": "7b9be40b50af7bad396b54d9f3f0733076dd9f675954d8c00bee11a0f2fa06ba",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    },
+    {
+      "artifact": ".detector-data/pretrained/yolov8n-official-v8.3.0.pt",
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "role": "ARCHIVED_TRAINING_CHECKPOINT_OR_BENCHMARK",
+      "defaultActivationAllowed": false
+    }
+  ],
+  "clipLocalCache": [
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+      "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt",
+      "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+      "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+      "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "SERVING_BASELINE_OR_FALLBACK"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json",
+      "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json",
+      "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json",
+      "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json",
+      "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "role": "PROCESSOR_CONFIG"
+    },
+    {
+      "path": "/home/vanvi/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/c237dc49a33fc61debc9276459120b7eac67e7ef/model.safetensors",
+      "sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d",
+      "revision": "c237dc49a33fc61debc9276459120b7eac67e7ef",
+      "role": "SERVING_BASELINE_OR_FALLBACK"
+    }
+  ],
+  "fullCatalog": {
+    "role": "OFFLINE_BENCHMARK_UNAPPROVED",
+    "lockSha256": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+    "activationAllowed": false
+  },
+  "hybrid": {
+    "role": "BENCHMARK_ONLY",
+    "evidence": "../v2-final-evaluation/v4-evaluation-results.json",
+    "servingHybrid": false
+  },
+  "currentRuntimeConfigAllowlist": {
+    "NODE_ENV": "development",
+    "OBJECT_DETECTOR_MANIFEST": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/models/fixgo-mc10-v2-experimental/model-manifest.json",
+    "OBJECT_DETECTOR_EXPERIMENTAL_PREVIEW": "true",
+    "OBJECT_DETECTOR_ENABLED": "true"
+  },
+  "defaults": {
+    "objectDetectorEnabled": false,
+    "fullCatalogEnabled": false
+  },
+  "runtimePreview": "Existing opt-in V2 remains running; no flag or restart changed in this session",
+  "provenanceLimit": "Checksum equality validates integrity, not new independent provenance attestation; legacy missing license/status stays unapproved",
+  "deletedOrOverwrittenModels": false
+}

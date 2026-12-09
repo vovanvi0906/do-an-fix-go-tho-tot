@@ -1,0 +1,14 @@
+{
+  "fei": {
+    "url": "https://fei.edu.br/~cet/facedatabase.html",
+    "status": 200,
+    "body_sha256": "fa1b2dfbdafecb78f90b95f21a9d980009dbf697685160191509ad4e2226f211",
+    "body_read_bytes": 10543,
+    "source_read_complete": true
+  },
+  "replay": {
+    "url": "https://zenodo.org/api/records/4593128",
+    "status": "FAILED",
+    "exception": "TimeoutError"
+  }
+}

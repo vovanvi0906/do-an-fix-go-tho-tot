@@ -1,0 +1,758 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "phase": "DOCUMENTATION_COMPLETE",
+  "productionApproved": false,
+  "batches": [
+    {
+      "phase": "ONTOLOGY_COMPLETE",
+      "at": "2026-12-07T09:18:59.111806+00:00",
+      "detail": {
+        "targets": 70,
+        "visual": 66,
+        "manual": 4,
+        "subtypes": 181,
+        "ontologySha256": "e00391c611328c38619d114189d06ca61e95d91f5682647b8c8dcaccb42af820"
+      },
+      "diskFreeGiB": 7.652156829833984
+    },
+    {
+      "phase": "SOURCE_INVENTORY_COMPLETE",
+      "at": "2026-12-07T09:21:55.680340+00:00",
+      "detail": {
+        "candidates": 385,
+        "localReuses": 12,
+        "byTargetRole": {
+          "('may-pha-ca-phe-am-sieu-toc', 'reference')": 20,
+          "('may-rua-chen-may-rua-bat', 'reference')": 7,
+          "('bong-den-den-led', 'reference')": 16,
+          "('cong-tac-dien', 'reference')": 5,
+          "('cay-canh-chau-cay', 'reference')": 20,
+          "('sofa-nem-tham-rem', 'reference')": 20,
+          "('cay-bong-mat-cay-lon', 'reference')": 20,
+          "('__OOD_Bottle', 'test')": 6,
+          "('__OOD_Bottle', 'calibration')": 6,
+          "('__OOD_Cat', 'calibration')": 6,
+          "('__OOD_Cat', 'test')": 6,
+          "('__OOD_Computer keyboard', 'test')": 6,
+          "('__OOD_Computer keyboard', 'calibration')": 6,
+          "('__OOD_Dog', 'calibration')": 6,
+          "('__OOD_Dog', 'test')": 6,
+          "('__OOD_Laptop', 'test')": 6,
+          "('__OOD_Laptop', 'calibration')": 6,
+          "('__OOD_Printer', 'calibration')": 6,
+          "('__OOD_Printer', 'test')": 6,
+          "('__OOD_Television', 'calibration')": 6,
+          "('__OOD_Television', 'test')": 6,
+          "('__OOD_Toaster', 'calibration')": 1,
+          "('__OOD_Toaster', 'test')": 1,
+          "('bep-gas-bep-gas-am', 'test')": 6,
+          "('bep-gas-bep-gas-am', 'reference')": 15,
+          "('bep-gas-bep-gas-am', 'calibration')": 5,
+          "('bong-den-den-led', 'test')": 5,
+          "('bong-den-den-led', 'calibration')": 1,
+          "('cay-bong-mat-cay-lon', 'test')": 6,
+          "('cay-bong-mat-cay-lon', 'calibration')": 6,
+          "('cay-canh-chau-cay', 'calibration')": 6,
+          "('cay-canh-chau-cay', 'test')": 6,
+          "('cua-kinh-cua-so-ban-cong', 'test')": 6,
+          "('cua-kinh-cua-so-ban-cong', 'reference')": 20,
+          "('cua-kinh-cua-so-ban-cong', 'calibration')": 6,
+          "('lo-nuong-noi-chien-khong-dau', 'reference')": 17,
+          "('lo-nuong-noi-chien-khong-dau', 'test')": 6,
+          "('lo-nuong-noi-chien-khong-dau', 'calibration')": 6,
+          "('may-pha-ca-phe-am-sieu-toc', 'calibration')": 6,
+          "('may-pha-ca-phe-am-sieu-toc', 'test')": 6,
+          "('may-rua-chen-may-rua-bat', 'calibration')": 1,
+          "('noi-com-dien-noi-ap-suat-dien', 'reference')": 1,
+          "('quat-dien-quat-dung-quat-ban', 'reference')": 20,
+          "('quat-dien-quat-dung-quat-ban', 'test')": 6,
+          "('quat-dien-quat-dung-quat-ban', 'calibration')": 6,
+          "('sofa-nem-tham-rem', 'test')": 6,
+          "('sofa-nem-tham-rem', 'calibration')": 6,
+          "('duong-ong-cap-thoat-nuoc', 'reference')": 14,
+          "('may-hut-bui-robot-hut-bui', 'reference')": 2
+        }
+      },
+      "diskFreeGiB": 7.650886535644531
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:22:24.998058+00:00",
+      "detail": {
+        "completed": 40,
+        "ready": 40
+      },
+      "diskFreeGiB": 7.6436309814453125
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:23:04.379909+00:00",
+      "detail": {
+        "completed": 80,
+        "ready": 78
+      },
+      "diskFreeGiB": 7.634346008300781
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:23:40.688523+00:00",
+      "detail": {
+        "completed": 120,
+        "ready": 116
+      },
+      "diskFreeGiB": 7.625705718994141
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:24:14.130543+00:00",
+      "detail": {
+        "completed": 160,
+        "ready": 154
+      },
+      "diskFreeGiB": 7.615840911865234
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:25:08.037994+00:00",
+      "detail": {
+        "completed": 200,
+        "ready": 192
+      },
+      "diskFreeGiB": 7.598350524902344
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:25:48.997994+00:00",
+      "detail": {
+        "completed": 240,
+        "ready": 227
+      },
+      "diskFreeGiB": 7.588813781738281
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:26:10.792966+00:00",
+      "detail": {
+        "completed": 280,
+        "ready": 266
+      },
+      "diskFreeGiB": 7.582477569580078
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:27:01.199309+00:00",
+      "detail": {
+        "completed": 320,
+        "ready": 303
+      },
+      "diskFreeGiB": 7.568580627441406
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:27:27.051534+00:00",
+      "detail": {
+        "completed": 360,
+        "ready": 340
+      },
+      "diskFreeGiB": 7.561492919921875
+    },
+    {
+      "phase": "ACQUISITION_COMPLETE",
+      "at": "2026-12-07T09:27:35.109464+00:00",
+      "detail": {
+        "candidates": 385,
+        "ready": 344,
+        "failed": 41
+      },
+      "diskFreeGiB": 7.559818267822266
+    },
+    {
+      "phase": "SEMANTIC_SUPPLEMENT_PLANNED",
+      "at": "2026-12-07T09:31:25.150537+00:00",
+      "detail": {
+        "totalCandidates": 487,
+        "newCandidates": 102,
+        "newBySourceRole": {
+          "('Tree', 'reference')": 20,
+          "('Houseplant', 'reference')": 30,
+          "('Couch', 'reference')": 8,
+          "('Curtain', 'reference')": 8,
+          "('Window', 'reference')": 20,
+          "('Coffeemaker', 'test')": 3,
+          "('Coffeemaker', 'reference')": 10,
+          "('Coffeemaker', 'calibration')": 3
+        }
+      },
+      "diskFreeGiB": 7.557029724121094
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:26.155136+00:00",
+      "detail": {
+        "completed": 40,
+        "ready": 40
+      },
+      "diskFreeGiB": 7.557456970214844
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:30.446702+00:00",
+      "detail": {
+        "completed": 80,
+        "ready": 80
+      },
+      "diskFreeGiB": 7.556816101074219
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:33.928987+00:00",
+      "detail": {
+        "completed": 120,
+        "ready": 120
+      },
+      "diskFreeGiB": 7.555519104003906
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:33.934129+00:00",
+      "detail": {
+        "completed": 160,
+        "ready": 160
+      },
+      "diskFreeGiB": 7.555461883544922
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:33.937075+00:00",
+      "detail": {
+        "completed": 200,
+        "ready": 200
+      },
+      "diskFreeGiB": 7.555408477783203
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:49.629402+00:00",
+      "detail": {
+        "completed": 240,
+        "ready": 240
+      },
+      "diskFreeGiB": 7.550632476806641
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:49.632870+00:00",
+      "detail": {
+        "completed": 280,
+        "ready": 280
+      },
+      "diskFreeGiB": 7.550575256347656
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:49.637451+00:00",
+      "detail": {
+        "completed": 320,
+        "ready": 320
+      },
+      "diskFreeGiB": 7.550518035888672
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:31:49.640283+00:00",
+      "detail": {
+        "completed": 360,
+        "ready": 360
+      },
+      "diskFreeGiB": 7.550464630126953
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:32:24.478685+00:00",
+      "detail": {
+        "completed": 400,
+        "ready": 396
+      },
+      "diskFreeGiB": 7.541404724121094
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:33:20.831878+00:00",
+      "detail": {
+        "completed": 440,
+        "ready": 430
+      },
+      "diskFreeGiB": 7.530719757080078
+    },
+    {
+      "phase": "ACQUISITION_BATCH",
+      "at": "2026-12-07T09:34:04.623493+00:00",
+      "detail": {
+        "completed": 480,
+        "ready": 469
+      },
+      "diskFreeGiB": 7.521675109863281
+    },
+    {
+      "phase": "ACQUISITION_COMPLETE",
+      "at": "2026-12-07T09:34:18.653907+00:00",
+      "detail": {
+        "candidates": 487,
+        "ready": 474,
+        "failed": 13
+      },
+      "diskFreeGiB": 7.519435882568359
+    },
+    {
+      "phase": "LIBRARY_REVIEWED_AND_LOCKED",
+      "at": "2026-12-07T09:37:46.844859+00:00",
+      "detail": {
+        "approved": 266,
+        "quarantined": 221,
+        "duplicatesExcluded": 0,
+        "byTarget": {
+          "sofa-nem-tham-rem": {
+            "reference": 29,
+            "calibration": 5,
+            "test": 4
+          },
+          "day-dien-cap-dien": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "may-rua-chen-may-rua-bat": {
+            "reference": 5,
+            "calibration": 1,
+            "test": 0
+          },
+          "noi-com-dien-noi-ap-suat-dien": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 0
+          },
+          "bep-gas-bep-gas-am": {
+            "reference": 8,
+            "calibration": 2,
+            "test": 3
+          },
+          "cua-kinh-cua-so-ban-cong": {
+            "reference": 20,
+            "calibration": 3,
+            "test": 3
+          },
+          "lo-nuong-noi-chien-khong-dau": {
+            "reference": 7,
+            "calibration": 3,
+            "test": 2
+          },
+          "quat-dien-quat-dung-quat-ban": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 0
+          },
+          "may-hut-bui-robot-hut-bui": {
+            "reference": 2,
+            "calibration": 0,
+            "test": 0
+          },
+          "bong-den-den-led": {
+            "reference": 9,
+            "calibration": 1,
+            "test": 4
+          },
+          "cay-bong-mat-cay-lon": {
+            "reference": 11,
+            "calibration": 2,
+            "test": 1
+          },
+          "duong-ong-cap-thoat-nuoc": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "cong-tac-dien": {
+            "reference": 2,
+            "calibration": 0,
+            "test": 0
+          },
+          "may-pha-ca-phe-am-sieu-toc": {
+            "reference": 12,
+            "calibration": 5,
+            "test": 4
+          },
+          "cay-canh-chau-cay": {
+            "reference": 22,
+            "calibration": 5,
+            "test": 2
+          }
+        }
+      },
+      "diskFreeGiB": 7.5177001953125
+    },
+    {
+      "phase": "REFERENCE_INDEX_BUILT",
+      "at": "2026-12-07T09:38:18.396079+00:00",
+      "detail": {
+        "version": "58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+        "directory": ".detector-data/catalog-visual-knowledge-base/indexes/58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+        "references": 129,
+        "targetCount": 13,
+        "subtypes": 27,
+        "cacheHits": 0,
+        "cacheMisses": 129,
+        "vectorsSha256": "dd1d07dc36b65dc8bb3f95c75659f5d2e28075f47dd2ddf979d2d3ba0420db05",
+        "model": {
+          "modelId": "openai/clip-vit-base-patch32",
+          "localRevision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+          "configSha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+          "preprocess": "CLIPProcessor RGB center-crop 224, native local config; GT/user-focused crop before processor"
+        },
+        "matrixBytes": 264192,
+        "immutable": true
+      },
+      "diskFreeGiB": 7.516750335693359
+    },
+    {
+      "phase": "REFERENCE_INDEX_BUILT",
+      "at": "2026-12-07T09:38:54.957948+00:00",
+      "detail": {
+        "version": "58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+        "directory": ".detector-data/catalog-visual-knowledge-base/indexes/58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+        "references": 129,
+        "targetCount": 13,
+        "subtypes": 27,
+        "cacheHits": 129,
+        "cacheMisses": 0,
+        "vectorsSha256": "dd1d07dc36b65dc8bb3f95c75659f5d2e28075f47dd2ddf979d2d3ba0420db05",
+        "model": {
+          "modelId": "openai/clip-vit-base-patch32",
+          "localRevision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+          "configSha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+          "preprocess": "CLIPProcessor RGB center-crop 224, native local config; GT/user-focused crop before processor"
+        },
+        "matrixBytes": 264192,
+        "immutable": true
+      },
+      "diskFreeGiB": 7.516716003417969
+    },
+    {
+      "phase": "CALIBRATION_LOCKED",
+      "at": "2026-12-07T09:39:23.069194+00:00",
+      "detail": {
+        "selectedEnsemble": "ensemble_name_subtype",
+        "fusionAlpha": 0.5,
+        "calibrationQueries": 71,
+        "lockSha256": "dcf0b4099f367b2c79784e06ea67a7e27903f0d7560919b448fe78b4e1b15e52",
+        "testInferencePerformed": false
+      },
+      "diskFreeGiB": 7.516643524169922
+    },
+    {
+      "phase": "FINAL_TEST_DISCLOSED",
+      "at": "2026-12-07T09:39:27.713037+00:00",
+      "detail": {
+        "queries": 66,
+        "resultsSha256": "d5500efb8802afcd437dd9abc65aa643d606d26039582c08dad5292571e637f5",
+        "newTargetsApproved": []
+      },
+      "diskFreeGiB": 7.5162353515625
+    },
+    {
+      "phase": "DOCUMENTATION_COMPLETE",
+      "at": "2026-12-07T09:44:23.729405+00:00",
+      "detail": {
+        "documents": 9,
+        "productionApproved": false,
+        "previewActivated": false
+      },
+      "diskFreeGiB": 7.516391754150391
+    },
+    {
+      "phase": "DOCUMENTATION_COMPLETE",
+      "at": "2026-12-07T09:47:52.067211+00:00",
+      "detail": {
+        "documents": 9,
+        "productionApproved": false,
+        "previewActivated": false
+      },
+      "diskFreeGiB": 7.533184051513672
+    }
+  ],
+  "updatedAt": "2026-12-07T09:47:52.067211+00:00",
+  "status": "RESEARCH_COMPLETE_WITH_DATA_AND_COVERAGE_LIMITATIONS",
+  "catalogCounts": {
+    "categories": 6,
+    "targets": 70,
+    "visual": 66,
+    "manual": 4,
+    "services": 693
+  },
+  "ontologySha256": "4eb1000ce8cdd5d15813cf0ef38278c19e6c72839b7d7756d02b38f0a4cb0c5e",
+  "referenceIndex": {
+    "version": "58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+    "directory": ".detector-data/catalog-visual-knowledge-base/indexes/58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+    "references": 129,
+    "targetCount": 13,
+    "subtypes": 27,
+    "cacheHits": 129,
+    "cacheMisses": 0,
+    "vectorsSha256": "dd1d07dc36b65dc8bb3f95c75659f5d2e28075f47dd2ddf979d2d3ba0420db05",
+    "model": {
+      "modelId": "openai/clip-vit-base-patch32",
+      "localRevision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "configSha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "preprocess": "CLIPProcessor RGB center-crop 224, native local config; GT/user-focused crop before processor"
+    },
+    "matrixBytes": 264192,
+    "immutable": true
+  },
+  "data": {
+    "candidates": 487,
+    "retained": 266,
+    "reference": 129,
+    "calibration": 71,
+    "test": 66,
+    "testPositive": 23,
+    "testOod": 43,
+    "testedPriorityTargets": 8,
+    "referencePriorityTargets": 13,
+    "priorityTargetsMeeting20References": 3
+  },
+  "selectionLockSha256": "dcf0b4099f367b2c79784e06ea67a7e27903f0d7560919b448fe78b4e1b15e52",
+  "metrics": {
+    "A_baseline": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.6086956521739131,
+      "rawTop3": 0.8695652173913043,
+      "top1": 0.5217391304347826,
+      "top3": 0.6521739130434783,
+      "correctTargetAvailability": 0.6521739130434783,
+      "autoSelectionPrecision": 0.5454545454545454,
+      "autoSelectedImages": 22,
+      "positiveCoverage": 0.6521739130434783,
+      "unknownRejection": 0.8372093023255814,
+      "oodFpr": 0.16279069767441862,
+      "falseSuggestionPrimaryImageRate": 0.3333333333333333,
+      "falseAutoSelectionRate": 0.45454545454545453,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.07712924389068,
+      "latencyP95Ms": 69.35303939429683
+    },
+    "B_prompt_ensemble": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.782608695652174,
+      "rawTop3": 0.9565217391304348,
+      "top1": 0.4782608695652174,
+      "top3": 0.4782608695652174,
+      "correctTargetAvailability": 0.4782608695652174,
+      "autoSelectionPrecision": 0.9166666666666666,
+      "autoSelectedImages": 12,
+      "positiveCoverage": 0.4782608695652174,
+      "unknownRejection": 0.9767441860465116,
+      "oodFpr": 0.023255813953488372,
+      "falseSuggestionPrimaryImageRate": 0.13636363636363635,
+      "falseAutoSelectionRate": 0.08333333333333333,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.07602691029507,
+      "latencyP95Ms": 69.35193706070122
+    },
+    "C_nearest": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.8260869565217391,
+      "rawTop3": 0.9565217391304348,
+      "top1": 0.43478260869565216,
+      "top3": 0.43478260869565216,
+      "correctTargetAvailability": 0.43478260869565216,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 10,
+      "positiveCoverage": 0.43478260869565216,
+      "unknownRejection": 1.0,
+      "oodFpr": 0.0,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.10096874350867,
+      "latencyP95Ms": 69.37687889391479
+    },
+    "C_class_prototype": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.782608695652174,
+      "rawTop3": 0.9130434782608695,
+      "top1": 0.5652173913043478,
+      "top3": 0.5652173913043478,
+      "correctTargetAvailability": 0.5652173913043478,
+      "autoSelectionPrecision": 0.8666666666666667,
+      "autoSelectedImages": 15,
+      "positiveCoverage": 0.5652173913043478,
+      "unknownRejection": 0.9534883720930233,
+      "oodFpr": 0.046511627906976744,
+      "falseSuggestionPrimaryImageRate": 0.10606060606060606,
+      "falseAutoSelectionRate": 0.13333333333333333,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.09138739519668,
+      "latencyP95Ms": 69.36729754560281
+    },
+    "C_topk_aggregation": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.8695652173913043,
+      "rawTop3": 0.9130434782608695,
+      "top1": 0.6086956521739131,
+      "top3": 0.6086956521739131,
+      "correctTargetAvailability": 0.6086956521739131,
+      "autoSelectionPrecision": 0.8235294117647058,
+      "autoSelectedImages": 17,
+      "positiveCoverage": 0.6086956521739131,
+      "unknownRejection": 0.9302325581395349,
+      "oodFpr": 0.06976744186046512,
+      "falseSuggestionPrimaryImageRate": 0.10606060606060606,
+      "falseAutoSelectionRate": 0.17647058823529413,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.13987803147316,
+      "latencyP95Ms": 69.4157881818793
+    },
+    "D_subtype_prototype": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.8695652173913043,
+      "rawTop3": 0.9565217391304348,
+      "top1": 0.43478260869565216,
+      "top3": 0.43478260869565216,
+      "correctTargetAvailability": 0.43478260869565216,
+      "autoSelectionPrecision": 0.7692307692307693,
+      "autoSelectedImages": 13,
+      "positiveCoverage": 0.43478260869565216,
+      "unknownRejection": 0.9302325581395349,
+      "oodFpr": 0.06976744186046512,
+      "falseSuggestionPrimaryImageRate": 0.07575757575757576,
+      "falseAutoSelectionRate": 0.23076923076923078,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.1046391073826,
+      "latencyP95Ms": 69.38054925778874
+    },
+    "E_text_image_fusion": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.8260869565217391,
+      "rawTop3": 0.9565217391304348,
+      "top1": 0.6956521739130435,
+      "top3": 0.6956521739130435,
+      "correctTargetAvailability": 0.6956521739130435,
+      "autoSelectionPrecision": 0.8888888888888888,
+      "autoSelectedImages": 18,
+      "positiveCoverage": 0.6956521739130435,
+      "unknownRejection": 0.9534883720930233,
+      "oodFpr": 0.046511627906976744,
+      "falseSuggestionPrimaryImageRate": 0.09090909090909091,
+      "falseAutoSelectionRate": 0.1111111111111111,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.10514616798682,
+      "latencyP95Ms": 69.38105631839294
+    },
+    "A_calibrated": {
+      "positiveImages": 23,
+      "oodImages": 43,
+      "rawTop1": 0.6086956521739131,
+      "rawTop3": 0.8695652173913043,
+      "top1": 0.43478260869565216,
+      "top3": 0.5217391304347826,
+      "correctTargetAvailability": 0.5217391304347826,
+      "autoSelectionPrecision": 0.8333333333333334,
+      "autoSelectedImages": 12,
+      "positiveCoverage": 0.5217391304347826,
+      "unknownRejection": 1.0,
+      "oodFpr": 0.0,
+      "falseSuggestionPrimaryImageRate": 0.15151515151515152,
+      "falseAutoSelectionRate": 0.16666666666666666,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.07712924389068,
+      "latencyP95Ms": 69.35303939429683
+    }
+  },
+  "tasks": {
+    "01": "COMPLETE_70_TARGET_ONTOLOGY",
+    "02": "COMPLETE_CALIBRATION_ONLY_SELECTION",
+    "03": "PARTIAL_129_REFERENCES_13_OF_15_TARGETS",
+    "04": "COMPLETE_VERSIONED_NUMPY_INDEX_AND_CACHE_UPDATE_CHECK",
+    "05": "COMPLETE_BOUNDED_NEW_TEST_8_OF_15_TARGETS",
+    "06": "COMPLETE_FROZEN_COMPARISON_WITH_VOCABULARY_CAVEAT",
+    "07": "CONDITIONAL_EXPANSION_NOT_ACTIVATED",
+    "08": "READINESS_ONLY_APP_INTEGRATION_NOT_JUSTIFIED"
+  },
+  "newTargetsApproved": [],
+  "servingChanged": false,
+  "databaseWrites": false,
+  "modelTrainingPerformed": false,
+  "remainingGaps": [
+    "20–30 reference coverage missing for 12 targets and many subtypes",
+    "Seven priority targets lack positive independent test",
+    "Brand/viewpoint/environment diversity not verified",
+    "No exhaustive full-frame FSR or localization validation",
+    "No in-catalog non-reference challenger set; no accuracy claim for 53 non-reference visual targets"
+  ],
+  "documents": [
+    "README.md",
+    "VISUAL-ONTOLOGY.md",
+    "REFERENCE-LIBRARY.md",
+    "EMBEDDING-INDEX.md",
+    "PROMPT-EXPERIMENTS.md",
+    "CONTROLLED-COMPARISON.md",
+    "EXPANSION-DECISION.md",
+    "CUSTOMER-APP-PREVIEW.md",
+    "TASK-CHECKLIST.md"
+  ],
+  "verification": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-07T09:47:52.337672+00:00",
+    "priorArtifactsHashUnchanged": 39,
+    "protectedServingFilesUnchanged": 15,
+    "catalogReadOnlyUnchanged": true,
+    "ontologyTargets": 70,
+    "manualTargets": 4,
+    "referenceTargets": 13,
+    "references": 129,
+    "poolCounts": {
+      "reference": 129,
+      "test": 66,
+      "calibration": 71
+    },
+    "crossPoolExactAuthorPerceptualOverlap": 0,
+    "priorPublishedCalTestStoredHashOverlap": 0,
+    "metricValuesIndependentlyRecomputed": 72,
+    "indexCacheHitsSecondBuild": 129,
+    "indexUpdateRoundTrip": "PASS",
+    "focusedImageNoManualBoxIngestion": "PASS",
+    "oldPocMetricsVerified": {
+      "positive": 16,
+      "ood": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.8125
+    },
+    "testLockPrecedesDisclosure": true,
+    "inferenceFilesUnchangedAfterLock": true,
+    "modelInferenceByValidator": false,
+    "packageAbsence": {
+      "clip": true,
+      "ftfy": true,
+      "wcwidth": true
+    },
+    "trackedGitStatusUnchanged": true,
+    "healthUnchanged": true,
+    "diskFreeGiB": 7.533153533935547,
+    "minimumDiskReserveGiB": 6,
+    "productionQualityApproved": false
+  }
+}

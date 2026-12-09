@@ -77,18 +77,13 @@ export async function inspectRecommendation(body, requestId) {
       throw new Error('DEBUG_UPSTREAM');
     }
     const result = await response.json();
-    const threshold = Number(process.env.AI_CONFIDENCE_THRESHOLD ?? 0.6);
+    const threshold = null;
     return {
       ...result,
       backend: {
         requestId,
-        confidenceThreshold: threshold,
-        thresholdSource: process.env.AI_CONFIDENCE_THRESHOLD
-          ? 'AI_CONFIDENCE_THRESHOLD'
-          : 'default',
-        categoryThresholdPassed:
-          typeof result.result.confidence === 'number' &&
-          result.result.confidence >= threshold,
+        categoryHardGate: false,
+        calibratedProbability: false,
         aiHttpElapsedMs: performance.now() - start,
       },
     };

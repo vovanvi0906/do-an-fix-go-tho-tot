@@ -1,0 +1,65 @@
+{
+  "className": "automatic_gate",
+  "query": "automatic gate",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "gate",
+      "url": "https://universe.roboflow.com/calvin-wkv6v/gate-y1y1y",
+      "type": "object-detection",
+      "classes": [
+        "automatic door",
+        "door closed",
+        "door open",
+        "door semi-open",
+        "elevator button",
+        "elevator door",
+        "escalator",
+        "pedestrian traffic light green",
+        "pedestrian traffic light red",
+        "stairs",
+        "subway entrance",
+        "subway screen door",
+        "subway ticket gate all",
+        "subway ticket gate each",
+        "subway ticket gate handicap"
+      ],
+      "classCount": 15,
+      "images": 155,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "automatic",
+      "url": "https://universe.roboflow.com/seongje/automatic-v62ff",
+      "type": "object-detection",
+      "classes": [
+        "blue corn",
+        "crimson cone",
+        "yellow corn"
+      ],
+      "classCount": 3,
+      "images": 108,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "automatic",
+      "url": "https://universe.roboflow.com/videos-marilia/automatic-uo14w",
+      "type": "object-detection",
+      "classes": [
+        "fish",
+        "Imagens V\u00eddeos - 1000 frames - v1 2023-10-03 2:00pm"
+      ],
+      "classCount": 2,
+      "images": 202,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    }
+  ]
+}

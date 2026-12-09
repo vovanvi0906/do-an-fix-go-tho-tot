@@ -1,0 +1,13 @@
+# Isolated environment. Do not pip install this into serving FastAPI .venv.
+roboflow==1.7.5
+requests-toolbelt==1.0.0
+filetype==1.2.0
+# Heavy packages can be reused read-only from existing .venv via .pth locally.
+ultralytics==8.4.188
+torch==2.14.1
+Pillow==13.0.0
+PyYAML==6.0.3
+pillow-avif-plugin==1.6.0
+typer==0.25.1
+
+boto3==1.44.19

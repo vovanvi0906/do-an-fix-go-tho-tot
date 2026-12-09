@@ -1,0 +1,55 @@
+{
+  "className": "electric_meter",
+  "query": "electric meter",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Electric Meter",
+      "url": "https://universe.roboflow.com/test-voktw/electric-meter-jhrqe",
+      "type": "object-detection",
+      "classes": [
+        "counter"
+      ],
+      "classCount": 1,
+      "images": 2120,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Electric meter ",
+      "url": "https://universe.roboflow.com/em-wpuzn/electric-meter-7mihy",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "1",
+        "3",
+        "4",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "classCount": 8,
+      "images": 42,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "electric meter",
+      "url": "https://universe.roboflow.com/dixitamar6306-gmail-com/electric-meter-7e0en",
+      "type": "object-detection",
+      "classes": [
+        "electric-meter"
+      ],
+      "classCount": 1,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1843719824
+    }
+  ]
+}

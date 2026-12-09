@@ -1,0 +1,71 @@
+{
+  "className": "voltage_stabilizer",
+  "query": "voltage stabilizer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "VOLTAGE",
+      "url": "https://universe.roboflow.com/un-eiyzu/voltage-lykyq",
+      "type": "object-detection",
+      "classes": [
+        "VOLTAGE"
+      ],
+      "classCount": 1,
+      "images": 258,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 10
+    },
+    {
+      "name": "high voltage 2",
+      "url": "https://universe.roboflow.com/braker-p7qyl/high-voltage-2",
+      "type": "object-detection",
+      "classes": [
+        "Component Name",
+        "Manufacturer name",
+        "Model",
+        "Rating 1",
+        "Rating 2"
+      ],
+      "classCount": 5,
+      "images": 31,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "low voltage",
+      "url": "https://universe.roboflow.com/low-voltage/low-voltage-y2wfj",
+      "type": "object-detection",
+      "classes": [
+        "hand",
+        "helmet",
+        "screwdriver",
+        "1P_N_circuit_breaker_red",
+        "2P_circuit_breaker_red",
+        "Multimeter",
+        "blue_N_logo",
+        "climbing_prohibit_sign",
+        "conducting_wire_black",
+        "conducting_wire_blue",
+        "conducting_wire_green",
+        "conducting_wire_red",
+        "conducting_wire_yellow",
+        "crimping_pliers",
+        "danger_electricity_sign",
+        "danger_electricity_sign_red",
+        "distribution_box_close",
+        "distribution_box_open",
+        "dropout_fuse_green_dismantling",
+        "dropout_fuse_green_off"
+      ],
+      "classCount": 78,
+      "images": 9237,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date_local": "2026-12-06",
+  "baseline_files": 4349,
+  "task_modified_existing_paths": [
+    "worker-app/__tests__/faceScreen.test.js",
+    "server/src/modules/workers/face/face-core.controller.js",
+    "worker-app/src/features/face-verification/utils/faceStatus.js",
+    "worker-app/src/features/face-verification/components/FaceEnrolledCard.jsx",
+    "server/src/modules/workers/face/face-core.module.js",
+    "server/test/face/core.integration.js",
+    "client/src/features/workers/components/FaceReviewPanel.test.jsx",
+    "server/src/modules/workers/face/face-capture-blocked.spec.js",
+    "client/src/features/workers/components/FaceReviewPanel.jsx",
+    "worker-app/src/features/face-verification/hooks/useFaceVerification.js",
+    "worker-app/__tests__/faceSecurityUi.test.js",
+    "worker-app/app/(worker)/verification/face.jsx"
+  ],
+  "task_source_paths": [
+    "ai-service/eval/face_reliability.py",
+    "ai-service/eval/test_face_reliability.py",
+    "ai-service/eval/pad_reliability.py",
+    "ai-service/eval/test_pad_reliability.py",
+    "client/src/features/workers/components/FaceReviewPanel.jsx",
+    "client/src/features/workers/components/FaceReviewPanel.test.jsx",
+    "server/src/modules/workers/face/face-capture-blocked.spec.js",
+    "server/src/modules/workers/face/face-core.controller.js",
+    "server/src/modules/workers/face/face-core.module.js",
+    "server/src/modules/workers/face/supervised-face-core.service.js",
+    "server/prisma/migrations/20261206000000_supervised_face_enrollment/migration.sql",
+    "server/test/face/core.integration.js",
+    "server/test/face/jest.supervised.config.cjs",
+    "server/test/face/run-reliability-isolated.cjs",
+    "server/test/face/supervised.integration.js",
+    "worker-app/__tests__/faceScreen.test.js",
+    "worker-app/__tests__/faceSecurityUi.test.js",
+    "worker-app/__tests__/faceSupervisedFlow.test.js",
+    "worker-app/app/(worker)/verification/face.jsx",
+    "worker-app/src/features/face-verification/components/FaceEnrolledCard.jsx",
+    "worker-app/src/features/face-verification/hooks/useFaceVerification.js",
+    "worker-app/src/features/face-verification/utils/faceStatus.js"
+  ],
+  "observed_concurrent_changes_outside_task": [
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-manual-review.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-acceptance-summary.json",
+    "docs/ai-object-detection-implementation/recovery/checkpoint.json"
+  ],
+  "critical_shared_runtime_unchanged": {
+    "ai-service/face_core.py": true,
+    "ai-service/face_pad.py": true,
+    "ai-service/pad_mn3.py": true,
+    "ai-service/pad_policy.py": true,
+    "ai-service/face_models.py": true,
+    "server/src/modules/workers/face/face-core.service.js": true,
+    "server/src/infrastructure/external/ai/fastapi-ai.client.js": true,
+    "ai-service/main.py": true,
+    "server/prisma/schema.prisma": true
+  },
+  "face_weights_sha256": {
+    "face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "face_recognition_sface_2021dec.onnx": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79"
+  },
+  "project_database_used": false,
+  "new_sql_executed_only_in_owned_container": true,
+  "pad_registry_approved": false,
+  "physical_device_verified": false,
+  "git_head": "bb32c0e2788735a64ed616cedffc966a76a1bd98",
+  "note": "Concurrent paths are observations, not edits by this task; never reset. Protected detector data/weights/scripts/manifests were not written."
+}

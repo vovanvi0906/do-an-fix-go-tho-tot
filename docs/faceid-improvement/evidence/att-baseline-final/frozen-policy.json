@@ -1,0 +1,22 @@
+{
+  "model_version": "yunet-sface:8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4:0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+  "policy": {
+    "threshold": 0.6,
+    "min_face_pixels": 80,
+    "min_brightness": 40,
+    "max_brightness": 220,
+    "min_sharpness": 60
+  },
+  "selected_on": "calibration only",
+  "thresholds": {
+    "0.01": null,
+    "0.001": null
+  },
+  "deployment_changed": false,
+  "evaluator_sha256": "6f8c4e04b631686e794785b982e4610732858cb62637eae2adc6bed5146c3a34",
+  "calibration_score_sha256": "1ab41d0f0d3b93696ee1f50671841b2f35ecd040e7a06d3c8992ce6d3a76d635",
+  "source_sha256": {
+    "face_core.py": "ec75d8dd36ab8d0a76684b958701c7f0a8452259a766675121c277993b4ae0cc",
+    "face_models.py": "834691c0885bd87a8439ded5056573a057b0081e2c6ff55b069f154a326d9d0d"
+  }
+}

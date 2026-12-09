@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "kind": "REAL_RUNNING_AI_HTTP_CONTRACT",
+  "scope": "RESEARCH_ONLY",
+  "freshAccuracyClaim": false,
+  "publishedFinalTestRead": false,
+  "phoneCameraUsed": false,
+  "cases": {
+    "calibration_photo": {
+      "response": {
+        "recognitionStatus": "AMBIGUOUS",
+        "suggestedCategoryId": null,
+        "suggestedCategoryName": null,
+        "suggestedTargetId": null,
+        "suggestedTargetName": null,
+        "categoryCandidates": [
+          {
+            "id": "dien-lanh",
+            "slug": "dien-lanh",
+            "name": "Điện lạnh",
+            "confidence": 0.6033071875572205,
+            "provenance": "yolo_category_support_only"
+          },
+          {
+            "id": "thiet-bi",
+            "slug": "thiet-bi",
+            "name": "Thiết bị gia dụng",
+            "confidence": 0.2583324611186981,
+            "provenance": "yolo_category_support_only"
+          }
+        ],
+        "targetCandidates": [
+          {
+            "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "targetName": "Bếp từ / Bếp hồng ngoại",
+            "targetCategory": "thiet-bi",
+            "similarity": 0.340916,
+            "detectionConfidence": null,
+            "detectionId": null,
+            "rankingScore": 0.340916,
+            "margin": 0.0011536478996276855,
+            "comparisons": 66,
+            "provenance": "clip_global_cosine"
+          },
+          {
+            "targetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "targetName": "Bếp gas / Bếp gas âm",
+            "targetCategory": "thiet-bi",
+            "similarity": 0.339762,
+            "detectionConfidence": null,
+            "detectionId": null,
+            "rankingScore": 0.339762,
+            "margin": null,
+            "comparisons": 66,
+            "provenance": "clip_global_cosine"
+          },
+          {
+            "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+            "targetName": "Lò nướng / Nồi chiên không dầu",
+            "targetCategory": "thiet-bi",
+            "similarity": 0.315495,
+            "detectionConfidence": null,
+            "detectionId": null,
+            "rankingScore": 0.315495,
+            "margin": null,
+            "comparisons": 66,
+            "provenance": "clip_global_cosine"
+          }
+        ],
+        "similarity": null,
+        "confidence": null,
+        "detectedLabels": [],
+        "requiresConfirmation": true,
+        "decision_source": "clip_global_cosine",
+        "engine": "model",
+        "model_version": "fixgo-object-v1",
+        "modelInfo": {
+          "objectRecognition": "CLIP ViT-B/32",
+          "categoryClassification": "YOLOv8n-cls FixGo",
+          "modelsLoaded": {
+            "clip": true,
+            "yoloClassifier": true
+          }
+        },
+        "recognitionSource": "clip_global_cosine",
+        "detectorSupportStatus": "EXPERIMENTAL_PREVIEW",
+        "detections": [],
+        "notes": "Chọn đối tượng phù hợp hoặc chụp rõ một đối tượng."
+      },
+      "httpWallMs": 202.72008499887306,
+      "recordId": "commons-177387566",
+      "role": "calibration"
+    },
+    "dark": {
+      "response": {
+        "recognitionStatus": "INVALID_IMAGE",
+        "suggestedCategoryId": null,
+        "suggestedCategoryName": null,
+        "suggestedTargetId": null,
+        "suggestedTargetName": null,
+        "categoryCandidates": [],
+        "targetCandidates": [],
+        "similarity": null,
+        "confidence": null,
+        "detectedLabels": [],
+        "requiresConfirmation": true,
+        "decision_source": "unavailable",
+        "engine": "unavailable",
+        "model_version": "fixgo-object-v1",
+        "modelInfo": {
+          "objectRecognition": "CLIP ViT-B/32",
+          "categoryClassification": "YOLOv8n-cls FixGo"
+        },
+        "recognitionSource": "clip_global_cosine",
+        "detectorSupportStatus": "DISABLED",
+        "detections": [],
+        "notes": "IMAGE_TOO_DARK"
+      },
+      "httpWallMs": 1.613176000319072
+    },
+    "blur": {
+      "response": {
+        "recognitionStatus": "INVALID_IMAGE",
+        "suggestedCategoryId": null,
+        "suggestedCategoryName": null,
+        "suggestedTargetId": null,
+        "suggestedTargetName": null,
+        "categoryCandidates": [],
+        "targetCandidates": [],
+        "similarity": null,
+        "confidence": null,
+        "detectedLabels": [],
+        "requiresConfirmation": true,
+        "decision_source": "unavailable",
+        "engine": "unavailable",
+        "model_version": "fixgo-object-v1",
+        "modelInfo": {
+          "objectRecognition": "CLIP ViT-B/32",
+          "categoryClassification": "YOLOv8n-cls FixGo"
+        },
+        "recognitionSource": "clip_global_cosine",
+        "detectorSupportStatus": "DISABLED",
+        "detections": [],
+        "notes": "IMAGE_TOO_BLURRY"
+      },
+      "httpWallMs": 1.225242000145954
+    }
+  }
+}

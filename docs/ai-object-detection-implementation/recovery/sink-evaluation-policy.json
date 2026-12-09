@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "businessMappingAcceptanceVerified": true,
+  "validationSelectedThreshold": 0.15,
+  "validationSelectedModelSha256": "a5e519348e0a6c4b867e94da72743fc03a2b9feb2403ec4dee61dbb758bdb96f",
+  "imageSize": 640,
+  "minimumTestNegatives": 20,
+  "maximumFalsePositiveImageRate": 0.05,
+  "perClassMinimum": {
+    "precision": 0.85,
+    "recall": 0.8,
+    "mAP50": 0.85,
+    "mAP50_95": 0.6
+  },
+  "thresholdSelection": "Maximum validation F1 at IoU .5; ties precision then higher confidence",
+  "acceptanceCriteriaStatus": "PROPOSED_NOT_USER_APPROVED"
+}

@@ -4,7 +4,7 @@ import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 export class DiagnoseOrderDto {
   @ApiProperty({
     type: String,
-    description: 'URL của hình ảnh sự cố kỹ thuật cần chẩn đoán',
+    description: 'URL HTTPS của ảnh đối tượng cần nhận diện',
     example: 'https://storage.fixgo.vn/issues/cb-chap-chay.jpg',
   })
   @IsString({ message: 'imageUrl phải là chuỗi ký tự hợp lệ' })
@@ -13,7 +13,7 @@ export class DiagnoseOrderDto {
 
   @ApiPropertyOptional({
     type: String,
-    description: 'Mô tả thêm tình trạng sự cố (hoặc bản ghi âm giọng nói)',
+    description: 'Ghi chú thủ công cho thợ; không dùng để chẩn đoán bằng AI',
     example: 'Aptomat tổng trong nhà bị nổ lép bép và bốc khói đen',
   })
   @IsOptional()
@@ -23,7 +23,7 @@ export class DiagnoseOrderDto {
   @ApiPropertyOptional({
     type: Object,
     description:
-      'Câu trả lời: categoryId, targetId, symptomId/symptomIds và serviceId; symptom legacy vẫn hỗ trợ',
+      'Xác nhận đối tượng/dịch vụ: categoryId, targetId, serviceId. Không nhận symptom/damage answers.',
   })
   @IsOptional()
   @IsObject()

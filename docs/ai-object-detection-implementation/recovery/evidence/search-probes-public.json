@@ -1,0 +1,35 @@
+[
+  {
+    "query": "cat",
+    "type": null,
+    "httpStatus": 401,
+    "contentType": "application/json; charset=utf-8",
+    "topKeys": [
+      "error"
+    ],
+    "listLengths": {},
+    "bodyPrefix": null
+  },
+  {
+    "query": "cat",
+    "type": "dataset",
+    "httpStatus": 401,
+    "contentType": "application/json; charset=utf-8",
+    "topKeys": [
+      "error"
+    ],
+    "listLengths": {},
+    "bodyPrefix": null
+  },
+  {
+    "query": "cat",
+    "type": "object-detection",
+    "httpStatus": 401,
+    "contentType": "application/json; charset=utf-8",
+    "topKeys": [
+      "error"
+    ],
+    "listLengths": {},
+    "bodyPrefix": null
+  }
+]

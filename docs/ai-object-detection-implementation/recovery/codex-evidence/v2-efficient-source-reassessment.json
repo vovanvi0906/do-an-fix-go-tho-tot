@@ -1,0 +1,91 @@
+{
+  "capturedAt": "2026-12-06T08:14:57.206464+00:00",
+  "authenticatedApiAccess": "BLOCKED_KEY_NOT_AVAILABLE_IN_CURRENT_PROCESS_OR_CHECKED_ENV_FILES",
+  "keyPresencePrinted": false,
+  "checkedConfigurationPaths": [
+    "process environment",
+    ".env",
+    "ai-service/.env",
+    "server/.env"
+  ],
+  "noKeyPersistedOrDisclosed": true,
+  "publicMetadataReassessment": [
+    {
+      "name": "AIR",
+      "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp",
+      "finding": "Already downloaded; CC BY4 project claim; original creator/photo rights chain still missing. No re-download.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "OUTLET",
+      "url": "https://universe.roboflow.com/outletv2/outlet-4xvv4",
+      "finding": "Already downloaded; CC BY4 project claim; no project description and no per-image original grants. No re-download.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Household",
+      "url": "https://universe.roboflow.com/household-appliances/household-appliances-3zh8e",
+      "finding": "Already downloaded; project-level CC BY4 insufficient to clear previously disputed classes and photo lineage.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Washing demo",
+      "url": "https://universe.roboflow.com/data-8lobz/washing-machine-demo",
+      "finding": "186 images; CC BY4 project claim; no creator/original-photo description. No sample admitted.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Washing augmented",
+      "url": "https://universe.roboflow.com/rakshithas-workspace/washing-machine-pqlia-b2ojv/dataset/1",
+      "finding": "Version1 has242 images with3 outputs/example and flips/rotation/shear; not242 independent originals; upstream photo evidence pending.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Washing components",
+      "url": "https://universe.roboflow.com/sunplastimagedetection/washing-machine-3tdha",
+      "finding": "36 images, project Public Domain claim, classes screws/connectors rather than full appliances. Reject semantic mismatch.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Ceiling fan",
+      "url": "https://universe.roboflow.com/fan-and-human-detection/ceiling-fan-and-human-detection/dataset/2",
+      "finding": "Public project/version indexed; CC BY4 project claim; original-photo grant and creator/burst lineage not established. No bulk download.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Kitchen sink",
+      "url": "https://universe.roboflow.com/vengadesa-boopathi-hw5ya/final-dataset-ioyjk",
+      "finding": "Public page lists kitchen sink; project CC BY4 with no original-photo description. No per-image grant inferred.",
+      "imageDownloads": 0
+    },
+    {
+      "name": "Appliances",
+      "url": "https://universe.roboflow.com/cse310applianceapp/appliance-detection-cse310",
+      "finding": "339 images, refrigerator/washer classes and project CC BY4 indexed; direct browser retrieval unavailable; original rights remain unverified.",
+      "imageDownloads": 0
+    }
+  ],
+  "pilotProtocol": {
+    "scope": "New promising sources only after original-image grant and creator lineage evidence",
+    "sampleImages": 30,
+    "maximumPilotImages": 50,
+    "expandOnlyAfter": "Full-target visual review, measurable app-domain fit and approved per-image grants; never treat annotation project license as image rights",
+    "stopLowYieldSources": true,
+    "retainSmallObjectsForRobustness": true,
+    "currentDecision": "No new source cleared the upstream image-rights gate; prefer cached correction/review over more downloads"
+  },
+  "existingLvisStreetCohortExpansion": "STOPPED_LOW_DOMESTIC_FIT; selected indoor legacy frames recovered instead",
+  "commons429AndOpenverse401NotRetried": true,
+  "newImageDownloads": 0,
+  "limitations": [
+    "Faucet-specific upstream-owned source not cleared",
+    "Search/project metadata are not per-image rights evidence",
+    "Current API key absence is session-specific, not proof user never configured one"
+  ],
+  "openImagesAnnotationRightsRecheck": {
+    "url": "https://storage.googleapis.com/openimages/web/factsfigures_v7.html#licenses",
+    "annotationLicense": "CC BY 4.0",
+    "photoListingLicense": "CC BY 2.0",
+    "limitation": "Publisher disclaims per-image license warranties; cached per-image author/profile/license evidence is retained separately. Annotation license never clears photos."
+  }
+}

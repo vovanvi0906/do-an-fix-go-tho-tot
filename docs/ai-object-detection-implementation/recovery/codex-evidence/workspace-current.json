@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "branch": "feat/object-detection-pipeline",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.188",
+  "cudaAvailable": false,
+  "xpuAvailable": false,
+  "freeDiskGiB": 12.97,
+  "systemMemInfo": [
+    "MemTotal:       15379092 kB",
+    "MemFree:         2819924 kB",
+    "MemAvailable:    9171740 kB"
+  ],
+  "objectDetectorEnvironment": "unset: code default applies",
+  "objectDetectorDotenv": "unset: code default applies",
+  "adbDeviceConnected": false
+}

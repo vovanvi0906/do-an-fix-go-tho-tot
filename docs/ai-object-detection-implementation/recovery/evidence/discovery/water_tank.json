@@ -1,0 +1,49 @@
+{
+  "className": "water_tank",
+  "query": "water tank",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Water Tank",
+      "url": "https://universe.roboflow.com/test-f49sx/water-tank-szdpx",
+      "type": "object-detection",
+      "classes": [
+        "water_tank"
+      ],
+      "classCount": 1,
+      "images": 391,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Water tank",
+      "url": "https://universe.roboflow.com/new-amina/water-tank",
+      "type": "object-detection",
+      "classes": [
+        "Closed",
+        "unclosed"
+      ],
+      "classCount": 2,
+      "images": 241,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 7
+    },
+    {
+      "name": "tank",
+      "url": "https://universe.roboflow.com/1111-iq4b9/tank-fyxld",
+      "type": "object-detection",
+      "classes": [
+        "tank"
+      ],
+      "classCount": 1,
+      "images": 35,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

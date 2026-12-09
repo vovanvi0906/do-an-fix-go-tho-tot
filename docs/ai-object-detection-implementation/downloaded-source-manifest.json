@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "id": "air",
+      "version": 1,
+      "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp/dataset/1",
+      "publishedLicense": "CC BY 4.0",
+      "downloadDate": "2026-12-05T11:16:05.932586+00:00",
+      "downloadedImageCount": 254,
+      "annotationFiles": 254,
+      "uniqueEncodedSha256": 249,
+      "filenameFamilies": 101,
+      "originalImagesVerified": null,
+      "augmentationImagesVerified": null,
+      "archiveSha256": "87c258e23327626242577aa261f8d8f7da60a562fb2471e5b8e4405561da9b20",
+      "rawFolder": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4",
+      "provenance": "Published source CC BY4.0; per-image rights/lineage not fully verified; filename family not proof of independent original",
+      "originalLabels": [
+        "CASSETTE TYPE",
+        "CELLING TYPE",
+        "ROOM AIR"
+      ],
+      "knownAugmentation": "README:3versions/source image;not3independent originals",
+      "labelMappingTargetNames": [
+        "air_conditioner"
+      ]
+    },
+    {
+      "id": "outlet",
+      "version": 1,
+      "url": "https://universe.roboflow.com/outletv2/outlet-4xvv4",
+      "publishedLicense": "CC BY 4.0",
+      "downloadDate": "2026-12-05T11:25:01.844391+00:00",
+      "downloadedImageCount": 11204,
+      "annotationFiles": 11204,
+      "uniqueEncodedSha256": 11202,
+      "filenameFamilies": 1730,
+      "originalImagesVerified": null,
+      "augmentationImagesVerified": null,
+      "archiveSha256": "68b12f02e63db1e7adde3a66963170a631c2d1b69932d07ff20e62665da0e02c",
+      "rawFolder": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29",
+      "provenance": "Published source CC BY4.0; per-image rights/lineage not fully verified; filename family not proof of independent original",
+      "originalLabels": [
+        "OUTLET"
+      ],
+      "knownAugmentation": "README:3versions/source image;not3independent originals",
+      "labelMappingTargetNames": [
+        "power_outlet"
+      ]
+    }
+  ],
+  "crossSourceUniqueEncodedSha256": 11451
+}

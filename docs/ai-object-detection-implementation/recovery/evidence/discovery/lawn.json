@@ -1,0 +1,67 @@
+{
+  "className": "lawn",
+  "query": "lawn",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "lawn",
+      "url": "https://universe.roboflow.com/michael-ringer/lawn-k1yxg",
+      "type": "object-detection",
+      "classes": [
+        "lawn",
+        "yard"
+      ],
+      "classCount": 2,
+      "images": 437,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 7
+    },
+    {
+      "name": "lawn",
+      "url": "https://universe.roboflow.com/kmitl-r9ttd/lawn-mczja",
+      "type": "object-detection",
+      "classes": [
+        "chair",
+        "dog",
+        "human",
+        "pole",
+        "rock",
+        "trash",
+        "tree",
+        "bush",
+        "sprinkler"
+      ],
+      "classCount": 9,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 13
+    },
+    {
+      "name": "lawn",
+      "url": "https://universe.roboflow.com/kmitl-r9ttd/lawn-oazwp",
+      "type": "object-detection",
+      "classes": [
+        "animal",
+        "chair",
+        "hand",
+        "human",
+        "rock",
+        "trash",
+        "tree",
+        "bin",
+        "bush",
+        "pot",
+        "sprinkler"
+      ],
+      "classCount": 11,
+      "images": 37,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    }
+  ]
+}

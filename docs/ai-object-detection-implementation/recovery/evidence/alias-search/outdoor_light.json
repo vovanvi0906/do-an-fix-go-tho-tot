@@ -1,0 +1,51 @@
+{
+  "className": "outdoor_light",
+  "query": "streetlight outdoor lamp",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "streetlight",
+      "url": "https://universe.roboflow.com/viswaa/streetlight-ixyni",
+      "type": "object-detection",
+      "classes": [
+        "street-light",
+        "street_light(condition_not_ok)",
+        "street_light(condition_ok)"
+      ],
+      "classCount": 3,
+      "images": 48,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "StreetLight",
+      "url": "https://universe.roboflow.com/chen-chen-mvuwh/streetlight",
+      "type": "object-detection",
+      "classes": [
+        "streetlight"
+      ],
+      "classCount": 1,
+      "images": 729,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    },
+    {
+      "name": "streetLight",
+      "url": "https://universe.roboflow.com/gb-edrki/streetlight-igcyd",
+      "type": "object-detection",
+      "classes": [
+        "light_off",
+        "light_on"
+      ],
+      "classCount": 2,
+      "images": 51,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    }
+  ]
+}

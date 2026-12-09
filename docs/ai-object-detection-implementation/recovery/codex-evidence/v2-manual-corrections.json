@@ -1,0 +1,238 @@
+{
+  "status": "FOUR_FULL_IMAGE_REPAIRS_SEPARATE_OVERLAY_NOT_EXPORT",
+  "records": [
+    {
+      "id": "oi-train-0047d66879464151",
+      "imageId": "0047d66879464151",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/0047d66879464151.jpg",
+      "lineage": "oi-author-cd13b5329f4a",
+      "authorUrl": "https://www.flickr.com/people/90832744@N05/",
+      "author": "Ellen  Choi",
+      "landingURL": "https://www.flickr.com/photos/90832744@N05/8286393606",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "sink",
+          "xywh": [
+            0.5078125,
+            0.6640625,
+            0.80859375,
+            0.3567708333333333
+          ]
+        },
+        {
+          "className": "faucet",
+          "xywh": [
+            0.49072265625,
+            0.345703125,
+            0.2294921875,
+            0.2981770833333333
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.0556640625,
+            0.21354166666666666,
+            0.0859375,
+            0.1484375
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/openimages-training/images/oi-train-0047d66879464151.jpg",
+      "sha256": "5276fa307839cf695f3676e5fb3a108a1c3e5fbd76e8b1f1333379fd037b7f54",
+      "status": "READY",
+      "pixelSha256": "2901dfca3dc4434a3c0a8143a26db93b12f321088779ca449805b3dd6880bb1f",
+      "dhash": 18047446715414049233,
+      "boxesFixed": 0,
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "rightsStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION",
+      "intendedUse": "V2_TRAINING_CANDIDATE",
+      "reviewEvidence": "Full-resolution manual review and corrected visible-extent overlay",
+      "sourceAnnotationChanged": false,
+      "manualCorrectionSourceIndex": 1
+    },
+    {
+      "id": "oi-train-02715c046c3d471a",
+      "imageId": "02715c046c3d471a",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/02715c046c3d471a.jpg",
+      "lineage": "oi-author-0af180579334",
+      "authorUrl": "https://www.flickr.com/people/bitboy/",
+      "author": "Bit Boy",
+      "landingURL": "https://www.flickr.com/photos/bitboy/9542258476",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "sink",
+          "xywh": [
+            0.29052734375,
+            0.6361639824304539,
+            0.4775390625,
+            0.47584187408491946
+          ]
+        },
+        {
+          "className": "faucet",
+          "xywh": [
+            0.2607421875,
+            0.3814055636896047,
+            0.111328125,
+            0.23572474377745242
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.4609375,
+            0.11786237188872621,
+            0.04296875,
+            0.1478770131771596
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/openimages-training/images/oi-train-02715c046c3d471a.jpg",
+      "sha256": "e7e5d07056c6e53d9cdbb1d03904c31d87e4c1069165c4971cc7d95f6b85bc64",
+      "status": "READY",
+      "pixelSha256": "899ec98b5d415c317ae9805be1ccf8866f7b3bff423837b7955dff03567841ea",
+      "dhash": 9625490491430178961,
+      "boxesFixed": 0,
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "rightsStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION",
+      "intendedUse": "V2_TRAINING_CANDIDATE",
+      "reviewEvidence": "Full-resolution manual review and corrected visible-extent overlay",
+      "sourceAnnotationChanged": false,
+      "manualCorrectionSourceIndex": 11
+    },
+    {
+      "id": "oi-train-089d0bc3ec234cb0",
+      "imageId": "089d0bc3ec234cb0",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/089d0bc3ec234cb0.jpg",
+      "lineage": "oi-author-7435dcbbbba1",
+      "authorUrl": "https://www.flickr.com/people/sherwood-real-estate/",
+      "author": "Sherwood CC",
+      "landingURL": "https://www.flickr.com/photos/sherwood-real-estate/5449275611",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "sink",
+          "xywh": [
+            0.73681640625,
+            0.6336270190895742,
+            0.2744140625,
+            0.19530102790014683
+          ]
+        },
+        {
+          "className": "faucet",
+          "xywh": [
+            0.7861328125,
+            0.5190895741556535,
+            0.177734375,
+            0.18355359765051396
+          ]
+        },
+        {
+          "className": "toilet",
+          "xywh": [
+            0.302734375,
+            0.6372980910425844,
+            0.095703125,
+            0.2055800293685756
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/openimages-training/images/oi-train-089d0bc3ec234cb0.jpg",
+      "sha256": "d2fd2baa128297593303c08d7349a9114470a3ca686881a847b06187ecea7580",
+      "status": "READY",
+      "pixelSha256": "19860623f78a9d29f2b8294c880f49b67506f45d1d70cc21a91bb4683599792c",
+      "dhash": 4368013236580685976,
+      "boxesFixed": 0,
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "rightsStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION",
+      "intendedUse": "V2_TRAINING_CANDIDATE",
+      "reviewEvidence": "Full-resolution manual review and corrected visible-extent overlay",
+      "sourceAnnotationChanged": false,
+      "manualCorrectionSourceIndex": 27
+    },
+    {
+      "id": "oi-train-2692f108680f1daf",
+      "imageId": "2692f108680f1daf",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/2692f108680f1daf.jpg",
+      "lineage": "oi-author-b19d19c01def",
+      "authorUrl": "https://www.flickr.com/people/bills03303/",
+      "author": "BillSmith_03303",
+      "landingURL": "https://www.flickr.com/photos/bills03303/8707386139",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.607421875,
+            0.46036988110964333,
+            0.5234375,
+            0.2575957727873184
+          ]
+        },
+        {
+          "className": "refrigerator",
+          "xywh": [
+            0.1767578125,
+            0.8282694848084544,
+            0.353515625,
+            0.34346103038309117
+          ]
+        },
+        {
+          "className": "refrigerator",
+          "xywh": [
+            0.634765625,
+            0.8143989431968296,
+            0.5859375,
+            0.3712021136063408
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/openimages-training/images/oi-train-2692f108680f1daf.jpg",
+      "sha256": "58ed1e25ba79c3d9481a57f0a8a504eaa37c316e9849c2fd4331c9275fd2886b",
+      "status": "READY",
+      "pixelSha256": "6e2fcb060fc8e60c90541d97f5a3f800c1ffdf467083497241667489eafcd977",
+      "dhash": 11454608999819770096,
+      "boxesFixed": 0,
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "rightsStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION",
+      "intendedUse": "V2_TRAINING_CANDIDATE",
+      "reviewEvidence": "Full-resolution manual review and corrected visible-extent overlay",
+      "sourceAnnotationChanged": false,
+      "manualCorrectionSourceIndex": 145
+    }
+  ],
+  "images": 4,
+  "boxes": 12,
+  "modelInferencePerformed": false,
+  "overlayPath": ".detector-data/v2-recovery-20261206/manual-corrections-overlay.jpg",
+  "limitations": [
+    "Rights usage approval, dedup/creator split and v4 reservation gate are separate",
+    "Occluded content is not hallucinated; boxes use visible extent",
+    "Original sources and all v1/v3 artifacts unchanged"
+  ]
+}

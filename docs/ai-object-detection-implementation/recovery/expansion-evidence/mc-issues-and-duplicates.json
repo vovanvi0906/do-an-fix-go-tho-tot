@@ -1,0 +1,1426 @@
+{
+  "issues": [
+    {
+      "id": "coco-454642",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-493503",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-339470",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-550117",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-479613",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-188862",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-413600",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-327413",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-65773",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-242301",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-320670",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-447208",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-10928",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-175244",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-464359",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-109323",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-354254",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-422833",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-211215",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-61717",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-271844",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-92554",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-429593",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-450324",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-389843",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-120099",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-199389",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-108425",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-161807",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-403758",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-457400",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-345245",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-32391",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-308907",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-519784",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-546091",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-27146",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-547744",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-61602",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-213359",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-181655",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-453287",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-89788",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-203021",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-452532",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-11091",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-516624",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-319695",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-6042",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-406414",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-573330",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-22298",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-322180",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-546114",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-551875",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-400028",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-225591",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-286886",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-187119",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-473531",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-5483",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-323862",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-459184",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-369023",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-391175",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-133697",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-242663",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-533601",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-462238",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-567234",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-477015",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-125109",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-37757",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-305853",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-9648",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-400190",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-4189",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-240101",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-383902",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-225645",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-554324",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-127681",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-196619",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-291107",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-77095",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-65612",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-290761",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-308579",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-178423",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-199196",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-381377",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-64149",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-141015",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-290676",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-414552",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-401688",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-446421",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-326071",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-573225",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-298199",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-319785",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-533569",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-212025",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-240992",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-389183",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-16361",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-304530",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-395584",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-536199",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-442332",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-69549",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-165707",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-441493",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-516105",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-303453",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-172010",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-226587",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-50134",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-579440",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-444453",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-421325",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-554453",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-176397",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-23695",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-522450",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-97779",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-11605",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-250649",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-499525",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-401862",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-5193",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-6763",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-27620",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-273420",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-369979",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-546229",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-228676",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-340089",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-320987",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-420515",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-298906",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-36488",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-325555",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-128740",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-231378",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-544188",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-541251",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-414961",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-52219",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-305899",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-401670",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-277134",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-497698",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-105102",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-309424",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-128812",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-5670",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-143247",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-4011",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-565034",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-256722",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-213978",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-80733",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-155012",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-112591",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-526030",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-426205",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-344881",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-376718",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-560218",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-552610",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-545114",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-212058",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-391638",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-472671",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-430096",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-181179",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-133964",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-10779",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-413058",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-130524",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-506270",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-337575",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-510706",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-371376",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-295524",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-209178",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-468894",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-22086",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-220218",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-101690",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-121661",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-474075",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-316727",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-391474",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-340321",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-455677",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-488775",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-291822",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-541422",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-35423",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-364917",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-242992",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-414975",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-67779",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-572756",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-517232",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-363336",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-545016",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-341219",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-439307",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-194530",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-172229",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-232116",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-347763",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-57684",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-168147",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-403579",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-458349",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-62652",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-133298",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-388008",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-87151",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-311395",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-170917",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-508215",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-413841",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-285484",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-82003",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-243231",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-262118",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-96183",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-89",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "coco-257838",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-a791e4fc51ba28e4",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-b8b1aac65f2735c5",
+      "classification": "EXCLUDED",
+      "reason": "ReadTimeoutError"
+    },
+    {
+      "id": "oi-train-172e13a5745f9c59",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-validation-dd524cdb2e8652cf",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-test-5c3e660cae1d0325",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-02442c69b7901224",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-08f24e11a67850ba",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-validation-840237bed22924e9",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-validation-9c9cc9cee894d22e",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-test-89b1c48fc36489d7",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-test-b3d6350cc59c47b3",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-0982ea6be8d0ffaa",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-24dd5539eb6a6546",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-8844910c50542238",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-8e8faf521816bd5c",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-validation-8fbbc1db220336e7",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-validation-c809270e5d5c5188",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "oi-train-04724765a5b914bb",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "rf-hh-neg-38eo5nci_jpg.rf.841083a182149fce36da764cd704c2e4",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_OR_DOWNLOAD_EXCLUDED"
+    },
+    {
+      "id": "rf-hh-5n0n5htq_jpg.rf.9252fdba021b25dca4f456b377f4356f",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3609_JPG.rf.8321d0b2c8343ecaed3b37ea81ed4a65",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3616_JPG.rf.b9a18def545112ddcb94a6e1be1a6d80",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3618_JPG.rf.7104a26d0c6f38b940e3a7e5539cd2e6",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3620_JPG.rf.a67691db82a9cf7e2ca4acc118d93a49",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3628_JPG.rf.864b66ce612b0affb01938188d5b6dd2",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-hnqgp3ga_jpg.rf.214422f6271cfc113f33bd0183912fbc",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-idefwh1td5_jpg.rf.e28c4255c5beb4ad5cfb69ef60f3f90d",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-j597oulik7_jpg.rf.acaab49b56c67f56c0fe98fed7b7a1c9",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-ndl5cstu_jpg.rf.448cd37ddfafc5479e6a240e9595e4be",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-odiyogwn_jpg.rf.9bfd8138245c1533aabb466fd636ed62",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-r9gj9ipw_jpg.rf.8f846b9888f3e0b40ca99bfd73efe3a3",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-raiunn7i_jpg.rf.0e0014172f5f5318f4483a77c4a437bd",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-toxyn7f4s0_jpg.rf.73cbe6aa37e96ad40bcc5e94c6e270d9",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-uxmcnu9y_jpg.rf.97b33cf7d4aacaf92075145ecb255b76",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-22080-3bu52wlwf9fv56_jpg.rf.d7dec5e85941711fcf70cc8e7dfe09f2",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7qukw-lgx9v99rjl6b63_jpg.rf.2e76e988e344286a235c9fbf922ec86c",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7qukw-lhlirxeqcgp1c3_png.rf.0c7f423dc636ee87eada8e4383e4b12c",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7qukw-li2ytk91pgb6e3_jpg.rf.002e7344ec1bd9344d05ffb9ef7d7ce3",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7r98o-lnqxiapaub9648_jpg.rf.13ebe7be023fe9edf41c4913ccd7377a",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-yp5yrhzu_jpg.rf.2ba1467ad2b933763abd64f9fe72539f",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-z5fz5x5avn_jpg.rf.76bbf26547680f44df0399112ffb6c72",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3613_JPG.rf.b07401b4bcad43bee1e98c6d5d41434a",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3624_JPG.rf.541f625538a766104c87efdb488b04f3",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-IMG_3627_JPG.rf.99893add89b0c96adf942bcdc509c7c3",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-iarhb5bn_jpg.rf.39b6662115ab5a2c3b5ce50661ecbaa8",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-ndu2dzxk_jpg.rf.4f40870aa18f423cc8f4e9f192d89bbb",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7qukw-lhvvm8muxry94f_jpg.rf.ecd444957893105562e4040fc6433313",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7qukw-lk0ogaujbjjo7e_jpg.rf.f29369ba2312734e66d54bd3e9b34a00",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-iyxhp4cq_jpg.rf.fe2856d95026d75e206333c8e6959447",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    },
+    {
+      "id": "rf-hh-vn-11134103-7qukw-lgx9v78sidirf5_jpg.rf.6783ff5ce56a79ce289d04749b810287",
+      "classification": "EXCLUDED",
+      "reason": "VISUAL_EXCLUSION_HH"
+    }
+  ],
+  "removed": [],
+  "conflicts": []
+}

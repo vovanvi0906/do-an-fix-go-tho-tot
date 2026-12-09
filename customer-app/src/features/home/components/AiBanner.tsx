@@ -69,7 +69,7 @@ export default function AiBanner({ onScanPress }: AiBannerProps) {
           </View>
           <Text style={s.title}>Chụp ảnh để AI đề xuất dịch vụ</Text>
           <Text style={s.subtitle}>
-            AI hỗ trợ nhận diện thiết bị, phân tích dấu hiệu và tìm đúng dịch vụ nhanh hơn.
+            AI gợi ý đối tượng trong ảnh. Bạn xác nhận và chọn dịch vụ hiện có.
           </Text>
         </View>
 

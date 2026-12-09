@@ -1,0 +1,59 @@
+{
+  "className": "ev_charger",
+  "query": "ev charger",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "ev charger",
+      "url": "https://universe.roboflow.com/object-detection-5jvob/ev-charger-20bqy",
+      "type": "object-detection",
+      "classes": [
+        "charging",
+        "charging gun",
+        "not charging"
+      ],
+      "classCount": 3,
+      "images": 483,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 17
+    },
+    {
+      "name": "ev",
+      "url": "https://universe.roboflow.com/evchargeaero/ev-2cusp",
+      "type": "object-detection",
+      "classes": [
+        "car",
+        "charging cable",
+        "charging socket",
+        "charging station",
+        "pl-charging cable"
+      ],
+      "classCount": 5,
+      "images": 176,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "charger",
+      "url": "https://universe.roboflow.com/galeh/charger-1fzcu",
+      "type": "object-detection",
+      "classes": [
+        "mouse",
+        "Lem",
+        "Moisturizer",
+        "Stabilo",
+        "charger",
+        "objects"
+      ],
+      "classCount": 6,
+      "images": 482,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

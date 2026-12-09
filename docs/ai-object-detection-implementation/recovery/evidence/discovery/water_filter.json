@@ -1,0 +1,52 @@
+{
+  "className": "water_filter",
+  "query": "water filter",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "AI Water Filter",
+      "url": "https://universe.roboflow.com/yolov8-rfcib/ai-water-filter",
+      "type": "object-detection",
+      "classes": [
+        "Clear Water",
+        "Dirty Water"
+      ],
+      "classCount": 2,
+      "images": 300,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "filter",
+      "url": "https://universe.roboflow.com/p-jwewf/filter-id3u2",
+      "type": "object-detection",
+      "classes": [
+        "Cavity",
+        "Fillings",
+        "Impacted Tooth",
+        "Implant"
+      ],
+      "classCount": 4,
+      "images": 1269,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Filter",
+      "url": "https://universe.roboflow.com/fruit-classification-dbtxe/filter-btyxs",
+      "type": "object-detection",
+      "classes": [
+        "filter"
+      ],
+      "classCount": 1,
+      "images": 71,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "targetId": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+    "slug": "may-nuoc-uong-nong-lanh",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+    "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+    "slug": "khu-vuc-bep-thiet-bi-bep-ben-ngoai",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+    "slug": "may-say-quan-ao",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+    "slug": "nguon-dien-adapter-bo-nguon",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+    "slug": "cong-tac-thong-minh-relay",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training; cần khách xác nhận chức năng/phạm vi, ảnh có thể không phân biệt"
+  },
+  {
+    "targetId": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+    "slug": "o-cam-thong-minh-hen-gio",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training; cần khách xác nhận chức năng/phạm vi, ảnh có thể không phân biệt"
+  },
+  {
+    "targetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+    "slug": "sofa-nem-tham-rem",
+    "decision": "PROMPT_ONLY_PILOT_CANDIDATE",
+    "referenceImages": 2,
+    "evaluationImages": 3,
+    "note": "CLIP candidates top1 3/3; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "2f246a0e-3617-4083-83da-2713460741cb",
+    "slug": "den-ngoai-troi-san-vuon",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+    "slug": "dien-cua-cuon-cong-tu-dong",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "31a46f93-b19d-46e0-89ec-de97705944e4",
+    "slug": "may-loc-khong-khi-may-hut-am",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "32acffd8-6255-49b1-8035-eb34a5dff180",
+    "slug": "tham-co-bai-co",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+    "slug": "van-phong-cua-hang",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+    "slug": "bo-sac-xe-dien-o-cam-sac",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+    "slug": "day-dien-cap-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+    "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+    "slug": "may-lanh-dieu-hoa",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "42c03e7a-0da1-446a-ae1e-db7783716016",
+    "slug": "may-hut-mui",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+    "slug": "may-rua-chen-may-rua-bat",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 1,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+    "slug": "tu-dien-bang-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+    "slug": "bon-nuoc-may-bom-phao-nuoc",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "481e60aa-a20b-466e-8ae0-c581284e67ee",
+    "slug": "he-thong-dien-toan-nha",
+    "decision": "MANUAL_REQUIRED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Không thể xác định phạm vi hệ thống/công việc chỉ từ ảnh"
+  },
+  {
+    "targetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+    "slug": "aptomat-cb-mcb",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+    "slug": "quat-tran-quat-treo-tuong",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+    "slug": "lavabo-chau-rua-bon-rua",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+    "slug": "voi-nuoc-voi-sen",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+    "slug": "tu-lanh-tu-lanh-side-by-side",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "53a59ef2-9ffe-4206-940f-bc364951b917",
+    "slug": "kiem-tra-khao-sat-su-co-dien",
+    "decision": "MANUAL_REQUIRED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Không thể xác định phạm vi hệ thống/công việc chỉ từ ảnh"
+  },
+  {
+    "targetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+    "slug": "cam-bien-thiet-bi-tu-dong",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+    "slug": "hop-noi-dien-hop-ky-thuat",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+    "slug": "tu-dong-tu-mat",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+    "slug": "nha-ve-sinh-phong-tam",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+    "slug": "noi-com-dien-noi-ap-suat-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+    "slug": "den-trang-tri-den-chum",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+    "slug": "dien-mat-troi-inverter",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+    "slug": "bon-cau-ket-nuoc",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+    "slug": "bep-tu-bep-hong-ngoai",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+    "slug": "may-xay-may-ep-may-danh-trung",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+    "slug": "may-loc-nuoc-ro-nano",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+    "slug": "bep-gas-bep-gas-am",
+    "decision": "REFERENCE_CURATION_FIRST",
+    "referenceImages": 0,
+    "evaluationImages": 1,
+    "note": "CLIP candidates top1 0/1; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+    "slug": "binh-nong-lanh-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+    "slug": "may-lam-mat-quat-dieu-hoa",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+    "slug": "den-su-co-den-thoat-hiem",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+    "slug": "cua-kinh-cua-so-ban-cong",
+    "decision": "PROMPT_ONLY_PILOT_CANDIDATE",
+    "referenceImages": 0,
+    "evaluationImages": 1,
+    "note": "CLIP candidates top1 1/1; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "93797cd8-e539-456e-a38f-f76316e84107",
+    "slug": "thiet-bi-do-dien-cong-to-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+    "slug": "thiet-bi-chong-ro-chong-giat",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training; cần khách xác nhận chức năng/phạm vi, ảnh có thể không phân biệt"
+  },
+  {
+    "targetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+    "slug": "quat-thong-gio-quat-hut",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "9e70ad4f-39e3-44f9-90d6-cb70c8ce9fbe",
+    "slug": "nguon-cap-cho-thiet-bi-co-dinh",
+    "decision": "MANUAL_REQUIRED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Không thể xác định phạm vi hệ thống/công việc chỉ từ ảnh"
+  },
+  {
+    "targetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+    "slug": "ban-ui-ban-la-hoi-nuoc",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+    "slug": "lo-nuong-noi-chien-khong-dau",
+    "decision": "REFERENCE_CURATION_FIRST",
+    "referenceImages": 0,
+    "evaluationImages": 2,
+    "note": "CLIP candidates top1 0/2; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+    "slug": "quat-dien-quat-dung-quat-ban",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+    "slug": "tiep-dia-chong-set",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+    "slug": "may-hut-bui-robot-hut-bui",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+    "slug": "bong-den-den-led",
+    "decision": "REFERENCE_CURATION_FIRST",
+    "referenceImages": 2,
+    "evaluationImages": 2,
+    "note": "CLIP candidates top1 1/2; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+    "slug": "chuong-cua-nut-nhan",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+    "slug": "may-bom-nuoc-phan-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training; cần khách xác nhận chức năng/phạm vi, ảnh có thể không phân biệt"
+  },
+  {
+    "targetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+    "slug": "lo-vi-song",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+    "slug": "o-cam-dien",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+    "slug": "he-thong-tuoi-san-vuon-tong-the",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "cc357a32-647e-4598-9c0c-86c6d62f2427",
+    "slug": "he-thong-dien-phong",
+    "decision": "MANUAL_REQUIRED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Không thể xác định phạm vi hệ thống/công việc chỉ từ ảnh"
+  },
+  {
+    "targetId": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+    "slug": "nha-o-can-ho",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "d9924692-19d1-4185-9e35-b381953c42a3",
+    "slug": "be-tu-hoai-ho-ga-cong-thoat",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+    "slug": "cay-bong-mat-cay-lon",
+    "decision": "PROMPT_ONLY_PILOT_CANDIDATE",
+    "referenceImages": 1,
+    "evaluationImages": 1,
+    "note": "CLIP candidates top1 1/1; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+    "slug": "may-giat-may-giat-say",
+    "decision": "EXISTING_RESEARCH_ONLY",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Đã train subtype; V2 gate vẫn fail; giữ opt-in preview"
+  },
+  {
+    "targetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+    "slug": "on-ap-ups-bo-luu-dien",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+    "slug": "san-nha-tuong-tran-noi-that",
+    "decision": "SCENE_RETRIEVAL_THEN_CONFIRM",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Cần dữ liệu cảnh độc lập; câu hỏi phạm vi; manual khi không rõ"
+  },
+  {
+    "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "slug": "duong-ong-cap-thoat-nuoc",
+    "decision": "NOT_EMPIRICALLY_TESTED",
+    "referenceImages": 0,
+    "evaluationImages": 0,
+    "note": "Thu reference/calibration/test hợp lệ trước; chưa kết luận loại training"
+  },
+  {
+    "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+    "slug": "cong-tac-dien",
+    "decision": "PROMPT_ONLY_PILOT_CANDIDATE",
+    "referenceImages": 1,
+    "evaluationImages": 1,
+    "note": "CLIP candidates top1 1/1; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+    "slug": "may-pha-ca-phe-am-sieu-toc",
+    "decision": "REFERENCE_CURATION_FIRST",
+    "referenceImages": 2,
+    "evaluationImages": 3,
+    "note": "CLIP candidates top1 2/3; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  },
+  {
+    "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+    "slug": "cay-canh-chau-cay",
+    "decision": "REFERENCE_CURATION_FIRST",
+    "referenceImages": 2,
+    "evaluationImages": 2,
+    "note": "CLIP candidates top1 1/2; chưa phê duyệt; không đủ mẫu để kết luận cần train"
+  }
+]

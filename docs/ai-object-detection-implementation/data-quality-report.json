@@ -1,0 +1,33 @@
+{
+  "status": "BLOCKED_MAIN_TRAINING",
+  "downloadedSources": 2,
+  "downloadedImages": 11458,
+  "downloadedAnnotationFiles": 11458,
+  "uniqueEncodedSha256": 11451,
+  "structurallyValidPositiveImages": 11436,
+  "uniquePixelsAfterStructuralExclusion": 11430,
+  "duplicatePixelImagesExcluded": 6,
+  "reviewQueueImages": 22,
+  "validUniqueImageBoxes": 11449,
+  "groupingObservedGroups": 324,
+  "independentOriginalCount": null,
+  "approvedNegativeImages": 0,
+  "approvedMainTrainingClasses": 0,
+  "smoke": {
+    "train": 2,
+    "val": 1,
+    "testReservedNotEvaluated": 1,
+    "classes": 1
+  },
+  "mainTrainValTest": null,
+  "mainLeakageResult": "NOT_EVALUATED",
+  "smokeLeakageResult": "PASS_GROUP_DISJOINT_4_RECORDS_ONLY",
+  "limitations": [
+    "Sources contain3-output augmentation and repeated scenes",
+    "AIR7emptylabels show target objects;must not become negatives",
+    "OUTLET15invalid boxes quarantined",
+    "Sample review only,not full label or provenance approval",
+    "Source/session lineage and negative data incomplete",
+    "Main acceptance criteria not approved; no final model activation"
+  ]
+}

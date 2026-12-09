@@ -1,0 +1,16 @@
+{
+  "schema": "fixgo.detector.dataset.v1",
+  "ontologyVersion": "3473446a0e23d1f88d496bc1d0afbc104613e4fd4a569369375877fd00d8d6b6",
+  "seed": 42,
+  "records": [],
+  "classes": [],
+  "sourceVersions": [
+    "e9439d02c020a6affc04c5647cb03c6f975c00f9df99ad878082bde98c8b36bd",
+    "470c554f8b9bef6702c1f5feebb01df95e49a466f4946c927c092db1b00c6c78",
+    "0f0bb13fa8c90d2fdfd1bcf6e896229539c426d85e27d151464e7390817c47e6",
+    "920e43d8c813c95a5a6ca4f0bcd647401dae7551a7f337db38b929b366b6c2ca"
+  ],
+  "independentTestLocked": false,
+  "testSelectionPolicy": "Group-disjoint; source/device independence requires provenance review",
+  "version": "79f8532cc335b930da4fd11c166e3dffda373aaade77a92f1d47db22e6227b49"
+}

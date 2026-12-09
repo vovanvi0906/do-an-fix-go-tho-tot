@@ -1,0 +1,39 @@
+{
+  "keepBoxIndices": {
+    "oi-train-bb3c7c92fb675714": {"indices": [0], "classification": "CONFIRMED_ERROR", "reason": "Retain canonical multi-gang power strip b0 only; drop male plug b1 and travel adapter b2"},
+    "oi-validation-b85fcf93198ad80a": {"indices": [0, 2], "classification": "CONFIRMED_ERROR", "reason": "Retain canonical AC wall outlets b0, b2 only; drop telecom/USB/RJ45 plates b1, b3"},
+    "oi-train-2c558a2d13528bd2": {"indices": [1], "classification": "CONFIRMED_ERROR", "reason": "Retain canonical duplex AC wall outlet b1 only; drop USB 5V port b0"},
+    "oi-train-27d0197cc9e4f0a3": {"indices": [1], "classification": "CONFIRMED_ERROR", "reason": "Retain canonical switched UK wall outlet b1 only; drop detached male plug b0"},
+    "oi-train-0e6150077e6228ef": {"indices": [0], "classification": "CONFIRMED_ERROR", "reason": "Retain canonical EU Schuko wall outlet b0 only; drop inserted red plug b1"}
+  },
+  "correctIds": {
+    "oi-train-04234cffc3e51a9b": "Verified 3-way multi-socket floor tap with single valid box b0",
+    "oi-validation-fb6e35f4e8ad790f": "Full-res verified white cabinet with bowls; zero FixGo targets",
+    "oi-validation-7c4cc3b73b2b6281": "Full-res verified electric bass guitar jack and knobs; not a power outlet",
+    "oi-validation-0f8b7904cd67e36b": "Full-res verified wall-mounted baby chair (TOTO); zero sink/toilet/faucet",
+    "oi-validation-e7d31d4d5be667ff": "Full-res verified hotel mini-bar counter and ice bucket; zero FixGo targets",
+    "oi-validation-4416c2f5a9b33f21": "Full-res verified gas hob, range hood, and kettle; zero of the 10 trained targets",
+    "coco-559543": "Full-res verified hallway chandelier (no ceiling fan); valid OOD negative"
+  },
+  "incorrectNegativeIds": {
+    "rf-hh-neg-51ioC-jrRmL-_SY250__jpg.rf.36be267f848066d97a88a910295b9697": "Confirmed visible faucet and sink; exclude (do not guess boxes)",
+    "oi-validation-29119f3785417a76": "Confirmed ceiling fan; exclude from negatives",
+    "rf-hh-neg-61PTCsP5SHL-_SY250__jpg.rf.b81413d06ac956ad7a145c05a7028136": "Confirmed two bathroom faucets and sink; exclude from negatives",
+    "coco-287347": "Confirmed kitchen sink and faucet behind pizza; exclude from negatives",
+    "oi-validation-10c183f776fe5e73": "Confirmed partial stainless sink and faucet on left counter; exclude",
+    "oi-validation-c791971d84ef6ae6": "Confirmed metal basin and overhead flexible sprayer faucet; exclude",
+    "oi-validation-e6ec25328efef10a": "Confirmed duplex wall power outlet behind coffee maker; exclude",
+    "oi-validation-c625df190e5902fb": "Full-res confirmed wall power outlets on right counter wall and inside CT bore; exclude",
+    "oi-validation-5ec0b3f63b3695ab": "Confirmed dual EU Schuko wall power outlet on left wall plus urinal; exclude"
+  },
+  "ambiguousExcludeIds": {
+    "oi-train-0aabf32513ebb99e": "Catalog sample sheet mixing light switches and Swiss outlets (depiction)",
+    "oi-validation-b21909f8638b45ac": "Mercury UPS back-panel AC receptacles (device output domain vs wall/strip outlet)",
+    "oi-validation-cce5c3b34c5c735e": "Full-res shows partial white sink edge at far bottom-left and glass toilet reflection",
+    "coco-171757": "Full-res shows blurry dark room corner with wall vent and indistinct appliances",
+    "oi-validation-71b8ac9ff61c789f": "Urinal bowl closeup; ambiguous against canonical seated toilet",
+    "oi-validation-1074868d9da05783": "Overhead rain showerhead and handheld shower; scope ambiguous vs sink faucet",
+    "oi-validation-3eeea61d9adf15e4": "Full-res hyperbaric chamber wall brass manifolds/valves (industrial plumbing lookalike)",
+    "oi-validation-c68aadc05eef3cd3": "Full-res shows partial obscured shower mixing lever on right curtain edge"
+  }
+}

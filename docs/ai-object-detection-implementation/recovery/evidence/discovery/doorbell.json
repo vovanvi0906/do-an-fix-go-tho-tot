@@ -1,0 +1,60 @@
+{
+  "className": "doorbell",
+  "query": "doorbell",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Doorbell",
+      "url": "https://universe.roboflow.com/first-workspace-prszc/doorbell-qcv2w",
+      "type": "object-detection",
+      "classes": [
+        "package",
+        "person",
+        "construction worker",
+        "friend"
+      ],
+      "classCount": 4,
+      "images": 1118,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "doorbell",
+      "url": "https://universe.roboflow.com/myprojects-ook6a/doorbell-nll7y",
+      "type": "object-detection",
+      "classes": [
+        "label",
+        "0",
+        "1",
+        "doorbell"
+      ],
+      "classCount": 4,
+      "images": 714,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 15
+    },
+    {
+      "name": "Doorbell Filter",
+      "url": "https://universe.roboflow.com/ai-camp-h69vi/doorbell-filter",
+      "type": "object-detection",
+      "classes": [
+        "box",
+        "mask",
+        "Human",
+        "Package",
+        "device",
+        "live",
+        "photo"
+      ],
+      "classCount": 7,
+      "images": 2980,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    }
+  ]
+}

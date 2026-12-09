@@ -1,0 +1,52 @@
+{
+  "className": "iron",
+  "query": "iron",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Iron",
+      "url": "https://universe.roboflow.com/cnm-urezm/iron-iga8k",
+      "type": "object-detection",
+      "classes": [
+        "iron"
+      ],
+      "classCount": 1,
+      "images": 160,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "iron",
+      "url": "https://universe.roboflow.com/jacks-workspace-q5drn/iron-0lehf",
+      "type": "object-detection",
+      "classes": [
+        "dog",
+        "iron wire"
+      ],
+      "classCount": 2,
+      "images": 1083,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "iron",
+      "url": "https://universe.roboflow.com/shabdol-abad/iron-qbheq",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "1",
+        "2",
+        "iron"
+      ],
+      "classCount": 4,
+      "images": 436,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    }
+  ]
+}

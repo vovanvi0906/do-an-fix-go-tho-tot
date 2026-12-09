@@ -1,0 +1,46 @@
+{
+  "source": "unchanged full-catalog frozen predictions, no inference",
+  "A_single_accepted_confirmation": {
+    "positiveImages": 217,
+    "oodImages": 104,
+    "acceptedImages": 135,
+    "acceptedTop1Precision": 0.8740740740740741,
+    "acceptedTop3HitRate": 0.8740740740740741,
+    "acceptedTop3HitRatePositiveOnly": 0.8939393939393939,
+    "coverage": 0.6082949308755761,
+    "correctTargetAvailability": 0.543778801843318,
+    "oodFpr": 0.028846153846153848,
+    "falseSuggestionPrimaryImageRate": 0.0529595015576324,
+    "fullFrameFalseSuggestionRate": null,
+    "confirmationRequired": true,
+    "mappingCorrectness": 1.0,
+    "cpuLatency": "reuse frozen inference; slicing adds no measured latency",
+    "endToEndLatencyMs": null
+  },
+  "B_up_to_three_accepted_confirmation": {
+    "positiveImages": 217,
+    "oodImages": 104,
+    "acceptedImages": 135,
+    "acceptedTop1Precision": 0.8740740740740741,
+    "acceptedTop3HitRate": 0.9333333333333333,
+    "acceptedTop3HitRatePositiveOnly": 0.9545454545454546,
+    "coverage": 0.6082949308755761,
+    "correctTargetAvailability": 0.5806451612903226,
+    "oodFpr": 0.028846153846153848,
+    "falseSuggestionPrimaryImageRate": 0.27102803738317754,
+    "fullFrameFalseSuggestionRate": null,
+    "confirmationRequired": true,
+    "mappingCorrectness": 1.0,
+    "cpuLatency": "reuse frozen inference; slicing adds no measured latency",
+    "endToEndLatencyMs": null
+  },
+  "C_manual": {
+    "images": 321,
+    "aiCoverage": 0,
+    "humanSelectionRequired": true,
+    "humanAccuracy": null,
+    "catalogTargets": 70
+  },
+  "rawTop3IsNotAccepted": true,
+  "latencyP95Ms": 67.03255349808994
+}

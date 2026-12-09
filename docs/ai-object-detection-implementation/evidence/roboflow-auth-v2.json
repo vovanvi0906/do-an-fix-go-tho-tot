@@ -1,0 +1,10 @@
+{
+  "keyPresent": true,
+  "search": {
+    "status": "METADATA_FOUND",
+    "data": []
+  },
+  "metadataAccess": "BLOCKED",
+  "errorType": "ModuleNotFoundError",
+  "missingModule": "pillow_avif"
+}

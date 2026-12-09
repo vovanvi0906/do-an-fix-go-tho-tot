@@ -1,0 +1,31 @@
+{
+  "status": "REVIEW_REQUIRED_NOT_LOCKED",
+  "downloadOrStructureFailed": [],
+  "overlapRejectedRecords": [
+    {
+      "id": "oi-test-58f354b1c615ba5b",
+      "sha256": "37abb997f24c9682f9835a9f6b6a0ec928998515c533fc6e445f54354c918edd",
+      "reason": "OLD_HASH_PIXEL_DHASH_OR_LINEAGE_GROUP"
+    },
+    {
+      "id": "oi-validation-dd524cdb2e8652cf",
+      "sha256": "03d5d04510835416faa7db471312ab0a7c49269f0d09b71613e8ab311b61b6f6",
+      "reason": "OLD_HASH_PIXEL_DHASH_OR_LINEAGE_GROUP"
+    },
+    {
+      "id": "oi-test-b3d6350cc59c47b3",
+      "sha256": "09a6c69e97b6e81383f227d99ec81a6d9ac1a76e1b11469b190e7bd61628349c",
+      "reason": "OLD_HASH_PIXEL_DHASH_OR_LINEAGE_GROUP"
+    },
+    {
+      "id": "oi-test-89b1c48fc36489d7",
+      "sha256": "aa64328098ee1dbf965486fd92453a38721d890cf91823a2b0409e80712cc141",
+      "reason": "OLD_HASH_PIXEL_DHASH_OR_LINEAGE_GROUP"
+    }
+  ],
+  "overlapRejected": 4,
+  "modelInferencePerformed": false,
+  "positiveCounts": {},
+  "negativeCandidates": 8,
+  "limitation": "Publisher absence of four or more OI classes does not prove absence of all ten targets"
+}

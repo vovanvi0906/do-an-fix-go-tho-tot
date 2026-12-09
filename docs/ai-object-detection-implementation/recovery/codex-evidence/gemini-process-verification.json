@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-06T03:47:32.730409+07:00",
+  "method": "/proc PID fd symlink + fdinfo write flags; no browser credentials/profile reads",
+  "processesExamined": 401,
+  "inaccessibleProcesses": 261,
+  "writableDatasetOrWeightDescriptors": [],
+  "localTaskProcesses": [],
+  "status": "NO_OBSERVED_LOCAL_DATASET_OR_WEIGHT_WRITER",
+  "limitations": [
+    "Point-in-time local observation; inaccessible processes cannot be inspected",
+    "Personal Google Colab runtime is remote and was not accessed or stopped"
+  ],
+  "pendingSnapshotFiles": []
+}

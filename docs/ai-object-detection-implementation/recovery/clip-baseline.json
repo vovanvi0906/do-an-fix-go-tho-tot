@@ -1,0 +1,943 @@
+{
+  "status": "MEASURED",
+  "catalogTargets": 66,
+  "positiveImages": 24,
+  "negativeImages": 42,
+  "targetPresenceTop1": 0.041666666666666664,
+  "targetPresenceTop3": 0.4583333333333333,
+  "recognitionCoverage": 0.6666666666666666,
+  "sinkAbsenceRejection": 1.0,
+  "meanLatencyMs": 323.2912334242428,
+  "limitations": [
+    "Full images may contain other valid catalog targets; metrics measure Sink presence retrieval",
+    "Negatives verify absence of Sink only, not all catalog targets; no global unknown metric",
+    "Existing CLIP gates .20 cosine/.01 margin; no tuning on test; no YOLO score comparison"
+  ],
+  "datasetVersion": "3cc17b298f43ab9e272b771e3a01853f9b0223fab98e0d1a4de5ce57e6b58789",
+  "records": [
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "f27226de-570a-4c1e-84b5-dc419fe9c32e"
+      ],
+      "id": "cc51ce301afb5595",
+      "negative": false,
+      "latencyMs": 843.2258869997895
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+      ],
+      "id": "6c5d18cf5e6d36d6",
+      "negative": false,
+      "latencyMs": 341.84570599973085
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+        "42c03e7a-0da1-446a-ae1e-db7783716016"
+      ],
+      "id": "9dee94777bb1b356",
+      "negative": false,
+      "latencyMs": 651.2187589996756
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+      ],
+      "id": "7c7d2efc63bb9698",
+      "negative": true,
+      "latencyMs": 447.5687359990843
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "79d5736c-c8e1-4514-a9ce-e01899beffa9"
+      ],
+      "id": "a2d87957afce52ce",
+      "negative": false,
+      "latencyMs": 275.2446169997711
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+      ],
+      "id": "02c221b14cbcc489",
+      "negative": false,
+      "latencyMs": 371.5609779992519
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "42c03e7a-0da1-446a-ae1e-db7783716016"
+      ],
+      "id": "5798482b01040286",
+      "negative": false,
+      "latencyMs": 517.4114510009531
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "863b2a1d-05f2-4792-beaa-4073e6197141"
+      ],
+      "id": "eada86bb7ee98792",
+      "negative": false,
+      "latencyMs": 405.1043090003077
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+      ],
+      "id": "f57bb9c762710434",
+      "negative": false,
+      "latencyMs": 585.2692339994974
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "5ef7b978-d4dc-4287-b119-19926b473bac"
+      ],
+      "id": "10085be0a892b552",
+      "negative": false,
+      "latencyMs": 411.5050890013663
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "778b048754c0bb2e",
+      "negative": false,
+      "latencyMs": 614.341565000359
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3"
+      ],
+      "id": "9e24ba242c709611",
+      "negative": false,
+      "latencyMs": 474.04308799923456
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "a9f91e3c-16d5-484d-92bf-68c526ac9606"
+      ],
+      "id": "28816c97add28a00",
+      "negative": false,
+      "latencyMs": 251.38499899912858
+    },
+    {
+      "top1Sink": true,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "82430f58-a332-4d4f-aa99-5c27f888a0e7"
+      ],
+      "id": "b655ede651e45487",
+      "negative": false,
+      "latencyMs": 262.5198539990379
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "92b801786d58976e",
+      "negative": false,
+      "latencyMs": 243.27800499850127
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "863b2a1d-05f2-4792-beaa-4073e6197141"
+      ],
+      "id": "d83dcdb92fa65c56",
+      "negative": false,
+      "latencyMs": 260.0298560009833
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "42c03e7a-0da1-446a-ae1e-db7783716016"
+      ],
+      "id": "5b0a470ee1672296",
+      "negative": false,
+      "latencyMs": 199.2063590005273
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "ee850727-ccde-4173-8b16-41e7be8065ca"
+      ],
+      "id": "24e3ee52ac1821a9",
+      "negative": false,
+      "latencyMs": 186.90215700007684
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+      ],
+      "id": "445fa31c34b2126f",
+      "negative": false,
+      "latencyMs": 201.33357400118257
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "066a928c92d07120",
+      "negative": false,
+      "latencyMs": 189.59612700018624
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "f27226de-570a-4c1e-84b5-dc419fe9c32e"
+      ],
+      "id": "6d7433b4c9a6b24a",
+      "negative": false,
+      "latencyMs": 245.6193300004088
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "4f2dd034-f575-49b6-a913-cea3a620b618"
+      ],
+      "id": "70849c1de11d7824",
+      "negative": false,
+      "latencyMs": 256.3860330010357
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+      ],
+      "id": "c777987787fa1284",
+      "negative": false,
+      "latencyMs": 255.89812999896822
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+        "5ef7b978-d4dc-4287-b119-19926b473bac"
+      ],
+      "id": "539e0871494dea5d",
+      "negative": true,
+      "latencyMs": 266.55214299898944
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "5ef7b978-d4dc-4287-b119-19926b473bac"
+      ],
+      "id": "a12ad8a06226a6dd",
+      "negative": false,
+      "latencyMs": 586.9252840002446
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "863b2a1d-05f2-4792-beaa-4073e6197141"
+      ],
+      "id": "7053ad0ed8118c44",
+      "negative": false,
+      "latencyMs": 573.3174710003368
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3"
+      ],
+      "id": "35c86da54f539786",
+      "negative": true,
+      "latencyMs": 572.4560600010591
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "c68aadc05eef3cd3",
+      "negative": true,
+      "latencyMs": 551.5785339994181
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "ca1e389e-6302-4a19-a086-5c815a836473",
+        "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+        "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+      ],
+      "id": "f00f00b96b48e756",
+      "negative": true,
+      "latencyMs": 247.58493400076986
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+      ],
+      "id": "e3a41aa21875053e",
+      "negative": true,
+      "latencyMs": 253.902417000063
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "ca1e389e-6302-4a19-a086-5c815a836473",
+        "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+        "215bc4ef-6d9d-49ec-841f-4a9fb91868f5"
+      ],
+      "id": "c809270e5d5c5188",
+      "negative": true,
+      "latencyMs": 255.36038600148458
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "863b2a1d-05f2-4792-beaa-4073e6197141"
+      ],
+      "id": "c90603701b0371a9",
+      "negative": true,
+      "latencyMs": 245.27142400074808
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+        "1746c918-2fb7-41ac-a111-5c3e807616bf"
+      ],
+      "id": "bbb1eb4d12a66c6b",
+      "negative": true,
+      "latencyMs": 248.37950799883401
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "043e30bc-6493-4f96-82b6-e6a2f26e4bf2"
+      ],
+      "id": "0f8b7904cd67e36b",
+      "negative": true,
+      "latencyMs": 248.81721200108586
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "4f2dd034-f575-49b6-a913-cea3a620b618"
+      ],
+      "id": "ddd3f96ff7f0bc78",
+      "negative": true,
+      "latencyMs": 274.14397499887855
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+      ],
+      "id": "515486af5c27a2f0",
+      "negative": true,
+      "latencyMs": 590.0332250002975
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "65f531cd-165d-4feb-b69f-922398fde6db",
+        "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+      ],
+      "id": "4d5a6b0ed65de97e",
+      "negative": true,
+      "latencyMs": 545.6229459996393
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "71b8ac9ff61c789f",
+      "negative": true,
+      "latencyMs": 527.1153890007554
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+        "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "521d7ce8-9e72-492e-b0cd-4eb88508f58d"
+      ],
+      "id": "0b7c2c9c1f593231",
+      "negative": true,
+      "latencyMs": 544.2578519996459
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+      ],
+      "id": "ace2ac95d203f172",
+      "negative": true,
+      "latencyMs": 540.4577360004623
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac"
+      ],
+      "id": "f90eac5444f62b19",
+      "negative": true,
+      "latencyMs": 525.4473659988435
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "3a9061ae-55b0-4130-b48c-7b6f1c281247"
+      ],
+      "id": "e108d68162990dfb",
+      "negative": true,
+      "latencyMs": 236.3727949996246
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+        "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "170263c9142bc1a9",
+      "negative": true,
+      "latencyMs": 232.5879090003582
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "5ef7b978-d4dc-4287-b119-19926b473bac"
+      ],
+      "id": "b821cc12eede040e",
+      "negative": true,
+      "latencyMs": 225.77161099980003
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "4f2dd034-f575-49b6-a913-cea3a620b618"
+      ],
+      "id": "c791971d84ef6ae6",
+      "negative": true,
+      "latencyMs": 194.13654700110783
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "521d7ce8-9e72-492e-b0cd-4eb88508f58d"
+      ],
+      "id": "d028a66a66300461",
+      "negative": true,
+      "latencyMs": 193.09550499929173
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "521d7ce8-9e72-492e-b0cd-4eb88508f58d"
+      ],
+      "id": "3a6b54fc13830bee",
+      "negative": true,
+      "latencyMs": 199.98714000030304
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "42c03e7a-0da1-446a-ae1e-db7783716016"
+      ],
+      "id": "feb70e5c996fcb5e",
+      "negative": true,
+      "latencyMs": 194.6951989993977
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+      ],
+      "id": "b10730442db3217a",
+      "negative": true,
+      "latencyMs": 191.2901019986748
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "65f531cd-165d-4feb-b69f-922398fde6db",
+        "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "79d5736c-c8e1-4514-a9ce-e01899beffa9"
+      ],
+      "id": "daa88aa68ff91d62",
+      "negative": true,
+      "latencyMs": 206.385510000473
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+      ],
+      "id": "11dcac4ca5923a58",
+      "negative": true,
+      "latencyMs": 189.14031900021655
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "521d7ce8-9e72-492e-b0cd-4eb88508f58d"
+      ],
+      "id": "12035a12bd8343bb",
+      "negative": true,
+      "latencyMs": 211.83213899894326
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+      ],
+      "id": "fbdf5daeb9cc7bdd",
+      "negative": true,
+      "latencyMs": 207.56480300042313
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+      ],
+      "id": "40a69f79da2aeaaa",
+      "negative": true,
+      "latencyMs": 190.8575910001673
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "812864e5-2682-4d13-bbd4-5c22aba656cd",
+        "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "56725529-2a0c-4bdf-a437-4f18d98b5939"
+      ],
+      "id": "ef67ec5701686689",
+      "negative": true,
+      "latencyMs": 193.19313199957833
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": true,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "36d8c654fba5f337",
+      "negative": true,
+      "latencyMs": 198.53072500154667
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+      ],
+      "id": "5ec0b3f63b3695ab",
+      "negative": true,
+      "latencyMs": 185.04665799991926
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+      ],
+      "id": "be98e13aa9ab4614",
+      "negative": true,
+      "latencyMs": 202.06957799928205
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "520cae18-9d24-4109-850f-1752f26f05ee",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+      ],
+      "id": "1074868d9da05783",
+      "negative": true,
+      "latencyMs": 201.4638990003732
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "65f531cd-165d-4feb-b69f-922398fde6db",
+        "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "47c02e77-5604-49ae-8ca7-a38f619acd0d"
+      ],
+      "id": "7b0b451bfaddaeb4",
+      "negative": true,
+      "latencyMs": 205.94347499900323
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "ee850727-ccde-4173-8b16-41e7be8065ca",
+        "5ef7b978-d4dc-4287-b119-19926b473bac"
+      ],
+      "id": "9bd69faf947d4801",
+      "negative": true,
+      "latencyMs": 222.06627600098727
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+      ],
+      "id": "2ff2bb609a057f7a",
+      "negative": true,
+      "latencyMs": 256.2008099994273
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+      ],
+      "id": "963ec50903210aad",
+      "negative": true,
+      "latencyMs": 270.064092001121
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55"
+      ],
+      "id": "9aac3fba1b941296",
+      "negative": true,
+      "latencyMs": 208.9142080003512
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": false,
+      "selectedSink": false,
+      "top3Targets": [
+        "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "82430f58-a332-4d4f-aa99-5c27f888a0e7"
+      ],
+      "id": "b5951c656fd0b2ac",
+      "negative": true,
+      "latencyMs": 207.56954199896427
+    },
+    {
+      "top1Sink": false,
+      "top3Sink": false,
+      "recognized": true,
+      "selectedSink": false,
+      "top3Targets": [
+        "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "520cae18-9d24-4109-850f-1752f26f05ee"
+      ],
+      "id": "3454c87a14067798",
+      "negative": true,
+      "latencyMs": 224.72413600007712
+    }
+  ]
+}

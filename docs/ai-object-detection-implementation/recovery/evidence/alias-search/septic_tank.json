@@ -1,0 +1,52 @@
+{
+  "className": "septic_tank",
+  "query": "septic tank cover",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Cover",
+      "url": "https://universe.roboflow.com/safety-detection-rawzd/cover-nx1fa",
+      "type": "object-detection",
+      "classes": [
+        "Br",
+        "BrKn",
+        "HtKnv",
+        "Htm",
+        "Kng"
+      ],
+      "classCount": 5,
+      "images": 1900,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 10
+    },
+    {
+      "name": "cover",
+      "url": "https://universe.roboflow.com/object-detection-project-pjwab/cover-s2j6p",
+      "type": "object-detection",
+      "classes": [
+        "cover"
+      ],
+      "classCount": 1,
+      "images": 52,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "cover",
+      "url": "https://universe.roboflow.com/syc-dhufl/cover-zgamm",
+      "type": "object-detection",
+      "classes": [
+        "cover"
+      ],
+      "classCount": 1,
+      "images": 734,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

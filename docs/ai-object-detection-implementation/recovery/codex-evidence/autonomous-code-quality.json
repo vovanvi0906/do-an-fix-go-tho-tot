@@ -1,0 +1,230 @@
+{
+  "scope": "Current autonomous phase code and directly modified evaluation helpers; prior unrelated files excluded",
+  "checks": [
+    {
+      "path": "ai-service/training/detection/commons_candidates.py",
+      "lines": 99,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/commons_download.py",
+      "lines": 23,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/annotation_proposals.py",
+      "lines": 71,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/holdout_overlap_audit.py",
+      "lines": 87,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/raw_reference_fingerprints.py",
+      "lines": 30,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/image_rights_audit.py",
+      "lines": 75,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/coco_image_rights.py",
+      "lines": 39,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/flickr_attribution.py",
+      "lines": 59,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/s3_range_reader.py",
+      "lines": 58,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/coco_rights_metadata.py",
+      "lines": 49,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/oi_holdout_expansion.py",
+      "lines": 61,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/oi_ood_candidates.py",
+      "lines": 68,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_import.py",
+      "lines": 73,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_provenance.py",
+      "lines": 52,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_checkpoint.py",
+      "lines": 33,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_validation_contract.py",
+      "lines": 19,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_receive.py",
+      "lines": 47,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_validation.py",
+      "lines": 26,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_model_selection.py",
+      "lines": 65,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/fresh_holdout_lock.py",
+      "lines": 81,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/gpu_final_evaluation.py",
+      "lines": 91,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/release_data_review.py",
+      "lines": 18,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/evaluation_inputs.py",
+      "lines": 26,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/evaluate.py",
+      "lines": 60,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/export_dataset.py",
+      "lines": 36,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/correction_draft.py",
+      "lines": 43,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/fresh_inventory.py",
+      "lines": 58,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/holdout_disclosure.py",
+      "lines": 25,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/training/detection/audit_snapshot.py",
+      "lines": 12,
+      "lineLimit": 100,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/eval/test_gpu_intake.py",
+      "lines": 164,
+      "lineLimit": 200,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/eval/test_holdout_quality.py",
+      "lines": 99,
+      "lineLimit": 200,
+      "oversizedFunctions": [],
+      "passCheck": true
+    },
+    {
+      "path": "ai-service/eval/test_fresh_disclosure.py",
+      "lines": 49,
+      "lineLimit": 200,
+      "oversizedFunctions": [],
+      "passCheck": true
+    }
+  ],
+  "passed": true
+}

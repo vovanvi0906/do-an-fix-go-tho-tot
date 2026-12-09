@@ -1,0 +1,14 @@
+{
+  "totalInput": 4216,
+  "validatedUnique": 3932,
+  "duplicatesRemoved": 0,
+  "duplicateConflicts": 0,
+  "issuesCount": 284,
+  "issueBreakdown": {
+    "VISUAL_OR_DOWNLOAD_EXCLUDED": 252,
+    "ReadTimeoutError": 1,
+    "VISUAL_EXCLUSION_HH": 31
+  },
+  "boxesFixedCount": 176,
+  "leakageGroups": 3494
+}

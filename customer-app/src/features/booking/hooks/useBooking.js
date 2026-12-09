@@ -316,6 +316,7 @@ export function useBooking(initialService = null, context = {}) {
       const requestedSchedule = options.scheduleType ?? scheduleType;
       const payload = {
         serviceId: selectedService.id,
+        targetId: selectedService.targetId || targetId,
         categoryId: selectedService.categoryId,
         imageUrl: options.imageUrl,
         aiConfidence: options.aiConfidence,

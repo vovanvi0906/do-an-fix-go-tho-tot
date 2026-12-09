@@ -1,0 +1,60 @@
+{
+  "status": "ONE_FULL_IMAGE_REPAIR_RESEARCH_ONLY_NOT_EXPORT",
+  "records": [
+    {
+      "id": "coco-205563",
+      "imageId": "205563",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 205563,
+        "license": 1,
+        "flickr_url": "http://farm8.staticflickr.com/7016/6665225805_915784d794_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000205563.jpg",
+        "date_captured": "2013-11-21 22:41:05",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7171875,
+            0.5572429906542056,
+            0.109375,
+            0.1425233644859813
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000205563.jpg",
+      "license": "CC BY-NC-SA 2.0",
+      "licenseId": 1,
+      "sourceNotExhaustiveClasses": [],
+      "author": "happydacks",
+      "authorUrl": "https://www.flickr.com/photos/happydacks/",
+      "landingURL": "https://www.flickr.com/photos/happydacks/6665225805/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/happydacks/",
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "academicNcEligible": true,
+      "commercialEligible": false,
+      "modelUsage": "RESEARCH_ONLY",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-research-training/images/coco-205563.jpg",
+      "sha256": "55b518996bf4f7034a17e8cd39b10d4a58f9c09e020a64ad26588318d28185c6",
+      "status": "READY",
+      "pixelSha256": "43c351fcf88a643c7eddcdb9ab1df5927f6e30372c78ae90c8eb2d89233e5f12",
+      "dhash": 5050530826068333696,
+      "boxesFixed": 0,
+      "manualReviewEvidence": "Full native image inspected; window AC visible; standing fan is not ceiling_fan"
+    }
+  ],
+  "images": 1,
+  "boxes": 1,
+  "overlayPath": ".detector-data/v2-recovery-20261206/research-manual-ac-overlay.jpg",
+  "modelInferencePerformed": false,
+  "additionalFullImageReview": {
+    "id": "coco-70192",
+    "status": "QUARANTINE_INCOMPLETE_AND_UNCERTAIN_CLASS",
+    "reason": "Partial sink/faucet and uncertain dark tall appliance require further canonical adjudication; no blanket approval"
+  }
+}

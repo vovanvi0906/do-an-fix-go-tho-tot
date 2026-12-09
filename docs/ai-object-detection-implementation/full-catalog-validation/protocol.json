@@ -1,0 +1,49 @@
+{
+  "schema": "fixgo.full-catalog.protocol.v1",
+  "scope": "RESEARCH_ONLY",
+  "intent": "Frozen comparisons after calibration; no test-based prompt or policy changes",
+  "input": "New reviewed source photographs at full image size, CLIP native center-crop; no manual bounding boxes required",
+  "referenceReuse": "Only previous approved reference pool and cached vectors; no previous calibration/test image repurposed",
+  "models": ["existing local OpenAI CLIP ViT-B/32", "existing YOLO V2 conditionally for trained-10 verification only"],
+  "newTraining": false,
+  "newModelDownloads": false,
+  "variants": {
+    "A_baseline": "Existing full66 normalized prompt mean and .20 cosine/.01 margin, negative-prompt dominance gate",
+    "A_calibrated": "Same baseline embeddings with calibration-selected operating point",
+    "B_prompt_ensemble": "Frozen previous ensemble: average normalized short English concept and average subtype embeddings, normalize per target",
+    "C_subtype_prompt": "Per-subtype photo/close-up prompt ensemble, max subtype cosine per target, full66",
+    "D_reference": "Compare nearest reference, class prototype, top3 aggregate and subtype prototype; choose aggregation on calibration only",
+    "D_text_same_vocabulary": "B text restricted to exactly reference target universe, vocabulary-size control",
+    "E_text_image": "Calibration mean/std normalized B + chosen D scores, alpha selected on calibration; missing reference score neutral zero; full66",
+    "S_scene": "Separate 12-context prompt mode, scope confirmation always required",
+    "F_yolo_clip": "Optional closed10 CLIP/YOLO intersection on trained controls only, no fallback after YOLO rejection; retain only if calibration adds benefit"
+  },
+  "operatingPoints": {
+    "cosineThreshold": [0.16, 0.20, 0.24, 0.28, 0.32, 0.36, 0.40, 0.44, 0.48, 0.52, 0.56, 0.60, 0.65, 0.70, 0.75, 0.80],
+    "cosineMargin": [0, 0.005, 0.01, 0.02, 0.04, 0.06, 0.10],
+    "fusionAlpha": [0, 0.25, 0.50, 0.75, 1],
+    "fusionThreshold": [-2, -1, 0, 0.5, 1, 1.5, 2, 3, 4],
+    "fusionMargin": [0, 0.05, 0.10, 0.25, 0.50, 1],
+    "researchSelection": "Prefer coverage>=.50, precision>=.90, OOD FPR<=.10 if feasible; otherwise coverage-first correct-2*wrong utility; abstain-all never called success"
+  },
+  "gateProvenance": "Unchanged proposed gate from previous catalog visual KB roadmap, not a new production approval",
+  "acceptanceEvidenceRequired": {
+    "positiveImagesPerTarget": 30,
+    "oodImages": 100,
+    "top1": 0.85,
+    "acceptedTop3Availability": 0.95,
+    "acceptedTop1Precision": 0.95,
+    "positiveCoverage": 0.70,
+    "oodFprPoint": 0.05,
+    "mappingCorrectness": 1,
+    "p95CpuMs": 300
+  },
+  "uncertainty": "Wilson 95% for binomial metrics, target-cluster bootstrap for macro; no statistical significance or production claim from tiny target strata",
+  "manualTargets": 4,
+  "confirmationRequired": true,
+  "servingChanges": false,
+  "diskReserveGiB": 6,
+  "acquisitionGuardGiB": 6.15,
+  "maxCandidateImages": 1000,
+  "maxNewDownloadedBytes": 629145600
+}

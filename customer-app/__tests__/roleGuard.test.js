@@ -13,6 +13,7 @@ jest.mock('../src/services/storage/tokenStorage', () => ({
     saveToken: jest.fn(),
     saveUser: jest.fn(),
     clearAll: jest.fn(),
+    onClear: jest.fn(() => jest.fn()),
   },
 }));
 

@@ -1,0 +1,54 @@
+{
+  "className": "faucet",
+  "query": "water tap faucet",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "water Tap",
+      "url": "https://universe.roboflow.com/areeba-zarmeen/water-tap",
+      "type": "object-detection",
+      "classes": [
+        "Waste-Tap"
+      ],
+      "classCount": 1,
+      "images": 544,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Water tap leakage",
+      "url": "https://universe.roboflow.com/s-hy6qz/water-tap-leakage",
+      "type": "object-detection",
+      "classes": [
+        "Water-tap-not-running",
+        "Water-tap-running"
+      ],
+      "classCount": 2,
+      "images": 179,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "faucet",
+      "url": "https://universe.roboflow.com/marisha-like/faucet-bzeal",
+      "type": "object-detection",
+      "classes": [
+        "horizontal",
+        "left-bottom",
+        "left-top",
+        "right-bottom",
+        "right-top",
+        "vertical"
+      ],
+      "classCount": 6,
+      "images": 90,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": null
+    }
+  ]
+}

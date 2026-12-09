@@ -1,0 +1,47 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "integrity": {
+    "immutableResearchAndProtectedInputs": 457,
+    "modelAndConfigDigests": 69
+  },
+  "software": {
+    "customerApp": 91,
+    "backend": 74,
+    "aiUnitContract": 44,
+    "feedbackValidator": 10,
+    "totalSelectedSoftware": 219,
+    "typescript": "PASS",
+    "gitDiffCheck": "PASS",
+    "newFileWhitespaceChecks": 32
+  },
+  "runtime": {
+    "servingHealthUnchanged": true,
+    "runningAIHTTP": "PASS_3_CONTRACT_CASES",
+    "readOnlyDBAIReplay": "PASS",
+    "deviceConnectivity": "PASS_USB_AND_LAN",
+    "realDeviceCustomerFlow": "NOT_VERIFIED",
+    "authenticatedBackendHTTPFullFlow": "NOT_VERIFIED"
+  },
+  "status": "SOFTWARE_FINALIZED_DEVICE_USER_TEST_PENDING",
+  "trainingThisSession": false,
+  "newModelsDownloaded": false,
+  "researchArtifactsOverwritten": false,
+  "dbWritesOrMigration": false,
+  "orderOrPaymentMutation": false,
+  "fullCatalogActivated": false,
+  "feedbackImageOrPersonalDataLoggingAdded": false,
+  "diskFreeGiB": 7.0687408447265625,
+  "blockers": [
+    "No model has new acceptance approval; full66 remains disabled",
+    "Camera/upload/confirmation/service selection on actual phone not yet performed",
+    "Live authenticated backend upload flow and phone E2E latency not verified",
+    "No fresh independent quality evidence; no new accuracy claims"
+  ],
+  "initialFailuresResolved": [
+    "Legacy UI test assumed a service was preselected before target confirmation; replaced with explicit target/service interaction",
+    "Initial piped Android nc probe closed before USB response; holding input open verified connectivity",
+    "Device port8081 occupied; configured USB8083 to host8081 without stopping existing listener"
+  ],
+  "catalogBeforeAfterVersionUnchanged": true,
+  "catalogVersion": "25e75aa9ecfbb8a494a58c5e940688cd546b054178a71afb658bc374cec673d9"
+}

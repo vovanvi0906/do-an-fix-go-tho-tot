@@ -1,0 +1,2369 @@
+{
+  "status": "ACQUIRED_NOT_APPROVED_FOR_EXPORT",
+  "eligibleUnusedMetadata": 42,
+  "records": [
+    {
+      "id": "coco-403385",
+      "imageId": "403385",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 403385,
+        "license": 4,
+        "flickr_url": "http://farm4.staticflickr.com/3526/3768289025_b29315b582_z.jpg",
+        "coco_url": "http://images.cocodataset.org/val2017/000000403385.jpg",
+        "date_captured": "2013-11-15 00:09:17",
+        "sourceSplit": "val"
+      },
+      "boxes": [
+        {
+          "className": "sink",
+          "xywh": [
+            0.11856249999999999,
+            0.7748043052837573,
+            0.2169375,
+            0.45039138943248536
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9359765625000002,
+            0.056800391389432485,
+            0.12479687499999992,
+            0.11070450097847358
+          ]
+        },
+        {
+          "className": "toilet",
+          "xywh": [
+            0.7130390625,
+            0.701477495107632,
+            0.142671875,
+            0.48154598825831707
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "val2017/000000403385.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Tracy Hunter",
+      "authorUrl": "https://www.flickr.com/photos/tracyhunter/",
+      "landingURL": "https://www.flickr.com/photos/tracyhunter/3768289025/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/tracyhunter/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-403385.jpg",
+      "sha256": "11632ed3fb470d62f7fe5f0445c4f10ec91225c4a820c95d1c3946af9426d4c7",
+      "status": "READY",
+      "pixelSha256": "805e3677029a1443f623a08a7ee59fbe893bee52b1860148b76a268c21d4296d",
+      "dhash": 7454238341067073222,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-293071",
+      "imageId": "293071",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 293071,
+        "license": 4,
+        "flickr_url": "http://farm1.staticflickr.com/199/466347034_10b9e3efe4_z.jpg",
+        "coco_url": "http://images.cocodataset.org/val2017/000000293071.jpg",
+        "date_captured": "2013-11-16 22:12:21",
+        "sourceSplit": "val"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.2286119402985075,
+            0.06295,
+            0.06068656716417911,
+            0.031420000000000003
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.02828358208955224,
+            0.08446000000000001,
+            0.05656716417910448,
+            0.025840000000000002
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "val2017/000000293071.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Eric__I_E",
+      "authorUrl": "https://www.flickr.com/photos/deadling/",
+      "landingURL": "https://www.flickr.com/photos/deadling/466347034/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/deadling/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-293071.jpg",
+      "sha256": "20f701233b0235e3f6e31e11c8b4364c1aedd954a5fc7d2d5610aaa8318d0528",
+      "status": "READY",
+      "pixelSha256": "ee2534765b8a70549dc53e45f662bdf45caf65aa4e214a050e3a608723a022a1",
+      "dhash": 16404263729219498724,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-559166",
+      "imageId": "559166",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 559166,
+        "license": 5,
+        "flickr_url": "http://farm6.staticflickr.com/5250/5226254243_2d46d49343_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000559166.jpg",
+        "date_captured": "2013-11-16 21:19:25",
+        "sourceSplit": "val"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.28389583333333335,
+            0.017421875,
+            0.047958333333333325,
+            0.031031250000000003
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.5754791666666667,
+            0.05572656250000001,
+            0.04533333333333345,
+            0.032453125000000006
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.07038541666666666,
+            0.0441953125,
+            0.050895833333333335,
+            0.032078125
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.72034375,
+            0.11221875,
+            0.07456250000000009,
+            0.030156249999999996
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9929791666666667,
+            0.015226562499999999,
+            0.013166666666666771,
+            0.030453124999999998
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000559166.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "KlausNahr",
+      "authorUrl": "https://www.flickr.com/photos/klausnahr/",
+      "landingURL": "https://www.flickr.com/photos/klausnahr/5226254243/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/klausnahr/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-559166.jpg",
+      "sha256": "161d3b049d9cef69cfbc6ccaae203135f99b7f6da23eca795e7648a82bad895e",
+      "status": "READY",
+      "pixelSha256": "e669dcd3220004cc5cf4e0285a4b9dc70518e6ad3eccd5f9e1364db7ac7aa7c0",
+      "dhash": 4864982382341920328,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-60018",
+      "imageId": "60018",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 60018,
+        "license": 5,
+        "flickr_url": "http://farm1.staticflickr.com/72/201042697_89b3b6faf5_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000060018.jpg",
+        "date_captured": "2013-11-17 07:08:45",
+        "sourceSplit": "val"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7290859375000001,
+            0.7089344262295081,
+            0.024421875000000037,
+            0.034355971896955495
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7408593750000001,
+            0.5692974238875879,
+            0.024375000000000036,
+            0.0374707259953162
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8231562499999999,
+            0.6516393442622951,
+            0.03325,
+            0.06473067915690867
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000060018.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "LHOON",
+      "authorUrl": "https://www.flickr.com/photos/lhoon/",
+      "landingURL": "https://www.flickr.com/photos/lhoon/201042697/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/lhoon/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-60018.jpg",
+      "sha256": "e8505a85c32973b512948f91d98e40cc80bbdd98b2d7b185547a7b7e3bde1e35",
+      "status": "READY",
+      "pixelSha256": "8faf4bec217d1c78a2c95dc43bfcc68529c0ffd0bbd1dfe29691ac94e99d3b8b",
+      "dhash": 7299171946729360848,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-561753",
+      "imageId": "561753",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 561753,
+        "license": 4,
+        "flickr_url": "http://farm4.staticflickr.com/3820/9213565862_022e458f8a_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000561753.jpg",
+        "date_captured": "2013-11-18 04:10:59",
+        "sourceSplit": "val"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.1918384074941452,
+            0.2091875,
+            0.06503512880562062,
+            0.023093750000000024
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000561753.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Jim, the Photographer",
+      "authorUrl": "https://www.flickr.com/photos/jcapaldi/",
+      "landingURL": "https://www.flickr.com/photos/jcapaldi/9213565862/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/jcapaldi/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-561753.jpg",
+      "sha256": "a3836c6e59385aead74431be57b29213be13fcfe54ae4340a66fe50fce0c34cd",
+      "status": "READY",
+      "pixelSha256": "e84ac08461fe4ade15180e33ba1046cebe56cffd696878f078c9d8455c73bbc8",
+      "dhash": 6905650228766850870,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-117796",
+      "imageId": "117796",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 117796,
+        "license": 4,
+        "flickr_url": "http://farm9.staticflickr.com/8469/8120672191_24406ca353_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000117796.jpg",
+        "date_captured": "2013-11-17 19:25:26",
+        "sourceSplit": "val"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.57478125,
+            0.2865707236842105,
+            0.010968749999999972,
+            0.012055921052631535
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.78859375,
+            0.22576480263157891,
+            0.0143437500000001,
+            0.022648026315789493
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.54946875,
+            0.3291940789473684,
+            0.007906250000000004,
+            0.009703947368421062
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6181796875,
+            0.35864309210526313,
+            0.012671874999999888,
+            0.012055921052631535
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.29548437499999997,
+            0.4150740131578947,
+            0.01056250000000003,
+            0.014029605263157885
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.5603671875,
+            0.40516447368421055,
+            0.007890624999999929,
+            0.012467105263157863
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.2430703125,
+            0.3049671052631579,
+            0.023140625000000026,
+            0.025131578947368394
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.23075,
+            0.4051233552631579,
+            0.015093750000000017,
+            0.027450657894736885
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6905078125,
+            0.1686595394736842,
+            0.014859374999999897,
+            0.023075657894736812
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.24009375,
+            0.4309210526315789,
+            0.022656250000000017,
+            0.023289473684210527
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9524687500000001,
+            0.4592680921052632,
+            0.02690624999999991,
+            0.021957236842105265
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000117796.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Claire Cook44",
+      "authorUrl": "https://www.flickr.com/photos/85622685@N08/",
+      "landingURL": "https://www.flickr.com/photos/85622685@N08/8120672191/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/85622685@N08/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-117796.jpg",
+      "sha256": "a38432f31487751a901eccc9adaea168c94d2529b5b0a798a06effdbc3b9b514",
+      "status": "READY",
+      "pixelSha256": "a67c069a8201c8dcf936b52199d7e749bd94cc185c026865fc8bb6a815818cb5",
+      "dhash": 11022754232741247674,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-318415",
+      "imageId": "318415",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 318415,
+        "license": 4,
+        "flickr_url": "http://farm4.staticflickr.com/3636/3352407484_ab42c21dd9_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000318415.jpg",
+        "date_captured": "2013-11-17 05:29:27",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7533671875,
+            0.19472027972027972,
+            0.04592187500000011,
+            0.032890442890442906
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000318415.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "ben_osteen",
+      "authorUrl": "https://www.flickr.com/photos/ben_on_the_move/",
+      "landingURL": "https://www.flickr.com/photos/ben_on_the_move/3352407484/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/ben_on_the_move/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-318415.jpg",
+      "sha256": "3793b190caad2de8e6edd84f1621ab83944a0b46770d25c112da8f2835d01e7d",
+      "status": "READY",
+      "pixelSha256": "f432f49a0803674f32ead39780819145869e6d7d5a595fc3f1cbe8bc971673c8",
+      "dhash": 5208511212008564832,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-381463",
+      "imageId": "381463",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 381463,
+        "license": 4,
+        "flickr_url": "http://farm3.staticflickr.com/2852/9691880343_205f4a5f71_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000381463.jpg",
+        "date_captured": "2013-11-17 07:01:02",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.0588984375,
+            0.60909375,
+            0.014453125000000004,
+            0.013229166666666625
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000381463.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "pasa47",
+      "authorUrl": "https://www.flickr.com/photos/pasa/",
+      "landingURL": "https://www.flickr.com/photos/pasa/9691880343/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/pasa/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-381463.jpg",
+      "sha256": "bdb70e8ccb09c40c2e21b64bfd901e0259a08f5a32f317495037606c5dd6914d",
+      "status": "READY",
+      "pixelSha256": "d9c2f774bbbd4f45a717de2bb042da49aeff9d2d6c392defbe62a4148c4b10ae",
+      "dhash": 3974454758244233228,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-496411",
+      "imageId": "496411",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 496411,
+        "license": 4,
+        "flickr_url": "http://farm6.staticflickr.com/5301/5591323898_92df2ecf6a_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000496411.jpg",
+        "date_captured": "2013-11-17 08:01:16",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.5815859375000001,
+            0.9507604166666666,
+            0.02554687500000008,
+            0.03656250000000005
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.532890625,
+            0.9527604166666667,
+            0.030156250000000107,
+            0.029479166666666723
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000496411.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "pasa47",
+      "authorUrl": "https://www.flickr.com/photos/pasa/",
+      "landingURL": "https://www.flickr.com/photos/pasa/5591323898/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/pasa/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-496411.jpg",
+      "sha256": "12bcb8dda73743cd2225c42c8569b2b493fb488eb5e5f3131824d59d1e2ef27d",
+      "status": "READY",
+      "pixelSha256": "519da6a44529f45fc3a6e6779c8e8a978019e4ce6589e2be36a1f3aec5cd13e2",
+      "dhash": 10711285190177599536,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-66239",
+      "imageId": "66239",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 66239,
+        "license": 4,
+        "flickr_url": "http://farm8.staticflickr.com/7036/6845992970_9bfe5424e1_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000066239.jpg",
+        "date_captured": "2013-11-17 08:59:47",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.0502421875,
+            0.8177708333333332,
+            0.015296875000000001,
+            0.01679166666666676
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.1979140625,
+            0.7740625,
+            0.022171875000000008,
+            0.024624999999999897
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000066239.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "pasa47",
+      "authorUrl": "https://www.flickr.com/photos/pasa/",
+      "landingURL": "https://www.flickr.com/photos/pasa/6845992970/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/pasa/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-66239.jpg",
+      "sha256": "512133dcc7e53870cd6dfd4e5865acb5b36363a1d9fd41fbd769cb3edf3fdba7",
+      "status": "READY",
+      "pixelSha256": "1874542c3653fb315f2e5e247200435174a341686c82763448202db43e40ccdd",
+      "dhash": 10995711782923705048,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-532976",
+      "imageId": "532976",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 532976,
+        "license": 4,
+        "flickr_url": "http://farm9.staticflickr.com/8437/7891765754_f12a24c4f2_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000532976.jpg",
+        "date_captured": "2013-11-17 19:48:42",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6540625,
+            0.3502291666666667,
+            0.027843749999999945,
+            0.03512499999999996
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.30775,
+            0.37103125,
+            0.04431249999999998,
+            0.02227083333333335
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000532976.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "pasa47",
+      "authorUrl": "https://www.flickr.com/photos/pasa/",
+      "landingURL": "https://www.flickr.com/photos/pasa/7891765754/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/pasa/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-532976.jpg",
+      "sha256": "465b852b8a3c61894664232c8b80fae1ce406de04157195ecd0459c29b8ebda5",
+      "status": "READY",
+      "pixelSha256": "52ee0c6f68ebf727054eedc5afc722fa2602ee5ae5e5255639688ff372aefd80",
+      "dhash": 14160937743641559023,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-74458",
+      "imageId": "74458",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 74458,
+        "license": 5,
+        "flickr_url": "http://farm6.staticflickr.com/5161/5247396945_10394bd1f6_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000074458.jpg",
+        "date_captured": "2013-11-15 23:38:17",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.25354687499999995,
+            0.3346018735362998,
+            0.07746874999999998,
+            0.037025761124121814
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000074458.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "edgecrook",
+      "authorUrl": "https://www.flickr.com/photos/sdr-loft-and-studio/",
+      "landingURL": "https://www.flickr.com/photos/sdr-loft-and-studio/5247396945/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/sdr-loft-and-studio/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-74458.jpg",
+      "sha256": "c4ba095ff22336097cfb21f618a3d3a9b8e01dac5eebfd0d995079515b2f6a02",
+      "status": "READY",
+      "pixelSha256": "2a4098132f0816a12d34ee8fc0a8c6813e5e9814e1d679ca50d6f68d1279d403",
+      "dhash": 14036165028102290480,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-531286",
+      "imageId": "531286",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 531286,
+        "license": 4,
+        "flickr_url": "http://farm8.staticflickr.com/7121/8151674163_6e1ccf5dd0_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000531286.jpg",
+        "date_captured": "2013-11-17 00:41:57",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9551796874999999,
+            0.5582083333333333,
+            0.044546874999999986,
+            0.03699999999999992
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9508671875000001,
+            0.49327083333333327,
+            0.04592187499999989,
+            0.038833333333333386
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8797265624999999,
+            0.4120520833333333,
+            0.04851562500000006,
+            0.04081250000000003
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000531286.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "talber",
+      "authorUrl": "https://www.flickr.com/photos/thisistravis/",
+      "landingURL": "https://www.flickr.com/photos/thisistravis/8151674163/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/thisistravis/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-531286.jpg",
+      "sha256": "82c124c42e88dc25209d48881ab5eb9cddba6b80358c96eed94177995c69deae",
+      "status": "READY",
+      "pixelSha256": "9b5c6ae0e2c654d8928ce1ac8aeee04a396d440e628e7428d8e80303ebb575b5",
+      "dhash": 12449411189019673828,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-331386",
+      "imageId": "331386",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 331386,
+        "license": 4,
+        "flickr_url": "http://farm9.staticflickr.com/8462/7939713248_f34a420d28_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000331386.jpg",
+        "date_captured": "2013-11-16 18:09:00",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6985390625,
+            0.26425058548009367,
+            0.047140624999999936,
+            0.035339578454332554
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.71296875,
+            0.2800468384074941,
+            0.08509374999999997,
+            0.06009367681498831
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000331386.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [
+        "air_conditioner"
+      ],
+      "author": "Elsie esq.",
+      "authorUrl": "https://www.flickr.com/photos/elsie/",
+      "landingURL": "https://www.flickr.com/photos/elsie/7939713248/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/elsie/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-331386.jpg",
+      "sha256": "dfeb74a982a9d78ce9d8613b4a4051700d06002fe510748220bbb6a0aef0de22",
+      "status": "READY",
+      "pixelSha256": "4e7fbb79e9b3b5c4ea6ce0b760fb4db3ba8cc883d3167f4b77ab633203d815b9",
+      "dhash": 3155549014899124677,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-126260",
+      "imageId": "126260",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 126260,
+        "license": 4,
+        "flickr_url": "http://farm6.staticflickr.com/5326/9050833214_e715e8dc76_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000126260.jpg",
+        "date_captured": "2013-11-17 03:33:35",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8595859375,
+            0.4871374764595104,
+            0.0339218750000001,
+            0.02384180790960455
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000126260.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Florida Keys History Center-Monroe County Public L",
+      "authorUrl": "https://www.flickr.com/photos/keyslibraries/",
+      "landingURL": "https://www.flickr.com/photos/keyslibraries/9050833214/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/keyslibraries/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-126260.jpg",
+      "sha256": "85f0e41f1424b0fbecf5267553ccecf53ff00fef02b5216e97b04fdf1dcdb1d6",
+      "status": "READY",
+      "pixelSha256": "9368d2789d69e357e55e098fe023ce0cdca763646d05a3b4c0a9bbdbab9a9a91",
+      "dhash": 16428979825068044400,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-571174",
+      "imageId": "571174",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 571174,
+        "license": 4,
+        "flickr_url": "http://farm6.staticflickr.com/5252/5549980690_2863c758b2_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000571174.jpg",
+        "date_captured": "2013-11-20 04:18:14",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.3025,
+            0.7922874999999999,
+            0.03986666666666672,
+            0.05357499999999993
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9106000000000001,
+            0.6705625000000001,
+            0.031199999999999894,
+            0.02642499999999992
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.18695833333333334,
+            0.803325,
+            0.03181666666666666,
+            0.04404999999999992
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.718125,
+            0.6735375,
+            0.037283333333333335,
+            0.04987499999999989
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000571174.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Lel4nd",
+      "authorUrl": "https://www.flickr.com/photos/lel4nd/",
+      "landingURL": "https://www.flickr.com/photos/lel4nd/5549980690/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/lel4nd/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-571174.jpg",
+      "sha256": "c3241e8ec97155e3285086bda29077d3d0ec70b43bf24351d36589cb5c3110e3",
+      "status": "READY",
+      "pixelSha256": "0824939e7a8a425d0451d87584bedb3293bd04e8140b95dbfba0e7e0a965086a",
+      "dhash": 16162378153331995670,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-87363",
+      "imageId": "87363",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 87363,
+        "license": 4,
+        "flickr_url": "http://farm9.staticflickr.com/8446/7783697820_d9c411621a_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000087363.jpg",
+        "date_captured": "2013-11-14 20:59:30",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8678750000000001,
+            0.5872365339578455,
+            0.05624999999999991,
+            0.12463700234192032
+          ]
+        },
+        {
+          "className": "refrigerator",
+          "xywh": [
+            0.6383671874999999,
+            0.5666042154566745,
+            0.10007812500000002,
+            0.3201405152224825
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000087363.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "LakeMartinVoice",
+      "authorUrl": "https://www.flickr.com/photos/lakemartinvoice/",
+      "landingURL": "https://www.flickr.com/photos/lakemartinvoice/7783697820/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/lakemartinvoice/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-87363.jpg",
+      "sha256": "ee5f062231fff1486f59640097cd97dacd4c7cd108a575b4a921a0f6a0cab4d4",
+      "status": "READY",
+      "pixelSha256": "caa3ca0010c1fad5b1ec7362c5699c9545372fa8ebef62de9fb236edc65253d8",
+      "dhash": 16331115243784292492,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-334850",
+      "imageId": "334850",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 334850,
+        "license": 5,
+        "flickr_url": "http://farm4.staticflickr.com/3709/9787067463_c1d23f4cf1_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000334850.jpg",
+        "date_captured": "2013-11-18 07:58:51",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8869270833333334,
+            0.22421875,
+            0.04110416666666672,
+            0.01584374999999999
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7474375,
+            0.22461718750000004,
+            0.039708333333333234,
+            0.018703124999999987
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9742291666666667,
+            0.22058593750000002,
+            0.0425416666666667,
+            0.016890624999999992
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.83240625,
+            0.221234375,
+            0.04314583333333344,
+            0.021156249999999988
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000334850.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "surtr",
+      "authorUrl": "https://www.flickr.com/photos/surtr/",
+      "landingURL": "https://www.flickr.com/photos/surtr/9787067463/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/surtr/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-334850.jpg",
+      "sha256": "d1f88c02ac2bf0eab85e6cb09869933878a445b0c81093d0522df9aaec434207",
+      "status": "READY",
+      "pixelSha256": "fc7d23736735f66fec365a89f6a8225b9a449882ca4bd1bd0e51fd392bcc061b",
+      "dhash": 252943930729129510,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-210424",
+      "imageId": "210424",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 210424,
+        "license": 4,
+        "flickr_url": "http://farm8.staticflickr.com/7122/7713645242_831d1854b6_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000210424.jpg",
+        "date_captured": "2013-11-16 21:14:29",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9052578125,
+            0.09408665105386416,
+            0.028078124999999954,
+            0.03622950819672133
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7125546875000001,
+            0.24935597189695552,
+            0.024609375000000044,
+            0.033091334894613605
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.717421875,
+            0.04217798594847775,
+            0.029906250000000023,
+            0.0361592505854801
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6240234375,
+            0.23467213114754099,
+            0.029984374999999952,
+            0.038477751756440304
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000210424.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "WarmSleepy",
+      "authorUrl": "https://www.flickr.com/photos/timothykrause/",
+      "landingURL": "https://www.flickr.com/photos/timothykrause/7713645242/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/timothykrause/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-210424.jpg",
+      "sha256": "38a66a7714994eb5071363ecebe85fb1dd166ed8c3be8080e389520b4f2955e3",
+      "status": "READY",
+      "pixelSha256": "9c8cb83bc06c22dbd25e9c043a7f72f8792d91bffbad3fb1ee2039ba445e0dc4",
+      "dhash": 18192513982352544579,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-336414",
+      "imageId": "336414",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 336414,
+        "license": 5,
+        "flickr_url": "http://farm9.staticflickr.com/8120/8679581279_b6e427be04_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000336414.jpg",
+        "date_captured": "2013-11-18 21:09:08",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.2775234375,
+            0.23333723653395785,
+            0.03829687500000001,
+            0.06461358313817328
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000336414.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "( Waiting for ) Godot",
+      "authorUrl": "https://www.flickr.com/photos/rickroma78/",
+      "landingURL": "https://www.flickr.com/photos/rickroma78/8679581279/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/rickroma78/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-336414.jpg",
+      "sha256": "5a26df038e4f46227a515d06577e7acb8f9d8f59955c9680098fbafa6611eb4e",
+      "status": "READY",
+      "pixelSha256": "c2c464203a894a1e165d6f540a72f49a232cfe47e1f83eac064425f79e7f8459",
+      "dhash": 1101157704251841972,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-144994",
+      "imageId": "144994",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 144994,
+        "license": 4,
+        "flickr_url": "http://farm9.staticflickr.com/8252/8458586938_aeaaafdc60_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000144994.jpg",
+        "date_captured": "2013-11-16 23:27:12",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.716421875,
+            0.2009270833333333,
+            0.0461562499999999,
+            0.0571875
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000144994.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Mr MPD",
+      "authorUrl": "https://www.flickr.com/photos/pics-by-mpd/",
+      "landingURL": "https://www.flickr.com/photos/pics-by-mpd/8458586938/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/pics-by-mpd/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-144994.jpg",
+      "sha256": "06b6895f0f57f77aede6d546e9c85a8f7479142a4afee87c989e4b5b13305dd4",
+      "status": "READY",
+      "pixelSha256": "977b1f792d35b35f5e9419f4902e95b1747ded5005e7bb1e4bb4fa38c1b5ce60",
+      "dhash": 2599696120755595062,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-469197",
+      "imageId": "469197",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 469197,
+        "license": 4,
+        "flickr_url": "http://farm2.staticflickr.com/1145/953463944_be7599a042_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000469197.jpg",
+        "date_captured": "2013-11-17 03:34:29",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7939252336448598,
+            0.6437968749999999,
+            0.03672897196261693,
+            0.02678124999999998
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7850467289719626,
+            0.51228125,
+            0.02532710280373829,
+            0.02256250000000004
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9103855140186917,
+            0.54928125,
+            0.03259345794392532,
+            0.019500000000000073
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000469197.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "yoppy",
+      "authorUrl": "https://www.flickr.com/photos/spilt-milk/",
+      "landingURL": "https://www.flickr.com/photos/spilt-milk/953463944/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/spilt-milk/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-469197.jpg",
+      "sha256": "df4021e6cb493b132b443d48b159c5bed44610855e665b123d125dc2f61360ad",
+      "status": "READY",
+      "pixelSha256": "a025d51131f34091a935d19152bda17c4fb9afc7d9a85d18990cf0aba05a2ea3",
+      "dhash": 2814770983347536870,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-441943",
+      "imageId": "441943",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 441943,
+        "license": 4,
+        "flickr_url": "http://farm6.staticflickr.com/5041/5349902658_ecc53c0c41_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000441943.jpg",
+        "date_captured": "2013-11-17 04:32:38",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.825375,
+            0.2681527777777778,
+            0.028999999999999915,
+            0.04163888888888889
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000441943.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "dislokated",
+      "authorUrl": "https://www.flickr.com/photos/dislokated/",
+      "landingURL": "https://www.flickr.com/photos/dislokated/5349902658/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/dislokated/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-441943.jpg",
+      "sha256": "43863aa1be795dd98b7b152e4c4f36d9c529f522d743d237d27a305d5deb0f98",
+      "status": "READY",
+      "pixelSha256": "3e2eab10e3e00e5b432733579e408293d11ef712568ef6bb5e19a6bb6c2cbacd",
+      "dhash": 7298191310662637459,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-439356",
+      "imageId": "439356",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 439356,
+        "license": 4,
+        "flickr_url": "http://farm1.staticflickr.com/45/148866138_92cbcf993a_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000439356.jpg",
+        "date_captured": "2013-11-17 07:17:24",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.08835000000000001,
+            0.70448,
+            0.01346,
+            0.014613333333333367
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.29091,
+            0.9790266666666668,
+            0.014820000000000055,
+            0.013840000000000074
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.87688,
+            0.8497466666666665,
+            0.06719999999999993,
+            0.03400000000000003
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.18775,
+            0.7278800000000001,
+            0.012500000000000011,
+            0.011546666666666594
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.32556,
+            0.9642266666666668,
+            0.007959999999999967,
+            0.012240000000000029
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.38411,
+            0.9687733333333333,
+            0.011700000000000044,
+            0.013759999999999994
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.051910000000000005,
+            0.6965733333333333,
+            0.013899999999999996,
+            0.01538666666666666
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6046,
+            0.9123066666666667,
+            0.012880000000000003,
+            0.016933333333333245
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000439356.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "urban_data",
+      "authorUrl": "https://www.flickr.com/photos/urban_data/",
+      "landingURL": "https://www.flickr.com/photos/urban_data/148866138/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/urban_data/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-439356.jpg",
+      "sha256": "4865d5ec1a51be578ca0136db99381f5e7f5b835b79af4f8c682d39fe6f4696e",
+      "status": "READY",
+      "pixelSha256": "a332dec42d3624d79197568582a46a6419d8b46f7e3175550261b68234ec2a27",
+      "dhash": 3693739821079783116,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-94792",
+      "imageId": "94792",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 94792,
+        "license": 4,
+        "flickr_url": "http://farm1.staticflickr.com/35/93252927_d5c065502e_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000094792.jpg",
+        "date_captured": "2013-11-17 07:21:17",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.39794999999999997,
+            0.9354533333333334,
+            0.03202000000000005,
+            0.04269333333333325
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000094792.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "urban_data",
+      "authorUrl": "https://www.flickr.com/photos/urban_data/",
+      "landingURL": "https://www.flickr.com/photos/urban_data/93252927/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/urban_data/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-94792.jpg",
+      "sha256": "10b4e25c640531e10863620efecf7fcfa78188ad546ef204d6ac531d7d53d6aa",
+      "status": "READY",
+      "pixelSha256": "693a7cd39f74ea9bf337221d548575405d04414badd446671d274ed987004a0d",
+      "dhash": 10474030266288007404,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-241974",
+      "imageId": "241974",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 241974,
+        "license": 4,
+        "flickr_url": "http://farm1.staticflickr.com/53/129125534_94d54bdd48_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000241974.jpg",
+        "date_captured": "2013-11-17 10:18:02",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.10931000000000002,
+            0.91764,
+            0.03846000000000001,
+            0.032293333333333285
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9883099999999999,
+            0.45292,
+            0.022299999999999986,
+            0.027706666666666657
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8841100000000001,
+            0.73952,
+            0.021139999999999937,
+            0.019146666666666645
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.7122900000000001,
+            0.9471866666666668,
+            0.013660000000000005,
+            0.020506666666666673
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000241974.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "urban_data",
+      "authorUrl": "https://www.flickr.com/photos/urban_data/",
+      "landingURL": "https://www.flickr.com/photos/urban_data/129125534/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/urban_data/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-241974.jpg",
+      "sha256": "d5dd4915ec49408d8ee12dd0532f35510866d3845cd737094041433b5760d94a",
+      "status": "READY",
+      "pixelSha256": "5ea0093117491cf149815efa89152192708edef12a83a79450e3ca93d6a21cb7",
+      "dhash": 11013778043054728732,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-154060",
+      "imageId": "154060",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 154060,
+        "license": 5,
+        "flickr_url": "http://farm9.staticflickr.com/8300/7865492872_34d3e4cc7b_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000154060.jpg",
+        "date_captured": "2013-11-16 20:24:51",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9768437500000001,
+            0.3905620608899298,
+            0.02287499999999998,
+            0.021592505854800992
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9041328125000001,
+            0.18307962529274005,
+            0.021703124999999934,
+            0.0235831381733021
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.9112656249999999,
+            0.3935831381733021,
+            0.021187499999999915,
+            0.01948477751756439
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000154060.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Elvert Barnes",
+      "authorUrl": "https://www.flickr.com/photos/perspective/",
+      "landingURL": "https://www.flickr.com/photos/perspective/7865492872/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/perspective/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-154060.jpg",
+      "sha256": "e960c25aa47b3c976ae4c9fa2fbcc3bcbf983bc57849b0fb387eda5c337b489e",
+      "status": "READY",
+      "pixelSha256": "4e528a833d26ff558e76c243d015084f0b7bb55d0c2860b61ac45658f5a39d4c",
+      "dhash": 16271096771960416223,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-223870",
+      "imageId": "223870",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 223870,
+        "license": 4,
+        "flickr_url": "http://farm1.staticflickr.com/31/49865452_23ebce8c56_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000223870.jpg",
+        "date_captured": "2013-11-16 22:24:35",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.682271662763466,
+            0.4727265625,
+            0.029367681498829068,
+            0.013046875000000013
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.11759953161592507,
+            0.503484375,
+            0.010374707259953153,
+            0.0051874999999999005
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.8246370023419204,
+            0.4960234375,
+            0.021170960187353538,
+            0.012328125000000023
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6339461358313817,
+            0.40998437499999996,
+            0.020398126463700317,
+            0.011031250000000048
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6571077283372365,
+            0.5120390625,
+            0.021334894613583177,
+            0.00992187500000008
+          ]
+        },
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6889110070257611,
+            0.5095546875,
+            0.025784543325527043,
+            0.010515625000000028
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000223870.jpg",
+      "license": "CC BY 2.0",
+      "licenseId": 4,
+      "sourceNotExhaustiveClasses": [],
+      "author": "Elvert Barnes",
+      "authorUrl": "https://www.flickr.com/photos/perspective/",
+      "landingURL": "https://www.flickr.com/photos/perspective/49865452/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/perspective/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-223870.jpg",
+      "sha256": "eab68dd4348157d446154a4515bc59bc2056eb3795b07b125635a610c679fe0a",
+      "status": "READY",
+      "pixelSha256": "abd8f57185e9aca07f8ed0ee0b0993e7eaa1f6838709b81239d69b991d05cdfa",
+      "dhash": 9767968999319990842,
+      "boxesFixed": 0
+    },
+    {
+      "id": "coco-222006",
+      "imageId": "222006",
+      "sourceId": "coco-lvis-2017",
+      "imageMetadata": {
+        "id": 222006,
+        "license": 5,
+        "flickr_url": "http://farm4.staticflickr.com/3611/3548670804_55a5299eb1_z.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000222006.jpg",
+        "date_captured": "2013-11-16 21:33:18",
+        "sourceSplit": "train"
+      },
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.86503125,
+            0.5378229166666666,
+            0.024624999999999897,
+            0.033062499999999995
+          ]
+        }
+      ],
+      "negative": false,
+      "s3Bucket": "images.cocodataset.org",
+      "s3Key": "train2017/000000222006.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseId": 5,
+      "sourceNotExhaustiveClasses": [],
+      "author": "In memoriam afiler",
+      "authorUrl": "https://www.flickr.com/photos/afiler/",
+      "landingURL": "https://www.flickr.com/photos/afiler/3548670804/",
+      "lineage": "flickr-creator-https://www.flickr.com/photos/afiler/",
+      "reviewStatus": "ALL_CLASS_VISUAL_QA_REQUIRED",
+      "rightsStatus": "PER_IMAGE_ATTRIBUTION_LICENSE_MATCH",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/v2-recovery-20261206/lvis-ac-training/images/coco-222006.jpg",
+      "sha256": "adda86c129760a1d8cd3e119b0bcee4ae3495085c114f0ddb25f468a6c26172a",
+      "status": "READY",
+      "pixelSha256": "07f434bc7d677169f721f0c59cc26b91ffbf2e04b717cd5cbce660608e52d3ab",
+      "dhash": 13900607463473823872,
+      "boxesFixed": 0
+    }
+  ],
+  "attributionEvidence": [
+    {
+      "id": "coco-403385",
+      "photoId": "3768289025",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/tracyhunter/3768289025/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Tracy Hunter",
+        "author_url": "https://www.flickr.com/photos/tracyhunter/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/tracyhunter/3768289025/",
+        "title": "old  bathroom "
+      }
+    },
+    {
+      "id": "coco-319935",
+      "photoId": "3542980344",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/portobaytrade/3542980344/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "PortoBay Trade",
+        "author_url": "https://www.flickr.com/photos/portobaytrade/",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "license_id": "6",
+        "web_page": "https://www.flickr.com/photos/portobaytrade/3542980344/",
+        "title": "hotel PORTOBAY BÚZIOS . Royal Suite"
+      }
+    },
+    {
+      "id": "coco-293071",
+      "photoId": "466347034",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/deadling/466347034/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Eric__I_E",
+        "author_url": "https://www.flickr.com/photos/deadling/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/deadling/466347034/",
+        "title": "All American Fire Hydrant"
+      }
+    },
+    {
+      "id": "coco-559166",
+      "photoId": "5226254243",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/klausnahr/5226254243/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "KlausNahr",
+        "author_url": "https://www.flickr.com/photos/klausnahr/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/klausnahr/5226254243/",
+        "title": "3092 Hong Kong - Red Fire Hydrant and Red Bentley"
+      }
+    },
+    {
+      "id": "coco-60018",
+      "photoId": "201042697",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/lhoon/201042697/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "LHOON",
+        "author_url": "https://www.flickr.com/photos/lhoon/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/lhoon/201042697/",
+        "title": "Pennsylvania street signs at Catawissa"
+      }
+    },
+    {
+      "id": "coco-561753",
+      "photoId": "9213565862",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/jcapaldi/9213565862/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Jim, the Photographer",
+        "author_url": "https://www.flickr.com/photos/jcapaldi/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/jcapaldi/9213565862/",
+        "title": "Springfield Republican Party Elephant"
+      }
+    },
+    {
+      "id": "coco-117796",
+      "photoId": "8120672191",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/85622685@N08/8120672191/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Claire Cook44",
+        "author_url": "https://www.flickr.com/photos/85622685@N08/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/85622685@N08/8120672191/",
+        "title": "Rainy Day on 5th ave"
+      }
+    },
+    {
+      "id": "coco-318415",
+      "photoId": "3352407484",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/ben_on_the_move/3352407484/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "ben_osteen",
+        "author_url": "https://www.flickr.com/photos/ben_on_the_move/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/ben_on_the_move/3352407484/",
+        "title": "East Street sign"
+      }
+    },
+    {
+      "id": "coco-16977",
+      "photoId": "6528937031",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-493774",
+      "photoId": "6126332935",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-329217",
+      "photoId": "9459088837",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-381463",
+      "photoId": "9691880343",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/pasa/9691880343/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "pasa47",
+        "author_url": "https://www.flickr.com/photos/pasa/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/pasa/9691880343/",
+        "title": "By Bus or By Train"
+      }
+    },
+    {
+      "id": "coco-496411",
+      "photoId": "5591323898",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/pasa/5591323898/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "pasa47",
+        "author_url": "https://www.flickr.com/photos/pasa/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/pasa/5591323898/",
+        "title": "Stop Sign on Arsenal"
+      }
+    },
+    {
+      "id": "coco-66239",
+      "photoId": "6845992970",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/pasa/6845992970/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "pasa47",
+        "author_url": "https://www.flickr.com/photos/pasa/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/pasa/6845992970/",
+        "title": "Stop Sign in Honolulu"
+      }
+    },
+    {
+      "id": "coco-532976",
+      "photoId": "7891765754",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/pasa/7891765754/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "pasa47",
+        "author_url": "https://www.flickr.com/photos/pasa/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/pasa/7891765754/",
+        "title": "Food Truck Row"
+      }
+    },
+    {
+      "id": "coco-74458",
+      "photoId": "5247396945",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/sdr-loft-and-studio/5247396945/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "edgecrook",
+        "author_url": "https://www.flickr.com/photos/sdr-loft-and-studio/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/sdr-loft-and-studio/5247396945/",
+        "title": "SDR room Studio"
+      }
+    },
+    {
+      "id": "coco-531286",
+      "photoId": "8151674163",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/thisistravis/8151674163/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "talber",
+        "author_url": "https://www.flickr.com/photos/thisistravis/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/thisistravis/8151674163/",
+        "title": "Twitter bus? It ran down Cabrerra."
+      }
+    },
+    {
+      "id": "coco-331386",
+      "photoId": "7939713248",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/elsie/7939713248/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Elsie esq.",
+        "author_url": "https://www.flickr.com/photos/elsie/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/elsie/7939713248/",
+        "title": "Bending bendy bus 2"
+      }
+    },
+    {
+      "id": "coco-34930",
+      "photoId": "6279011435",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/alifetale/6279011435/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "生活童話",
+        "author_url": "https://www.flickr.com/photos/alifetale/",
+        "license": "All Rights Reserved",
+        "license_url": null,
+        "license_id": 0,
+        "web_page": "https://www.flickr.com/photos/alifetale/6279011435/",
+        "title": "umbrella_coat3"
+      }
+    },
+    {
+      "id": "coco-261471",
+      "photoId": "9530400409",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-152333",
+      "photoId": "8340160231",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/viriyincy/8340160231/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Oran Viriyincy",
+        "author_url": "https://www.flickr.com/photos/viriyincy/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/viriyincy/8340160231/",
+        "title": "M23 Crosstown"
+      }
+    },
+    {
+      "id": "coco-126260",
+      "photoId": "9050833214",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/keyslibraries/9050833214/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Florida Keys History Center-Monroe County Public L",
+        "author_url": "https://www.flickr.com/photos/keyslibraries/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/keyslibraries/9050833214/",
+        "title": "MM00038097x"
+      }
+    },
+    {
+      "id": "coco-458390",
+      "photoId": "3594153811",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-125184",
+      "photoId": "2926346764",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-571174",
+      "photoId": "5549980690",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/lel4nd/5549980690/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Lel4nd",
+        "author_url": "https://www.flickr.com/photos/lel4nd/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/lel4nd/5549980690/",
+        "title": "Skateboarding"
+      }
+    },
+    {
+      "id": "coco-87363",
+      "photoId": "7783697820",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/lakemartinvoice/7783697820/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "LakeMartinVoice",
+        "author_url": "https://www.flickr.com/photos/lakemartinvoice/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/lakemartinvoice/7783697820/",
+        "title": "650 Cedar Drive on Lake Martin - 18"
+      }
+    },
+    {
+      "id": "coco-334850",
+      "photoId": "9787067463",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/surtr/9787067463/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "surtr",
+        "author_url": "https://www.flickr.com/photos/surtr/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/surtr/9787067463/",
+        "title": "Girl in Rain"
+      }
+    },
+    {
+      "id": "coco-210424",
+      "photoId": "7713645242",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/timothykrause/7713645242/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "WarmSleepy",
+        "author_url": "https://www.flickr.com/photos/timothykrause/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/timothykrause/7713645242/",
+        "title": "Staying cool"
+      }
+    },
+    {
+      "id": "coco-336414",
+      "photoId": "8679581279",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/rickroma78/8679581279/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "( Waiting for ) Godot",
+        "author_url": "https://www.flickr.com/photos/rickroma78/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/rickroma78/8679581279/",
+        "title": ""
+      }
+    },
+    {
+      "id": "coco-144994",
+      "photoId": "8458586938",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/pics-by-mpd/8458586938/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Mr MPD",
+        "author_url": "https://www.flickr.com/photos/pics-by-mpd/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/pics-by-mpd/8458586938/",
+        "title": "YN53 RZE at Dyke Road, Brighton"
+      }
+    },
+    {
+      "id": "coco-421432",
+      "photoId": "8731516646",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://identity.flickr.com/login?redir=https%3A%2F%2Fwww.flickr.com%2Fphoto.gne%3Frb%3D1%26id%3D8731516646",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-469197",
+      "photoId": "953463944",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/spilt-milk/953463944/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "yoppy",
+        "author_url": "https://www.flickr.com/photos/spilt-milk/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/spilt-milk/953463944/",
+        "title": "a cat in grass"
+      }
+    },
+    {
+      "id": "coco-59110",
+      "photoId": "266405918",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos///",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-441943",
+      "photoId": "5349902658",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/dislokated/5349902658/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "dislokated",
+        "author_url": "https://www.flickr.com/photos/dislokated/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/dislokated/5349902658/",
+        "title": "DSC01625"
+      }
+    },
+    {
+      "id": "coco-439356",
+      "photoId": "148866138",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/urban_data/148866138/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "urban_data",
+        "author_url": "https://www.flickr.com/photos/urban_data/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/urban_data/148866138/",
+        "title": "cross @lower_east"
+      }
+    },
+    {
+      "id": "coco-94792",
+      "photoId": "93252927",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/urban_data/93252927/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "urban_data",
+        "author_url": "https://www.flickr.com/photos/urban_data/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/urban_data/93252927/",
+        "title": "brooklyn rezoning creativity"
+      }
+    },
+    {
+      "id": "coco-241974",
+      "photoId": "129125534",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/urban_data/129125534/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "urban_data",
+        "author_url": "https://www.flickr.com/photos/urban_data/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/urban_data/129125534/",
+        "title": "Stop!"
+      }
+    },
+    {
+      "id": "coco-341440",
+      "photoId": "9234596369",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/punktoad/9234596369/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "PunkToad",
+        "author_url": "https://www.flickr.com/photos/punktoad/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/punktoad/9234596369/",
+        "title": "Boat With No Name"
+      }
+    },
+    {
+      "id": "coco-154060",
+      "photoId": "7865492872",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/perspective/7865492872/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Elvert Barnes",
+        "author_url": "https://www.flickr.com/photos/perspective/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/perspective/7865492872/",
+        "title": "39.OpenHouse.StElizabeths.East.SE.WDC.25August2012"
+      }
+    },
+    {
+      "id": "coco-390288",
+      "photoId": "5647631386",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://identity.flickr.com/login?redir=https%3A%2F%2Fwww.flickr.com%2Fphoto.gne%3Frb%3D1%26id%3D5647631386",
+      "oembedHttpStatus": 404,
+      "status": "UNRESOLVED",
+      "errorType": "HTTPError"
+    },
+    {
+      "id": "coco-223870",
+      "photoId": "49865452",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/perspective/49865452/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "Elvert Barnes",
+        "author_url": "https://www.flickr.com/photos/perspective/",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "license_id": "4",
+        "web_page": "https://www.flickr.com/photos/perspective/49865452/",
+        "title": "FireHydrant.LoganCircle.NW.WDC.4oct05"
+      }
+    },
+    {
+      "id": "coco-222006",
+      "photoId": "3548670804",
+      "pageHttpStatus": 200,
+      "canonicalUrl": "https://www.flickr.com/photos/afiler/3548670804/",
+      "oembedHttpStatus": 200,
+      "status": "PUBLIC_ATTRIBUTION_VERIFIED",
+      "attribution": {
+        "author_name": "In memoriam afiler",
+        "author_url": "https://www.flickr.com/photos/afiler/",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "license_id": "5",
+        "web_page": "https://www.flickr.com/photos/afiler/3548670804/",
+        "title": "Dazey, North Dakota"
+      }
+    }
+  ],
+  "failures": [
+    {
+      "id": "coco-152333",
+      "classification": "EXCLUDED",
+      "reason": "BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY,BOX_OUT_OF_BOUNDS_OR_TINY"
+    },
+    {
+      "id": "coco-341440",
+      "classification": "EXCLUDED",
+      "reason": "BOX_OUT_OF_BOUNDS_OR_TINY"
+    }
+  ],
+  "modelInferencePerformed": false
+}

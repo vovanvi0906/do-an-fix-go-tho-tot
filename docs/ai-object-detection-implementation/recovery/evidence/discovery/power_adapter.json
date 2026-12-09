@@ -1,0 +1,49 @@
+{
+  "className": "power_adapter",
+  "query": "power adapter",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Adapter",
+      "url": "https://universe.roboflow.com/poppap/adapter-wbsls",
+      "type": "object-detection",
+      "classes": [
+        "20W",
+        "Adapter"
+      ],
+      "classCount": 2,
+      "images": 30,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "adapter",
+      "url": "https://universe.roboflow.com/achu-tfokq/adapter-zoeoh",
+      "type": "object-detection",
+      "classes": [
+        "adapter"
+      ],
+      "classCount": 1,
+      "images": 25,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "adapter",
+      "url": "https://universe.roboflow.com/adapter/adapter-czrqz",
+      "type": "object-detection",
+      "classes": [
+        "adapter"
+      ],
+      "classCount": 1,
+      "images": 90,
+      "description": null,
+      "license": "MIT",
+      "latestVersion": 2
+    }
+  ]
+}

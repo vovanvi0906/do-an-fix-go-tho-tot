@@ -1,0 +1,166 @@
+{
+  "selectedRun": "best.pt",
+  "validationComparison": [
+    {
+      "run": "fixgo-mc10-stage1-v1",
+      "macroAP50": 0.633,
+      "macroAP5095": 0.4018,
+      "thr": 0.3,
+      "microP": 0.6429,
+      "microR": 0.5714,
+      "macroF1": 0.6228,
+      "valNegFPI": 10
+    },
+    {
+      "run": "fixgo-mc10-stage2-v1",
+      "macroAP50": 0.6699,
+      "macroAP5095": 0.4452,
+      "thr": 0.3,
+      "microP": 0.6261,
+      "microR": 0.6081,
+      "macroF1": 0.6284,
+      "valNegFPI": 15
+    },
+    {
+      "run": "best.pt",
+      "macroAP50": 0.6712,
+      "macroAP5095": 0.4705,
+      "thr": 0.35,
+      "microP": 0.7282,
+      "microR": 0.622,
+      "macroF1": 0.6865,
+      "valNegFPI": 10
+    },
+    {
+      "run": "last.pt",
+      "macroAP50": 0.6712,
+      "macroAP5095": 0.4705,
+      "thr": 0.35,
+      "microP": 0.7282,
+      "microR": 0.622,
+      "macroF1": 0.6865,
+      "valNegFPI": 10
+    }
+  ],
+  "trainingLossCurve": {
+    "epochsCompleted": 45,
+    "durationHours": 0.5761,
+    "milestones": [
+      {
+        "epoch": 1.0,
+        "train/box_loss": 1.03619,
+        "train/cls_loss": 1.26185,
+        "train/dfl_loss": 1.29518,
+        "val/box_loss": 1.18502,
+        "val/cls_loss": 1.57299,
+        "val/dfl_loss": 1.37978,
+        "metrics/mAP50(B)": 0.61092,
+        "metrics/mAP50-95(B)": 0.40824
+      },
+      {
+        "epoch": 15.0,
+        "train/box_loss": 0.83242,
+        "train/cls_loss": 0.81487,
+        "train/dfl_loss": 1.12234,
+        "val/box_loss": 1.14497,
+        "val/cls_loss": 1.39064,
+        "val/dfl_loss": 1.35744,
+        "metrics/mAP50(B)": 0.6539,
+        "metrics/mAP50-95(B)": 0.448
+      },
+      {
+        "epoch": 30.0,
+        "train/box_loss": 0.66841,
+        "train/cls_loss": 0.54979,
+        "train/dfl_loss": 1.00982,
+        "val/box_loss": 1.1062,
+        "val/cls_loss": 1.38113,
+        "val/dfl_loss": 1.34359,
+        "metrics/mAP50(B)": 0.65689,
+        "metrics/mAP50-95(B)": 0.46027
+      },
+      {
+        "epoch": 45.0,
+        "train/box_loss": 0.57274,
+        "train/cls_loss": 0.44834,
+        "train/dfl_loss": 0.95296,
+        "val/box_loss": 1.08158,
+        "val/cls_loss": 1.36122,
+        "val/dfl_loss": 1.34211,
+        "metrics/mAP50(B)": 0.66865,
+        "metrics/mAP50-95(B)": 0.47557
+      }
+    ]
+  },
+  "trainImagesPerClass": {
+    "air_conditioner": 175,
+    "blender": 314,
+    "ceiling_fan": 318,
+    "faucet": 457,
+    "microwave": 338,
+    "power_outlet": 350,
+    "refrigerator": 327,
+    "sink": 436,
+    "toilet": 327,
+    "washing_machine": 233
+  },
+  "trainInstancesPerClass": {
+    "washing_machine": 483,
+    "refrigerator": 421,
+    "microwave": 380,
+    "ceiling_fan": 362,
+    "toilet": 435,
+    "sink": 710,
+    "faucet": 795,
+    "blender": 421,
+    "air_conditioner": 199,
+    "power_outlet": 557
+  },
+  "scaleRecall": {
+    "faucet:large": "0/1 (0.0%)",
+    "faucet:medium": "10/20 (50.0%)",
+    "faucet:small": "80/147 (54.4%)",
+    "power_outlet:large": "13/17 (76.5%)",
+    "power_outlet:medium": "7/11 (63.6%)",
+    "power_outlet:small": "15/90 (16.7%)",
+    "refrigerator:large": "44/64 (68.8%)",
+    "refrigerator:medium": "7/23 (30.4%)",
+    "refrigerator:small": "1/3 (33.3%)",
+    "sink:large": "19/31 (61.3%)",
+    "sink:medium": "50/76 (65.8%)",
+    "sink:small": "19/47 (40.4%)"
+  },
+  "overallScaleRecall": {
+    "small": "143/349",
+    "medium": "197/304",
+    "large": "287/355"
+  },
+  "weakBySourceRecall": {
+    "faucet:coco": "87/161 (54.0%)",
+    "faucet:openimages": "3/7 (42.9%)",
+    "power_outlet:coco": "15/92 (16.3%)",
+    "power_outlet:openimages": "14/18 (77.8%)",
+    "power_outlet:roboflow": "6/8 (75.0%)",
+    "refrigerator:coco": "49/85 (57.6%)",
+    "refrigerator:openimages": "3/5 (60.0%)",
+    "sink:coco": "86/150 (57.3%)",
+    "sink:openimages": "2/4 (50.0%)"
+  },
+  "weakFnRootCauses": {
+    "power_outlet:completely_missed": 66,
+    "faucet:completely_missed": 39,
+    "refrigerator:completely_missed": 28,
+    "sink:completely_missed": 27,
+    "sink:localization_iou_lt_05": 27,
+    "faucet:below_threshold_confidence": 22,
+    "faucet:localization_iou_lt_05": 17,
+    "power_outlet:below_threshold_confidence": 16,
+    "sink:below_threshold_confidence": 10,
+    "refrigerator:below_threshold_confidence": 6,
+    "refrigerator:localization_iou_lt_05": 2,
+    "sink:confused_with:faucet": 2,
+    "power_outlet:localization_iou_lt_05": 1,
+    "refrigerator:confused_with:microwave": 1,
+    "refrigerator:confused_with:washing_machine": 1
+  }
+}

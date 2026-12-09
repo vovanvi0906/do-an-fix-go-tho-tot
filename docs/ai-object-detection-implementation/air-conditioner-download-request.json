@@ -1,0 +1,29 @@
+{
+  "id": "air",
+  "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp/dataset/1",
+  "workspace": "sut-nzvsb",
+  "project": "air-conditioner-q7pxp",
+  "datasetVersion": 1,
+  "publishedLicense": "CC BY 4.0",
+  "reportedImageCount": 254,
+  "annotationType": "Object Detection",
+  "sourceClasses": [
+    "air conditioner"
+  ],
+  "classMapping": {
+    "CASSETTE TYPE": "air_conditioner",
+    "CELLING TYPE": "air_conditioner",
+    "ROOM AIR": "air_conditioner"
+  },
+  "licenseReviewed": true,
+  "mappingReviewed": true,
+  "annotationCompletenessReviewed": false,
+  "approved": true,
+  "downloadedImageCount": null,
+  "validUniqueImageCount": null,
+  "sourceChecksum": null,
+  "downloadDate": null,
+  "knownAugmentation": "222 train/20 val/12 test; outputs per training example3; not254independent originals",
+  "status": "APPROVED_FOR_DOWNLOAD_NOT_TRAINING",
+  "provenanceNotes": "CC BY4.0 published at version URL; SDK metadata verifies three AC type labels. Completeness not yet reviewed."
+}

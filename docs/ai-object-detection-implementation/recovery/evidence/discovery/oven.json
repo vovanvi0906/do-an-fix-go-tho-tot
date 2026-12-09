@@ -1,0 +1,68 @@
+{
+  "className": "oven",
+  "query": "oven",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "oven",
+      "url": "https://universe.roboflow.com/oven-ulitm/oven-bd0ws",
+      "type": "object-detection",
+      "classes": [
+        "Banana",
+        "Basil",
+        "BrChick",
+        "Butter",
+        "CGarlic",
+        "Cake",
+        "Carrot",
+        "Carrot_Sliced",
+        "Cheeze",
+        "Chic_Kebab",
+        "Cocoa",
+        "Coffee",
+        "ComChic",
+        "ComEgg",
+        "ComEggPlant",
+        "ComFish",
+        "ComFish_Nohead",
+        "Dish",
+        "Egg",
+        "EggPlant"
+      ],
+      "classCount": 86,
+      "images": 4272,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 8
+    },
+    {
+      "name": "OVEN",
+      "url": "https://universe.roboflow.com/abhijeet-kumar-syo1w/oven-7azmf",
+      "type": "object-detection",
+      "classes": [
+        "oven"
+      ],
+      "classCount": 1,
+      "images": 404,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Oven",
+      "url": "https://universe.roboflow.com/annotation-4rrq6/oven-ygvme",
+      "type": "object-detection",
+      "classes": [
+        "Hob",
+        "Oven"
+      ],
+      "classCount": 2,
+      "images": 425,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    }
+  ]
+}

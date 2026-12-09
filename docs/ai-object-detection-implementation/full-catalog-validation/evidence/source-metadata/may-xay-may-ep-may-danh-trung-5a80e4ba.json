@@ -1,0 +1,1977 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 18,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "31838111": {
+        "pageid": 31838111,
+        "ns": 6,
+        "title": "File:Blender 2.70.png",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 419055,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_2.70.png/960px-Blender_2.70.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 360,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_2.70.png/1280px-Blender_2.70.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_2.70.png/960px-Blender_2.70.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 360,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_2.70.png/1280px-Blender_2.70.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Blender_2.70.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_2.70.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/31838111",
+            "sha1": "3e499aa42f1d9389c5e023625aff9e2df3023b0c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-03-27 23:15:50",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 2.70",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Blender 3D screenshots",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Screenshot of Blender 2.70 splash with default settings",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-03-27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Free software screenshot of Blender 2.70",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.blender.org/\">Blender Foundation</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "62385955": {
+        "pageid": 62385955,
+        "ns": 6,
+        "title": "File:Blender 2.79.png",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 504337,
+            "width": 1440,
+            "height": 837,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Blender_2.79.png/960px-Blender_2.79.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 372,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Blender_2.79.png/1280px-Blender_2.79.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Blender_2.79.png/960px-Blender_2.79.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 372,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Blender_2.79.png/1280px-Blender_2.79.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Blender_2.79.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_2.79.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/62385955",
+            "sha1": "f830ea22f343d2c294cb160b933c68527afea845",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-26 19:14:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 2.79",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GPL|Agent 327: Operation Barbershop (Blender Foundation Shortfilm)|Blender splash screens",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Blender 2.79 screenshot",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-09-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Blender 2.79 App",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Guerra24",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "GPL",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "GNU General Public License",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://www.gnu.org/licenses/gpl.html",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "66430597": {
+        "pageid": 66430597,
+        "ns": 6,
+        "title": "File:Blender 2.80.png",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3941640,
+            "width": 3839,
+            "height": 2107,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Blender_2.80.png/960px-Blender_2.80.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 351,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Blender_2.80.png/1280px-Blender_2.80.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Blender_2.80.png/960px-Blender_2.80.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 351,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Blender_2.80.png/1280px-Blender_2.80.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Blender_2.80.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_2.80.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/66430597",
+            "sha1": "4cb35d50dc2690a21efe91313a032d0bc5ac299e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-05 12:35:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 2.80",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GPL|Blender splash screens",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Blender 2.80 screenshot taken on Microsoft Windows 10",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-11-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Blender 2.80",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Blender Foundation",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "GPL",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "GNU General Public License",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://www.gnu.org/licenses/gpl.html",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "79206282": {
+        "pageid": 79206282,
+        "ns": 6,
+        "title": "File:Blender 2.80 UI.png",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 253272,
+            "width": 1024,
+            "height": 562,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Blender_2.80_UI.png/960px-Blender_2.80_UI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 351,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Blender_2.80_UI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Blender_2.80_UI.png/960px-Blender_2.80_UI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 351,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Blender_2.80_UI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Blender_2.80_UI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_2.80_UI.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/79206282",
+            "sha1": "ca5a5e95708907216dea81bdb8635145984372d8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-25 15:06:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 2.80 UI",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Blender (software)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Blender 2.80 User Interface",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-05-24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://code.blender.org/2019/05/user-interface-and-api-freeze/\">https://code.blender.org/2019/05/user-interface-and-api-freeze/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "brecht",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "84253369": {
+        "pageid": 84253369,
+        "ns": 6,
+        "title": "File:Blender 2.81 screenshot.png",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1338086,
+            "width": 1920,
+            "height": 1169,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blender_2.81_screenshot.png/960px-Blender_2.81_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 390,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blender_2.81_screenshot.png/1280px-Blender_2.81_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blender_2.81_screenshot.png/960px-Blender_2.81_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 390,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blender_2.81_screenshot.png/1280px-Blender_2.81_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Blender_2.81_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_2.81_screenshot.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/84253369",
+            "sha1": "acc9c279e1124c8a37ff19d59a7d847668690d35",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-22 21:50:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 2.81 screenshot",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Blender (software)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "home screen of Blender 2.81 with cover picture",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-11-21",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Blender 2.81",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Blender Foundation",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "113073332": {
+        "pageid": 113073332,
+        "ns": 6,
+        "title": "File:Blender 3.0.0 screenshot.png",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 539985,
+            "width": 1596,
+            "height": 987,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_3.0.0_screenshot.png/960px-Blender_3.0.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 396,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_3.0.0_screenshot.png/1280px-Blender_3.0.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_3.0.0_screenshot.png/960px-Blender_3.0.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 396,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blender_3.0.0_screenshot.png/1280px-Blender_3.0.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Blender_3.0.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_3.0.0_screenshot.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113073332",
+            "sha1": "8734e77152f9d4183fd1ea0b8f858944732ec97a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-12-05 07:17:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 3.0.0 screenshot",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GPL|Free screenshots|Light-on-dark color scheme|Screenshots taken by VulcanSphere|English-language screenshots of Blender",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Screenshot of <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> 3.0.0",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-12-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Self-taken; derivative work",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><b>Software:</b>\n<a href=\"https://en.wikipedia.org/wiki/Blender_Foundation\" class=\"extiw\" title=\"w:Blender Foundation\">Blender Foundation</a> , developers and Blender Studio for illustration\n</p><p><b>Screenshot:</b> \n</p>\n<a href=\"//commons.wikimedia.org/wiki/User:Vulphere\" class=\"mw-redirect\" title=\"User:Vulphere\">VulcanSphere</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div class=\"layouttemplate\" style=\"clear:both; margin:0.5em auto; color: inherit; background-color: var(--background-color-success-subtle, #e8f8e8); border:2px solid #80d080; padding:8px;\" lang=\"en\" dir=\"auto\">\n<p>This <b>screenshot</b> either does not contain <a href=\"//commons.wikimedia.org/wiki/Template:PD-shape\" title=\"Template:PD-shape\">copyright-eligible</a> parts or visuals of <b><a href=\"https://en.wikipedia.org/wiki/Copyright\" class=\"extiw\" title=\"w:Copyright\">copyrighted</a></b> software, or the author has released it under a <b><a href=\"https://en.wikipedia.org/wiki/Free_license\" class=\"extiw\" title=\"en:Free license\">free license</a></b> (which should be indicated beneath this notice), and as such follows the <a href=\"//commons.wikimedia.org/wiki/Commons:Screenshots\" title=\"Commons:Screenshots\">licensing guidelines for screenshots</a> of Wikimedia Commons. You may use it freely according to its particular license.\n<b>Free software license:</b> \n</p>\n<table style=\"width:100%; clear:both; margin:0.5em auto; background-color: var(--background-color-neutral-subtle, #f9f9f9); color: var(--color-base, #202122); border: 2px solid var(--border-color-subtle, #c8ccd1); border-spacing: 8px; box-sizing: border-box; padding: 0;\" dir=\"ltr\" lang=\"en\" class=\"layouttemplate licensetpl\">\n<tbody><tr>\n<td><div aria-hidden=\"true\"><span typeof=\"mw:File\"><span title=\"GNU head\"><img alt=\"GNU head\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/120px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"63\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/250px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"535\" data-file-height=\"523\"></span></span></div>\n</td>\n<td>\n<p>This work is <a href=\"https://en.wikipedia.org/wiki/en:Free_software\" class=\"extiw\" title=\"w:en:Free software\">free software</a>; you can redistribute it and/or modify it under the terms of the <b><a href=\"https://en.wikipedia.org/wiki/en:GNU_General_Public_License\" class=\"extiw\" title=\"w:en:GNU General Public License\">GNU General Public License</a></b> as published by the <a href=\"https://en.wikipedia.org/wiki/en:Free_Software_Foundation\" class=\"extiw\" title=\"w:en:Free Software Foundation\">Free Software Foundation</a>; either version 2 of the License, or any later version. This work is distributed in the hope that it will be useful, but <b>without any warranty</b>; without even the implied warranty of <b>merchantability</b> or <b>fitness for a particular purpose</b>. See <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">version 2</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gnu.org/copyleft/gpl-3.0.html\">version 3 of the GNU General Public License</a> for more details.<span class=\"licensetpl_link\" style=\"display:none;\">http://www.gnu.org/licenses/gpl.html</span><span class=\"licensetpl_short\" style=\"display:none;\">GPL</span><span class=\"licensetpl_long\" style=\"display:none;\">GNU General Public License</span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span>\n</p>\n</td></tr></tbody></table>\n<p><b>Note:</b> if the screenshot shows any work that is not a direct result of the program code itself, such as a text or graphics that are not part of the program, the <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">license</a> for that work <b>must</b> be indicated separately.\n</p>\n<hr>\n<div lang=\"\"><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ar\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/bg\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/bg\"><bdi class=\"language lang-bg\" lang=\"bg\">български</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ca\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ca\"><bdi class=\"language lang-ca\" lang=\"ca\">català</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/cs\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/cs\"><bdi class=\"language lang-cs\" lang=\"cs\">čeština</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/csb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/csb\"><bdi class=\"language lang-csb\" lang=\"csb\">kaszëbsczi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/da\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/da\"><bdi class=\"language lang-da\" lang=\"da\">dansk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/de\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/el\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/el\"><bdi class=\"language lang-el\" lang=\"el\">Ελληνικά</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/en\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/en-gb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/en-gb\"><bdi class=\"language lang-en-gb\" lang=\"en-gb\">British English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/eo\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/eo\"><bdi class=\"language lang-eo\" lang=\"eo\">Esperanto</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/es\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/es\"><bdi class=\"language lang-es\" lang=\"es\">español</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fa\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fa\"><bdi class=\"language lang-fa\" lang=\"fa\">فارسی</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fi\"><bdi class=\"language lang-fi\" lang=\"fi\">suomi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fr\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fr\"><bdi class=\"language lang-fr\" lang=\"fr\">français</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/gl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/gl\"><bdi class=\"language lang-gl\" lang=\"gl\">galego</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/he\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/he\"><bdi class=\"language lang-he\" lang=\"he\">עברית</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/hi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/hi\"><bdi class=\"language lang-hi\" lang=\"hi\">हिन्दी</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/hu\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/hu\"><bdi class=\"language lang-hu\" lang=\"hu\">magyar</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/id\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/it\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/it\"><bdi class=\"language lang-it\" lang=\"it\">italiano</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ja\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ko\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/mk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ml\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ml\"><bdi class=\"language lang-ml\" lang=\"ml\">മലയാളം</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ms\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ms\"><bdi class=\"language lang-ms\" lang=\"ms\">Bahasa Melayu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/nb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/nb\"><bdi class=\"language lang-nb\" lang=\"nb\">norsk bokmål</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/nl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/nl\"><bdi class=\"language lang-nl\" lang=\"nl\">Nederlands</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/no\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/no\"><bdi class=\"language lang-no\" lang=\"no\">norsk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pl\"><bdi class=\"language lang-pl\" lang=\"pl\">polski</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pt\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pt-br\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pt-br\"><bdi class=\"language lang-pt-br\" lang=\"pt-br\">português do Brasil</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ro\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ro\"><bdi class=\"language lang-ro\" lang=\"ro\">română</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ru\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/scn\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/scn\"><bdi class=\"language lang-scn\" lang=\"scn\">sicilianu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/simple\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/simple\"><bdi class=\"language lang-simple\" lang=\"simple\">Simple English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sk\"><bdi class=\"language lang-sk\" lang=\"sk\">slovenčina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sl\"><bdi class=\"language lang-sl\" lang=\"sl\">slovenščina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sv\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sv\"><bdi class=\"language lang-sv\" lang=\"sv\">svenska</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ta\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ta\"><bdi class=\"language lang-ta\" lang=\"ta\">தமிழ்</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/th\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/th\"><bdi class=\"language lang-th\" lang=\"th\">ไทย</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/tr\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/tr\"><bdi class=\"language lang-tr\" lang=\"tr\">Türkçe</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/uk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/uk\"><bdi class=\"language lang-uk\" lang=\"uk\">українська</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/vi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/vi\"><bdi class=\"language lang-vi\" lang=\"vi\">Tiếng Việt</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hans\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hans\"><bdi class=\"language lang-zh-hans\" lang=\"zh-hans\">中文（简体）</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hant\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hant\"><bdi class=\"language lang-zh-hant\" lang=\"zh-hant\">中文（繁體）</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-tw\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-tw\"><bdi class=\"language lang-zh-tw\" lang=\"zh-tw\">中文（臺灣）</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:Free_screenshot/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:Free_screenshot/lang&amp;action=edit\">+/−</a></small></span></div>\n</div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=Free+screenshot 1%3D template%3D license%3D%7B%7C+style%3D%22width%3A100%25%3B+clear%3Aboth%3B+margin%3A0.5em+auto%3B+background-color%3A+var%28--background-color-neutral-subtle%2C+%23f9f9f9%29%3B+color%3A+var%28--color-base%2C+%23202122%29%3B+border%3A+2px+solid+var%28--border-color-subtle%2C+%23c8ccd1%29%3B+border-spacing%3A+8px%3B+box-sizing%3A+border-box%3B+padding%3A+0%3B%22+dir%3D%22ltr%22+lang%3D%22en%22+class%3D%22layouttemplate+licensetpl%22+%0A%7C%3Cdiv+aria-hidden%3D%22true%22%3E%5B%5BFile%3AHeckert+GNU+white.svg%7C64px%7Clink%3D%7CGNU+head%5D%5D%3C%2Fdiv%3E%0A%7C+%0AThis+work+is+%5B%5Bw%3Aen%3AFree+software%7Cfree+software%5D%5D%3B+you+can+redistribute+it+and%2For+modify+it+under+the+terms+of+the+%27%27%27%5B%5Bw%3Aen%3AGNU+General+Public+License%7CGNU+General+Public+License%5D%5D%27%27%27+as+published+by+the+%5B%5Bw%3Aen%3AFree+Software+Foundation%7CFree+Software+Foundation%5D%5D%3B+either+version+2+of+the+License%2C+or+any+later+version.+This+work+is+distributed+in+the+hope+that+it+will+be+useful%2C+but+%27%27%27without+any+warranty%27%27%27%3B+without+even+the+implied+warranty+of+%27%27%27merchantability%27%27%27+or+%27%27%27fitness+for+a+particular+purpose%27%27%27.+See+%5Bhttps%3A%2F%2Fwww.gnu.org%2Flicenses%2Fold-licenses%2Fgpl-2.0.html+version+2%5D+and+%5Bhttps%3A%2F%2Fwww.gnu.org%2Fcopyleft%2Fgpl-3.0.html+version+3+of+the+GNU+General+Public+License%5D+for+more+details.%3Cspan+class%3D%22licensetpl_link%22+style%3D%22display%3Anone%3B%22%3Ewww.gnu.org%2Flicenses%2Fgpl.html%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_short%22+style%3D%22display%3Anone%3B%22%3EGPL%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_long%22+style%3D%22display%3Anone%3B%22%3EGNU+General+Public+License%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_link_req%22+style%3D%22display%3Anone%3B%22%3Etrue%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_attr_req%22+style%3D%22display%3Anone%3B%22%3Etrue%3C%2Fspan%3E%0A%7C%7D%5B%5BCategory%3AGPL%5D%5D\"> </span>\n</p>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/4.0/deed.en\">Attribution 4.0 International</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Blender Studio</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<table cellspacing=\"8\" cellpadding=\"0\" style=\"width:100%; clear:both; margin:0.5em auto; background-color:#f9f9f9; border:2px solid #e0e0e0;\">\n<tbody><tr>\n<td><figure class=\"mw-halign-left\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/User:VulcanSphere\" title=\"User:VulcanSphere\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_%28MediaWiki_colour%29_logo.svg/250px-VulcanSphere_%28MediaWiki_colour%29_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"200\" height=\"78\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_%28MediaWiki_colour%29_logo.svg/500px-VulcanSphere_%28MediaWiki_colour%29_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"568\" data-file-height=\"221\"></a><figcaption></figcaption></figure>\n<p>This software screenshot was taken by <a href=\"//commons.wikimedia.org/wiki/User:VulcanSphere\" title=\"User:VulcanSphere\">VulcanSphere</a>.</p>\n<p>Please follow applicable licence(s), VulcanSphere does not claim any new copyright of this <a href=\"//commons.wikimedia.org/wiki/Commons:DW\" class=\"mw-redirect\" title=\"Commons:DW\">derivative work</a>.</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/Commons:Screenshots\" title=\"Commons:Screenshots\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breezeicons-mimetypes-64-image-png.svg/120px-Breezeicons-mimetypes-64-image-png.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"100\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breezeicons-mimetypes-64-image-png.svg/250px-Breezeicons-mimetypes-64-image-png.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Blender Studio",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "115941572": {
+        "pageid": 115941572,
+        "ns": 6,
+        "title": "File:Blender 3.1.0 screenshot.png",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 725997,
+            "width": 1499,
+            "height": 941,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Blender_3.1.0_screenshot.png/960px-Blender_3.1.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 402,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Blender_3.1.0_screenshot.png/1280px-Blender_3.1.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Blender_3.1.0_screenshot.png/960px-Blender_3.1.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 402,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Blender_3.1.0_screenshot.png/1280px-Blender_3.1.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Blender_3.1.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_3.1.0_screenshot.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/115941572",
+            "sha1": "4eec5d3285ef24bac34de40616915880ece527d7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-03-10 01:16:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 3.1.0 screenshot",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GPL|Free screenshots|Light-on-dark color scheme|Screenshots taken by VulcanSphere|English-language screenshots of Blender",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Screenshot of <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> 3.1.0",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-03-10",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Self-taken; derivative work",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><b>Software:</b>\n<a href=\"https://en.wikipedia.org/wiki/Blender_Foundation\" class=\"extiw\" title=\"w:Blender Foundation\">Blender Foundation</a> , developers and Lorenzo Aiello (orencloud) for illustration\n</p><p><b>Screenshot:</b> \n</p>\n<a href=\"//commons.wikimedia.org/wiki/User:Vulphere\" class=\"mw-redirect\" title=\"User:Vulphere\">VulcanSphere</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div class=\"layouttemplate\" style=\"clear:both; margin:0.5em auto; color: inherit; background-color: var(--background-color-success-subtle, #e8f8e8); border:2px solid #80d080; padding:8px;\" lang=\"en\" dir=\"auto\">\n<p>This <b>screenshot</b> either does not contain <a href=\"//commons.wikimedia.org/wiki/Template:PD-shape\" title=\"Template:PD-shape\">copyright-eligible</a> parts or visuals of <b><a href=\"https://en.wikipedia.org/wiki/Copyright\" class=\"extiw\" title=\"w:Copyright\">copyrighted</a></b> software, or the author has released it under a <b><a href=\"https://en.wikipedia.org/wiki/Free_license\" class=\"extiw\" title=\"en:Free license\">free license</a></b> (which should be indicated beneath this notice), and as such follows the <a href=\"//commons.wikimedia.org/wiki/Commons:Screenshots\" title=\"Commons:Screenshots\">licensing guidelines for screenshots</a> of Wikimedia Commons. You may use it freely according to its particular license.\n<b>Free software license:</b> \n</p>\n<table style=\"width:100%; clear:both; margin:0.5em auto; background-color: var(--background-color-neutral-subtle, #f9f9f9); color: var(--color-base, #202122); border: 2px solid var(--border-color-subtle, #c8ccd1); border-spacing: 8px; box-sizing: border-box; padding: 0;\" dir=\"ltr\" lang=\"en\" class=\"layouttemplate licensetpl\">\n<tbody><tr>\n<td><div aria-hidden=\"true\"><span typeof=\"mw:File\"><span title=\"GNU head\"><img alt=\"GNU head\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/120px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"63\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/250px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"535\" data-file-height=\"523\"></span></span></div>\n</td>\n<td>\n<p>This work is <a href=\"https://en.wikipedia.org/wiki/en:Free_software\" class=\"extiw\" title=\"w:en:Free software\">free software</a>; you can redistribute it and/or modify it under the terms of the <b><a href=\"https://en.wikipedia.org/wiki/en:GNU_General_Public_License\" class=\"extiw\" title=\"w:en:GNU General Public License\">GNU General Public License</a></b> as published by the <a href=\"https://en.wikipedia.org/wiki/en:Free_Software_Foundation\" class=\"extiw\" title=\"w:en:Free Software Foundation\">Free Software Foundation</a>; either version 2 of the License, or any later version. This work is distributed in the hope that it will be useful, but <b>without any warranty</b>; without even the implied warranty of <b>merchantability</b> or <b>fitness for a particular purpose</b>. See <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">version 2</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gnu.org/copyleft/gpl-3.0.html\">version 3 of the GNU General Public License</a> for more details.<span class=\"licensetpl_link\" style=\"display:none;\">http://www.gnu.org/licenses/gpl.html</span><span class=\"licensetpl_short\" style=\"display:none;\">GPL</span><span class=\"licensetpl_long\" style=\"display:none;\">GNU General Public License</span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span>\n</p>\n</td></tr></tbody></table>\n<p><b>Note:</b> if the screenshot shows any work that is not a direct result of the program code itself, such as a text or graphics that are not part of the program, the <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">license</a> for that work <b>must</b> be indicated separately.\n</p>\n<hr>\n<div lang=\"\"><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ar\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/bg\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/bg\"><bdi class=\"language lang-bg\" lang=\"bg\">български</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ca\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ca\"><bdi class=\"language lang-ca\" lang=\"ca\">català</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/cs\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/cs\"><bdi class=\"language lang-cs\" lang=\"cs\">čeština</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/csb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/csb\"><bdi class=\"language lang-csb\" lang=\"csb\">kaszëbsczi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/da\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/da\"><bdi class=\"language lang-da\" lang=\"da\">dansk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/de\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/el\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/el\"><bdi class=\"language lang-el\" lang=\"el\">Ελληνικά</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/en\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/en-gb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/en-gb\"><bdi class=\"language lang-en-gb\" lang=\"en-gb\">British English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/eo\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/eo\"><bdi class=\"language lang-eo\" lang=\"eo\">Esperanto</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/es\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/es\"><bdi class=\"language lang-es\" lang=\"es\">español</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fa\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fa\"><bdi class=\"language lang-fa\" lang=\"fa\">فارسی</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fi\"><bdi class=\"language lang-fi\" lang=\"fi\">suomi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fr\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fr\"><bdi class=\"language lang-fr\" lang=\"fr\">français</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/gl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/gl\"><bdi class=\"language lang-gl\" lang=\"gl\">galego</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/he\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/he\"><bdi class=\"language lang-he\" lang=\"he\">עברית</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/hi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/hi\"><bdi class=\"language lang-hi\" lang=\"hi\">हिन्दी</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/hu\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/hu\"><bdi class=\"language lang-hu\" lang=\"hu\">magyar</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/id\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/it\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/it\"><bdi class=\"language lang-it\" lang=\"it\">italiano</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ja\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ko\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/mk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ml\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ml\"><bdi class=\"language lang-ml\" lang=\"ml\">മലയാളം</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ms\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ms\"><bdi class=\"language lang-ms\" lang=\"ms\">Bahasa Melayu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/nb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/nb\"><bdi class=\"language lang-nb\" lang=\"nb\">norsk bokmål</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/nl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/nl\"><bdi class=\"language lang-nl\" lang=\"nl\">Nederlands</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/no\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/no\"><bdi class=\"language lang-no\" lang=\"no\">norsk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pl\"><bdi class=\"language lang-pl\" lang=\"pl\">polski</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pt\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pt-br\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pt-br\"><bdi class=\"language lang-pt-br\" lang=\"pt-br\">português do Brasil</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ro\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ro\"><bdi class=\"language lang-ro\" lang=\"ro\">română</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ru\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/scn\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/scn\"><bdi class=\"language lang-scn\" lang=\"scn\">sicilianu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/simple\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/simple\"><bdi class=\"language lang-simple\" lang=\"simple\">Simple English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sk\"><bdi class=\"language lang-sk\" lang=\"sk\">slovenčina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sl\"><bdi class=\"language lang-sl\" lang=\"sl\">slovenščina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sv\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sv\"><bdi class=\"language lang-sv\" lang=\"sv\">svenska</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ta\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ta\"><bdi class=\"language lang-ta\" lang=\"ta\">தமிழ்</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/th\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/th\"><bdi class=\"language lang-th\" lang=\"th\">ไทย</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/tr\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/tr\"><bdi class=\"language lang-tr\" lang=\"tr\">Türkçe</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/uk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/uk\"><bdi class=\"language lang-uk\" lang=\"uk\">українська</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/vi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/vi\"><bdi class=\"language lang-vi\" lang=\"vi\">Tiếng Việt</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hans\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hans\"><bdi class=\"language lang-zh-hans\" lang=\"zh-hans\">中文（简体）</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hant\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hant\"><bdi class=\"language lang-zh-hant\" lang=\"zh-hant\">中文（繁體）</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-tw\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-tw\"><bdi class=\"language lang-zh-tw\" lang=\"zh-tw\">中文（臺灣）</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:Free_screenshot/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:Free_screenshot/lang&amp;action=edit\">+/−</a></small></span></div>\n</div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=Free+screenshot 1%3D template%3D license%3D%7B%7C+style%3D%22width%3A100%25%3B+clear%3Aboth%3B+margin%3A0.5em+auto%3B+background-color%3A+var%28--background-color-neutral-subtle%2C+%23f9f9f9%29%3B+color%3A+var%28--color-base%2C+%23202122%29%3B+border%3A+2px+solid+var%28--border-color-subtle%2C+%23c8ccd1%29%3B+border-spacing%3A+8px%3B+box-sizing%3A+border-box%3B+padding%3A+0%3B%22+dir%3D%22ltr%22+lang%3D%22en%22+class%3D%22layouttemplate+licensetpl%22+%0A%7C%3Cdiv+aria-hidden%3D%22true%22%3E%5B%5BFile%3AHeckert+GNU+white.svg%7C64px%7Clink%3D%7CGNU+head%5D%5D%3C%2Fdiv%3E%0A%7C+%0AThis+work+is+%5B%5Bw%3Aen%3AFree+software%7Cfree+software%5D%5D%3B+you+can+redistribute+it+and%2For+modify+it+under+the+terms+of+the+%27%27%27%5B%5Bw%3Aen%3AGNU+General+Public+License%7CGNU+General+Public+License%5D%5D%27%27%27+as+published+by+the+%5B%5Bw%3Aen%3AFree+Software+Foundation%7CFree+Software+Foundation%5D%5D%3B+either+version+2+of+the+License%2C+or+any+later+version.+This+work+is+distributed+in+the+hope+that+it+will+be+useful%2C+but+%27%27%27without+any+warranty%27%27%27%3B+without+even+the+implied+warranty+of+%27%27%27merchantability%27%27%27+or+%27%27%27fitness+for+a+particular+purpose%27%27%27.+See+%5Bhttps%3A%2F%2Fwww.gnu.org%2Flicenses%2Fold-licenses%2Fgpl-2.0.html+version+2%5D+and+%5Bhttps%3A%2F%2Fwww.gnu.org%2Fcopyleft%2Fgpl-3.0.html+version+3+of+the+GNU+General+Public+License%5D+for+more+details.%3Cspan+class%3D%22licensetpl_link%22+style%3D%22display%3Anone%3B%22%3Ewww.gnu.org%2Flicenses%2Fgpl.html%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_short%22+style%3D%22display%3Anone%3B%22%3EGPL%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_long%22+style%3D%22display%3Anone%3B%22%3EGNU+General+Public+License%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_link_req%22+style%3D%22display%3Anone%3B%22%3Etrue%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_attr_req%22+style%3D%22display%3Anone%3B%22%3Etrue%3C%2Fspan%3E%0A%7C%7D%5B%5BCategory%3AGPL%5D%5D\"> </span>\n</p>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/4.0/deed.en\">Attribution 4.0 International</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Lorenzo Aiello (orencloud)</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<table cellspacing=\"8\" cellpadding=\"0\" style=\"width:100%; clear:both; margin:0.5em auto; background-color:#f9f9f9; border:2px solid #e0e0e0;\">\n<tbody><tr>\n<td><figure class=\"mw-halign-left\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/User:VulcanSphere\" title=\"User:VulcanSphere\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_%28MediaWiki_colour%29_logo.svg/250px-VulcanSphere_%28MediaWiki_colour%29_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"200\" height=\"78\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_%28MediaWiki_colour%29_logo.svg/500px-VulcanSphere_%28MediaWiki_colour%29_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"568\" data-file-height=\"221\"></a><figcaption></figcaption></figure>\n<p>This software screenshot was taken by <a href=\"//commons.wikimedia.org/wiki/User:VulcanSphere\" title=\"User:VulcanSphere\">VulcanSphere</a>.</p>\n<p>Please follow applicable licence(s), VulcanSphere does not claim any new copyright of this <a href=\"//commons.wikimedia.org/wiki/Commons:DW\" class=\"mw-redirect\" title=\"Commons:DW\">derivative work</a>.</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/Commons:Screenshots\" title=\"Commons:Screenshots\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breezeicons-mimetypes-64-image-png.svg/120px-Breezeicons-mimetypes-64-image-png.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"100\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breezeicons-mimetypes-64-image-png.svg/250px-Breezeicons-mimetypes-64-image-png.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Lorenzo Aiello (orencloud)",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "123028748": {
+        "pageid": 123028748,
+        "ns": 6,
+        "title": "File:Blender 3.3.0 screenshot.png",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 732265,
+            "width": 1565,
+            "height": 900,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blender_3.3.0_screenshot.png/960px-Blender_3.3.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 368,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blender_3.3.0_screenshot.png/1280px-Blender_3.3.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blender_3.3.0_screenshot.png/960px-Blender_3.3.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 368,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blender_3.3.0_screenshot.png/1280px-Blender_3.3.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Blender_3.3.0_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blender_3.3.0_screenshot.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123028748",
+            "sha1": "7742651af5850d8a8dd23fcea6d4b3fd975c7d58",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-09-15 15:49:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blender 3.3.0 screenshot",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GPL|Free screenshots|Screenshots taken by VulcanSphere|English-language screenshots of Blender",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Screenshot of <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> 3.3.0 LTS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-09-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Self-taken; derivative work",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><b>Software:</b>\n<a href=\"https://en.wikipedia.org/wiki/Blender_Foundation\" class=\"extiw\" title=\"w:Blender Foundation\">Blender Foundation</a> , developers and Piotr Krynski for illustration\n</p><p><b>Screenshot:</b> \n</p>\n<a href=\"//commons.wikimedia.org/wiki/User:Vulphere\" class=\"mw-redirect\" title=\"User:Vulphere\">VulcanSphere</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div class=\"layouttemplate\" style=\"clear:both; margin:0.5em auto; color: inherit; background-color: var(--background-color-success-subtle, #e8f8e8); border:2px solid #80d080; padding:8px;\" lang=\"en\" dir=\"auto\">\n<p>This <b>screenshot</b> either does not contain <a href=\"//commons.wikimedia.org/wiki/Template:PD-shape\" title=\"Template:PD-shape\">copyright-eligible</a> parts or visuals of <b><a href=\"https://en.wikipedia.org/wiki/Copyright\" class=\"extiw\" title=\"w:Copyright\">copyrighted</a></b> software, or the author has released it under a <b><a href=\"https://en.wikipedia.org/wiki/Free_license\" class=\"extiw\" title=\"en:Free license\">free license</a></b> (which should be indicated beneath this notice), and as such follows the <a href=\"//commons.wikimedia.org/wiki/Commons:Screenshots\" title=\"Commons:Screenshots\">licensing guidelines for screenshots</a> of Wikimedia Commons. You may use it freely according to its particular license.\n<b>Free software license:</b> \n</p>\n<table style=\"width:100%; clear:both; margin:0.5em auto; background-color: var(--background-color-neutral-subtle, #f9f9f9); color: var(--color-base, #202122); border: 2px solid var(--border-color-subtle, #c8ccd1); border-spacing: 8px; box-sizing: border-box; padding: 0;\" dir=\"ltr\" lang=\"en\" class=\"layouttemplate licensetpl\">\n<tbody><tr>\n<td><div aria-hidden=\"true\"><span typeof=\"mw:File\"><span title=\"GNU head\"><img alt=\"GNU head\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/120px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"63\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heckert_GNU_white.svg/250px-Heckert_GNU_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"535\" data-file-height=\"523\"></span></span></div>\n</td>\n<td>\n<p>This work is <a href=\"https://en.wikipedia.org/wiki/en:Free_software\" class=\"extiw\" title=\"w:en:Free software\">free software</a>; you can redistribute it and/or modify it under the terms of the <b><a href=\"https://en.wikipedia.org/wiki/en:GNU_General_Public_License\" class=\"extiw\" title=\"w:en:GNU General Public License\">GNU General Public License</a></b> as published by the <a href=\"https://en.wikipedia.org/wiki/en:Free_Software_Foundation\" class=\"extiw\" title=\"w:en:Free Software Foundation\">Free Software Foundation</a>; either version 2 of the License, or any later version. This work is distributed in the hope that it will be useful, but <b>without any warranty</b>; without even the implied warranty of <b>merchantability</b> or <b>fitness for a particular purpose</b>. See <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">version 2</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gnu.org/copyleft/gpl-3.0.html\">version 3 of the GNU General Public License</a> for more details.<span class=\"licensetpl_link\" style=\"display:none;\">http://www.gnu.org/licenses/gpl.html</span><span class=\"licensetpl_short\" style=\"display:none;\">GPL</span><span class=\"licensetpl_long\" style=\"display:none;\">GNU General Public License</span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span>\n</p>\n</td></tr></tbody></table>\n<p><b>Note:</b> if the screenshot shows any work that is not a direct result of the program code itself, such as a text or graphics that are not part of the program, the <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">license</a> for that work <b>must</b> be indicated separately.\n</p>\n<hr>\n<div lang=\"\"><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ar\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/bg\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/bg\"><bdi class=\"language lang-bg\" lang=\"bg\">български</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ca\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ca\"><bdi class=\"language lang-ca\" lang=\"ca\">català</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/cs\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/cs\"><bdi class=\"language lang-cs\" lang=\"cs\">čeština</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/csb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/csb\"><bdi class=\"language lang-csb\" lang=\"csb\">kaszëbsczi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/da\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/da\"><bdi class=\"language lang-da\" lang=\"da\">dansk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/de\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/el\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/el\"><bdi class=\"language lang-el\" lang=\"el\">Ελληνικά</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/en\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/en-gb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/en-gb\"><bdi class=\"language lang-en-gb\" lang=\"en-gb\">British English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/eo\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/eo\"><bdi class=\"language lang-eo\" lang=\"eo\">Esperanto</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/es\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/es\"><bdi class=\"language lang-es\" lang=\"es\">español</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fa\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fa\"><bdi class=\"language lang-fa\" lang=\"fa\">فارسی</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fi\"><bdi class=\"language lang-fi\" lang=\"fi\">suomi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/fr\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/fr\"><bdi class=\"language lang-fr\" lang=\"fr\">français</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/gl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/gl\"><bdi class=\"language lang-gl\" lang=\"gl\">galego</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/he\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/he\"><bdi class=\"language lang-he\" lang=\"he\">עברית</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/hi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/hi\"><bdi class=\"language lang-hi\" lang=\"hi\">हिन्दी</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/hu\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/hu\"><bdi class=\"language lang-hu\" lang=\"hu\">magyar</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/id\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/it\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/it\"><bdi class=\"language lang-it\" lang=\"it\">italiano</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ja\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ko\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/mk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ml\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ml\"><bdi class=\"language lang-ml\" lang=\"ml\">മലയാളം</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ms\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ms\"><bdi class=\"language lang-ms\" lang=\"ms\">Bahasa Melayu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/nb\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/nb\"><bdi class=\"language lang-nb\" lang=\"nb\">norsk bokmål</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/nl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/nl\"><bdi class=\"language lang-nl\" lang=\"nl\">Nederlands</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/no\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/no\"><bdi class=\"language lang-no\" lang=\"no\">norsk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pl\"><bdi class=\"language lang-pl\" lang=\"pl\">polski</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pt\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/pt-br\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/pt-br\"><bdi class=\"language lang-pt-br\" lang=\"pt-br\">português do Brasil</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ro\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ro\"><bdi class=\"language lang-ro\" lang=\"ro\">română</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ru\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/scn\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/scn\"><bdi class=\"language lang-scn\" lang=\"scn\">sicilianu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/simple\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/simple\"><bdi class=\"language lang-simple\" lang=\"simple\">Simple English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sk\"><bdi class=\"language lang-sk\" lang=\"sk\">slovenčina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sl\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sl\"><bdi class=\"language lang-sl\" lang=\"sl\">slovenščina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/sv\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/sv\"><bdi class=\"language lang-sv\" lang=\"sv\">svenska</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/ta\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/ta\"><bdi class=\"language lang-ta\" lang=\"ta\">தமிழ்</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/th\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/th\"><bdi class=\"language lang-th\" lang=\"th\">ไทย</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/tr\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/tr\"><bdi class=\"language lang-tr\" lang=\"tr\">Türkçe</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/uk\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/uk\"><bdi class=\"language lang-uk\" lang=\"uk\">українська</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/vi\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/vi\"><bdi class=\"language lang-vi\" lang=\"vi\">Tiếng Việt</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hans\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hans\"><bdi class=\"language lang-zh-hans\" lang=\"zh-hans\">中文（简体）</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hant\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-hant\"><bdi class=\"language lang-zh-hant\" lang=\"zh-hant\">中文（繁體）</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:Free_screenshot/zh-tw\" href=\"https://commons.wikimedia.org/wiki/Template:Free_screenshot/zh-tw\"><bdi class=\"language lang-zh-tw\" lang=\"zh-tw\">中文（臺灣）</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:Free_screenshot/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:Free_screenshot/lang&amp;action=edit\">+/−</a></small></span></div>\n</div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=Free+screenshot 1%3D template%3D license%3D%7B%7C+style%3D%22width%3A100%25%3B+clear%3Aboth%3B+margin%3A0.5em+auto%3B+background-color%3A+var%28--background-color-neutral-subtle%2C+%23f9f9f9%29%3B+color%3A+var%28--color-base%2C+%23202122%29%3B+border%3A+2px+solid+var%28--border-color-subtle%2C+%23c8ccd1%29%3B+border-spacing%3A+8px%3B+box-sizing%3A+border-box%3B+padding%3A+0%3B%22+dir%3D%22ltr%22+lang%3D%22en%22+class%3D%22layouttemplate+licensetpl%22+%0A%7C%3Cdiv+aria-hidden%3D%22true%22%3E%5B%5BFile%3AHeckert+GNU+white.svg%7C64px%7Clink%3D%7CGNU+head%5D%5D%3C%2Fdiv%3E%0A%7C+%0AThis+work+is+%5B%5Bw%3Aen%3AFree+software%7Cfree+software%5D%5D%3B+you+can+redistribute+it+and%2For+modify+it+under+the+terms+of+the+%27%27%27%5B%5Bw%3Aen%3AGNU+General+Public+License%7CGNU+General+Public+License%5D%5D%27%27%27+as+published+by+the+%5B%5Bw%3Aen%3AFree+Software+Foundation%7CFree+Software+Foundation%5D%5D%3B+either+version+2+of+the+License%2C+or+any+later+version.+This+work+is+distributed+in+the+hope+that+it+will+be+useful%2C+but+%27%27%27without+any+warranty%27%27%27%3B+without+even+the+implied+warranty+of+%27%27%27merchantability%27%27%27+or+%27%27%27fitness+for+a+particular+purpose%27%27%27.+See+%5Bhttps%3A%2F%2Fwww.gnu.org%2Flicenses%2Fold-licenses%2Fgpl-2.0.html+version+2%5D+and+%5Bhttps%3A%2F%2Fwww.gnu.org%2Fcopyleft%2Fgpl-3.0.html+version+3+of+the+GNU+General+Public+License%5D+for+more+details.%3Cspan+class%3D%22licensetpl_link%22+style%3D%22display%3Anone%3B%22%3Ewww.gnu.org%2Flicenses%2Fgpl.html%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_short%22+style%3D%22display%3Anone%3B%22%3EGPL%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_long%22+style%3D%22display%3Anone%3B%22%3EGNU+General+Public+License%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_link_req%22+style%3D%22display%3Anone%3B%22%3Etrue%3C%2Fspan%3E%3Cspan+class%3D%22licensetpl_attr_req%22+style%3D%22display%3Anone%3B%22%3Etrue%3C%2Fspan%3E%0A%7C%7D%5B%5BCategory%3AGPL%5D%5D\"> </span>\n</p>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/4.0/deed.en\">Attribution 4.0 International</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Piotr Krynski</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<table cellspacing=\"8\" cellpadding=\"0\" style=\"width:100%; clear:both; margin:0.5em auto; background-color:#f9f9f9; border:2px solid #e0e0e0;\">\n<tbody><tr>\n<td><figure class=\"mw-halign-left\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/User:VulcanSphere\" title=\"User:VulcanSphere\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_%28MediaWiki_colour%29_logo.svg/250px-VulcanSphere_%28MediaWiki_colour%29_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"200\" height=\"78\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_%28MediaWiki_colour%29_logo.svg/500px-VulcanSphere_%28MediaWiki_colour%29_logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"568\" data-file-height=\"221\"></a><figcaption></figcaption></figure>\n<p>This software screenshot was taken by <a href=\"//commons.wikimedia.org/wiki/User:VulcanSphere\" title=\"User:VulcanSphere\">VulcanSphere</a>.</p>\n<p>Please follow applicable licence(s), VulcanSphere does not claim any new copyright of this <a href=\"//commons.wikimedia.org/wiki/Commons:DW\" class=\"mw-redirect\" title=\"Commons:DW\">derivative work</a>.</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/Commons:Screenshots\" title=\"Commons:Screenshots\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breezeicons-mimetypes-64-image-png.svg/120px-Breezeicons-mimetypes-64-image-png.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"100\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Breezeicons-mimetypes-64-image-png.svg/250px-Breezeicons-mimetypes-64-image-png.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Piotr Krynski",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "159643013": {
+        "pageid": 159643013,
+        "ns": 6,
+        "title": "File:Ceres Blender render.webp",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 616472,
+            "width": 1080,
+            "height": 1080,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ceres_Blender_render.webp/960px-Ceres_Blender_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ceres_Blender_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ceres_Blender_render.webp/960px-Ceres_Blender_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ceres_Blender_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ceres_Blender_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ceres_Blender_render.webp",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159643013",
+            "sha1": "de92053edd83930963c10b4611ed1331fa45e60e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-12 18:46:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ceres Blender render",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Ceres (dwarf planet)|Blender (software)|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ceres 3D design rendered with Blender",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> rendered with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> and .blend file from <br> \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://sketchfab.com/3d-models/ceres-c3ee7020e07e47e9b3d74585ad612bb9\">https://sketchfab.com/3d-models/ceres-c3ee7020e07e47e9b3d74585ad612bb9</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/webp"
+          }
+        ]
+      },
+      "159775896": {
+        "pageid": 159775896,
+        "ns": 6,
+        "title": "File:Earth Blender render 3.png",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 18324124,
+            "width": 4000,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earth_Blender_render_3.png/960px-Earth_Blender_render_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earth_Blender_render_3.png/1280px-Earth_Blender_render_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earth_Blender_render_3.png/960px-Earth_Blender_render_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earth_Blender_render_3.png/1280px-Earth_Blender_render_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Earth_Blender_render_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Earth_Blender_render_3.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159775896",
+            "sha1": "e101f29edd267c476d1dd4091c489cc7d85b32eb",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 02:19:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Earth Blender render 3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Blender (software)|CC-Zero|Self-published work|3D drawings of Earth|Half Earth",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Earth rendered with Blender with data from NASA",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> rendered with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> and data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> <br> \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://drive.google.com/drive/folders/1MRwpedip8EJVlm7YZi7lvEajPPN6lBwj\">https://drive.google.com/drive/folders/1MRwpedip8EJVlm7YZi7lvEajPPN6lBwj</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "159780091": {
+        "pageid": 159780091,
+        "ns": 6,
+        "title": "File:Europa Blender render 01.png",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5262389,
+            "width": 2000,
+            "height": 2000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Europa_Blender_render_01.png/960px-Europa_Blender_render_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Europa_Blender_render_01.png/1280px-Europa_Blender_render_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Europa_Blender_render_01.png/960px-Europa_Blender_render_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Europa_Blender_render_01.png/1280px-Europa_Blender_render_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Europa_Blender_render_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Europa_Blender_render_01.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159780091",
+            "sha1": "d4f8591144bf2983c4968fa1a353a5dbf7dbe1c6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 04:26:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Europa Blender render 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Europa (moon)|Blender (software)|CC-Zero|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Europa rendered with Blender and data from NASA and the USGS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> made with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> and data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> <br> \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/europa_voyager_galileo_ssi_global_mosaic_500m\">https://astrogeology.usgs.gov/search/map/europa_voyager_galileo_ssi_global_mosaic_500m</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "159791374": {
+        "pageid": 159791374,
+        "ns": 6,
+        "title": "File:Mars render with Blender 1.tif",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14934681,
+            "width": 4000,
+            "height": 4000,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mars_render_with_Blender_1.tif/lossless-page1-960px-Mars_render_with_Blender_1.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mars_render_with_Blender_1.tif/lossless-page1-1280px-Mars_render_with_Blender_1.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mars_render_with_Blender_1.tif/lossless-page1-960px-Mars_render_with_Blender_1.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mars_render_with_Blender_1.tif/lossless-page1-1280px-Mars_render_with_Blender_1.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mars_render_with_Blender_1.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mars_render_with_Blender_1.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159791374",
+            "sha1": "2a382eb3b3f68b6cc7d6556bd91956c04a8b631e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 09:54:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mars render with Blender 1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mars (planet)|Blender (software)|CC-Zero|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mars rendered with Blender and data from NASA and the USGS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> made with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> and data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> and the <a href=\"https://en.wikipedia.org/wiki/USGS\" class=\"extiw\" title=\"w:USGS\">USGS</a> <br> \nColor map - <a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m\">https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m</a> <br> \n</p>\n<a href=\"https://en.wikipedia.org/wiki/heightmap\" class=\"extiw\" title=\"w:heightmap\">Heightmap</a> - <a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m\">https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "159791421": {
+        "pageid": 159791421,
+        "ns": 6,
+        "title": "File:Mars render with Blender 2.tif",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14554220,
+            "width": 4000,
+            "height": 4000,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mars_render_with_Blender_2.tif/lossless-page1-960px-Mars_render_with_Blender_2.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mars_render_with_Blender_2.tif/lossless-page1-1280px-Mars_render_with_Blender_2.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mars_render_with_Blender_2.tif/lossless-page1-960px-Mars_render_with_Blender_2.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mars_render_with_Blender_2.tif/lossless-page1-1280px-Mars_render_with_Blender_2.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mars_render_with_Blender_2.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mars_render_with_Blender_2.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159791421",
+            "sha1": "e3597b7eb5f13d60884c1bd5b5e68eb93422c5c7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 09:56:04",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mars render with Blender 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mars (planet)|Blender (software)|CC-Zero|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mars rendered with Blender and data from NASA and the USGS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> made with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> and data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> and the <a href=\"https://en.wikipedia.org/wiki/USGS\" class=\"extiw\" title=\"w:USGS\">USGS</a> <br> \nColor map - <a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m\">https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m</a> <br> \n</p>\n<a href=\"https://en.wikipedia.org/wiki/heightmap\" class=\"extiw\" title=\"w:heightmap\">Heightmap</a> - <a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m\">https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "159787768": {
+        "pageid": 159787768,
+        "ns": 6,
+        "title": "File:Mercury render with Blender 01.png",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 25889452,
+            "width": 4000,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mercury_render_with_Blender_01.png/960px-Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mercury_render_with_Blender_01.png/1280px-Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mercury_render_with_Blender_01.png/960px-Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mercury_render_with_Blender_01.png/1280px-Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mercury_render_with_Blender_01.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159787768",
+            "sha1": "63ea61c685bed47395c1972ad0dae1eb202b1b69",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 08:25:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mercury render with Blender 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mercury (planet)|Blender (software)|CC-Zero|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mercury rendered in Blender with data from NASA and the USGS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> made with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> with data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> and the <a href=\"https://en.wikipedia.org/wiki/USGS\" class=\"extiw\" title=\"w:USGS\">USGS</a> <br>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mercury_messenger_global_dem_665m\">https://astrogeology.usgs.gov/search/map/mercury_messenger_global_dem_665m</a> <br> \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_basemap_md3_color_global_mosaic_665m\">https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_basemap_md3_color_global_mosaic_665m</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "159787769": {
+        "pageid": 159787769,
+        "ns": 6,
+        "title": "File:Mercury render with Blender 02.png",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 23970546,
+            "width": 4000,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercury_render_with_Blender_02.png/960px-Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercury_render_with_Blender_02.png/1280px-Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercury_render_with_Blender_02.png/960px-Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercury_render_with_Blender_02.png/1280px-Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mercury_render_with_Blender_02.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159787769",
+            "sha1": "8d552b326d72f6e78408c5714e309e7ec8f9ebe9",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 08:25:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mercury render with Blender 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mercury (planet)|Blender (software)|CC-Zero|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mercury rendered in Blender with data from NASA and the USGS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> made with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> with data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> and the <a href=\"https://en.wikipedia.org/wiki/USGS\" class=\"extiw\" title=\"w:USGS\">USGS</a> <br>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mercury_messenger_global_dem_665m\">https://astrogeology.usgs.gov/search/map/mercury_messenger_global_dem_665m</a> <br> \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_basemap_md3_color_global_mosaic_665m\">https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_basemap_md3_color_global_mosaic_665m</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "159783442": {
+        "pageid": 159783442,
+        "ns": 6,
+        "title": "File:Pluto Blender render.png",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 22363855,
+            "width": 4000,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pluto_Blender_render.png/960px-Pluto_Blender_render.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pluto_Blender_render.png/1280px-Pluto_Blender_render.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pluto_Blender_render.png/960px-Pluto_Blender_render.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pluto_Blender_render.png/1280px-Pluto_Blender_render.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Pluto_Blender_render.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pluto_Blender_render.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159783442",
+            "sha1": "1fcd1f14cddac4fd76069bb11213611efe853b23",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15 06:44:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pluto Blender render",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Self-published work|Images created with Blender|Photos of Pluto by MVIC",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Pluto rendered with Blender and data from NASA",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span> made with <a href=\"https://en.wikipedia.org/wiki/Blender_(software)\" class=\"extiw\" title=\"w:Blender (software)\">Blender</a> and data from <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a> <br> \n<a rel=\"nofollow\" class=\"external free\" href=\"https://www.jpl.nasa.gov/images/pia11707-pluto-color-map/\">https://www.jpl.nasa.gov/images/pia11707-pluto-color-map/</a> <br> \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://astrogeology.usgs.gov/search/map/pluto_new_horizons_lorri_mvic_global_mosaic_300m\">https://astrogeology.usgs.gov/search/map/pluto_new_horizons_lorri_mvic_global_mosaic_300m</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "161289410": {
+        "pageid": 161289410,
+        "ns": 6,
+        "title": "File:Splashscreen Blender 4.2 LTS – Gold (8000×4500).png",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45171346,
+            "width": 8000,
+            "height": 4500,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png/960px-Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 360,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png/1280px-Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png/960px-Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 360,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png/1280px-Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_%288000%C3%974500%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_(8000%C3%974500).png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/161289410",
+            "sha1": "cd42a2d121a9f8caf5b1d4354c9d573f405d7326",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-06 14:48:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Splashscreen Blender 4.2 LTS – Gold (8000×4500)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Featured pictures by PantheraLeo1359531|Files uploaded by PantheraLeo1359531|Blender 4.2 splash screens",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "featured",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Splashscreen named “Gold” from Blender 4.2 LTS.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-03-06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<ul><li><a rel=\"nofollow\" class=\"external free\" href=\"https://www.blender.org/download/demo-files/\">https://www.blender.org/download/demo-files/</a></li>\n<li><a rel=\"nofollow\" class=\"external free\" href=\"https://www.blender.org/download/demo/splash/blender-4.2-splash.zip\">https://www.blender.org/download/demo/splash/blender-4.2-splash.zip</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<ul><li>Datei: <a rel=\"nofollow\" class=\"external text\" href=\"https://studio.blender.org/\">Blender-Studio</a></li>\n<li>Kleine Anpassungen (wie Auflösung)+Rendering: <a href=\"//commons.wikimedia.org/wiki/User:PantheraLeo1359531\" title=\"User:PantheraLeo1359531\">PantheraLeo1359531 😺</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:PantheraLeo1359531\" title=\"User talk:PantheraLeo1359531\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "50480235": {
+        "pageid": 50480235,
+        "ns": 6,
+        "title": "File:Startup Blender 2.77a screenshot.jpg",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 148653,
+            "width": 1440,
+            "height": 846,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Startup_Blender_2.77a_screenshot.jpg/960px-Startup_Blender_2.77a_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 376,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Startup_Blender_2.77a_screenshot.jpg/1280px-Startup_Blender_2.77a_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Startup_Blender_2.77a_screenshot.jpg/960px-Startup_Blender_2.77a_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 376,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Startup_Blender_2.77a_screenshot.jpg/1280px-Startup_Blender_2.77a_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Startup_Blender_2.77a_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Startup_Blender_2.77a_screenshot.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50480235",
+            "sha1": "4962388a5d61311512e0358833d0b6d5e8801332",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-08-04 10:31:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Startup Blender 2.77a screenshot",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with inappropriate JPEG compression|Self-published work|English-language screenshots of Blender|Blender startup screen",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Fenêtre de lancement de blender version 2.77a",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-08-04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikpan\" title=\"User:Wikpan\">Wikpan</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

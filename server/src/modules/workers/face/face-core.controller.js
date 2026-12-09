@@ -195,7 +195,7 @@ export class FaceReviewController {
     this.core = core;
   }
   @Get(':id/face/review-request')
-  @ApiOperation({ summary: 'Đã bỏ duyệt thủ công', deprecated: true })
+  @ApiOperation({ summary: 'Đọc mẫu chờ đối chiếu danh tính ban đầu có giám sát' })
   @ApiResponse({ status: 200 })
   @Bind(Req(), Param('id'))
   async pending(req, id) {
@@ -205,7 +205,7 @@ export class FaceReviewController {
     };
   }
   @Post(':id/face/review-request/reject')
-  @ApiOperation({ summary: 'Đã bỏ duyệt thủ công', deprecated: true })
+  @ApiOperation({ summary: 'Từ chối và xóa mẫu chờ đối chiếu; không ghi đè mẫu tin cậy' })
   @ApiBody({ type: FaceReviewRejectDto })
   @ApiResponse({ status: 201 })
   @Bind(Req(), Param('id'), Body())
@@ -221,9 +221,7 @@ export class FaceReviewController {
   }
   @Post(':id/face/identity-reviews')
   @ApiOperation({
-    summary:
-      'Đã bỏ duyệt thủ công; trả MANUAL_IDENTITY_REVIEW_REMOVED',
-    deprecated: true,
+    summary: 'Admin xác nhận một lần mẫu đăng ký có giám sát; không cấp Order Proof',
   })
   @ApiBody({ type: FaceReviewDto })
   @ApiResponse({ status: 201 })

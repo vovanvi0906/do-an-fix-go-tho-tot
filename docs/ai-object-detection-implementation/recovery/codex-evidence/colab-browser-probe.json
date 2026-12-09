@@ -1,0 +1,9 @@
+{
+  "status": "FRESH_VISIBLE_BROWSER_OPENED",
+  "title": "Google Colab",
+  "url": "https://colab.research.google.com/",
+  "personalBrowserProfileUsed": false,
+  "cookiesOrCredentialsRead": false,
+  "playwrightAvailable": true,
+  "source": "client/node_modules/playwright"
+}

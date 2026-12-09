@@ -1,0 +1,773 @@
+{
+  "YOLOWorld": {
+    "evaluation": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.0,
+      "rawTop3": 0.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.029411764705882353,
+      "positiveCoverage": 0.0625,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 112.70283949938054,
+      "latencyP95Ms": 177.96219399315305
+    },
+    "sharedUniverseEvaluation": {
+      "positiveImages": 12,
+      "oodImages": 18,
+      "rawTop1": 0.0,
+      "rawTop3": 0.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.03333333333333333,
+      "positiveCoverage": 0.08333333333333333,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 115.83382706545915,
+      "latencyP95Ms": 177.96219399315305
+    },
+    "perTarget": {
+      "may-pha-ca-phe-am-sieu-toc": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 100.56458366064665,
+        "latencyP95Ms": 102.40685398457572
+      },
+      "may-rua-chen-may-rua-bat": {
+        "positiveImages": 0,
+        "oodImages": 0,
+        "rawTop1": null,
+        "rawTop3": null,
+        "top1": null,
+        "top3": null,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": null,
+        "positiveCoverage": null,
+        "mappingCorrectness": null,
+        "latencyMeanMs": null,
+        "latencyP95Ms": null
+      },
+      "bong-den-den-led": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 84.54899450589437,
+        "latencyP95Ms": 94.9639769969508
+      },
+      "cong-tac-dien": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 143.83896900108084,
+        "latencyP95Ms": 143.83896900108084
+      },
+      "cay-canh-chau-cay": {
+        "positiveImages": 2,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.5,
+        "positiveCoverage": 0.5,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 90.77941400755662,
+        "latencyP95Ms": 99.45915502612479
+      },
+      "sofa-nem-tham-rem": {
+        "positiveImages": 3,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 92.54148899344727,
+        "latencyP95Ms": 117.94417898636311
+      },
+      "cay-bong-mat-cay-lon": {
+        "positiveImages": 1,
+        "oodImages": 0,
+        "rawTop1": 0.0,
+        "rawTop3": 0.0,
+        "top1": 0.0,
+        "top3": 0.0,
+        "unknownRejection": null,
+        "falseSuggestionImageRate": 0.0,
+        "positiveCoverage": 0.0,
+        "mappingCorrectness": null,
+        "latencyMeanMs": 137.38965601078235,
+        "latencyP95Ms": 137.38965601078235
+      }
+    },
+    "records": [
+      {
+        "id": "bba20806674cede8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true,
+        "latencyMs": 955.5704179801978
+      },
+      {
+        "id": "d39ad8f98ceb04ee",
+        "role": "calibration",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 112.45351500110701
+      },
+      {
+        "id": "10fb73ee47a33a83",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "raw": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "accepted": [
+          "may-pha-ca-phe-am-sieu-toc"
+        ],
+        "mappingValid": true,
+        "latencyMs": 88.72162099578418
+      },
+      {
+        "id": "88269e4e82af0450",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 122.24661899381317
+      },
+      {
+        "id": "8ec72435b470128e",
+        "role": "calibration",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 139.77468802477233
+      },
+      {
+        "id": "b71b30e84967fdbd",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 115.51175097702071
+      },
+      {
+        "id": "4c8d29126f5f6154",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 88.33928001695313
+      },
+      {
+        "id": "18b50c75f51f1d6c",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 81.03332298924215
+      },
+      {
+        "id": "9d22b143ebbbb5c5",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 98.86595400166698
+      },
+      {
+        "id": "a69949b51e300ed8",
+        "role": "calibration",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 70.14349399833009
+      },
+      {
+        "id": "4babec5c7441cf9a",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 143.9770350116305
+      },
+      {
+        "id": "53656964f20fb288",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 156.27162702730857
+      },
+      {
+        "id": "2ccf2343d8d6b899",
+        "role": "calibration",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 128.07192699983716
+      },
+      {
+        "id": "074524fc2d1b38c5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 129.3140120105818
+      },
+      {
+        "id": "f4d85ca24e0d2d5c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 107.27828901144676
+      },
+      {
+        "id": "93d9a890f082e9e8",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 115.08051000419073
+      },
+      {
+        "id": "8b6ac601acee807e",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 76.22511000954546
+      },
+      {
+        "id": "5ec353bbf3a3f2f5",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 62.759719003224745
+      },
+      {
+        "id": "7c448c53f405f135",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 143.92956701340154
+      },
+      {
+        "id": "662bf0ac81e57758",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 130.3151500178501
+      },
+      {
+        "id": "0ee38e79c504fe1c",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 124.40398798207752
+      },
+      {
+        "id": "e8764046138cd63b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 108.24402800062671
+      },
+      {
+        "id": "8b031007bf62947a",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 79.28315302706324
+      },
+      {
+        "id": "5339d7acea25b7ed",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 135.93681799829938
+      },
+      {
+        "id": "14be91e9e9170798",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 102.24021298927255
+      },
+      {
+        "id": "b0a6eb74f9722e8b",
+        "role": "calibration",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 92.02281999750994
+      },
+      {
+        "id": "1e2c50b991a82ee8",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 99.60965099162422
+      },
+      {
+        "id": "aa9b35d1bee25627",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 102.40685398457572
+      },
+      {
+        "id": "460475ca9d34e13e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "may-pha-ca-phe-am-sieu-toc",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 99.67724600574002
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bep-gas-bep-gas-am",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 124.07445700955577
+      },
+      {
+        "id": "13959d4be0ed2e5e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 110.90368300210685
+      },
+      {
+        "id": "258d4b14b0a13e52",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "lo-nuong-noi-chien-khong-dau",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 56.07339899870567
+      },
+      {
+        "id": "688b68d6f8fdb47c",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 94.9639769969508
+      },
+      {
+        "id": "62596926e01e5398",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "bong-den-den-led",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 74.13401201483794
+      },
+      {
+        "id": "803f1fb3af0e2309",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cong-tac-dien",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 143.83896900108084
+      },
+      {
+        "id": "acbde44d15c33442",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "raw": [
+          "cay-bong-mat-cay-lon"
+        ],
+        "accepted": [
+          "cay-bong-mat-cay-lon"
+        ],
+        "mappingValid": true,
+        "latencyMs": 99.45915502612479
+      },
+      {
+        "id": "64685fb20bec41db",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-canh-chau-cay",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 82.09967298898846
+      },
+      {
+        "id": "e538d42a14bc07ca",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 117.94417898636311
+      },
+      {
+        "id": "b965c3310317652e",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 47.54293599398807
+      },
+      {
+        "id": "d529a2f765685e11",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "sofa-nem-tham-rem",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 112.13735199999064
+      },
+      {
+        "id": "2cf07a7afa4af69b",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cua-kinh-cua-so-ban-cong",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 65.83019200479612
+      },
+      {
+        "id": "64169d255fb97579",
+        "role": "evaluation",
+        "negative": false,
+        "expected": "cay-bong-mat-cay-lon",
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 137.38965601078235
+      },
+      {
+        "id": "7b082f7da69e2859",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 130.37346201599576
+      },
+      {
+        "id": "d6d0e2cb7dfdc556",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 92.19790200586431
+      },
+      {
+        "id": "a23c8951dc4fe78a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 100.6368910020683
+      },
+      {
+        "id": "6734c320b449681f",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 102.63131198007613
+      },
+      {
+        "id": "176d2c39513a0d6a",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 82.45969700510614
+      },
+      {
+        "id": "64a73e4068f7238e",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 135.77534799696878
+      },
+      {
+        "id": "439a120a7bc6a73d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 95.86479698191397
+      },
+      {
+        "id": "aa085b73c1df05f1",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 94.71603998099454
+      },
+      {
+        "id": "ad9059a0b496feeb",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 84.16749199386686
+      },
+      {
+        "id": "a05995ab9ab9f534",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 102.71962400292978
+      },
+      {
+        "id": "d37f32ac947f41ed",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 136.10470900312066
+      },
+      {
+        "id": "bfe2b5e1d62a4968",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 109.9636190047022
+      },
+      {
+        "id": "ed451f022b96c25d",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 138.0547049921006
+      },
+      {
+        "id": "dbcf1866b9c54b9c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 133.3029140077997
+      },
+      {
+        "id": "bc052e81ba63c54b",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 115.1057600218337
+      },
+      {
+        "id": "ee3d2c89a8ff0ce4",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 177.96219399315305
+      },
+      {
+        "id": "defb4911c2df3880",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 325.4808689816855
+      },
+      {
+        "id": "cf5a7db2da4df56c",
+        "role": "evaluation",
+        "negative": true,
+        "expected": null,
+        "raw": [],
+        "accepted": [],
+        "mappingValid": true,
+        "latencyMs": 106.29381699254736
+      }
+    ],
+    "modelSha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+    "policy": {
+      "conf": 0.25,
+      "imgsz": 640,
+      "selection": "fixed before inference; no evaluation tuning"
+    },
+    "textEncoder": "cached HF OpenAI CLIP B/32 raw nouns normalized, supplied as txt_feats; official clip package not installed"
+  },
+  "runtime": {
+    "maxRssKiB": 1038384,
+    "referenceUniverseSlugs": [
+      "may-pha-ca-phe-am-sieu-toc",
+      "may-rua-chen-may-rua-bat",
+      "bong-den-den-led",
+      "cong-tac-dien",
+      "cay-canh-chau-cay",
+      "sofa-nem-tham-rem",
+      "cay-bong-mat-cay-lon"
+    ],
+    "allCatalogVisualTargetCount": 66,
+    "wallSeconds": 7.881297569983872,
+    "torchThreads": 2,
+    "device": "cpu",
+    "diskFreeGiB": 7.676219940185547,
+    "modelLoadIncludedInLatency": false,
+    "firstInferenceIncluded": true,
+    "manifestSha256": "e11114ecd721dbc2029aef59758faf453af9e21a7e2580059a5b12a7123a32ed"
+  }
+}

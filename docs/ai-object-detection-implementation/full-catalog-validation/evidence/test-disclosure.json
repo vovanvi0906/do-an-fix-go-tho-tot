@@ -1,0 +1,21 @@
+{
+  "startedAt": "2026-12-07T14:50:26.735353+00:00",
+  "selectionLockSha256": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+  "completedBatches": [
+    "priority15-01",
+    "priority15-02",
+    "priority15-03",
+    "remaining-01",
+    "remaining-02",
+    "remaining-03",
+    "remaining-04",
+    "remaining-05",
+    "remaining-06",
+    "scene-01",
+    "scene-02",
+    "trained-control-01",
+    "trained-control-02",
+    "ood-panel",
+    "ood-supplement"
+  ]
+}

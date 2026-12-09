@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy 3-column management page exceeds line limit; edits surface AI catalog sync status.
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { useCategories } from '../hooks/useCategories';
 import { adminServicesService } from '../services/adminServices.service';
@@ -113,13 +114,11 @@ export default function CategoryManagementPage() {
   // Actions Targets
   const handleSaveTarget = async (formData: any) => {
     try {
-      if (editingTarget) {
-        await adminServicesService.updateTarget(editingTarget.id, formData);
-        showToast('success', 'Cập nhật đối tượng thành công');
-      } else {
-        await adminServicesService.createTarget(formData);
-        showToast('success', 'Tạo mới đối tượng thành công');
-      }
+      const res = editingTarget
+        ? await adminServicesService.updateTarget(editingTarget.id, formData)
+        : await adminServicesService.createTarget(formData);
+      const syncWarn = res?.aiSync?.status === 'unavailable' ? ' (AI Service chưa đồng bộ được)' : '';
+      showToast('success', `${editingTarget ? 'Cập nhật đối tượng thành công' : 'Tạo mới đối tượng thành công'}${syncWarn}`);
       setIsTargetModalOpen(false);
       setEditingTarget(null);
       if (selectedCategory) fetchTargets(selectedCategory.id);
@@ -131,9 +130,10 @@ export default function CategoryManagementPage() {
 
   const handleToggleTarget = async (tgt: ServiceTargetItem) => {
     try {
-      await adminServicesService.toggleTargetStatus(tgt.id);
+      const res = await adminServicesService.toggleTargetStatus(tgt.id);
       if (selectedCategory) fetchTargets(selectedCategory.id);
-      showToast('success', 'Đã đổi trạng thái đối tượng');
+      const syncWarn = res?.aiSync?.status === 'unavailable' ? ' (AI Service chưa đồng bộ được)' : '';
+      showToast('success', `Đã đổi trạng thái đối tượng${syncWarn}`);
     } catch (e: any) {
       showToast('error', e.message || 'Lỗi đổi trạng thái');
     }
@@ -142,10 +142,11 @@ export default function CategoryManagementPage() {
   const handleDeleteTarget = async (tgt: ServiceTargetItem) => {
     if (!window.confirm(`Bạn có chắc muốn xóa đối tượng "${tgt.name}"?`)) return;
     try {
-      await adminServicesService.deleteTarget(tgt.id);
+      const res = await adminServicesService.deleteTarget(tgt.id);
       if (selectedCategory) fetchTargets(selectedCategory.id);
       fetchCategories();
-      showToast('success', 'Đã xóa đối tượng');
+      const syncWarn = res?.aiSync?.status === 'unavailable' ? ' (AI Service chưa đồng bộ được)' : '';
+      showToast('success', `Đã xóa đối tượng${syncWarn}`);
     } catch (e: any) {
       showToast('error', e.message || 'Lỗi xóa đối tượng');
     }

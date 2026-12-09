@@ -1,0 +1,15 @@
+{
+  "status": "CACHED_SOURCE_AVAILABILITY_AFTER_CREATOR_AND_ID_EXCLUSION",
+  "counts": {
+    "faucet": 627,
+    "refrigerator": 274,
+    "sink": 751,
+    "microwave": 203,
+    "toilet": 381,
+    "washing_machine": 1,
+    "power_outlet": 1,
+    "blender": 2
+  },
+  "air_conditioner": 0,
+  "source": "Cached complete target-class-filtered OI bounding-box rows; no new images downloaded"
+}

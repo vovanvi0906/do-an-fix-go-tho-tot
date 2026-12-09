@@ -1,0 +1,49 @@
+{
+  "className": "electric_cooktop",
+  "query": "induction cooker",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detector/cooker",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "pot"
+      ],
+      "classCount": 2,
+      "images": 2358,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "INDUCTION",
+      "url": "https://universe.roboflow.com/ea/induction",
+      "type": "object-detection",
+      "classes": [
+        "Induction stator"
+      ],
+      "classCount": 1,
+      "images": 739,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+      "type": "object-detection",
+      "classes": [
+        "cooker"
+      ],
+      "classCount": 1,
+      "images": 606,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

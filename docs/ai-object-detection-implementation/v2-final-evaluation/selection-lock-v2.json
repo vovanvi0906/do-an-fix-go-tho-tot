@@ -1,0 +1,91 @@
+{
+  "schema": "fixgo.v2-selection-lock.v1",
+  "scope": "RESEARCH_ONLY",
+  "lockedAt": "2026-12-06T22:06:39.447503+00:00",
+  "selectionSplit": "val",
+  "v4HoldoutSha256AtLock": "ccc596bde174e82bdd54c438b134beb2731e419ac840041132bd610bfda793b7",
+  "v4ModelInferencePerformedAtLock": false,
+  "primarySelectedPipeline": "YOLO_V2_0.35",
+  "selectedRun": "mc10-gpu-v2-research",
+  "weights": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/weights/best.pt",
+  "modelSha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+  "archiveSha256": "8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156",
+  "trainingDatasetVersion": "904f5df1492170a2b7c9fd7fb4ce048d1eef1e60bc8438e1dd5a7d74f1e26806",
+  "mappingVersion": "fde477cd51a6ee92072b5c5f82b3f0fcc33d77d39563bfb4e74143a53e283269",
+  "classes": [
+    "air_conditioner",
+    "blender",
+    "ceiling_fan",
+    "faucet",
+    "microwave",
+    "power_outlet",
+    "refrigerator",
+    "sink",
+    "toilet",
+    "washing_machine"
+  ],
+  "imageSize": 640,
+  "nmsIou": 0.6,
+  "matchingIou": 0.5,
+  "confidence": 0.35,
+  "preRegisteredV4BenchmarkCandidates": {
+    "CLIP_full66_prod": {
+      "role": "current_serving_baseline",
+      "targetMinSimilarity": 0.2,
+      "targetMinMargin": 0.01
+    },
+    "YOLO_V1_0.35": {
+      "role": "previous_detector_baseline",
+      "weights": ".detector-data/gpu-imports/e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7/run/weights/best.pt",
+      "sha256": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+      "conf": 0.35
+    },
+    "YOLO_V2_0.35": {
+      "role": "primary_v2_candidate",
+      "weights": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/weights/best.pt",
+      "sha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+      "conf": 0.35
+    },
+    "Hybrid_V2_0.35_10Strict": {
+      "role": "hybrid_safety_crop_verify",
+      "conf": 0.35,
+      "clipScope": "10_mapped_targets",
+      "clipMinSim": 0.2,
+      "clipMinMargin": 0.01
+    },
+    "Hybrid_V2_0.35_DualGate_0.75": {
+      "role": "hybrid_balanced_dual_gate",
+      "conf": 0.35,
+      "highBypassConf": 0.75,
+      "clipScope": "10_mapped_targets"
+    }
+  },
+  "approvedAcceptanceGates": {
+    "approved": false,
+    "perClassMinimum": {
+      "precision": 0.85,
+      "recall": 0.8,
+      "mAP50": 0.85,
+      "mAP50_95": 0.6
+    },
+    "validationSelectedThreshold": null,
+    "imageSize": 640,
+    "negativeAcceptanceRequired": true,
+    "businessMappingAcceptanceRequired": true,
+    "validationSelectedModelSha256": null,
+    "businessMappingAcceptanceVerified": false,
+    "minimumTestNegatives": 20,
+    "maximumFalsePositiveImageRate": 0.05
+  },
+  "proposedOperationalReferenceGates": {
+    "note": "NOT used to override approved=false acceptance-policy.json; tracked separately for release transparency.",
+    "detectorTargets": {
+      "precision": 0.85,
+      "recall": 0.8,
+      "mAP50": 0.85,
+      "mAP50_95": 0.6
+    },
+    "maxOodFpr": 0.05
+  },
+  "version": "80aeab519b69efc81e1cf7a5927adfb1bd79ec9b311fd348d1de55cc1fd3044d"
+}

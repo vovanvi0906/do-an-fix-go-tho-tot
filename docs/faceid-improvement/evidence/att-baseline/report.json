@@ -1,0 +1,358 @@
+{
+  "status": "MEASURED_PUBLIC_BENCHMARK_NOT_FIXGO_READY",
+  "dataset": "AT&T/ORL original, public laboratory benchmark, not FixGo",
+  "subjects": 40,
+  "images": 400,
+  "subjects_per_split": {
+    "calibration": 20,
+    "test": 20
+  },
+  "pair_counts": {
+    "calibration": {
+      "genuine": 900,
+      "impostor": 19000
+    },
+    "test": {
+      "genuine": 900,
+      "impostor": 19000
+    }
+  },
+  "detection_success": {
+    "k": 400,
+    "n": 400,
+    "rate": 1.0,
+    "ci95": [
+      0.9904873594003194,
+      1.0
+    ]
+  },
+  "acquisition_failure": {
+    "k": 389,
+    "n": 400,
+    "rate": 0.9725,
+    "ci95": [
+      0.951434030711826,
+      0.984576523921476
+    ]
+  },
+  "acquisition_reasons": {
+    "FACE_SIZE_OR_CROP": 389,
+    "PASS": 11
+  },
+  "baseline_test": {
+    "threshold": 0.6,
+    "genuine_attempts": 900,
+    "impostor_attempts": 19000,
+    "genuine_scored": 3,
+    "impostor_scored": 42,
+    "fmr": {
+      "k": 0,
+      "n": 42,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.08380161250916197
+      ]
+    },
+    "fnmr": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ]
+    },
+    "tar": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "acquisition_failure": {
+      "k": 19855,
+      "n": 19900,
+      "rate": 0.9977386934673367,
+      "ci95": [
+        0.9969757734769087,
+        0.9983094783912532
+      ]
+    },
+    "operational_genuine_rejection": {
+      "k": 897,
+      "n": 900,
+      "rate": 0.9966666666666667,
+      "ci95": [
+        0.9902456136265191,
+        0.9988657527898973
+      ]
+    },
+    "operational_impostor_acceptance": {
+      "k": 0,
+      "n": 19000,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.00020214860136489457
+      ]
+    }
+  },
+  "calibrated_test": {
+    "0.01": {
+      "status": "INSUFFICIENT_CALIBRATION_SCORES"
+    },
+    "0.001": {
+      "status": "INSUFFICIENT_CALIBRATION_SCORES"
+    }
+  },
+  "baseline_identity_bootstrap": {
+    "genuine": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "repetitions": 1000,
+      "method": "identity bootstrap; two endpoint product weights for impostor",
+      "subjects": 3,
+      "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+    },
+    "impostor": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "repetitions": 1000,
+      "method": "identity bootstrap; two endpoint product weights for impostor",
+      "subjects": 7,
+      "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+    }
+  },
+  "score_distribution": {
+    "genuine": {
+      "n": 3,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "edges": [
+        -1.0,
+        -0.95,
+        -0.9,
+        -0.85,
+        -0.8,
+        -0.75,
+        -0.7,
+        -0.6499999999999999,
+        -0.6,
+        -0.55,
+        -0.5,
+        -0.44999999999999996,
+        -0.3999999999999999,
+        -0.35,
+        -0.29999999999999993,
+        -0.25,
+        -0.19999999999999996,
+        -0.1499999999999999,
+        -0.09999999999999998,
+        -0.04999999999999993,
+        0.0,
+        0.050000000000000044,
+        0.10000000000000009,
+        0.15000000000000013,
+        0.20000000000000018,
+        0.25,
+        0.30000000000000004,
+        0.3500000000000001,
+        0.40000000000000013,
+        0.4500000000000002,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.6500000000000001,
+        0.7000000000000002,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9000000000000001,
+        0.9500000000000002,
+        1.0
+      ],
+      "quantiles": [
+        0.90276177872056,
+        0.9052451228325481,
+        0.9275952198404411,
+        0.9455989878783384,
+        0.9475994065492159
+      ]
+    },
+    "impostor": {
+      "n": 42,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        3,
+        11,
+        14,
+        5,
+        5,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "edges": [
+        -1.0,
+        -0.95,
+        -0.9,
+        -0.85,
+        -0.8,
+        -0.75,
+        -0.7,
+        -0.6499999999999999,
+        -0.6,
+        -0.55,
+        -0.5,
+        -0.44999999999999996,
+        -0.3999999999999999,
+        -0.35,
+        -0.29999999999999993,
+        -0.25,
+        -0.19999999999999996,
+        -0.1499999999999999,
+        -0.09999999999999998,
+        -0.04999999999999993,
+        0.0,
+        0.050000000000000044,
+        0.10000000000000009,
+        0.15000000000000013,
+        0.20000000000000018,
+        0.25,
+        0.30000000000000004,
+        0.3500000000000001,
+        0.40000000000000013,
+        0.4500000000000002,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.6500000000000001,
+        0.7000000000000002,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9000000000000001,
+        0.9500000000000002,
+        1.0
+      ],
+      "quantiles": [
+        -0.13386570230477446,
+        -0.04235784014417731,
+        0.07035938682730603,
+        0.17709957878626023,
+        0.2416508439231393
+      ]
+    }
+  },
+  "eer": {
+    "rate": 0.0,
+    "definition": "nearest empirical ROC operating point average; no interpolation",
+    "fmr": 0.0,
+    "fnmr": 0.0
+  },
+  "descriptive_tar_at_fmr": {
+    "0.1": 1.0,
+    "0.01": 1.0,
+    "0.001": 1.0
+  },
+  "latency": {
+    "detection_feature": {
+      "n": 400,
+      "p50_ms": 0.5492130003403872,
+      "p95_ms": 0.7480041531380255
+    },
+    "cosine_match": {
+      "n": 45,
+      "p50_ms": 0.0015749974409118295,
+      "p95_ms": 0.010133007890544825
+    }
+  },
+  "frozen_policy_sha256": "1e44d97e6f55c01bfe39ab1c20fd0c264d99a270472fe5330ba71fd8ec2215b0",
+  "pad_evaluated": false,
+  "paper_fnmr_comparison": "NOT_COMPARABLE",
+  "limitations": [
+    "Low-resolution grayscale lab images, not mobile FixGo cohort",
+    "No PAD presentations; no identity-to-document assurance",
+    "SFace/YuNet training exposure to this public benchmark not established",
+    "Wilson assumes independent trials; subject bootstrap provided but only 20 identities per split",
+    "Dual perceptual hashes are leakage screening, not complete semantic duplicate adjudication"
+  ]
+}

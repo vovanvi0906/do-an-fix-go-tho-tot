@@ -1,0 +1,11 @@
+{
+  "source_url": "https://fei.edu.br/~cet/facedatabase.html",
+  "retrieved_for": "offline non-commercial Face Verification research, original photos only",
+  "html_sha256": "fa1b2dfbdafecb78f90b95f21a9d980009dbf697685160191509ad4e2226f211",
+  "rights_summary": "Publisher permits research use and excludes redistribution/reproduction. No media is placed in docs, published, or used for production.",
+  "data": "FEI original part1: 50 identities x 14 original photos; no synthetic morphed dataset",
+  "research_authorization": "User explicitly requested lawful public research dataset evaluation; rely on publisher research-use grant",
+  "individual_consent_forms_obtained": false,
+  "consent_basis_limitation": "No new participant collection; public publisher research-use grant, not access to private FixGo faces",
+  "storage": "private user cache 0700; archive 0600, no persistent embeddings"
+}

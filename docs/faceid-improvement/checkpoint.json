@@ -1,0 +1,53 @@
+{
+  "date_local": "2026-12-06",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "status": "feasible_work_completed_with_explicit_blockers",
+  "phase_status": {
+    "1_software": "source_and_isolated_tests_complete",
+    "2_identity_data": "public_benchmarks_complete_with_domain_limits",
+    "3_identity_baseline": "real_model_complete_with_acquisition_limits",
+    "4_pad": "tooling_and_collection_protocol_complete_accuracy_blocked",
+    "5_model_decision": "retain_models_and_runtime_policy_pending_in_domain_pad_evidence",
+    "6_integration": "36_supervised_postgresql_pass_physical_device_not_verified"
+  },
+  "latest_selected_tests": {
+    "backend": 225,
+    "worker": 85,
+    "admin": 8,
+    "python_face": 72,
+    "python_pad": 35,
+    "supervised_postgresql": 36,
+    "total": 461,
+    "failures": 0
+  },
+  "policy_changed": true,
+  "policy_authorization": "User explicitly selected supervised initial enrollment; no Daily, preserve ARRIVED One-Scan and scoped single-use Order Proof",
+  "model_weights_changed": false,
+  "runtime_quality_or_threshold_changed": false,
+  "experimental_pad_production_approved": false,
+  "project_database_used": false,
+  "project_migration_applied": false,
+  "new_migration": "server/prisma/migrations/20261206000000_supervised_face_enrollment/migration.sql",
+  "pad_accuracy_measured": false,
+  "real_device_verified": false,
+  "paper_fnmr_26_84_improvement_claim": false,
+  "primary_real_model_outputs": [
+    "evidence/att-baseline-final/report.json",
+    "evidence/fei-baseline-final/report.json"
+  ],
+  "blockers": [
+    "PAD data access/rights/instrument coverage not verified; no EULA held by user",
+    "Physical Worker camera/PAD/offline/device study not executed",
+    "Project deployment/migration intentionally not executed; review schema drift first",
+    "In-domain consented FixGo cohort and paper metric provenance missing",
+    "Full key custody/rotation/retention/backup-deletion operations require follow-up"
+  ],
+  "next_actions": [
+    "Review supervised source/SQL without project DB execution",
+    "Obtain lawful PAD access or approve participant collection protocol before capture",
+    "Run consented physical device/in-domain study",
+    "Decide release only from PAD/in-domain/operations evidence"
+  ],
+  "concurrency": "Observed unrelated protected-doc updates recorded in integrity; never reset",
+  "committed_or_pushed": false
+}

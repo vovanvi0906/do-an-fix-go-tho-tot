@@ -1,0 +1,57 @@
+{
+  "className": "irrigation_sprinkler",
+  "query": "lawn sprinkler",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "lawn",
+      "url": "https://universe.roboflow.com/kmitl-r9ttd/lawn-mczja",
+      "type": "object-detection",
+      "classes": [
+        "chair",
+        "dog",
+        "human",
+        "pole",
+        "rock",
+        "trash",
+        "tree",
+        "bush",
+        "sprinkler"
+      ],
+      "classCount": 9,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 13
+    },
+    {
+      "name": "sprinkler",
+      "url": "https://universe.roboflow.com/redball-detection-tuopm/sprinkler-ljnbu",
+      "type": "object-detection",
+      "classes": [
+        "fire sprkinler"
+      ],
+      "classCount": 1,
+      "images": 131,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "lawn",
+      "url": "https://universe.roboflow.com/michael-ringer/lawn-k1yxg",
+      "type": "object-detection",
+      "classes": [
+        "lawn",
+        "yard"
+      ],
+      "classCount": 2,
+      "images": 437,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 7
+    }
+  ]
+}

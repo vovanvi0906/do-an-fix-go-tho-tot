@@ -1,0 +1,8 @@
+{
+  "datasetManifest": "/home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/smoke-dataset-manifest.json",
+  "qualityReport": "/home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/smoke-data-quality.json",
+  "exportedDataset": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/smoke-yolo",
+  "ontology": "/home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/smoke-ontology.json",
+  "configuration": "/home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/smoke-training-config.json",
+  "output": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/experiments/ac-smoke-v1"
+}

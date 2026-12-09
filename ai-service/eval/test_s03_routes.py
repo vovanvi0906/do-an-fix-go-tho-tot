@@ -23,7 +23,7 @@ class IntegratedRoutes(unittest.TestCase):
         self.assertTrue(set(expected).issubset(paths))
         self.assertFalse(any('research' in path for path in paths))
         client = TestClient(main.app)
-        with patch('recommendation.router.decode_image_to_cv2', return_value=None):
+        with patch('recommendation.router.decode_scan_image', side_effect=__import__('recommendation.scan_images',fromlist=['ScanImageError']).ScanImageError('IMAGE_INVALID')):
             response = client.post('/ai/v2/diagnose', json={})
         self.assertEqual(response.status_code, 200)
         self.assertIn('targetCandidates', response.json())

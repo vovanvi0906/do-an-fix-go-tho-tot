@@ -1,0 +1,1920 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 18,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "18700991": {
+        "pageid": 18700991,
+        "ns": 6,
+        "title": "File:A Kitchen Interior-IsaackKoedijck-BMA.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 156069,
+            "width": 997,
+            "height": 1200,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/A_Kitchen_Interior-IsaackKoedijck-BMA.jpg/960px-A_Kitchen_Interior-IsaackKoedijck-BMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 770,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/1/12/A_Kitchen_Interior-IsaackKoedijck-BMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/A_Kitchen_Interior-IsaackKoedijck-BMA.jpg/960px-A_Kitchen_Interior-IsaackKoedijck-BMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 770,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/1/12/A_Kitchen_Interior-IsaackKoedijck-BMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/A_Kitchen_Interior-IsaackKoedijck-BMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_Kitchen_Interior-IsaackKoedijck-BMA.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18700991",
+            "sha1": "ebb510be38b78d8f998ae97b1824e01b16fcc407",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-03-14 17:18:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>A Kitchen Interior</i></div></div><div style=\"display: none;\">label QS:Len,\"A Kitchen Interior\"</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "1650s paintings in the United States|Isaac Koedijck|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|Items with VRTS permission confirmed|CC-PD-Mark|People in kitchens in art|17th-century oil on panel paintings in the United States|Artworks with Wikidata item missing genre|Artworks digital representation of 2D work|17th-century domestic activities in painting|Dutch paintings in the Birmingham Museum of Art",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi>Attributed to <a href=\"https://en.wikipedia.org/wiki/en:Isaac_Koedijck\" class=\"extiw\" title=\"w:en:Isaac Koedijck\"><span title=\"Dutch Golden Age painter (1618-1668)\">Isaac Koedijck</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "A painting depicting a middle-class Dutch kitchen, where a woman performs a domestic task.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "circa 1650<div style=\"display: none;\">date QS:P571,+1650-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, Sean Pathasema",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2011083010019522 2%3D2011083010019522\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2011083010019522\" class=\"extiw\" title=\"ticket:2011083010019522\">ticket #2011083010019522</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2011083010019522\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2011083010019522</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222011083010019522%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2011083010019522\"></span></td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "56960120": {
+        "pageid": 56960120,
+        "ns": 6,
+        "title": "File:David Teniers (II) - Interior of a Kitchen.jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 75504,
+            "width": 790,
+            "height": 559,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/David_Teniers_%28II%29_-_Interior_of_a_Kitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 453,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/David_Teniers_%28II%29_-_Interior_of_a_Kitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 453
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/David_Teniers_%28II%29_-_Interior_of_a_Kitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:David_Teniers_(II)_-_Interior_of_a_Kitchen.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56960120",
+            "sha1": "5cf0e1b3d93c8d7c3869bd38eec01371713311aa",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-10 02:54:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Interior of a Kitchen</i></div></div><div style=\"display: none;\">label QS:Len,\"Interior of a Kitchen\"</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Arnot Art Museum|PD-Art (PD-old-100)|Artworks with Wikidata item|Kitchens in art|Men and women in art|Paintings of people in rooms|17th-century oil on canvas paintings in the United States|CC-PD-Mark|17th-century paintings not categorised by year|Kitchen interiors by David Teniers the Younger|Artworks missing digital representation of for 2D work|Artworks with Wikidata item missing genre|Artworks with SDC link missing|17th-century domestic activities in painting",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:David_Teniers_the_Younger\" class=\"extiw\" title=\"w:en:David Teniers the Younger\"><span title=\"Flemish Baroque painter (1610–1690)\">David Teniers the Younger</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.arnotartmuseum.org/images/founding-collection\">https://www.arnotartmuseum.org/images/founding-collection</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "128163949": {
+        "pageid": 128163949,
+        "ns": 6,
+        "title": "File:Domestic intimacy (1875), by Pasquale Ruggiero.jpg",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 342192,
+            "width": 1600,
+            "height": 1128,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg/960px-Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 451,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg/1280px-Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg/960px-Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 451,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg/1280px-Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Domestic_intimacy_%281875%29%2C_by_Pasquale_Ruggiero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Domestic_intimacy_(1875),_by_Pasquale_Ruggiero.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/128163949",
+            "sha1": "3007f8bccde8d9a440f0b7f25ec9908bb7824a4c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-27 23:22:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-size:0.9em;display:inline-block;\">Italian:  <div style=\"display:inline-block\" dir=\"ltr\" lang=\"it\"><i>Intimità domestica</i></div></div><br><div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Domestic intimacy</i></div></div><div style=\"display: none;\">title QS:P1476,it:\"Intimità domestica\"</div><div style=\"display: none;\">label QS:Lit,\"Intimità domestica\"</div><div style=\"display: none;\">label QS:Len,\"Domestic intimacy\"</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Pasquale Ruggiero (painter)|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|19th-century domestic interiors in painting|Paintings of women of Italy|CC-PD-Mark|Women eating in art|Artworks missing digital representation of for 2D work|Artworks with Wikidata item missing genre|1875 genre paintings from Italy|Artworks with SDC link missing|Uploads by Niketto sr.|Paintings of women standing in kitchens|Hens in art|Ovens in art|Paintings of people feeding chickens|1870s paintings of chickens|1875 paintings of people with birds|1870s paintings of peasants with birds|1875 paintings of Italian peasants",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Pasquale_Ruggiero\" class=\"extiw\" title=\"w:en:Pasquale Ruggiero\"><span title=\"Italian painter (1851-1915)\">Pasquale Ruggiero</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nDomestic intimacy (1875), by Pasquale Ruggiero</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1875<div style=\"display: none;\">date QS:P571,+1875-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.vincentgalleria.it/dettaglioLotto.aspx?idLotto=21956\">vincentgalleria.it</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "PD-art",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "153337036": {
+        "pageid": 153337036,
+        "ns": 6,
+        "title": "File:Domestic intimacy (unknown date), by Giuseppe Raggio.jpg",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3341336,
+            "width": 2654,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg/960px-Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 965,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg/1280px-Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg/960px-Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 965,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg/1280px-Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Domestic_intimacy_%28unknown_date%29%2C_by_Giuseppe_Raggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Domestic_intimacy_(unknown_date),_by_Giuseppe_Raggio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153337036",
+            "sha1": "c2e9fca25b843cd48e33e7a3b66c4879ee6259db",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-29 19:25:21",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-size:0.9em;display:inline-block;\">Italian:  <div style=\"display:inline-block\" dir=\"ltr\" lang=\"it\"><i>Intimità domestica</i></div></div><br><div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Domestic intimacy</i></div></div><div style=\"display: none;\">title QS:P1476,it:\"Intimità domestica\"</div><div style=\"display: none;\">label QS:Lit,\"Intimità domestica\"</div><div style=\"display: none;\">label QS:Len,\"Domestic intimacy\"</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Giuseppe Raggio|Paintings of couples|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|Wine drinking in art|19th-century domestic interiors in painting|CC-PD-Mark|People in kitchens in art|19th-century paintings in unidentified private collections|19th-century watercolor paintings from Italy|Artworks missing digital representation of for 2D work|Artworks with Wikidata item missing genre|Artworks with SDC link missing|Furniture in art|Ciociaro costume in the 19th century|Uploads by Niketto sr.|Fireplaces in art|Paintings of Italian peasants|Paintings of people sitting indoors|Images from Aste Arcadia",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Giuseppe_Raggio\" class=\"extiw\" title=\"w:en:Giuseppe Raggio\"><span title=\"Italian painter (1823-1916)\">Giuseppe Raggio</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nDomestic intimacy (unknown date), by Giuseppe Raggio</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "by 1923<div style=\"display: none;\">date QS:P571,+1923-00-00T00:00:00Z/7,P1326,+1923-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.astearcadia.com/it/asta-0131/raggio-giuseppe-giuseppe-raggio-intimita-domestica-costumi-ciociari-24037\">astearcadia.com</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "43359967": {
+        "pageid": 43359967,
+        "ns": 6,
+        "title": "File:Garden city houses and domestic interior details (1913) (14775652101).jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 346014,
+            "width": 2960,
+            "height": 1716,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg/960px-Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 371,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg/1280px-Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg/960px-Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 371,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg/1280px-Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Garden_city_houses_and_domestic_interior_details_%281913%29_%2814775652101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Garden_city_houses_and_domestic_interior_details_(1913)_(14775652101).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/43359967",
+            "sha1": "da37ddb4ec980a5cae181759bd309ac8caa363c3",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-18 12:02:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Garden city houses and domestic interior details (1913) (14775652101)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Internet Archive Book Images Flickr stream|Files from Flickr's 'The Commons'|Garden city houses and domestic interior details (1913)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<br>\n<p><b>Identifier</b>: gardencityhouses00lond (<a class=\"external text\" href=\"https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&amp;profile=default&amp;fulltext=Search&amp;search=insource%3A%2Fgardencityhouses00lond%2F\">find matches</a>)<br>\n<b>Title</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidgardencityhouses00lond\">Garden city houses and domestic interior details</a><br>\n<b>Year</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1913\">1913</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1910\">1910s</a>)<br>\n<b>Authors</b>: <br>\n<b>Subjects</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectArchitecture__Domestic\">Architecture, Domestic</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectArchitecture__Domestic\">Architecture, Domestic</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectArchitecture\">Architecture</a><br>\n<b>Publisher</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisher_London____Technical_journals\">(London) : Technical journals</a><br>\n<b>Contributing Library</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorUniversity_of_California_Libraries\">University of California Libraries</a><br>\n<b>Digitizing Sponsor</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorInternet_Archive\">Internet Archive</a><br>\n<br>\n<b>View Book Page</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/gardencityhouses00lond/gardencityhouses00lond#page/n11/mode/1up\">Book Viewer</a><br>\n<b>About This Book</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/gardencityhouses00lond\">Catalog Entry</a><br>\n<b>View All Images</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidgardencityhouses00lond\">All Images From Book</a><br>\nClick here to <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/gardencityhouses00lond/gardencityhouses00lond#page/n11/mode/1up\"><b>view book online</b></a> to see this illustration in context in a browseable online version of this book.<br>\n<br>\n<b>Text Appearing Before Image:</b><br>\n<i>nmortar on 6 in. of cement concrete foundations, wellbenched up and cemented in the inside and with brownglazed half-channel jiijics. Provide and fix iion air-tightcovers. Between the last manhole sewer fix an interceptingtrap with cleaning arm to same, and provide a fresh airinlet with mica flap grating. To all rainwater pipes put Diniltons No. 13 gulleys, andto feet of sink, bath and lavatory wastes, as open glazedchannel to run into a gulley, with a cast iron grating overand paving brick curve all round. das.—5 in, main, ; in. branches, meter in cupboard under.stairs, to be laid on with strong wrought iron pipes withscrewed joints and all necessary T-pieces. &amp;c. The pijiesto be well bedded in the plaster. Carrv gas points to fireplace in parhnn-. dinimi-ro &gt;m,and all bedrooms, and gas cooker in kitchen, and to lightingpoints in as many rooms as required. Eleclrir Liqht.—.\\llow for wiring to .... jxiints, all inconcealed metal tubes and to pass the local stijiply company.gardencityhouses00lond</i><br>\n<b>Text Appearing After Image:</b><br>\n<i>13</i><br>\n<br>\n<b>Note About Images</b><br>\n</p>\n<i>Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.</i>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1913",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/internetarchivebookimages/14775652101/\">https://www.flickr.com/photos/internetarchivebookimages/14775652101/</a>\n</p>\n<ul><li>Source book page: <a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/stream/gardencityhouses00lond/gardencityhouses00lond#page/n11/mode/1up\">https://archive.org/stream/gardencityhouses00lond/gardencityhouses00lond#page/n11/mode/1up</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/126377022@N07\">Internet Archive Book Images</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "At the time of upload, the image license was automatically confirmed using the Flickr <a href=\"https://en.wikipedia.org/wiki/API\" class=\"extiw\" title=\"en:API\">API</a>. For more information see <a href=\"//commons.wikimedia.org/wiki/User:F%C3%A6/Flickr_API_detail\" title=\"User:Fæ/Flickr API detail\">Flickr API detail</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "No restrictions",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "No known copyright restrictions",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://www.flickr.com/commons/usage/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "81377926": {
+        "pageid": 81377926,
+        "ns": 6,
+        "title": "File:Home Kitchen in Belize City, 1975 - Refrigerator.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 698500,
+            "width": 999,
+            "height": 1330,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg/960px-Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 852,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/db/Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg/960px-Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 852,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/db/Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Home_Kitchen_in_Belize_City%2C_1975_-_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Home_Kitchen_in_Belize_City,_1975_-_Refrigerator.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/81377926",
+            "sha1": "9e4d8bcdda9c9388798c13de4f1909d39741eff3",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-08-16 14:33:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Home Kitchen in Belize City, 1975 - Refrigerator",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Building interiors in Belize|Kitchens in Belize|Men looking at viewer|Files with coordinates missing SDC location of creation|Domestic refrigerators with doors opened|Flickr images reviewed by FlickreviewR 2|1975 in Belize City|Home kitchens in the 1970s|Houses in Belize City|Barracks Road, Belize City",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "17.499599",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-88.184680",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Dad at the Refigerator, Belize City, 1975.  Our house on Barracks Road.\nPhoto by my mother.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1975",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/infrogmation/3102985495/\">https://www.flickr.com/photos/infrogmation/3102985495/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Infrogmation of New Orleans",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "33906294": {
+        "pageid": 33906294,
+        "ns": 6,
+        "title": "File:INTERIOR VIEW, LOOKING EAST IN WEST KITCHEN SPACE - Bay View Home, Old Kitchen, Moloka'i Island, Kalaupapa, Kalawao County, HI HABS HI,3-KALA,4-E-16.tif",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17832496,
+            "width": 5000,
+            "height": 3566,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif/lossy-page1-960px-INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 456,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif/lossy-page1-1280px-INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif/lossy-page1-960px-INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 456,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif/lossy-page1-1280px-INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/INTERIOR_VIEW%2C_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home%2C_Old_Kitchen%2C_Moloka%27i_Island%2C_Kalaupapa%2C_Kalawao_County%2C_HI_HABS_HI%2C3-KALA%2C4-E-16.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_VIEW,_LOOKING_EAST_IN_WEST_KITCHEN_SPACE_-_Bay_View_Home,_Old_Kitchen,_Moloka%27i_Island,_Kalaupapa,_Kalawao_County,_HI_HABS_HI,3-KALA,4-E-16.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33906294",
+            "sha1": "2c8d0ef1dc35047343cc552c70d68332097ca401",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-11 16:02:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR VIEW, LOOKING EAST IN WEST KITCHEN SPACE - Bay View Home, Old Kitchen, Moloka'i Island, Kalaupapa, Kalawao County, HI</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|Home kitchens in Hawaii|GWToolset Batch Upload|Bay View Home|Domestic refrigerators in the United States",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/hi0187.photos.058334p\">https://www.loc.gov/pictures/item/hi0187.photos.058334p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "34271955": {
+        "pageid": 34271955,
+        "ns": 6,
+        "title": "File:INTERIOR VIEW OF KITCHEN FACING WEST. - Peter Dalton Ranch, Dalton House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2A-9.tif",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20222792,
+            "width": 5000,
+            "height": 4044,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif/lossy-page1-960px-INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 518,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif/lossy-page1-1280px-INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif/lossy-page1-960px-INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 518,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif/lossy-page1-1280px-INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch%2C_Dalton_House%2C_9005_South_Virginia_Street%2C_Reno%2C_Washoe_County%2C_NV_HABS_NEV%2C16-RENO%2C2A-9.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_VIEW_OF_KITCHEN_FACING_WEST._-_Peter_Dalton_Ranch,_Dalton_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2A-9.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34271955",
+            "sha1": "d7f4645c4efb948fe312917fa6a1ad4162ea1db2",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-29 01:32:04",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR VIEW OF KITCHEN FACING WEST. - Peter Dalton Ranch, Dalton House, 9005 South Virginia Street, Reno, Washoe County, NV</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|Building interiors in Reno, Nevada|Kitchens in Reno, Nevada|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|White kitchen cabinets|Dalton House (Reno, Nevada)|Historical images of domestic refrigerators",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/nv0156.photos.048931p\">https://www.loc.gov/pictures/item/nv0156.photos.048931p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "17863861": {
+        "pageid": 17863861,
+        "ns": 6,
+        "title": "File:Jan Miense Molenaer (circle) Two peasants in a kitchen interior.jpg",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 276399,
+            "width": 1242,
+            "height": 1542,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg/960px-Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 795,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg/960px-Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 795,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Jan_Miense_Molenaer_%28circle%29_Two_peasants_in_a_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jan_Miense_Molenaer_(circle)_Two_peasants_in_a_kitchen_interior.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17863861",
+            "sha1": "e31c7871dec341e3ba137d9b0a256d4b8656cfa7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-12-31 16:31:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jan Miense Molenaer (circle) Two peasants in a kitchen interior",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-Art (PD-old-100)|17th-century paintings, location missing|CC-PD-Mark|17th-century paintings not categorised by year|17th-century oil on panel paintings|Paintings of baskets|Paintings without Wikidata item|Images from Bonhams|17th-century food, drinks and cooking in painting|Paintings of meats|17th-century domestic activities in painting|Paintings by Jan Miense Molenaer|Kitchen interiors in Dutch genre paintings",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi>Circle of <a href=\"https://en.wikipedia.org/wiki/en:Jan_Miense_Molenaer\" class=\"extiw\" title=\"w:en:Jan Miense Molenaer\"><span title=\"painter from the Northern Netherlands (1610–1668)\">Jan Miense Molenaer</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Two peasants in a kitchen interior with a pig's carcass hanging nearby.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "17<sup>th</sup> century<div style=\"display: none;\">date QS:P571,+1650-00-00T00:00:00Z/7</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.bonhams.com/\">Bonhams</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "17855525": {
+        "pageid": 17855525,
+        "ns": 6,
+        "title": "File:Jean-Baptiste de Saive (circle) Kitchen interior with maid 1563.jpg",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 973872,
+            "width": 2481,
+            "height": 1736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg/960px-Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 448,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg/1280px-Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg/960px-Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 448,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg/1280px-Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Jean-Baptiste_de_Saive_%28circle%29_Kitchen_interior_with_maid_1563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_de_Saive_(circle)_Kitchen_interior_with_maid_1563.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17855525",
+            "sha1": "33295da36195c77415103f81a39b53bfa062261b",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-12-30 20:18:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jean-Baptiste de Saive (circle) Kitchen interior with maid 1563",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "1563 paintings|Jan Baptist Saive (II)|Dead birds in art|PD-old-100-expired|PD-Art (PD-old-100-expired)|16th-century paintings, location missing|1560s paintings of food|CC-PD-Mark|Objects with inscriptions (language unspecified)|16th-century domestic life|Checkered floors in paintings|Paintings without Wikidata item|16th-century women looking at viewer in art|Images from Bonhams|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Maids in art|Food preparation in art|Paintings of jugs|Paintings of meats|Dead hares in art|Female cooks in art|Kitchen interiors in Flemish genre paintings",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nCircle of Jan Baptist Saive (II) ?<sup id=\"cite_ref-1\" class=\"reference\"><a href=\"#cite_note-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup></div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<div style=\"font-weight:bold;display:inline-block;\">A kitchen interior with a young maid hanging various meats, figures preparing food beyond.</div></div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1563<div style=\"display: none;\">date QS:P571,+1563-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.bonhams.com/auctions/11468/lot/89/\">Bonhams</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "22716573": {
+        "pageid": 22716573,
+        "ns": 6,
+        "title": "File:Kitchen life in the 18nt cen.JPG",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 178098,
+            "width": 1280,
+            "height": 960,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kitchen_life_in_the_18nt_cen.JPG/960px-Kitchen_life_in_the_18nt_cen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kitchen_life_in_the_18nt_cen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kitchen_life_in_the_18nt_cen.JPG/960px-Kitchen_life_in_the_18nt_cen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kitchen_life_in_the_18nt_cen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kitchen_life_in_the_18nt_cen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kitchen_life_in_the_18nt_cen.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22716573",
+            "sha1": "3bfb21e0822e8164f982eb8710e381896c504cf8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-15 23:38:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kitchen life in the 18nt cen",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Rhubarb|Sweden in the 18th century|Taken with Kodak EasyShare C713|Skogaholms-köksflygel, Skansen|2008 photographs of Sweden|Self-published work|Home kitchens in Sweden|Historical kitchens in Sweden|Women at work in Sweden|Women of Sweden in 2008|Reenactments in Sweden|Incorrect Exif date|Museums in Sweden photographed in 2008|Women cooking in the 2000s|Women cooking in Sweden|Actresses from Sweden in 2008|People in rooms in Sweden|Home kitchens in the 2000s|18th-century domestic interiors|Women in home kitchens|Female actors performing",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kitchen life in the 18th century, <a href=\"https://en.wikipedia.org/wiki/Skansen\" class=\"extiw\" title=\"en:Skansen\">Skansen</a>, Stockholm, Sweden",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "<p>Taken in 2008 (presumably)<br>\nDate, time or both in the file <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif metadata</a></span> are incorrect/invalid.<br>\n</p>\n10 January 2008, 07:34:43 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\">Self-photographed</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nemracc\" title=\"User:Nemracc\">Nemracc</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "32731565": {
+        "pageid": 32731565,
+        "ns": 6,
+        "title": "File:Kitchen renovation project floors finished microwave in walls painted blinds in.JPG",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 868132,
+            "width": 2592,
+            "height": 1944,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG/960px-Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG/1280px-Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG/960px-Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG/1280px-Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kitchen_renovation_project_floors_finished_microwave_in_walls_painted_blinds_in.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32731565",
+            "sha1": "88aaf95f8ea95162c1ab60c2a96512591436f27e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-11 22:26:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kitchen renovation project floors finished microwave in walls painted blinds in",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Domestic refrigerators|Taken with Sony DSC-W530|CC-Zero|Microwave ovens|Self-published work|Fridge freezers|Windows (interior views)|Home kitchens in the United States|White kitchen appliances|Handyman photos by tom sulcer",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kitchen renovation project finished. View of exposed brick wall, stove and microwave, painted walls, moldings, new floor, new ceiling.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-04-30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tomwsulcer&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tomwsulcer (page does not exist)\">Tomwsulcer</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "94134457": {
+        "pageid": 94134457,
+        "ns": 6,
+        "title": "File:Marengo Street Uptown New Orleans 1990 - Kitchen Refrigerator.jpg",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 10321252,
+            "width": 6101,
+            "height": 4151,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg/960px-Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 435,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg/1280px-Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg/960px-Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 435,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg/1280px-Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94134457",
+            "sha1": "365cffde2e1e115d170a38092f2d5c08dce33b0a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-15 18:15:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marengo Street Uptown New Orleans 1990 - Kitchen Refrigerator",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|1990 in New Orleans|Home kitchens in the 1990s|Home kitchens in New Orleans|Domestic refrigerators in the United States|Interiors of houses in Uptown New Orleans|Houses on Marengo Street, New Orleans",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "View in kitchen doorway, Marengo Street Uptown New Orleans 1990",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1990",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Infrogmation\" title=\"User:Infrogmation\">Infrogmation of New Orleans</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "94663600": {
+        "pageid": 94663600,
+        "ns": 6,
+        "title": "File:Mid-1920s House, Downtown Fort Lauderdale Florida, January 2018 - Interior - Kitchen 02.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5837264,
+            "width": 5184,
+            "height": 3888,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg/960px-Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg/1280px-Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg/960px-Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg/1280px-Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mid-1920s_House%2C_Downtown_Fort_Lauderdale_Florida%2C_January_2018_-_Interior_-_Kitchen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mid-1920s_House,_Downtown_Fort_Lauderdale_Florida,_January_2018_-_Interior_-_Kitchen_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94663600",
+            "sha1": "004af167a7a096014af32cdb91faf32844d75dad",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-02 01:10:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mid-1920s House, Downtown Fort Lauderdale Florida, January 2018 - Interior - Kitchen 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Domestic refrigerators|Kitchen sinks|Home kitchens in Florida|Flickr images reviewed by FlickreviewR 2|United States photographs taken on 2018-01-10|Home kitchens in the 2010s|Stain-grade kitchen cabinets|Stainless steel kitchen appliances|Kitchen wall cabinets, not reaching the ceiling|Coffee machines in the United States|January 2018 in Broward County, Florida|Houses in Fort Lauderdale, Florida|Breakfast nooks",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mid 1920s house, interior, Fort Lauderdale, Florida",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 10 January 2018, 13:12:49",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/infrogmation/27990688889/\">https://www.flickr.com/photos/infrogmation/27990688889/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Infrogmation of New Orleans",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "35865823": {
+        "pageid": 35865823,
+        "ns": 6,
+        "title": "File:Negro domestic servant, Atlanta, Georgia. May 1939. (3110575890).jpg",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 56401,
+            "width": 760,
+            "height": 587,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Negro_domestic_servant%2C_Atlanta%2C_Georgia._May_1939._%283110575890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 494,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Negro_domestic_servant%2C_Atlanta%2C_Georgia._May_1939._%283110575890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 494
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Negro_domestic_servant%2C_Atlanta%2C_Georgia._May_1939._%283110575890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Negro_domestic_servant,_Atlanta,_Georgia._May_1939._(3110575890).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35865823",
+            "sha1": "ae9264821d5f1e2ecfd024912366d8e9ad80c666",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-10-03 00:37:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Negro domestic servant, Atlanta, Georgia. May 1939. (3110575890)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images from the Library of Congress|Residential buildings in Atlanta|Children's high chairs|African Americans in Georgia (U.S. state)|Flickr images reviewed by FlickreviewR|Sitting girls|Girls of the United States|Images from the New York Public Library|PD US FSA/OWI|Women at work in Georgia (U.S. state)|Files from Flickr's 'The Commons'|Black and white photographs of Atlanta|People of the United States in 1939|Building interiors in Atlanta|Girls eating|Farm Security Administration in Georgia (U.S. state)|May 1939 United States photographs|20th-century children of the United States|Black African servants|Home kitchens in the United States|Home kitchens in the 1930s|Women wearing aprons|Maids in the United States|Women at work in the 1930s|Historical built-in kitchens|Farm Security Administration photographs by Marion Post Wolcott|Women in home kitchens|Children in home kitchens|Images from Wikipedia Summer of Monuments uploaded after the deadline|People of Atlanta in 1939",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Digital ID: 1260095. Wolcott, Marion Post -- Photographer. May 1939\n</p><p>Notes:  Original negative #: 51738-D\n</p><p>Source: Farm Security Administration Collection. / Georgia. / Marion Post Wolcott. (<a rel=\"nofollow\" class=\"external text\" href=\"http://digitalgallery.nypl.org/nypldigital/explore/?col_id=147\">more info</a>)\n</p><p>Repository: The New York Public Library. Schomburg Center for Research in Black Culture. Photographs and Prints Division.\n</p><p>See more information about <a rel=\"nofollow\" class=\"external text\" href=\"https://digitalgallery.nypl.org/nypldigital/id?1260095\">this image</a> and others at <a rel=\"nofollow\" class=\"external text\" href=\"http://digitalgallery.nypl.org\">NYPL Digital Gallery</a>.\nPersistent URL: <a rel=\"nofollow\" class=\"external text\" href=\"https://digitalgallery.nypl.org/nypldigital/id?1260095\">digitalgallery.nypl.org/nypldigital/id?1260095</a>\n</p>\n<b>Rights Info:</b> No known copyright restrictions; may be subject to third party rights (for more information, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.nypl.org/node/8314\">click here</a>)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1939-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This image  is available from the United States <a href=\"//commons.wikimedia.org/wiki/Library_of_Congress\" title=\"Library of Congress\">Library of Congress</a>'s <a rel=\"nofollow\" class=\"external text\" href=\"//www.loc.gov/rr/print/\">Prints and Photographs division</a><br> under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://hdl.loc.gov/loc.pnp/fsa.8c36089\">fsa.8c36089</a>.<br><small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marion_Post_Wolcott\" class=\"extiw\" title=\"w:en:Marion Post Wolcott\"><span title=\"American photographer (1910–1990)\">Marion Post Wolcott</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nypl.org/legal/flickr.cfm\">New York Public Library @ Flickr Commons</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "43164535": {
+        "pageid": 43164535,
+        "ns": 6,
+        "title": "File:New Orleans Fern St Kitchen 2.jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1750852,
+            "width": 4608,
+            "height": 3456,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/New_Orleans_Fern_St_Kitchen_2.jpg/960px-New_Orleans_Fern_St_Kitchen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/New_Orleans_Fern_St_Kitchen_2.jpg/1280px-New_Orleans_Fern_St_Kitchen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/New_Orleans_Fern_St_Kitchen_2.jpg/960px-New_Orleans_Fern_St_Kitchen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/New_Orleans_Fern_St_Kitchen_2.jpg/1280px-New_Orleans_Fern_St_Kitchen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/New_Orleans_Fern_St_Kitchen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:New_Orleans_Fern_St_Kitchen_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/43164535",
+            "sha1": "6b9fc24f7e731447f95a1b125c6cb453d93d3bc8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-13 01:25:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "New Orleans Fern St Kitchen 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kitchen sinks|Self-published work|September 2015 in New Orleans|Sinks in the United States|Home kitchens in the 2010s|White kitchen appliances|White kitchen cabinets|Home kitchens in New Orleans|Kitchen wall cabinets, not reaching the ceiling|Domestic refrigerators in the United States|Microwave ovens in Louisiana|Interiors of houses in Carrollton, New Orleans",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Home kitchen in house in Carrollton section of New Orleans.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-09-10 14:52:45",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Infrogmation\" title=\"User:Infrogmation\">Infrogmation of New Orleans</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "18824530": {
+        "pageid": 18824530,
+        "ns": 6,
+        "title": "File:Thomas Wyck - Kitchen Interior - Walters 372809.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2259601,
+            "width": 1607,
+            "height": 1799,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg/960px-Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 716,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg/1280px-Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg/960px-Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 716,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg/1280px-Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Thomas_Wyck_-_Kitchen_Interior_-_Walters_372809.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18824530",
+            "sha1": "0dc450dd86feed7e4b8099de733af1a266d58786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-03-25 01:45:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\">Kitchen Interior</div><i></i></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-author|Bamboccianti|Artworks without Wikidata item|PD-Art (PD-old-100)|Artworks with known accession number|Items with VRTS permission confirmed|Media contributed by the Walters Art Museum|Pages with complex technique templates|CC-PD-Mark|Baroque paintings in the Walters Art Museum|Rafael Valls Limited|Licensed-PD-Art missing SDC digital representation of|Media contributed by the Walters Art Museum without wikidata item|17th-century interiors and homewares in painting|17th-century food, drinks and cooking in painting|Paintings by Thomas Wijck|Kitchen interiors in Dutch genre paintings",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Thomas_Wijck\" class=\"extiw\" title=\"w:en:Thomas Wijck\"><span title=\"painter from the Dutch Republic (1616-1677)\">Thomas Wijck</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "This is a fine example of the type of painting of everyday life for which the Dutch Golden Age is justly famous. The elevation of the everyday life of ordinary working people to an aesthetic moment, as in Wyck's sensitively executed painting of a cook, is characteristic of the Haarlem school at mid century.\n<p>During Wyck's working years, the best known Haarlem artist depicting the working classes was Jan Steen, whose forte was large scenes of merrymaking, while Wyck's intimate scenes typically depict moments of quiet, with one or two figures in a domestic setting and bathed in the cool limpid light of Northern Europe coming through a window at the left, a type of subject that other artists outside of Haarlem, such as Vermeer, also explored. \n</p>\nThere is another painting by the artist, a \"Kitchen Interior with Woman and Child,\" (formerly with Richard Greene, London), that represents the same interior. The setting may be an actual one, perhaps from the painter's own home.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1650 and 1670<div style=\"display: none;\">date QS:P571,+1650-00-00T00:00:00Z/7,P1319,+1650-00-00T00:00:00Z/9,P1326,+1670-00-00T00:00:00Z/9</div> (<a href=\"https://en.wikipedia.org/wiki/en:Baroque\" class=\"extiw\" title=\"w:en:Baroque\"><span title=\"cultural movement, starting around 1600\">Baroque</span></a><div style=\"display: none;\">era QS:P2348,Q37853</div>)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/en:Walters_Art_Museum\" class=\"extiw\" title=\"w:en:Walters Art Museum\"><span title=\"art museum in Baltimore, Maryland, US\">Walters Art Museum</span></a>: <span typeof=\"mw:File\"><a href=\"https://thewalters.org/\" rel=\"nofollow\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nuvola_filesystems_folder_home.svg/20px-Nuvola_filesystems_folder_home.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nuvola_filesystems_folder_home.svg/40px-Nuvola_filesystems_folder_home.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"128\" data-file-height=\"128\"></a></span> <a rel=\"nofollow\" class=\"external text\" href=\"https://thewalters.org/\">Home page</a> <span typeof=\"mw:File\"><a href=\"https://art.thewalters.org/detail/79242\" rel=\"nofollow\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Information_icon.svg/20px-Information_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Information_icon.svg/40px-Information_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"620\" data-file-height=\"620\"></a></span> <a rel=\"nofollow\" class=\"external text\" href=\"https://art.thewalters.org/detail/79242\">Info about artwork</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2012021710000834 2%3D2012021710000834\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2012021710000834\" class=\"extiw\" title=\"ticket:2012021710000834\">ticket #2012021710000834</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2012021710000834\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2012021710000834</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222012021710000834%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2012021710000834\"></span></td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "22716572": {
+        "pageid": 22716572,
+        "ns": 6,
+        "title": "File:Workingroom in the kitchen wing.JPG",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 283578,
+            "width": 1280,
+            "height": 960,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Workingroom_in_the_kitchen_wing.JPG/960px-Workingroom_in_the_kitchen_wing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/08/Workingroom_in_the_kitchen_wing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Workingroom_in_the_kitchen_wing.JPG/960px-Workingroom_in_the_kitchen_wing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/08/Workingroom_in_the_kitchen_wing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Workingroom_in_the_kitchen_wing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Workingroom_in_the_kitchen_wing.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22716572",
+            "sha1": "12e016ce986fa0377aceda22d01f031dab1207c8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-15 23:38:55",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Workingroom in the kitchen wing",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Kodak EasyShare C713|Skogaholms Manor|Skogaholms-köksflygel, Skansen|Self-published work|Historical kitchens in Sweden|18th-century domestic interiors",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Workingroom in the kitchen wing, <a href=\"https://en.wikipedia.org/wiki/Skansen\" class=\"extiw\" title=\"en:Skansen\">Skansen</a>, Stockholm, Sweden",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-01-10 07:24:23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nemracc\" title=\"User:Nemracc\">Nemracc</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

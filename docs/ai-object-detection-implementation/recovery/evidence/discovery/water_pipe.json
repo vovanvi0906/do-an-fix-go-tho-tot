@@ -1,0 +1,67 @@
+{
+  "className": "water_pipe",
+  "query": "water pipe",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Water Pipe",
+      "url": "https://universe.roboflow.com/water-pipe-f0hcl/water-pipe-joswe",
+      "type": "object-detection",
+      "classes": [
+        "1"
+      ],
+      "classCount": 1,
+      "images": 150,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Water pipe",
+      "url": "https://universe.roboflow.com/hoang-tu-dsspi/water-pipe-xxezu",
+      "type": "object-detection",
+      "classes": [
+        "aeroplane",
+        "backpack",
+        "bicycle",
+        "book",
+        "bottle",
+        "bowl",
+        "bus",
+        "cake",
+        "car",
+        "cell phone",
+        "chair",
+        "clock",
+        "cup",
+        "diningtable",
+        "dog",
+        "elephant",
+        "fork",
+        "frisbee",
+        "giraffe",
+        "horse"
+      ],
+      "classCount": 37,
+      "images": 85,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "pipe",
+      "url": "https://universe.roboflow.com/pipeteste/pipe-bxrdf",
+      "type": "object-detection",
+      "classes": [
+        "pipe"
+      ],
+      "classCount": 1,
+      "images": 680,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": 10
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { Injectable, Dependencies, NotFoundException } from '@nestjs/common';
-import { activeTarget, pageQuery } from '../symptoms/symptom-catalog';
+import { activeTarget, buildServiceWhere, pageQuery } from './catalog-validation';
 import { PrismaService } from '../../infrastructure/database/prisma.service';
 
 @Injectable()
@@ -43,6 +43,7 @@ export class ServicesService {
   async getTargets(categoryId) {
     const where = {
       isActive: true,
+      category: { isActive: true },
       ...(categoryId ? { categoryId } : {}),
     };
     return this.prisma.serviceTarget.findMany({
@@ -62,25 +63,7 @@ export class ServicesService {
       query.limit !== undefined ||
       query.search !== undefined;
     const pagination = paged ? pageQuery(query) : null;
-    const where = {
-      isActive: true,
-      ...(categoryId ? { categoryId } : {}),
-      ...(targetId ? { targetId } : {}),
-      category: { isActive: true },
-      ...(pagination?.search
-        ? {
-            OR: [
-              { name: { contains: pagination.search, mode: 'insensitive' } },
-              {
-                description: {
-                  contains: pagination.search,
-                  mode: 'insensitive',
-                },
-              },
-            ],
-          }
-        : {}),
-    };
+    const where = buildServiceWhere(categoryId, targetId, pagination?.search);
 
     const items = await this.prisma.service.findMany({
       where,
@@ -114,7 +97,8 @@ export class ServicesService {
     if (
       !service ||
       !service.isActive ||
-      (service.category && !service.category.isActive)
+      (service.category && !service.category.isActive) ||
+      (service.targetId && !service.target?.isActive)
     ) {
       throw new NotFoundException(
         'Dịch vụ không tồn tại hoặc đã ngừng hoạt động',

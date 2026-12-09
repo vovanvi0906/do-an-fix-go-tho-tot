@@ -1,0 +1,53 @@
+{
+  "className": "irrigation_sprinkler",
+  "query": "irrigation sprinkler",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "sprinkler",
+      "url": "https://universe.roboflow.com/redball-detection-tuopm/sprinkler-ljnbu",
+      "type": "object-detection",
+      "classes": [
+        "fire sprkinler"
+      ],
+      "classCount": 1,
+      "images": 131,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Irrigation",
+      "url": "https://universe.roboflow.com/isp-ills2/irrigation-twtw7",
+      "type": "object-detection",
+      "classes": [
+        "germination",
+        "tillering"
+      ],
+      "classCount": 2,
+      "images": 94,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Irrigation",
+      "url": "https://universe.roboflow.com/monera/irrigation-wc46l",
+      "type": "object-detection",
+      "classes": [
+        "plant",
+        "water",
+        "bulding",
+        "lining",
+        "polluted"
+      ],
+      "classCount": 5,
+      "images": 70,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

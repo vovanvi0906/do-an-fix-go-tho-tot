@@ -1,0 +1,24 @@
+FAIL __tests__/roleGuard.test.js
+  ● Test suite failed to run
+
+    TypeError: _tokenStorage.tokenStorage.onClear is not a function
+
+      107 | };
+      108 |
+    > 109 | tokenStorage.onClear(async (clearedUser) => {
+          |              ^
+      110 |   if (clearedUser?.id) await clearUserOrders(clearedUser.id);
+      111 |   await clearLegacyOrders();
+      112 | });
+
+      at Object.onClear (src/services/storage/orderStorage.js:109:14)
+      at Object.require (src/features/settings/services/customerSettingsStorage.js:2:1)
+      at Object.require (src/features/settings/store/customerSettingsStore.js:3:1)
+      at Object.require (src/theme/index.js:4:1)
+      at Object.require (/home/vanvi/Work/do-an-fix-go-tho-tot/customer-app/app/(user)../../../../../_layout.jsx:5:1)
+      at Object.require (__tests__/roleGuard.test.js:21:1)
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        0.551 s

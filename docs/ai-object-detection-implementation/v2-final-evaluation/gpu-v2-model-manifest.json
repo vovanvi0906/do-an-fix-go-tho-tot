@@ -1,0 +1,48 @@
+{
+  "schema": "fixgo.gpu-v2-model-manifest.v1",
+  "scope": "RESEARCH_ONLY",
+  "releaseStatus": "EXPERIMENTAL_UNAPPROVED",
+  "activated": false,
+  "objectDetectorEnabledByDefault": false,
+  "commercialDistributionPermitted": false,
+  "lineage": {
+    "baseArchitecture": "YOLOv8n Detection (ai-service/weights/yolov8n.pt, AGPL-3.0)",
+    "warmStartCheckpoint": "stage2-best.pt (c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f)",
+    "trainingDatasetVersion": "904f5df1492170a2b7c9fd7fb4ce048d1eef1e60bc8438e1dd5a7d74f1e26806",
+    "mappingVersion": "fde477cd51a6ee92072b5c5f82b3f0fcc33d77d39563bfb4e74143a53e283269",
+    "datasetLicenses": {
+      "CC BY 2.0": 1486,
+      "CC BY-NC-SA 2.0": 83,
+      "CC BY-SA 2.0": 40,
+      "CC BY-NC 2.0": 33,
+      "CC0 1.0": 1
+    },
+    "nonCommercialConstraints": "116/1643 V2 images carry CC BY-NC or CC BY-NC-SA licenses plus AGPL-3.0 pretrained weights; strictly RESEARCH_ONLY."
+  },
+  "weights": {
+    "bestPtPath": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/weights/best.pt",
+    "bestPtSha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+    "lastPtPath": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/weights/last.pt",
+    "lastPtSha256": "7b9be40b50af7bad396b54d9f3f0733076dd9f675954d8c00bee11a0f2fa06ba"
+  },
+  "modelSpecs": {
+    "task": "detect",
+    "classes": [
+      "air_conditioner",
+      "blender",
+      "ceiling_fan",
+      "faucet",
+      "microwave",
+      "power_outlet",
+      "refrigerator",
+      "sink",
+      "toilet",
+      "washing_machine"
+    ],
+    "numClasses": 10,
+    "imgsz": 640,
+    "epochsCompleted": 60,
+    "bestFitnessEpoch": 40,
+    "ultralyticsVersion": "8.4.188"
+  }
+}

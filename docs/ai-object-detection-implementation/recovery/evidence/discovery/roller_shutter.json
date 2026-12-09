@@ -1,0 +1,51 @@
+{
+  "className": "roller_shutter",
+  "query": "roller shutter",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "shutter",
+      "url": "https://universe.roboflow.com/yashikas-workspace-ptzdd/shutter-gipyp",
+      "type": "object-detection",
+      "classes": [
+        "closed",
+        "opened",
+        "partially_opened"
+      ],
+      "classCount": 3,
+      "images": 519,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "shutter",
+      "url": "https://universe.roboflow.com/aivision-jsg4v/shutter-cbzwv",
+      "type": "object-detection",
+      "classes": [
+        "frame",
+        "shutter"
+      ],
+      "classCount": 2,
+      "images": 44,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "shutter",
+      "url": "https://universe.roboflow.com/watcharawits-workspace-zov8i/shutter-4m0od",
+      "type": "object-detection",
+      "classes": [
+        "shutter"
+      ],
+      "classCount": 1,
+      "images": 28,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

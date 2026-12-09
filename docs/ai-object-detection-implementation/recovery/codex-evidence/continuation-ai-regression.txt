@@ -1,0 +1,20 @@
+test_no_fault_or_service_fields (eval.test_diagnose_contract.DiagnoseContractTests.test_no_fault_or_service_fields) ... ok
+test_public_paths_and_invalid_bytes_are_invalid_images (eval.test_diagnose_contract.DiagnoseContractTests.test_public_paths_and_invalid_bytes_are_invalid_images) ... ok
+test_remote_catalog_sync_is_forbidden (eval.test_diagnose_contract.DiagnoseContractTests.test_remote_catalog_sync_is_forbidden) ... ok
+test_detector_failure_degrades_without_fault_labels (eval.test_visual_detector.VisualDetectorTests.test_detector_failure_degrades_without_fault_labels) ... ok
+test_disabled_and_missing_model_never_invent_signs (eval.test_visual_detector.VisualDetectorTests.test_disabled_and_missing_model_never_invent_signs) ... ok
+test_general_detector_or_unreviewed_manifest_cannot_load (eval.test_visual_detector.VisualDetectorTests.test_general_detector_or_unreviewed_manifest_cannot_load) ... VISUAL_MODEL_UNAVAILABLE: model/evaluation manifest invalid; no fault inference enabled.
+ok
+test_object_and_sign_are_spatially_associated (eval.test_visual_detector.VisualDetectorTests.test_object_and_sign_are_spatially_associated) ... ok
+test_old_visual_flag_cannot_reactivate_detector_in_scan (eval.test_visual_detector.VisualDetectorTests.test_old_visual_flag_cannot_reactivate_detector_in_scan) ... ok
+test_outside_ambiguous_low_confidence_and_invalid_boxes_abstain (eval.test_visual_detector.VisualDetectorTests.test_outside_ambiguous_low_confidence_and_invalid_boxes_abstain) ... ok
+test_catalog_flag_can_mark_other_targets_non_visual (eval.test_target_matcher.TargetMatcherTests.test_catalog_flag_can_mark_other_targets_non_visual) ... ok
+test_clear_winner_is_selected (eval.test_target_matcher.TargetMatcherTests.test_clear_winner_is_selected) ... ok
+test_near_tie_returns_options_without_auto_selection (eval.test_target_matcher.TargetMatcherTests.test_near_tie_returns_options_without_auto_selection) ... ok
+test_non_visual_service_task_is_never_matched_from_pixels (eval.test_target_matcher.TargetMatcherTests.test_non_visual_service_task_is_never_matched_from_pixels) ... ok
+test_single_candidate_and_empty_are_handled (eval.test_target_matcher.TargetMatcherTests.test_single_candidate_and_empty_are_handled) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.045s
+
+OK

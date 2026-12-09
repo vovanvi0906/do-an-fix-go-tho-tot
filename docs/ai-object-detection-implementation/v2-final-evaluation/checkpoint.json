@@ -1,0 +1,35 @@
+{
+  "schema": "fixgo.v2-final-evaluation-checkpoint.v1",
+  "scope": "RESEARCH_ONLY",
+  "branch": "feat/object-detection-pipeline",
+  "currentPhase": "COMPLETED",
+  "acceptanceVerdict": {
+    "acceptancePassed": false,
+    "metricTargetsPassed": false,
+    "objectDetectorEnabledByDefault": false,
+    "experimentalPreviewOptInReady": true
+  },
+  "artifacts": {
+    "v2ExportArchivePath": "/home/vanvi/Downloads/fixgo-mc10-gpu-export-20261206T203036228690Z.zip",
+    "v2ExportArchiveSha256": "8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156",
+    "v2BestPtSha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+    "v4HoldoutVersion": "e42ce76458dd9cba00869a4dcbc055c55baa6db7138da6f6432d0cd59c41fc4b",
+    "selectionLockVersion": "80aeab519b69efc81e1cf7a5927adfb1bd79ec9b311fd348d1de55cc1fd3044d",
+    "updatedV2ColabKitSha256": "02d10b085908039ed67a92b417784eb36c4b68b29fc5f14431172762b53f809d",
+    "experimentalBundleManifest": ".detector-data/models/fixgo-mc10-v2-experimental/model-manifest.json"
+  },
+  "completedSteps": [
+    "PHASE_00",
+    "PHASE_01",
+    "PHASE_02",
+    "PHASE_03",
+    "PHASE_04",
+    "PHASE_05",
+    "PHASE_06",
+    "PHASE_07",
+    "PHASE_08",
+    "PHASE_10",
+    "PHASE_11",
+    "PHASE_12"
+  ]
+}

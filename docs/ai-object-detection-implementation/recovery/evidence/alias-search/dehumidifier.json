@@ -1,0 +1,57 @@
+{
+  "className": "dehumidifier",
+  "query": "dehumidifier appliance",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "appliance",
+      "url": "https://universe.roboflow.com/furniture-pp9ke/appliance-hnlxr",
+      "type": "object-detection",
+      "classes": [
+        "bed",
+        "chair",
+        "refrigerator",
+        "table",
+        "tv",
+        "washing_machine"
+      ],
+      "classCount": 6,
+      "images": 441,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Appliance",
+      "url": "https://universe.roboflow.com/project-b0wgj/appliance-eapen",
+      "type": "object-detection",
+      "classes": [
+        "air conditioner",
+        "drum washing machine",
+        "washing machine"
+      ],
+      "classCount": 3,
+      "images": 1170,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "appliance",
+      "url": "https://universe.roboflow.com/work-qajsv/appliance-qngfn",
+      "type": "object-detection",
+      "classes": [
+        "microwave",
+        "refrigerator",
+        "tvmonitor"
+      ],
+      "classCount": 3,
+      "images": 6081,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

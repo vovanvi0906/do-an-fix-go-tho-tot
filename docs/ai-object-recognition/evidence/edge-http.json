@@ -1,0 +1,243 @@
+[
+  {
+    "case": "OOD-synthetic-face",
+    "endpoint": "/ai/v2/diagnose",
+    "httpStatus": 200,
+    "response": {
+      "recognitionStatus": "UNKNOWN",
+      "suggestedCategoryId": null,
+      "suggestedCategoryName": null,
+      "suggestedTargetId": null,
+      "suggestedTargetName": null,
+      "categoryCandidates": [
+        {
+          "id": "lam-vuon",
+          "slug": "lam-vuon",
+          "name": "Làm vườn",
+          "confidence": 0.5496426820755005,
+          "provenance": "yolo_category_support_only"
+        },
+        {
+          "id": "thiet-bi",
+          "slug": "thiet-bi",
+          "name": "Thiết bị gia dụng",
+          "confidence": 0.2794581949710846,
+          "provenance": "yolo_category_support_only"
+        },
+        {
+          "id": "dien-lanh",
+          "slug": "dien-lanh",
+          "name": "Điện lạnh",
+          "confidence": 0.08460481464862823,
+          "provenance": "yolo_category_support_only"
+        }
+      ],
+      "targetCandidates": [],
+      "similarity": null,
+      "confidence": null,
+      "detectedLabels": [],
+      "requiresConfirmation": true,
+      "decision_source": "clip_global_cosine",
+      "engine": "model",
+      "model_version": "fixgo-object-v1",
+      "modelInfo": {
+        "objectRecognition": "CLIP ViT-B/32",
+        "categoryClassification": "YOLOv8n-cls FixGo",
+        "modelsLoaded": {
+          "clip": true,
+          "yoloClassifier": true
+        }
+      },
+      "notes": "Chọn đối tượng phù hợp hoặc chụp rõ một đối tượng."
+    }
+  },
+  {
+    "case": "blur-synthetic",
+    "endpoint": "/ai/v2/diagnose",
+    "httpStatus": 200,
+    "response": {
+      "recognitionStatus": "INVALID_IMAGE",
+      "suggestedCategoryId": null,
+      "suggestedCategoryName": null,
+      "suggestedTargetId": null,
+      "suggestedTargetName": null,
+      "categoryCandidates": [],
+      "targetCandidates": [],
+      "similarity": null,
+      "confidence": null,
+      "detectedLabels": [],
+      "requiresConfirmation": true,
+      "decision_source": "unavailable",
+      "engine": "unavailable",
+      "model_version": "fixgo-object-v1",
+      "modelInfo": {
+        "objectRecognition": "CLIP ViT-B/32",
+        "categoryClassification": "YOLOv8n-cls FixGo"
+      },
+      "notes": "IMAGE_TOO_BLURRY"
+    }
+  },
+  {
+    "case": "multi-object-D107",
+    "endpoint": "/ai/v2/diagnose",
+    "httpStatus": 200,
+    "response": {
+      "recognitionStatus": "RECOGNIZED",
+      "suggestedCategoryId": "sua-dien",
+      "suggestedCategoryName": "Sửa điện",
+      "suggestedTargetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+      "suggestedTargetName": "Dây điện / Cáp điện",
+      "categoryCandidates": [
+        {
+          "id": "sua-dien",
+          "slug": "sua-dien",
+          "name": "Sửa điện",
+          "confidence": 0.9692185521125793,
+          "provenance": "yolo_category_support_only"
+        },
+        {
+          "id": "dien-lanh",
+          "slug": "dien-lanh",
+          "name": "Điện lạnh",
+          "confidence": 0.012945529073476791,
+          "provenance": "yolo_category_support_only"
+        },
+        {
+          "id": "thiet-bi",
+          "slug": "thiet-bi",
+          "name": "Thiết bị gia dụng",
+          "confidence": 0.006857442203909159,
+          "provenance": "yolo_category_support_only"
+        }
+      ],
+      "targetCandidates": [
+        {
+          "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+          "targetName": "Dây điện / Cáp điện",
+          "targetCategory": "sua-dien",
+          "similarity": 0.33274,
+          "rankingScore": 0.33274,
+          "margin": 0.020790904760360718,
+          "comparisons": 66,
+          "provenance": "clip_global_cosine"
+        },
+        {
+          "targetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "targetName": "Hộp nối điện / Hộp kỹ thuật",
+          "targetCategory": "sua-dien",
+          "similarity": 0.311949,
+          "rankingScore": 0.311949,
+          "margin": null,
+          "comparisons": 66,
+          "provenance": "clip_global_cosine"
+        },
+        {
+          "targetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+          "targetName": "Aptomat / CB / MCB",
+          "targetCategory": "sua-dien",
+          "similarity": 0.296161,
+          "rankingScore": 0.296161,
+          "margin": null,
+          "comparisons": 66,
+          "provenance": "clip_global_cosine"
+        }
+      ],
+      "similarity": 0.33274,
+      "confidence": null,
+      "detectedLabels": [
+        "Dây điện / Cáp điện"
+      ],
+      "requiresConfirmation": true,
+      "decision_source": "clip_global_cosine",
+      "engine": "model",
+      "model_version": "fixgo-object-v1",
+      "modelInfo": {
+        "objectRecognition": "CLIP ViT-B/32",
+        "categoryClassification": "YOLOv8n-cls FixGo",
+        "modelsLoaded": {
+          "clip": true,
+          "yoloClassifier": true
+        }
+      },
+      "notes": "Xác nhận đối tượng để xem dịch vụ."
+    }
+  },
+  {
+    "case": "legacy-V1-D011",
+    "endpoint": "/ai/diagnose",
+    "httpStatus": 200,
+    "response": {
+      "recognitionStatus": "RECOGNIZED",
+      "suggestedCategoryId": "sua-nuoc",
+      "suggestedCategoryName": "Sửa nước",
+      "suggestedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+      "suggestedTargetName": "Đường ống cấp / thoát nước",
+      "categoryCandidates": [
+        {
+          "id": "dien-lanh",
+          "slug": "dien-lanh",
+          "name": "Điện lạnh",
+          "confidence": 0.13308200240135193,
+          "provenance": "yolo_category_support_only"
+        },
+        {
+          "id": "sua-dien",
+          "slug": "sua-dien",
+          "name": "Sửa điện",
+          "confidence": 0.020376402884721756,
+          "provenance": "yolo_category_support_only"
+        }
+      ],
+      "targetCandidates": [
+        {
+          "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+          "targetName": "Đường ống cấp / thoát nước",
+          "targetCategory": "sua-nuoc",
+          "similarity": 0.279174,
+          "rankingScore": 0.279174,
+          "margin": 0.020932644605636597,
+          "comparisons": 66,
+          "provenance": "clip_global_cosine"
+        },
+        {
+          "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "targetName": "Hệ thống tưới / Sân vườn tổng thể",
+          "targetCategory": "lam-vuon",
+          "similarity": 0.258241,
+          "rankingScore": 0.258241,
+          "margin": null,
+          "comparisons": 66,
+          "provenance": "clip_global_cosine"
+        },
+        {
+          "targetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+          "targetName": "Vòi nước / Vòi sen",
+          "targetCategory": "sua-nuoc",
+          "similarity": 0.253313,
+          "rankingScore": 0.253313,
+          "margin": null,
+          "comparisons": 66,
+          "provenance": "clip_global_cosine"
+        }
+      ],
+      "similarity": 0.279174,
+      "confidence": null,
+      "detectedLabels": [
+        "Đường ống cấp / thoát nước"
+      ],
+      "requiresConfirmation": true,
+      "decision_source": "clip_global_cosine",
+      "engine": "model",
+      "model_version": "fixgo-object-v1",
+      "modelInfo": {
+        "objectRecognition": "CLIP ViT-B/32",
+        "categoryClassification": "YOLOv8n-cls FixGo",
+        "modelsLoaded": {
+          "clip": true,
+          "yoloClassifier": true
+        }
+      },
+      "notes": "Xác nhận đối tượng để xem dịch vụ."
+    }
+  }
+]

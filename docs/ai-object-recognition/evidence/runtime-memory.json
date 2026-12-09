@@ -1,0 +1,32 @@
+{
+  "protocol": "one isolated cold process per revision, CPU threads2, shared model cache, includes FaceID/COCO loaders required by other functions; not production capacity",
+  "beforeSource": "git HEAD (main/clip/recommendation were clean at task start)",
+  "before": {
+    "startupMs": 6151.6625650001515,
+    "rssKiB": 1161528,
+    "peakRssKiB": 1160156,
+    "models": {
+      "yolo_cls": true,
+      "yolo_detect": true,
+      "visual_service": false,
+      "face_detector": true,
+      "face_recognizer": true,
+      "opencv_cv": true,
+      "observable_candidate": false,
+      "multiservice_observer": true,
+      "clip": true
+    }
+  },
+  "after": {
+    "startupMs": 5046.096915997623,
+    "rssKiB": 1198340,
+    "peakRssKiB": 1197280,
+    "models": {
+      "yolo_cls": true,
+      "face_detector": true,
+      "face_recognizer": true,
+      "opencv_cv": true,
+      "clip": true
+    }
+  }
+}

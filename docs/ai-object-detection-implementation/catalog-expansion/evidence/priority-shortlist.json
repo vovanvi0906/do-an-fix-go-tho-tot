@@ -1,0 +1,519 @@
+[
+  {
+    "targetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+    "slug": "bong-den-den-led",
+    "nameVi": "Bóng đèn / Đèn LED",
+    "nameEn": "Light bulb / LED light",
+    "synonyms": [
+      "Bóng đèn",
+      "Đèn LED",
+      "Light bulb",
+      "LED light"
+    ],
+    "category": "Sửa điện",
+    "categorySlug": "sua-dien",
+    "serviceCount": 11,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.8425,
+    "priorityComponents": {
+      "services": 11,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: light bulb subtype",
+    "caveat": "LED panel khác bóng rời",
+    "identityPrompts": [
+      "a photo of ceiling light bulb, LED tube light, or downlight lamp",
+      "a close-up view of ceiling light bulb, LED tube light, or downlight lamp"
+    ]
+  },
+  {
+    "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+    "slug": "cay-canh-chau-cay",
+    "nameVi": "Cây cảnh / Chậu cây",
+    "nameEn": "Ornamental plant / Potted plant",
+    "synonyms": [
+      "Cây cảnh",
+      "Chậu cây",
+      "Ornamental plant",
+      "Potted plant"
+    ],
+    "category": "Làm vườn",
+    "categorySlug": "lam-vuon",
+    "serviceCount": 10,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.825,
+    "priorityComponents": {
+      "services": 10,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: houseplant subtype",
+    "caveat": "Chậu cây/cây lớn có ranh giới mờ",
+    "identityPrompts": [
+      "a photo of ornamental plants in pots",
+      "a close-up view of ornamental plants in pots",
+      "a photo of a potted bonsai tree and flowering shrubs",
+      "a close-up view of a potted bonsai tree and flowering shrubs"
+    ]
+  },
+  {
+    "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+    "slug": "cong-tac-dien",
+    "nameVi": "Công tắc điện",
+    "nameEn": "Light switch",
+    "synonyms": [
+      "Công tắc điện",
+      "Light switch"
+    ],
+    "category": "Sửa điện",
+    "categorySlug": "sua-dien",
+    "serviceCount": 10,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.825,
+    "priorityComponents": {
+      "services": 10,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: switch",
+    "caveat": "Phân biệt ổ cắm và công tắc thông minh",
+    "identityPrompts": [
+      "a photo of a wall light switch with a flat rocker button",
+      "a close-up view of a wall light switch with a flat rocker button",
+      "a photo of a household wall plate with toggle switches",
+      "a close-up view of a household wall plate with toggle switches"
+    ]
+  },
+  {
+    "targetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+    "slug": "sofa-nem-tham-rem",
+    "nameVi": "Sofa / Nệm / Thảm / Rèm",
+    "nameEn": "Sofa / Mattress / Carpet / Curtain",
+    "synonyms": [
+      "Sofa",
+      "Nệm",
+      "Thảm",
+      "Rèm",
+      "Mattress",
+      "Carpet",
+      "Curtain"
+    ],
+    "category": "Giúp việc",
+    "categorySlug": "giup-viec",
+    "serviceCount": 10,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.825,
+    "priorityComponents": {
+      "services": 10,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: curtain subtype",
+    "caveat": "Phải có reference riêng cho sofa/nệm/thảm",
+    "identityPrompts": [
+      "a photo of fabric sofa couch, mattress, floor carpet, or window curtain",
+      "a close-up view of fabric sofa couch, mattress, floor carpet, or window curtain"
+    ]
+  },
+  {
+    "targetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+    "slug": "bep-gas-bep-gas-am",
+    "nameVi": "Bếp gas / Bếp gas âm",
+    "nameEn": "Gas stove / Built-in gas hob",
+    "synonyms": [
+      "Bếp gas",
+      "Bếp gas âm",
+      "Gas stove",
+      "Built-in gas hob"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 9,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.8075,
+    "priorityComponents": {
+      "services": 9,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: gas stove",
+    "caveat": "Nhầm bếp từ; cần negative bếp điện",
+    "identityPrompts": [
+      "a photo of kitchen gas stove burner cooktop",
+      "a close-up view of kitchen gas stove burner cooktop",
+      "a photo of built-in kitchen gas hob",
+      "a close-up view of built-in kitchen gas hob"
+    ]
+  },
+  {
+    "targetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+    "slug": "cay-bong-mat-cay-lon",
+    "nameVi": "Cây bóng mát / Cây lớn",
+    "nameEn": "Shade tree / Large tree",
+    "synonyms": [
+      "Cây bóng mát",
+      "Cây lớn",
+      "Shade tree",
+      "Large tree"
+    ],
+    "category": "Làm vườn",
+    "categorySlug": "lam-vuon",
+    "serviceCount": 9,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.8075,
+    "priorityComponents": {
+      "services": 9,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: tree",
+    "caveat": "Phân biệt cây cảnh và hàng rào cây",
+    "identityPrompts": [
+      "a photo of a large shade tree with a trunk and leafy branches",
+      "a close-up view of a large shade tree with a trunk and leafy branches",
+      "a photo of a tall garden tree canopy",
+      "a close-up view of a tall garden tree canopy"
+    ]
+  },
+  {
+    "targetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+    "slug": "cua-kinh-cua-so-ban-cong",
+    "nameVi": "Cửa kính / Cửa sổ / Ban công",
+    "nameEn": "Glass door / Window / Balcony",
+    "synonyms": [
+      "Cửa kính",
+      "Cửa sổ",
+      "Ban công",
+      "Glass door",
+      "Window",
+      "Balcony"
+    ],
+    "category": "Giúp việc",
+    "categorySlug": "giup-viec",
+    "serviceCount": 8,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.79,
+    "priorityComponents": {
+      "services": 8,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: window subtype",
+    "caveat": "Chưa phủ toàn bộ ban công và cửa kính",
+    "identityPrompts": [
+      "a photo of glass window panes in a frame",
+      "a close-up view of glass window panes in a frame",
+      "a photo of a sliding glass door and balcony railings",
+      "a close-up view of a sliding glass door and balcony railings"
+    ]
+  },
+  {
+    "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+    "slug": "lo-nuong-noi-chien-khong-dau",
+    "nameVi": "Lò nướng / Nồi chiên không dầu",
+    "nameEn": "Oven / Air fryer",
+    "synonyms": [
+      "Lò nướng",
+      "Nồi chiên không dầu",
+      "Oven",
+      "Air fryer"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 8,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.79,
+    "priorityComponents": {
+      "services": 8,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: oven subtype",
+    "caveat": "Chưa phủ nồi chiên không dầu",
+    "identityPrompts": [
+      "a photo of kitchen electric oven or air fryer",
+      "a close-up view of kitchen electric oven or air fryer"
+    ]
+  },
+  {
+    "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+    "slug": "may-pha-ca-phe-am-sieu-toc",
+    "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+    "nameEn": "Coffee machine / Electric kettle",
+    "synonyms": [
+      "Máy pha cà phê",
+      "Ấm siêu tốc",
+      "Coffee machine",
+      "Electric kettle"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 8,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.79,
+    "priorityComponents": {
+      "services": 8,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 3,
+      "dataOrdinal": 3
+    },
+    "dataEvidence": "OI human boxes: coffee machine subtype",
+    "caveat": "Tách ấm siêu tốc khỏi máy pha cà phê khi thu ảnh tham chiếu",
+    "identityPrompts": [
+      "a photo of electric water kettle or coffee machine",
+      "a close-up view of electric water kettle or coffee machine"
+    ]
+  },
+  {
+    "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+    "slug": "day-dien-cap-dien",
+    "nameVi": "Dây điện / Cáp điện",
+    "nameEn": "Electrical wire / Power cable",
+    "synonyms": [
+      "Dây điện",
+      "Cáp điện",
+      "Electrical wire",
+      "Power cable"
+    ],
+    "category": "Sửa điện",
+    "categorySlug": "sua-dien",
+    "serviceCount": 13,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.5442,
+    "priorityComponents": {
+      "services": 13,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 1,
+      "dataOrdinal": 0
+    },
+    "dataEvidence": "Existing identity prompts; no independent set yet",
+    "caveat": "Dịch vụ nhiều; không suy diễn loại điện từ ảnh",
+    "identityPrompts": [
+      "a photo of electrical wiring cables with copper conductors and plastic insulation",
+      "a close-up view of electrical wiring cables with copper conductors and plastic insulation",
+      "a photo of a bundle of insulated electrical wires in a wall box",
+      "a close-up view of a bundle of insulated electrical wires in a wall box"
+    ]
+  },
+  {
+    "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "slug": "duong-ong-cap-thoat-nuoc",
+    "nameVi": "Đường ống cấp / thoát nước",
+    "nameEn": "Water supply pipe / Drain pipe",
+    "synonyms": [
+      "Đường ống cấp",
+      "thoát nước",
+      "Water supply pipe",
+      "Drain pipe"
+    ],
+    "category": "Sửa nước",
+    "categorySlug": "sua-nuoc",
+    "serviceCount": 12,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.5267,
+    "priorityComponents": {
+      "services": 12,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 1,
+      "dataOrdinal": 0
+    },
+    "dataEvidence": "Existing identity prompts; no independent set yet",
+    "caveat": "Dịch vụ nhiều; phân biệt dây điện/ống; chọn phạm vi thủ công",
+    "identityPrompts": [
+      "a photo of water supply pipes with elbow fittings and shutoff valves",
+      "a close-up view of water supply pipes with elbow fittings and shutoff valves",
+      "a photo of PVC plumbing drain pipes beneath a sink",
+      "a close-up view of PVC plumbing drain pipes beneath a sink",
+      "a photo of metal or plastic water pipes joined by plumbing fittings",
+      "a close-up view of metal or plastic water pipes joined by plumbing fittings"
+    ]
+  },
+  {
+    "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+    "slug": "may-hut-bui-robot-hut-bui",
+    "nameVi": "Máy hút bụi / Robot hút bụi",
+    "nameEn": "Vacuum cleaner / Robot vacuum",
+    "synonyms": [
+      "Máy hút bụi",
+      "Robot hút bụi",
+      "Vacuum cleaner",
+      "Robot vacuum"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 10,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.4917,
+    "priorityComponents": {
+      "services": 10,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 1,
+      "dataOrdinal": 0
+    },
+    "dataEvidence": "Household source metadata; images not verified",
+    "caveat": "Hình dạng robot khác máy hút bụi cầm tay",
+    "identityPrompts": [
+      "a photo of robot vacuum cleaner or handheld vacuum cleaner",
+      "a close-up view of robot vacuum cleaner or handheld vacuum cleaner"
+    ]
+  },
+  {
+    "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+    "slug": "may-rua-chen-may-rua-bat",
+    "nameVi": "Máy rửa chén / Máy rửa bát",
+    "nameEn": "Dishwasher",
+    "synonyms": [
+      "Máy rửa chén",
+      "Máy rửa bát",
+      "Dishwasher"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 9,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.4742,
+    "priorityComponents": {
+      "services": 9,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 1,
+      "dataOrdinal": 0
+    },
+    "dataEvidence": "OI ontology; 3 boxes before exclusion",
+    "caveat": "Dễ nhầm máy giặt/lò; PoC có thể thiếu ảnh hợp lệ",
+    "identityPrompts": [
+      "a photo of home kitchen dishwasher machine",
+      "a close-up view of home kitchen dishwasher machine"
+    ]
+  },
+  {
+    "targetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+    "slug": "noi-com-dien-noi-ap-suat-dien",
+    "nameVi": "Nồi cơm điện / Nồi áp suất điện",
+    "nameEn": "Rice cooker / Electric pressure cooker",
+    "synonyms": [
+      "Nồi cơm điện",
+      "Nồi áp suất điện",
+      "Rice cooker",
+      "Electric pressure cooker"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 9,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.4742,
+    "priorityComponents": {
+      "services": 9,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 1,
+      "dataOrdinal": 0
+    },
+    "dataEvidence": "Existing CLIP visual concept; no independent set yet",
+    "caveat": "Thiết bị phổ biến theo giả thuyết nghiệp vụ",
+    "identityPrompts": [
+      "a photo of electric rice cooker appliance",
+      "a close-up view of electric rice cooker appliance",
+      "a photo of electric pressure cooker pot",
+      "a close-up view of electric pressure cooker pot"
+    ]
+  },
+  {
+    "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+    "slug": "quat-dien-quat-dung-quat-ban",
+    "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+    "nameEn": "Electric fan / Pedestal fan / Table fan",
+    "synonyms": [
+      "Quạt điện",
+      "Quạt đứng",
+      "Quạt bàn",
+      "Electric fan",
+      "Pedestal fan",
+      "Table fan"
+    ],
+    "category": "Thiết bị gia dụng",
+    "categorySlug": "thiet-bi",
+    "serviceCount": 9,
+    "popularServiceCount": 2,
+    "classification": "UNTRAINED_OBJECT",
+    "trainedClass": null,
+    "recommendedMethod": "CLIP text → reference retrieval; classification chỉ sau benchmark; detection nếu cần định vị",
+    "priority": "P1 expansion",
+    "priorityScore": 0.4742,
+    "priorityComponents": {
+      "services": 9,
+      "visualOrdinal": 3,
+      "pretrainedOrdinal": 1,
+      "dataOrdinal": 0
+    },
+    "dataEvidence": "Existing CLIP visual concept; no independent set yet",
+    "caveat": "Khác quạt trần đã train",
+    "identityPrompts": [
+      "a photo of home standing electric pedestal fan or table fan",
+      "a close-up view of home standing electric pedestal fan or table fan"
+    ]
+  }
+]

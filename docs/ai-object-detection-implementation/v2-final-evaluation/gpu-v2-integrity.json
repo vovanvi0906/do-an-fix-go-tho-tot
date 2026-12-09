@@ -1,0 +1,47 @@
+{
+  "schema": "fixgo.gpu-v2-integrity.v1",
+  "scope": "RESEARCH_ONLY",
+  "archivePath": "/home/vanvi/Downloads/fixgo-mc10-gpu-export-20261206T203036228690Z.zip",
+  "archiveSizeBytes": 1767217690,
+  "archiveSha256": "8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156",
+  "crcTestPassed": true,
+  "exportManifestStatus": "EXPERIMENTAL_UNREVIEWED",
+  "totalZipEntries": 108,
+  "nonDirectoryFiles": 104,
+  "exportManifestFileCount": 104,
+  "streamSha256Mismatches": [],
+  "skippedEpochCheckpointsOnDisk": 60,
+  "skippedEpochUncompressedMB": 1818.81,
+  "extractedArtifactsMB": 23.77,
+  "extractedDirectory": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156",
+  "backupCrossCheck": {
+    "archivePath": "/home/vanvi/Downloads/fixgo-v2-emergency-backup.zip",
+    "archiveSizeBytes": 23609910,
+    "archiveSha256": "1b8242b99a14f29ec0a206617cd8b9fa250a954adb2164bae175fe9caebfecf6",
+    "bestPtMatch": true,
+    "lastPtMatch": true,
+    "resultsCsvMatch": true,
+    "argsYamlMatch": true
+  },
+  "coreArtifacts": {
+    "best.pt": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+    "last.pt": "7b9be40b50af7bad396b54d9f3f0733076dd9f675954d8c00bee11a0f2fa06ba",
+    "results.csv": "b9f964253ade56459da835c7b2873355afaa22ef7a07c157762c9ea564f6ef01",
+    "args.yaml": "9e1cb1331ab5e4158ac5a2a7dcd573cd7090c86e3de7df86d0cd86309f09c553",
+    "checkpoint-state.json": "3e01df8134f6ee785bbfaa50d3af2059ceef77e330dfbdafdeac0f7fbeb043dc"
+  },
+  "provenanceChecks": {
+    "datasetManifestExactMatch": true,
+    "classMappingExactMatch": true,
+    "gpuConfigExactMatch": true,
+    "provenanceJsonEqual": true,
+    "provenanceByteDifferenceNote": "root provenance.json is 391 bytes (trailing LF) vs run/provenance.json 390 bytes",
+    "recoveredRuntimeNotes": "run/runtime.json reports Tesla T4, CUDA 13.0, torch 2.14.1+cu130, ultralytics 8.4.188, Python 3.13.16; best.pt/last.pt have finalized epoch=-1 and optimizerPresent=false while results.csv and epoch0..59.pt confirm 60 completed epochs.",
+    "finalTestOpenedDuringExport": false
+  },
+  "v1BaselineReference": {
+    "archivePath": "/home/vanvi/Downloads/fixgo-mc10-gpu-export-20261205T210636013420Z.zip",
+    "archiveSha256": "e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7",
+    "importDirectory": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/gpu-imports/e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7"
+  }
+}

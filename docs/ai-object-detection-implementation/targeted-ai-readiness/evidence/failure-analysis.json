@@ -1,0 +1,3344 @@
+{
+  "scope": "DESCRIPTIVE_DISCLOSED_TEST_ONLY",
+  "targets": [
+    {
+      "targetId": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+      "slug": "may-nuoc-uong-nong-lanh",
+      "nameVi": "Máy nước uống nóng lạnh",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.5,
+        "acceptedTop1Availability": 0.5,
+        "coverage": 0.5,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.5
+      },
+      "rawConfusions": [
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-nuoc-uong-nong-lanh::01",
+        "may-nuoc-uong-nong-lanh::02",
+        "may-nuoc-uong-nong-lanh::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+      "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+      "nameVi": "Hàng rào cây / Bồn hoa / Vườn rau",
+      "kind": "CONTEXT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 2,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "hang-rao-cay-bon-hoa-vuon-rau::01",
+        "hang-rao-cay-bon-hoa-vuon-rau::02",
+        "hang-rao-cay-bon-hoa-vuon-rau::03"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=0, calibration=2, independent test=0/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 3
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+      "slug": "khu-vuc-bep-thiet-bi-bep-ben-ngoai",
+      "nameVi": "Khu vực bếp / Thiết bị bếp bên ngoài",
+      "kind": "CONTEXT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 1,
+        "calibration": 2,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.3333333333333333,
+        "acceptedTop1Availability": 0.3333333333333333,
+        "coverage": 0.3333333333333333,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.3333333333333333
+      },
+      "rawConfusions": [
+        {
+          "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "nameVi": "Máy rửa chén / Máy rửa bát",
+          "count": 1
+        },
+        {
+          "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+          "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "khu-vuc-bep-thiet-bi-bep-ben-ngoai::01",
+        "khu-vuc-bep-thiet-bi-bep-ben-ngoai::02"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=1, calibration=2, independent test=3/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {},
+      "candidateSourceCount": 6
+    },
+    {
+      "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+      "slug": "may-say-quan-ao",
+      "nameVi": "Máy sấy quần áo",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.6666666666666666,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.6666666666666666,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [
+        {
+          "targetId": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+          "nameVi": "Máy giặt / Máy giặt sấy",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-say-quan-ao::01",
+        "may-say-quan-ao::02"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=0, independent test=3/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+      "slug": "nguon-dien-adapter-bo-nguon",
+      "nameVi": "Nguồn điện / Adapter / Bộ nguồn",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.5,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.5,
+        "conditionalPositivePrecision": 0.0,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.5
+      },
+      "rawConfusions": [
+        {
+          "targetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "nameVi": "Ổn áp / UPS / Bộ lưu điện",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-16128583"
+      ],
+      "missingSubtypeIds": [
+        "nguon-dien-adapter-bo-nguon::01",
+        "nguon-dien-adapter-bo-nguon::02",
+        "nguon-dien-adapter-bo-nguon::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=1, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+      "slug": "cong-tac-thong-minh-relay",
+      "nameVi": "Công tắc thông minh / Relay",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "cong-tac-thong-minh-relay::01",
+        "cong-tac-thong-minh-relay::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+      "slug": "o-cam-thong-minh-hen-gio",
+      "nameVi": "Ổ cắm thông minh / Hẹn giờ",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "o-cam-thong-minh-hen-gio::01",
+        "o-cam-thong-minh-hen-gio::02",
+        "o-cam-thong-minh-hen-gio::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+      "slug": "sofa-nem-tham-rem",
+      "nameVi": "Sofa / Nệm / Thảm / Rèm",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 29,
+        "calibration": 2,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "nameVi": "Máy sấy quần áo",
+          "count": 1
+        },
+        {
+          "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "sofa-nem-tham-rem::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=29, calibration=2, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 11,
+        "DOWNLOAD_OR_PROTECTED_DUPLICATE_FAILURE": 8
+      },
+      "candidateSourceCount": 23
+    },
+    {
+      "targetId": "2f246a0e-3617-4083-83da-2713460741cb",
+      "slug": "den-ngoai-troi-san-vuon",
+      "nameVi": "Đèn ngoài trời / Sân vườn",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "den-ngoai-troi-san-vuon::01",
+        "den-ngoai-troi-san-vuon::02",
+        "den-ngoai-troi-san-vuon::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 3
+      },
+      "candidateSourceCount": 4
+    },
+    {
+      "targetId": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+      "slug": "dien-cua-cuon-cong-tu-dong",
+      "nameVi": "Điện cửa cuốn / Cổng tự động",
+      "kind": "CONTEXT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "dien-cua-cuon-cong-tu-dong::01",
+        "dien-cua-cuon-cong-tu-dong::02",
+        "dien-cua-cuon-cong-tu-dong::03"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "31a46f93-b19d-46e0-89ec-de97705944e4",
+      "slug": "may-loc-khong-khi-may-hut-am",
+      "nameVi": "Máy lọc không khí / Máy hút ẩm",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-loc-khong-khi-may-hut-am::01",
+        "may-loc-khong-khi-may-hut-am::02",
+        "may-loc-khong-khi-may-hut-am::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=0, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "Visual review: diagram/artwork, ambiguous target identity, or eligible catalog object/scene makes clean OOD label inappropriate": 1
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "32acffd8-6255-49b1-8035-eb34a5dff180",
+      "slug": "tham-co-bai-co",
+      "nameVi": "Thảm cỏ / Bãi cỏ",
+      "kind": "CONTEXT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "tham-co-bai-co::01",
+        "tham-co-bai-co::02"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=1, calibration=0, independent test=0/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+      "slug": "van-phong-cua-hang",
+      "nameVi": "Văn phòng / Cửa hàng",
+      "kind": "CONTEXT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [
+        "commons-145728064"
+      ],
+      "missingSubtypeIds": [
+        "van-phong-cua-hang::01",
+        "van-phong-cua-hang::02"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=0, calibration=0, independent test=1/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "Visual review: diagram/artwork, ambiguous target identity, or eligible catalog object/scene makes clean OOD label inappropriate": 2,
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 3
+      },
+      "candidateSourceCount": 6
+    },
+    {
+      "targetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+      "slug": "bo-sac-xe-dien-o-cam-sac",
+      "nameVi": "Bộ sạc xe điện / Ổ cắm sạc",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.5,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [
+        "commons-156974366"
+      ],
+      "missingSubtypeIds": [
+        "bo-sac-xe-dien-o-cam-sac::01",
+        "bo-sac-xe-dien-o-cam-sac::02",
+        "bo-sac-xe-dien-o-cam-sac::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=3/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+      "slug": "day-dien-cap-dien",
+      "nameVi": "Dây điện / Cáp điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 13,
+      "counts": {
+        "reference": 3,
+        "calibration": 0,
+        "test": 5
+      },
+      "testDeficit": 25,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.4,
+        "acceptedTop1Availability": 0.4,
+        "coverage": 0.6,
+        "conditionalPositivePrecision": 0.6666666666666666,
+        "emittedTop1Precision": 0.6666666666666666,
+        "acceptedTop3Availability": 0.6
+      },
+      "rawConfusions": [
+        {
+          "targetId": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+          "nameVi": "Tiếp địa / Chống sét",
+          "count": 2
+        },
+        {
+          "targetId": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "nameVi": "Thiết bị chống rò / Chống giật",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "day-dien-cap-dien::02",
+        "day-dien-cap-dien::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=3, calibration=0, independent test=5/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 25,
+      "quarantineReasons": {
+        "not_electrical_power_wire_or_primary_missing": 29,
+        "diagram_scan_or_non_photo": 7,
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 3,
+        "DOWNLOAD_OR_PROTECTED_DUPLICATE_FAILURE": 1,
+        "exact/full-or-crop dHash<=4 with commons-35059588": 2
+      },
+      "candidateSourceCount": 50
+    },
+    {
+      "targetId": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+      "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+      "nameVi": "Phễu thoát sàn / Khu vực phòng tắm",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "pheu-thoat-san-khu-vuc-phong-tam::01",
+        "pheu-thoat-san-khu-vuc-phong-tam::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 3
+      },
+      "candidateSourceCount": 4
+    },
+    {
+      "targetId": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+      "slug": "may-lanh-dieu-hoa",
+      "nameVi": "Máy lạnh / Điều hòa",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 17,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-lanh-dieu-hoa::02",
+        "may-lanh-dieu-hoa::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=0, independent test=0/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "42c03e7a-0da1-446a-ae1e-db7783716016",
+      "slug": "may-hut-mui",
+      "nameVi": "Máy hút mùi",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-hut-mui::01",
+        "may-hut-mui::02",
+        "may-hut-mui::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=1, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 4
+    },
+    {
+      "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+      "slug": "may-rua-chen-may-rua-bat",
+      "nameVi": "Máy rửa chén / Máy rửa bát",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 12,
+        "calibration": 2,
+        "test": 10
+      },
+      "testDeficit": 20,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.8,
+        "acceptedTop1Availability": 0.8,
+        "coverage": 0.8,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.8
+      },
+      "rawConfusions": [
+        {
+          "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "nameVi": "Bếp từ / Bếp hồng ngoại",
+          "count": 1
+        },
+        {
+          "targetId": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+          "nameVi": "Tủ lạnh / Tủ lạnh side-by-side",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-rua-chen-may-rua-bat::01",
+        "may-rua-chen-may-rua-bat::02",
+        "may-rua-chen-may-rua-bat::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=12, calibration=2, independent test=10/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 20,
+      "quarantineReasons": {
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 15,
+        "not_requested_appliance_identity_or_only_unidentifiable_component": 6,
+        "not_verified_catalog_device_identity_or_non_photo_primary": 1,
+        "exact/full-or-crop dHash<=4 with commons-88914906": 2,
+        "exact/full-or-crop dHash<=4 with commons-63841611": 1
+      },
+      "candidateSourceCount": 44
+    },
+    {
+      "targetId": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+      "slug": "tu-dien-bang-dien",
+      "nameVi": "Tủ điện / Bảng điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "tu-dien-bang-dien::01",
+        "tu-dien-bang-dien::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+      "slug": "bon-nuoc-may-bom-phao-nuoc",
+      "nameVi": "Bồn nước / Máy bơm / Phao nước",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 12,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "emittedTop1Precision"
+      ],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": 0.0,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "bon-nuoc-may-bom-phao-nuoc::01",
+        "bon-nuoc-may-bom-phao-nuoc::02",
+        "bon-nuoc-may-bom-phao-nuoc::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "481e60aa-a20b-466e-8ae0-c581284e67ee",
+      "slug": "he-thong-dien-toan-nha",
+      "nameVi": "Hệ thống điện toàn nhà",
+      "kind": "NON_VISUAL",
+      "serviceCount": 13,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 0,
+      "gateStatus": "MANUAL_ONLY",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [],
+      "decision": "MANUAL_ONLY",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=NON_VISUAL; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 0,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+      "slug": "aptomat-cb-mcb",
+      "nameVi": "Aptomat / CB / MCB",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+          "nameVi": "Tủ điện / Bảng điện",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "aptomat-cb-mcb::01",
+        "aptomat-cb-mcb::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 3
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+      "slug": "quat-tran-quat-treo-tuong",
+      "nameVi": "Quạt trần / Quạt treo tường",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "quat-tran-quat-treo-tuong::01",
+        "quat-tran-quat-treo-tuong::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=1/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "unfocused_or_non_photo_or_salient_supported_scene_not_clean_primary_OOD": 1
+      },
+      "candidateSourceCount": 2
+    },
+    {
+      "targetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+      "slug": "lavabo-chau-rua-bon-rua",
+      "nameVi": "Lavabo / Chậu rửa / Bồn rửa",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.5,
+        "conditionalPositivePrecision": 0.0,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "nameVi": "Nhà vệ sinh / Phòng tắm",
+          "count": 2
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "lavabo-chau-rua-bon-rua::01",
+        "lavabo-chau-rua-bon-rua::02",
+        "lavabo-chau-rua-bon-rua::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=2/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {},
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+      "slug": "voi-nuoc-voi-sen",
+      "nameVi": "Vòi nước / Vòi sen",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "voi-nuoc-voi-sen::01",
+        "voi-nuoc-voi-sen::02",
+        "voi-nuoc-voi-sen::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=2/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {},
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+      "slug": "tu-lanh-tu-lanh-side-by-side",
+      "nameVi": "Tủ lạnh / Tủ lạnh side-by-side",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 16,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "tu-lanh-tu-lanh-side-by-side::01",
+        "tu-lanh-tu-lanh-side-by-side::02",
+        "tu-lanh-tu-lanh-side-by-side::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=2/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {},
+      "candidateSourceCount": 2
+    },
+    {
+      "targetId": "53a59ef2-9ffe-4206-940f-bc364951b917",
+      "slug": "kiem-tra-khao-sat-su-co-dien",
+      "nameVi": "Kiểm tra / Khảo sát sự cố điện",
+      "kind": "NON_VISUAL",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 0,
+      "gateStatus": "MANUAL_ONLY",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [],
+      "decision": "MANUAL_ONLY",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=NON_VISUAL; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 0,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+      "slug": "cam-bien-thiet-bi-tu-dong",
+      "nameVi": "Cảm biến / Thiết bị tự động",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.3333333333333333,
+        "acceptedTop1Availability": 0.3333333333333333,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 0.3333333333333333,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [
+        {
+          "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "nameVi": "Công tắc điện",
+          "count": 1
+        },
+        {
+          "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "nameVi": "Hệ thống tưới / Sân vườn tổng thể",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "cam-bien-thiet-bi-tu-dong::01",
+        "cam-bien-thiet-bi-tu-dong::02",
+        "cam-bien-thiet-bi-tu-dong::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=0, independent test=3/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+      "slug": "hop-noi-dien-hop-ky-thuat",
+      "nameVi": "Hộp nối điện / Hộp kỹ thuật",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.5,
+        "conditionalPositivePrecision": 0.0,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.5
+      },
+      "rawConfusions": [
+        {
+          "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "nameVi": "Ổ cắm điện",
+          "count": 1
+        },
+        {
+          "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "nameVi": "Máy hút bụi / Robot hút bụi",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "hop-noi-dien-hop-ky-thuat::01",
+        "hop-noi-dien-hop-ky-thuat::02"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=1, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+      "slug": "tu-dong-tu-mat",
+      "nameVi": "Tủ đông / Tủ mát",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 12,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "tu-dong-tu-mat::01",
+        "tu-dong-tu-mat::02",
+        "tu-dong-tu-mat::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+      "slug": "nha-ve-sinh-phong-tam",
+      "nameVi": "Nhà vệ sinh / Phòng tắm",
+      "kind": "CONTEXT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "emittedTop1Precision"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.75,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "nha-ve-sinh-phong-tam::01",
+        "nha-ve-sinh-phong-tam::02"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=1, calibration=1, independent test=3/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 1
+      },
+      "candidateSourceCount": 6
+    },
+    {
+      "targetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+      "slug": "noi-com-dien-noi-ap-suat-dien",
+      "nameVi": "Nồi cơm điện / Nồi áp suất điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 8,
+        "calibration": 2,
+        "test": 15
+      },
+      "testDeficit": 15,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.9333333333333333,
+        "acceptedTop1Availability": 0.8666666666666667,
+        "coverage": 0.8666666666666667,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.8666666666666667
+      },
+      "rawConfusions": [
+        {
+          "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-12891036"
+      ],
+      "missingSubtypeIds": [],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=8, calibration=2, independent test=15/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 15,
+      "quarantineReasons": {
+        "not_verified_catalog_device_identity_or_non_photo_primary": 4,
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 9,
+        "Visual review: food/part-only, non-electric microwave container, drawing or no focused fan": 4,
+        "exact/full-or-crop dHash<=4 with commons-199859450": 1
+      },
+      "candidateSourceCount": 42
+    },
+    {
+      "targetId": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+      "slug": "den-trang-tri-den-chum",
+      "nameVi": "Đèn trang trí / Đèn chùm",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "den-trang-tri-den-chum::01",
+        "den-trang-tri-den-chum::02",
+        "den-trang-tri-den-chum::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 2
+    },
+    {
+      "targetId": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+      "slug": "dien-mat-troi-inverter",
+      "nameVi": "Điện mặt trời / Inverter",
+      "kind": "CONTEXT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "dien-mat-troi-inverter::01",
+        "dien-mat-troi-inverter::02"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=1, calibration=1, independent test=0/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 1
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+      "slug": "bon-cau-ket-nuoc",
+      "nameVi": "Bồn cầu / Két nước",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "bon-cau-ket-nuoc::01",
+        "bon-cau-ket-nuoc::02",
+        "bon-cau-ket-nuoc::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 2
+    },
+    {
+      "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+      "slug": "bep-tu-bep-hong-ngoai",
+      "nameVi": "Bếp từ / Bếp hồng ngoại",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "emittedTop1Precision"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.6666666666666666,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "bep-tu-bep-hong-ngoai::01",
+        "bep-tu-bep-hong-ngoai::02"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=1, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+      "slug": "may-xay-may-ep-may-danh-trung",
+      "nameVi": "Máy xay / Máy ép / Máy đánh trứng",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "emittedTop1Precision"
+      ],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": 0.0,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-xay-may-ep-may-danh-trung::01",
+        "may-xay-may-ep-may-danh-trung::02",
+        "may-xay-may-ep-may-danh-trung::03",
+        "may-xay-may-ep-may-danh-trung::04"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 2
+    },
+    {
+      "targetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+      "slug": "may-loc-nuoc-ro-nano",
+      "nameVi": "Máy lọc nước RO / Nano",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-loc-nuoc-ro-nano::01",
+        "may-loc-nuoc-ro-nano::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 3,
+        "Visual review: diagram/artwork, ambiguous target identity, or eligible catalog object/scene makes clean OOD label inappropriate": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+      "slug": "bep-gas-bep-gas-am",
+      "nameVi": "Bếp gas / Bếp gas âm",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 14,
+        "calibration": 3,
+        "test": 12
+      },
+      "testDeficit": 18,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.4166666666666667,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.08333333333333333,
+        "conditionalPositivePrecision": 0.0,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.08333333333333333
+      },
+      "rawConfusions": [
+        {
+          "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "nameVi": "Bếp từ / Bếp hồng ngoại",
+          "count": 4
+        },
+        {
+          "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "nameVi": "Hệ thống tưới / Sân vườn tổng thể",
+          "count": 1
+        },
+        {
+          "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+          "count": 1
+        },
+        {
+          "targetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "nameVi": "Khu vực bếp / Thiết bị bếp bên ngoài",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-34979411",
+        "commons-70186239",
+        "commons-120766246",
+        "commons-117600659",
+        "commons-115693714"
+      ],
+      "missingSubtypeIds": [
+        "bep-gas-bep-gas-am::01",
+        "bep-gas-bep-gas-am::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=14, calibration=3, independent test=12/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 18,
+      "quarantineReasons": {
+        "diagram_scan_or_non_photo": 6,
+        "component_fixture_or_missing_primary_identity": 10,
+        "exact/full-or-crop dHash<=4 with commons-76192301": 1
+      },
+      "candidateSourceCount": 38
+    },
+    {
+      "targetId": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+      "slug": "binh-nong-lanh-dien",
+      "nameVi": "Bình nóng lạnh điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.5,
+        "acceptedTop1Availability": 0.5,
+        "coverage": 0.5,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.5
+      },
+      "rawConfusions": [
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "binh-nong-lanh-dien::01",
+        "binh-nong-lanh-dien::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 3
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+      "slug": "may-lam-mat-quat-dieu-hoa",
+      "nameVi": "Máy làm mát / Quạt điều hòa",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.5,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": 0.0,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "nameVi": "Máy lạnh / Điều hòa",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-133281632"
+      ],
+      "missingSubtypeIds": [
+        "may-lam-mat-quat-dieu-hoa::01",
+        "may-lam-mat-quat-dieu-hoa::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 2
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+      "slug": "den-su-co-den-thoat-hiem",
+      "nameVi": "Đèn sự cố / Đèn thoát hiểm",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "den-su-co-den-thoat-hiem::01",
+        "den-su-co-den-thoat-hiem::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 3
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+      "slug": "cua-kinh-cua-so-ban-cong",
+      "nameVi": "Cửa kính / Cửa sổ / Ban công",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 22,
+        "calibration": 6,
+        "test": 17
+      },
+      "testDeficit": 13,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.8823529411764706,
+        "acceptedTop1Availability": 0.29411764705882354,
+        "coverage": 0.29411764705882354,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.29411764705882354
+      },
+      "rawConfusions": [
+        {
+          "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+          "nameVi": "Cây cảnh / Chậu cây",
+          "count": 1
+        },
+        {
+          "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "nameVi": "Đèn sự cố / Đèn thoát hiểm",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-153856509",
+        "commons-122709984",
+        "commons-150134454",
+        "commons-14234097",
+        "commons-24849844",
+        "commons-127534977",
+        "commons-77977286",
+        "commons-13842416",
+        "commons-125416700",
+        "commons-114673187"
+      ],
+      "missingSubtypeIds": [],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=22, calibration=6, independent test=17/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 13,
+      "quarantineReasons": {
+        "wrong_primary_window_or_not_focused_glazing": 5,
+        "DOWNLOAD_OR_PROTECTED_DUPLICATE_FAILURE": 1
+      },
+      "candidateSourceCount": 31
+    },
+    {
+      "targetId": "93797cd8-e539-456e-a38f-f76316e84107",
+      "slug": "thiet-bi-do-dien-cong-to-dien",
+      "nameVi": "Thiết bị đo điện / Công tơ điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 1,
+        "calibration": 1,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [
+        "commons-200827499"
+      ],
+      "missingSubtypeIds": [
+        "thiet-bi-do-dien-cong-to-dien::01",
+        "thiet-bi-do-dien-cong-to-dien::02",
+        "thiet-bi-do-dien-cong-to-dien::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=1, independent test=3/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {},
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+      "slug": "thiet-bi-chong-ro-chong-giat",
+      "nameVi": "Thiết bị chống rò / Chống giật",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "nameVi": "Công tắc điện",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "thiet-bi-chong-ro-chong-giat::01",
+        "thiet-bi-chong-ro-chong-giat::02"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=1, calibration=0, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 3
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+      "slug": "quat-thong-gio-quat-hut",
+      "nameVi": "Quạt thông gió / Quạt hút",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "quat-thong-gio-quat-hut::01",
+        "quat-thong-gio-quat-hut::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=1/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 2
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "9e70ad4f-39e3-44f9-90d6-cb70c8ce9fbe",
+      "slug": "nguon-cap-cho-thiet-bi-co-dinh",
+      "nameVi": "Nguồn cấp cho thiết bị cố định",
+      "kind": "NON_VISUAL",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 0,
+      "gateStatus": "MANUAL_ONLY",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [],
+      "decision": "MANUAL_ONLY",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=NON_VISUAL; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 0,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+      "slug": "ban-ui-ban-la-hoi-nuoc",
+      "nameVi": "Bàn ủi / Bàn là hơi nước",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 7,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 1.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 1.0
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "ban-ui-ban-la-hoi-nuoc::01",
+        "ban-ui-ban-la-hoi-nuoc::02",
+        "ban-ui-ban-la-hoi-nuoc::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=2/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+      "slug": "lo-nuong-noi-chien-khong-dau",
+      "nameVi": "Lò nướng / Nồi chiên không dầu",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 11,
+        "calibration": 3,
+        "test": 7
+      },
+      "testDeficit": 23,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.7142857142857143,
+        "acceptedTop1Availability": 0.42857142857142855,
+        "coverage": 0.42857142857142855,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.75,
+        "acceptedTop3Availability": 0.42857142857142855
+      },
+      "rawConfusions": [
+        {
+          "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+          "count": 1
+        },
+        {
+          "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "nameVi": "Bếp từ / Bếp hồng ngoại",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-98110485",
+        "commons-144156410"
+      ],
+      "missingSubtypeIds": [
+        "lo-nuong-noi-chien-khong-dau::01",
+        "lo-nuong-noi-chien-khong-dau::04"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=11, calibration=3, independent test=7/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 23,
+      "quarantineReasons": {
+        "not_domestic_electric_oven_or_airfryer_identity": 28,
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 1
+      },
+      "candidateSourceCount": 43
+    },
+    {
+      "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+      "slug": "quat-dien-quat-dung-quat-ban",
+      "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 4,
+        "calibration": 5,
+        "test": 9
+      },
+      "testDeficit": 21,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.6666666666666666,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.7777777777777778,
+        "conditionalPositivePrecision": 0.8571428571428571,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [
+        {
+          "targetId": "2f246a0e-3617-4083-83da-2713460741cb",
+          "nameVi": "Đèn ngoài trời / Sân vườn",
+          "count": 1
+        },
+        {
+          "targetId": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "nameVi": "Máy xay / Máy ép / Máy đánh trứng",
+          "count": 1
+        },
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "quat-dien-quat-dung-quat-ban::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=4, calibration=5, independent test=9/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 21,
+      "quarantineReasons": {
+        "Visual review: food/part-only, non-electric microwave container, drawing or no focused fan": 4,
+        "not_verified_catalog_device_identity_or_non_photo_primary": 5,
+        "DOWNLOAD_OR_PROTECTED_DUPLICATE_FAILURE": 21
+      },
+      "candidateSourceCount": 47
+    },
+    {
+      "targetId": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+      "slug": "tiep-dia-chong-set",
+      "nameVi": "Tiếp địa / Chống sét",
+      "kind": "CONTEXT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "emittedTop1Precision"
+      ],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": 0.0,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "tiep-dia-chong-set::01",
+        "tiep-dia-chong-set::02",
+        "tiep-dia-chong-set::03"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 3
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+      "slug": "may-hut-bui-robot-hut-bui",
+      "nameVi": "Máy hút bụi / Robot hút bụi",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 4,
+        "calibration": 5,
+        "test": 9
+      },
+      "testDeficit": 21,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.6666666666666666,
+        "acceptedTop1Availability": 0.4444444444444444,
+        "coverage": 0.5555555555555556,
+        "conditionalPositivePrecision": 0.8,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.4444444444444444
+      },
+      "rawConfusions": [
+        {
+          "targetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+          "nameVi": "Bàn ủi / Bàn là hơi nước",
+          "count": 1
+        },
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        },
+        {
+          "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-151255571",
+        "commons-187778469"
+      ],
+      "missingSubtypeIds": [
+        "may-hut-bui-robot-hut-bui::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=4, calibration=5, independent test=9/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 21,
+      "quarantineReasons": {
+        "not_vacuum_device_identity": 4,
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 11,
+        "not_requested_appliance_identity_or_only_unidentifiable_component": 2,
+        "exact/full-or-crop dHash<=4 with commons-109541708": 2,
+        "exact/full-or-crop dHash<=4 with commons-29059149": 2
+      },
+      "candidateSourceCount": 37
+    },
+    {
+      "targetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+      "slug": "bong-den-den-led",
+      "nameVi": "Bóng đèn / Đèn LED",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 18,
+        "calibration": 6,
+        "test": 11
+      },
+      "testDeficit": 19,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.8181818181818182,
+        "acceptedTop1Availability": 0.7272727272727273,
+        "coverage": 0.8181818181818182,
+        "conditionalPositivePrecision": 0.8888888888888888,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.7272727272727273
+      },
+      "rawConfusions": [
+        {
+          "targetId": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "nameVi": "Bồn nước / Máy bơm / Phao nước",
+          "count": 1
+        },
+        {
+          "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "nameVi": "Đèn sự cố / Đèn thoát hiểm",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-202571788"
+      ],
+      "missingSubtypeIds": [
+        "bong-den-den-led::04",
+        "bong-den-den-led::05"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=18, calibration=6, independent test=11/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 19,
+      "quarantineReasons": {
+        "component_fixture_or_missing_primary_identity": 13,
+        "diagram_scan_or_non_photo": 2,
+        "exact/full-or-crop dHash<=4 with commons-194870000": 1
+      },
+      "candidateSourceCount": 42
+    },
+    {
+      "targetId": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+      "slug": "chuong-cua-nut-nhan",
+      "nameVi": "Chuông cửa / Nút nhấn",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.3333333333333333,
+        "acceptedTop1Availability": 0.3333333333333333,
+        "coverage": 0.3333333333333333,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.3333333333333333
+      },
+      "rawConfusions": [
+        {
+          "targetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "nameVi": "Nguồn điện / Adapter / Bộ nguồn",
+          "count": 1
+        },
+        {
+          "targetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "nameVi": "Cảm biến / Thiết bị tự động",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "chuong-cua-nut-nhan::01",
+        "chuong-cua-nut-nhan::02",
+        "chuong-cua-nut-nhan::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=3/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 4
+    },
+    {
+      "targetId": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+      "slug": "may-bom-nuoc-phan-dien",
+      "nameVi": "Máy bơm nước – Phần điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-bom-nuoc-phan-dien::01",
+        "may-bom-nuoc-phan-dien::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+      "slug": "lo-vi-song",
+      "nameVi": "Lò vi sóng",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": 0.0,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "nameVi": "Máy rửa chén / Máy rửa bát",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "lo-vi-song::01",
+        "lo-vi-song::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=1/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {},
+      "candidateSourceCount": 2
+    },
+    {
+      "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+      "slug": "o-cam-dien",
+      "nameVi": "Ổ cắm điện",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "emittedTop1Precision"
+      ],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": 0.0,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "o-cam-dien::01",
+        "o-cam-dien::02",
+        "o-cam-dien::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=0/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+      "slug": "he-thong-tuoi-san-vuon-tong-the",
+      "nameVi": "Hệ thống tưới / Sân vườn tổng thể",
+      "kind": "CONTEXT",
+      "serviceCount": 12,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.6666666666666666,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [
+        "commons-103843864"
+      ],
+      "missingSubtypeIds": [
+        "he-thong-tuoi-san-vuon-tong-the::01",
+        "he-thong-tuoi-san-vuon-tong-the::02",
+        "he-thong-tuoi-san-vuon-tong-the::03"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=1, calibration=0, independent test=3/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 6
+    },
+    {
+      "targetId": "cc357a32-647e-4598-9c0c-86c6d62f2427",
+      "slug": "he-thong-dien-phong",
+      "nameVi": "Hệ thống điện phòng",
+      "kind": "NON_VISUAL",
+      "serviceCount": 11,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 0,
+      "gateStatus": "MANUAL_ONLY",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [],
+      "decision": "MANUAL_ONLY",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=NON_VISUAL; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 0,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+      "slug": "nha-o-can-ho",
+      "nameVi": "Nhà ở / Căn hộ",
+      "kind": "CONTEXT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 2
+      },
+      "testDeficit": 28,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.5,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 0.0,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+          "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-196624684"
+      ],
+      "missingSubtypeIds": [
+        "nha-o-can-ho::01",
+        "nha-o-can-ho::02",
+        "nha-o-can-ho::03"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=0, calibration=1, independent test=2/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 28,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 3
+      },
+      "candidateSourceCount": 6
+    },
+    {
+      "targetId": "d9924692-19d1-4185-9e35-b381953c42a3",
+      "slug": "be-tu-hoai-ho-ga-cong-thoat",
+      "nameVi": "Bể tự hoại / Hố ga / Cống thoát",
+      "kind": "CONTEXT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "testDeficit": 30,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [],
+      "metrics": {
+        "rawTop1": null,
+        "acceptedTop1Availability": null,
+        "coverage": null,
+        "conditionalPositivePrecision": null,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": null
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "be-tu-hoai-ho-ga-cong-thoat::01",
+        "be-tu-hoai-ho-ga-cong-thoat::02",
+        "be-tu-hoai-ho-ga-cong-thoat::03"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=0, calibration=0, independent test=0/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 30,
+      "quarantineReasons": {},
+      "candidateSourceCount": 0
+    },
+    {
+      "targetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+      "slug": "cay-bong-mat-cay-lon",
+      "nameVi": "Cây bóng mát / Cây lớn",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 18,
+        "calibration": 5,
+        "test": 8
+      },
+      "testDeficit": 22,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.875,
+        "acceptedTop1Availability": 0.75,
+        "coverage": 0.75,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.75
+      },
+      "rawConfusions": [
+        {
+          "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+          "nameVi": "Cây cảnh / Chậu cây",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-123740322"
+      ],
+      "missingSubtypeIds": [
+        "cay-bong-mat-cay-lon::02"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=18, calibration=5, independent test=8/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 22,
+      "quarantineReasons": {
+        "diagram_scan_or_non_photo": 5,
+        "wrong_tree_identity_or_bonsai": 5,
+        "wrong_primary_tree_or_unfocused_scene": 8,
+        "Visual review: diagram/artwork, ambiguous target identity, or eligible catalog object/scene makes clean OOD label inappropriate": 1,
+        "exact/full-or-crop dHash<=4 with commons-126268574": 1
+      },
+      "candidateSourceCount": 40
+    },
+    {
+      "targetId": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+      "slug": "may-giat-may-giat-say",
+      "nameVi": "Máy giặt / Máy giặt sấy",
+      "kind": "YOLO_TRAINED",
+      "serviceCount": 19,
+      "counts": {
+        "reference": 0,
+        "calibration": 0,
+        "test": 1
+      },
+      "testDeficit": 29,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.0,
+        "acceptedTop1Availability": 0.0,
+        "coverage": 1.0,
+        "conditionalPositivePrecision": 0.0,
+        "emittedTop1Precision": null,
+        "acceptedTop3Availability": 0.0
+      },
+      "rawConfusions": [
+        {
+          "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "nameVi": "Máy sấy quần áo",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "may-giat-may-giat-say::01",
+        "may-giat-may-giat-say::02",
+        "may-giat-may-giat-say::03"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=0, independent test=1/30; kind=YOLO_TRAINED; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 29,
+      "quarantineReasons": {
+        "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 2
+      },
+      "candidateSourceCount": 3
+    },
+    {
+      "targetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+      "slug": "on-ap-ups-bo-luu-dien",
+      "nameVi": "Ổn áp / UPS / Bộ lưu điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 0,
+        "calibration": 1,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.6666666666666666,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [
+        "commons-37363259"
+      ],
+      "missingSubtypeIds": [
+        "on-ap-ups-bo-luu-dien::01",
+        "on-ap-ups-bo-luu-dien::02"
+      ],
+      "decision": "NEED_REFERENCE_DATA",
+      "decisionEvidence": "reference=0, calibration=1, independent test=3/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {
+        "non_photo_wrong_primary_or_function_scope_not_supported": 1
+      },
+      "candidateSourceCount": 5
+    },
+    {
+      "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+      "slug": "san-nha-tuong-tran-noi-that",
+      "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+      "kind": "CONTEXT",
+      "serviceCount": 9,
+      "counts": {
+        "reference": 1,
+        "calibration": 0,
+        "test": 3
+      },
+      "testDeficit": 27,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.6666666666666666,
+        "acceptedTop1Availability": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.6666666666666666,
+        "acceptedTop3Availability": 0.6666666666666666
+      },
+      "rawConfusions": [
+        {
+          "targetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "nameVi": "Quạt thông gió / Quạt hút",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [],
+      "missingSubtypeIds": [
+        "san-nha-tuong-tran-noi-that::01",
+        "san-nha-tuong-tran-noi-that::02",
+        "san-nha-tuong-tran-noi-that::03",
+        "san-nha-tuong-tran-noi-that::04"
+      ],
+      "decision": "SCENE_RECOGNITION",
+      "decisionEvidence": "reference=1, calibration=0, independent test=3/30; kind=CONTEXT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 27,
+      "quarantineReasons": {},
+      "candidateSourceCount": 4
+    },
+    {
+      "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+      "slug": "duong-ong-cap-thoat-nuoc",
+      "nameVi": "Đường ống cấp / thoát nước",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 12,
+      "counts": {
+        "reference": 4,
+        "calibration": 4,
+        "test": 7
+      },
+      "testDeficit": 23,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.8571428571428571,
+        "acceptedTop1Availability": 0.42857142857142855,
+        "coverage": 0.5714285714285714,
+        "conditionalPositivePrecision": 0.75,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.5714285714285714
+      },
+      "rawConfusions": [
+        {
+          "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+          "nameVi": "Dây điện / Cáp điện",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-59150178",
+        "commons-4990568",
+        "commons-141389983"
+      ],
+      "missingSubtypeIds": [
+        "duong-ong-cap-thoat-nuoc::02",
+        "duong-ong-cap-thoat-nuoc::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=4, calibration=4, independent test=7/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 23,
+      "quarantineReasons": {
+        "not_water_pipe_primary_or_out_of_business_scope": 31,
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 2,
+        "DOWNLOAD_OR_PROTECTED_DUPLICATE_FAILURE": 1,
+        "exact/full-or-crop dHash<=4 with commons-59150178": 2
+      },
+      "candidateSourceCount": 51
+    },
+    {
+      "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+      "slug": "cong-tac-dien",
+      "nameVi": "Công tắc điện",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 14,
+        "calibration": 6,
+        "test": 13
+      },
+      "testDeficit": 17,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "emittedTop1Precision",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.7692307692307693,
+        "acceptedTop1Availability": 0.6153846153846154,
+        "coverage": 0.6153846153846154,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 0.8888888888888888,
+        "acceptedTop3Availability": 0.6153846153846154
+      },
+      "rawConfusions": [
+        {
+          "targetId": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "nameVi": "Chuông cửa / Nút nhấn",
+          "count": 2
+        },
+        {
+          "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "nameVi": "Ổ cắm điện",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-20051761",
+        "commons-102426526"
+      ],
+      "missingSubtypeIds": [
+        "cong-tac-dien::03"
+      ],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=14, calibration=6, independent test=13/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 17,
+      "quarantineReasons": {
+        "not_household_switch_or_wrong_primary": 12,
+        "Visual review: diagram/artwork, ambiguous target identity, or eligible catalog object/scene makes clean OOD label inappropriate": 2
+      },
+      "candidateSourceCount": 45
+    },
+    {
+      "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+      "slug": "may-pha-ca-phe-am-sieu-toc",
+      "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 8,
+      "counts": {
+        "reference": 18,
+        "calibration": 6,
+        "test": 12
+      },
+      "testDeficit": 18,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 0.8333333333333334,
+        "acceptedTop1Availability": 0.75,
+        "coverage": 0.9166666666666666,
+        "conditionalPositivePrecision": 0.8181818181818182,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.9166666666666666
+      },
+      "rawConfusions": [
+        {
+          "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "nameVi": "Lò nướng / Nồi chiên không dầu",
+          "count": 1
+        },
+        {
+          "targetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "nameVi": "Lò vi sóng",
+          "count": 1
+        }
+      ],
+      "falseRejectionIds": [
+        "commons-113922387"
+      ],
+      "missingSubtypeIds": [],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=18, calibration=6, independent test=12/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 18,
+      "quarantineReasons": {
+        "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 8,
+        "not_requested_appliance_identity_or_only_unidentifiable_component": 6,
+        "exact/full-or-crop dHash<=4 with commons-180764434": 1
+      },
+      "candidateSourceCount": 39
+    },
+    {
+      "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+      "slug": "cay-canh-chau-cay",
+      "nameVi": "Cây cảnh / Chậu cây",
+      "kind": "UNTRAINED_OBJECT",
+      "serviceCount": 10,
+      "counts": {
+        "reference": 22,
+        "calibration": 5,
+        "test": 17
+      },
+      "testDeficit": 13,
+      "gateStatus": "INSUFFICIENT_EVIDENCE",
+      "observedBelowGateMetrics": [
+        "acceptedTop1Availability",
+        "coverage",
+        "acceptedTop3Availability"
+      ],
+      "metrics": {
+        "rawTop1": 1.0,
+        "acceptedTop1Availability": 0.5294117647058824,
+        "coverage": 0.5294117647058824,
+        "conditionalPositivePrecision": 1.0,
+        "emittedTop1Precision": 1.0,
+        "acceptedTop3Availability": 0.5294117647058824
+      },
+      "rawConfusions": [],
+      "falseRejectionIds": [
+        "commons-184111476",
+        "commons-111238399",
+        "commons-186371639",
+        "commons-20390464",
+        "commons-107582788",
+        "commons-106593055",
+        "commons-114253319",
+        "commons-99647850"
+      ],
+      "missingSubtypeIds": [],
+      "decision": "NEED_MORE_EVIDENCE",
+      "decisionEvidence": "reference=22, calibration=5, independent test=17/30; kind=UNTRAINED_OBJECT; no localization/classification ablation establishes training necessity",
+      "trainingClass": null,
+      "trainingDataDeficit": null,
+      "trainingObjective": null,
+      "evidenceCollectionTestDeficit": 13,
+      "quarantineReasons": {
+        "diagram_scan_or_non_photo": 3,
+        "no_whole_or_potted_ornamental_identity": 3,
+        "exact/full-or-crop dHash<=4 with commons-184111476": 1
+      },
+      "candidateSourceCount": 29
+    }
+  ],
+  "oodFalseAccepts": [
+    {
+      "id": "commons-87683321",
+      "negative": true,
+      "expectedTargetId": null,
+      "rawCandidates": [
+        "ee850727-ccde-4173-8b16-41e7be8065ca",
+        "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+        "ca1e389e-6302-4a19-a086-5c815a836473"
+      ],
+      "candidates": [
+        "ee850727-ccde-4173-8b16-41e7be8065ca"
+      ],
+      "autoSelectedTargetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+      "bestScore": 0.294483482837677,
+      "margin": 0.01771301031112671,
+      "negativePromptRejected": false,
+      "latencyMs": 55.480468001434694,
+      "encodeMs": 55.47448998549953,
+      "rankingMs": 0.005978015935166724,
+      "source": "https://commons.wikimedia.org/wiki/File:A_Flat_Screen_Television.jpg"
+    },
+    {
+      "id": "oi-ood-2a8b321ec6b68648",
+      "negative": true,
+      "expectedTargetId": null,
+      "rawCandidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "47c02e77-5604-49ae-8ca7-a38f619acd0d"
+      ],
+      "candidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527"
+      ],
+      "autoSelectedTargetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+      "bestScore": 0.2858838438987732,
+      "margin": 0.06563256680965424,
+      "negativePromptRejected": false,
+      "latencyMs": 54.534497608362535,
+      "encodeMs": 54.52581599820405,
+      "rankingMs": 0.008681610158485611,
+      "source": "https://www.flickr.com/photos/paytonc/3269217087"
+    },
+    {
+      "id": "oi-ood-c761f068ed048a43",
+      "negative": true,
+      "expectedTargetId": null,
+      "rawCandidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "bc70283c-4093-4574-aa3f-f5ef1fcdb353"
+      ],
+      "candidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527"
+      ],
+      "autoSelectedTargetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+      "bestScore": 0.28046688437461853,
+      "margin": 0.05199086666107178,
+      "negativePromptRejected": false,
+      "latencyMs": 62.585091621546844,
+      "encodeMs": 62.57641001138836,
+      "rankingMs": 0.008681610158485611,
+      "source": "https://www.flickr.com/photos/clauzjardim/4391569190"
+    }
+  ],
+  "positiveRejections": 85,
+  "correctRawTop1Rejected": 44,
+  "rejectionReasons": {
+    "margin": 46,
+    "below_threshold": 38,
+    "negative_prompt": 1
+  },
+  "qualityEvidence": {
+    "diagram_scan_or_non_photo": 23,
+    "component_fixture_or_missing_primary_identity": 23,
+    "wrong_tree_identity_or_bonsai": 5,
+    "wrong_primary_tree_or_unfocused_scene": 8,
+    "Visual review: diagram/artwork, ambiguous target identity, or eligible catalog object/scene makes clean OOD label inappropriate": 37,
+    "no_whole_or_potted_ornamental_identity": 3,
+    "not_household_switch_or_wrong_primary": 12,
+    "wrong_primary_window_or_not_focused_glazing": 5,
+    "DOWNLOAD_OR_PROTECTED_DUPLICATE_FAILURE": 38,
+    "not_electrical_power_wire_or_primary_missing": 29,
+    "Visual review: drawing, component/control-only image, non-electric/industrial scope, or primary catalog identity not verifiable": 49,
+    "not_water_pipe_primary_or_out_of_business_scope": 31,
+    "not_domestic_electric_oven_or_airfryer_identity": 28,
+    "not_vacuum_device_identity": 4,
+    "not_requested_appliance_identity_or_only_unidentifiable_component": 14,
+    "not_verified_catalog_device_identity_or_non_photo_primary": 10,
+    "Visual review: food/part-only, non-electric microwave container, drawing or no focused fan": 8,
+    "non_photo_wrong_primary_or_function_scope_not_supported": 39,
+    "wrong_or_unverified_visual_identity_non_photo_or_insufficient_context": 38,
+    "unfocused_or_non_photo_or_salient_supported_scene_not_clean_primary_OOD": 12,
+    "non_photo_or_supported_scene_not_clean_OOD": 6,
+    "Visual review: obvious furnishing context or photographic provenance/render ambiguity": 3,
+    "exact/full-or-crop dHash<=4 with commons-194870000": 1,
+    "exact/full-or-crop dHash<=4 with commons-35059588": 2,
+    "exact/full-or-crop dHash<=4 with commons-88914906": 2,
+    "exact/full-or-crop dHash<=4 with commons-63841611": 1,
+    "exact/full-or-crop dHash<=4 with commons-109541708": 2,
+    "exact/full-or-crop dHash<=4 with commons-130472939": 1,
+    "exact/full-or-crop dHash<=4 with commons-76192301": 1,
+    "exact/full-or-crop dHash<=4 with commons-126268574": 1,
+    "exact/full-or-crop dHash<=4 with commons-184111476": 1,
+    "exact/full-or-crop dHash<=4 with commons-59150178": 2,
+    "exact/full-or-crop dHash<=4 with commons-29059149": 2,
+    "exact/full-or-crop dHash<=4 with commons-180764434": 1,
+    "exact/full-or-crop dHash<=4 with commons-199859450": 1
+  },
+  "hypotheses": [
+    "Native center crop can omit off-center objects; test only on development/calibration",
+    "Blur/low-light causal attribution is unproven: no adjudicated quality labels on published test",
+    "Primary-label confusion is not exhaustive full-frame hallucination evidence"
+  ]
+}

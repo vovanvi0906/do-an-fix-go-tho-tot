@@ -1,0 +1,163 @@
+{
+  "capturedAt": "2026-12-06T08:18:12.577926+00:00",
+  "code": [
+    {
+      "path": "ai-service/training/detection/v2_acceptance.py",
+      "lines": 100,
+      "sha256": "6f99f224dd7b39a664abff8e06aa35130ebdd8e0e3550260e51ae5c706099f07",
+      "functions": [
+        {
+          "name": "disposition",
+          "lines": 16
+        },
+        {
+          "name": "apply_reviews",
+          "lines": 31
+        },
+        {
+          "name": "main",
+          "lines": 32
+        }
+      ],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/annotation_assist.py",
+      "lines": 61,
+      "sha256": "f5cbac395fb014299911935ffd1ac3ac91f06c68a9513807c54260eb2f1500ec",
+      "functions": [
+        {
+          "name": "eligible",
+          "lines": 5
+        },
+        {
+          "name": "main",
+          "lines": 39
+        }
+      ],
+      "pass": true
+    },
+    {
+      "path": "ai-service/eval/test_v2_acceptance.py",
+      "lines": 77,
+      "sha256": "eb3fe7516cb15288b97019c778cef23a1bf8c2b9859cc9b78c45e6314e68a0c2",
+      "functions": [
+        {
+          "name": "row",
+          "lines": 6
+        },
+        {
+          "name": "review",
+          "lines": 3
+        },
+        {
+          "name": "test_protected_and_reserved_cannot_be_approved",
+          "lines": 6
+        },
+        {
+          "name": "test_same_group_inherits_validation_for_unassigned_new_rows",
+          "lines": 7
+        },
+        {
+          "name": "test_conflict_moves_entire_group_only_in_derived_copy",
+          "lines": 5
+        },
+        {
+          "name": "test_pseudo_labels_never_clear_review_or_known_errors",
+          "lines": 6
+        },
+        {
+          "name": "test_wrong_hash_and_incomplete_approvals_rejected",
+          "lines": 4
+        },
+        {
+          "name": "test_missing_attribution_and_unknown_grants_are_quarantined",
+          "lines": 6
+        },
+        {
+          "name": "test_scope_exclusion_never_treated_as_approval",
+          "lines": 6
+        },
+        {
+          "name": "test_pilot_excludes_sha_and_group_aliases_and_validation",
+          "lines": 6
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "immutableArtifacts": [
+    {
+      "name": "stage1BestPt",
+      "path": ".detector-data/experiments/fixgo-mc10-stage1-v1/weights/best.pt",
+      "sha256": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+      "matchesPinned": true
+    },
+    {
+      "name": "stage2BestPt",
+      "path": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/best.pt",
+      "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+      "matchesPinned": true
+    },
+    {
+      "name": "stage2LastPt",
+      "path": ".detector-data/experiments/fixgo-mc10-stage2-v1/weights/last.pt",
+      "sha256": "fd8ff59c7402b8b0b709b775ad4fe1f4a5ac89e4fa0cfb1b2a238a831415073d",
+      "matchesPinned": true
+    },
+    {
+      "name": "colabBundleZip",
+      "path": ".detector-data/multiclass-v1/fixgo-multiclass-colab-v1.zip",
+      "sha256": "a2bc65ca36ba7bf675bd1da2c8e50f455627c4bd45da10d03a0cb2f1f23dda14",
+      "matchesPinned": true
+    },
+    {
+      "name": ".detector-data/multiclass-v1/fixgo-stage2-gpu-kit-v1.zip",
+      "path": ".detector-data/multiclass-v1/fixgo-stage2-gpu-kit-v1.zip",
+      "sha256": "f9b36cd60a4470f99e5b3ce4d14b9fe9578def2a4f6e334fc7b72e9c4f667fc9",
+      "matchesPinned": true
+    },
+    {
+      "name": "ai-service/training/detection/multiclass_train_colab.ipynb",
+      "path": "ai-service/training/detection/multiclass_train_colab.ipynb",
+      "sha256": "88abfbbbce40544df242885604da2b0839c1f1021f4da079a46987b27f75fa74",
+      "matchesPinned": true
+    },
+    {
+      "name": "gpuBestPt",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/gpu-imports/e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7/run/weights/best.pt",
+      "sha256": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+      "matchesPinned": true
+    },
+    {
+      "name": "sealedV3ManifestSha256",
+      "path": ".detector-data/fresh-independent-v3-locked.json",
+      "sha256": "bdcb3cd4933cc0131341e18dbf65cf26deb011a6429bdbe3ecedff06d2d32166",
+      "matchesPinned": true
+    }
+  ],
+  "allImmutablePinsMatch": true,
+  "crossManifestVersionsMatch": true,
+  "taskStatuses": {
+    "COMPLETED": 35,
+    "IN_PROGRESS": 15,
+    "BLOCKED": 5
+  },
+  "tasksChecked": 55,
+  "localDatasetWritableDescriptors": [],
+  "processInspectionScope": "Current-user local /proc descriptors for project .detector-data; no personal-browser or remote-runtime access",
+  "freeBytes": 12315914240,
+  "freeGiB": 11.47,
+  "newImageDownloads": 0,
+  "newTrainingPerformed": false,
+  "v3OrV4InferencePerformed": false,
+  "gpuRuntimeStarted": false,
+  "committedPushedOrMerged": false,
+  "detectorDataTestsPassed": 105,
+  "aiRegressionTestsPassed": 14,
+  "gitDiffWhitespaceCheck": "PASS",
+  "testEvidence": [
+    "v2-efficient-regression.txt",
+    "v2-efficient-ai-regression.txt"
+  ]
+}

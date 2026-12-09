@@ -29,7 +29,7 @@ class TargetMatcherTests(unittest.TestCase):
 
     def test_single_candidate_and_empty_are_handled(self):
         img,meta,emb=setup({'o-cam-dien':.32})
-        self.assertEqual(select_target(match_targets(img,'sua-dien',meta,emb))['targetId'],'o-cam-dien')
+        self.assertIsNone(select_target(match_targets(img,'sua-dien',meta,emb)))
         self.assertIsNone(select_target([]))
 
 if __name__=='__main__':unittest.main()

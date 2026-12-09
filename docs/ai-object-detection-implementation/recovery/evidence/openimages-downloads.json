@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv",
+    "file": ".detector-data/openimages/validation-images-with-rotation.csv",
+    "bytes": 15245485,
+    "sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-bbox.csv",
+    "file": ".detector-data/openimages/validation-annotations-bbox.csv",
+    "bytes": 25105048,
+    "sha256": "d8bbd59410af14835d7733165a7bb8a3f0213981b22dd5077b0b9f7878991ff2"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-human-imagelabels-boxable.csv",
+    "file": ".detector-data/openimages/validation-annotations-human-imagelabels-boxable.csv",
+    "bytes": 10649275,
+    "sha256": "d5ff236d3cdbba36dac1ee6f7fdf9a26934205cbec5b933b0872722e2b6d3417"
+  }
+]

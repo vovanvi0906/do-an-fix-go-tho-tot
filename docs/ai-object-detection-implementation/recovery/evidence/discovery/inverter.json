@@ -1,0 +1,67 @@
+{
+  "className": "inverter",
+  "query": "inverter",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "asteeee",
+      "url": "https://universe.roboflow.com/anthracnose-73nzl/asteeee",
+      "type": "object-detection",
+      "classes": [
+        "battery"
+      ],
+      "classCount": 1,
+      "images": 954,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "head detection",
+      "url": "https://universe.roboflow.com/learn-2spnz/head-detection-gun9q",
+      "type": "object-detection",
+      "classes": [
+        "no_hard_hat"
+      ],
+      "classCount": 1,
+      "images": 1158,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "2022",
+      "url": "https://universe.roboflow.com/new-workspace-mxpl2/2022-8itvs",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "1",
+        "11",
+        "12",
+        "13",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9",
+        "Alarm-clock",
+        "Backpack",
+        "Ball",
+        "Barrel",
+        "Baseball-bat",
+        "Bear",
+        "Belt",
+        "Bird"
+      ],
+      "classCount": 88,
+      "images": 16658,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

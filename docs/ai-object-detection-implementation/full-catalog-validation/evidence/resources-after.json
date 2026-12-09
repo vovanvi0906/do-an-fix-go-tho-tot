@@ -1,0 +1,13 @@
+{
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "cpu": "",
+  "python": "3.14.4",
+  "torchThreads": 2,
+  "modelDownloadsThisRun": 0,
+  "trainingThisRun": false,
+  "paidCloud": false,
+  "MemTotalGiB": 14.666645050048828,
+  "MemAvailableGiB": 4.431163787841797,
+  "logicalCpuCount": 12,
+  "cpuModel": "13th Gen Intel(R) Core(TM) i5-13420H"
+}

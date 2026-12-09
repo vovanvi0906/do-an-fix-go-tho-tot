@@ -1,0 +1,12 @@
+{
+  "cpu": "x86_64",
+  "logicalCpus": 12,
+  "torchThreads": 8,
+  "cudaAvailable": false,
+  "xpuAvailable": false,
+  "torchVersion": "2.14.1+cu130",
+  "ultralyticsVersion": "8.4.188",
+  "diskFreeGiB": 13.87,
+  "gpuFeasibleLocally": false,
+  "note": "No local CUDA/XPU GPU; full 640px 10-class 50-80 epoch training (~10-16h CPU) prepared for GPU Colab alongside CPU diagnostic/trial runs"
+}

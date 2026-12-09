@@ -1,0 +1,50 @@
+{
+  "className": "standing_fan",
+  "query": "electric fan",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "electric-fan",
+      "url": "https://universe.roboflow.com/woo-g5h86/electric-fan-lhy14",
+      "type": "object-detection",
+      "classes": [
+        "electric-fan"
+      ],
+      "classCount": 1,
+      "images": 465,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Electric fan",
+      "url": "https://universe.roboflow.com/9vbatterydetect/electric-fan-cutz7",
+      "type": "object-detection",
+      "classes": [
+        "9v-Battery",
+        "electric fan",
+        "objects"
+      ],
+      "classCount": 3,
+      "images": 46,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "ELECTRIC FAN",
+      "url": "https://universe.roboflow.com/cahlil-john/electric-fan",
+      "type": "object-detection",
+      "classes": [
+        "ELECTRIC-FAN"
+      ],
+      "classCount": 1,
+      "images": 29,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

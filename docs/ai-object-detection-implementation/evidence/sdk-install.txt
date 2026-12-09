@@ -1,0 +1,28 @@
+Collecting roboflow
+  Downloading roboflow-1.7.5-py3-none-any.whl.metadata (12 kB)
+Downloading roboflow-1.7.5-py3-none-any.whl (392 kB)
+Installing collected packages: roboflow
+Successfully installed roboflow-1.7.5
+Collecting requests-toolbelt
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Collecting filetype
+  Downloading filetype-1.2.0-py2.py3-none-any.whl.metadata (6.5 kB)
+Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Downloading filetype-1.2.0-py2.py3-none-any.whl (19 kB)
+Installing collected packages: filetype, requests-toolbelt
+
+Successfully installed filetype-1.2.0 requests-toolbelt-1.0.0
+Collecting pillow-avif-plugin<2
+  Downloading pillow_avif_plugin-1.6.0-cp314-cp314-manylinux_2_28_x86_64.whl.metadata (2.2 kB)
+Collecting typer<0.26,>=0.12
+  Downloading typer-0.25.1-py3-none-any.whl.metadata (15 kB)
+Downloading pillow_avif_plugin-1.6.0-cp314-cp314-manylinux_2_28_x86_64.whl (5.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 6.9 MB/s eta 0:00:00
+Downloading typer-0.25.1-py3-none-any.whl (58 kB)
+Installing collected packages: pillow-avif-plugin, typer
+  Attempting uninstall: typer
+    Found existing installation: typer 0.27.3
+    Not uninstalling typer at /home/vanvi/Work/do-an-fix-go-tho-tot/ai-service/.venv/lib/python3.14/site-packages, outside environment /home/vanvi/Work/do-an-fix-go-tho-tot/ai-service/.venv-detector
+    Can't uninstall 'typer'. No files were found to uninstall.
+
+Successfully installed pillow-avif-plugin-1.6.0 typer-0.25.1

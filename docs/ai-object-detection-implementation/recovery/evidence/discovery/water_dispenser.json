@@ -1,0 +1,49 @@
+{
+  "className": "water_dispenser",
+  "query": "water dispenser",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Water Dispenser",
+      "url": "https://universe.roboflow.com/dataset-2/water-dispenser-8wgm1",
+      "type": "object-detection",
+      "classes": [
+        "water dispenser"
+      ],
+      "classCount": 1,
+      "images": 1000,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "water dispenser",
+      "url": "https://universe.roboflow.com/project-yoa2s/water-dispenser-5vwn2",
+      "type": "object-detection",
+      "classes": [
+        "water dispenser"
+      ],
+      "classCount": 1,
+      "images": 102,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "water dispenser",
+      "url": "https://universe.roboflow.com/xu-chen-ddwvx/water-dispenser-qy6f7",
+      "type": "object-detection",
+      "classes": [
+        "cooler",
+        "water dispenser"
+      ],
+      "classCount": 2,
+      "images": 100,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

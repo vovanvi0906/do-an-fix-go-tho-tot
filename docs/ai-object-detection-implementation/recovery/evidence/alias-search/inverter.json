@@ -1,0 +1,53 @@
+{
+  "className": "inverter",
+  "query": "solar inverter",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "solar",
+      "url": "https://universe.roboflow.com/hasan-aybyk/solar-rwcsu",
+      "type": "object-detection",
+      "classes": [
+        "panel",
+        "BakimGereken",
+        "Saglam",
+        "bird_drop",
+        "cracked",
+        "dusty"
+      ],
+      "classCount": 6,
+      "images": 2813,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "solar ",
+      "url": "https://universe.roboflow.com/fyp-vbq9y/solar-6svfs",
+      "type": "object-detection",
+      "classes": [
+        "solar-panel"
+      ],
+      "classCount": 1,
+      "images": 628,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "solar",
+      "url": "https://universe.roboflow.com/solar-i3nim/solar-jsetl",
+      "type": "object-detection",
+      "classes": [
+        "panel"
+      ],
+      "classCount": 1,
+      "images": 98,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "schema": "fixgo.detector.annotation-review.v1",
+  "status": "MANUALLY_ANNOTATED_SUBSET_NOT_LOCKED",
+  "records": [
+    {
+      "id": "commons-158259159",
+      "sourceId": "wikimedia-commons",
+      "focusClass": "air_conditioner",
+      "title": "File:Air conditioner 2.jpg",
+      "landingURL": "https://commons.wikimedia.org/wiki/File:Air_conditioner_2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Air_conditioner_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Air_conditioner_2.jpg/1280px-Air_conditioner_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Solijon Solayev",
+      "authorHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Solijon_Solayev\" title=\"User:Solijon Solayev\">Solijon Solayev</a>",
+      "attribution": "",
+      "sourceCredit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "sourceDescription": "SITRONIC air conditioner",
+      "commonsSha1": "6751be5f0cbffe9ed5736ff3f31fed2ee33e59cc",
+      "lineage": "commons-author-1b8a580db666414a",
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.53671875,
+            0.13697916666666668,
+            0.346875,
+            0.20104166666666667
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.586328125,
+            0.8567708333333334,
+            0.07421875,
+            0.057291666666666664
+          ]
+        }
+      ],
+      "negative": false,
+      "annotationStatus": "MANUAL_VISIBLE_EXTENT_REVIEW",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/commons/commons-158259159.jpg",
+      "sha256": "d8e29f17e1311fcee352a5c615e78ab98f7ccb02aaf85f799c30d91c16383916",
+      "pixelSha256": "44da48fc366ed1239c8c7dc6b174309a7ef7c587aac8bf7a63c9a6bb2fcb0a0c",
+      "dhash": 16205315905706389873,
+      "cohort": "fresh",
+      "leakageGroup": "1ab064043bd8976058a807c378c186e3603e610356acca54edb317c472e79d61",
+      "overlapStatus": "NO_OBSERVED_OVERLAP",
+      "independenceStatus": "REVIEW_REQUIRED_CREATOR_ALIAS_AND_UPSTREAM_LINEAGE",
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "annotationMethod": "Agent visual review of full decoded image; normalized boxes derived from recorded pixel xyxy",
+      "pixelBoxes": [
+        [
+          "air_conditioner",
+          [
+            465,
+            35,
+            909,
+            228
+          ]
+        ],
+        [
+          "power_outlet",
+          [
+            703,
+            795,
+            798,
+            850
+          ]
+        ]
+      ],
+      "reviewedDimensions": [
+        1280,
+        960
+      ],
+      "rightsStatus": "PUBLISHER_METADATA_VERIFIED_PENDING_USAGE_REVIEW",
+      "modelInferencePerformed": false
+    },
+    {
+      "id": "commons-148524268",
+      "sourceId": "wikimedia-commons",
+      "focusClass": "blender",
+      "title": "File:At Tenerife 2023 1621.jpg",
+      "landingURL": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_1621.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/At_Tenerife_2023_1621.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/At_Tenerife_2023_1621.jpg/1280px-At_Tenerife_2023_1621.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "authorHtml": "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Mike_Peel\" title=\"User:Mike Peel\">Mike Peel</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.mikepeel.net/\">www.mikepeel.net</a>).",
+      "attribution": "",
+      "sourceCredit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "sourceDescription": "",
+      "commonsSha1": "8992c177eeb54266c0d9eadb8e10ae86f684bda4",
+      "lineage": "commons-author-5981313a4afaad06",
+      "boxes": [
+        {
+          "className": "blender",
+          "xywh": [
+            0.587890625,
+            0.4285295840656122,
+            0.55078125,
+            0.700058582308143
+          ]
+        }
+      ],
+      "negative": false,
+      "annotationStatus": "MANUAL_VISIBLE_EXTENT_REVIEW",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/commons/commons-148524268.jpg",
+      "sha256": "b3114dc1235c96877abb44ebb9d7167c91b933822f7ec00fde52da606ddda876",
+      "pixelSha256": "3ff6fa5b2d9543d977b49cde3b72c957733aa0ab12ce11b808a5718a458b3ef9",
+      "dhash": 1727745285688328,
+      "cohort": "fresh",
+      "leakageGroup": "b9ddb131f906cd086dee0ed24f80b83e9758d05e2650be0fffa13d814ffebe76",
+      "overlapStatus": "NO_OBSERVED_OVERLAP",
+      "independenceStatus": "REVIEW_REQUIRED_CREATOR_ALIAS_AND_UPSTREAM_LINEAGE",
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "annotationMethod": "Agent visual review of full decoded image; normalized boxes derived from recorded pixel xyxy",
+      "pixelBoxes": [
+        [
+          "blender",
+          [
+            400,
+            134,
+            1105,
+            1329
+          ]
+        ]
+      ],
+      "reviewedDimensions": [
+        1280,
+        1707
+      ],
+      "rightsStatus": "PUBLISHER_METADATA_VERIFIED_PENDING_USAGE_REVIEW",
+      "modelInferencePerformed": false
+    },
+    {
+      "id": "commons-35051001",
+      "sourceId": "wikimedia-commons",
+      "focusClass": "ceiling_fan",
+      "title": "File:Ceiling fan 2.jpg",
+      "landingURL": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ceiling_fan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ceiling_fan_2.jpg/1280px-Ceiling_fan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "ProjectManhattan",
+      "authorHtml": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:ProjectManhattan&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ProjectManhattan (page does not exist)\">ProjectManhattan</a>",
+      "attribution": "",
+      "sourceCredit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "sourceDescription": "Ceiling fan",
+      "commonsSha1": "77b9f66a0ad1771a354d9f3b3b3a484148222197",
+      "lineage": "commons-author-5f18dd0993ccea1d",
+      "boxes": [
+        {
+          "className": "ceiling_fan",
+          "xywh": [
+            0.5,
+            0.60625,
+            1.0,
+            0.7875
+          ]
+        }
+      ],
+      "negative": false,
+      "annotationStatus": "MANUAL_VISIBLE_EXTENT_REVIEW",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/commons/commons-35051001.jpg",
+      "sha256": "6a9d80630351852404e2368ec99f27806a7c56c50b0fd5e101261780ea333396",
+      "pixelSha256": "b75840c44779fa8339aeb3871823fc4a2b6b9a7677b9b8c503d792c87e4fe59e",
+      "dhash": 10278960477221423240,
+      "cohort": "fresh",
+      "leakageGroup": "67c85cee2bbccbbba5811c2908999229a0cae4d81d531f5b7b426683dd0ca851",
+      "overlapStatus": "NO_OBSERVED_OVERLAP",
+      "independenceStatus": "REVIEW_REQUIRED_CREATOR_ALIAS_AND_UPSTREAM_LINEAGE",
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "annotationMethod": "Agent visual review of full decoded image; normalized boxes derived from recorded pixel xyxy",
+      "pixelBoxes": [
+        [
+          "ceiling_fan",
+          [
+            0,
+            153,
+            1280,
+            720
+          ]
+        ]
+      ],
+      "reviewedDimensions": [
+        1280,
+        720
+      ],
+      "rightsStatus": "PUBLISHER_METADATA_VERIFIED_PENDING_USAGE_REVIEW",
+      "modelInferencePerformed": false
+    },
+    {
+      "id": "commons-150137439",
+      "sourceId": "wikimedia-commons",
+      "focusClass": "washing_machine",
+      "title": "File:1 LAVAMAT.jpg",
+      "landingURL": "https://commons.wikimedia.org/wiki/File:1_LAVAMAT.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/1_LAVAMAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1_LAVAMAT.jpg/1280px-1_LAVAMAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Museuvalenciaetnologia",
+      "authorHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Museuvalenciaetnologia\" title=\"User:Museuvalenciaetnologia\">Museuvalenciaetnologia</a>",
+      "attribution": "",
+      "sourceCredit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "sourceDescription": "Electrodom\u00e8stic de la col\u00b7lecci\u00f3 del Museu Valenci\u00e0 d'Etnologia, secci\u00f3 La Ciutat, global i local.",
+      "commonsSha1": "d025ab1402f50a510e21f0bb5f4915fb30d50c7c",
+      "lineage": "commons-author-f4fc4c558b0b777a",
+      "boxes": [
+        {
+          "className": "washing_machine",
+          "xywh": [
+            0.462890625,
+            0.49531066822977726,
+            0.55390625,
+            0.8475967174677609
+          ]
+        }
+      ],
+      "negative": false,
+      "annotationStatus": "MANUAL_VISIBLE_EXTENT_REVIEW",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/commons/commons-150137439.jpg",
+      "sha256": "f9f367d422ec68879220a04dbacc579b60b54a3fff313c5e1d1cdd9eb3ae6412",
+      "pixelSha256": "fa74876b9a72a7f02622b98faafbdd776aac313d76afaef68db0774e5b11b081",
+      "dhash": 11278987137804896134,
+      "cohort": "fresh",
+      "leakageGroup": "f15819092a61d5bee7b5fa7b124df97f2d149fc88fe8ce08d96a66b79b380920",
+      "overlapStatus": "NO_OBSERVED_OVERLAP",
+      "independenceStatus": "REVIEW_REQUIRED_CREATOR_ALIAS_AND_UPSTREAM_LINEAGE",
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "annotationMethod": "Agent visual review of full decoded image; normalized boxes derived from recorded pixel xyxy",
+      "pixelBoxes": [
+        [
+          "washing_machine",
+          [
+            238,
+            61,
+            947,
+            784
+          ]
+        ]
+      ],
+      "reviewedDimensions": [
+        1280,
+        853
+      ],
+      "rightsStatus": "PUBLISHER_METADATA_VERIFIED_PENDING_USAGE_REVIEW",
+      "modelInferencePerformed": false
+    },
+    {
+      "id": "commons-169117474",
+      "sourceId": "wikimedia-commons",
+      "focusClass": "power_outlet",
+      "title": "File:Bathroom sockets 14 26 10 973000.jpeg",
+      "landingURL": "https://commons.wikimedia.org/wiki/File:Bathroom_sockets_14_26_10_973000.jpeg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bathroom_sockets_14_26_10_973000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bathroom_sockets_14_26_10_973000.jpeg/1280px-Bathroom_sockets_14_26_10_973000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Grandmaster Huon",
+      "authorHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Grandmaster_Huon\" title=\"User:Grandmaster Huon\">Grandmaster Huon</a>",
+      "attribution": "",
+      "sourceCredit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "sourceDescription": "Bathroom sockets in tahiti",
+      "commonsSha1": "d95a336a46ec57408057574223e446ee29d8a58d",
+      "lineage": "commons-author-94a7e48a62b8863c",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.477734375,
+            0.6051552431165788,
+            0.33359375,
+            0.27182190978324544
+          ]
+        }
+      ],
+      "negative": false,
+      "annotationStatus": "MANUAL_VISIBLE_EXTENT_REVIEW",
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/commons/commons-169117474.jpg",
+      "sha256": "ff3f7257b1f72d48f424298c4f00c5d4d7bbf58a58306dc81203711740bf9434",
+      "pixelSha256": "4071f8695383002400dd036da41f3bae10414fbc09bd3281ed87e59475adb8cf",
+      "dhash": 4899954238341251072,
+      "cohort": "fresh",
+      "leakageGroup": "e19fe228361f41832bfa7de054e720257a0651222f5b2baf6750a8ce53724938",
+      "overlapStatus": "NO_OBSERVED_OVERLAP",
+      "independenceStatus": "REVIEW_REQUIRED_CREATOR_ALIAS_AND_UPSTREAM_LINEAGE",
+      "reviewStatus": "APPROVED_ALL_CLASSES",
+      "annotationMethod": "Agent visual review of full decoded image; normalized boxes derived from recorded pixel xyxy",
+      "pixelBoxes": [
+        [
+          "power_outlet",
+          [
+            398,
+            801,
+            825,
+            1265
+          ]
+        ]
+      ],
+      "reviewedDimensions": [
+        1280,
+        1707
+      ],
+      "rightsStatus": "PUBLISHER_METADATA_VERIFIED_PENDING_USAGE_REVIEW",
+      "modelInferencePerformed": false
+    }
+  ],
+  "images": 5,
+  "instances": 6,
+  "modelInferencePerformed": false,
+  "limitations": [
+    "Five full-image checks, not population-level completeness certification",
+    "Ceiling fan touches image edges; box covers visible truncated extent",
+    "All-class review included the wall power outlet below the air conditioner",
+    "Rights usage/creator lineage review and sample coverage still block independent holdout lock"
+  ],
+  "version": "54065f0ad4038e07fc8adb146f865fbc9b6079c93ca41dafd760d5344cbf25f8"
+}

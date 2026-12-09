@@ -1,0 +1,2735 @@
+{
+  "kind": "REAL_AI_RESPONSE_REPLAY_WITH_READONLY_REAL_PRISMA",
+  "imageCase": "D011",
+  "inferenceCalls": 1,
+  "first": {
+    "requestId": "94d2aa60-f7f0-4b2a-83e0-73abc4220a8c",
+    "status": "needs_more_info",
+    "recognitionStatus": "RECOGNIZED",
+    "source": "model",
+    "decisionSource": "model",
+    "modelVersion": "fixgo-object-v1",
+    "modelInfo": {
+      "objectRecognition": "CLIP ViT-B/32",
+      "categoryClassification": "YOLOv8n-cls FixGo"
+    },
+    "imageUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+    "issueDescription": "",
+    "confidence": null,
+    "similarity": 0.279174,
+    "requiresConfirmation": true,
+    "requiresManualSelection": true,
+    "needsMoreInfo": true,
+    "suggestedCategoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+    "suggestedCategoryName": "Sửa nước",
+    "suggestedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "suggestedTargetName": "Đường ống cấp / thoát nước",
+    "suggestedServiceId": null,
+    "suggestedServiceName": null,
+    "category": {
+      "id": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+      "name": "Sửa nước",
+      "slug": "sua-nuoc"
+    },
+    "target": null,
+    "service": null,
+    "detectedLabels": [
+      "Đường ống cấp / thoát nước"
+    ],
+    "targetCandidates": [
+      {
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "targetName": "Đường ống cấp / thoát nước",
+        "targetCategory": "sua-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "categoryName": "Sửa nước",
+        "similarity": 0.279174,
+        "rankingScore": 0.279174
+      },
+      {
+        "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+        "targetName": "Hệ thống tưới / Sân vườn tổng thể",
+        "targetCategory": "lam-vuon",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e",
+        "categoryName": "Làm vườn",
+        "similarity": 0.258241,
+        "rankingScore": 0.258241
+      },
+      {
+        "targetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "targetName": "Vòi nước / Vòi sen",
+        "targetCategory": "sua-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "categoryName": "Sửa nước",
+        "similarity": 0.253313,
+        "rankingScore": 0.253313
+      }
+    ],
+    "aiTargetOptions": [
+      {
+        "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Đường ống cấp / thoát nước",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+        "name": "Hệ thống tưới / Sân vườn tổng thể",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "name": "Vòi nước / Vòi sen",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      }
+    ],
+    "availableTargets": [
+      {
+        "id": "32acffd8-6255-49b1-8035-eb34a5dff180",
+        "name": "Thảm cỏ / Bãi cỏ",
+        "slug": "tham-co-bai-co",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+        "name": "Máy lạnh / Điều hòa",
+        "slug": "may-lanh-dieu-hoa",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "name": "Vòi nước / Vòi sen",
+        "slug": "voi-nuoc-voi-sen",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "name": "Bếp từ / Bếp hồng ngoại",
+        "slug": "bep-tu-bep-hong-ngoai",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "name": "Ổ cắm điện",
+        "slug": "o-cam-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+        "name": "Nhà ở / Căn hộ",
+        "slug": "nha-o-can-ho",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "name": "Sofa / Nệm / Thảm / Rèm",
+        "slug": "sofa-nem-tham-rem",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+        "name": "Tủ lạnh / Tủ lạnh side-by-side",
+        "slug": "tu-lanh-tu-lanh-side-by-side",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "name": "Bồn cầu / Két nước",
+        "slug": "bon-cau-ket-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "name": "Bếp gas / Bếp gas âm",
+        "slug": "bep-gas-bep-gas-am",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "name": "Công tắc điện",
+        "slug": "cong-tac-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "name": "Cây cảnh / Chậu cây",
+        "slug": "cay-canh-chau-cay",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "name": "Khu vực bếp / Thiết bị bếp bên ngoài",
+        "slug": "khu-vuc-bep-thiet-bi-bep-ben-ngoai",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "name": "Lavabo / Chậu rửa / Bồn rửa",
+        "slug": "lavabo-chau-rua-bon-rua",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "name": "Nồi cơm điện / Nồi áp suất điện",
+        "slug": "noi-com-dien-noi-ap-suat-dien",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "name": "Bóng đèn / Đèn LED",
+        "slug": "bong-den-den-led",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "name": "Cây bóng mát / Cây lớn",
+        "slug": "cay-bong-mat-cay-lon",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+        "name": "Máy giặt / Máy giặt sấy",
+        "slug": "may-giat-may-giat-say",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "name": "Hàng rào cây / Bồn hoa / Vườn rau",
+        "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "name": "Máy sấy quần áo",
+        "slug": "may-say-quan-ao",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "name": "Nhà vệ sinh / Phòng tắm",
+        "slug": "nha-ve-sinh-phong-tam",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+        "name": "Đèn trang trí / Đèn chùm",
+        "slug": "den-trang-tri-den-chum",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "name": "Lò vi sóng",
+        "slug": "lo-vi-song",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Đường ống cấp / thoát nước",
+        "slug": "duong-ong-cap-thoat-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "2f246a0e-3617-4083-83da-2713460741cb",
+        "name": "Đèn ngoài trời / Sân vườn",
+        "slug": "den-ngoai-troi-san-vuon",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+        "name": "Bồn nước / Máy bơm / Phao nước",
+        "slug": "bon-nuoc-may-bom-phao-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+        "name": "Tủ đông / Tủ mát",
+        "slug": "tu-dong-tu-mat",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "name": "Cửa kính / Cửa sổ / Ban công",
+        "slug": "cua-kinh-cua-so-ban-cong",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "name": "Lò nướng / Nồi chiên không dầu",
+        "slug": "lo-nuong-noi-chien-khong-dau",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+        "name": "Hệ thống tưới / Sân vườn tổng thể",
+        "slug": "he-thong-tuoi-san-vuon-tong-the",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+        "name": "Phễu thoát sàn / Khu vực phòng tắm",
+        "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+        "name": "Aptomat / CB / MCB",
+        "slug": "aptomat-cb-mcb",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "name": "Máy lọc nước RO / Nano",
+        "slug": "may-loc-nuoc-ro-nano",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "name": "Máy làm mát / Quạt điều hòa",
+        "slug": "may-lam-mat-quat-dieu-hoa",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "ee850727-ccde-4173-8b16-41e7be8065ca",
+        "name": "Sàn nhà / Tường / Trần / Nội thất",
+        "slug": "san-nha-tuong-tran-noi-that",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "name": "Máy nước uống nóng lạnh",
+        "slug": "may-nuoc-uong-nong-lanh",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+        "name": "Văn phòng / Cửa hàng",
+        "slug": "van-phong-cua-hang",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "name": "Máy hút mùi",
+        "slug": "may-hut-mui",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+        "name": "Thiết bị chống rò / Chống giật",
+        "slug": "thiet-bi-chong-ro-chong-giat",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+        "name": "Bể tự hoại / Hố ga / Cống thoát",
+        "slug": "be-tu-hoai-ho-ga-cong-thoat",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+        "name": "Tủ điện / Bảng điện",
+        "slug": "tu-dien-bang-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "name": "Máy hút bụi / Robot hút bụi",
+        "slug": "may-hut-bui-robot-hut-bui",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+        "name": "Dây điện / Cáp điện",
+        "slug": "day-dien-cap-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "name": "Quạt điện / Quạt đứng / Quạt bàn",
+        "slug": "quat-dien-quat-dung-quat-ban",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "name": "Hộp nối điện / Hộp kỹ thuật",
+        "slug": "hop-noi-dien-hop-ky-thuat",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+        "name": "Bình nóng lạnh điện",
+        "slug": "binh-nong-lanh-dien",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+        "name": "Máy xay / Máy ép / Máy đánh trứng",
+        "slug": "may-xay-may-ep-may-danh-trung",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "cc357a32-647e-4598-9c0c-86c6d62f2427",
+        "name": "Hệ thống điện phòng",
+        "slug": "he-thong-dien-phong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "481e60aa-a20b-466e-8ae0-c581284e67ee",
+        "name": "Hệ thống điện toàn nhà",
+        "slug": "he-thong-dien-toan-nha",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "name": "Máy pha cà phê / Ấm siêu tốc",
+        "slug": "may-pha-ca-phe-am-sieu-toc",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "name": "Máy rửa chén / Máy rửa bát",
+        "slug": "may-rua-chen-may-rua-bat",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+        "name": "Quạt trần / Quạt treo tường",
+        "slug": "quat-tran-quat-treo-tuong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "name": "Quạt thông gió / Quạt hút",
+        "slug": "quat-thong-gio-quat-hut",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+        "name": "Bàn ủi / Bàn là hơi nước",
+        "slug": "ban-ui-ban-la-hoi-nuoc",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+        "name": "Máy lọc không khí / Máy hút ẩm",
+        "slug": "may-loc-khong-khi-may-hut-am",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+        "name": "Chuông cửa / Nút nhấn",
+        "slug": "chuong-cua-nut-nhan",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "name": "Cảm biến / Thiết bị tự động",
+        "slug": "cam-bien-thiet-bi-tu-dong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+        "name": "Công tắc thông minh / Relay",
+        "slug": "cong-tac-thong-minh-relay",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+        "name": "Ổ cắm thông minh / Hẹn giờ",
+        "slug": "o-cam-thong-minh-hen-gio",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+        "name": "Nguồn điện / Adapter / Bộ nguồn",
+        "slug": "nguon-dien-adapter-bo-nguon",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "name": "Ổn áp / UPS / Bộ lưu điện",
+        "slug": "on-ap-ups-bo-luu-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+        "name": "Tiếp địa / Chống sét",
+        "slug": "tiep-dia-chong-set",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+        "name": "Đèn sự cố / Đèn thoát hiểm",
+        "slug": "den-su-co-den-thoat-hiem",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+        "name": "Điện cửa cuốn / Cổng tự động",
+        "slug": "dien-cua-cuon-cong-tu-dong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+        "name": "Máy bơm nước – Phần điện",
+        "slug": "may-bom-nuoc-phan-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "9e70ad4f-39e3-44f9-90d6-cb70c8ce9fbe",
+        "name": "Nguồn cấp cho thiết bị cố định",
+        "slug": "nguon-cap-cho-thiet-bi-co-dinh",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+        "name": "Điện mặt trời / Inverter",
+        "slug": "dien-mat-troi-inverter",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "name": "Bộ sạc xe điện / Ổ cắm sạc",
+        "slug": "bo-sac-xe-dien-o-cam-sac",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "53a59ef2-9ffe-4206-940f-bc364951b917",
+        "name": "Kiểm tra / Khảo sát sự cố điện",
+        "slug": "kiem-tra-khao-sat-su-co-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "93797cd8-e539-456e-a38f-f76316e84107",
+        "name": "Thiết bị đo điện / Công tơ điện",
+        "slug": "thiet-bi-do-dien-cong-to-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      }
+    ],
+    "availableCategories": [
+      {
+        "id": "76c09b08-3231-4abd-be79-c2da76e06495",
+        "name": "Giúp việc",
+        "basePrice": 120000
+      },
+      {
+        "id": "ef9682ad-e5dc-494e-a22f-45df72b68f9e",
+        "name": "Làm vườn",
+        "basePrice": 150000
+      },
+      {
+        "id": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "name": "Sửa nước",
+        "basePrice": 150000
+      },
+      {
+        "id": "4d397d29-ec22-4eae-88ea-8e411e04bdb3",
+        "name": "Sửa điện",
+        "basePrice": 100000
+      },
+      {
+        "id": "0666ad90-ac9d-4d34-b04a-8925e7d1605d",
+        "name": "Thiết bị gia dụng",
+        "basePrice": 120000
+      },
+      {
+        "id": "8ba77998-c7aa-4b53-875f-b14b8fba78f7",
+        "name": "Điện lạnh",
+        "basePrice": 180000
+      }
+    ],
+    "availableServices": [],
+    "suggestedServices": [],
+    "services": [],
+    "estimatedPriceMin": null,
+    "estimatedPriceMax": null,
+    "estimatedPriceRange": null,
+    "message": "Chọn hoặc xác nhận đối tượng để xem dịch vụ."
+  },
+  "confirmed": {
+    "requestId": "402df152-6149-42bb-a462-6703a13cc85f",
+    "status": "needs_more_info",
+    "recognitionStatus": "RECOGNIZED",
+    "source": "manual",
+    "decisionSource": "manual",
+    "modelVersion": "fixgo-object-v1",
+    "modelInfo": {
+      "objectRecognition": "CLIP ViT-B/32",
+      "categoryClassification": "YOLOv8n-cls FixGo"
+    },
+    "imageUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+    "issueDescription": "",
+    "confidence": null,
+    "similarity": null,
+    "requiresConfirmation": false,
+    "requiresManualSelection": true,
+    "needsMoreInfo": true,
+    "suggestedCategoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+    "suggestedCategoryName": "Sửa nước",
+    "suggestedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "suggestedTargetName": "Đường ống cấp / thoát nước",
+    "suggestedServiceId": null,
+    "suggestedServiceName": null,
+    "category": {
+      "id": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+      "name": "Sửa nước",
+      "slug": "sua-nuoc"
+    },
+    "target": {
+      "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+      "name": "Đường ống cấp / thoát nước",
+      "slug": "duong-ong-cap-thoat-nuoc",
+      "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+    },
+    "service": null,
+    "detectedLabels": [],
+    "targetCandidates": [],
+    "aiTargetOptions": [],
+    "availableTargets": [
+      {
+        "id": "32acffd8-6255-49b1-8035-eb34a5dff180",
+        "name": "Thảm cỏ / Bãi cỏ",
+        "slug": "tham-co-bai-co",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+        "name": "Máy lạnh / Điều hòa",
+        "slug": "may-lanh-dieu-hoa",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "name": "Vòi nước / Vòi sen",
+        "slug": "voi-nuoc-voi-sen",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "name": "Bếp từ / Bếp hồng ngoại",
+        "slug": "bep-tu-bep-hong-ngoai",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "name": "Ổ cắm điện",
+        "slug": "o-cam-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+        "name": "Nhà ở / Căn hộ",
+        "slug": "nha-o-can-ho",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "name": "Sofa / Nệm / Thảm / Rèm",
+        "slug": "sofa-nem-tham-rem",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+        "name": "Tủ lạnh / Tủ lạnh side-by-side",
+        "slug": "tu-lanh-tu-lanh-side-by-side",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "name": "Bồn cầu / Két nước",
+        "slug": "bon-cau-ket-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "name": "Bếp gas / Bếp gas âm",
+        "slug": "bep-gas-bep-gas-am",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "name": "Công tắc điện",
+        "slug": "cong-tac-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "name": "Cây cảnh / Chậu cây",
+        "slug": "cay-canh-chau-cay",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "name": "Khu vực bếp / Thiết bị bếp bên ngoài",
+        "slug": "khu-vuc-bep-thiet-bi-bep-ben-ngoai",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "name": "Lavabo / Chậu rửa / Bồn rửa",
+        "slug": "lavabo-chau-rua-bon-rua",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "name": "Nồi cơm điện / Nồi áp suất điện",
+        "slug": "noi-com-dien-noi-ap-suat-dien",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "name": "Bóng đèn / Đèn LED",
+        "slug": "bong-den-den-led",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "name": "Cây bóng mát / Cây lớn",
+        "slug": "cay-bong-mat-cay-lon",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+        "name": "Máy giặt / Máy giặt sấy",
+        "slug": "may-giat-may-giat-say",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "name": "Hàng rào cây / Bồn hoa / Vườn rau",
+        "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "name": "Máy sấy quần áo",
+        "slug": "may-say-quan-ao",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "name": "Nhà vệ sinh / Phòng tắm",
+        "slug": "nha-ve-sinh-phong-tam",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+        "name": "Đèn trang trí / Đèn chùm",
+        "slug": "den-trang-tri-den-chum",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "name": "Lò vi sóng",
+        "slug": "lo-vi-song",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Đường ống cấp / thoát nước",
+        "slug": "duong-ong-cap-thoat-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "2f246a0e-3617-4083-83da-2713460741cb",
+        "name": "Đèn ngoài trời / Sân vườn",
+        "slug": "den-ngoai-troi-san-vuon",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+        "name": "Bồn nước / Máy bơm / Phao nước",
+        "slug": "bon-nuoc-may-bom-phao-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+        "name": "Tủ đông / Tủ mát",
+        "slug": "tu-dong-tu-mat",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "name": "Cửa kính / Cửa sổ / Ban công",
+        "slug": "cua-kinh-cua-so-ban-cong",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "name": "Lò nướng / Nồi chiên không dầu",
+        "slug": "lo-nuong-noi-chien-khong-dau",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+        "name": "Hệ thống tưới / Sân vườn tổng thể",
+        "slug": "he-thong-tuoi-san-vuon-tong-the",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+        "name": "Phễu thoát sàn / Khu vực phòng tắm",
+        "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+        "name": "Aptomat / CB / MCB",
+        "slug": "aptomat-cb-mcb",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "name": "Máy lọc nước RO / Nano",
+        "slug": "may-loc-nuoc-ro-nano",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "name": "Máy làm mát / Quạt điều hòa",
+        "slug": "may-lam-mat-quat-dieu-hoa",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "ee850727-ccde-4173-8b16-41e7be8065ca",
+        "name": "Sàn nhà / Tường / Trần / Nội thất",
+        "slug": "san-nha-tuong-tran-noi-that",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "name": "Máy nước uống nóng lạnh",
+        "slug": "may-nuoc-uong-nong-lanh",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+        "name": "Văn phòng / Cửa hàng",
+        "slug": "van-phong-cua-hang",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "name": "Máy hút mùi",
+        "slug": "may-hut-mui",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+        "name": "Thiết bị chống rò / Chống giật",
+        "slug": "thiet-bi-chong-ro-chong-giat",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+        "name": "Bể tự hoại / Hố ga / Cống thoát",
+        "slug": "be-tu-hoai-ho-ga-cong-thoat",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+        "name": "Tủ điện / Bảng điện",
+        "slug": "tu-dien-bang-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "name": "Máy hút bụi / Robot hút bụi",
+        "slug": "may-hut-bui-robot-hut-bui",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+        "name": "Dây điện / Cáp điện",
+        "slug": "day-dien-cap-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "name": "Quạt điện / Quạt đứng / Quạt bàn",
+        "slug": "quat-dien-quat-dung-quat-ban",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "name": "Hộp nối điện / Hộp kỹ thuật",
+        "slug": "hop-noi-dien-hop-ky-thuat",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+        "name": "Bình nóng lạnh điện",
+        "slug": "binh-nong-lanh-dien",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+        "name": "Máy xay / Máy ép / Máy đánh trứng",
+        "slug": "may-xay-may-ep-may-danh-trung",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "cc357a32-647e-4598-9c0c-86c6d62f2427",
+        "name": "Hệ thống điện phòng",
+        "slug": "he-thong-dien-phong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "481e60aa-a20b-466e-8ae0-c581284e67ee",
+        "name": "Hệ thống điện toàn nhà",
+        "slug": "he-thong-dien-toan-nha",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "name": "Máy pha cà phê / Ấm siêu tốc",
+        "slug": "may-pha-ca-phe-am-sieu-toc",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "name": "Máy rửa chén / Máy rửa bát",
+        "slug": "may-rua-chen-may-rua-bat",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+        "name": "Quạt trần / Quạt treo tường",
+        "slug": "quat-tran-quat-treo-tuong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "name": "Quạt thông gió / Quạt hút",
+        "slug": "quat-thong-gio-quat-hut",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+        "name": "Bàn ủi / Bàn là hơi nước",
+        "slug": "ban-ui-ban-la-hoi-nuoc",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+        "name": "Máy lọc không khí / Máy hút ẩm",
+        "slug": "may-loc-khong-khi-may-hut-am",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+        "name": "Chuông cửa / Nút nhấn",
+        "slug": "chuong-cua-nut-nhan",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "name": "Cảm biến / Thiết bị tự động",
+        "slug": "cam-bien-thiet-bi-tu-dong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+        "name": "Công tắc thông minh / Relay",
+        "slug": "cong-tac-thong-minh-relay",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+        "name": "Ổ cắm thông minh / Hẹn giờ",
+        "slug": "o-cam-thong-minh-hen-gio",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+        "name": "Nguồn điện / Adapter / Bộ nguồn",
+        "slug": "nguon-dien-adapter-bo-nguon",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "name": "Ổn áp / UPS / Bộ lưu điện",
+        "slug": "on-ap-ups-bo-luu-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+        "name": "Tiếp địa / Chống sét",
+        "slug": "tiep-dia-chong-set",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+        "name": "Đèn sự cố / Đèn thoát hiểm",
+        "slug": "den-su-co-den-thoat-hiem",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+        "name": "Điện cửa cuốn / Cổng tự động",
+        "slug": "dien-cua-cuon-cong-tu-dong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+        "name": "Máy bơm nước – Phần điện",
+        "slug": "may-bom-nuoc-phan-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "9e70ad4f-39e3-44f9-90d6-cb70c8ce9fbe",
+        "name": "Nguồn cấp cho thiết bị cố định",
+        "slug": "nguon-cap-cho-thiet-bi-co-dinh",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+        "name": "Điện mặt trời / Inverter",
+        "slug": "dien-mat-troi-inverter",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "name": "Bộ sạc xe điện / Ổ cắm sạc",
+        "slug": "bo-sac-xe-dien-o-cam-sac",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "53a59ef2-9ffe-4206-940f-bc364951b917",
+        "name": "Kiểm tra / Khảo sát sự cố điện",
+        "slug": "kiem-tra-khao-sat-su-co-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "93797cd8-e539-456e-a38f-f76316e84107",
+        "name": "Thiết bị đo điện / Công tơ điện",
+        "slug": "thiet-bi-do-dien-cong-to-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      }
+    ],
+    "availableCategories": [
+      {
+        "id": "76c09b08-3231-4abd-be79-c2da76e06495",
+        "name": "Giúp việc",
+        "basePrice": 120000
+      },
+      {
+        "id": "ef9682ad-e5dc-494e-a22f-45df72b68f9e",
+        "name": "Làm vườn",
+        "basePrice": 150000
+      },
+      {
+        "id": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "name": "Sửa nước",
+        "basePrice": 150000
+      },
+      {
+        "id": "4d397d29-ec22-4eae-88ea-8e411e04bdb3",
+        "name": "Sửa điện",
+        "basePrice": 100000
+      },
+      {
+        "id": "0666ad90-ac9d-4d34-b04a-8925e7d1605d",
+        "name": "Thiết bị gia dụng",
+        "basePrice": 120000
+      },
+      {
+        "id": "8ba77998-c7aa-4b53-875f-b14b8fba78f7",
+        "name": "Điện lạnh",
+        "basePrice": 180000
+      }
+    ],
+    "availableServices": [
+      {
+        "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Cải tạo đường ống cấp thoát",
+        "slug": "cai-tao-duong-ong-cap-thoat",
+        "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.199Z",
+        "updatedAt": "2026-11-01T06:08:14.199Z"
+      },
+      {
+        "id": "ceec2081-0a50-4ca9-91fe-3822552c7f61",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Dò tìm vị trí rò nước",
+        "slug": "do-tim-vi-tri-ro-nuoc",
+        "description": "Dò tìm vị trí rò nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.182Z",
+        "updatedAt": "2026-11-01T06:08:14.182Z"
+      },
+      {
+        "id": "952392a4-147d-4621-80cc-dc1c5226bf5d",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Kiểm tra áp lực nước",
+        "slug": "kiem-tra-ap-luc-nuoc",
+        "description": "Kiểm tra áp lực nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.203Z",
+        "updatedAt": "2026-11-01T06:08:14.203Z"
+      },
+      {
+        "id": "99955b07-551f-4e87-8b63-46ee82d6f925",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp van khóa / van một chiều",
+        "slug": "lap-van-khoa-van-mot-chieu",
+        "description": "Lắp van khóa / van một chiều chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.201Z",
+        "updatedAt": "2026-11-01T06:08:14.201Z"
+      },
+      {
+        "id": "eade3f4a-ff6f-49a7-97be-8375cd337685",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp đặt đường ống nước mới",
+        "slug": "lap-dat-duong-ong-nuoc-moi",
+        "description": "Lắp đặt đường ống nước mới chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.197Z",
+        "updatedAt": "2026-11-01T06:08:14.197Z"
+      },
+      {
+        "id": "1d65af27-42a9-4049-86f0-757a95ffc298",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa mối nối / co / tê",
+        "slug": "sua-moi-noi-co-te",
+        "description": "Sửa mối nối / co / tê chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.190Z",
+        "updatedAt": "2026-11-01T06:08:14.190Z"
+      },
+      {
+        "id": "c642c18a-34ee-4381-b7ac-786c8962dac1",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa đường ống âm tường",
+        "slug": "sua-duong-ong-am-tuong",
+        "description": "Sửa đường ống âm tường chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.186Z",
+        "updatedAt": "2026-11-01T06:08:14.186Z"
+      },
+      {
+        "id": "e00f50aa-9ec2-4dbb-bd42-180bd2dd3f29",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa ống cấp nước rò rỉ",
+        "slug": "sua-ong-cap-nuoc-ro-ri",
+        "description": "Sửa ống cấp nước rò rỉ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.184Z",
+        "updatedAt": "2026-11-01T06:08:14.184Z"
+      },
+      {
+        "id": "be17d0af-feaf-4097-b1a9-4ef1ba2130ab",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thay đoạn ống nứt / vỡ",
+        "slug": "thay-doan-ong-nut-vo",
+        "description": "Thay đoạn ống nứt / vỡ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.188Z",
+        "updatedAt": "2026-11-01T06:08:14.188Z"
+      },
+      {
+        "id": "67d739f0-012e-42f0-bceb-b8e19ca44883",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thông tắc ống thoát nước",
+        "slug": "thong-tac-ong-thoat-nuoc",
+        "description": "Thông tắc ống thoát nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.192Z",
+        "updatedAt": "2026-11-01T06:08:14.192Z"
+      },
+      {
+        "id": "eb69000c-319c-4a70-a816-716aba9bdac5",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý mùi hôi đường thoát",
+        "slug": "xu-ly-mui-hoi-duong-thoat-duong-ong-cap-thoat-nuoc",
+        "description": "Xử lý mùi hôi đường thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.195Z",
+        "updatedAt": "2026-11-01T06:08:14.195Z"
+      },
+      {
+        "id": "c3316f8e-d92a-44df-a70b-edd2c8f96758",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý thoát nước chậm",
+        "slug": "xu-ly-thoat-nuoc-cham",
+        "description": "Xử lý thoát nước chậm chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.193Z",
+        "updatedAt": "2026-11-01T06:08:14.193Z"
+      }
+    ],
+    "suggestedServices": [
+      {
+        "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Cải tạo đường ống cấp thoát",
+        "slug": "cai-tao-duong-ong-cap-thoat",
+        "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.199Z",
+        "updatedAt": "2026-11-01T06:08:14.199Z"
+      },
+      {
+        "id": "ceec2081-0a50-4ca9-91fe-3822552c7f61",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Dò tìm vị trí rò nước",
+        "slug": "do-tim-vi-tri-ro-nuoc",
+        "description": "Dò tìm vị trí rò nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.182Z",
+        "updatedAt": "2026-11-01T06:08:14.182Z"
+      },
+      {
+        "id": "952392a4-147d-4621-80cc-dc1c5226bf5d",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Kiểm tra áp lực nước",
+        "slug": "kiem-tra-ap-luc-nuoc",
+        "description": "Kiểm tra áp lực nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.203Z",
+        "updatedAt": "2026-11-01T06:08:14.203Z"
+      },
+      {
+        "id": "99955b07-551f-4e87-8b63-46ee82d6f925",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp van khóa / van một chiều",
+        "slug": "lap-van-khoa-van-mot-chieu",
+        "description": "Lắp van khóa / van một chiều chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.201Z",
+        "updatedAt": "2026-11-01T06:08:14.201Z"
+      },
+      {
+        "id": "eade3f4a-ff6f-49a7-97be-8375cd337685",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp đặt đường ống nước mới",
+        "slug": "lap-dat-duong-ong-nuoc-moi",
+        "description": "Lắp đặt đường ống nước mới chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.197Z",
+        "updatedAt": "2026-11-01T06:08:14.197Z"
+      },
+      {
+        "id": "1d65af27-42a9-4049-86f0-757a95ffc298",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa mối nối / co / tê",
+        "slug": "sua-moi-noi-co-te",
+        "description": "Sửa mối nối / co / tê chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.190Z",
+        "updatedAt": "2026-11-01T06:08:14.190Z"
+      },
+      {
+        "id": "c642c18a-34ee-4381-b7ac-786c8962dac1",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa đường ống âm tường",
+        "slug": "sua-duong-ong-am-tuong",
+        "description": "Sửa đường ống âm tường chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.186Z",
+        "updatedAt": "2026-11-01T06:08:14.186Z"
+      },
+      {
+        "id": "e00f50aa-9ec2-4dbb-bd42-180bd2dd3f29",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa ống cấp nước rò rỉ",
+        "slug": "sua-ong-cap-nuoc-ro-ri",
+        "description": "Sửa ống cấp nước rò rỉ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.184Z",
+        "updatedAt": "2026-11-01T06:08:14.184Z"
+      },
+      {
+        "id": "be17d0af-feaf-4097-b1a9-4ef1ba2130ab",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thay đoạn ống nứt / vỡ",
+        "slug": "thay-doan-ong-nut-vo",
+        "description": "Thay đoạn ống nứt / vỡ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.188Z",
+        "updatedAt": "2026-11-01T06:08:14.188Z"
+      },
+      {
+        "id": "67d739f0-012e-42f0-bceb-b8e19ca44883",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thông tắc ống thoát nước",
+        "slug": "thong-tac-ong-thoat-nuoc",
+        "description": "Thông tắc ống thoát nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.192Z",
+        "updatedAt": "2026-11-01T06:08:14.192Z"
+      },
+      {
+        "id": "eb69000c-319c-4a70-a816-716aba9bdac5",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý mùi hôi đường thoát",
+        "slug": "xu-ly-mui-hoi-duong-thoat-duong-ong-cap-thoat-nuoc",
+        "description": "Xử lý mùi hôi đường thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.195Z",
+        "updatedAt": "2026-11-01T06:08:14.195Z"
+      },
+      {
+        "id": "c3316f8e-d92a-44df-a70b-edd2c8f96758",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý thoát nước chậm",
+        "slug": "xu-ly-thoat-nuoc-cham",
+        "description": "Xử lý thoát nước chậm chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.193Z",
+        "updatedAt": "2026-11-01T06:08:14.193Z"
+      }
+    ],
+    "services": [
+      {
+        "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Cải tạo đường ống cấp thoát",
+        "slug": "cai-tao-duong-ong-cap-thoat",
+        "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.199Z",
+        "updatedAt": "2026-11-01T06:08:14.199Z"
+      },
+      {
+        "id": "ceec2081-0a50-4ca9-91fe-3822552c7f61",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Dò tìm vị trí rò nước",
+        "slug": "do-tim-vi-tri-ro-nuoc",
+        "description": "Dò tìm vị trí rò nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.182Z",
+        "updatedAt": "2026-11-01T06:08:14.182Z"
+      },
+      {
+        "id": "952392a4-147d-4621-80cc-dc1c5226bf5d",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Kiểm tra áp lực nước",
+        "slug": "kiem-tra-ap-luc-nuoc",
+        "description": "Kiểm tra áp lực nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.203Z",
+        "updatedAt": "2026-11-01T06:08:14.203Z"
+      },
+      {
+        "id": "99955b07-551f-4e87-8b63-46ee82d6f925",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp van khóa / van một chiều",
+        "slug": "lap-van-khoa-van-mot-chieu",
+        "description": "Lắp van khóa / van một chiều chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.201Z",
+        "updatedAt": "2026-11-01T06:08:14.201Z"
+      },
+      {
+        "id": "eade3f4a-ff6f-49a7-97be-8375cd337685",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp đặt đường ống nước mới",
+        "slug": "lap-dat-duong-ong-nuoc-moi",
+        "description": "Lắp đặt đường ống nước mới chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.197Z",
+        "updatedAt": "2026-11-01T06:08:14.197Z"
+      },
+      {
+        "id": "1d65af27-42a9-4049-86f0-757a95ffc298",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa mối nối / co / tê",
+        "slug": "sua-moi-noi-co-te",
+        "description": "Sửa mối nối / co / tê chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.190Z",
+        "updatedAt": "2026-11-01T06:08:14.190Z"
+      },
+      {
+        "id": "c642c18a-34ee-4381-b7ac-786c8962dac1",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa đường ống âm tường",
+        "slug": "sua-duong-ong-am-tuong",
+        "description": "Sửa đường ống âm tường chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.186Z",
+        "updatedAt": "2026-11-01T06:08:14.186Z"
+      },
+      {
+        "id": "e00f50aa-9ec2-4dbb-bd42-180bd2dd3f29",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa ống cấp nước rò rỉ",
+        "slug": "sua-ong-cap-nuoc-ro-ri",
+        "description": "Sửa ống cấp nước rò rỉ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.184Z",
+        "updatedAt": "2026-11-01T06:08:14.184Z"
+      },
+      {
+        "id": "be17d0af-feaf-4097-b1a9-4ef1ba2130ab",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thay đoạn ống nứt / vỡ",
+        "slug": "thay-doan-ong-nut-vo",
+        "description": "Thay đoạn ống nứt / vỡ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.188Z",
+        "updatedAt": "2026-11-01T06:08:14.188Z"
+      },
+      {
+        "id": "67d739f0-012e-42f0-bceb-b8e19ca44883",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thông tắc ống thoát nước",
+        "slug": "thong-tac-ong-thoat-nuoc",
+        "description": "Thông tắc ống thoát nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.192Z",
+        "updatedAt": "2026-11-01T06:08:14.192Z"
+      },
+      {
+        "id": "eb69000c-319c-4a70-a816-716aba9bdac5",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý mùi hôi đường thoát",
+        "slug": "xu-ly-mui-hoi-duong-thoat-duong-ong-cap-thoat-nuoc",
+        "description": "Xử lý mùi hôi đường thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.195Z",
+        "updatedAt": "2026-11-01T06:08:14.195Z"
+      },
+      {
+        "id": "c3316f8e-d92a-44df-a70b-edd2c8f96758",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý thoát nước chậm",
+        "slug": "xu-ly-thoat-nuoc-cham",
+        "description": "Xử lý thoát nước chậm chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.193Z",
+        "updatedAt": "2026-11-01T06:08:14.193Z"
+      }
+    ],
+    "estimatedPriceMin": null,
+    "estimatedPriceMax": null,
+    "estimatedPriceRange": null,
+    "message": "Chọn dịch vụ hiện có cho đối tượng đã xác nhận."
+  },
+  "selected": {
+    "requestId": "42a0f944-21e7-4e7c-8703-818d5a809cca",
+    "status": "suggested",
+    "recognitionStatus": "RECOGNIZED",
+    "source": "manual",
+    "decisionSource": "manual",
+    "modelVersion": "fixgo-object-v1",
+    "modelInfo": {
+      "objectRecognition": "CLIP ViT-B/32",
+      "categoryClassification": "YOLOv8n-cls FixGo"
+    },
+    "imageUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+    "issueDescription": "",
+    "confidence": null,
+    "similarity": null,
+    "requiresConfirmation": false,
+    "requiresManualSelection": false,
+    "needsMoreInfo": false,
+    "suggestedCategoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+    "suggestedCategoryName": "Sửa nước",
+    "suggestedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "suggestedTargetName": "Đường ống cấp / thoát nước",
+    "suggestedServiceId": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+    "suggestedServiceName": "Cải tạo đường ống cấp thoát",
+    "category": {
+      "id": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+      "name": "Sửa nước",
+      "slug": "sua-nuoc"
+    },
+    "target": {
+      "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+      "name": "Đường ống cấp / thoát nước",
+      "slug": "duong-ong-cap-thoat-nuoc",
+      "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+    },
+    "service": {
+      "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+      "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+      "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+      "name": "Cải tạo đường ống cấp thoát",
+      "slug": "cai-tao-duong-ong-cap-thoat",
+      "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+      "basePrice": 150000,
+      "maxPrice": null,
+      "unit": "điểm",
+      "estimatedDurationMin": 60,
+      "isPopular": false,
+      "isActive": true,
+      "createdAt": "2026-11-01T06:08:14.199Z",
+      "updatedAt": "2026-11-01T06:08:14.199Z"
+    },
+    "detectedLabels": [],
+    "targetCandidates": [],
+    "aiTargetOptions": [],
+    "availableTargets": [
+      {
+        "id": "32acffd8-6255-49b1-8035-eb34a5dff180",
+        "name": "Thảm cỏ / Bãi cỏ",
+        "slug": "tham-co-bai-co",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+        "name": "Máy lạnh / Điều hòa",
+        "slug": "may-lanh-dieu-hoa",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "name": "Vòi nước / Vòi sen",
+        "slug": "voi-nuoc-voi-sen",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "name": "Bếp từ / Bếp hồng ngoại",
+        "slug": "bep-tu-bep-hong-ngoai",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "name": "Ổ cắm điện",
+        "slug": "o-cam-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+        "name": "Nhà ở / Căn hộ",
+        "slug": "nha-o-can-ho",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "name": "Sofa / Nệm / Thảm / Rèm",
+        "slug": "sofa-nem-tham-rem",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+        "name": "Tủ lạnh / Tủ lạnh side-by-side",
+        "slug": "tu-lanh-tu-lanh-side-by-side",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+        "name": "Bồn cầu / Két nước",
+        "slug": "bon-cau-ket-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "name": "Bếp gas / Bếp gas âm",
+        "slug": "bep-gas-bep-gas-am",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "name": "Công tắc điện",
+        "slug": "cong-tac-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "name": "Cây cảnh / Chậu cây",
+        "slug": "cay-canh-chau-cay",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "name": "Khu vực bếp / Thiết bị bếp bên ngoài",
+        "slug": "khu-vuc-bep-thiet-bi-bep-ben-ngoai",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "name": "Lavabo / Chậu rửa / Bồn rửa",
+        "slug": "lavabo-chau-rua-bon-rua",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "name": "Nồi cơm điện / Nồi áp suất điện",
+        "slug": "noi-com-dien-noi-ap-suat-dien",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "name": "Bóng đèn / Đèn LED",
+        "slug": "bong-den-den-led",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "name": "Cây bóng mát / Cây lớn",
+        "slug": "cay-bong-mat-cay-lon",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+        "name": "Máy giặt / Máy giặt sấy",
+        "slug": "may-giat-may-giat-say",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "name": "Hàng rào cây / Bồn hoa / Vườn rau",
+        "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+        "name": "Máy sấy quần áo",
+        "slug": "may-say-quan-ao",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "name": "Nhà vệ sinh / Phòng tắm",
+        "slug": "nha-ve-sinh-phong-tam",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+        "name": "Đèn trang trí / Đèn chùm",
+        "slug": "den-trang-tri-den-chum",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "name": "Lò vi sóng",
+        "slug": "lo-vi-song",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Đường ống cấp / thoát nước",
+        "slug": "duong-ong-cap-thoat-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "2f246a0e-3617-4083-83da-2713460741cb",
+        "name": "Đèn ngoài trời / Sân vườn",
+        "slug": "den-ngoai-troi-san-vuon",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+        "name": "Bồn nước / Máy bơm / Phao nước",
+        "slug": "bon-nuoc-may-bom-phao-nuoc",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+        "name": "Tủ đông / Tủ mát",
+        "slug": "tu-dong-tu-mat",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "name": "Cửa kính / Cửa sổ / Ban công",
+        "slug": "cua-kinh-cua-so-ban-cong",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "name": "Lò nướng / Nồi chiên không dầu",
+        "slug": "lo-nuong-noi-chien-khong-dau",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+        "name": "Hệ thống tưới / Sân vườn tổng thể",
+        "slug": "he-thong-tuoi-san-vuon-tong-the",
+        "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+      },
+      {
+        "id": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+        "name": "Phễu thoát sàn / Khu vực phòng tắm",
+        "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+        "name": "Aptomat / CB / MCB",
+        "slug": "aptomat-cb-mcb",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "name": "Máy lọc nước RO / Nano",
+        "slug": "may-loc-nuoc-ro-nano",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "name": "Máy làm mát / Quạt điều hòa",
+        "slug": "may-lam-mat-quat-dieu-hoa",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "ee850727-ccde-4173-8b16-41e7be8065ca",
+        "name": "Sàn nhà / Tường / Trần / Nội thất",
+        "slug": "san-nha-tuong-tran-noi-that",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "name": "Máy nước uống nóng lạnh",
+        "slug": "may-nuoc-uong-nong-lanh",
+        "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+      },
+      {
+        "id": "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+        "name": "Văn phòng / Cửa hàng",
+        "slug": "van-phong-cua-hang",
+        "categoryId": "76c09b08-3231-4abd-be79-c2da76e06495"
+      },
+      {
+        "id": "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "name": "Máy hút mùi",
+        "slug": "may-hut-mui",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+        "name": "Thiết bị chống rò / Chống giật",
+        "slug": "thiet-bi-chong-ro-chong-giat",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+        "name": "Bể tự hoại / Hố ga / Cống thoát",
+        "slug": "be-tu-hoai-ho-ga-cong-thoat",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+      },
+      {
+        "id": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+        "name": "Tủ điện / Bảng điện",
+        "slug": "tu-dien-bang-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "name": "Máy hút bụi / Robot hút bụi",
+        "slug": "may-hut-bui-robot-hut-bui",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+        "name": "Dây điện / Cáp điện",
+        "slug": "day-dien-cap-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "name": "Quạt điện / Quạt đứng / Quạt bàn",
+        "slug": "quat-dien-quat-dung-quat-ban",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "name": "Hộp nối điện / Hộp kỹ thuật",
+        "slug": "hop-noi-dien-hop-ky-thuat",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+        "name": "Bình nóng lạnh điện",
+        "slug": "binh-nong-lanh-dien",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+        "name": "Máy xay / Máy ép / Máy đánh trứng",
+        "slug": "may-xay-may-ep-may-danh-trung",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "cc357a32-647e-4598-9c0c-86c6d62f2427",
+        "name": "Hệ thống điện phòng",
+        "slug": "he-thong-dien-phong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "481e60aa-a20b-466e-8ae0-c581284e67ee",
+        "name": "Hệ thống điện toàn nhà",
+        "slug": "he-thong-dien-toan-nha",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "name": "Máy pha cà phê / Ấm siêu tốc",
+        "slug": "may-pha-ca-phe-am-sieu-toc",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "name": "Máy rửa chén / Máy rửa bát",
+        "slug": "may-rua-chen-may-rua-bat",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+        "name": "Quạt trần / Quạt treo tường",
+        "slug": "quat-tran-quat-treo-tuong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "name": "Quạt thông gió / Quạt hút",
+        "slug": "quat-thong-gio-quat-hut",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+        "name": "Bàn ủi / Bàn là hơi nước",
+        "slug": "ban-ui-ban-la-hoi-nuoc",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+        "name": "Máy lọc không khí / Máy hút ẩm",
+        "slug": "may-loc-khong-khi-may-hut-am",
+        "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+      },
+      {
+        "id": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+        "name": "Chuông cửa / Nút nhấn",
+        "slug": "chuong-cua-nut-nhan",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "name": "Cảm biến / Thiết bị tự động",
+        "slug": "cam-bien-thiet-bi-tu-dong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+        "name": "Công tắc thông minh / Relay",
+        "slug": "cong-tac-thong-minh-relay",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+        "name": "Ổ cắm thông minh / Hẹn giờ",
+        "slug": "o-cam-thong-minh-hen-gio",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+        "name": "Nguồn điện / Adapter / Bộ nguồn",
+        "slug": "nguon-dien-adapter-bo-nguon",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "name": "Ổn áp / UPS / Bộ lưu điện",
+        "slug": "on-ap-ups-bo-luu-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+        "name": "Tiếp địa / Chống sét",
+        "slug": "tiep-dia-chong-set",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+        "name": "Đèn sự cố / Đèn thoát hiểm",
+        "slug": "den-su-co-den-thoat-hiem",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+        "name": "Điện cửa cuốn / Cổng tự động",
+        "slug": "dien-cua-cuon-cong-tu-dong",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+        "name": "Máy bơm nước – Phần điện",
+        "slug": "may-bom-nuoc-phan-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "9e70ad4f-39e3-44f9-90d6-cb70c8ce9fbe",
+        "name": "Nguồn cấp cho thiết bị cố định",
+        "slug": "nguon-cap-cho-thiet-bi-co-dinh",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+        "name": "Điện mặt trời / Inverter",
+        "slug": "dien-mat-troi-inverter",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "name": "Bộ sạc xe điện / Ổ cắm sạc",
+        "slug": "bo-sac-xe-dien-o-cam-sac",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "53a59ef2-9ffe-4206-940f-bc364951b917",
+        "name": "Kiểm tra / Khảo sát sự cố điện",
+        "slug": "kiem-tra-khao-sat-su-co-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      },
+      {
+        "id": "93797cd8-e539-456e-a38f-f76316e84107",
+        "name": "Thiết bị đo điện / Công tơ điện",
+        "slug": "thiet-bi-do-dien-cong-to-dien",
+        "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+      }
+    ],
+    "availableCategories": [
+      {
+        "id": "76c09b08-3231-4abd-be79-c2da76e06495",
+        "name": "Giúp việc",
+        "basePrice": 120000
+      },
+      {
+        "id": "ef9682ad-e5dc-494e-a22f-45df72b68f9e",
+        "name": "Làm vườn",
+        "basePrice": 150000
+      },
+      {
+        "id": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "name": "Sửa nước",
+        "basePrice": 150000
+      },
+      {
+        "id": "4d397d29-ec22-4eae-88ea-8e411e04bdb3",
+        "name": "Sửa điện",
+        "basePrice": 100000
+      },
+      {
+        "id": "0666ad90-ac9d-4d34-b04a-8925e7d1605d",
+        "name": "Thiết bị gia dụng",
+        "basePrice": 120000
+      },
+      {
+        "id": "8ba77998-c7aa-4b53-875f-b14b8fba78f7",
+        "name": "Điện lạnh",
+        "basePrice": 180000
+      }
+    ],
+    "availableServices": [
+      {
+        "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Cải tạo đường ống cấp thoát",
+        "slug": "cai-tao-duong-ong-cap-thoat",
+        "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.199Z",
+        "updatedAt": "2026-11-01T06:08:14.199Z"
+      },
+      {
+        "id": "ceec2081-0a50-4ca9-91fe-3822552c7f61",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Dò tìm vị trí rò nước",
+        "slug": "do-tim-vi-tri-ro-nuoc",
+        "description": "Dò tìm vị trí rò nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.182Z",
+        "updatedAt": "2026-11-01T06:08:14.182Z"
+      },
+      {
+        "id": "952392a4-147d-4621-80cc-dc1c5226bf5d",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Kiểm tra áp lực nước",
+        "slug": "kiem-tra-ap-luc-nuoc",
+        "description": "Kiểm tra áp lực nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.203Z",
+        "updatedAt": "2026-11-01T06:08:14.203Z"
+      },
+      {
+        "id": "99955b07-551f-4e87-8b63-46ee82d6f925",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp van khóa / van một chiều",
+        "slug": "lap-van-khoa-van-mot-chieu",
+        "description": "Lắp van khóa / van một chiều chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.201Z",
+        "updatedAt": "2026-11-01T06:08:14.201Z"
+      },
+      {
+        "id": "eade3f4a-ff6f-49a7-97be-8375cd337685",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp đặt đường ống nước mới",
+        "slug": "lap-dat-duong-ong-nuoc-moi",
+        "description": "Lắp đặt đường ống nước mới chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.197Z",
+        "updatedAt": "2026-11-01T06:08:14.197Z"
+      },
+      {
+        "id": "1d65af27-42a9-4049-86f0-757a95ffc298",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa mối nối / co / tê",
+        "slug": "sua-moi-noi-co-te",
+        "description": "Sửa mối nối / co / tê chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.190Z",
+        "updatedAt": "2026-11-01T06:08:14.190Z"
+      },
+      {
+        "id": "c642c18a-34ee-4381-b7ac-786c8962dac1",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa đường ống âm tường",
+        "slug": "sua-duong-ong-am-tuong",
+        "description": "Sửa đường ống âm tường chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.186Z",
+        "updatedAt": "2026-11-01T06:08:14.186Z"
+      },
+      {
+        "id": "e00f50aa-9ec2-4dbb-bd42-180bd2dd3f29",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa ống cấp nước rò rỉ",
+        "slug": "sua-ong-cap-nuoc-ro-ri",
+        "description": "Sửa ống cấp nước rò rỉ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.184Z",
+        "updatedAt": "2026-11-01T06:08:14.184Z"
+      },
+      {
+        "id": "be17d0af-feaf-4097-b1a9-4ef1ba2130ab",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thay đoạn ống nứt / vỡ",
+        "slug": "thay-doan-ong-nut-vo",
+        "description": "Thay đoạn ống nứt / vỡ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.188Z",
+        "updatedAt": "2026-11-01T06:08:14.188Z"
+      },
+      {
+        "id": "67d739f0-012e-42f0-bceb-b8e19ca44883",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thông tắc ống thoát nước",
+        "slug": "thong-tac-ong-thoat-nuoc",
+        "description": "Thông tắc ống thoát nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.192Z",
+        "updatedAt": "2026-11-01T06:08:14.192Z"
+      },
+      {
+        "id": "eb69000c-319c-4a70-a816-716aba9bdac5",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý mùi hôi đường thoát",
+        "slug": "xu-ly-mui-hoi-duong-thoat-duong-ong-cap-thoat-nuoc",
+        "description": "Xử lý mùi hôi đường thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.195Z",
+        "updatedAt": "2026-11-01T06:08:14.195Z"
+      },
+      {
+        "id": "c3316f8e-d92a-44df-a70b-edd2c8f96758",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý thoát nước chậm",
+        "slug": "xu-ly-thoat-nuoc-cham",
+        "description": "Xử lý thoát nước chậm chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.193Z",
+        "updatedAt": "2026-11-01T06:08:14.193Z"
+      }
+    ],
+    "suggestedServices": [
+      {
+        "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Cải tạo đường ống cấp thoát",
+        "slug": "cai-tao-duong-ong-cap-thoat",
+        "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.199Z",
+        "updatedAt": "2026-11-01T06:08:14.199Z"
+      },
+      {
+        "id": "ceec2081-0a50-4ca9-91fe-3822552c7f61",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Dò tìm vị trí rò nước",
+        "slug": "do-tim-vi-tri-ro-nuoc",
+        "description": "Dò tìm vị trí rò nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.182Z",
+        "updatedAt": "2026-11-01T06:08:14.182Z"
+      },
+      {
+        "id": "952392a4-147d-4621-80cc-dc1c5226bf5d",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Kiểm tra áp lực nước",
+        "slug": "kiem-tra-ap-luc-nuoc",
+        "description": "Kiểm tra áp lực nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.203Z",
+        "updatedAt": "2026-11-01T06:08:14.203Z"
+      },
+      {
+        "id": "99955b07-551f-4e87-8b63-46ee82d6f925",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp van khóa / van một chiều",
+        "slug": "lap-van-khoa-van-mot-chieu",
+        "description": "Lắp van khóa / van một chiều chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.201Z",
+        "updatedAt": "2026-11-01T06:08:14.201Z"
+      },
+      {
+        "id": "eade3f4a-ff6f-49a7-97be-8375cd337685",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp đặt đường ống nước mới",
+        "slug": "lap-dat-duong-ong-nuoc-moi",
+        "description": "Lắp đặt đường ống nước mới chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.197Z",
+        "updatedAt": "2026-11-01T06:08:14.197Z"
+      },
+      {
+        "id": "1d65af27-42a9-4049-86f0-757a95ffc298",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa mối nối / co / tê",
+        "slug": "sua-moi-noi-co-te",
+        "description": "Sửa mối nối / co / tê chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.190Z",
+        "updatedAt": "2026-11-01T06:08:14.190Z"
+      },
+      {
+        "id": "c642c18a-34ee-4381-b7ac-786c8962dac1",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa đường ống âm tường",
+        "slug": "sua-duong-ong-am-tuong",
+        "description": "Sửa đường ống âm tường chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.186Z",
+        "updatedAt": "2026-11-01T06:08:14.186Z"
+      },
+      {
+        "id": "e00f50aa-9ec2-4dbb-bd42-180bd2dd3f29",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa ống cấp nước rò rỉ",
+        "slug": "sua-ong-cap-nuoc-ro-ri",
+        "description": "Sửa ống cấp nước rò rỉ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.184Z",
+        "updatedAt": "2026-11-01T06:08:14.184Z"
+      },
+      {
+        "id": "be17d0af-feaf-4097-b1a9-4ef1ba2130ab",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thay đoạn ống nứt / vỡ",
+        "slug": "thay-doan-ong-nut-vo",
+        "description": "Thay đoạn ống nứt / vỡ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.188Z",
+        "updatedAt": "2026-11-01T06:08:14.188Z"
+      },
+      {
+        "id": "67d739f0-012e-42f0-bceb-b8e19ca44883",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thông tắc ống thoát nước",
+        "slug": "thong-tac-ong-thoat-nuoc",
+        "description": "Thông tắc ống thoát nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.192Z",
+        "updatedAt": "2026-11-01T06:08:14.192Z"
+      },
+      {
+        "id": "eb69000c-319c-4a70-a816-716aba9bdac5",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý mùi hôi đường thoát",
+        "slug": "xu-ly-mui-hoi-duong-thoat-duong-ong-cap-thoat-nuoc",
+        "description": "Xử lý mùi hôi đường thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.195Z",
+        "updatedAt": "2026-11-01T06:08:14.195Z"
+      },
+      {
+        "id": "c3316f8e-d92a-44df-a70b-edd2c8f96758",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý thoát nước chậm",
+        "slug": "xu-ly-thoat-nuoc-cham",
+        "description": "Xử lý thoát nước chậm chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.193Z",
+        "updatedAt": "2026-11-01T06:08:14.193Z"
+      }
+    ],
+    "services": [
+      {
+        "id": "a3bb76bd-09c2-4ab6-bc0c-b467c99de011",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Cải tạo đường ống cấp thoát",
+        "slug": "cai-tao-duong-ong-cap-thoat",
+        "description": "Cải tạo đường ống cấp thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.199Z",
+        "updatedAt": "2026-11-01T06:08:14.199Z"
+      },
+      {
+        "id": "ceec2081-0a50-4ca9-91fe-3822552c7f61",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Dò tìm vị trí rò nước",
+        "slug": "do-tim-vi-tri-ro-nuoc",
+        "description": "Dò tìm vị trí rò nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.182Z",
+        "updatedAt": "2026-11-01T06:08:14.182Z"
+      },
+      {
+        "id": "952392a4-147d-4621-80cc-dc1c5226bf5d",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Kiểm tra áp lực nước",
+        "slug": "kiem-tra-ap-luc-nuoc",
+        "description": "Kiểm tra áp lực nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.203Z",
+        "updatedAt": "2026-11-01T06:08:14.203Z"
+      },
+      {
+        "id": "99955b07-551f-4e87-8b63-46ee82d6f925",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp van khóa / van một chiều",
+        "slug": "lap-van-khoa-van-mot-chieu",
+        "description": "Lắp van khóa / van một chiều chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.201Z",
+        "updatedAt": "2026-11-01T06:08:14.201Z"
+      },
+      {
+        "id": "eade3f4a-ff6f-49a7-97be-8375cd337685",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Lắp đặt đường ống nước mới",
+        "slug": "lap-dat-duong-ong-nuoc-moi",
+        "description": "Lắp đặt đường ống nước mới chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.197Z",
+        "updatedAt": "2026-11-01T06:08:14.197Z"
+      },
+      {
+        "id": "1d65af27-42a9-4049-86f0-757a95ffc298",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa mối nối / co / tê",
+        "slug": "sua-moi-noi-co-te",
+        "description": "Sửa mối nối / co / tê chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.190Z",
+        "updatedAt": "2026-11-01T06:08:14.190Z"
+      },
+      {
+        "id": "c642c18a-34ee-4381-b7ac-786c8962dac1",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa đường ống âm tường",
+        "slug": "sua-duong-ong-am-tuong",
+        "description": "Sửa đường ống âm tường chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.186Z",
+        "updatedAt": "2026-11-01T06:08:14.186Z"
+      },
+      {
+        "id": "e00f50aa-9ec2-4dbb-bd42-180bd2dd3f29",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Sửa ống cấp nước rò rỉ",
+        "slug": "sua-ong-cap-nuoc-ro-ri",
+        "description": "Sửa ống cấp nước rò rỉ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": true,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.184Z",
+        "updatedAt": "2026-11-01T06:08:14.184Z"
+      },
+      {
+        "id": "be17d0af-feaf-4097-b1a9-4ef1ba2130ab",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thay đoạn ống nứt / vỡ",
+        "slug": "thay-doan-ong-nut-vo",
+        "description": "Thay đoạn ống nứt / vỡ chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.188Z",
+        "updatedAt": "2026-11-01T06:08:14.188Z"
+      },
+      {
+        "id": "67d739f0-012e-42f0-bceb-b8e19ca44883",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Thông tắc ống thoát nước",
+        "slug": "thong-tac-ong-thoat-nuoc",
+        "description": "Thông tắc ống thoát nước chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.192Z",
+        "updatedAt": "2026-11-01T06:08:14.192Z"
+      },
+      {
+        "id": "eb69000c-319c-4a70-a816-716aba9bdac5",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý mùi hôi đường thoát",
+        "slug": "xu-ly-mui-hoi-duong-thoat-duong-ong-cap-thoat-nuoc",
+        "description": "Xử lý mùi hôi đường thoát chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.195Z",
+        "updatedAt": "2026-11-01T06:08:14.195Z"
+      },
+      {
+        "id": "c3316f8e-d92a-44df-a70b-edd2c8f96758",
+        "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8",
+        "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "name": "Xử lý thoát nước chậm",
+        "slug": "xu-ly-thoat-nuoc-cham",
+        "description": "Xử lý thoát nước chậm chuyên nghiệp, khảo sát nhanh, vật tư chính hãng bảo hành 30 ngày.",
+        "basePrice": 150000,
+        "maxPrice": null,
+        "unit": "điểm",
+        "estimatedDurationMin": 60,
+        "isPopular": false,
+        "isActive": true,
+        "createdAt": "2026-11-01T06:08:14.193Z",
+        "updatedAt": "2026-11-01T06:08:14.193Z"
+      }
+    ],
+    "estimatedPriceMin": 150000,
+    "estimatedPriceMax": null,
+    "estimatedPriceRange": {
+      "min": 150000,
+      "max": null,
+      "unit": "điểm",
+      "formatted": "Từ 150.000 đ / điểm"
+    },
+    "message": "Dịch vụ bạn đã chọn. Giá lấy từ danh mục hiện tại."
+  },
+  "counts": {
+    "categories": 6,
+    "targets": 70,
+    "services": 693,
+    "symptoms": 0,
+    "mappings": 0,
+    "analyses": 0
+  }
+}

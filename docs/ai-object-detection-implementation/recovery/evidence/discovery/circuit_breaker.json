@@ -1,0 +1,67 @@
+{
+  "className": "circuit_breaker",
+  "query": "MCB circuit breaker",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "circuit breaker",
+      "url": "https://universe.roboflow.com/mytest-xesat/circuit-breaker",
+      "type": "object-detection",
+      "classes": [
+        "cb"
+      ],
+      "classCount": 1,
+      "images": 43,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "Miniature Circuit Breaker",
+      "url": "https://universe.roboflow.com/potholes-ytdve/miniature-circuit-breaker-jhyq2",
+      "type": "object-detection",
+      "classes": [
+        "Miniature-Circuit-Breaker"
+      ],
+      "classCount": 1,
+      "images": 30,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Circuit-breaker Status",
+      "url": "https://universe.roboflow.com/neo-tbdzb/circuit-breaker-status-5yyzg",
+      "type": "object-detection",
+      "classes": [
+        "breaker-01",
+        "breaker-01-Close",
+        "breaker-01-Open",
+        "breaker-02",
+        "breaker-02-Close",
+        "breaker-02-Open",
+        "breaker-03",
+        "breaker-03-Close",
+        "breaker-03-Open",
+        "breaker-04",
+        "breaker-04-Close",
+        "breaker-04-Open",
+        "breaker-05",
+        "breaker-05-Close",
+        "breaker-05-Open",
+        "breaker-06",
+        "breaker-06-Close",
+        "breaker-06-Open",
+        "breaker-07",
+        "breaker-07-Close"
+      ],
+      "classCount": 21,
+      "images": 2284,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 16
+    }
+  ]
+}

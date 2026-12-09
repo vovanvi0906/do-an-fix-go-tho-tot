@@ -1,6 +1,7 @@
 import { DirectPaymentCard } from '../../../src/features/orders/components/DirectPaymentCard';
 import { useAppTheme } from '../../../src/theme';
 import { OrderFeedbackCard } from '../../../src/features/orders/components/OrderFeedbackCard';
+import { OrderReviewCard } from '../../../src/features/orders/components/OrderReviewCard';
 // File vượt giới hạn dòng do chứa UI component màn hình theo dõi chi tiết và StyleSheet lớn được kế thừa từ thiết kế gốc của dự án.
 /**
  * @file [id].jsx
@@ -384,7 +385,9 @@ export default function UserOrderDetailScreen() {
                 <Text style={styles.workerPhone}>
                   📞 SĐT: {order?.worker?.phone || order?.worker?.user?.phone || order?.assignedWorker?.phone || 'Chưa có số điện thoại'}
                 </Text>
-                <Text style={styles.workerRating}>⭐ 4.9 (128 đánh giá) • Thợ chuyên nghiệp</Text>
+                <Text style={styles.workerRating}>{Number(order.worker?.totalReviews) > 0
+                  ? `⭐ ${Number(order.worker.ratingAvg ?? order.worker.rating ?? 0).toFixed(1)} (${order.worker.totalReviews} đánh giá)`
+                  : 'Chưa có đánh giá'}</Text>
               </View>
               <TouchableOpacity
                 nativeID="btn-call-assigned-worker"
@@ -397,6 +400,7 @@ export default function UserOrderDetailScreen() {
           </>
         )}
 
+        <OrderReviewCard key={`review:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onSaved={refetch} />
         <OrderFeedbackCard key={`feedback:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} />
 
         {/* ── 4. TIẾN TRÌNH THỰC HIỆN ĐƠN HÀNG ───────────────────────── */}

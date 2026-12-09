@@ -1,0 +1,1594 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "phase": "RESEARCH_RUN_FINISHED_WITH_EXPLICIT_BLOCKERS",
+  "batches": [
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:00.443512+00:00",
+      "detail": {
+        "batch": "priority15-01",
+        "selectedSoFar": 187,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.5101776123046875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:13.230644+00:00",
+      "detail": {
+        "batch": "priority15-02",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.50701904296875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:15.741192+00:00",
+      "detail": {
+        "batch": "priority15-03",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 10
+      },
+      "diskFreeGiB": 7.50701904296875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:17.070324+00:00",
+      "detail": {
+        "batch": "remaining-01",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 15
+      },
+      "diskFreeGiB": 7.507015228271484
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:18.299281+00:00",
+      "detail": {
+        "batch": "remaining-02",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 20
+      },
+      "diskFreeGiB": 7.507015228271484
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:19.629881+00:00",
+      "detail": {
+        "batch": "remaining-03",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 25
+      },
+      "diskFreeGiB": 7.507015228271484
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:20.967473+00:00",
+      "detail": {
+        "batch": "remaining-04",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 30
+      },
+      "diskFreeGiB": 7.506980895996094
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:22.262524+00:00",
+      "detail": {
+        "batch": "remaining-05",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 35
+      },
+      "diskFreeGiB": 7.506855010986328
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:23.138182+00:00",
+      "detail": {
+        "batch": "remaining-06",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 39
+      },
+      "diskFreeGiB": 7.5068511962890625
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:24.517156+00:00",
+      "detail": {
+        "batch": "scene-01",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 45
+      },
+      "diskFreeGiB": 7.5068511962890625
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:25.782473+00:00",
+      "detail": {
+        "batch": "scene-02",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 51
+      },
+      "diskFreeGiB": 7.5068511962890625
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:27.109807+00:00",
+      "detail": {
+        "batch": "trained-control-01",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 56
+      },
+      "diskFreeGiB": 7.506847381591797
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:03:28.336407+00:00",
+      "detail": {
+        "batch": "trained-control-02",
+        "selectedSoFar": 384,
+        "newMetadataErrors": 61
+      },
+      "diskFreeGiB": 7.5068206787109375
+    },
+    {
+      "phase": "SOURCE_INVENTORY_READY",
+      "at": "2026-12-07T14:03:32.734584+00:00",
+      "detail": {
+        "candidates": 384,
+        "batches": 13,
+        "errors": 62
+      },
+      "diskFreeGiB": 7.5067138671875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:04:25.626607+00:00",
+      "detail": {
+        "batch": "priority15-01",
+        "selectedSoFar": 194,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.487026214599609
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:04:25.677005+00:00",
+      "detail": {
+        "batch": "priority15-02",
+        "selectedSoFar": 406,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.486598968505859
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:05:22.282151+00:00",
+      "detail": {
+        "batch": "priority15-03",
+        "selectedSoFar": 601,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.4832000732421875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:05:49.156381+00:00",
+      "detail": {
+        "batch": "remaining-01",
+        "selectedSoFar": 616,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.482791900634766
+    },
+    {
+      "phase": "SOURCE_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:05:58.940348+00:00",
+      "detail": {
+        "retryAfterSeconds": 60,
+        "action": "wait then one retry; cached sources retained"
+      },
+      "diskFreeGiB": 7.482685089111328
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:07:15.757940+00:00",
+      "detail": {
+        "batch": "remaining-02",
+        "selectedSoFar": 649,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.483619689941406
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:07:43.846705+00:00",
+      "detail": {
+        "batch": "remaining-03",
+        "selectedSoFar": 689,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.482898712158203
+    },
+    {
+      "phase": "SOURCE_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:07:59.368857+00:00",
+      "detail": {
+        "retryAfterSeconds": 60,
+        "action": "wait then one retry; cached sources retained"
+      },
+      "diskFreeGiB": 7.482593536376953
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:11.587204+00:00",
+      "detail": {
+        "batch": "remaining-04",
+        "selectedSoFar": 730,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.482059478759766
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.420742+00:00",
+      "detail": {
+        "batch": "priority15-01",
+        "selectedSoFar": 194,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.4824676513671875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.470330+00:00",
+      "detail": {
+        "batch": "priority15-02",
+        "selectedSoFar": 406,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.4820404052734375
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.531778+00:00",
+      "detail": {
+        "batch": "priority15-03",
+        "selectedSoFar": 601,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.481670379638672
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.544789+00:00",
+      "detail": {
+        "batch": "remaining-01",
+        "selectedSoFar": 608,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.481658935546875
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.558938+00:00",
+      "detail": {
+        "batch": "remaining-02",
+        "selectedSoFar": 627,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.481624603271484
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.575956+00:00",
+      "detail": {
+        "batch": "remaining-03",
+        "selectedSoFar": 649,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.481571197509766
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.590563+00:00",
+      "detail": {
+        "batch": "remaining-04",
+        "selectedSoFar": 669,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.481533050537109
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:09:39.609894+00:00",
+      "detail": {
+        "batch": "remaining-05",
+        "selectedSoFar": 690,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.4814910888671875
+    },
+    {
+      "phase": "SOURCE_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:09:56.727939+00:00",
+      "detail": {
+        "retryAfterSeconds": 60,
+        "action": "wait then one retry; cached sources retained"
+      },
+      "diskFreeGiB": 7.481258392333984
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:10:58.215552+00:00",
+      "detail": {
+        "batch": "remaining-06",
+        "selectedSoFar": 705,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.4808349609375
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:11:31.563588+00:00",
+      "detail": {
+        "batch": "scene-01",
+        "selectedSoFar": 725,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.480201721191406
+    },
+    {
+      "phase": "SOURCE_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:11:58.680633+00:00",
+      "detail": {
+        "retryAfterSeconds": 60,
+        "action": "wait then one retry; cached sources retained"
+      },
+      "diskFreeGiB": 7.479587554931641
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:13:06.359638+00:00",
+      "detail": {
+        "batch": "scene-02",
+        "selectedSoFar": 753,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.479164123535156
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:13:34.235964+00:00",
+      "detail": {
+        "batch": "trained-control-01",
+        "selectedSoFar": 763,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.478649139404297
+    },
+    {
+      "phase": "SOURCE_METADATA_BATCH",
+      "at": "2026-12-07T14:14:02.143248+00:00",
+      "detail": {
+        "batch": "trained-control-02",
+        "selectedSoFar": 775,
+        "newMetadataErrors": 0
+      },
+      "diskFreeGiB": 7.478115081787109
+    },
+    {
+      "phase": "SOURCE_INVENTORY_READY",
+      "at": "2026-12-07T14:15:06.193976+00:00",
+      "detail": {
+        "candidates": 911,
+        "batches": 13,
+        "errors": 0
+      },
+      "diskFreeGiB": 7.475826263427734
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:16:03.266170+00:00",
+      "detail": {
+        "batch": "priority15-01",
+        "complete": 194,
+        "ready": 180,
+        "downloadedBytes": 41102186
+      },
+      "diskFreeGiB": 7.453880310058594
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:17:13.723483+00:00",
+      "detail": {
+        "batch": "priority15-02",
+        "complete": 406,
+        "ready": 357,
+        "downloadedBytes": 81694744
+      },
+      "diskFreeGiB": 7.4148712158203125
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:17:51.056961+00:00",
+      "detail": {
+        "batch": "priority15-03",
+        "complete": 601,
+        "ready": 414,
+        "downloadedBytes": 94676125
+      },
+      "diskFreeGiB": 7.402187347412109
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:18:12.291464+00:00",
+      "detail": {
+        "batch": "remaining-01",
+        "complete": 608,
+        "ready": 419,
+        "downloadedBytes": 96277415
+      },
+      "diskFreeGiB": 7.400627136230469
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:18:36.015886+00:00",
+      "detail": {
+        "batch": "remaining-02",
+        "complete": 627,
+        "ready": 435,
+        "downloadedBytes": 98948449
+      },
+      "diskFreeGiB": 7.393863677978516
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:18:43.189033+00:00",
+      "detail": {
+        "batch": "remaining-03",
+        "complete": 649,
+        "ready": 454,
+        "downloadedBytes": 103308772
+      },
+      "diskFreeGiB": 7.3897247314453125
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:18:51.989045+00:00",
+      "detail": {
+        "batch": "remaining-04",
+        "complete": 669,
+        "ready": 474,
+        "downloadedBytes": 107513927
+      },
+      "diskFreeGiB": 7.386375427246094
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:00.024652+00:00",
+      "detail": {
+        "batch": "remaining-05",
+        "complete": 690,
+        "ready": 494,
+        "downloadedBytes": 110843880
+      },
+      "diskFreeGiB": 7.383121490478516
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:08.482743+00:00",
+      "detail": {
+        "batch": "remaining-06",
+        "complete": 705,
+        "ready": 509,
+        "downloadedBytes": 114395197
+      },
+      "diskFreeGiB": 7.379611968994141
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:15.661149+00:00",
+      "detail": {
+        "batch": "scene-01",
+        "complete": 725,
+        "ready": 528,
+        "downloadedBytes": 119025356
+      },
+      "diskFreeGiB": 7.3751983642578125
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:23.414700+00:00",
+      "detail": {
+        "batch": "scene-02",
+        "complete": 753,
+        "ready": 553,
+        "downloadedBytes": 124822784
+      },
+      "diskFreeGiB": 7.369682312011719
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:30.704905+00:00",
+      "detail": {
+        "batch": "trained-control-01",
+        "complete": 763,
+        "ready": 563,
+        "downloadedBytes": 126942180
+      },
+      "diskFreeGiB": 7.367637634277344
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:34.216398+00:00",
+      "detail": {
+        "batch": "trained-control-02",
+        "complete": 775,
+        "ready": 574,
+        "downloadedBytes": 128927702
+      },
+      "diskFreeGiB": 7.3657379150390625
+    },
+    {
+      "phase": "IMAGE_ACQUISITION_BATCH",
+      "at": "2026-12-07T14:19:54.159987+00:00",
+      "detail": {
+        "batch": "ood-panel",
+        "complete": 911,
+        "ready": 630,
+        "downloadedBytes": 141366386
+      },
+      "diskFreeGiB": 7.353748321533203
+    },
+    {
+      "phase": "CDN_COOLDOWN",
+      "at": "2026-12-07T14:28:33.015503+00:00",
+      "detail": {
+        "seconds": 60,
+        "pendingPlanned": 281,
+        "policy": "standard 500px via Imageinfo; one image request/sec; stop after 2 consecutive 429 responses"
+      },
+      "diskFreeGiB": 7.345867156982422
+    },
+    {
+      "phase": "THUMBNAIL_RETRY_BATCH",
+      "at": "2026-12-07T14:30:47.335593+00:00",
+      "detail": {
+        "attempts": 40,
+        "ready": 670
+      },
+      "diskFreeGiB": 7.342414855957031
+    },
+    {
+      "phase": "THUMBNAIL_RETRY_BATCH",
+      "at": "2026-12-07T14:31:57.643002+00:00",
+      "detail": {
+        "attempts": 80,
+        "ready": 710
+      },
+      "diskFreeGiB": 7.3385009765625
+    },
+    {
+      "phase": "CDN_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:33:02.960821+00:00",
+      "detail": {
+        "consecutive": 1,
+        "attempts": 113,
+        "retryAfter": "600",
+        "noFurtherBurstRequests": true
+      },
+      "diskFreeGiB": 7.33551025390625
+    },
+    {
+      "phase": "INDEPENDENT_OOD_SOURCE_BATCH",
+      "at": "2026-12-07T14:42:24.328730+00:00",
+      "detail": {
+        "candidates": 72,
+        "ready": 66,
+        "wholeFrame": true,
+        "manualBoxesAdded": false
+      },
+      "diskFreeGiB": 7.312023162841797
+    },
+    {
+      "phase": "CDN_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:43:14.445996+00:00",
+      "detail": {
+        "consecutive": 1,
+        "attempts": 120,
+        "retryAfter": "1",
+        "noFurtherBurstRequests": true
+      },
+      "diskFreeGiB": 7.311408996582031
+    },
+    {
+      "phase": "THUMBNAIL_RETRY_BATCH",
+      "at": "2026-12-07T14:44:14.464967+00:00",
+      "detail": {
+        "attempts": 120,
+        "ready": 747
+      },
+      "diskFreeGiB": 7.311309814453125
+    },
+    {
+      "phase": "THUMBNAIL_RETRY_BATCH",
+      "at": "2026-12-07T14:45:25.011495+00:00",
+      "detail": {
+        "attempts": 160,
+        "ready": 787
+      },
+      "diskFreeGiB": 7.307716369628906
+    },
+    {
+      "phase": "THUMBNAIL_RETRY_BATCH",
+      "at": "2026-12-07T14:46:33.147575+00:00",
+      "detail": {
+        "attempts": 200,
+        "ready": 827
+      },
+      "diskFreeGiB": 7.304599761962891
+    },
+    {
+      "phase": "THUMBNAIL_RETRY_BATCH",
+      "at": "2026-12-07T14:47:48.011333+00:00",
+      "detail": {
+        "attempts": 240,
+        "ready": 867
+      },
+      "diskFreeGiB": 7.298740386962891
+    },
+    {
+      "phase": "CDN_RATE_LIMIT_BACKOFF",
+      "at": "2026-12-07T14:48:11.286093+00:00",
+      "detail": {
+        "consecutive": 1,
+        "attempts": 253,
+        "retryAfter": "600",
+        "noFurtherBurstRequests": true
+      },
+      "diskFreeGiB": 7.297496795654297
+    },
+    {
+      "phase": "ACQUISITION_CLOSED_FOR_FROZEN_EXPERIMENT",
+      "at": "2026-12-07T14:48:43.033751+00:00",
+      "detail": {
+        "reason": "Commons CDN renewed Retry-After=600 after 253 permitted thumbnail attempts; stop own retry process, preserve failed metadata for future run; no further source requests",
+        "readyCommons": 879,
+        "openImagesReady": 66
+      },
+      "diskFreeGiB": 7.297298431396484
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.170408+00:00",
+      "detail": {
+        "batch": "priority15-01",
+        "approved": 120,
+        "roles": {
+          "reference": 34,
+          "calibration": 25,
+          "test": 61
+        },
+        "targetCounts": {
+          "863b2a1d-05f2-4792-beaa-4073e6197141": {
+            "reference": 14,
+            "calibration": 3,
+            "test": 12
+          },
+          "b45c19d2-93d2-43ac-8330-87d223d941b4": {
+            "reference": 18,
+            "calibration": 6,
+            "test": 11
+          },
+          "e6e9a725-4058-4af4-83b7-a35fc91af354": {
+            "reference": 18,
+            "calibration": 5,
+            "test": 8
+          },
+          "fbcd5b31-5530-43ba-b35b-a32d25479477": {
+            "reference": 22,
+            "calibration": 5,
+            "test": 17
+          },
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6": {
+            "reference": 14,
+            "calibration": 6,
+            "test": 13
+          }
+        },
+        "blockers": []
+      },
+      "diskFreeGiB": 7.294307708740234
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.170985+00:00",
+      "detail": {
+        "batch": "priority15-02",
+        "approved": 78,
+        "roles": {
+          "reference": 15,
+          "calibration": 18,
+          "test": 45
+        },
+        "targetCounts": {
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183": {
+            "reference": 22,
+            "calibration": 6,
+            "test": 17
+          },
+          "36d41107-3c4a-4a4e-9aa1-22cba07aed57": {
+            "reference": 3,
+            "calibration": 0,
+            "test": 5
+          },
+          "f27226de-570a-4c1e-84b5-dc419fe9c32e": {
+            "reference": 4,
+            "calibration": 4,
+            "test": 7
+          },
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7": {
+            "reference": 11,
+            "calibration": 3,
+            "test": 7
+          },
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55": {
+            "reference": 4,
+            "calibration": 5,
+            "test": 9
+          }
+        },
+        "blockers": []
+      },
+      "diskFreeGiB": 7.294307708740234
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.171392+00:00",
+      "detail": {
+        "batch": "priority15-03",
+        "approved": 88,
+        "roles": {
+          "reference": 23,
+          "calibration": 17,
+          "test": 48
+        },
+        "targetCounts": {
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40": {
+            "reference": 18,
+            "calibration": 6,
+            "test": 12
+          },
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a": {
+            "reference": 12,
+            "calibration": 2,
+            "test": 10
+          },
+          "65f531cd-165d-4feb-b69f-922398fde6db": {
+            "reference": 8,
+            "calibration": 2,
+            "test": 15
+          },
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606": {
+            "reference": 4,
+            "calibration": 5,
+            "test": 9
+          },
+          "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd": {
+            "reference": 29,
+            "calibration": 2,
+            "test": 2
+          }
+        },
+        "blockers": []
+      },
+      "diskFreeGiB": 7.294307708740234
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.171762+00:00",
+      "detail": {
+        "batch": "remaining-01",
+        "approved": 5,
+        "roles": {
+          "reference": 2,
+          "test": 3
+        },
+        "targetCounts": {
+          "47c02e77-5604-49ae-8ca7-a38f619acd0d": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "667cd41a-d6ab-42fa-808c-08898ba947dc": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 0
+          },
+          "1746c918-2fb7-41ac-a111-5c3e807616bf": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 3
+          },
+          "470acb27-41b1-4d36-9ee3-84b9bbc857de": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          }
+        },
+        "blockers": [
+          "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "667cd41a-d6ab-42fa-808c-08898ba947dc",
+          "470acb27-41b1-4d36-9ee3-84b9bbc857de"
+        ]
+      },
+      "diskFreeGiB": 7.294303894042969
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.172141+00:00",
+      "detail": {
+        "batch": "remaining-02",
+        "approved": 13,
+        "roles": {
+          "reference": 2,
+          "calibration": 2,
+          "test": 9
+        },
+        "targetCounts": {
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 1
+          },
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 2
+          },
+          "56725529-2a0c-4bdf-a437-4f18d98b5939": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 3
+          },
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 3
+          },
+          "1c1b61c3-be55-4d27-8a32-46410e2a2017": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          }
+        },
+        "blockers": [
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "1c1b61c3-be55-4d27-8a32-46410e2a2017"
+        ]
+      },
+      "diskFreeGiB": 7.294303894042969
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.172543+00:00",
+      "detail": {
+        "batch": "remaining-03",
+        "approved": 11,
+        "roles": {
+          "reference": 1,
+          "calibration": 3,
+          "test": 7
+        },
+        "targetCounts": {
+          "2f246a0e-3617-4083-83da-2713460741cb": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 0
+          },
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 2
+          },
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 1
+          },
+          "ec503642-d273-4742-bf35-e8b3d509e7e5": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 3
+          },
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 1
+          }
+        },
+        "blockers": [
+          "2f246a0e-3617-4083-83da-2713460741cb",
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+        ]
+      },
+      "diskFreeGiB": 7.294303894042969
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.172895+00:00",
+      "detail": {
+        "batch": "remaining-04",
+        "approved": 13,
+        "roles": {
+          "reference": 1,
+          "calibration": 3,
+          "test": 9
+        },
+        "targetCounts": {
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 2
+          },
+          "34f7d2f7-e63f-4081-b968-2b8275cab527": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 3
+          },
+          "bc70283c-4093-4574-aa3f-f5ef1fcdb353": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "8e1a07e4-134d-4214-8841-ad2969a584fa": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 2
+          },
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 2
+          }
+        },
+        "blockers": [
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+          "34f7d2f7-e63f-4081-b968-2b8275cab527",
+          "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa"
+        ]
+      },
+      "diskFreeGiB": 7.294300079345703
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.173251+00:00",
+      "detail": {
+        "batch": "remaining-05",
+        "approved": 12,
+        "roles": {
+          "reference": 3,
+          "calibration": 3,
+          "test": 6
+        },
+        "targetCounts": {
+          "3a9061ae-55b0-4130-b48c-7b6f1c281247": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 1
+          },
+          "93797cd8-e539-456e-a38f-f76316e84107": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 3
+          },
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 1
+          },
+          "42c03e7a-0da1-446a-ae1e-db7783716016": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 0
+          },
+          "31a46f93-b19d-46e0-89ec-de97705944e4": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 1
+          }
+        },
+        "blockers": [
+          "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "42c03e7a-0da1-446a-ae1e-db7783716016"
+        ]
+      },
+      "diskFreeGiB": 7.294300079345703
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.173626+00:00",
+      "detail": {
+        "batch": "remaining-06",
+        "approved": 8,
+        "roles": {
+          "reference": 1,
+          "calibration": 2,
+          "test": 5
+        },
+        "targetCounts": {
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 2
+          },
+          "215bc4ef-6d9d-49ec-841f-4a9fb91868f5": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 1
+          },
+          "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 2
+          }
+        },
+        "blockers": [
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+          "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420"
+        ]
+      },
+      "diskFreeGiB": 7.294300079345703
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.173986+00:00",
+      "detail": {
+        "batch": "scene-01",
+        "approved": 14,
+        "roles": {
+          "reference": 3,
+          "calibration": 5,
+          "test": 6
+        },
+        "targetCounts": {
+          "d9924692-19d1-4185-9e35-b381953c42a3": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "2fe406ed-6aae-4f00-b90f-b262e69645e5": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "72afafec-8d91-4ed9-b153-238d314ddfdf": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 0
+          },
+          "059da690-c6be-46a8-83d5-d96e250cbe4f": {
+            "reference": 0,
+            "calibration": 2,
+            "test": 0
+          },
+          "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 3
+          },
+          "07174301-9fd2-4a3e-b3da-2b43303663e6": {
+            "reference": 1,
+            "calibration": 2,
+            "test": 3
+          }
+        },
+        "blockers": [
+          "d9924692-19d1-4185-9e35-b381953c42a3",
+          "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "059da690-c6be-46a8-83d5-d96e250cbe4f"
+        ]
+      },
+      "diskFreeGiB": 7.294300079345703
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.174381+00:00",
+      "detail": {
+        "batch": "scene-02",
+        "approved": 14,
+        "roles": {
+          "reference": 3,
+          "calibration": 2,
+          "test": 9
+        },
+        "targetCounts": {
+          "cf864eb2-ba2a-4dd8-8b8f-d13602981783": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 2
+          },
+          "5ef7b978-d4dc-4287-b119-19926b473bac": {
+            "reference": 1,
+            "calibration": 1,
+            "test": 3
+          },
+          "ee850727-ccde-4173-8b16-41e7be8065ca": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 3
+          },
+          "32acffd8-6255-49b1-8035-eb34a5dff180": {
+            "reference": 1,
+            "calibration": 0,
+            "test": 0
+          },
+          "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "349b1f3b-5664-4ba4-a3c4-567c16c58ca0": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 1
+          }
+        },
+        "blockers": [
+          "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+          "32acffd8-6255-49b1-8035-eb34a5dff180",
+          "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+          "349b1f3b-5664-4ba4-a3c4-567c16c58ca0"
+        ]
+      },
+      "diskFreeGiB": 7.2942962646484375
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.174777+00:00",
+      "detail": {
+        "batch": "trained-control-01",
+        "approved": 6,
+        "roles": {
+          "calibration": 2,
+          "test": 4
+        },
+        "targetCounts": {
+          "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "4f2dd034-f575-49b6-a913-cea3a620b618": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 2
+          },
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 1
+          },
+          "eaa18ae1-41b8-4588-bcdb-96192e5a2da8": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 1
+          },
+          "3d946ff9-d116-4d07-9f38-c175669f74ed": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          }
+        },
+        "blockers": [
+          "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+          "4f2dd034-f575-49b6-a913-cea3a620b618",
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed"
+        ]
+      },
+      "diskFreeGiB": 7.2942962646484375
+    },
+    {
+      "phase": "DATA_REVIEW_BATCH_COMPLETE",
+      "at": "2026-12-07T14:48:43.175193+00:00",
+      "detail": {
+        "batch": "trained-control-02",
+        "approved": 7,
+        "roles": {
+          "calibration": 2,
+          "test": 5
+        },
+        "targetCounts": {
+          "812864e5-2682-4d13-bbd4-5c22aba656cd": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 0
+          },
+          "ca1e389e-6302-4a19-a086-5c815a836473": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 0
+          },
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 1
+          },
+          "521d7ce8-9e72-492e-b0cd-4eb88508f58d": {
+            "reference": 0,
+            "calibration": 0,
+            "test": 2
+          },
+          "520cae18-9d24-4109-850f-1752f26f05ee": {
+            "reference": 0,
+            "calibration": 1,
+            "test": 2
+          }
+        },
+        "blockers": [
+          "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+          "520cae18-9d24-4109-850f-1752f26f05ee"
+        ]
+      },
+      "diskFreeGiB": 7.294292449951172
+    },
+    {
+      "phase": "INDEX_AND_PROMPTS_BUILT",
+      "at": "2026-12-07T14:49:08.952531+00:00",
+      "detail": {
+        "version": "2c50acbf8b30598f45b594b763cda4dd876d506e3f0f62a369344a06dc31964a",
+        "directory": ".detector-data/full-catalog-validation/indexes/2c50acbf8b30598f45b594b763cda4dd876d506e3f0f62a369344a06dc31964a",
+        "references": 217,
+        "targets": 31,
+        "reusedOrCacheHits": 129,
+        "newEmbeddings": 88,
+        "vectorsSha256": "d957548b34b0bfc3765fbdec473bf1d5fef4600e01379b4bb4cc116ff321b524",
+        "matrixBytes": 444416
+      },
+      "diskFreeGiB": 7.2926025390625
+    },
+    {
+      "phase": "GLOBAL_CALIBRATION_LOCKED",
+      "at": "2026-12-07T14:49:45.111773+00:00",
+      "detail": {
+        "calibrationRows": 131,
+        "aggregation": "prototype",
+        "fusionAlpha": 1,
+        "lockSha256": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2"
+      },
+      "diskFreeGiB": 7.292079925537109
+    },
+    {
+      "phase": "YOLO_OPTIONAL_CALIBRATION",
+      "at": "2026-12-07T14:50:06.499624+00:00",
+      "detail": {
+        "status": "RETAINED_FOR_SEPARATE_TEST",
+        "calibrationRows": 51,
+        "testRunPermitted": true
+      },
+      "diskFreeGiB": 7.291996002197266
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:32.366179+00:00",
+      "detail": {
+        "batch": "priority15-01",
+        "rows": 61,
+        "fileSha256": "4b5faa465d8f7722347c3b78974dcb5f493e2a108a9c8c8b0e570058c6189245",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.291416168212891
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:35.265743+00:00",
+      "detail": {
+        "batch": "priority15-02",
+        "rows": 45,
+        "fileSha256": "3e6f5f33f4580b2b05cfd4b7b2c15521137cffc31c0279994af64791123abf95",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.291027069091797
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:38.278370+00:00",
+      "detail": {
+        "batch": "priority15-03",
+        "rows": 48,
+        "fileSha256": "02298f1eb7af3ed0163a32552b656b980294e4331c59563fa8b1898c0dc4e26f",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290580749511719
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:38.502964+00:00",
+      "detail": {
+        "batch": "remaining-01",
+        "rows": 3,
+        "fileSha256": "42f35fd2a25d89d9cf964d37037427a1587b9cb5f974f9fbd5df12657acac024",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290550231933594
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:39.061143+00:00",
+      "detail": {
+        "batch": "remaining-02",
+        "rows": 9,
+        "fileSha256": "257cbc3b40ed79c5fd74f6940833154a44069b3696ef12af8d330f46e72bc7f2",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290462493896484
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:39.532688+00:00",
+      "detail": {
+        "batch": "remaining-03",
+        "rows": 7,
+        "fileSha256": "77041676accdb57b1bf1df5c9c6b690cdd40476f7c97acdc69192a7522b74c29",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290397644042969
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:40.210454+00:00",
+      "detail": {
+        "batch": "remaining-04",
+        "rows": 9,
+        "fileSha256": "0ea28e5d1b5e5bb667b8b3ea0a55847cce22b72c0f5cf7aa441a22e536267a55",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290317535400391
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:40.638874+00:00",
+      "detail": {
+        "batch": "remaining-05",
+        "rows": 6,
+        "fileSha256": "78eb5027829e68c0d4a3359f677c3423fa8a7606bf1621b26fa48d127b819b7d",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290256500244141
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:40.991751+00:00",
+      "detail": {
+        "batch": "remaining-06",
+        "rows": 5,
+        "fileSha256": "02d6bac08a8704bfe07a45c410cb8cd7862617b0f38b64215b0c4ebc4d6cae9b",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.2902069091796875
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:41.383457+00:00",
+      "detail": {
+        "batch": "scene-01",
+        "rows": 6,
+        "fileSha256": "339ccc6e2c02a0df77dc80a3f20a1bb01c2857ee5b91f318ff416dcdbbed662c",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.2901458740234375
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:41.972699+00:00",
+      "detail": {
+        "batch": "scene-02",
+        "rows": 9,
+        "fileSha256": "0272eed7ca55f48763785795d9c85a72615c0bd3597a53a16c141f852007a8d1",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290058135986328
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:42.259784+00:00",
+      "detail": {
+        "batch": "trained-control-01",
+        "rows": 4,
+        "fileSha256": "7a74924c9f6f58dcf9d8380e7858946881791ae2424633fd38ed15cc5c89d3c0",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.290016174316406
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:42.597772+00:00",
+      "detail": {
+        "batch": "trained-control-02",
+        "rows": 5,
+        "fileSha256": "b5d8a0ef327e11e2972a2a02049754243035611f51723b030d44c60cb1787107",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.289966583251953
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:46.663937+00:00",
+      "detail": {
+        "batch": "ood-panel",
+        "rows": 63,
+        "fileSha256": "4dac28147c695ecc79b3edf9ff1a159ef7330224168ccc2f8c1d8463777fb7ef",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.289436340332031
+    },
+    {
+      "phase": "INDEPENDENT_TEST_BATCH_COMPLETE",
+      "at": "2026-12-07T14:50:49.308787+00:00",
+      "detail": {
+        "batch": "ood-supplement",
+        "rows": 41,
+        "fileSha256": "d646289133a66bc43b1e81163a2a87ae2b46e0f19433650b4fdc9bc49c1d7cba",
+        "tuningAfterTest": false
+      },
+      "diskFreeGiB": 7.2890777587890625
+    },
+    {
+      "phase": "FROZEN_COMPARISON_COMPLETE",
+      "at": "2026-12-07T14:50:49.389795+00:00",
+      "detail": {
+        "testRows": 321,
+        "completedBatches": 15,
+        "newTargetsApproved": []
+      },
+      "diskFreeGiB": 7.286376953125
+    },
+    {
+      "phase": "YOLO_OPTIONAL_TEST_COMPLETE",
+      "at": "2026-12-07T14:53:43.737145+00:00",
+      "detail": {
+        "queries": 113,
+        "testTuning": false
+      },
+      "diskFreeGiB": 7.285739898681641
+    },
+    {
+      "phase": "REPORTS_GENERATED",
+      "at": "2026-12-07T14:55:01.237801+00:00",
+      "detail": {
+        "ontology": 70,
+        "referenceTargets": 31,
+        "evaluatedTargets": 47,
+        "acceptancePassed": 0,
+        "testPositive": 217,
+        "testOOD": 104,
+        "selectedCandidate": "A_calibrated",
+        "newAppIntegration": false
+      },
+      "diskFreeGiB": 7.291847229003906
+    },
+    {
+      "phase": "INTEGRITY_VALIDATED",
+      "at": "2026-12-07T14:55:42.416744+00:00",
+      "detail": {
+        "status": "PASS",
+        "verifiedAt": "2026-12-07T14:55:42.416314+00:00",
+        "unchangedPriorArtifacts": 145,
+        "unchangedProtectedFiles": 15,
+        "catalogReadOnlyUnchanged": true,
+        "uuidMapping": "all ontology/raw/accepted UUIDs valid; accepted UUID/category/service relationships valid",
+        "newCandidates": 983,
+        "downloadedBytes": 179539239,
+        "poolRecords": 669,
+        "crossPoolSHApixelAuthorSeriesDhashOverlap": 0,
+        "knownPriorPublishedMetadataOverlap": 0,
+        "deviceInstanceAlwaysVerifiable": false,
+        "priorPublishedPixelsOpenedByValidator": false,
+        "reusedPriorVectorsBitwiseEqual": 129,
+        "cacheRebuildHits": 217,
+        "independentMetricValuesRecomputed": 90,
+        "selectionPrecedesTest": true,
+        "frozenInferenceHashesUnchanged": true,
+        "trackedGitStatusUnchanged": true,
+        "servingHealthUnchanged": true,
+        "servingHealth": {
+          "status": "online",
+          "service": "FixGo Pro AI Service",
+          "version": "2.0.0",
+          "clip": true,
+          "classifier_mode": "object_first",
+          "objectDetector": {
+            "status": "EXPERIMENTAL_PREVIEW",
+            "modelVersion": "fixgo-mc10-v2-experimental"
+          },
+          "engine": "model",
+          "models_loaded": {
+            "yolo_cls": true,
+            "face_detector": true,
+            "face_recognizer": true,
+            "opencv_cv": true,
+            "clip": true
+          },
+          "weights_available": [
+            "blaze_face_short_range.tflite",
+            "face_detection_yunet_2023mar.onnx",
+            "yolov8n-cls-fixgo.pt",
+            "face_recognition_sface_2021dec.onnx",
+            "yolov8n.pt"
+          ],
+          "recommendationModels": {
+            "objectRecognition": "openai/clip-vit-base-patch32",
+            "categoryClassification": "yolov8n-cls-fixgo.pt"
+          }
+        },
+        "packageAbsence": {
+          "clip": true,
+          "ftfy": true,
+          "wcwidth": true
+        },
+        "diskFreeGiB": 7.291477203369141,
+        "appIntegrationChanged": false,
+        "newQualityApproval": false
+      },
+      "diskFreeGiB": 7.291473388671875
+    }
+  ],
+  "productionApproved": false,
+  "updatedAt": "2026-12-07T14:57:34.479437+00:00",
+  "result": {
+    "sessionExecutionComplete": true,
+    "catalogGoalComplete": false,
+    "scope": "RESEARCH_ONLY",
+    "ontologyTargets": 70,
+    "referenceTargets": 31,
+    "references": 217,
+    "calibrationImages": 131,
+    "testPositive": 217,
+    "testOOD": 104,
+    "newTestTargets": 47,
+    "untrainedObjectTestTargets": 35,
+    "contextTestTargets": 6,
+    "trainedControlTestTargets": 6,
+    "acceptancePassed": 0,
+    "manualByDesign": 4,
+    "selectedCandidate": "A_calibrated",
+    "customerAppChanged": false,
+    "integrityStatus": "PASS",
+    "offlineRealInferenceSmoke": "PASS",
+    "sourceCooldown": "Commons HTTP429 Retry-After600; requester stopped",
+    "remainingBlockers": [
+      "priority15 only154/300 positive test; no target reaches20 test",
+      "47/66 visual targets with new independent evidence",
+      "candidate precision/coverage/availability below unchanged proposed quality gate",
+      "device lineage and label adjudication incomplete"
+    ],
+    "resumePolicy": "new run version and fresh cal/test; preserve current selection/index/predictions; continue eligible source after cooldown",
+    "diskFreeGiBFinal": 7.291126251220703,
+    "syntaxAndDiffChecks": "PASS"
+  }
+}

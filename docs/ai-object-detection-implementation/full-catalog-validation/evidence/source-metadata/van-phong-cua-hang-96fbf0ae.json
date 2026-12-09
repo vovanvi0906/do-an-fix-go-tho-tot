@@ -1,0 +1,1986 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 18,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "133330372": {
+        "pageid": 133330372,
+        "ns": 6,
+        "title": "File:Bartissol (DPJ - b1c6 12).jpg",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 114613,
+            "width": 317,
+            "height": 438,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bartissol_%28DPJ_-_b1c6_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 884,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bartissol_%28DPJ_-_b1c6_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 884
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bartissol_%28DPJ_-_b1c6_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bartissol_(DPJ_-_b1c6_12).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133330372",
+            "sha1": "0c2ab191a5d5c4169e486ad44b88644bc24bee34",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-20 04:45:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bartissol (DPJ - b1c6 12)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Retouched pictures|PD Old|Edmond Bartissol|Template Unknown (author)|CC-PD-Mark|Advertisements in Pyrénées-Orientales|Alcohol advertising posters of France|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Garnet Institute : <i>Bartissol</i> advertising, <a href=\"https://en.wikipedia.org/wiki/Catalan_Countries\" class=\"extiw\" title=\"w:Catalan Countries\">Catalan</a> <a href=\"https://en.wikipedia.org/wiki/Ap%C3%A9ritif_and_digestif\" class=\"extiw\" title=\"w:Apéritif and digestif\">aperitif</a> wine. Posted by Laurent Fonquernie, on 11 September 2012.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1905 and 1919<div style=\"display: none;\">date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1905-00-00T00:00:00Z/9,P1326,+1919-00-00T00:00:00Z/9</div> - Upload and modifications by <a href=\"//commons.wikimedia.org/wiki/User:DePlusJean\" title=\"User:DePlusJean\">DePlusJean</a> (<i><small>20 June 2023 (upload date)</small></i>).",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.institutdugrenat.com/2012/09/le-costume-catalan-dans-la-pub/b1c6_12/\">institutdugrenat.com/2012/09/le-costume-catalan-dans-la-pub</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.institutdugrenat.com/wp-content/uploads/2012/09/b1c6_12.jpg\">details</a>).",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "Terms of Service - <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:ISO_639_Icon_fr.svg\" class=\"mw-file-description\" title=\"français\"><img alt=\"français\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ISO_639_Icon_fr.svg/40px-ISO_639_Icon_fr.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"30\" height=\"14\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ISO_639_Icon_fr.svg/60px-ISO_639_Icon_fr.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"400\" data-file-height=\"180\"></a></span> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.institutdugrenat.com/politique-de-confidentialite/\">Politique de confidentialité</a> <i>(Privacy Policy)</i>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "145728064": {
+        "pageid": 145728064,
+        "ns": 6,
+        "title": "File:Bellona office 03.jpg",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5513775,
+            "width": 4288,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bellona_office_03.jpg/960px-Bellona_office_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 425,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bellona_office_03.jpg/1280px-Bellona_office_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bellona_office_03.jpg/960px-Bellona_office_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 425,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bellona_office_03.jpg/1280px-Bellona_office_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bellona_office_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bellona_office_03.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/145728064",
+            "sha1": "dd5491a00943f8b47699f58525348e05cd423415",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-23 11:16:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bellona office 03",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Bellona Foundation|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "One of Bellona's offices in the association's headquarters shows two people at their PCs and the interior of the building.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-02-14 14:53:43",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Finn_Bj%C3%B8rklid\" title=\"User:Finn Bjørklid\">Finn Bjørklid</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "150836965": {
+        "pageid": 150836965,
+        "ns": 6,
+        "title": "File:Boeing 737-8AS (cn 33609, EI-DPJ) 2008-05-04 Andre Gerwing Collection ID 003816.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2276699,
+            "width": 2862,
+            "height": 1908,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg/960px-Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg/1280px-Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg/960px-Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg/1280px-Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Boeing_737-8AS_%28cn_33609%2C_EI-DPJ%29_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Boeing_737-8AS_(cn_33609,_EI-DPJ)_2008-05-04_Andre_Gerwing_Collection_ID_003816.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150836965",
+            "sha1": "3708576059a652f8065d7aaf03de45cb608144c0",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-26 11:15:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Boeing 737-8AS (cn 33609, EI-DPJ) 2008-05-04 Andre Gerwing Collection ID 003816",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "EI-DPJ (aircraft)|The André Gerwing Collection",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Boeing 737-8AS (c/n 33609, EI-DPJ) of Ryanair at Ciampino, Aeroporto di Roma-Ciampino / LIRA (IT), 2008-05-04 - The André Gerwing Collection ID: 003816",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-05-04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Andr%C3%A9_Gerwing\" title=\"User:André Gerwing\">André Gerwing</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "André Gerwing",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "53487089": {
+        "pageid": 53487089,
+        "ns": 6,
+        "title": "File:Botany Herbarium and workspace (3370599337).jpg",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185974,
+            "width": 1050,
+            "height": 838,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Botany_Herbarium_and_workspace_%283370599337%29.jpg/960px-Botany_Herbarium_and_workspace_%283370599337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 511,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/29/Botany_Herbarium_and_workspace_%283370599337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Botany_Herbarium_and_workspace_%283370599337%29.jpg/960px-Botany_Herbarium_and_workspace_%283370599337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 511,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/29/Botany_Herbarium_and_workspace_%283370599337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Botany_Herbarium_and_workspace_%283370599337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Botany_Herbarium_and_workspace_(3370599337).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53487089",
+            "sha1": "e698a324057a5efbfd60264098d4c7d7cace0570",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-11-24 21:09:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Botany Herbarium and workspace (3370599337)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Flickr's 'The Commons'|Interior of Field's Columbian Museum|Photographs by The Field Museum Library",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Botany Herbarium and workspace for curator's office, 2nd floor balcony gallery area. Skylight visible. Wood cabinets with glass doors contain herbarium specimen sheets. Photograph hanging on wall, two ceiling light fixtures, microscope [verify] in the far back is on a counter. Field Columbian Museum. 1899.<br>\n<p>Original size and material: 3 1/2 x 4 inch Lantern Slide<br>\nDigital Identifier: CSB8459<br>\n</p>\nPart of the <b>Illinois Urban Landscapes Project</b>: <a rel=\"nofollow\" class=\"external free\" href=\"http://www.fieldmuseum.org/urbanlandscapes/\">http://www.fieldmuseum.org/urbanlandscapes/</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-03-27 15:19:59",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/field_museum_library/3370599337/\">https://www.flickr.com/photos/field_museum_library/3370599337/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/35310696@N04\">The Field Museum Library</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "At the time of upload, the image license was automatically confirmed using the Flickr <a href=\"https://en.wikipedia.org/wiki/API\" class=\"extiw\" title=\"en:API\">API</a>. For more information see <a href=\"//commons.wikimedia.org/wiki/User:F%C3%A6/Flickr_API_detail\" title=\"User:Fæ/Flickr API detail\">Flickr API detail</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "No restrictions",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "No known copyright restrictions",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://www.flickr.com/commons/usage/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "9775192": {
+        "pageid": 9775192,
+        "ns": 6,
+        "title": "File:DPJ 2009830.png",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 802881,
+            "width": 765,
+            "height": 545,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DPJ_2009830.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 456,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DPJ_2009830.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 456
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DPJ_2009830.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:DPJ_2009830.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9775192",
+            "sha1": "23713eba067907c9a41ff7447566e538d063ea0c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-03-19 05:12:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DPJ 2009830",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Media from YouTube|Azuma Koshiishi|Hirotaka Akamatsu|Democratic Party of Japan|Japanese general election, 2009|PD VOA|Yukio Hatoyama in 2009|Naoto Kan in 2009|CC-PD-Mark|Ichirō Ozawa in 2009|Katsuya Okada in 2009|Yukio Hatoyama and Ichirō Ozawa",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "第45回衆議院議員総選挙で、開票速報を聞く民主党幹部。",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-08-30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=N1lzp7cujzY\"><bdi lang=\"\">https://www.youtube.com/watch?v=N1lzp7cujzY</bdi></a> – View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=N1lzp7cujzY\">archive.org</a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Voice of America",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This media is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States because it solely consists of material created and provided by <b><a rel=\"nofollow\" class=\"external text\" href=\"http://voanews.com\">Voice of America</a></b>, the official external broadcasting service of the federal government of the United States.\n<p><small>View <a rel=\"nofollow\" class=\"external text\" href=\"http://www.voanews.com/p/5338.html\">Terms of Use and Privacy Notice</a> (copyright information).</small>\n</p>\n<hr>\n<span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/20px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/40px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></span></span> <small>Voice of America republishes reporting from the <a href=\"https://en.wikipedia.org/wiki/Associated_Press\" class=\"extiw\" title=\"w:Associated Press\">Associated Press</a>, <a href=\"https://en.wikipedia.org/wiki/Agence_France-Presse\" class=\"extiw\" title=\"w:Agence France-Presse\">Agence France-Presse</a> and others. Always check the credit; such content is not in the public domain. Occasionally, a wire photo will be originally published with Voice of America watermarks and later corrected updated with the correct attribution. Use caution when uploading recently-published images or when a specific Voice of America photographer is not identified.</small>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "10271098": {
+        "pageid": 10271098,
+        "ns": 6,
+        "title": "File:DPJ Papillon Ferte.jpg",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 154228,
+            "width": 390,
+            "height": 510,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/DPJ_Papillon_Ferte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 837,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/DPJ_Papillon_Ferte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 837
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/DPJ_Papillon_Ferte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:DPJ_Papillon_Ferte.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10271098",
+            "sha1": "d4c367db94747e7536d319dcd22175b1fe0d57c2",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-05-07 21:19:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DPJ Papillon Ferte",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Denis Papillon de la Ferté|Adolphe Varin|Artworks without Wikidata item|PD-old-100-expired|PD-Art (PD-old-auto-expired)|CC-PD-Mark|19th-century engraved portraits of men at bust length in profile|PD-Art missing SDC copyright status|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\n<a href=\"//commons.wikimedia.org/w/index.php?title=Adolphe_Varin&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"Adolphe Varin (page does not exist)\">Adolphe Varin</a> (1821-1897)</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Denis-Pierre-Jean_Papillon_de_la_Fert%C3%A9\" class=\"extiw\" title=\"en:Denis-Pierre-Jean Papillon de la Ferté\">Denis-Pierre-Jean Papillon de la Ferté</a> (1727-1794), administrator in the French Royal Household.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "before 1877<div style=\"display: none;\">date QS:P571,+1877-00-00T00:00:00Z/7,P1326,+1877-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Adolphe Jullien, <i>Un potentat musical, Papillon de La Ferté son règne à l’Opéra de 1780 à 1790</i>, avec un portrait de lui gravé à l’eau-forte par Adolphe Varin, Paris, A. Detaille, 1876.",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "72221686": {
+        "pageid": 72221686,
+        "ns": 6,
+        "title": "File:DPJ Takemasa Visit.jpg",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3720421,
+            "width": 4288,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/DPJ_Takemasa_Visit.jpg/960px-DPJ_Takemasa_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 425,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/DPJ_Takemasa_Visit.jpg/1280px-DPJ_Takemasa_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/DPJ_Takemasa_Visit.jpg/960px-DPJ_Takemasa_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 425,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/DPJ_Takemasa_Visit.jpg/1280px-DPJ_Takemasa_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/DPJ_Takemasa_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:DPJ_Takemasa_Visit.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/72221686",
+            "sha1": "37a24922bb52d371a0d8ff23b6505c20f1bd818e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-01 09:40:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DPJ Takemasa Visit",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Koichi Takemasa|Flickr images missing SDC source of file|Flickr images reviewed by FlickreviewR 2|Files from Okinawa Institute of Science and Technology Flickr stream|Denny Tamaki in 2009",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Koichi Takemasa | Denny Tamaki",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-04-06 09:05:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/oistedu/33178412774/in/photolist-Tfj9bG-SxS3cy\">https://www.flickr.com/photos/oistedu/33178412774/in/photolist-Tfj9bG-SxS3cy</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "OIST",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "203019865": {
+        "pageid": 203019865,
+        "ns": 6,
+        "title": "File:Displate Warsaw Office Interior 2026.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3940741,
+            "width": 5712,
+            "height": 4284,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Displate_Warsaw_Office_Interior_2026.jpg/960px-Displate_Warsaw_Office_Interior_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Displate_Warsaw_Office_Interior_2026.jpg/1280px-Displate_Warsaw_Office_Interior_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Displate_Warsaw_Office_Interior_2026.jpg/960px-Displate_Warsaw_Office_Interior_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Displate_Warsaw_Office_Interior_2026.jpg/1280px-Displate_Warsaw_Office_Interior_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Displate_Warsaw_Office_Interior_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Displate_Warsaw_Office_Interior_2026.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203019865",
+            "sha1": "6ae4eb9594363ed3ef52c4314de1bac35f05e52c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-09 15:21:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Displate Warsaw Office Interior 2026",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Atlas Tower|Creative Commons Attribution-Share Alike missing SDC copyright status|Items with VRTS permission confirmed|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|Interiors of office buildings in Poland|Building interiors in Warsaw",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Interior of Displate's office in Warsaw, Poland, showing a corridor, glass-partitioned workspaces and wall displays.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-09-08",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Original photograph supplied by Displate on behalf of the copyright holder, GWD Concept Sp. z o. o., with permission for release under CC BY-SA 4.0.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Maja Borzymowska",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2026110910010091 2%3D2026110910010091\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2026110910010091\" class=\"extiw\" title=\"ticket:2026110910010091\">ticket #2026110910010091</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2026110910010091\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2026110910010091</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222026110910010091%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2026110910010091\"></span></td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "53860380": {
+        "pageid": 53860380,
+        "ns": 6,
+        "title": "File:EI-DPJ B737-800 Ryanair BHX 29-09-2016 (30844014261).jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1758340,
+            "width": 3224,
+            "height": 2222,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg/960px-EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 441,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg/1280px-EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg/960px-EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 441,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg/1280px-EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_%2830844014261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:EI-DPJ_B737-800_Ryanair_BHX_29-09-2016_(30844014261).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53860380",
+            "sha1": "3a7c3d336480eaed51515ffda468817fc5eb1f07",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-12-07 15:24:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "EI-DPJ B737-800 Ryanair BHX 29-09-2016 (30844014261)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|EI-DPJ (aircraft)|2016 at Birmingham Airport|Files with coordinates missing SDC location of creation (52° N, 2° W)|Photographs by Rob Hodgkins|Boeing 737-800 of Ryanair at Birmingham Airport|Birmingham photographs taken on 2016-09-29",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "52.451602",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-1.745401",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "EI-DPJ Boeing 737-800 Ryanair Birmingham 29-09-2016",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-09-29 13:46",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/131806380@N05/30844014261/\">EI-DPJ B737-800 Ryanair BHX 29-09-2016</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/131806380@N05\">Rob Hodgkins</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "64157720": {
+        "pageid": 64157720,
+        "ns": 6,
+        "title": "File:EI-DPJ Ryanair Boeing 737-8AS (29657959122).jpg",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3013770,
+            "width": 3422,
+            "height": 1847,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg/960px-EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 345,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg/1280px-EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg/960px-EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 345,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg/1280px-EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/EI-DPJ_Ryanair_Boeing_737-8AS_%2829657959122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:EI-DPJ_Ryanair_Boeing_737-8AS_(29657959122).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64157720",
+            "sha1": "11e23ef08043b6960c8a3c9d0d0ead248b8c8d45",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-18 16:43:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "EI-DPJ Ryanair Boeing 737-8AS (29657959122)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "EI-DPJ (aircraft)|2016 at Birmingham Airport|United Kingdom photographs taken on 2016-09-13|Flickr images reviewed by FlickreviewR 2|Photographs by Tony Hisgett|Files with coordinates missing SDC location of creation (52° N, 2° W)|Boeing 737-800 of Ryanair at Birmingham Airport",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "52.448503",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-1.734080",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "EI-DPJ Ryanair Boeing 737-8AS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-09-13 10:27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/hisgett/29657959122/\">EI-DPJ Ryanair Boeing 737-8AS</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37804979@N00\">Tony Hisgett</a> from Birmingham, UK",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "62782909": {
+        "pageid": 62782909,
+        "ns": 6,
+        "title": "File:Inside the office workspace.png",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5688161,
+            "width": 2154,
+            "height": 1274,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inside_the_office_workspace.png/960px-Inside_the_office_workspace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 379,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inside_the_office_workspace.png/1280px-Inside_the_office_workspace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inside_the_office_workspace.png/960px-Inside_the_office_workspace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 379,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inside_the_office_workspace.png/1280px-Inside_the_office_workspace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Inside_the_office_workspace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Inside_the_office_workspace.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/62782909",
+            "sha1": "d2bd7e2434a12276adfb54a820065212ccd1ace8",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-26 15:47:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Inside the office workspace",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Startup companies|Building interiors in California|Offices in California|Companies based in San Diego, California|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Underground Elephant Employees work amongst each other instead of in cubicles.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-09-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:SanDiegoEntrepreneur&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:SanDiegoEntrepreneur (page does not exist)\">SanDiegoEntrepreneur</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "33893680": {
+        "pageid": 33893680,
+        "ns": 6,
+        "title": "File:Interior, Hangar 1301, office' workspace bay, looking south southwest at concrete buttress partially concealed by partitions - Dover Air Force Base, Hangar No. 1301, Dover, Kent HABS DEL,1-DOV,13-14.tif",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20022760,
+            "width": 5000,
+            "height": 4004,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Interior%2C_Hangar_1301%2C_office%27_workspace_bay%2C_looking_south_southwest_at_concrete_buttress_partially_concealed_by_partitions_-_Dover_Air_Force_Base%2C_Hangar_No._1301%2C_Dover%2C_Kent_HABS_DEL%2C1-DOV%2C13-14.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 513,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Interior%2C_Hangar_1301%2C_office%27_workspace_bay%2C_looking_south_southwest_at_concrete_buttress_partially_concealed_by_partitions_-_Dover_Air_Force_Base%2C_Hangar_No._1301%2C_Dover%2C_Kent_HABS_DEL%2C1-DOV%2C13-14.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Interior%2C_Hangar_1301%2C_office%27_workspace_bay%2C_looking_south_southwest_at_concrete_buttress_partially_concealed_by_partitions_-_Dover_Air_Force_Base%2C_Hangar_No._1301%2C_Dover%2C_Kent_HABS_DEL%2C1-DOV%2C13-14.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 513,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Interior%2C_Hangar_1301%2C_office%27_workspace_bay%2C_looking_south_southwest_at_concrete_buttress_partially_concealed_by_partitions_-_Dover_Air_Force_Base%2C_Hangar_No._1301%2C_Dover%2C_Kent_HABS_DEL%2C1-DOV%2C13-14.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Interior%2C_Hangar_1301%2C_office%27_workspace_bay%2C_looking_south_southwest_at_concrete_buttress_partially_concealed_by_partitions_-_Dover_Air_Force_Base%2C_Hangar_No._1301%2C_Dover%2C_Kent_HABS_DEL%2C1-DOV%2C13-14.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior,_Hangar_1301,_office%27_workspace_bay,_looking_south_southwest_at_concrete_buttress_partially_concealed_by_partitions_-_Dover_Air_Force_Base,_Hangar_No._1301,_Dover,_Kent_HABS_DEL,1-DOV,13-14.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33893680",
+            "sha1": "69e5d3d7edf4dae67d501575c83c86c1a4f4893a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-10 23:40:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nInterior, Hangar 1301, office' workspace bay, looking south southwest at concrete buttress partially concealed by partitions - Dover Air Force Base, Hangar No. 1301, Dover, Kent County, DE</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|Building interiors in Delaware|GWToolset Batch Upload|Hangar, Dover Air Force Base (HABS)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/de0413.photos.331386p\">https://www.loc.gov/pictures/item/de0413.photos.331386p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "67929444": {
+        "pageid": 67929444,
+        "ns": 6,
+        "title": "File:Logo DPJ vector.png",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 75623,
+            "width": 1171,
+            "height": 744,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Logo_DPJ_vector.png/960px-Logo_DPJ_vector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 407,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Logo_DPJ_vector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Logo_DPJ_vector.png/960px-Logo_DPJ_vector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 407,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Logo_DPJ_vector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Logo_DPJ_vector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Logo_DPJ_vector.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/67929444",
+            "sha1": "1380c5db5f2cc8276348bc7c6a45c4d1462eac0d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-02 02:16:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Logo DPJ vector",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Unidentified logos|Self-published work|Logo of companies in indonesia",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Logo of Dunia Pustaka Jaya, a publishing company in Indonesia",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-02",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ilham.nurwansah\" title=\"User:Ilham.nurwansah\">Ilham.nurwansah</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "32276741": {
+        "pageid": 32276741,
+        "ns": 6,
+        "title": "File:OO-DPJ B757-236(F) DHL-EAT LPA 31JAN07 (6687099263).jpg",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 67201,
+            "width": 1800,
+            "height": 1200,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg/960px-OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg/1280px-OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg/960px-OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg/1280px-OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/OO-DPJ_B757-236%28F%29_DHL-EAT_LPA_31JAN07_%286687099263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:OO-DPJ_B757-236(F)_DHL-EAT_LPA_31JAN07_(6687099263).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32276741",
+            "sha1": "e14ca954f4d79039ae9f18b6dc157e096c6155a6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-04-20 02:19:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "OO-DPJ B757-236(F) DHL-EAT LPA 31JAN07 (6687099263)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Items with VRTS permission confirmed|OO-DPJ (aircraft)|2007 at Gran Canaria Airport|Photographs by Ken Fielding|Boeing 757 at Gran Canaria Airport|European Air Transport aircraft at Gran Canaria Airport",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Operated for DHL by European Air Transport.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-01-13 00:06:34",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/kenfielding/6687099263/\">Flickr</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Ken Fielding",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Ken Fielding/<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/kenfielding\">https://www.flickr.com/photos/kenfielding</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "40841642": {
+        "pageid": 40841642,
+        "ns": 6,
+        "title": "File:Ryanair, EI-DPJ, Boeing 737-8AS (18424953165).jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 642467,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg/960px-Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg/960px-Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ryanair%2C_EI-DPJ%2C_Boeing_737-8AS_%2818424953165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ryanair,_EI-DPJ,_Boeing_737-8AS_(18424953165).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/40841642",
+            "sha1": "a2e7afda83e50f94a1d8a4faef9e7073ebb09c86",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-09 01:05:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ryanair, EI-DPJ, Boeing 737-8AS (18424953165)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|EI-DPJ (aircraft)|2015 at Tallinn Airport|Photographs by Anna Zvereva|Boeing 737-800 of Ryanair at Tallinn Airport",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ryanair, EI-DPJ, Boeing 737-8AS",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-06-03 10:16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/130961247@N06/18424953165/\">Ryanair, EI-DPJ, Boeing 737-8AS</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/130961247@N06\">Anna Zvereva</a> from Tallinn, Estonia",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "56835742": {
+        "pageid": 56835742,
+        "ns": 6,
+        "title": "File:Ryanair - EI-DPJ - Boeing 737-800 - Frankfurt-Hahn Airport-0298.jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2621522,
+            "width": 2971,
+            "height": 1671,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg/960px-Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 360,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg/1280px-Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg/960px-Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 360,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg/1280px-Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ryanair_-_EI-DPJ_-_Boeing_737-800_-_Frankfurt-Hahn_Airport-0298.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56835742",
+            "sha1": "161c3dc3681f03179c4efa69e8d6cc4cd083e823",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-05 20:49:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ryanair - EI-DPJ - Boeing 737-800 - Frankfurt-Hahn Airport-0298",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Information field template with formatting|EI-DPJ (aircraft)|Uploaded with LrMediaWiki|2017 at Frankfurt-Hahn Airport|Files with coordinates missing SDC location of creation (49° N, 7° E)|Files by User:Raymond from de.wikipedia/Planes|Boeing 737 of Ryanair at Frankfurt-Hahn Airport|Files by User:Raymond from de.wikipedia/Lautzenhausen",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "49.945908",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "7.268853",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ryanair - EI-DPJ - Boeing 737-800 - Frankfurt-Hahn Airport",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-03-04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q108103612\" class=\"extiw\" title=\"d:Q108103612\"><span title=\"Wikipedian and OpenStreetMap mapper from Cologne, Open Data activist\">Raimond Spekking</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Attribution": {
+                "value": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "28477986": {
+        "pageid": 28477986,
+        "ns": 6,
+        "title": "File:Ryanair B737-8AS EI-DPJ (8794568915).jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5940329,
+            "width": 4523,
+            "height": 2544,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg/960px-Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 360,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg/1280px-Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg/960px-Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 360,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg/1280px-Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ryanair_B737-8AS_EI-DPJ_%288794568915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ryanair_B737-8AS_EI-DPJ_(8794568915).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/28477986",
+            "sha1": "94bbade09df144629e64ab7750a0ff7786ecbbb3",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-09-22 19:17:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ryanair B737-8AS EI-DPJ (8794568915)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 7D|Flickr images reviewed by File Upload Bot (Magnus Manske)|EI-DPJ (aircraft)|2013 at Manchester Airport|Photographs by Russell Lee (aviation photographer)|Boeing 737-800 of Ryanair at Manchester Airport",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Manchester 22.05.13.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-05-23 14:57",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/levien66/8794568915/\">Ryanair B737-8AS  EI-DPJ</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/34200064@N08\">RHL Images</a> from England",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "203818650": {
+        "pageid": 203818650,
+        "ns": 6,
+        "title": "File:SRCZUMS-office-workspace-2.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 49451,
+            "width": 476,
+            "height": 484,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SRCZUMS-office-workspace-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 651,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SRCZUMS-office-workspace-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 651
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SRCZUMS-office-workspace-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:SRCZUMS-office-workspace-2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203818650",
+            "sha1": "0a4568879b66e8cf3fd93867c050c3ff5fc12b74",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-26 11:22:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SRCZUMS-office-workspace-2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Creative Commons Attribution-Share Alike missing SDC copyright status|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|All media needing categories as of 2026|Media needing categories as of 26 November 2026|Permission pending as of 26 November 2026",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Interior office space of the Student Research Center of Zanjan University of Medical Sciences",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-01-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://research.zums.ac.ir/src\">https://research.zums.ac.ir/src</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "SRCZUMS",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

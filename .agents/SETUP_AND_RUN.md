@@ -193,3 +193,7 @@ Khi phát triển thêm tính năng hoặc thay đổi hệ thống, AI/Develope
 3. **Thêm Biến Môi Trường (.env)**:
    - Luôn tạo biến mẫu trong các file `.env.example` tương ứng.
    - Thêm logic tự động copy `.env.example` sang `.env` trong `setup.bat` và `dev.bat` nếu chưa tồn tại.
+
+## Customer AI testing — verified continuation 08/12/2026
+
+For the existing Android Development Build, use the verified [Customer App AI device guide](../docs/ai-object-detection-implementation/ai-finalization-customer-app/REAL-DEVICE-GUIDE.md). The current device occupies port8081: use `adb reverse tcp:8083 tcp:8081` and enter bundler URL `http://127.0.0.1:8083`; Backend remains `adb reverse tcp:3000 tcp:3000`. No schema sync/migration or model download is needed. Full-catalog remains disabled; V2 is existing research preview only. Connectivity probes do not constitute real-device customer-flow verification.

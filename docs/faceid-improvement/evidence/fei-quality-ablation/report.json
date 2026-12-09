@@ -1,0 +1,529 @@
+{
+  "status": "RESEARCH_QUALITY_ABLATION_NOT_DEPLOYED",
+  "dataset": "FEI original part1, public laboratory benchmark, not FixGo",
+  "subjects": 50,
+  "images": 700,
+  "subjects_per_split": {
+    "calibration": 25,
+    "test": 25
+  },
+  "pair_counts": {
+    "calibration": {
+      "genuine": 2269,
+      "impostor": 5000
+    },
+    "test": {
+      "genuine": 2270,
+      "impostor": 5000
+    }
+  },
+  "detection_success": {
+    "k": 693,
+    "n": 700,
+    "rate": 0.99,
+    "ci95": [
+      0.9795033261166142,
+      0.9951477885660076
+    ]
+  },
+  "acquisition_failure": {
+    "k": 95,
+    "n": 700,
+    "rate": 0.1357142857142857,
+    "ci95": [
+      0.1123222698778992,
+      0.16308287809857733
+    ]
+  },
+  "acquisition_reasons": {
+    "PASS": 605,
+    "BLUR": 68,
+    "LIGHTING": 20,
+    "NO_FACE": 7
+  },
+  "baseline_test": {
+    "threshold": 0.6,
+    "genuine_attempts": 2270,
+    "impostor_attempts": 5000,
+    "genuine_scored": 1711,
+    "impostor_scored": 3684,
+    "fmr": {
+      "k": 0,
+      "n": 3684,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0010416933308632342
+      ]
+    },
+    "fnmr": {
+      "k": 20,
+      "n": 1711,
+      "rate": 0.011689070718877849,
+      "ci95": [
+        0.0075794794923447735,
+        0.017986496980351017
+      ]
+    },
+    "tar": {
+      "k": 1691,
+      "n": 1711,
+      "rate": 0.9883109292811222,
+      "ci95": [
+        0.9820135030196491,
+        0.9924205205076553
+      ]
+    },
+    "acquisition_failure": {
+      "k": 1875,
+      "n": 7270,
+      "rate": 0.2579092159559835,
+      "ci95": [
+        0.24798232494530242,
+        0.268091822173876
+      ]
+    },
+    "operational_genuine_rejection": {
+      "k": 579,
+      "n": 2270,
+      "rate": 0.2550660792951542,
+      "ci95": [
+        0.23755828016803138,
+        0.27340149820879134
+      ]
+    },
+    "operational_impostor_acceptance": {
+      "k": 0,
+      "n": 5000,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.000767730137580694
+      ]
+    }
+  },
+  "calibrated_test": {
+    "0.01": {
+      "threshold": 0.35138683029981627,
+      "genuine_attempts": 2270,
+      "impostor_attempts": 5000,
+      "genuine_scored": 1711,
+      "impostor_scored": 3684,
+      "fmr": {
+        "k": 39,
+        "n": 3684,
+        "rate": 0.010586319218241042,
+        "ci95": [
+          0.0077538529232087285,
+          0.014438423447880525
+        ]
+      },
+      "fnmr": {
+        "k": 0,
+        "n": 1711,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0022402069089063384
+        ]
+      },
+      "tar": {
+        "k": 1711,
+        "n": 1711,
+        "rate": 1.0,
+        "ci95": [
+          0.9977597930910939,
+          1.0
+        ]
+      },
+      "acquisition_failure": {
+        "k": 1875,
+        "n": 7270,
+        "rate": 0.2579092159559835,
+        "ci95": [
+          0.24798232494530242,
+          0.268091822173876
+        ]
+      },
+      "operational_genuine_rejection": {
+        "k": 559,
+        "n": 2270,
+        "rate": 0.24625550660792953,
+        "ci95": [
+          0.22897054433656897,
+          0.2643978591617222
+        ]
+      },
+      "operational_impostor_acceptance": {
+        "k": 39,
+        "n": 5000,
+        "rate": 0.0078,
+        "ci95": [
+          0.0057112237321092305,
+          0.010644529815325205
+        ]
+      }
+    },
+    "0.001": {
+      "threshold": 0.42533593099813066,
+      "genuine_attempts": 2270,
+      "impostor_attempts": 5000,
+      "genuine_scored": 1711,
+      "impostor_scored": 3684,
+      "fmr": {
+        "k": 0,
+        "n": 3684,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0010416933308632342
+        ]
+      },
+      "fnmr": {
+        "k": 0,
+        "n": 1711,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0022402069089063384
+        ]
+      },
+      "tar": {
+        "k": 1711,
+        "n": 1711,
+        "rate": 1.0,
+        "ci95": [
+          0.9977597930910939,
+          1.0
+        ]
+      },
+      "acquisition_failure": {
+        "k": 1875,
+        "n": 7270,
+        "rate": 0.2579092159559835,
+        "ci95": [
+          0.24798232494530242,
+          0.268091822173876
+        ]
+      },
+      "operational_genuine_rejection": {
+        "k": 559,
+        "n": 2270,
+        "rate": 0.24625550660792953,
+        "ci95": [
+          0.22897054433656897,
+          0.2643978591617222
+        ]
+      },
+      "operational_impostor_acceptance": {
+        "k": 0,
+        "n": 5000,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.000767730137580694
+        ]
+      }
+    }
+  },
+  "baseline_identity_bootstrap": {
+    "genuine": {
+      "ci95": [
+        0.0029581880744329243,
+        0.02285199332379244
+      ],
+      "repetitions": 1000,
+      "method": "identity bootstrap; two endpoint product weights for impostor",
+      "subjects": 25,
+      "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+    },
+    "impostor": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "repetitions": 1000,
+      "method": "identity bootstrap; two endpoint product weights for impostor",
+      "subjects": 25,
+      "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+    }
+  },
+  "score_distribution": {
+    "genuine": {
+      "n": 1711,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        17,
+        72,
+        109,
+        174,
+        229,
+        341,
+        391,
+        297,
+        78
+      ],
+      "edges": [
+        -1.0,
+        -0.95,
+        -0.9,
+        -0.85,
+        -0.8,
+        -0.75,
+        -0.7,
+        -0.6499999999999999,
+        -0.6,
+        -0.55,
+        -0.5,
+        -0.44999999999999996,
+        -0.3999999999999999,
+        -0.35,
+        -0.29999999999999993,
+        -0.25,
+        -0.19999999999999996,
+        -0.1499999999999999,
+        -0.09999999999999998,
+        -0.04999999999999993,
+        0.0,
+        0.050000000000000044,
+        0.10000000000000009,
+        0.15000000000000013,
+        0.20000000000000018,
+        0.25,
+        0.30000000000000004,
+        0.3500000000000001,
+        0.40000000000000013,
+        0.4500000000000002,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.6500000000000001,
+        0.7000000000000002,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9000000000000001,
+        0.9500000000000002,
+        1.0
+      ],
+      "quantiles": [
+        0.5270158885687124,
+        0.6473117253597138,
+        0.8390888826276068,
+        0.9488972582177553,
+        0.9885068502202898
+      ]
+    },
+    "impostor": {
+      "n": 3684,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        10,
+        42,
+        162,
+        392,
+        635,
+        714,
+        716,
+        548,
+        308,
+        116,
+        32,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "edges": [
+        -1.0,
+        -0.95,
+        -0.9,
+        -0.85,
+        -0.8,
+        -0.75,
+        -0.7,
+        -0.6499999999999999,
+        -0.6,
+        -0.55,
+        -0.5,
+        -0.44999999999999996,
+        -0.3999999999999999,
+        -0.35,
+        -0.29999999999999993,
+        -0.25,
+        -0.19999999999999996,
+        -0.1499999999999999,
+        -0.09999999999999998,
+        -0.04999999999999993,
+        0.0,
+        0.050000000000000044,
+        0.10000000000000009,
+        0.15000000000000013,
+        0.20000000000000018,
+        0.25,
+        0.30000000000000004,
+        0.3500000000000001,
+        0.40000000000000013,
+        0.4500000000000002,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.6500000000000001,
+        0.7000000000000002,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9000000000000001,
+        0.9500000000000002,
+        1.0
+      ],
+      "quantiles": [
+        -0.1501195627366485,
+        -0.005485469099974692,
+        0.14166366960455434,
+        0.29081507869038886,
+        0.4214346864698655
+      ]
+    }
+  },
+  "eer": {
+    "rate": 0.0,
+    "definition": "nearest empirical ROC operating point average; no interpolation",
+    "fmr": 0.0,
+    "fnmr": 0.0
+  },
+  "descriptive_tar_at_fmr": {
+    "0.1": 1.0,
+    "0.01": 1.0,
+    "0.001": 1.0
+  },
+  "latency": {
+    "detection_feature": {
+      "n": 700,
+      "p50_ms": 10.176452000450809,
+      "p95_ms": 12.024936603847891
+    },
+    "cosine_match": {
+      "n": 10940,
+      "p50_ms": 0.0010399962775409222,
+      "p95_ms": 0.0011840515071526163
+    }
+  },
+  "frozen_policy_sha256": "b6e8f69ad5c5852bce06687a815db9a874a9b145c8e3e7f7ca520f390cfca6e4",
+  "pad_evaluated": false,
+  "paper_fnmr_comparison": "NOT_COMPARABLE",
+  "limitations": [
+    "Public laboratory benchmark, not mobile FixGo cohort; capture domain and quality differ",
+    "No PAD presentations; no identity-to-document assurance",
+    "SFace/YuNet training exposure to this public benchmark not established",
+    "Wilson assumes independent trials; subject bootstrap limited by number of sampled identities",
+    "Dual perceptual hashes are leakage screening, not complete semantic duplicate adjudication"
+  ],
+  "runtime_changed": false,
+  "research_min_sharpness": 30,
+  "test_adequacy": {
+    "scored_genuine_minimum_300": true,
+    "scored_impostor_minimum_3000": true,
+    "note": "Descriptive EER/FMR/FNMR can be computed below these minima but cannot support release claims"
+  },
+  "calibrated_identity_bootstrap": {
+    "0.01": {
+      "genuine": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "repetitions": 1000,
+        "method": "identity bootstrap; two endpoint product weights for impostor",
+        "subjects": 25,
+        "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+      },
+      "impostor": {
+        "ci95": [
+          0.0011455755713001784,
+          0.02791804102406172
+        ],
+        "repetitions": 1000,
+        "method": "identity bootstrap; two endpoint product weights for impostor",
+        "subjects": 25,
+        "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+      }
+    },
+    "0.001": {
+      "genuine": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "repetitions": 1000,
+        "method": "identity bootstrap; two endpoint product weights for impostor",
+        "subjects": 25,
+        "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+      },
+      "impostor": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "repetitions": 1000,
+        "method": "identity bootstrap; two endpoint product weights for impostor",
+        "subjects": 25,
+        "warning": "Degenerate zero-error CI is not evidence of zero population risk"
+      }
+    }
+  }
+}

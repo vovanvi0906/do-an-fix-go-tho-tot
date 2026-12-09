@@ -1,0 +1,13 @@
+{
+  "status": "TASK_BROWSER_CLOSED_USER_PERSONAL_T4_REPORTED",
+  "agentNotebookUploadPerformed": false,
+  "agentAuthenticatedRuntimeAccess": false,
+  "userReportedDatasetUploadPercent": 87,
+  "prohibitedActions": [
+    "Open another browser",
+    "Allocate another GPU runtime",
+    "Start duplicate training"
+  ],
+  "personalBrowserAccessed": false,
+  "credentialStorageRead": false
+}

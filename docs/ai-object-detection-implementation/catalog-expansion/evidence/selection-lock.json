@@ -1,0 +1,37 @@
+{
+  "manifestSha256": "e11114ecd721dbc2029aef59758faf453af9e21a7e2580059a5b12a7123a32ed",
+  "lockedAt": "2026-12-07T08:06:58.567214+00:00",
+  "evaluationInferencePerformedAtLock": false,
+  "policies": {
+    "CLIP_full66_candidates": {
+      "threshold": 0.2,
+      "margin": 0,
+      "selectionSplit": "calibration",
+      "selectionObjective": "existing .20 cosine; candidates no margin, selection .01 margin"
+    },
+    "CLIP_full66_selected": {
+      "threshold": 0.2,
+      "margin": 0.01,
+      "selectionSplit": "calibration",
+      "selectionObjective": "existing .20 cosine; candidates no margin, selection .01 margin"
+    },
+    "CLIP_shared_reference_universe": {
+      "threshold": 0.2,
+      "margin": 0.01,
+      "selectionSplit": "calibration",
+      "selectionObjective": "existing .20 cosine; candidates no margin, selection .01 margin"
+    },
+    "Hybrid": {
+      "threshold": 0.9,
+      "margin": 0.1,
+      "selectionSplit": "calibration",
+      "selectionObjective": "min OOD FP, then wrong top1, then maximize correct top1; conservative tie break"
+    },
+    "Visual_retrieval": {
+      "threshold": 0.8,
+      "margin": 0.05,
+      "selectionSplit": "calibration",
+      "selectionObjective": "min OOD FP, then wrong top1, then maximize correct top1; conservative tie break"
+    }
+  }
+}

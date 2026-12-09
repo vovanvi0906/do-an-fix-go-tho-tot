@@ -1,0 +1,18 @@
+{
+  "authorized_for_offline_research": false,
+  "rights_reference": "",
+  "source_url": "",
+  "synthetic": false,
+  "samples": [],
+  "sample_schema": {
+    "sample_id": "pseudonym",
+    "subject_id": "S###",
+    "group_id": "clip/session ID, identical for all frames from clip",
+    "path": "relative local JPEG/PNG or video",
+    "frame_index": "optional fixed integer for video",
+    "attack_type": "bona_fide|print|screen|video_replay",
+    "split": "calibration|test",
+    "consent_or_dataset_rights_reference": "required approved protocol or dataset grant",
+    "media_sha256": "required exact lowercase SHA-256"
+  }
+}

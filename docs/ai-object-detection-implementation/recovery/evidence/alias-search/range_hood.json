@@ -1,0 +1,53 @@
+{
+  "className": "range_hood",
+  "query": "cooker hood exhaust",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+      "type": "object-detection",
+      "classes": [
+        "cooker"
+      ],
+      "classCount": 1,
+      "images": 606,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "exhaust",
+      "url": "https://universe.roboflow.com/exhaust-detection/exhaust",
+      "type": "object-detection",
+      "classes": [
+        "motor",
+        "Knalpot Tidak Standar",
+        "KnalpotStandar",
+        "knalpot standar",
+        "knalpot tidak standar"
+      ],
+      "classCount": 5,
+      "images": 98,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detector/cooker",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "pot"
+      ],
+      "classCount": 2,
+      "images": 2358,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    }
+  ]
+}

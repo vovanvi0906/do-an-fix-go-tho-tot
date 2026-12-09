@@ -1,0 +1,15 @@
+# Execution Tracker — GPU V2 Final Evaluation (Phases 00–12)
+
+| Phase | Name | Status | Key Artifact / Outcome |
+|---|---|---|---|
+| 00 | Workspace Recovery & Setup | DONE | Verified `feat/object-detection-pipeline`, `>= 7.8 GiB` free, read-only baselines |
+| 01 | Selective GPU V2 Intake & Provenance | DONE | Verified `104/104` SHA-256 by stream, skipped `60` `epoch*.pt` (`1.82 GB`), backup matched byte-for-byte -> [GPU-V2-INTAKE-REPORT.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/GPU-V2-INTAKE-REPORT.md) |
+| 02 | Training & Per-Class Failure Analysis | DONE | `60` epochs (`best Ep 40`), small-object recall bottleneck `23.68%` -> [TRAINING-ANALYSIS.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/TRAINING-ANALYSIS.md) |
+| 03–04 | Fair Comparison & Hybrid Optimization (V2 Val) | DONE | Checked `0` V1-train leakage; analyzed CLIP vs `YOLOv8n-cls` vs V1 vs V2 vs Hybrids -> [MODEL-COMPARISON.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/MODEL-COMPARISON.md) |
+| 05 | Selection Lock Pre-V4 | DONE | Locked `80aeab51...` before opening V4 -> [selection-lock-v2.json](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/selection-lock-v2.json) |
+| 06 | One-Shot Fresh Holdout V4 (`577` imgs) | DONE | **`acceptancePassed=false`** (`10/10` failed per-class gate; `Hybrid 10Strict` OOD FPR `2.90%` PASS) -> [V4-INDEPENDENT-EVALUATION.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/V4-INDEPENDENT-EVALUATION.md) |
+| 07 | Read-Only DB Catalog Mapping Audit | DONE | PostgreSQL verified `6/70/693`; `10/66` visual (`119/693` services) -> [catalog-mapping-audit.json](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/catalog-mapping-audit.json) |
+| 08 | Safe Experimental Preview Integration (Case B) | DONE | Default OFF (`OBJECT_DETECTOR_ENABLED=false`), opt-in dev preview badge wired cleanly end-to-end |
+| 09 | Full Automated E2E & Compliance Checks | DONE | Python `78/78`, FastAPI E2E OK, Server Jest `42/42`, Customer App `48/48` + TSC OK, Client `79/79` + Vite build OK |
+| 10 | Permanent Colab Export & Packaging Fix | DONE | Fixed `operating_metrics.py`, `epoch*.pt` exclusion, `runtime.json`/`provenance.json` sync + kit rebuild (`02d10b08...`) |
+| 11–12 | Reports, Charts, Test Guide & Handover | DONE | Written [FINAL-EVALUATION-REPORT.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/FINAL-EVALUATION-REPORT.md), [CUSTOMER-APP-USER-TEST-GUIDE.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/CUSTOMER-APP-USER-TEST-GUIDE.md), [HANDOVER.md](file:///home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/HANDOVER.md) |

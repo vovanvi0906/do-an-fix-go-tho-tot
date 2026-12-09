@@ -1,0 +1,39 @@
+{
+  "health": {
+    "status": "online",
+    "service": "FixGo Pro AI Service",
+    "version": "2.0.0",
+    "clip": true,
+    "classifier_mode": "object_first",
+    "objectDetector": {
+      "status": "DISABLED",
+      "modelVersion": null
+    },
+    "engine": "model",
+    "models_loaded": {
+      "yolo_cls": true,
+      "face_detector": true,
+      "face_recognizer": true,
+      "opencv_cv": true,
+      "clip": true
+    },
+    "weights_available": [
+      "blaze_face_short_range.tflite",
+      "face_detection_yunet_2023mar.onnx",
+      "yolov8n-cls-fixgo.pt",
+      "face_recognition_sface_2021dec.onnx",
+      "yolov8n.pt"
+    ],
+    "recommendationModels": {
+      "objectRecognition": "openai/clip-vit-base-patch32",
+      "categoryClassification": "yolov8n-cls-fixgo.pt"
+    }
+  },
+  "catalog": {
+    "source": "backend",
+    "version": "cdcdf23c6840",
+    "updatedAt": 1796469702.4062219,
+    "targetCount": 70,
+    "visualTargetCount": 66
+  }
+}

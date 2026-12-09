@@ -1,0 +1,54 @@
+{
+  "className": "voltage_stabilizer",
+  "query": "voltage regulator stabilizer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "regulator",
+      "url": "https://universe.roboflow.com/1221-rdyxw/regulator-fephn",
+      "type": "object-detection",
+      "classes": [
+        "boiler",
+        "gas stove",
+        "ball valve",
+        "c-burner",
+        "fuse cock",
+        "lpg cylinder",
+        "regulator"
+      ],
+      "classCount": 7,
+      "images": 34,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "regulator",
+      "url": "https://universe.roboflow.com/1108/regulator-dxcxf",
+      "type": "object-detection",
+      "classes": [
+        "regulator"
+      ],
+      "classCount": 1,
+      "images": 27,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "regulator",
+      "url": "https://universe.roboflow.com/1111-iq4b9/regulator-gdspi",
+      "type": "object-detection",
+      "classes": [
+        "regulator"
+      ],
+      "classCount": 1,
+      "images": 28,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

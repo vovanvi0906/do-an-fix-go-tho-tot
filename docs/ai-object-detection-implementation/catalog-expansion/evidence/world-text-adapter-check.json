@@ -1,0 +1,10 @@
+{
+  "originalCachedEmbeddingCount": 80,
+  "diagonalCosineMean": 0.9999998211860657,
+  "diagonalCosineMin": 0.9999991655349731,
+  "argmaxIdentityCount": 80,
+  "textOutputShape": [
+    80,
+    512
+  ]
+}

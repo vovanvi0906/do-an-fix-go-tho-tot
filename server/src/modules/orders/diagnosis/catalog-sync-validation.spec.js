@@ -51,9 +51,9 @@ describe('Catalog Sync and Server-side Commercial Invariants', () => {
     expect(order.estimatedPrice).toBe(150000);
   });
 
-  it('notifyAiServiceSync safely catches fetch failure without disrupting admin action', () => {
+  it('reports a failed AI sync without disrupting an already saved catalog change', async () => {
     global.fetch = jest.fn().mockRejectedValue(new Error('AI service offline'));
-    expect(() => adminService.notifyAiServiceSync()).not.toThrow();
+    await expect(adminService.notifyAiServiceSync()).resolves.toMatchObject({status:'unavailable'});
   });
 
   it('emits realtime catalog sync events on OrdersGateway after service update', async () => {
@@ -91,5 +91,31 @@ describe('Catalog Sync and Server-side Commercial Invariants', () => {
     await expect(svc.deleteService('missing-srv')).rejects.toThrow();
     expect(svc.adminGateway.emitServiceUpdated).not.toHaveBeenCalled();
     expect(svc.ordersGateway.emitCatalogUpdated).not.toHaveBeenCalled();
+  });
+
+  it('excludes services under inactive targets when listing category services', async () => {
+    const { ServicesService } = require('../../services/services.service');
+    const prisma = {
+      service: { findMany: jest.fn().mockResolvedValue([]) },
+    };
+    await new ServicesService(prisma).getServices('cat-1');
+    expect(prisma.service.findMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: expect.objectContaining({
+          isActive: true,
+          categoryId: 'cat-1',
+          category: { isActive: true },
+          AND: expect.arrayContaining([
+            { OR: [{ targetId: null }, { target: { isActive: true } }] },
+          ]),
+        }),
+      }),
+    );
+  });
+
+  it('exposes manual Admin AI catalog sync through AdminController', async () => {
+    const { AdminController } = require('../../admin/admin.controller');
+    const adminService = { notifyAiServiceSync: jest.fn().mockResolvedValue({ status: 'synced', targetCount: 70 }) };
+    await expect(new AdminController(adminService).syncAiCatalog()).resolves.toEqual({ status: 'synced', targetCount: 70 });
   });
 });

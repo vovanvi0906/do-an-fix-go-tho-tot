@@ -163,6 +163,15 @@ export class OrdersController {
   /**
    * Compatibility: GET /orders/worker/current
    */
+  @Get('worker/offers')
+  @Roles('WORKER')
+  @ApiOperation({ summary: 'Lấy lại đơn phù hợp trong bán kính 5km khi thợ bỏ lỡ thông báo' })
+  @ApiResponse({ status: 200, description: 'Đơn đang tìm thợ và còn phù hợp với tài khoản hiện tại' })
+  @Bind(Req())
+  async getWorkerOffers(req) {
+    return { success: true, data: await this.ordersService.getWorkerOffers(req.user.userId) };
+  }
+
   @Get('worker/current')
   @Roles('WORKER')
   @ApiOperation({

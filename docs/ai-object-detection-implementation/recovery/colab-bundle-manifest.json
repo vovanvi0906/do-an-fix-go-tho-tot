@@ -1,0 +1,8 @@
+{
+  "bundlePath": ".detector-data/multiclass-v1/fixgo-multiclass-colab-v1.zip",
+  "sizeBytes": 634360955,
+  "sha256": "a2bc65ca36ba7bf675bd1da2c8e50f455627c4bd45da10d03a0cb2f1f23dda14",
+  "fileCount": 7875,
+  "notebook": "ai-service/training/detection/multiclass_train_colab.ipynb",
+  "freeGiB": 13.28
+}

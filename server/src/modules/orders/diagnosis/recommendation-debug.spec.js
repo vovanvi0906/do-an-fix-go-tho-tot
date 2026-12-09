@@ -1,5 +1,5 @@
 import { RecommendationDebugGuard } from './recommendation-debug';
-import { catalogRead } from '../../symptoms/symptom-catalog';
+import { catalogRead } from '../../services/catalog-read';
 import { resolveDiagnosis } from './diagnosis-resolver';
 describe('Recommendation debug security and failure gates', () => {
   const env = { ...process.env };
@@ -54,13 +54,13 @@ describe('Recommendation debug security and failure gates', () => {
       diagnoseIncident: jest.fn().mockResolvedValue({ engine: 'unavailable' }),
     };
     const result = await resolveDiagnosis(
-      { serviceCategory: { findMany: async () => [] } },
+      { serviceCategory: { findMany: async () => [] }, serviceTarget: { findMany: async () => [] } },
       ai,
-      { imageUrl: 'https://example.test/image', requestId: 'correlation-03' },
+      { imageUrl: 'https://res.cloudinary.com/demo/image.jpg', requestId: 'correlation-03' },
     );
     expect(result.requestId).toBe('correlation-03');
     expect(ai.diagnoseIncident).toHaveBeenCalledWith(
-      'https://example.test/image',
+      'https://res.cloudinary.com/demo/image.jpg',
       '',
       'correlation-03',
     );
@@ -78,7 +78,7 @@ describe('Diagnosis AI correlation transport', () => {
       .mockResolvedValue({ ok: true, json: async () => ({ engine: 'model' }) });
     try {
       await new FastApiAiClient({ get: () => undefined }).diagnoseIncident(
-        'https://example.test/image',
+        'https://res.cloudinary.com/demo/image.jpg',
         'reported',
         'transport-03',
       );
@@ -86,7 +86,7 @@ describe('Diagnosis AI correlation transport', () => {
         'transport-03',
       );
       expect(JSON.parse(global.fetch.mock.calls[0][1].body)).toEqual({
-        imageUrl: 'https://example.test/image',
+        imageUrl: 'https://res.cloudinary.com/demo/image.jpg',
         description: 'reported',
       });
     } finally {
@@ -113,7 +113,7 @@ it('preserves a whitelisted failed AI stage without leaking upstream details', a
   try {
     await expect(
       inspectRecommendation(
-        { imageUrl: 'https://example.test/image' },
+        { imageUrl: 'https://res.cloudinary.com/demo/image.jpg' },
         'test-stage',
       ),
     ).rejects.toMatchObject({

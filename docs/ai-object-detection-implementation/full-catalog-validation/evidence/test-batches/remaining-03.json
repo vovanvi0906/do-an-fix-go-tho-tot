@@ -1,0 +1,1388 @@
+{
+  "batch": "remaining-03",
+  "selectionLockSha256": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+  "rows": 7,
+  "pipelines": {
+    "A_baseline": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+        ],
+        "candidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+        ],
+        "autoSelectedTargetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "bestScore": 0.32584649324417114,
+        "margin": 0.01305687427520752,
+        "negativePromptRejected": false,
+        "latencyMs": 56.332445146316395,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.30717676877975464,
+        "margin": 0.009949445724487305,
+        "negativePromptRejected": false,
+        "latencyMs": 57.164980152655126,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+        ],
+        "candidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+        ],
+        "autoSelectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "bestScore": 0.3199881911277771,
+        "margin": 0.030759423971176147,
+        "negativePromptRejected": false,
+        "latencyMs": 64.4361481494603,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.2815850079059601,
+        "margin": 0.0015725493431091309,
+        "negativePromptRejected": false,
+        "latencyMs": 71.12113412170272,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.2938443422317505,
+        "margin": 0.028310686349868774,
+        "negativePromptRejected": false,
+        "latencyMs": 58.383205144699396,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.28486937284469604,
+        "margin": 0.028271734714508057,
+        "negativePromptRejected": false,
+        "latencyMs": 60.94685612645532,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ],
+        "candidates": [
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ],
+        "autoSelectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "bestScore": 0.3387094736099243,
+        "margin": 0.014364004135131836,
+        "negativePromptRejected": false,
+        "latencyMs": 62.89485015024963,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.040946145808058124
+      }
+    ],
+    "B_prompt_ensemble": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.30579400062561035,
+        "margin": 0.009972751140594482,
+        "negativePromptRejected": false,
+        "latencyMs": 56.31754557336016,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "812864e5-2682-4d13-bbd4-5c22aba656cd"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.3007969260215759,
+        "margin": 0.0027246177196502686,
+        "negativePromptRejected": false,
+        "latencyMs": 57.15008057969889,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+        ],
+        "candidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2"
+        ],
+        "autoSelectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "bestScore": 0.3077603280544281,
+        "margin": 0.018003195524215698,
+        "negativePromptRejected": false,
+        "latencyMs": 64.42124857650404,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "470acb27-41b1-4d36-9ee3-84b9bbc857de"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.29721489548683167,
+        "margin": 0.009104937314987183,
+        "negativePromptRejected": false,
+        "latencyMs": 71.10623454874647,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.2892167568206787,
+        "margin": 0.022147804498672485,
+        "negativePromptRejected": false,
+        "latencyMs": 58.36830557174316,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.29947882890701294,
+        "margin": 0.03064391016960144,
+        "negativePromptRejected": false,
+        "latencyMs": 60.931956553499084,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.31526434421539307,
+        "margin": 0.0018114447593688965,
+        "negativePromptRejected": false,
+        "latencyMs": 62.87995057729339,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.026046572851815393
+      }
+    ],
+    "C_subtype_prompt": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.31008586287498474,
+        "margin": 0.0018047988414764404,
+        "negativePromptRejected": false,
+        "latencyMs": 56.8988055747468,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.6073065742384642
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "47c02e77-5604-49ae-8ca7-a38f619acd0d"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "47c02e77-5604-49ae-8ca7-a38f619acd0d"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.3137507438659668,
+        "margin": 0.013677120208740234,
+        "negativePromptRejected": false,
+        "latencyMs": 57.73134058108553,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.6073065742384642
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.2891778349876404,
+        "margin": 0.007274806499481201,
+        "negativePromptRejected": false,
+        "latencyMs": 65.0025085778907,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.6073065742384642
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "42c03e7a-0da1-446a-ae1e-db7783716016",
+          "470acb27-41b1-4d36-9ee3-84b9bbc857de"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.28915247321128845,
+        "margin": 0.005579888820648193,
+        "negativePromptRejected": false,
+        "latencyMs": 71.68749455013312,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.6073065742384642
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.2886679768562317,
+        "margin": 0.017912685871124268,
+        "negativePromptRejected": false,
+        "latencyMs": 58.9495655731298,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.6073065742384642
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.30305519700050354,
+        "margin": 0.03969678282737732,
+        "negativePromptRejected": false,
+        "latencyMs": 61.51321655488573,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.6073065742384642
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.3173459768295288,
+        "margin": 0.00034227967262268066,
+        "negativePromptRejected": false,
+        "latencyMs": 63.46121057868004,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.6073065742384642
+      }
+    ],
+    "D_nearest": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.8215823173522949,
+        "margin": 0.05740809440612793,
+        "negativePromptRejected": false,
+        "latencyMs": 56.38306985825433,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.09157085774599441
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7699485421180725,
+        "margin": 0.0029303431510925293,
+        "negativePromptRejected": false,
+        "latencyMs": 57.21560486459306,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.09157085774599441
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "65f531cd-165d-4feb-b69f-922398fde6db",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.695237398147583,
+        "margin": 0.017668724060058594,
+        "negativePromptRejected": false,
+        "latencyMs": 64.48677286139822,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.09157085774599441
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "93797cd8-e539-456e-a38f-f76316e84107"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7796292901039124,
+        "margin": 0.01828289031982422,
+        "negativePromptRejected": false,
+        "latencyMs": 71.17175883364065,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.09157085774599441
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7668179273605347,
+        "margin": 0.00013196468353271484,
+        "negativePromptRejected": false,
+        "latencyMs": 58.43382985663733,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.09157085774599441
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "93797cd8-e539-456e-a38f-f76316e84107",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.674331784248352,
+        "margin": 0.03098750114440918,
+        "negativePromptRejected": false,
+        "latencyMs": 60.99748083839326,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.09157085774599441
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7699114084243774,
+        "margin": 0.017398178577423096,
+        "negativePromptRejected": false,
+        "latencyMs": 62.94547486218757,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.09157085774599441
+      }
+    ],
+    "D_prototype": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.8215823173522949,
+        "margin": 0.05740797519683838,
+        "negativePromptRejected": false,
+        "latencyMs": 56.34701514333886,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.05551614283051874
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.76701819896698,
+        "margin": 0.010136961936950684,
+        "negativePromptRejected": false,
+        "latencyMs": 57.17955014967759,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.05551614283051874
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.6775686740875244,
+        "margin": 0.04982692003250122,
+        "negativePromptRejected": false,
+        "latencyMs": 64.45071814648274,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.05551614283051874
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7933788299560547,
+        "margin": 0.01374959945678711,
+        "negativePromptRejected": false,
+        "latencyMs": 71.13570411872517,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.05551614283051874
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.785479724407196,
+        "margin": 0.018793761730194092,
+        "negativePromptRejected": false,
+        "latencyMs": 58.39777514172186,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.05551614283051874
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "93797cd8-e539-456e-a38f-f76316e84107",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.6743317246437073,
+        "margin": 0.046950459480285645,
+        "negativePromptRejected": false,
+        "latencyMs": 60.961426123477786,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.05551614283051874
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606"
+        ],
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ],
+        "autoSelectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "bestScore": 0.7703837752342224,
+        "margin": 0.026554405689239502,
+        "negativePromptRejected": false,
+        "latencyMs": 62.909420147272094,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.05551614283051874
+      }
+    ],
+    "D_topk": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "b45c19d2-93d2-43ac-8330-87d223d941b4"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "b45c19d2-93d2-43ac-8330-87d223d941b4"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.8215823173522949,
+        "margin": 0.05740809440612793,
+        "negativePromptRejected": false,
+        "latencyMs": 56.5337074305197,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.24220843001135758
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.76701819896698,
+        "margin": 0.037997663021087646,
+        "negativePromptRejected": false,
+        "latencyMs": 57.36624243685843,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.24220843001135758
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.6775686740875244,
+        "margin": 0.06386041641235352,
+        "negativePromptRejected": false,
+        "latencyMs": 64.63741043366359,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.24220843001135758
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "93797cd8-e539-456e-a38f-f76316e84107",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ],
+        "candidates": [
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "93797cd8-e539-456e-a38f-f76316e84107",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ],
+        "autoSelectedTargetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "bestScore": 0.7796292901039124,
+        "margin": 0.02895587682723999,
+        "negativePromptRejected": false,
+        "latencyMs": 71.32239640590602,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.24220843001135758
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.766685962677002,
+        "margin": 0.011441051959991455,
+        "negativePromptRejected": false,
+        "latencyMs": 58.5844674289027,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.24220843001135758
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "93797cd8-e539-456e-a38f-f76316e84107",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.674331784248352,
+        "margin": 0.05276966094970703,
+        "negativePromptRejected": false,
+        "latencyMs": 61.148118410658626,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.24220843001135758
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7438293695449829,
+        "margin": 0.014775335788726807,
+        "negativePromptRejected": false,
+        "latencyMs": 63.096112434452934,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.24220843001135758
+      }
+    ],
+    "D_subtype": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.8215823173522949,
+        "margin": 0.05740797519683838,
+        "negativePromptRejected": false,
+        "latencyMs": 56.39087114000826,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.09937213949992188
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "b45c19d2-93d2-43ac-8330-87d223d941b4"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7689877152442932,
+        "margin": 0.0019695162773132324,
+        "negativePromptRejected": false,
+        "latencyMs": 57.22340614634699,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.09937213949992188
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.6775686740875244,
+        "margin": 0.04656064510345459,
+        "negativePromptRejected": false,
+        "latencyMs": 64.49457414315215,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.09937213949992188
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.7901846766471863,
+        "margin": 0.010555446147918701,
+        "negativePromptRejected": false,
+        "latencyMs": 71.17956011539458,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.09937213949992188
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+        ],
+        "candidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "autoSelectedTargetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "bestScore": 0.7899906635284424,
+        "margin": 0.02330470085144043,
+        "negativePromptRejected": false,
+        "latencyMs": 58.44163113839126,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.09937213949992188
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "93797cd8-e539-456e-a38f-f76316e84107",
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.6743317246437073,
+        "margin": 0.04604309797286987,
+        "negativePromptRejected": false,
+        "latencyMs": 61.005282120147186,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.09937213949992188
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ],
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ],
+        "autoSelectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "bestScore": 0.7737347483634949,
+        "margin": 0.029905378818511963,
+        "negativePromptRejected": false,
+        "latencyMs": 62.953276143941494,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.09937213949992188
+      }
+    ],
+    "D_text_same_vocabulary": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939"
+        ],
+        "candidates": [
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939"
+        ],
+        "autoSelectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "bestScore": 0.30579400062561035,
+        "margin": 0.011018097400665283,
+        "negativePromptRejected": false,
+        "latencyMs": 56.31754557336016,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ],
+        "candidates": [
+          "56725529-2a0c-4bdf-a437-4f18d98b5939"
+        ],
+        "autoSelectedTargetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "bestScore": 0.29807230830192566,
+        "margin": 0.020187348127365112,
+        "negativePromptRejected": false,
+        "latencyMs": 57.15008057969889,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.24437278509140015,
+        "margin": 0.0031801164150238037,
+        "negativePromptRejected": false,
+        "latencyMs": 64.42124857650404,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.27429595589637756,
+        "margin": 0.0034249424934387207,
+        "negativePromptRejected": false,
+        "latencyMs": 71.10623454874647,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.2670689523220062,
+        "margin": 0.001256406307220459,
+        "negativePromptRejected": false,
+        "latencyMs": 58.36830557174316,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.2688349187374115,
+        "margin": 0.019171416759490967,
+        "negativePromptRejected": false,
+        "latencyMs": 60.931956553499084,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.026046572851815393
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.2972266972064972,
+        "margin": 0.0030417144298553467,
+        "negativePromptRejected": false,
+        "latencyMs": 62.87995057729339,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.026046572851815393
+      }
+    ],
+    "E_text_image": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+        ],
+        "candidates": [
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+        ],
+        "autoSelectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "bestScore": 2.425354480743408,
+        "margin": 0.26248884201049805,
+        "negativePromptRejected": false,
+        "latencyMs": 56.3775975731135,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.08609857260515648
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "812864e5-2682-4d13-bbd4-5c22aba656cd"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 2.2938284873962402,
+        "margin": 0.07171344757080078,
+        "negativePromptRejected": false,
+        "latencyMs": 57.21013257945223,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.08609857260515648
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+        ],
+        "candidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2"
+        ],
+        "autoSelectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "bestScore": 2.477109432220459,
+        "margin": 0.47385478019714355,
+        "negativePromptRejected": false,
+        "latencyMs": 64.48130057625738,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.08609857260515648
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "470acb27-41b1-4d36-9ee3-84b9bbc857de"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 2.199547290802002,
+        "margin": 0.23964738845825195,
+        "negativePromptRejected": false,
+        "latencyMs": 71.16628654849981,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.08609857260515648
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 1.9890315532684326,
+        "margin": 0.5829435586929321,
+        "negativePromptRejected": false,
+        "latencyMs": 58.4283575714965,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.08609857260515648
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 2.2591354846954346,
+        "margin": 0.8065662384033203,
+        "negativePromptRejected": false,
+        "latencyMs": 60.992008553252425,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.08609857260515648
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 2.674619674682617,
+        "margin": 0.047678232192993164,
+        "negativePromptRejected": false,
+        "latencyMs": 62.940002577046734,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.08609857260515648
+      }
+    ],
+    "A_calibrated": [
+      {
+        "id": "commons-140299854",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+        ],
+        "candidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+        ],
+        "autoSelectedTargetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "bestScore": 0.32584649324417114,
+        "margin": 0.01305687427520752,
+        "negativePromptRejected": false,
+        "latencyMs": 56.332445146316395,
+        "encodeMs": 56.29149900050834,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-28166398",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "rawCandidates": [
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.30717676877975464,
+        "margin": 0.009949445724487305,
+        "negativePromptRejected": false,
+        "latencyMs": 57.164980152655126,
+        "encodeMs": 57.12403400684707,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-127881355",
+        "negative": false,
+        "expectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "rawCandidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636"
+        ],
+        "candidates": [
+          "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "043e30bc-6493-4f96-82b6-e6a2f26e4bf2"
+        ],
+        "autoSelectedTargetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+        "bestScore": 0.3199881911277771,
+        "margin": 0.030759423971176147,
+        "negativePromptRejected": false,
+        "latencyMs": 64.4361481494603,
+        "encodeMs": 64.39520200365223,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-37363259",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ],
+        "candidates": [],
+        "autoSelectedTargetId": null,
+        "bestScore": 0.2815850079059601,
+        "margin": 0.0015725493431091309,
+        "negativePromptRejected": false,
+        "latencyMs": 71.12113412170272,
+        "encodeMs": 71.08018797589466,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-114097818",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "72afafec-8d91-4ed9-b153-238d314ddfdf"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.2938443422317505,
+        "margin": 0.028310686349868774,
+        "negativePromptRejected": false,
+        "latencyMs": 58.383205144699396,
+        "encodeMs": 58.34225899889134,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-49047967",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "rawCandidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "31a46f93-b19d-46e0-89ec-de97705944e4"
+        ],
+        "candidates": [
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ],
+        "autoSelectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "bestScore": 0.28486937284469604,
+        "margin": 0.028271734714508057,
+        "negativePromptRejected": false,
+        "latencyMs": 60.94685612645532,
+        "encodeMs": 60.905909980647266,
+        "rankingMs": 0.040946145808058124
+      },
+      {
+        "id": "commons-48350379",
+        "negative": false,
+        "expectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "rawCandidates": [
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ],
+        "candidates": [
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ],
+        "autoSelectedTargetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+        "bestScore": 0.3387094736099243,
+        "margin": 0.014364004135131836,
+        "negativePromptRejected": false,
+        "latencyMs": 62.89485015024963,
+        "encodeMs": 62.853904004441574,
+        "rankingMs": 0.040946145808058124
+      }
+    ]
+  },
+  "scenePredictions": [],
+  "runtime": {
+    "peakRssKiB": 1240136,
+    "encodeLatencyMeanMs": 61.570427995840355
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "CONDITIONAL_EXPERIMENTS_NO_TRAINING_EXECUTED",
+  "datasetPrerequisites": [
+    "Approved usage scope and per-image grant/attribution evidence",
+    "All accepted images all-class reviewed; known issues excluded or repaired",
+    "Group/pixel/source split audit PASS; no v3 or v4 reserved rows in training",
+    "Adequate per-class independent groups and positive counts; v4 qualified and locked before final selection/evaluation"
+  ],
+  "commonControls": {
+    "seed": 42,
+    "ultralytics": "8.4.188",
+    "labelMapping": "existing 10-class mapping; unchanged",
+    "trainingBudget": "same bounded GPU budget with early stopping; no extra v1 epochs",
+    "selection": "Validation AP5095/AP50, per-class fixed-IoU P/R/F1 and recall by size/source; report CPU p50/p95",
+    "finalAcceptance": "Existing detection gates plus approved data/criteria; business metrics do not replace them"
+  },
+  "experiments": [
+    {
+      "id": "A-init",
+      "arms": [
+        "YOLOv8n COCO-pretrained start at640",
+        "YOLOv8n imported GPU-v1 warm start at640"
+      ],
+      "hypothesis": "Clean changed v2 domains may benefit from generic pretraining; stable class head may favor warm start. Neither assumed superior.",
+      "singleChangedFactor": "initial weights",
+      "runCondition": "dataset v2 approved",
+      "selectionCriterion": "Common Validation AP5095, class recall and small-object recall, no v3 tuning"
+    },
+    {
+      "id": "B-capacity",
+      "arms": [
+        "selected YOLOv8n640",
+        "YOLOv8s640 with equivalent pretrained source"
+      ],
+      "hypothesis": "More capacity may help target discrimination/localization at higher CPU cost",
+      "singleChangedFactor": "model capacity with controlled source/config",
+      "runCondition": "A-init accepted comparison plus CPU latency budget measured; no automatic model download/training",
+      "selectionCriterion": "Validation gain and measured CPU p95 within agreed budget; v8s local metrics currently unmeasured"
+    },
+    {
+      "id": "C-resolution",
+      "arms": [
+        "640",
+        "960"
+      ],
+      "hypothesis": "Higher input resolution may recover small objects while increasing false positives and latency",
+      "singleChangedFactor": "image size",
+      "executedEvidence": "validation-resolution-probe.json; old fixed checkpoint, 56 Val images, not v2 trained",
+      "runCondition": "640/960 offline probe done; retraining comparison only after data readiness",
+      "selectionCriterion": "Common Validation quality and CPU p95; no automatic960 selection"
+    },
+    {
+      "id": "D-ranking",
+      "arms": [
+        "Existing full-image CLIP fixed policy",
+        "Detector candidates with CLIP ranking restricted to same target universe"
+      ],
+      "hypothesis": "CLIP may reorder object hypotheses while retaining manual customer confirmation",
+      "runCondition": "Validation-only design; rank-only arm not yet implemented/measured",
+      "selectionCriterion": "Target top1/top3, false target suggestion, correct service-list availability; no mixed-scale confidence sum"
+    },
+    {
+      "id": "E-crop",
+      "arms": [
+        "Fixed YOLO640",
+        "Same YOLO candidates verified by existing CLIP policy on visible crop"
+      ],
+      "hypothesis": "Object crop verification reduces semantic false suggestions, but may reject true small/partial targets",
+      "executedEvidence": "validation-business-hybrid.json: 56 common Val images, .35 detector/.20 cosine/.01 margin; top10 crops",
+      "selectionCriterion": "Joint availability/false-suggestion/latency tradeoff; observed recall cost prevents automatic adoption"
+    }
+  ],
+  "sources": [
+    "https://docs.ultralytics.com/models/yolov8/",
+    "https://api.openverse.org/v1/",
+    "https://docs.openverse.org/terms_of_service"
+  ],
+  "limitations": [
+    "Published architecture benchmarks are not local latency evidence",
+    "No v2 ZIP/notebook/training produced while readiness false",
+    "No customer or database workflow changed"
+  ],
+  "usageScopeApproved": "GRADUATION_RESEARCH_NONCOMMERCIAL",
+  "requiredModelUsageLabel": "RESEARCH_ONLY",
+  "commercialDeploymentAllowed": false
+}

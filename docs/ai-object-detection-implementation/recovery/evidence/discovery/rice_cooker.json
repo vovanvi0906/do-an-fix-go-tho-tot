@@ -1,0 +1,67 @@
+{
+  "className": "rice_cooker",
+  "query": "rice cooker",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Rice Cooker",
+      "url": "https://universe.roboflow.com/data-set-ricecooker/rice-cooker",
+      "type": "object-detection",
+      "classes": [
+        "Rice-Cooker"
+      ],
+      "classCount": 1,
+      "images": 119,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "small rice cooker",
+      "url": "https://universe.roboflow.com/tomcai/small-rice-cooker",
+      "type": "object-detection",
+      "classes": [
+        "Action 10",
+        "Action13",
+        "Action25",
+        "Action29",
+        "Action57",
+        "Action61",
+        "Action65",
+        "Action69",
+        "Action9",
+        "Object1",
+        "Object13",
+        "Object21",
+        "Object22",
+        "Object23",
+        "Object25",
+        "Object29",
+        "Object57",
+        "Object61",
+        "Object65",
+        "Object69"
+      ],
+      "classCount": 22,
+      "images": 2877,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 8
+    },
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+      "type": "object-detection",
+      "classes": [
+        "cooker"
+      ],
+      "classCount": 1,
+      "images": 606,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "className": "washing_machine",
+  "query": "washing machine",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Washing Machine",
+      "url": "https://universe.roboflow.com/ocr-mlqk4/washing-machine-zebmf",
+      "type": "object-detection",
+      "classes": [
+        "Buttons",
+        "Detergent Drawer",
+        "Display",
+        "Door",
+        "Name",
+        "Selector",
+        "Washing Machine",
+        "washing machine"
+      ],
+      "classCount": 8,
+      "images": 365,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Washing machine",
+      "url": "https://universe.roboflow.com/practicas-preprofesionales/washing-machine-ggl7v",
+      "type": "object-detection",
+      "classes": [
+        "Washing machine"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "washing machine",
+      "url": "https://universe.roboflow.com/data-entry-for-vehicles-in-the-warehouse/washing-machine-xcpdt",
+      "type": "object-detection",
+      "classes": [
+        "washer",
+        "Lavadora tina",
+        "freezer"
+      ],
+      "classCount": 3,
+      "images": 529,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

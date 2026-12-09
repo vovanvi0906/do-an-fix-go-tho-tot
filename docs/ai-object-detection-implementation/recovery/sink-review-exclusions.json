@@ -1,0 +1,689 @@
+[
+  {
+    "id": "2f7c784841f8a78f",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-79dc68dd402f482c9ec84477205dc8fad70f6061b2581e0a0ad1428b62f9a379",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Harley Jebens",
+    "landingURL": "https://www.flickr.com/photos/harley_j/17291342522",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/2f7c784841f8a78f.jpg",
+    "sha256": "fcc2f29d890af7f38e70d3c6ad09ff5d07eb4ea40dd5a3cb65322fe639e67f21",
+    "status": "DOWNLOADED",
+    "reviewIndex": 0,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "d6eee3109726c0b6",
+    "sourceSplit": "validation",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.5,
+          0.5,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-d663e4d4e1209a32cd7a86bd531cfe4a64d02ef889effd81d46038ba90e8ece8",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Mike Seyfang",
+    "landingURL": "https://www.flickr.com/photos/mikeblogs/9768003824",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/d6eee3109726c0b6.jpg",
+    "sha256": "7debe25b20af5698c8407f6aaf4377dde8cc6075899d8d7860dd357d549a62df",
+    "status": "DOWNLOADED",
+    "reviewIndex": 20,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "b6c4549a70684378",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.94227885,
+          0.5847826,
+          0.1154423,
+          0.04347820000000002
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-0666d3c1fae228e23cae740028b9330da3b6d8b9246c4812e42eca39e153facb",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "render craft",
+    "landingURL": "https://www.flickr.com/photos/rendercraft/16901869852",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/b6c4549a70684378.jpg",
+    "sha256": "703e8e3ed69216942827a7a253de0f9ae769dfa1a52ad907e3290a6693e0edde",
+    "status": "DOWNLOADED",
+    "reviewIndex": 29,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "e6ec25328efef10a",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-e56bd534a1593584075ff52ddb52bbaa29190287bf4ad3a310eab577a014fd25",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "woolennium",
+    "landingURL": "https://www.flickr.com/photos/woolennium/259476145",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/e6ec25328efef10a.jpg",
+    "sha256": "4bf598dd80f85774f7c8c430e70dd945008887b88a84fb5d3dc0251012c73574",
+    "status": "DOWNLOADED",
+    "reviewIndex": 8,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "fefd50f7323ff059",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.49843750000000003,
+          0.49479165,
+          0.834375,
+          0.9270833
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-05705c6e4cb4489c9e7f2cad50d2c127ea192650c336111f1f45e9631adb7a4c",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Akariin",
+    "landingURL": "https://www.flickr.com/photos/9379259@N07/2094144508",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/fefd50f7323ff059.jpg",
+    "sha256": "77ecd4ff7dc342496d72ad4726877bfa081e29b611011fef6c4c79ee30f525b3",
+    "status": "DOWNLOADED",
+    "reviewIndex": 33,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "701eaffd38f3bdcf",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-415889da936ebd9f10a2ffbd33cf9592d9bde5cc99c7b1eef015b674d358299e",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Parker Knight",
+    "landingURL": "https://www.flickr.com/photos/rocketboom/6086574590",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/701eaffd38f3bdcf.jpg",
+    "sha256": "4842d2e96b16b83c703b2e9bf61b4dc7aa37ee137c26500fb8e7f2bd10ade98e",
+    "status": "DOWNLOADED",
+    "reviewIndex": 10,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "77525ddb3b77cc02",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.49062500000000003,
+          0.53437499,
+          0.75625,
+          0.65208332
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-8c3a48010de5f7943697b001f1a28e1f576e5a935d11758824560cc30713fea6",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Vivilia .com",
+    "landingURL": "https://www.flickr.com/photos/vivilia/8246459883",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/77525ddb3b77cc02.jpg",
+    "sha256": "234556024a1b9fe034749a0abd5edb21e0c706f00fc022f1d074211515169568",
+    "status": "DOWNLOADED",
+    "reviewIndex": 50,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "4416c2f5a9b33f21",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-20625be9258a35ec78d4be33783ba1c6172ccf7ff90fc0fc1218bc6974843df8",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Bjoern G",
+    "landingURL": "https://www.flickr.com/photos/bghagen/10491698016",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/4416c2f5a9b33f21.jpg",
+    "sha256": "8e38d2d39c9a171f3363801d650c3c89f03d4d4bfb6cef4b2493cf2bef59f8e6",
+    "status": "DOWNLOADED",
+    "reviewIndex": 16,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "10c183f776fe5e73",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-05ddae40fa498d5ef73717e3e92921eed0fc1c26014e64d3c1945a2227cd3bc1",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "goblinbox_(queen_of_ad_hoc_bento)",
+    "landingURL": "https://www.flickr.com/photos/goblinbox/19086154108",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/10c183f776fe5e73.jpg",
+    "sha256": "b51265a6e5b103bea44245a96994d965e801c98d512df9f093b22c221dc67794",
+    "status": "DOWNLOADED",
+    "reviewIndex": 17,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "4601a75dd6e8e911",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-9603fe3e3f3c8a40c64a9603467b8ae8a418ff98fb98b4177e3a1ca415d9a3bd",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Marilee",
+    "landingURL": "https://www.flickr.com/photos/rigib/944908092",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/4601a75dd6e8e911.jpg",
+    "sha256": "7f2f61621b2e609b4a254f9bca24dbbf5f1209fdd7f7751ae97df7b8fa891fc2",
+    "status": "DOWNLOADED",
+    "reviewIndex": 22,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "be737c2761d21f30",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-fbc33c2bff63b95564844d51c425342b29861129fb3ef561d89a03478f3d6121",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "charles roderick",
+    "landingURL": "https://www.flickr.com/photos/documentation/7332524204",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/be737c2761d21f30.jpg",
+    "sha256": "367da5f5fb8338edf8d1620ceb33871e8db7855f5f5227a92f3a781e3f5f1171",
+    "status": "DOWNLOADED",
+    "reviewIndex": 23,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "2e54acad63b47b13",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.49924925,
+          0.4978261,
+          0.9984985,
+          0.9956522
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-d68443ff557b388e6c5aa6d408fd6e335957679f4eeb17804e388c2cdb38a3ca",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Alex Shultz",
+    "landingURL": "https://www.flickr.com/photos/tuba/40726797",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/2e54acad63b47b13.jpg",
+    "sha256": "2984ca3fc5577767df11aa3d7f432fd0a01187532e8a3182d0be491a41c28a97",
+    "status": "DOWNLOADED",
+    "reviewIndex": 76,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "9526a7f097f44677",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.49558175114999997,
+          0.525498895,
+          0.9823269777,
+          0.81596453
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-f4a0b223b859aca0a2a11228f26509a8d83627f0b397e657c6a39b0342d78d8b",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Ged Carroll",
+    "landingURL": "https://www.flickr.com/photos/renaissancechambara/2943023654",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/9526a7f097f44677.jpg",
+    "sha256": "ff64761be0d436ebed049c815628e098053b327f7fe8045e0cdd5f6081d5aeec",
+    "status": "DOWNLOADED",
+    "reviewIndex": 88,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "3eecc3ae67fdeec0",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-11f1956a320f6b6db37d7369bee1f0ef6262161adc6da512fb240fe4124af8e7",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Homini:)",
+    "landingURL": "https://www.flickr.com/photos/homini/6449650123",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/3eecc3ae67fdeec0.jpg",
+    "sha256": "c2ab14589d275307cbc3d0ac0a3956b44bd0effc25b4f445b14876f6c507e5d6",
+    "status": "DOWNLOADED",
+    "reviewIndex": 36,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "641bb4b2ff9611ff",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.48377580499999995,
+          0.49336281000000004,
+          0.09439524999999999,
+          0.12389378000000001
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-be4ff315c43ea38e17cc6de6a84464360c38b5ea6ce91e2258c39a655aff6fac",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "EG Focus",
+    "landingURL": "https://www.flickr.com/photos/egfocus/9089723477",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/641bb4b2ff9611ff.jpg",
+    "sha256": "5659a9bdbc29afa8cb93e39b3e2bd8b3220ec57d198be03addc1e6bf0483b044",
+    "status": "DOWNLOADED",
+    "reviewIndex": 101,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "7c4cc3b73b2b6281",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-322e02072e80a1901c27fa2347cc30d058946c36468a6f1df37da656ffc6b313",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Enric Martinez",
+    "landingURL": "https://www.flickr.com/photos/runlevel0/3278359201",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/7c4cc3b73b2b6281.jpg",
+    "sha256": "158046a7bcb97b9029ef08f8f47e9f3290f3fdd9ec49114037662dcd9baa747e",
+    "status": "DOWNLOADED",
+    "reviewIndex": 43,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "47ab0e73c33bdefd",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-d2f0ed3f0b7b2291e22af776068f37f65664f6bd737346d75501cad2d3146e33",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Thomas Kohler",
+    "landingURL": "https://www.flickr.com/photos/mecklenburg/14971974702",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/47ab0e73c33bdefd.jpg",
+    "sha256": "28ea0a83c6b8ee3888fce2df3d4c42678df8aa2a688b03315e3c226f8e565b0f",
+    "status": "DOWNLOADED",
+    "reviewIndex": 44,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "f7f4da25a4927cdd",
+    "sourceSplit": "validation",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.05154639,
+          0.538802675,
+          0.10309278,
+          0.11973395000000003
+        ]
+      },
+      {
+        "className": "sink",
+        "xywh": [
+          0.13843887500000002,
+          0.497782735,
+          0.12960235,
+          0.08647452999999994
+        ]
+      },
+      {
+        "className": "sink",
+        "xywh": [
+          0.8114875,
+          0.51108648,
+          0.12076580000000003,
+          0.08203991999999999
+        ]
+      },
+      {
+        "className": "sink",
+        "xywh": [
+          0.9263623000000001,
+          0.568736135,
+          0.14727539999999995,
+          0.12638581000000004
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-ee4351a15b9ac3a8de1d24dc1057e5e4624d7f00575c4decb446a2e25fc1172d",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "JBLM  MWR",
+    "landingURL": "https://www.flickr.com/photos/jblmmwr/9732025915",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/f7f4da25a4927cdd.jpg",
+    "sha256": "4e9c6f5160660379908d404b2108dac20eba0c7d5a63bfcf63b6fff0f69e9ef6",
+    "status": "DOWNLOADED",
+    "reviewIndex": 103,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "828e168f7a91384c",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-87384c9614d94ce9e17a3ab4a01e122bf5f16ab99c2a6a7078b0794e2f0d7647",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Julio Enriquez",
+    "landingURL": "https://www.flickr.com/photos/julioenriquez/464073744",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/828e168f7a91384c.jpg",
+    "sha256": "901071afc8750ded04b956b7cf997026fed6bff3be8054b42206b13c1c45f8c0",
+    "status": "DOWNLOADED",
+    "reviewIndex": 48,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "ac085b153d9f86f3",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.51979167,
+          0.2234375,
+          0.43541666000000007,
+          0.10312500000000002
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-3a1ee534b195b17cbd0fe8866bb6b9d402fca90e20a05258a7d20480aabcc4d2",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "yvetteSoler",
+    "landingURL": "https://www.flickr.com/photos/jesseyvette/12090800726",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/ac085b153d9f86f3.jpg",
+    "sha256": "6688f5ee665b34196dc106213be250cd71efaa7200ea41d97215d307adfda9f7",
+    "status": "DOWNLOADED",
+    "reviewIndex": 117,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "3942c5dc5c339fda",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.1379056,
+          0.881637175,
+          0.2758112,
+          0.22787615000000006
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-8d70424f93bfa339d791b2e08c06a7ee3a3ed2628a431aa01e3bdfab993f24e1",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "WEi WEi",
+    "landingURL": "https://www.flickr.com/photos/ulift/17097872092",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/3942c5dc5c339fda.jpg",
+    "sha256": "e957b26a226b5821b997bd34bb4edd4a2e7ad3ae3af29bc43a0fcb837c1f5700",
+    "status": "DOWNLOADED",
+    "reviewIndex": 122,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "1cfbb86fcc3f3888",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-15cf635d86a83c4eb269beeb808b8ddb553dabcb2c78cde2cb5a7d63d89152b8",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "ACC1Ó Competitivitat per l&#x27;Empresa",
+    "landingURL": "https://www.flickr.com/photos/l_anella/5987245736",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/1cfbb86fcc3f3888.jpg",
+    "sha256": "edf878387ff2862a32e4fd6dff862b40bf70445d4d26727a11c31337fb1f80e3",
+    "status": "DOWNLOADED",
+    "reviewIndex": 64,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "8f6975b5dff66a1c",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.528846154,
+          0.598011365,
+          0.942307692,
+          0.80397727
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-aa9fd853b63fdd51a546e095d3507b2a2c447907878333064f8c8660fa02b2d8",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Amic Hoteles Hotel Horizonte",
+    "landingURL": "https://www.flickr.com/photos/mallorca-hotels/8651171243",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/8f6975b5dff66a1c.jpg",
+    "sha256": "d1054d017ac43cf269db470ee1d08e8a67fd8ebfd80d2a4560a7973cd054951d",
+    "status": "DOWNLOADED",
+    "reviewIndex": 128,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "96b4003facffe2bf",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-37ff236300db42c228ccc915019c8417bd605af73c4883f448442f07e49e607a",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "KatherineBenfante",
+    "landingURL": "https://www.flickr.com/photos/65641351@N02/9396187745",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/96b4003facffe2bf.jpg",
+    "sha256": "641f78c79f944400630e6601b6371fde33a342d66fa75d5b4b2b96dce7c28849",
+    "status": "DOWNLOADED",
+    "reviewIndex": 67,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "6ee4f0408749f539",
+    "sourceSplit": "test",
+    "boxes": [
+      {
+        "className": "sink",
+        "xywh": [
+          0.578625935,
+          0.51602563,
+          0.20763352999999996,
+          0.08760686000000001
+        ]
+      }
+    ],
+    "negative": false,
+    "lineage": "oi-author-49686aad321d091c56ba3a9e4b0c16b0a7a1f1952dea0863ee014d17f3a5c794",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Prayitno / Thank you for (9 millions +) views",
+    "landingURL": "https://www.flickr.com/photos/prayitnophotography/8506147042",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/6ee4f0408749f539.jpg",
+    "sha256": "1a25ef9bd520ed7f21abdd2b891420e5671114ccaf21efe73322611b7c730ede",
+    "status": "DOWNLOADED",
+    "reviewIndex": 129,
+    "decision": "EXCLUDED",
+    "reason": "Ambiguous class/extent or depiction"
+  },
+  {
+    "id": "c625df190e5902fb",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-2d9ca67d75c5c54fcbf7c8a260856398af55b13ab577863dd96ed1a966aa7045",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "daveynin",
+    "landingURL": "https://www.flickr.com/photos/daveynin/7417096292",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/c625df190e5902fb.jpg",
+    "sha256": "a4d6bcf6a39b423770de5af21ed8ac6454b4b625131942e2ca19922543c9e6a6",
+    "status": "DOWNLOADED",
+    "reviewIndex": 68,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "2f3214c614af4aaa",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-381c69aac2f725f42c21f55bbe294696ee8ad4b1ebfb96e33c5c1bf8ef2f1bb2",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Per Åström",
+    "landingURL": "https://www.flickr.com/photos/perkovich/19736984419",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/2f3214c614af4aaa.jpg",
+    "sha256": "0122658797f8f9ccd3af8d3faac0d8c7e633026df909db410721fad76cc47d7b",
+    "status": "DOWNLOADED",
+    "reviewIndex": 70,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "ce9753b1cefc3d23",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-ab3e619f33211bfe7596205af8cce3dc4a7a3addfaf305ff9e168c911fb411e3",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "David Schwartz",
+    "landingURL": "https://www.flickr.com/photos/snabby/8484326972",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/ce9753b1cefc3d23.jpg",
+    "sha256": "c4c5130378df68d5a3c7a34679a591b6ab33a6855e32c328374319983dca0ba7",
+    "status": "DOWNLOADED",
+    "reviewIndex": 71,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "2995bebb788ad1ba",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-be12860d204ae83bb0a352e19919238ef8072d27168ddcc5efa2df7a1d2aefbb",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Andrew Kuchling",
+    "landingURL": "https://www.flickr.com/photos/akuchling/50362427",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/2995bebb788ad1ba.jpg",
+    "sha256": "04809a1e37977e19a5a8f027d4428cb3815e411f9ee1bc4e2c85e37d2002a2f6",
+    "status": "DOWNLOADED",
+    "reviewIndex": 74,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  },
+  {
+    "id": "bda16894696b1482",
+    "sourceSplit": "validation",
+    "boxes": [],
+    "negative": true,
+    "lineage": "oi-author-d2bf96a3e34c2baf7abcd24137501cd3ef295c14372d2f30b512e6a853dce3a2",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "Brandon Carson",
+    "landingURL": "https://www.flickr.com/photos/shemp65/5404583748",
+    "sourceId": "openimages-v7-sink",
+    "annotationReview": "Publisher human annotations; not agent-reviewed-all",
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/recovery/oi-sink-images/bda16894696b1482.jpg",
+    "sha256": "3d26e252867b123598ec34de59a83567078351791acdcb3c14b268495bc524d5",
+    "status": "DOWNLOADED",
+    "reviewIndex": 76,
+    "decision": "EXCLUDED",
+    "reason": "Target visible or absence uncertain"
+  }
+]

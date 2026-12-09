@@ -1,0 +1,192 @@
+{
+  "datasetReviewVersion": "3e5784b0ca068575f8ea92570a49278fe5dfec004f86ff50dd6976c6327fb858",
+  "newOrUpdatedPhaseCode": [
+    {
+      "path": "ai-service/training/detection/v2_commons_discovery.py",
+      "sha256": "ed0c67963e8d614d32aa3d728d4e2738cfceab38d0f3d763e931506fa84006fb"
+    },
+    {
+      "path": "ai-service/training/detection/v2_commons_recovery.py",
+      "sha256": "bd80d5c89baecb32281c3babf75f80a4e03128fd454f23baa7938fb62972800b"
+    },
+    {
+      "path": "ai-service/training/detection/business_metrics.py",
+      "sha256": "357c07ba679c625c96f7bec4683541a6855534b4ac0b6ed4cd5b540b92266d60"
+    },
+    {
+      "path": "ai-service/training/detection/hybrid_crop_review.py",
+      "sha256": "82ff13ced953dd7633e46c70352b605824ead35be861a3988624bf9880e484fc"
+    },
+    {
+      "path": "ai-service/training/detection/validation_business_bench.py",
+      "sha256": "74bc10dd84243db16578395bf7a90db48bc8be71039eb69ead4313688ea5bc3b"
+    },
+    {
+      "path": "ai-service/training/detection/v2_oi_recovery_batch.py",
+      "sha256": "22a10e8d71cd7cf1ac87505dd8e17a35a0eee6c9b9c4b1629060035861144382"
+    },
+    {
+      "path": "ai-service/training/detection/validation_resolution_probe.py",
+      "sha256": "b8cb72e9f9531e0a36564de6309049e42a38b9f75c00d8eccf7fdd8ed13d71cb"
+    },
+    {
+      "path": "ai-service/training/detection/v2_lvis_ac_recovery.py",
+      "sha256": "15140ff2dba2a6f27b7faa834889287bcd3c39e75cd93c6df51c5892b375e18a"
+    },
+    {
+      "path": "ai-service/training/detection/v2_quality_groups.py",
+      "sha256": "33ecfe74dad8b9e0aa6a50133deef9c9811b03bf07c149e5ad932e72072a61fd"
+    },
+    {
+      "path": "ai-service/training/detection/v2_quality_audit.py",
+      "sha256": "09ab99d50badc5550b320cc63a2040ed35b408f736d89713ea2a03cdd8bdedfe"
+    },
+    {
+      "path": "ai-service/training/detection/v2_rights_metadata.py",
+      "sha256": "b200f80b452a8567cc6047b15e674c3782a95f2fda1e125932f0b573e776e8f6"
+    },
+    {
+      "path": "ai-service/eval/test_v2_business_quality.py",
+      "sha256": "1b2e58291810986fc3b7da917b2035e8cc4d5248694889d06e3940b9d30e197f"
+    },
+    {
+      "path": "ai-service/eval/test_research_usage.py",
+      "sha256": "643dde13293515593216957a548db7ed9785ffa5fce7d8290ce3b90b392712b6"
+    }
+  ],
+  "phaseDataManifests": [
+    {
+      "path": ".detector-data/v2-recovery-20261206/commons-ac-subcategories.json",
+      "bytes": 1820,
+      "sha256": "df651db3fa8976098246d76750626913db19be967faab9ca1f6c5d96f9e6b5ce"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/commons-split-ac.json",
+      "bytes": 88334,
+      "sha256": "b800145193c7034861b033c95470f83b2b90198d71c4a6500600485af6288767"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/fresh-v4-reserved-candidates.json",
+      "bytes": 75335,
+      "sha256": "ba1133b86bd131a9b1d61e7818cec93895c952449859a4b73028cbbb1ff4bfbc"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/openverse-access-status.json",
+      "bytes": 45,
+      "sha256": "77b36e169802f7220f1be0e47526a422d862b30639822d590c741f541f1762d7"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/research-annotation-quarantine.json",
+      "bytes": 414991,
+      "sha256": "137492faef8200a0595a06047450c389a1d944dfe2d80cf10483aaa894c2e421"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/research-reviewed-subset-not-trainable.json",
+      "bytes": 20748,
+      "sha256": "53a7133a3136a5e9fc6923e64bf56ae511125698c56fea8e265b3e03a4589e80"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/research-rights-by-image.json",
+      "bytes": 1634627,
+      "sha256": "59124594e88e9c62384e77e3b717dc723691a7b4143af39ca2da4b76eef7057d"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/v2-research-review-preview.json",
+      "bytes": 5238410,
+      "sha256": "4a83491ed69c6506cf16ade0fa32231788817a0c8ede5409955bfeffc4554408"
+    },
+    {
+      "path": ".detector-data/v2-recovery-20261206/v2-review-preview.json",
+      "bytes": 3282079,
+      "sha256": "d98b719ba08e4a307662f843fc392235d9d4d76e52134e56c9553272983bbe3c"
+    }
+  ],
+  "phaseEvidenceFiles": [
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-ai-regression.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-business-quality-tests.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-code-quality.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-commons-discovery.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-commons-recovery.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-commons-recovery.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-controlled-experiment-strategy.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-dataset-recovery-summary.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-execution-inventory.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-existing-negative-review.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-final-execution-state.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-immutable-integrity.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-lvis-ac-recovery.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-lvis-ac-recovery.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-lvis-ac-research-recovery.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-lvis-ac-research-recovery.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-lvis-ac-research-screening.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-lvis-ac-screening.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-manual-corrections.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-negative-full-frame-adjudication.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-new-acquisition-summary.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-next-training-contract.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-oi-training-recovery.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-oi-training-recovery.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-oi-visual-screening.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-recovery-quality-audit.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-recovery-quality-audit.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-recovery-regression.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-research-manual-corrections.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-research-quality-audit.json",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-research-quality-audit.txt",
+    "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-special-source-review.json"
+  ],
+  "primaryUpdatedDocumentation": [
+    "docs/ai-object-detection-implementation/MASTER-IMPLEMENTATION-REPORT.md",
+    "docs/ai-object-detection-implementation/TASK-CHECKLIST.md",
+    "docs/ai-object-detection-implementation/recovery/FT-EXECUTION-TRACKER.md",
+    "docs/ai-object-detection-implementation/recovery/checkpoint.json",
+    "docs/ai-object-detection-implementation/recovery/HANDOVER-TO-CODEX.md",
+    "docs/ai-object-detection-implementation/recovery/RECOVERY-REPORT.md"
+  ],
+  "candidateAcquisitionSummary": "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-new-acquisition-summary.json",
+  "rawImageDirectories": {
+    ".detector-data/v2-recovery-20261206/lvis-ac-research-training/images": 83,
+    ".detector-data/v2-recovery-20261206/lvis-ac-training/images": 31,
+    ".detector-data/v2-recovery-20261206/openimages-training/images": 240
+  },
+  "inheritedUncommittedChangesPresent": true,
+  "scope": "Phase-specific inventory; existing workspace changes belong to earlier work and are not claimed here",
+  "committedPushedOrMerged": false,
+  "additionalAdjudicationImages": 5,
+  "originalDatasetWeightsOrCheckpointArtifactsOverwritten": false,
+  "efficientRecoveryPhase": {
+    "codeFiles": [
+      "ai-service/training/detection/v2_acceptance.py",
+      "ai-service/training/detection/annotation_assist.py",
+      "ai-service/eval/test_v2_acceptance.py"
+    ],
+    "evidenceFiles": [
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-acceptance-run.txt",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-acceptance-summary.json",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-ai-regression.txt",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-execution-verification.json",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-manual-review.json",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-quality-audit.json",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-regression.txt",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-rights-restoration.json",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-efficient-source-reassessment.json",
+      "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-annotation-assist-pilot.json"
+    ],
+    "reviewManifest": ".detector-data/v2-recovery-20261206/v2-adjudicated-e7be21356a03.json",
+    "acceptedManifest": ".detector-data/v2-recovery-20261206/accepted-images-2cef932cb809-e7be2135.json",
+    "rightsManifest": ".detector-data/v2-recovery-20261206/research-rights-e7be21356a03.json",
+    "overlayDirectory": ".detector-data/v2-recovery-20261206/efficient-review-overlays",
+    "pilotDirectory": ".detector-data/v2-recovery-20261206/annotation-assist-pilot",
+    "newRawImages": 0,
+    "documentationFiles": [
+      "docs/ai-object-detection-implementation/MASTER-IMPLEMENTATION-REPORT.md",
+      "docs/ai-object-detection-implementation/TASK-CHECKLIST.md",
+      "docs/ai-object-detection-implementation/16-limitations-and-blockers.md",
+      "docs/ai-object-detection-implementation/17-evidence-index.md",
+      "docs/ai-object-detection-implementation/recovery/FT-EXECUTION-TRACKER.md",
+      "docs/ai-object-detection-implementation/recovery/checkpoint.json",
+      "docs/ai-object-detection-implementation/recovery/HANDOVER-TO-CODEX.md",
+      "docs/ai-object-detection-implementation/recovery/RECOVERY-REPORT.md"
+    ]
+  }
+}

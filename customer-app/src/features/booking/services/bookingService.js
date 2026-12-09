@@ -23,6 +23,7 @@ export const bookingService = {
     try {
       const orderPayload = {
         serviceId: payload.serviceId,
+        targetId: payload.targetId,
         categoryId: payload.categoryId,
         imageUrl: payload.imageUrl,
         aiConfidence: payload.aiConfidence ?? undefined,

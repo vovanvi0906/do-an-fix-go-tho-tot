@@ -1,0 +1,279 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers&cmtitle=Category:Air_conditioners&cmtype=file&cmlimit=50",
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "contentLength": "1442",
+    "data": {
+      "batchcomplete": "",
+      "continue": {
+        "cmcontinue": "file|424545204452494e4b494e472057415445522046524f4d2041495220434f4e444954494f4e4552204f55544c45542c2047555247414f4e2e4a5047|148638463",
+        "continue": "-||"
+      },
+      "query": {
+        "categorymembers": [
+          {
+            "pageid": 81294571,
+            "ns": 6,
+            "title": "File:De-Klimaanlage.ogg"
+          },
+          {
+            "pageid": 57344950,
+            "ns": 6,
+            "title": "File:'Everybody knows who Sgt. Parker is' 130718-Z-RK751-005.jpg"
+          },
+          {
+            "pageid": 39652347,
+            "ns": 6,
+            "title": "File:'Everybody knows who Sgt. Parker is' 130718-Z-RK751-032.jpg"
+          },
+          {
+            "pageid": 176798541,
+            "ns": 6,
+            "title": "File:1 - niksun.jpg"
+          },
+          {
+            "pageid": 176800409,
+            "ns": 6,
+            "title": "File:11 - green.jpg"
+          },
+          {
+            "pageid": 176800820,
+            "ns": 6,
+            "title": "File:15 - general gold.jpg"
+          },
+          {
+            "pageid": 176800882,
+            "ns": 6,
+            "title": "File:16 - nexar.jpg"
+          },
+          {
+            "pageid": 176800958,
+            "ns": 6,
+            "title": "File:17 - zaneti.jpg"
+          },
+          {
+            "pageid": 176799539,
+            "ns": 6,
+            "title": "File:2 - renzo.jpg"
+          },
+          {
+            "pageid": 30210860,
+            "ns": 6,
+            "title": "File:20131205 Istanbul 294.jpg"
+          },
+          {
+            "pageid": 124713521,
+            "ns": 6,
+            "title": "File:2022 Shah cheragh terrorist attack2.jpg"
+          },
+          {
+            "pageid": 91954705,
+            "ns": 6,
+            "title": "File:206392834 - Flickr - yezi9713.jpg"
+          },
+          {
+            "pageid": 176799247,
+            "ns": 6,
+            "title": "File:3 - suzuki.jpg"
+          },
+          {
+            "pageid": 176799457,
+            "ns": 6,
+            "title": "File:4 - eletto.jpg"
+          },
+          {
+            "pageid": 176799399,
+            "ns": 6,
+            "title": "File:5 - pakshoma.jpg"
+          },
+          {
+            "pageid": 176799484,
+            "ns": 6,
+            "title": "File:6 - tcl.jpg"
+          },
+          {
+            "pageid": 176799989,
+            "ns": 6,
+            "title": "File:9 - iranradiator.jpg"
+          },
+          {
+            "pageid": 75275791,
+            "ns": 6,
+            "title": "File:A feral cat in Varna, December, 2018-6.jpg"
+          },
+          {
+            "pageid": 187688183,
+            "ns": 6,
+            "title": "File:A man`s hand holding a remote control adjusting air conditioner temperature at home.jpg"
+          },
+          {
+            "pageid": 8892338,
+            "ns": 6,
+            "title": "File:Abluftklappe au\u00dfen am Haus bei kontrollierter Hausbel\u00fcftung Kontrollierte Wohnrauml\u00fcftung IMG5231.JPG"
+          },
+          {
+            "pageid": 54982459,
+            "ns": 6,
+            "title": "File:Abluftsystem mit Zentralventilator und Au\u00dfenluftzufuhr durch Fenster und T\u00fcr\u00f6ffnungen.png"
+          },
+          {
+            "pageid": 200752696,
+            "ns": 6,
+            "title": "File:AC outdoor vent 26092036.jpg"
+          },
+          {
+            "pageid": 55252265,
+            "ns": 6,
+            "title": "File:Active Chilled Beam.jpg"
+          },
+          {
+            "pageid": 75700978,
+            "ns": 6,
+            "title": "File:Air con (4440908608).jpg"
+          },
+          {
+            "pageid": 187616243,
+            "ns": 6,
+            "title": "File:Air condition outdoors with blue sky in background.jpg"
+          },
+          {
+            "pageid": 37515758,
+            "ns": 6,
+            "title": "File:Air conditioner 14.jpg"
+          },
+          {
+            "pageid": 158259159,
+            "ns": 6,
+            "title": "File:Air conditioner 2.jpg"
+          },
+          {
+            "pageid": 158259187,
+            "ns": 6,
+            "title": "File:Air conditioner 3.jpg"
+          },
+          {
+            "pageid": 102810957,
+            "ns": 6,
+            "title": "File:Air Conditioner for a single room.jpg"
+          },
+          {
+            "pageid": 160076577,
+            "ns": 6,
+            "title": "File:Air Conditioner Hoses in Window (54273679109).jpg"
+          },
+          {
+            "pageid": 181383527,
+            "ns": 6,
+            "title": "File:Air Conditioner Robot Smiling (34994862).jpg"
+          },
+          {
+            "pageid": 198602445,
+            "ns": 6,
+            "title": "File:AIR CONDITIONER.jpg"
+          },
+          {
+            "pageid": 136069570,
+            "ns": 6,
+            "title": "File:Air Conditioners.jpg"
+          },
+          {
+            "pageid": 30247115,
+            "ns": 6,
+            "title": "File:Air Conditioning Equipment Move-In to high building.jpg"
+          },
+          {
+            "pageid": 196043372,
+            "ns": 6,
+            "title": "File:Air conditioning unit installed indoors with copper pipes and electrical connections visible from the rear side in a modern space.jpg"
+          },
+          {
+            "pageid": 188894092,
+            "ns": 6,
+            "title": "File:Air conditioning unit mounted on a wall with cooling pipe visible in a residential setting.jpg"
+          },
+          {
+            "pageid": 198129462,
+            "ns": 6,
+            "title": "File:Air conditioning unit placed outside a building on a warm day.jpg"
+          },
+          {
+            "pageid": 184839318,
+            "ns": 6,
+            "title": "File:Air conditioning units alley behind Boat Quay.jpg"
+          },
+          {
+            "pageid": 133642375,
+            "ns": 6,
+            "title": "File:Air conditioning units in Singapore (9336).jpg"
+          },
+          {
+            "pageid": 29525531,
+            "ns": 6,
+            "title": "File:Air Conditioning, Door, Electric Meters (7190324038).jpg"
+          },
+          {
+            "pageid": 62339516,
+            "ns": 6,
+            "title": "File:AirConditioner2.jpg"
+          },
+          {
+            "pageid": 71988049,
+            "ns": 6,
+            "title": "File:AirConditioner3.jpg"
+          },
+          {
+            "pageid": 71988050,
+            "ns": 6,
+            "title": "File:AirConditioner4.jpg"
+          },
+          {
+            "pageid": 112304061,
+            "ns": 6,
+            "title": "File:Aire acondicionado tipo Split.jpg"
+          },
+          {
+            "pageid": 112304062,
+            "ns": 6,
+            "title": "File:Aire acondicionado tipo split.jpg"
+          },
+          {
+            "pageid": 39726401,
+            "ns": 6,
+            "title": "File:Airmen build DVIDS267485.jpg"
+          },
+          {
+            "pageid": 17416840,
+            "ns": 6,
+            "title": "File:Amsterdam RAI METS 2011 (009).JPG"
+          },
+          {
+            "pageid": 17417300,
+            "ns": 6,
+            "title": "File:Amsterdam RAI METS 2011 (149).JPG"
+          },
+          {
+            "pageid": 17417305,
+            "ns": 6,
+            "title": "File:Amsterdam RAI METS 2011 (150).JPG"
+          },
+          {
+            "pageid": 148524309,
+            "ns": 6,
+            "title": "File:At Tenerife 2023 1633.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+    "errorType": "SSLError"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/2018_04/test/test-images-with-rotation.csv",
+    "status": 200,
+    "contentType": "text/csv",
+    "contentLength": "45227339"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "ai-tests.log": "67b459b90de91dbba0ba5ac54952cc64ba93c8a2302a3f178edfb4facbbe7c85",
+  "backend-tests.log": "a0f1176adce28f8a9d30bf98333bbde37e20c857f28d8ca72058d76f4580ed37",
+  "catalog-after-readonly.json": "8f1fd68521a27ae81f32b237088e3d452f86fc700d01afc59c548958277acc6d",
+  "catalog-readonly.json": "ccdb25eeb49caaa486884049aa5d62cfe8fef17c0c8ccba4d20791559b7153dd",
+  "customer-first.log": "8f2c4dde431815740c2726183c79188701a5edcc15b4169b41b8c6f14775f124",
+  "customer-tests-final.log": "6395b4f50ce8966f4547af4027251a6ab34735de9566e789a8e5ea45c48d8416",
+  "customer-tests.log": "a4736c8ace07e8a8bc57508d6c7afdcb3dbfe29f2a6c56c9065213a4cd4f3b0e",
+  "feedback-tests.log": "f6a9e9fe7013a1ca4e3fb7e60a947d2e67c81b342152878a8ce81a191f0c1fb0",
+  "final-verification.log": "8925192c08eb073dbc7a134ff700f317966671d7b54facaf5cf0c2ab33e715be",
+  "input-lock.json": "19cc8062333dfd16d83d608b425362a0c299f137eb05a9c20f905a36d68791b6",
+  "live-catalog-contract.json": "c322fe72ad713028d6103a64917fe092b0a9b34ad312ad9db28c10804b9dfe95",
+  "live-catalog-contract.log": "4d9aa390fe921aeba71e60f04230edf35e9540cc494c2fc2f27993e12fdb1fbb",
+  "live-inference.json": "d383c3d5ff4178c5c9789b47d259e88c4450a7d59a8e427346d2163df0a6d0bf",
+  "live-inference.log": "b23a3131f20da57a154c782c28601c8f174fc5f7648c9f274c8c38612a44cd65",
+  "model-registry.json": "276ba86a18107a31219d3c039a7f056e72a40b22e1cedc76e6ca6b33646e3494",
+  "results-summary.json": "29ca8d3381b6c5a8e90bc389197d1764705449ae3839bdb6c61320b5e055be7c",
+  "runtime-checks.json": "bd488c1290cc6e031ab557638c85ceb6d3ba07e46841bcd849b4838ab15a90e1",
+  "typecheck-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "typecheck-first.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ui-recheck.log": "a2098910b0228144a551948a40860523df02bde33904986680fbaf4894499949"
+}

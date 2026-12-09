@@ -1,0 +1,55 @@
+{
+  "className": "robot_vacuum",
+  "query": "robot vacuum",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Robot Vacuum Cleaner",
+      "url": "https://universe.roboflow.com/superfish-5k9sp/robot-vacuum-cleaner",
+      "type": "object-detection",
+      "classes": [
+        "glasses",
+        "mouse",
+        "wire",
+        "nail",
+        "plasticbag",
+        "stationery",
+        "thread"
+      ],
+      "classCount": 7,
+      "images": 106,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "POV Robot Vacuum",
+      "url": "https://universe.roboflow.com/giang-vlog/pov-robot-vacuum",
+      "type": "object-detection",
+      "classes": [
+        "DayDien",
+        "POV-Robot-Vacuum"
+      ],
+      "classCount": 2,
+      "images": 51,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "vacuum",
+      "url": "https://universe.roboflow.com/new-workspace-qlxde/vacuum",
+      "type": "object-detection",
+      "classes": [
+        "vacuum"
+      ],
+      "classCount": 1,
+      "images": 109,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

@@ -34,7 +34,7 @@ def load_targets_from_backend() -> Dict[str, Dict[str, Any]]:
                 data = resp.json()
                 for item in data:
                     slug = item.get("slug") or item.get("id")
-                    if not item.get("isActive", True):
+                    if not item.get("isActive", True) or (isinstance(item.get("category"), dict) and not item["category"].get("isActive", True)):
                         continue
                     targets_map[slug] = {
                         "id": item.get("id"),

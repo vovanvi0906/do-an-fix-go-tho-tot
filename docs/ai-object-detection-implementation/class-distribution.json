@@ -1,0 +1,12 @@
+{
+  "air_conditioner": {
+    "structuralUniquePositiveImages": 243,
+    "instances": 260,
+    "status": "SMOKE_ONLY"
+  },
+  "power_outlet": {
+    "structuralUniquePositiveImages": 11187,
+    "instances": 11189,
+    "status": "BLOCKED_REVIEW_LINEAGE_NEGATIVES"
+  }
+}

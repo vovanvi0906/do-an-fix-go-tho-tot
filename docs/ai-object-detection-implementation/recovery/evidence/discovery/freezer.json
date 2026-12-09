@@ -1,0 +1,51 @@
+{
+  "className": "freezer",
+  "query": "freezer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Freezer",
+      "url": "https://universe.roboflow.com/mpstme-wedcm/freezer",
+      "type": "object-detection",
+      "classes": [
+        "Border"
+      ],
+      "classCount": 1,
+      "images": 704,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Freezer-Detection",
+      "url": "https://universe.roboflow.com/chibbitts/freezer-detection",
+      "type": "object-detection",
+      "classes": [
+        "Hand",
+        "ice_cream_container"
+      ],
+      "classCount": 2,
+      "images": 202,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "none_od",
+      "url": "https://universe.roboflow.com/objectdetection-q3o0b/none_od",
+      "type": "object-detection",
+      "classes": [
+        "Boots-Cig-sunglass",
+        "cig",
+        "sunglass"
+      ],
+      "classCount": 3,
+      "images": 45,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

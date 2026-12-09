@@ -1,0 +1,12 @@
+{
+  "classesSurveyed": 76,
+  "searchQueriesWithHits": 76,
+  "classesWithSemanticallyMatchedCandidate": 57,
+  "statuses": {
+    "READY_FOR_REVIEW": 41,
+    "ONTOLOGY_AMBIGUOUS": 15,
+    "NO_DATA_FOUND": 15,
+    "ANNOTATION_INCOMPLETE": 4,
+    "PARTIAL_DATA": 1
+  }
+}

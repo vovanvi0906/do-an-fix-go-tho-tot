@@ -1,0 +1,17 @@
+{
+  "date_local": "2026-12-06",
+  "selected_source_files_checked": 291,
+  "selected_source_changes_since_snapshot": [],
+  "required_documents": 14,
+  "missing_documents": [],
+  "broken_local_links": [],
+  "new_git_status_entries_since_snapshot": [
+    "?? docs/faceid-current-audit/"
+  ],
+  "audit_writes_scope": "docs/faceid-current-audit only",
+  "database_accessed": false,
+  "migration_executed": false,
+  "real_person_data_collected": false,
+  "real_database_proof_issued": false,
+  "model_or_threshold_changed": false
+}

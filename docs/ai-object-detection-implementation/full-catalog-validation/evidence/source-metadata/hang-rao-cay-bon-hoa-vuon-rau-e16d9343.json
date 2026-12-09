@@ -1,0 +1,2127 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 18,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "41549647": {
+        "pageid": 41549647,
+        "ns": 6,
+        "title": "File:'Hemerocallis fulva' Daylily in a flower bed Gibberd Garden Essex England 01.JPG",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20371171,
+            "width": 5472,
+            "height": 3648,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG/960px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG/1280px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG/960px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG/1280px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_01.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41549647",
+            "sha1": "06fe619fc26cfa1e14e40e570ce1814be422f93f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-07-13 09:58:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "'Hemerocallis fulva' Daylily in a flower bed Gibberd Garden Essex England 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Hemerocallis fulva (cultivars)|Images with annotations|Photographs with aspect ratio of 3:2|Gibberd Garden|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Self-published work|Summer in Essex|Hedges in Essex|Shrubs in Essex|Flora of Essex in July|July 2015 in Essex|Photographs taken on 2015-07-11|Acabashi photos: flowers in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Mixed flowers in England|Flower beds in Essex|Flower gardens in Essex",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.792293",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.148695",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "'Hemerocallis fulva' Daylily in a flower bed at <a href=\"https://en.wikipedia.org/wiki/Gibberd_Garden\" class=\"extiw\" title=\"en:Gibberd Garden\">The Gibberd Garden</a>, in the <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow District</a> of <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-07-11 14:32:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing in any media, and requires the name of the creator (Acabashi), and a link to the content here. If you change, manipulate or add to the file, or use the file, or parts of it, within other works, on publication in any media you <b>must still</b> attribute the original file to the creator here and provide a link. In all cases you must add a follow-on Attribution-ShareAlike 4.0 International copyright, licensing and disclaimer notices indicating that any changes, additions and manipulation you made are freely available under Creative Commons licensing. \n</p>\n<b>Put simply</b>, you must not re-publish this file without attribution, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "41549824": {
+        "pageid": 41549824,
+        "ns": 6,
+        "title": "File:'Hemerocallis fulva' Daylily in a flower bed Gibberd Garden Essex England 02.JPG",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17382005,
+            "width": 5472,
+            "height": 3648,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG/960px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG/1280px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG/960px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG/1280px-%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%27Hemerocallis_fulva%27_Daylily_in_a_flower_bed_Gibberd_Garden_Essex_England_02.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41549824",
+            "sha1": "0fd2649a374bccd187d144e6a46dcb441b0c410c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-07-13 10:10:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "'Hemerocallis fulva' Daylily in a flower bed Gibberd Garden Essex England 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Hemerocallis fulva|Images with annotations|Photographs with aspect ratio of 3:2|Gibberd Garden|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Self-published work|Summer in Essex|Hedges in Essex|Shrubs in Essex|Flora of Essex in July|July 2015 in Essex|Photographs taken on 2015-07-11|Acabashi photos: flowers in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Mixed flowers in England|Flower beds in Essex|Flower gardens in Essex",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.792372",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.148827",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "'Hemerocallis fulva' Daylily in a flower bed at <a href=\"https://en.wikipedia.org/wiki/Gibberd_Garden\" class=\"extiw\" title=\"en:Gibberd Garden\">The Gibberd Garden</a>, in the <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow District</a> of <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England. <b>Software</b>: <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW file</a>  converted to JPEG with <a href=\"https://en.wikipedia.org/wiki/Canon_Inc.\" class=\"extiw\" title=\"en:Canon Inc.\"> Canon</a> <a href=\"https://en.wikipedia.org/wiki/Digital_Photo_Professional\" class=\"extiw\" title=\"en:Digital Photo Professional\">Digital Photo Professional</a>, and then spun and/or optimized and/or cropped with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-07-11 14:31:52",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing in any media, and requires the name of the creator (Acabashi), and a link to the content here. If you change, manipulate or add to the file, or use the file, or parts of it, within other works, on publication in any media you <b>must still</b> attribute the original file to the creator here and provide a link. In all cases you must add a follow-on Attribution-ShareAlike 4.0 International copyright, licensing and disclaimer notices indicating that any changes, additions and manipulation you made are freely available under Creative Commons licensing. \n</p>\n<b>Put simply</b>, you must not re-publish this file without attribution, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "42000007": {
+        "pageid": 42000007,
+        "ns": 6,
+        "title": "File:'The Row' Crow St garden and hedge Henham Essex England.jpg",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 18783867,
+            "width": 3648,
+            "height": 5472,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg/960px-%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg/1280px-%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg/960px-%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg/1280px-%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%27The_Row%27_Crow_St_garden_and_hedge_Henham_Essex_England.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42000007",
+            "sha1": "459838fc43a3df8678d2f1d1615637fe36cc3ebb",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-01 10:01:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "'The Row' Crow St garden and hedge Henham Essex England",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Photographs with aspect ratio of 2:3|Self-published work|Summer flowers|Summer in Essex|Flowers in Essex|Vernacular architecture of Essex|Flora of Essex in July|Plants in summer|July 2015 in Essex|Photographs taken on 2015-07-18|Acabashi photos: flowers in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Mixed flowers in England|Hedges in Henham|Thatched cottages in Henham|White houses in Henham|Private gardens in Henham|Flower beds in Henham|The Row, Henham|Cottage gardens in Henham",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.933373",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.248680",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cottage garden with hedge at the west of 'The Row', off Crow Street, at <a href=\"https://en.wikipedia.org/wiki/Henham\" class=\"extiw\" title=\"en:Henham\">Henham</a>, in <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England.<br><b>Software</b>: <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW file</a> lens-corrected, optimized and converted to JPEG with <a href=\"https://en.wikipedia.org/wiki/DxO_OpticsPro\" class=\"extiw\" title=\"en:DxO OpticsPro\">DxO OpticsPro 10 Elite</a>, and likely further optimized and/or cropped and/or spun with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-07-18 14:04:21",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"clear:both; border:1px solid #999999; margin:1em 0.8em; padding:0.5em 0.8em; background-color: var(--background-color-base, #fff); color: inherit; font-size: 100%;\">\n<p><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:CCBYSA_yellow.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/29/CCBYSA_yellow.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"87\" height=\"35\" class=\"mw-file-element\" data-file-width=\"87\" data-file-height=\"35\"></a></span>\n</p><p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Please note that although this file is <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">freely licenced</a> it is <b>not in the <a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"en:Public domain\">public domain</a></b>, and might have specific <b>exclusion</b> for use in <b>social media</b>.\n</p><p>Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing this image in <b>any</b> media, and requires the name of the creator (<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>), and a link to the content here if web based, or written accreditation if not web based. If you change, manipulate or add to any resolution of the file, or use the file or parts of it within other works, on publication in any media you <b>must still</b> credit the creator here as described above for this original image used, and must detail the changes you made. In all cases you must also add follow-on <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> copyright license and disclaimer notices. You must state that your variation is freely available under this same level Creative Commons license, and that any follow-on publishing by others, with or without their further changes as above, must add the same licensing statement, and attribution referral to the original image here.\n</p><p><b>Put simply</b>, you must not re-publish this file without attribution and Creative Commons license, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation or composite.\n</p><p><b>Online attribution</b>: Image © <a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>; <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/4.0/legalcode\">Creative Commons CC-BY-SA 4.0</a>; Source: <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>\n</p><p><b>Print attribution</b>: Image © Acabashi, Creative Commons CC-BY-SA 4.0, Wikimedia Commons\n</p>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "41542300": {
+        "pageid": 41542300,
+        "ns": 6,
+        "title": "File:A flower bed Gibberd Garden Essex England 01.JPG",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 18309424,
+            "width": 5472,
+            "height": 3432,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_flower_bed_Gibberd_Garden_Essex_England_01.JPG/960px-A_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 401,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_flower_bed_Gibberd_Garden_Essex_England_01.JPG/1280px-A_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_flower_bed_Gibberd_Garden_Essex_England_01.JPG/960px-A_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 401,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_flower_bed_Gibberd_Garden_Essex_England_01.JPG/1280px-A_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/A_flower_bed_Gibberd_Garden_Essex_England_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_flower_bed_Gibberd_Garden_Essex_England_01.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41542300",
+            "sha1": "dc22073478de3b303fe5bd3a2e72a960ba345f43",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-07-12 23:55:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "A flower bed Gibberd Garden Essex England 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs with aspect ratio of 3:2|Gibberd Garden|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Self-published work|Summer in Essex|Hedges in Essex|Shrubs in Essex|Flora of Essex in July|July 2015 in Essex|Brick walls in Essex|Photographs taken on 2015-07-11|Lawns in Essex|Garden flowers|Acabashi photos: flowers in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Mixed flowers in England|Grass in Essex|Flower beds in Essex",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.791842",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.148837",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A hedge-backed lawn flower and shrub bed, and brick wall, at <a href=\"https://en.wikipedia.org/wiki/Gibberd_Garden\" class=\"extiw\" title=\"en:Gibberd Garden\">The Gibberd Garden</a>, in the <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow District</a> of <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-07-11 14:18:15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing in any media, and requires the name of the creator (Acabashi), and a link to the content here. If you change, manipulate or add to the file, or use the file, or parts of it, within other works, on publication in any media you <b>must still</b> attribute the original file to the creator here and provide a link. In all cases you must add a follow-on Attribution-ShareAlike 4.0 International copyright, licensing and disclaimer notices indicating that any changes, additions and manipulation you made are freely available under Creative Commons licensing. \n</p>\n<b>Put simply</b>, you must not re-publish this file without attribution, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "41542156": {
+        "pageid": 41542156,
+        "ns": 6,
+        "title": "File:A flower bed and lawn Gibberd Garden Essex England.JPG",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17072120,
+            "width": 5472,
+            "height": 3232,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG/960px-A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 378,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG/1280px-A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG/960px-A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 378,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG/1280px-A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41542156",
+            "sha1": "807e514c3630099727df189655ab98b86147b35d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-07-12 23:41:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "A flower bed and lawn Gibberd Garden Essex England",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Houses in Essex|Gibberd Garden|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Self-published work|Summer in Essex|Trees in Essex|Hedges in Essex|Tiled roofs in Essex|Shrubs in Essex|Flora of Essex in July|July 2015 in Essex|Photographs taken on 2015-07-11|Lawns in Essex|Acabashi photos: flowers in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Grass in Essex|Flower beds in Essex",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.792423",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.148803",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A lawn with flower and shrub bed, backed by trees, shrub hedge, and a tile-roofed building at <a href=\"https://en.wikipedia.org/wiki/Gibberd_Garden\" class=\"extiw\" title=\"en:Gibberd Garden\">The Gibberd Garden</a>, in the <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow District</a> of <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-07-11 14:31:05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing in any media, and requires the name of the creator (Acabashi), and a link to the content here. If you change, manipulate or add to the file, or use the file, or parts of it, within other works, on publication in any media you <b>must still</b> attribute the original file to the creator here and provide a link. In all cases you must add a follow-on Attribution-ShareAlike 4.0 International copyright, licensing and disclaimer notices indicating that any changes, additions and manipulation you made are freely available under Creative Commons licensing. \n</p>\n<b>Put simply</b>, you must not re-publish this file without attribution, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "140525949": {
+        "pageid": 140525949,
+        "ns": 6,
+        "title": "File:Annie L. Pressland Rhododendron Garden lawn hedging trees flower border J Salmon postcard.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 702641,
+            "width": 559,
+            "height": 832,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Annie_L._Pressland_Rhododendron_Garden_lawn_hedging_trees_flower_border_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 953,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Annie_L._Pressland_Rhododendron_Garden_lawn_hedging_trees_flower_border_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 953
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Annie_L._Pressland_Rhododendron_Garden_lawn_hedging_trees_flower_border_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annie_L._Pressland_Rhododendron_Garden_lawn_hedging_trees_flower_border_J_Salmon_postcard.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/140525949",
+            "sha1": "3dbab0c7f83f188044498254393167be9f073330",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-10 11:10:05",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annie L. Pressland Rhododendron Garden lawn hedging trees flower border J Salmon postcard",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Paintings of gardens|PD-Art (PD-old-auto-expired)|Rhododendron in art|PD-old-80-expired|Flower beds in England|Hedges in England|CC-PD-Mark|Pink flowers in art|Red flowers in art|White flowers in art|20th-century paintings with flowers|20th-century watercolor paintings from the United Kingdom|Annie L. Pressland images uploaded by Acabashi|Garden beds in England|Annie L. Pressland|Lawns in art|Coloured postcards of England|Postcards published by J Salmon Ltd",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Annie L. Pressland watercolour of a garden with rhododendron border, lawn, trees and hedging, printed by <a href=\"https://en.wikipedia.org/wiki/J_Salmon_Ltd\" class=\"extiw\" title=\"en:J Salmon Ltd\">J Salmon</a>.<br><b>Annie Louisa Pressland</b> (1862-1933), was a  painter who studied at the <a href=\"https://en.wikipedia.org/wiki/Slade_School_of_Fine_Art\" class=\"extiw\" title=\"en:Slade School of Fine Art\">Slade School of Fine Art</a>, and exhibited between 1892 and 1923 at the <a href=\"https://en.wikipedia.org/wiki/Society_of_Women_Artists\" class=\"extiw\" title=\"en:Society of Women Artists\">Society of Women Artists</a>, the <a href=\"https://en.wikipedia.org/wiki/Royal_Institute_of_Painters_in_Water_Colours\" class=\"extiw\" title=\"en:Royal Institute of Painters in Water Colours\">Royal Institute of Painters in Water Colours</a>, at Birmingham, the London Salon, The Walker Art Gallery in Liverpool, and Manchester City Art Gallery. A theme of her work, under commissions, was private gardens. She designed posters for the Underground Group in 1913, which are held in the collection of the <a href=\"https://en.wikipedia.org/wiki/London_Transport_Museum\" class=\"extiw\" title=\"en:London Transport Museum\">London Transport Museum</a>. Her floral images have also been adapted for postcards and printed on Royal Worcester porcelain. Professionally she was often referred to as 'Miss Pressland'. Born on 2 July 1862 at <a href=\"https://en.wikipedia.org/wiki/Brighton,_East_Sussex\" class=\"extiw\" title=\"en:Brighton, East Sussex\">Brighton</a>, she died on 23 March 1933 at <a href=\"https://en.wikipedia.org/wiki/East_Grinstead\" class=\"extiw\" title=\"en:East Grinstead\">East Grinstead</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1900-1910",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "J Salmon postcard",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q131864049\" class=\"extiw\" title=\"d:Q131864049\"><span title=\"British artist\">Annie Pressland</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "140525961": {
+        "pageid": 140525961,
+        "ns": 6,
+        "title": "File:Annie L. Pressland St Botolph's Sevenoaks Garden with path and flowers J Salmon postcard.jpg",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1053158,
+            "width": 1047,
+            "height": 612,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg/960px-Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 374,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/1/13/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg/960px-Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 374,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/1/13/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_and_flowers_J_Salmon_postcard.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/140525961",
+            "sha1": "dd71544c88f77fe4740e1e813c810be4d15fdcc1",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-10 11:10:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annie L. Pressland St Botolph's Sevenoaks Garden with path and flowers J Salmon postcard",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Paintings of gardens|PD-Art (PD-old-auto-expired)|PD-old-80-expired|Hedges in Kent|CC-PD-Mark|20th-century paintings with flowers|20th-century watercolor paintings from the United Kingdom|Paths in art|Annie L. Pressland images uploaded by Acabashi|Garden beds in England|Annie L. Pressland|Coloured postcards of England|Garden paths in Kent|Flower beds in Kent|Sevenoaks in art|Postcards published by J Salmon Ltd",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Annie L. Pressland watercolour of a garden path through flowers borders and hedging at St Botolph's in Sevenoaks, Kent, printed by <a href=\"https://en.wikipedia.org/wiki/J_Salmon_Ltd\" class=\"extiw\" title=\"en:J Salmon Ltd\">J Salmon</a>.<br><b>Annie Louisa Pressland</b> (1862-1933), was a  painter who studied at the <a href=\"https://en.wikipedia.org/wiki/Slade_School_of_Fine_Art\" class=\"extiw\" title=\"en:Slade School of Fine Art\">Slade School of Fine Art</a>, and exhibited between 1892 and 1923 at the <a href=\"https://en.wikipedia.org/wiki/Society_of_Women_Artists\" class=\"extiw\" title=\"en:Society of Women Artists\">Society of Women Artists</a>, the <a href=\"https://en.wikipedia.org/wiki/Royal_Institute_of_Painters_in_Water_Colours\" class=\"extiw\" title=\"en:Royal Institute of Painters in Water Colours\">Royal Institute of Painters in Water Colours</a>, at Birmingham, the London Salon, The Walker Art Gallery in Liverpool, and Manchester City Art Gallery. A theme of her work, under commissions, was private gardens. She designed posters for the Underground Group in 1913, which are held in the collection of the <a href=\"https://en.wikipedia.org/wiki/London_Transport_Museum\" class=\"extiw\" title=\"en:London Transport Museum\">London Transport Museum</a>. Her floral images have also been adapted for postcards and printed on Royal Worcester porcelain. Professionally she was often referred to as 'Miss Pressland'. Born on 2 July 1862 at <a href=\"https://en.wikipedia.org/wiki/Brighton,_East_Sussex\" class=\"extiw\" title=\"en:Brighton, East Sussex\">Brighton</a>, she died on 23 March 1933 at <a href=\"https://en.wikipedia.org/wiki/East_Grinstead\" class=\"extiw\" title=\"en:East Grinstead\">East Grinstead</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1900-1910",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "J Salmon postcard",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q131864049\" class=\"extiw\" title=\"d:Q131864049\"><span title=\"British artist\">Annie Pressland</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "140525963": {
+        "pageid": 140525963,
+        "ns": 6,
+        "title": "File:Annie L. Pressland St Botolph's Sevenoaks Garden with path lawn birdbath sundial and flower borders J Salmon postcard.jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1045569,
+            "width": 982,
+            "height": 617,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg/960px-Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 402,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/23/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg/960px-Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 402,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/23/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annie_L._Pressland_St_Botolph%27s_Sevenoaks_Garden_with_path_lawn_birdbath_sundial_and_flower_borders_J_Salmon_postcard.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/140525963",
+            "sha1": "8d3bf9136b2d4de244f7bef6fa729801af4c10b5",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-10 11:10:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annie L. Pressland St Botolph's Sevenoaks Garden with path lawn birdbath sundial and flower borders J Salmon postcard",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Paintings of gardens|PD-Art (PD-old-auto-expired)|Garden and park stairs|PD-old-80-expired|CC-PD-Mark|20th-century paintings with flowers|20th-century watercolor paintings from the United Kingdom|Annie L. Pressland images uploaded by Acabashi|Garden beds in England|Annie L. Pressland|Lawns in art|Coloured postcards of England|Flower beds in Kent|Sevenoaks in art|Bird baths in Kent|Postcards published by J Salmon Ltd",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Annie L. Pressland watercolour of a garden with flowers borders, hedging, garden steps and bird bath at St Botolph's in Sevenoaks, Kent, printed by <a href=\"https://en.wikipedia.org/wiki/J_Salmon_Ltd\" class=\"extiw\" title=\"en:J Salmon Ltd\">J Salmon</a>.<br><b>Annie Louisa Pressland</b> (1862-1933), was a  painter who studied at the <a href=\"https://en.wikipedia.org/wiki/Slade_School_of_Fine_Art\" class=\"extiw\" title=\"en:Slade School of Fine Art\">Slade School of Fine Art</a>, and exhibited between 1892 and 1923 at the <a href=\"https://en.wikipedia.org/wiki/Society_of_Women_Artists\" class=\"extiw\" title=\"en:Society of Women Artists\">Society of Women Artists</a>, the <a href=\"https://en.wikipedia.org/wiki/Royal_Institute_of_Painters_in_Water_Colours\" class=\"extiw\" title=\"en:Royal Institute of Painters in Water Colours\">Royal Institute of Painters in Water Colours</a>, at Birmingham, the London Salon, The Walker Art Gallery in Liverpool, and Manchester City Art Gallery. A theme of her work, under commissions, was private gardens. She designed posters for the Underground Group in 1913, which are held in the collection of the <a href=\"https://en.wikipedia.org/wiki/London_Transport_Museum\" class=\"extiw\" title=\"en:London Transport Museum\">London Transport Museum</a>. Her floral images have also been adapted for postcards and printed on Royal Worcester porcelain. Professionally she was often referred to as 'Miss Pressland'. Born on 2 July 1862 at <a href=\"https://en.wikipedia.org/wiki/Brighton,_East_Sussex\" class=\"extiw\" title=\"en:Brighton, East Sussex\">Brighton</a>, she died on 23 March 1933 at <a href=\"https://en.wikipedia.org/wiki/East_Grinstead\" class=\"extiw\" title=\"en:East Grinstead\">East Grinstead</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1900-1910",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "J Salmon postcard",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q131864049\" class=\"extiw\" title=\"d:Q131864049\"><span title=\"British artist\">Annie Pressland</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "140208784": {
+        "pageid": 140208784,
+        "ns": 6,
+        "title": "File:Annie L. Pressland garden with sundial, borders and hedging J Salmon postcard.jpg",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1236910,
+            "width": 1047,
+            "height": 727,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg/960px-Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 444,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/da/Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg/960px-Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 444,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/da/Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Annie_L._Pressland_garden_with_sundial%2C_borders_and_hedging_J_Salmon_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annie_L._Pressland_garden_with_sundial,_borders_and_hedging_J_Salmon_postcard.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/140208784",
+            "sha1": "5bbaab872ffee17ead1d62b6f264650cb201460d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-06 10:57:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annie L. Pressland garden with sundial, borders and hedging J Salmon postcard",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with annotations|Paintings of gardens|PD-Art (PD-old-auto-expired)|PD-old-80-expired|Flower beds in England|CC-PD-Mark|20th-century paintings with flowers|Garden and park stairs in the United Kingdom|20th-century watercolor paintings from the United Kingdom|Paths in art|Delphinium in art|Garden paths in England|Annie L. Pressland images uploaded by Acabashi|Garden beds in England|Annie L. Pressland|Sundials in art|Coloured postcards of England|Postcards published by J Salmon Ltd|Garden paths in the United Kingdom in art",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Annie L. Pressland watercolour of a garden with sundial, borders and hedging, printed by <a href=\"https://en.wikipedia.org/wiki/J_Salmon_Ltd\" class=\"extiw\" title=\"en:J Salmon Ltd\">J Salmon</a>.<br><b>Annie Louisa Pressland</b> (1862-1933), was a  painter who studied at the <a href=\"https://en.wikipedia.org/wiki/Slade_School_of_Fine_Art\" class=\"extiw\" title=\"en:Slade School of Fine Art\">Slade School of Fine Art</a>, and exhibited between 1892 and 1923 at the <a href=\"https://en.wikipedia.org/wiki/Society_of_Women_Artists\" class=\"extiw\" title=\"en:Society of Women Artists\">Society of Women Artists</a>, the <a href=\"https://en.wikipedia.org/wiki/Royal_Institute_of_Painters_in_Water_Colours\" class=\"extiw\" title=\"en:Royal Institute of Painters in Water Colours\">Royal Institute of Painters in Water Colours</a>, at Birmingham, the London Salon, The Walker Art Gallery in Liverpool, and Manchester City Art Gallery. A theme of her work, under commissions, was private gardens. She designed posters for the Underground Group in 1913, which are held in the collection of the <a href=\"https://en.wikipedia.org/wiki/London_Transport_Museum\" class=\"extiw\" title=\"en:London Transport Museum\">London Transport Museum</a>. Her floral images have also been adapted for postcards and printed on Royal Worcester porcelain. Professionally she was often referred to as 'Miss Pressland'. Born on 2 July 1862 at <a href=\"https://en.wikipedia.org/wiki/Brighton,_East_Sussex\" class=\"extiw\" title=\"en:Brighton, East Sussex\">Brighton</a>, she died on 23 March 1933 at <a href=\"https://en.wikipedia.org/wiki/East_Grinstead\" class=\"extiw\" title=\"en:East Grinstead\">East Grinstead</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1900-1910",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "J Salmon postcard",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q131864049\" class=\"extiw\" title=\"d:Q131864049\"><span title=\"British artist\">Annie Pressland</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "43440406": {
+        "pageid": 43440406,
+        "ns": 6,
+        "title": "File:Border hedge and flowers Capel Manor College Gardens Enfield London England 1.jpg",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 33416175,
+            "width": 5472,
+            "height": 3648,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg/960px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg/1280px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg/960px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg/1280px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_1.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/43440406",
+            "sha1": "0061a0f711a172098e5a7d1898deb3ae5c14f399",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-20 16:19:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Border hedge and flowers Capel Manor College Gardens Enfield London England 1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with annotations|Photographs with aspect ratio of 3:2|Capel Manor College and Gardens|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Self-published work|Summer flowers|London photographs taken on 2015-09-01|Summer in London|Hedges in London|Flora of London in September|2015 in the London Borough of Enfield|Flowers in the London Borough of Enfield|Broderies in the United Kingdom|Garden flowers|Acabashi photos: flowers in London|Files with coordinates missing SDC location of creation (51° N, 1° W)|Parterres in England|Acabashi photos:Capel Manor Gardens|London photos taken with Canon EOS 6D|Flower beds in London",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.681485",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-0.054833",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Border ornamental hedging and flowers at <a href=\"https://en.wikipedia.org/wiki/Capel_Manor_College\" class=\"extiw\" title=\"en:Capel Manor College\">Capel Manor College and Gardens</a>, <a href=\"https://en.wikipedia.org/wiki/Bulls_Cross\" class=\"extiw\" title=\"en:Bulls Cross\">Bulls Cross</a>, <a href=\"https://en.wikipedia.org/wiki/London_Borough_of_Enfield\" class=\"extiw\" title=\"en:London Borough of Enfield\">Enfield</a>, <a href=\"https://en.wikipedia.org/wiki/London\" class=\"extiw\" title=\"en:London\">London</a>, England.<br><b>Software</b>: <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW file</a> lens-corrected, optimized and converted to JPEG with <a href=\"https://en.wikipedia.org/wiki/DxO_OpticsPro\" class=\"extiw\" title=\"en:DxO OpticsPro\">DxO OpticsPro 10 Elite</a>, and likely further optimized and/or cropped and/or spun with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-09-01 14:34:54",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"clear:both; border:1px solid #999999; margin:1em 0.8em; padding:0.5em 0.8em; background-color: var(--background-color-base, #fff); color: inherit; font-size: 100%;\">\n<p><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:CCBYSA_yellow.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/29/CCBYSA_yellow.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"87\" height=\"35\" class=\"mw-file-element\" data-file-width=\"87\" data-file-height=\"35\"></a></span>\n</p><p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Please note that although this file is <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">freely licenced</a> it is <b>not in the <a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"en:Public domain\">public domain</a></b>, and might have specific <b>exclusion</b> for use in <b>social media</b>.\n</p><p>Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing this image in <b>any</b> media, and requires the name of the creator (<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>), and a link to the content here if web based, or written accreditation if not web based. If you change, manipulate or add to any resolution of the file, or use the file or parts of it within other works, on publication in any media you <b>must still</b> credit the creator here as described above for this original image used, and must detail the changes you made. In all cases you must also add follow-on <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> copyright license and disclaimer notices. You must state that your variation is freely available under this same level Creative Commons license, and that any follow-on publishing by others, with or without their further changes as above, must add the same licensing statement, and attribution referral to the original image here.\n</p><p><b>Put simply</b>, you must not re-publish this file without attribution and Creative Commons license, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation or composite.\n</p><p><b>Online attribution</b>: Image © <a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>; <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/4.0/legalcode\">Creative Commons CC-BY-SA 4.0</a>; Source: <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>\n</p><p><b>Print attribution</b>: Image © Acabashi, Creative Commons CC-BY-SA 4.0, Wikimedia Commons\n</p>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "43441158": {
+        "pageid": 43441158,
+        "ns": 6,
+        "title": "File:Border hedge and flowers Capel Manor College Gardens Enfield London England 2.jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 28628093,
+            "width": 5472,
+            "height": 3648,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg/960px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg/1280px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg/960px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg/1280px-Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Border_hedge_and_flowers_Capel_Manor_College_Gardens_Enfield_London_England_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/43441158",
+            "sha1": "8ffaa6e88481cf9141e2ba8c807d3176292ef02f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-20 16:40:55",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Border hedge and flowers Capel Manor College Gardens Enfield London England 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with annotations|Photographs with aspect ratio of 3:2|Capel Manor College and Gardens|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Self-published work|Summer flowers|London photographs taken on 2015-09-01|Summer in London|Hedges in London|Flora of London in September|2015 in the London Borough of Enfield|Flowers in the London Borough of Enfield|Broderies in the United Kingdom|Garden flowers|Acabashi photos: flowers in London|Files with coordinates missing SDC location of creation (51° N, 1° W)|Parterres in England|Acabashi photos:Capel Manor Gardens|London photos taken with Canon EOS 6D|Flower beds in London",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.681463",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-0.054893",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Border ornamental hedging and flowers at <a href=\"https://en.wikipedia.org/wiki/Capel_Manor_College\" class=\"extiw\" title=\"en:Capel Manor College\">Capel Manor College and Gardens</a>, <a href=\"https://en.wikipedia.org/wiki/Bulls_Cross\" class=\"extiw\" title=\"en:Bulls Cross\">Bulls Cross</a>, <a href=\"https://en.wikipedia.org/wiki/London_Borough_of_Enfield\" class=\"extiw\" title=\"en:London Borough of Enfield\">Enfield</a>, <a href=\"https://en.wikipedia.org/wiki/London\" class=\"extiw\" title=\"en:London\">London</a>, England.<br><b>Software</b>: <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW file</a> lens-corrected, optimized and converted to JPEG with <a href=\"https://en.wikipedia.org/wiki/DxO_OpticsPro\" class=\"extiw\" title=\"en:DxO OpticsPro\">DxO OpticsPro 10 Elite</a>, and likely further optimized and/or cropped and/or spun with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-09-01 14:35:17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"clear:both; border:1px solid #999999; margin:1em 0.8em; padding:0.5em 0.8em; background-color: var(--background-color-base, #fff); color: inherit; font-size: 100%;\">\n<p><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:CCBYSA_yellow.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/29/CCBYSA_yellow.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"87\" height=\"35\" class=\"mw-file-element\" data-file-width=\"87\" data-file-height=\"35\"></a></span>\n</p><p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Please note that although this file is <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">freely licenced</a> it is <b>not in the <a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"en:Public domain\">public domain</a></b>, and might have specific <b>exclusion</b> for use in <b>social media</b>.\n</p><p>Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing this image in <b>any</b> media, and requires the name of the creator (<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>), and a link to the content here if web based, or written accreditation if not web based. If you change, manipulate or add to any resolution of the file, or use the file or parts of it within other works, on publication in any media you <b>must still</b> credit the creator here as described above for this original image used, and must detail the changes you made. In all cases you must also add follow-on <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> copyright license and disclaimer notices. You must state that your variation is freely available under this same level Creative Commons license, and that any follow-on publishing by others, with or without their further changes as above, must add the same licensing statement, and attribution referral to the original image here.\n</p><p><b>Put simply</b>, you must not re-publish this file without attribution and Creative Commons license, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation or composite.\n</p><p><b>Online attribution</b>: Image © <a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>; <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/4.0/legalcode\">Creative Commons CC-BY-SA 4.0</a>; Source: <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>\n</p><p><b>Print attribution</b>: Image © Acabashi, Creative Commons CC-BY-SA 4.0, Wikimedia Commons\n</p>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "43636032": {
+        "pageid": 43636032,
+        "ns": 6,
+        "title": "File:Capel-Manor-College-Gardens hedge shrub border.jpg",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 28364750,
+            "width": 3648,
+            "height": 5472,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Capel-Manor-College-Gardens_hedge_shrub_border.jpg/960px-Capel-Manor-College-Gardens_hedge_shrub_border.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Capel-Manor-College-Gardens_hedge_shrub_border.jpg/1280px-Capel-Manor-College-Gardens_hedge_shrub_border.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Capel-Manor-College-Gardens_hedge_shrub_border.jpg/960px-Capel-Manor-College-Gardens_hedge_shrub_border.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Capel-Manor-College-Gardens_hedge_shrub_border.jpg/1280px-Capel-Manor-College-Gardens_hedge_shrub_border.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Capel-Manor-College-Gardens_hedge_shrub_border.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Capel-Manor-College-Gardens_hedge_shrub_border.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/43636032",
+            "sha1": "6f29389118673b3584a74e92fb04f1068ef44755",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-25 14:54:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Capel-Manor-College-Gardens hedge shrub border",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with annotations|Ornamental trees|Capel Manor College and Gardens|Taken with Canon EOS 6D and Canon EF 24-105mm F4L IS USM|Photographs with aspect ratio of 2:3|Self-published work|Arecaceae in the United Kingdom|September 2015 in London|Hedges in London|Plants in the London Borough of Enfield|Shrubs in London|Flora of London in September|Plants in summer|2015 in the London Borough of Enfield|Flowers in the London Borough of Enfield|Garden flowers|Arecaceae in the Northern Hemisphere in September|United Kingdom photographs taken on 2015-09-06|Acabashi photos: flora|Files with coordinates missing SDC location of creation (51° N, 1° W)|Trachycarpus fortunei in England|Acabashi photos:Capel Manor Gardens|London photos taken with Canon EOS 6D|Flower beds in London",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.680113",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-0.057577",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Hedge and shrub border, including <i>Trachycarpus fortunei</i>, commonly Chusan palm, windmill palm or Chinese windmill palm at <a href=\"https://en.wikipedia.org/wiki/Capel_Manor_College\" class=\"extiw\" title=\"en:Capel Manor College\">Capel Manor College and Gardens</a>, <a href=\"https://en.wikipedia.org/wiki/Bulls_Cross\" class=\"extiw\" title=\"en:Bulls Cross\">Bulls Cross</a>, <a href=\"https://en.wikipedia.org/wiki/London_Borough_of_Enfield\" class=\"extiw\" title=\"en:London Borough of Enfield\">Enfield</a>, <a href=\"https://en.wikipedia.org/wiki/London\" class=\"extiw\" title=\"en:London\">London</a>, England.<br><b>Software</b>: <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW file</a> lens-corrected, optimized and converted to JPEG with <a href=\"https://en.wikipedia.org/wiki/DxO_OpticsPro\" class=\"extiw\" title=\"en:DxO OpticsPro\">DxO OpticsPro 10 Elite</a>, and likely further optimized and/or cropped and/or spun with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-09-06 15:02:39",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"clear:both; border:1px solid #999999; margin:1em 0.8em; padding:0.5em 0.8em; background-color: var(--background-color-base, #fff); color: inherit; font-size: 100%;\">\n<p><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:CCBYSA_yellow.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/29/CCBYSA_yellow.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"87\" height=\"35\" class=\"mw-file-element\" data-file-width=\"87\" data-file-height=\"35\"></a></span>\n</p><p>Permission is given to reuse this file under conditions stipulated by <a href=\"https://en.wikipedia.org/wiki/Creative_Commons\" class=\"extiw\" title=\"en:Creative Commons\">Creative Commons</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> licensing. Please note that although this file is <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing\" title=\"Commons:Licensing\">freely licenced</a> it is <b>not in the <a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"en:Public domain\">public domain</a></b>, and might have specific <b>exclusion</b> for use in <b>social media</b>.\n</p><p>Before download and reuse, please consult the Wikimedia page <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Reusing content outside Wikimedia</a>. Attribution <b>must</b> be given for republishing this image in <b>any</b> media, and requires the name of the creator (<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>), and a link to the content here if web based, or written accreditation if not web based. If you change, manipulate or add to any resolution of the file, or use the file or parts of it within other works, on publication in any media you <b>must still</b> credit the creator here as described above for this original image used, and must detail the changes you made. In all cases you must also add follow-on <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">Attribution-ShareAlike 4.0 International</a> copyright license and disclaimer notices. You must state that your variation is freely available under this same level Creative Commons license, and that any follow-on publishing by others, with or without their further changes as above, must add the same licensing statement, and attribution referral to the original image here.\n</p><p><b>Put simply</b>, you must not re-publish this file without attribution and Creative Commons license, whether or not you have built on it, or with it, and you must not insist on your own copyright notification stopping others from freely using it or your variation or composite.\n</p><p><b>Online attribution</b>: Image © <a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>; <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/4.0/legalcode\">Creative Commons CC-BY-SA 4.0</a>; Source: <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>\n</p><p><b>Print attribution</b>: Image © Acabashi, Creative Commons CC-BY-SA 4.0, Wikimedia Commons\n</p>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "133081238": {
+        "pageid": 133081238,
+        "ns": 6,
+        "title": "File:Flower border Copped Hall Kitchen Garden, Epping, Essex, England 2.jpg",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 24320163,
+            "width": 6240,
+            "height": 4160,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg/960px-Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg/1280px-Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg/960px-Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg/1280px-Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flower_border_Copped_Hall_Kitchen_Garden%2C_Epping%2C_Essex%2C_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Flower_border_Copped_Hall_Kitchen_Garden,_Epping,_Essex,_England_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133081238",
+            "sha1": "0da6d2f30edff4da49b9299f6b32d500785d796e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-14 09:04:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flower border Copped Hall Kitchen Garden, Epping, Essex, England 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Lupinus (cultivars)|Taken with Canon EOS 6D Mark II and Canon EF 24-105mm F4L IS USM|Self-published work|June 2023 in Essex|Hedges in Essex|Iridaceae in the United Kingdom|Flora of Essex in June|Genisteae in the United Kingdom|Purple flowers in the United Kingdom|Violet flowers in the United Kingdom|Iridaceae in the Northern Hemisphere in June|Grass paths in Essex|Acabashi photos: roads and paths|Photographs taken on 2023-06-04|Acabashi photos: Copped Hall|Summer 2023 in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Garden beds in England|Unidentified Bearded Iris cultivars|Copped Hall walled kitchen garden|Genisteae in the Northern Hemisphere in June 2023",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.695732",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.064167",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Lupinus 'Purple Emperor' and violet flag iris in a flower border in the 'The Kitchen Garden', 300 yards (270 m) north-west from <a href=\"https://en.wikipedia.org/wiki/Copped_Hall\" class=\"extiw\" title=\"en:Copped Hall\">Copped Hall</a>, aka Copt Hall or Copthall, a Grade II <a href=\"https://en.wikipedia.org/wiki/Listed_building\" class=\"extiw\" title=\"en:Listed building\">listed</a> <a href=\"https://en.wikipedia.org/wiki/English_country_house\" class=\"extiw\" title=\"en:English country house\">country house</a>, 1.5 miles (2 km) west from the town of <a href=\"https://en.wikipedia.org/wiki/Epping,_Essex\" class=\"extiw\" title=\"en:Epping, Essex\">Epping</a>, <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England. The house and its ancillary buildings are within the <a href=\"https://en.wikipedia.org/wiki/civil_parish\" class=\"extiw\" title=\"en:civil parish\">civil parish</a> of <a href=\"https://en.wikipedia.org/wiki/Epping_Upland\" class=\"extiw\" title=\"en:Epping Upland\">Epping Upland</a>, with the larger part of the gardens to the west, in <a href=\"https://en.wikipedia.org/wiki/Waltham_Abbey_(parish)\" class=\"extiw\" title=\"en:Waltham Abbey (parish)\">Waltham Abbey</a>.<br>The present mid-18th-century <a href=\"https://en.wikipedia.org/wiki/Georgian_architecture\" class=\"extiw\" title=\"en:Georgian architecture\">Georgian</a> hall replaced an earlier \n<a href=\"https://en.wikipedia.org/wiki/Elizabethan_architecture\" class=\"extiw\" title=\"en:Elizabethan architecture\">Elizabethan</a> hall by <a href=\"https://en.wikipedia.org/wiki/Thomas_Heneage\" class=\"extiw\" title=\"en:Thomas Heneage\">Sir Thomas Heneage</a>. It was destroyed by fire in 1917, with it and its gardens suffering further 20th-century destruction and neglect. The property is being restored by <a rel=\"nofollow\" class=\"external text\" href=\"http://www.coppedhalltrust.org.uk/\">The Copped Hall Trust</a>.<br><br><b>Mobile device view</b>: Wikimedia (2023) makes it difficult to immediately view photo groups related to this image. To see its most relevant allied photos, click on <a href=\"//commons.wikimedia.org/wiki/Category:Copped_Hall\" title=\"Category:Copped Hall\">Copped Hall</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_parks_and_gardens\" title=\"Category:Acabashi photos: parks and gardens\">Parks and gardens photos</a>. You can add a beta click-through 'categories' button to the very bottom of photo-pages you view by going to settings... three-bar icon top left.<br><b>Desktop view</b>: Wikimedia (2023) makes it difficult to immediately view the helpful category links where you can find images related to this one in a variety of ways; for these go to the very bottom of the page.<br><br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_6D_Mark_II\" class=\"extiw\" title=\"w:Canon EOS 6D Mark II\">Canon EOS 6D Mark II</a> with <a href=\"https://en.wikipedia.org/wiki/Canon_EF_24%E2%80%93105mm_lens\" class=\"extiw\" title=\"w:Canon EF 24–105mm lens\">Canon EF 24-105mm F4L IS USM</a> lens.<br><b>Software</b>: RAW file lens-corrected, optimized and converted with <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 2 Elite</a>, and further optimized with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-06-04 12:55:34",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "133480489": {
+        "pageid": 133480489,
+        "ns": 6,
+        "title": "File:Formal garden Harlow Museum & Walled Gardens, Essex 01.jpg",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 41110312,
+            "width": 5996,
+            "height": 3997,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg/960px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg/1280px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg/960px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg/1280px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Formal_garden_Harlow_Museum_%26_Walled_Gardens,_Essex_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133480489",
+            "sha1": "9f70a126ae2991c4b6bdaf0706dac36e9c27b305",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-23 11:29:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Formal garden Harlow Museum & Walled Gardens, Essex 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 6D Mark II and Canon EF 24-105mm F4L IS USM|Knot gardens|Self-published work|Summer flowers|June 2023 in Essex|Hedges in Essex|Flowers in Essex|Buxus sempervirens in the United Kingdom|Shrubs in Essex|Flora of Essex in June|Garden flowers|Acabashi photos: flora|United Kingdom photographs taken on 2023-06-20|Harlow Museum & Walled Gardens|Summer 2023 in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Garden beds in England|Permissive footpaths in England|Acabashi photos: Harlow Museum & Walled Gardens|Buxus sempervirens (hedges)|Flower beds in Essex|Garden paths in Essex|Harlow Museum & Walled Gardens Formal Garden|Gardens photographed in 2023",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.778833",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.123907",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The gardens at Harlow Museum &amp; Walled Gardens, in <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow</a>, <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England.<br>To see the most relevant allied photos, click on <a href=\"//commons.wikimedia.org/wiki/Category:Harlow_Museum_%26_Walled_Gardens\" title=\"Category:Harlow Museum &amp; Walled Gardens\">Harlow Museum &amp; Walled Gardens</a>, <a href=\"//commons.wikimedia.org/wiki/Category:Gardens_in_Essex\" title=\"Category:Gardens in Essex\">Gardens in Essex</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_flora\" title=\"Category:Acabashi photos: flora\">Flora</a> and <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_parks_and_gardens\" title=\"Category:Acabashi photos: parks and gardens\">Gardens</a> photos. For category links to images related to this in a variety of ways, go to the very bottom of the page.<br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_6D_Mark_II\" class=\"extiw\" title=\"w:Canon EOS 6D Mark II\">Canon EOS 6D Mark II</a> with <a href=\"https://en.wikipedia.org/wiki/Canon_EF_24%E2%80%93105mm_lens\" class=\"extiw\" title=\"w:Canon EF 24–105mm lens\">Canon EF 24-105mm F4L IS USM</a> lens.<br><b>Software</b>: RAW file lens-corrected, optimized and converted with <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 6 Elite</a>, and perhaps further optimized with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-06-20 10:28:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "133480503": {
+        "pageid": 133480503,
+        "ns": 6,
+        "title": "File:Formal garden Harlow Museum & Walled Gardens, Essex 02.jpg",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 31902794,
+            "width": 6107,
+            "height": 3817,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg/960px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 400,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg/1280px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg/960px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 400,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg/1280px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Formal_garden_Harlow_Museum_%26_Walled_Gardens,_Essex_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133480503",
+            "sha1": "e596cb75ad402f0d24a9ac26db2d82dbbd36fe6e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-23 11:29:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Formal garden Harlow Museum & Walled Gardens, Essex 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 6D Mark II and Canon EF 24-105mm F4L IS USM|Knot gardens|Self-published work|Summer flowers|June 2023 in Essex|Hedges in Essex|Flowers in Essex|Buxus sempervirens in the United Kingdom|Shrubs in Essex|Flora of Essex in June|Brick walls in Essex|Garden flowers|Acabashi photos: flora|United Kingdom photographs taken on 2023-06-20|Harlow Museum & Walled Gardens|Summer 2023 in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Garden beds in England|Permissive footpaths in England|Acabashi photos: Harlow Museum & Walled Gardens|Buxus sempervirens (hedges)|Flower beds in Essex|Garden paths in Essex|Harlow Museum & Walled Gardens Formal Garden|Gardens photographed in 2023",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.778587",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.124152",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The gardens at Harlow Museum &amp; Walled Gardens, in <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow</a>, <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England.<br>To see the most relevant allied photos, click on <a href=\"//commons.wikimedia.org/wiki/Category:Harlow_Museum_%26_Walled_Gardens\" title=\"Category:Harlow Museum &amp; Walled Gardens\">Harlow Museum &amp; Walled Gardens</a>, <a href=\"//commons.wikimedia.org/wiki/Category:Gardens_in_Essex\" title=\"Category:Gardens in Essex\">Gardens in Essex</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_flora\" title=\"Category:Acabashi photos: flora\">Flora</a> and <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_parks_and_gardens\" title=\"Category:Acabashi photos: parks and gardens\">Gardens</a> photos. For category links to images related to this in a variety of ways, go to the very bottom of the page.<br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_6D_Mark_II\" class=\"extiw\" title=\"w:Canon EOS 6D Mark II\">Canon EOS 6D Mark II</a> with <a href=\"https://en.wikipedia.org/wiki/Canon_EF_24%E2%80%93105mm_lens\" class=\"extiw\" title=\"w:Canon EF 24–105mm lens\">Canon EF 24-105mm F4L IS USM</a> lens.<br><b>Software</b>: RAW file lens-corrected, optimized and converted with <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 6 Elite</a>, and perhaps further optimized with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-06-20 10:32:19",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "133480502": {
+        "pageid": 133480502,
+        "ns": 6,
+        "title": "File:Formal garden Harlow Museum & Walled Gardens, Essex 03.jpg",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 34866700,
+            "width": 6240,
+            "height": 4160,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg/960px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg/1280px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg/960px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg/1280px-Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Formal_garden_Harlow_Museum_%26_Walled_Gardens%2C_Essex_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Formal_garden_Harlow_Museum_%26_Walled_Gardens,_Essex_03.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133480502",
+            "sha1": "52a1b04c67e7e4d302cbc5691fcd504286ccf013",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-23 11:29:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Formal garden Harlow Museum & Walled Gardens, Essex 03",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 6D Mark II and Canon EF 24-105mm F4L IS USM|Knot gardens|Self-published work|Summer flowers|June 2023 in Essex|Hedges in Essex|Flowers in Essex|Buxus sempervirens in the United Kingdom|Shrubs in Essex|Flora of Essex in June|Brick walls in Essex|Garden flowers|Acabashi photos: flora|United Kingdom photographs taken on 2023-06-20|Harlow Museum & Walled Gardens|Summer 2023 in Essex|Files with coordinates missing SDC location of creation (51° N, 0° E)|Garden beds in England|Permissive footpaths in England|Acabashi photos: Harlow Museum & Walled Gardens|Buxus sempervirens (hedges)|Flower beds in Essex|Garden paths in Essex|Harlow Museum & Walled Gardens Formal Garden|Gardens photographed in 2023",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.778547",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "0.123927",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The gardens at Harlow Museum &amp; Walled Gardens, in <a href=\"https://en.wikipedia.org/wiki/Harlow\" class=\"extiw\" title=\"en:Harlow\">Harlow</a>, <a href=\"https://en.wikipedia.org/wiki/Essex\" class=\"extiw\" title=\"en:Essex\">Essex</a>, England.<br>To see the most relevant allied photos, click on <a href=\"//commons.wikimedia.org/wiki/Category:Harlow_Museum_%26_Walled_Gardens\" title=\"Category:Harlow Museum &amp; Walled Gardens\">Harlow Museum &amp; Walled Gardens</a>, <a href=\"//commons.wikimedia.org/wiki/Category:Gardens_in_Essex\" title=\"Category:Gardens in Essex\">Gardens in Essex</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_flora\" title=\"Category:Acabashi photos: flora\">Flora</a> and <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_parks_and_gardens\" title=\"Category:Acabashi photos: parks and gardens\">Gardens</a> photos. For category links to images related to this in a variety of ways, go to the very bottom of the page.<br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_6D_Mark_II\" class=\"extiw\" title=\"w:Canon EOS 6D Mark II\">Canon EOS 6D Mark II</a> with <a href=\"https://en.wikipedia.org/wiki/Canon_EF_24%E2%80%93105mm_lens\" class=\"extiw\" title=\"w:Canon EF 24–105mm lens\">Canon EF 24-105mm F4L IS USM</a> lens.<br><b>Software</b>: RAW file lens-corrected, optimized and converted with <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 6 Elite</a>, and perhaps further optimized with <a href=\"https://en.wikipedia.org/wiki/Adobe_Photoshop#CS2\" class=\"extiw\" title=\"en:Adobe Photoshop\">Adobe Photoshop CS2</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-06-20 11:18:39",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "84797268": {
+        "pageid": 84797268,
+        "ns": 6,
+        "title": "File:Garden-craft Old and New - Perspective View of a Design for a Garden, with Clipped Yew Hedges and Flower Beds.png",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3874068,
+            "width": 3193,
+            "height": 1975,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png/960px-Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 396,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png/1280px-Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png/960px-Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 396,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png/1280px-Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden%2C_with_Clipped_Yew_Hedges_and_Flower_Beds.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Garden-craft_Old_and_New_-_Perspective_View_of_a_Design_for_a_Garden,_with_Clipped_Yew_Hedges_and_Flower_Beds.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/84797268",
+            "sha1": "c6afb5118d5bdc63f3cbd3d9f2dc39ba2de90a9f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-12-10 22:08:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Garden-craft Old and New - Perspective View of a Design for a Garden, with Clipped Yew Hedges and Flower Beds",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US expired|Garden-craft old and new",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Perspective View of a Design for a Garden, with Clipped Yew Hedges and Flower Beds.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1902",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a class=\"external free\" href=\"https://en.wikisource.org/wiki/Page:J._D._Sedding_-_Garden-craft_Old_and_New.djvu/231\">https://en.wikisource.org/wiki/Page:J._D._Sedding_-_Garden-craft_Old_and_New.djvu/231</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "John Dando Sedding",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "150128077": {
+        "pageid": 150128077,
+        "ns": 6,
+        "title": "File:Hedge arch Capel Manor College Gardens Enfield London England 02.jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17227005,
+            "width": 4608,
+            "height": 3456,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg/960px-Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg/1280px-Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg/960px-Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg/1280px-Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Hedge_arch_Capel_Manor_College_Gardens_Enfield_London_England_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150128077",
+            "sha1": "afa06193c15e375fe1a1b19d967350318e4e77ac",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-08 09:26:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hedge arch Capel Manor College Gardens Enfield London England 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Capel Manor College and Gardens|Self-published work|Flower beds in England|Flora of London in July|Plants in summer|2024 in the London Borough of Enfield|July 2024 in London|London photographs taken on 2024-07-05|Summer 2024 in London|Hedge arches|Acabashi photos:Capel Manor Gardens|London green spaces and flora photos taken with Canon PowerShot SX60 HS|Gardens photographed in 2024|Summer in the London Borough of Enfield",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Hedge arch looking through to the trial garden at <a href=\"https://en.wikipedia.org/wiki/Capel_Manor_College\" class=\"extiw\" title=\"en:Capel Manor College\">Capel Manor College and Gardens</a>, <a href=\"https://en.wikipedia.org/wiki/Bulls_Cross\" class=\"extiw\" title=\"en:Bulls Cross\">Bulls Cross</a>, <a href=\"https://en.wikipedia.org/wiki/London_Borough_of_Enfield\" class=\"extiw\" title=\"en:London Borough of Enfield\">Enfield</a>, <a href=\"https://en.wikipedia.org/wiki/London\" class=\"extiw\" title=\"en:London\">London</a>, England.<br><b><a rel=\"nofollow\" class=\"external text\" href=\"https://www.capelmanorgardens.co.uk\">Capel Manor College and Gardens</a></b> in Enfield is the only <a href=\"https://en.wikipedia.org/wiki/Greater_London\" class=\"extiw\" title=\"en:Greater London\">Greater London</a> college for 'land based' studies. The gardens, which are open to the public, are tended by students as part of course work.<br>To see the most relevant allied photos, click on <a href=\"//commons.wikimedia.org/wiki/Category:Capel_Manor_College_and_Gardens\" title=\"Category:Capel Manor College and Gardens\">Capel Manor College and Gardens</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Acabashi_photos:_parks_and_gardens\" title=\"Category:Acabashi photos: parks and gardens\">Parks and Gardens</a> photos. You can find image links related to this one in a variety of ways at the very bottom of the page. This image is one of a series of date and/or subject allied consecutive photographs kept in progression or location by file name number and/or time marking.<br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_PowerShot_SX60_HS\" class=\"extiw\" title=\"w:Canon PowerShot SX60 HS\">Canon PowerShot SX60 HS</a>.<br><b>Software</b>: file lens-corrected and optimized with <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 7 Elite</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-07-05 11:45:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

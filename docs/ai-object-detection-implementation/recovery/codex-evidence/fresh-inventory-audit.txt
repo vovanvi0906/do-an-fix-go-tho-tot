@@ -1,0 +1,27 @@
+{
+  "status": "NOT_LOCKED_QUALITY_GATE_FAILED",
+  "referenceRows": 19062,
+  "candidateRows": 587,
+  "uniqueSha256": 587,
+  "overlapQuarantineRows": 10,
+  "cohortCounts": {
+    "fresh-holdout-candidates": 301,
+    "commons-visual-curation": 255,
+    "openimages-holdout-expansion": 8,
+    "ood-lookalike-candidates": 23
+  },
+  "manuallyBoxAnnotatedPositiveImages": 5,
+  "manuallyReviewedNegativeImages": 20,
+  "modelInferencePerformed": false,
+  "independenceVerifiedImages": 0,
+  "blockers": [
+    "Insufficient reviewed positive images per class",
+    "All-class annotations incomplete",
+    "Creator aliases and upstream source provenance unresolved",
+    "Source HTTP429 acquisition stops recorded; no quota bypass"
+  ],
+  "limitations": [
+    "dHash <=4 is heuristic; thumbnail screening is not complete annotation review",
+    "Counts are candidate records, never approved independent holdout positives"
+  ]
+}

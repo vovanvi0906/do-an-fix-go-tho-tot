@@ -1,0 +1,59 @@
+{
+  "className": "sensor",
+  "query": "sensor",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "sensor",
+      "url": "https://universe.roboflow.com/hohohomeeee/sensor-np0zv",
+      "type": "object-detection",
+      "classes": [
+        "actuator",
+        "sensor"
+      ],
+      "classCount": 2,
+      "images": 228,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Sensor",
+      "url": "https://universe.roboflow.com/datatest-amrbh/sensor-bxk4q",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "classCount": 10,
+      "images": 5820,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "sensor",
+      "url": "https://universe.roboflow.com/tarboosh/sensor-dvgxe",
+      "type": "object-detection",
+      "classes": [
+        "human",
+        "sensor"
+      ],
+      "classCount": 2,
+      "images": 45,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

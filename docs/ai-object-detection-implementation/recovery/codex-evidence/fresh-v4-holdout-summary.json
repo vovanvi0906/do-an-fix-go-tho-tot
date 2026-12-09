@@ -1,0 +1,62 @@
+{
+  "schema": "fixgo.detector.fresh-holdout-summary.v2",
+  "scope": "RESEARCH_ONLY",
+  "manifestPath": ".detector-data/fresh-independent-v4-locked.json",
+  "manifestSha256": "ccc596bde174e82bdd54c438b134beb2731e419ac840041132bd610bfda793b7",
+  "rightsManifest": ".detector-data/fresh-v4-holdout/v4-per-image-rights-manifest.json",
+  "version": "e42ce76458dd9cba00869a4dcbc055c55baa6db7138da6f6432d0cd59c41fc4b",
+  "status": "LOCKED",
+  "modelInferencePerformed": false,
+  "totalImages": 577,
+  "positiveImages": 508,
+  "negativeOodImages": 69,
+  "positiveImagesPerClass": {
+    "air_conditioner": 53,
+    "blender": 51,
+    "ceiling_fan": 56,
+    "faucet": 157,
+    "microwave": 76,
+    "power_outlet": 85,
+    "refrigerator": 65,
+    "sink": 152,
+    "toilet": 58,
+    "washing_machine": 52
+  },
+  "instancesPerClass": {
+    "air_conditioner": 88,
+    "blender": 52,
+    "ceiling_fan": 68,
+    "faucet": 173,
+    "microwave": 83,
+    "power_outlet": 98,
+    "refrigerator": 68,
+    "sink": 157,
+    "toilet": 60,
+    "washing_machine": 75
+  },
+  "licensesBreakdown": {
+    "CC BY 2.0": 292,
+    "CC BY-SA 2.0": 36,
+    "CC BY-NC 2.0": 23,
+    "CC BY-NC-SA 2.0": 51,
+    "CC0 1.0": 34,
+    "CC BY-SA 4.0": 79,
+    "CC BY-SA 3.0": 35,
+    "Public Domain": 9,
+    "CC BY 3.0": 5,
+    "CC BY 2.5": 1,
+    "CC BY 4.0": 11,
+    "CC BY 2.1": 1
+  },
+  "sourcesBreakdown": {
+    "openimages-v7-train": 199,
+    "openimages-v7-test": 9,
+    "openimages-v7-validation": 4,
+    "openverse-flickr": 162,
+    "openverse-stocksnap": 1,
+    "wikimedia-commons": 201,
+    "openverse-wikimedia": 1
+  },
+  "overlapWithV1V2V3": 0,
+  "priorReferenceCount": 22639
+}

@@ -1,0 +1,48 @@
+{
+  "className": "electric_kettle",
+  "query": "electric kettle",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Kettle",
+      "url": "https://universe.roboflow.com/evan-vjtnj/kettle-lienq",
+      "type": "object-detection",
+      "classes": [
+        "kettle"
+      ],
+      "classCount": 1,
+      "images": 2049,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 19
+    },
+    {
+      "name": "Kettle",
+      "url": "https://universe.roboflow.com/abilayanans-workspace/kettle-nl296",
+      "type": "object-detection",
+      "classes": [
+        "kettle"
+      ],
+      "classCount": 1,
+      "images": 832,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 10
+    },
+    {
+      "name": "Kettle",
+      "url": "https://universe.roboflow.com/praxisphase/kettle-g06eu",
+      "type": "object-detection",
+      "classes": [
+        "kettle"
+      ],
+      "classCount": 1,
+      "images": 347,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    }
+  ]
+}

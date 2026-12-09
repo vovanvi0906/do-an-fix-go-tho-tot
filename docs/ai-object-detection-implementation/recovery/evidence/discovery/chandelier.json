@@ -1,0 +1,49 @@
+{
+  "className": "chandelier",
+  "query": "chandelier",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "chandelier",
+      "url": "https://universe.roboflow.com/yashaswini-a/chandelier-tmb2f",
+      "type": "object-detection",
+      "classes": [
+        "chandelier"
+      ],
+      "classCount": 1,
+      "images": 29,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "head detection",
+      "url": "https://universe.roboflow.com/learn-2spnz/head-detection-gun9q",
+      "type": "object-detection",
+      "classes": [
+        "no_hard_hat"
+      ],
+      "classCount": 1,
+      "images": 1158,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "hang-weapon",
+      "url": "https://universe.roboflow.com/ai-fwoya/hang-weapon",
+      "type": "object-detection",
+      "classes": [
+        "rope",
+        "hang"
+      ],
+      "classCount": 2,
+      "images": 396,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

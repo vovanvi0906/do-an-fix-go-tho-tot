@@ -4,11 +4,11 @@ jest.mock('./apiClient', () => ({ apiClient: { post: jest.fn() } }));
 const post = apiClient.post;
 describe('AI mobile adapter', () => {
   beforeEach(() => jest.clearAllMocks());
-  it('preserves zero score and empty category instead of substituting defaults', async () => {
+  it('does not expose an old category score as calibrated probability', async () => {
     post.mockResolvedValue({ status: 'manual_selection', confidence: 0,
       suggestedCategoryId: null, suggestedServiceId: null });
     const result = await diagnoseIssueImage('https://example.test/photo.jpg');
-    expect(result.confidence).toBe(0);
+    expect(result.confidence).toBeNull();
     expect(result.suggestedCategoryId).toBeNull();
     expect(result.suggestedServiceId).toBeNull();
   });
@@ -28,7 +28,7 @@ describe('AI mobile adapter', () => {
   });
   it('sends structured answers to the backend', async () => {
     post.mockResolvedValue({ status: 'needs_more_info' });
-    const answers = { categoryId: 'cat-1', symptom: 'ac_leak' };
+    const answers = { categoryId: 'cat-1', targetId: 'target-1' };
     await diagnoseIssueImage('https://example.test/photo.jpg', 'Chảy nước', answers);
     expect(post).toHaveBeenCalledWith('/orders/diagnose', {
       imageUrl: 'https://example.test/photo.jpg', description: 'Chảy nước', answers,

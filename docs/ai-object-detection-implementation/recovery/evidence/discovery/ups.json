@@ -1,0 +1,69 @@
+{
+  "className": "ups",
+  "query": "ups",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "ups",
+      "url": "https://universe.roboflow.com/isabella-singer/ups-dqj5l",
+      "type": "object-detection",
+      "classes": [
+        "light-pole",
+        "utility pole",
+        "utility-pole"
+      ],
+      "classCount": 3,
+      "images": 1063,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": 1
+    },
+    {
+      "name": "ups",
+      "url": "https://universe.roboflow.com/aidfm/ups-mhllm",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "1",
+        "10",
+        "11",
+        "12",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "DEMO",
+        "click_accept",
+        "click_bill",
+        "click_cart",
+        "click_confirm",
+        "click_download",
+        "click_invoice"
+      ],
+      "classCount": 30,
+      "images": 73,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "UPS",
+      "url": "https://universe.roboflow.com/ups-fnmyy/ups-ehjck",
+      "type": "object-detection",
+      "classes": [
+        "nondefect"
+      ],
+      "classCount": 1,
+      "images": 783,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

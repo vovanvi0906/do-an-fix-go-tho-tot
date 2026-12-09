@@ -1,0 +1,70 @@
+{
+  "sharedPositiveImages": 180,
+  "sharedOodImages": 50,
+  "clipCatalogTargets": 66,
+  "clip": {
+    "top1MatchRate": 0.2222,
+    "top3MatchRate": 0.5944,
+    "oodFalseAcceptanceRate": 0.32,
+    "oodRejectionRate": 0.68,
+    "meanLatencyMs": 81.31,
+    "perClass": {
+      "air_conditioner": {
+        "n": 21,
+        "top1": 0.1429,
+        "top3": 0.381
+      },
+      "blender": {
+        "n": 25,
+        "top1": 0.52,
+        "top3": 0.8
+      },
+      "ceiling_fan": {
+        "n": 20,
+        "top1": 0.35,
+        "top3": 0.8
+      },
+      "faucet": {
+        "n": 64,
+        "top1": 0.1094,
+        "top3": 0.5781
+      },
+      "microwave": {
+        "n": 40,
+        "top1": 0.15,
+        "top3": 0.375
+      },
+      "power_outlet": {
+        "n": 43,
+        "top1": 0.2326,
+        "top3": 0.5814
+      },
+      "refrigerator": {
+        "n": 44,
+        "top1": 0.1364,
+        "top3": 0.3182
+      },
+      "sink": {
+        "n": 61,
+        "top1": 0.1148,
+        "top3": 0.5902
+      },
+      "toilet": {
+        "n": 33,
+        "top1": 0.2727,
+        "top3": 0.9091
+      },
+      "washing_machine": {
+        "n": 24,
+        "top1": 0.0417,
+        "top3": 0.5
+      }
+    }
+  },
+  "yolo": {
+    "positiveTargetPresence": 0.8222,
+    "oodFalseAcceptanceRate": 0.06,
+    "oodRejectionRate": 0.94,
+    "meanLatencyMs": 62.91
+  }
+}

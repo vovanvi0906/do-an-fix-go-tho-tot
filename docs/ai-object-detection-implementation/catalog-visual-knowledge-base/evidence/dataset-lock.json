@@ -1,0 +1,91 @@
+{
+  "manifestSha256": "f81fa78f8cd27af5689e78452d008990fb60d5b502f6696df79ebf802560df88",
+  "lockedAt": "2026-12-07T09:37:46.844456+00:00",
+  "modelInferencePerformed": false,
+  "ontologySha256": "4eb1000ce8cdd5d15813cf0ef38278c19e6c72839b7d7756d02b38f0a4cb0c5e",
+  "countsByTarget": {
+    "sofa-nem-tham-rem": {
+      "reference": 29,
+      "calibration": 5,
+      "test": 4
+    },
+    "day-dien-cap-dien": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "may-rua-chen-may-rua-bat": {
+      "reference": 5,
+      "calibration": 1,
+      "test": 0
+    },
+    "noi-com-dien-noi-ap-suat-dien": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 0
+    },
+    "bep-gas-bep-gas-am": {
+      "reference": 8,
+      "calibration": 2,
+      "test": 3
+    },
+    "cua-kinh-cua-so-ban-cong": {
+      "reference": 20,
+      "calibration": 3,
+      "test": 3
+    },
+    "lo-nuong-noi-chien-khong-dau": {
+      "reference": 7,
+      "calibration": 3,
+      "test": 2
+    },
+    "quat-dien-quat-dung-quat-ban": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 0
+    },
+    "may-hut-bui-robot-hut-bui": {
+      "reference": 2,
+      "calibration": 0,
+      "test": 0
+    },
+    "bong-den-den-led": {
+      "reference": 9,
+      "calibration": 1,
+      "test": 4
+    },
+    "cay-bong-mat-cay-lon": {
+      "reference": 11,
+      "calibration": 2,
+      "test": 1
+    },
+    "duong-ong-cap-thoat-nuoc": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "cong-tac-dien": {
+      "reference": 2,
+      "calibration": 0,
+      "test": 0
+    },
+    "may-pha-ca-phe-am-sieu-toc": {
+      "reference": 12,
+      "calibration": 5,
+      "test": 4
+    },
+    "cay-canh-chau-cay": {
+      "reference": 22,
+      "calibration": 5,
+      "test": 2
+    }
+  },
+  "poolCounts": {
+    "test": 66,
+    "calibration": 71,
+    "reference": 129
+  },
+  "protectedHoldoutPixelsRead": false,
+  "priorPublishedTestUsedForTuning": false,
+  "oldPerceptualOverlap": "Protected exact identifiers/hashes excluded; old full-corpus perceptual comparison not exhaustive"
+}

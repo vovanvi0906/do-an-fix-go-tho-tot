@@ -1,0 +1,290 @@
+{
+  "inputReviewVersion": "3e5784b0ca068575f8ea92570a49278fe5dfec004f86ff50dd6976c6327fb858",
+  "modelPath": ".detector-data/pretrained/yolov8n-official-v8.3.0.pt",
+  "modelSha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "license": "AGPL-3.0; existing Ultralytics offline research tool only",
+  "device": "cpu",
+  "coveredTargetClasses": [
+    "microwave",
+    "refrigerator",
+    "sink",
+    "toilet"
+  ],
+  "uncoveredClassesRequireManualReview": true,
+  "automaticApprovals": 0,
+  "holdoutInferencePerformed": false,
+  "records": [
+    {
+      "id": "oi-train-14257ba8c6144c4a",
+      "sha256": "e55ff822e3754e335219e7348e9a89c29a8e8e1f07aeb40913c5cb7816f94688",
+      "proposals": [
+        {
+          "className": "refrigerator",
+          "xyxyPixels": [
+            0.17634277045726776,
+            306.42950439453125,
+            205.94137573242188,
+            766.9273681640625
+          ],
+          "confidence": 0.8899796009063721
+        },
+        {
+          "className": "microwave",
+          "xyxyPixels": [
+            196.8754119873047,
+            389.36505126953125,
+            331.28253173828125,
+            587.5830078125
+          ],
+          "confidence": 0.7130383253097534
+        },
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            686.1466064453125,
+            499.6275329589844,
+            924.3026123046875,
+            550.4097900390625
+          ],
+          "confidence": 0.3421575427055359
+        },
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            784.4647216796875,
+            508.27667236328125,
+            922.7225341796875,
+            542.9153442382812
+          ],
+          "confidence": 0.2539345324039459
+        },
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            691.0867919921875,
+            501.57733154296875,
+            803.93017578125,
+            533.2517700195312
+          ],
+          "confidence": 0.2531658113002777
+        }
+      ],
+      "latencyMs": 736.1083719952148,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-14257ba8c6144c4a.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-069a12e2c1d57680",
+      "sha256": "00670105cb59ce81c12cdde713fcf665e014be42778897d93d93cc65ebfcd32b",
+      "proposals": [
+        {
+          "className": "toilet",
+          "xyxyPixels": [
+            315.6094665527344,
+            152.1435546875,
+            706.1915893554688,
+            879.9049682617188
+          ],
+          "confidence": 0.7932725548744202
+        }
+      ],
+      "latencyMs": 65.9728989994619,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-069a12e2c1d57680.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-246092384ee2655c",
+      "sha256": "ffc123b19e31ba0f6e33122326d632946f55753f3772dfa81c25c46a5cee5037",
+      "proposals": [
+        {
+          "className": "refrigerator",
+          "xyxyPixels": [
+            21.255468368530273,
+            1.441796898841858,
+            1024.0,
+            766.3430786132812
+          ],
+          "confidence": 0.8700526356697083
+        }
+      ],
+      "latencyMs": 46.85446400253568,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-246092384ee2655c.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-3cae290937da2ea4",
+      "sha256": "9a8655fdebf828e8b1f91efae21171844577d84ca5f0a6de9896d7c193abcdae",
+      "proposals": [
+        {
+          "className": "refrigerator",
+          "xyxyPixels": [
+            617.4486083984375,
+            166.3800506591797,
+            1024.0,
+            760.112060546875
+          ],
+          "confidence": 0.8587566614151001
+        },
+        {
+          "className": "microwave",
+          "xyxyPixels": [
+            545.2070922851562,
+            324.71624755859375,
+            633.9916381835938,
+            430.1279296875
+          ],
+          "confidence": 0.4265928864479065
+        }
+      ],
+      "latencyMs": 60.00196999957552,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-3cae290937da2ea4.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-09221feb8b5ba74a",
+      "sha256": "7ead389c470094321fd20cf41eb65bd43c526ea111103ee87d8a6c2165a82c61",
+      "proposals": [
+        {
+          "className": "toilet",
+          "xyxyPixels": [
+            491.04998779296875,
+            628.0950927734375,
+            655.6038818359375,
+            767.4395751953125
+          ],
+          "confidence": 0.8057200312614441
+        },
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            0.0,
+            511.6983337402344,
+            349.54522705078125,
+            639.6402587890625
+          ],
+          "confidence": 0.31565314531326294
+        }
+      ],
+      "latencyMs": 40.91517200140515,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-09221feb8b5ba74a.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-0e65809d7dfb4af4",
+      "sha256": "a2bb3b95237b72c71feeb2aafe68ec17880fc0d716c91513861088942ef09064",
+      "proposals": [
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            842.0968627929688,
+            527.1043701171875,
+            1008.6671752929688,
+            697.9080810546875
+          ],
+          "confidence": 0.484096884727478
+        },
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            16.021093368530273,
+            447.23193359375,
+            150.01089477539062,
+            470.3389587402344
+          ],
+          "confidence": 0.290803998708725
+        },
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            0.27910155057907104,
+            443.2236328125,
+            222.76876831054688,
+            483.04119873046875
+          ],
+          "confidence": 0.2739095985889435
+        }
+      ],
+      "latencyMs": 42.88242300390266,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-0e65809d7dfb4af4.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-11ff4e61cdf7af84",
+      "sha256": "2994b5cbac4ec39661dcb8b63490cb55fd38d6caf8462053ade7ee3c933c91c6",
+      "proposals": [
+        {
+          "className": "sink",
+          "xyxyPixels": [
+            197.87094116210938,
+            451.80426025390625,
+            424.212646484375,
+            485.70501708984375
+          ],
+          "confidence": 0.6545884013175964
+        }
+      ],
+      "latencyMs": 45.70663400227204,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-11ff4e61cdf7af84.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "id": "oi-train-04b194eb67efa407",
+      "sha256": "fadf030d51ae19c292714485a648d7b4929aca3eba33a7b706f978ac9bf2c0a2",
+      "proposals": [
+        {
+          "className": "toilet",
+          "xyxyPixels": [
+            317.81329345703125,
+            475.05682373046875,
+            636.6163330078125,
+            767.4212646484375
+          ],
+          "confidence": 0.9451145529747009
+        },
+        {
+          "className": "toilet",
+          "xyxyPixels": [
+            0.2505737245082855,
+            683.7703247070312,
+            71.43011474609375,
+            767.5140380859375
+          ],
+          "confidence": 0.4375021755695343
+        }
+      ],
+      "latencyMs": 45.03425299481023,
+      "overlay": ".detector-data/v2-recovery-20261206/annotation-assist-pilot/oi-train-04b194eb67efa407.jpg",
+      "decision": "HUMAN_REVIEW_REQUIRED"
+    }
+  ],
+  "humanReviewOutcome": {
+    "nativeImagesReviewed": 8,
+    "newApprovedAfterManualCorrection": 4,
+    "excludedAfterReview": 4,
+    "manualConfirmationOrAnnotationTimeMeasured": false,
+    "automaticApprovals": 0,
+    "examples": [
+      "Coffee maker false microwave",
+      "Bathtub false sink; missing middle basin/outlets/faucets",
+      "Bucket false toilet; missed wall bowl",
+      "Faucets and ceiling fan require manual additions"
+    ],
+    "decision": "Use cached pretrained proposals only as optional training-review aids for covered classes; no automatic scale-up or completeness claims"
+  },
+  "assessedAlternatives": [
+    {
+      "model": "Grounding DINO tiny",
+      "license": "Apache-2.0 per official model card",
+      "source": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+      "runtime": "Transformers installed; CPU available; weights not downloaded, speed and full-class utility not benchmarked"
+    },
+    {
+      "model": "YOLO-World",
+      "license": "Upstream repository GPL-3.0; Ultralytics integration AGPL-3.0",
+      "source": "https://github.com/AILab-CVC/YOLO-World/blob/master/LICENSE",
+      "integrationSource": "https://docs.ultralytics.com/models/yolo-world/",
+      "runtime": "Not installed/downloaded/benchmarked; no production integration"
+    }
+  ],
+  "pretrainedLicenseSource": "https://www.ultralytics.com/license"
+}

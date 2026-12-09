@@ -1,0 +1,71 @@
+[
+  {
+    "sourceFolder": ".detector-data/raw/22c498272131e8d690b06dde99782c389d1a4f8628a0a39bf1beb101f9f98666",
+    "readmes": [
+      {
+        "path": ".detector-data/raw/22c498272131e8d690b06dde99782c389d1a4f8628a0a39bf1beb101f9f98666/README.dataset.txt",
+        "sha256": "16f166def8dadc4252a90ce0ff2bf4e61e35638a1a7d033749fda1d0cefa0049",
+        "licenseClaims": [
+          "License: CC BY 4.0"
+        ],
+        "publicProjectUrls": [
+          "https://universe.roboflow.com/household-appliances/household-appliances-3zh8e"
+        ]
+      },
+      {
+        "path": ".detector-data/raw/22c498272131e8d690b06dde99782c389d1a4f8628a0a39bf1beb101f9f98666/README.roboflow.txt",
+        "sha256": "3ae7908df4f09c65fcabbd5edd7e8935930612f771eb7cc3a6e83acca352a19f",
+        "licenseClaims": [],
+        "publicProjectUrls": []
+      }
+    ],
+    "status": "PROJECT_LICENSE_EVIDENCE_ONLY_NOT_PER_IMAGE_RIGHTS_CHAIN",
+    "perImageCreatorEvidenceInReviewedReadmes": false
+  },
+  {
+    "sourceFolder": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29",
+    "readmes": [
+      {
+        "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/README.dataset.txt",
+        "sha256": "11360cd08c6672605874c9f9dde3a061c7c39a925e9a235f77acdac3155d1c0d",
+        "licenseClaims": [
+          "License: CC BY 4.0"
+        ],
+        "publicProjectUrls": [
+          "https://universe.roboflow.com/outletv2/outlet-4xvv4"
+        ]
+      },
+      {
+        "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/README.roboflow.txt",
+        "sha256": "e631a78fcf55d051df9f20c87e1e1021fdcfc67a0a29aa8c492f7ff6b7c2f933",
+        "licenseClaims": [],
+        "publicProjectUrls": []
+      }
+    ],
+    "status": "PROJECT_LICENSE_EVIDENCE_ONLY_NOT_PER_IMAGE_RIGHTS_CHAIN",
+    "perImageCreatorEvidenceInReviewedReadmes": false
+  },
+  {
+    "sourceFolder": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4",
+    "readmes": [
+      {
+        "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/README.dataset.txt",
+        "sha256": "e3859cc5a3080f5bcec80492001db1a64329c13817d1f810320612c634efe0af",
+        "licenseClaims": [
+          "License: CC BY 4.0"
+        ],
+        "publicProjectUrls": [
+          "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp"
+        ]
+      },
+      {
+        "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/README.roboflow.txt",
+        "sha256": "5447dc0120545384b9fe88413a71583dee3ff353a25ab045d46a206a615ef581",
+        "licenseClaims": [],
+        "publicProjectUrls": []
+      }
+    ],
+    "status": "PROJECT_LICENSE_EVIDENCE_ONLY_NOT_PER_IMAGE_RIGHTS_CHAIN",
+    "perImageCreatorEvidenceInReviewedReadmes": false
+  }
+]

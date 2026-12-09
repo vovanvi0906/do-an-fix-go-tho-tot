@@ -23,7 +23,7 @@ class RecommendationDebugTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual((await self.request()).status_code,401)
             self.assertEqual((await self.request(bytes([233]))).status_code,401)
     async def test_failed_clip_stage_is_sanitized_and_not_fake_success(self):
-        with patch.dict(os.environ,{'RECOMMENDATION_DEBUG_ENABLED':'true','NODE_ENV':'test','RECOMMENDATION_DEBUG_TOKEN':'x'*64}), patch('recommendation.router.decode_image_to_cv2',return_value=object()), patch('clip_classifier.is_ready',return_value=True), patch('clip_classifier.predict_clip_full',side_effect=RuntimeError('private-model-path')):
+        with patch.dict(os.environ,{'RECOMMENDATION_DEBUG_ENABLED':'true','NODE_ENV':'test','RECOMMENDATION_DEBUG_TOKEN':'x'*64}), patch('recommendation.router.decode_scan_image',return_value=object()), patch('clip_classifier.is_ready',return_value=True), patch('clip_classifier.predict_clip_full',side_effect=RuntimeError('private-model-path')):
             response=await self.request('x'*64)
             self.assertEqual(response.status_code,502)
             self.assertEqual(response.json()['detail']['stage'],'clip')

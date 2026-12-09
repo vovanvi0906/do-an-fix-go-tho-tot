@@ -1,0 +1,11 @@
+{
+  "total": 76,
+  "statusCounts": {
+    "READY_FOR_TRIAL_TRAINING": 10,
+    "READY_FOR_REVIEW": 31,
+    "ONTOLOGY_AMBIGUOUS": 16,
+    "NO_DATA_FOUND": 13,
+    "ANNOTATION_INCOMPLETE": 4,
+    "PARTIAL_DATA": 2
+  }
+}

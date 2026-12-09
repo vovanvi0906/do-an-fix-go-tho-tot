@@ -32,12 +32,12 @@ export default function ServiceRecommendationSection({ suggestedServices, target
     </Pressable>
   );
 
-  const top = (suggestedServices || []).filter(s => s.targetId === targetId).slice(0, 3);
+  const top = (suggestedServices || []).filter(s => s.targetId === targetId);
   return (
     <View nativeID="service-recommendation-section" style={st.wrap}>
-      {!!top.length && <Text style={[st.title, { color: colors.textDark }]}>Chọn dịch vụ phù hợp</Text>}
+      {!!top.length && <Text style={[st.title, { color: colors.textDark }]}>Các dịch vụ hiện có</Text>}
       {top.map(svc => renderService(svc))}
-      {!top.length && <Text style={{ color: colors.textSub, fontSize: 12.5 }}>Chưa có gợi ý phù hợp. Bạn có thể chọn dịch vụ thủ công cho thiết bị này.</Text>}
+      {!top.length && <Text style={{ color: colors.textSub, fontSize: 12.5 }}>Đối tượng này chưa có dịch vụ đang hoạt động.</Text>}
       <Pressable accessibilityRole="button" disabled={busy} onPress={() => setOpen(true)} style={({ pressed }) => [st.actionBtn, { borderColor: colors.primary, backgroundColor: colors.primaryLight, opacity: pressed || busy ? 0.7 : 1 }]}>
         <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 13 }}>Xem tất cả dịch vụ</Text>
         <Text style={{ color: colors.primary, fontSize: 20 }}>→</Text>

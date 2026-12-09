@@ -1,0 +1,53 @@
+{
+  "className": "air_fryer",
+  "query": "air fryer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "air fryer",
+      "url": "https://universe.roboflow.com/albumproject/air-fryer",
+      "type": "object-detection",
+      "classes": [
+        "air-fryer"
+      ],
+      "classCount": 1,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "air",
+      "url": "https://universe.roboflow.com/od-ub0vv/air-texh6",
+      "type": "object-detection",
+      "classes": [
+        "airplane",
+        "E2D",
+        "F14",
+        "FA-18F",
+        "MH60",
+        "f16"
+      ],
+      "classCount": 6,
+      "images": 149,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Air",
+      "url": "https://universe.roboflow.com/as-hvnhl/air-o93tk",
+      "type": "object-detection",
+      "classes": [
+        "Open Tank"
+      ],
+      "classCount": 1,
+      "images": 1212,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

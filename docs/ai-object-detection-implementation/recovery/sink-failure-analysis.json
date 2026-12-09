@@ -1,0 +1,57 @@
+{
+  "modelVersion": "fixgo-sink-main-v1-experimental",
+  "dataset": {
+    "trainImages": 115,
+    "trainPositive": 104,
+    "trainBoxes": 123,
+    "valPositive": 23,
+    "testPositive": 24,
+    "oodImages": 42
+  },
+  "verifiedFindings": [
+    {
+      "factor": "Severe data scarcity",
+      "status": "VERIFIED",
+      "evidence": "Only 104 positive training images (123 boxes) vs 500+ target; validation recall peaked at 0.08 across all thresholds"
+    },
+    {
+      "factor": "Best epoch at epoch 1 / early stopping at epoch 9",
+      "status": "VERIFIED",
+      "evidence": "results.csv shows val/mAP50-95 peaked at 0.06029 in epoch 1; val/cls_loss spiked from 2.928 (ep1) to 4.118 (ep4) and val/box_loss rose from 1.857 to 2.547 before stopping at epoch 9 (patience=8)"
+    },
+    {
+      "factor": "BatchNorm & optimization instability with batch=2",
+      "status": "VERIFIED",
+      "evidence": "training-args.yaml used batch=2, workers=0, optimizer=auto (AdamW lr peaked at 0.001857 by epoch 3) on 115 images; tiny batch=2 yields high gradient and BatchNorm variance across epochs"
+    },
+    {
+      "factor": "Small object scale distribution in Open Images Sink",
+      "status": "VERIFIED",
+      "evidence": "box-scale-audit.json shows median box area 0.0292 (2.9% of image) in train and 0.0236 in val, with 18/123 train boxes and 5/24 test boxes under 1% area"
+    },
+    {
+      "factor": "High false positive rate on OOD scenes (23.81%)",
+      "status": "VERIFIED",
+      "evidence": "10/40 reserved OOD images produced >=0.15 confidence false positives due to low operating threshold (0.15 selected on noisy val F1) and limited 11-image train negative set"
+    }
+  ],
+  "hypotheses": [
+    {
+      "factor": "Domain/extent mismatch between Open Images wide bathroom/kitchen scenes and FixGo detector needs",
+      "status": "HYPOTHESIS",
+      "rationale": "Open Images Sink boxes frequently annotate tiny distant bowls in busy rooms; multi-class COCO+LVIS training with area>=0.005/0.01 will test this on validation"
+    },
+    {
+      "factor": "Single-class random head initialization without co-occurring kitchen/bathroom negative contrast",
+      "status": "HYPOTHESIS",
+      "rationale": "1-class Sink lacked contrast classes like toilet, faucet, microwave, refrigerator, leading model to fire on generic ceramic/countertop shapes"
+    }
+  ],
+  "notVerified": [
+    {
+      "factor": "Whether GPU alone or more epochs without larger data/better batching would fix Sink v1",
+      "status": "NOT_VERIFIED",
+      "rationale": "Validation loss diverged after epoch 1; GPU only speeds execution and enables larger batch sizes (batch=16) and imgsz=640 stability"
+    }
+  ]
+}

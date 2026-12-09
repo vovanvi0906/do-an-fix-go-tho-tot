@@ -975,8 +975,8 @@ export class AdminService {
     }
     if (aiPrompts.length === 0) {
       aiPrompts = [
-        `a photo of a ${name} device in home repair`,
-        `a photo of ${slug.replace(/-/g, ' ')}`,
+        `a photo of ${name}`,
+        `a close-up view of ${slug.replace(/-/g, ' ')}`,
       ];
     }
 
@@ -1000,21 +1000,25 @@ export class AdminService {
     });
 
     this._emitCatalogSync('target', 'target_created', created);
-    try {
-      this.notifyAiServiceSync();
-    } catch (e) {}
+    const aiSync = await this.notifyAiServiceSync();
 
     return {
+      aiSync,
       success: true,
       message: `Tạo mới đối tượng "${created.name}" thành công`,
       target: created,
     };
   }
 
-  notifyAiServiceSync() {
+  async notifyAiServiceSync() {
     const aiBase = process.env.AI_SERVICE_URL || 'http://localhost:8000';
-    fetch(`${aiBase}/ai/v2/catalog/sync`, { method: 'POST', signal: AbortSignal.timeout(5000) })
-      .catch(() => fetch(`${aiBase}/ai/sync-targets`, { method: 'POST' }).catch(() => {}));
+    try {
+      const response = await fetch(`${aiBase}/ai/v2/catalog/sync`, {
+        method: 'POST', signal: AbortSignal.timeout(15000),
+      });
+      if (!response.ok) return {status:'unavailable',reason:'AI_CATALOG_SYNC_FAILED'};
+      return await response.json();
+    } catch { return {status:'unavailable',reason:'AI_CATALOG_SYNC_FAILED'}; }
   }
 
   async updateServiceTarget(id, data) {
@@ -1051,11 +1055,10 @@ export class AdminService {
     });
 
     this._emitCatalogSync('target', 'target_updated', updated);
-    try {
-      this.notifyAiServiceSync();
-    } catch (e) {}
+    const aiSync = await this.notifyAiServiceSync();
 
     return {
+      aiSync,
       success: true,
       message: `Cập nhật đối tượng "${updated.name}" thành công`,
       target: updated,
@@ -1078,11 +1081,10 @@ export class AdminService {
     });
 
     this._emitCatalogSync('target', 'target_toggled', updated);
-    try {
-      this.notifyAiServiceSync();
-    } catch (e) {}
+    const aiSync = await this.notifyAiServiceSync();
 
     return {
+      aiSync,
       success: true,
       message: `Đã ${updated.isActive ? 'kích hoạt' : 'tạm ngưng'} đối tượng "${updated.name}"`,
       target: updated,
@@ -1105,8 +1107,9 @@ export class AdminService {
         data: { isActive: false },
       });
       this._emitCatalogSync('target', 'target_toggled', updated);
-      this.notifyAiServiceSync();
+      const aiSync = await this.notifyAiServiceSync();
       return {
+        aiSync,
         success: true,
         message: `Đối tượng "${existing.name}" đang có ${existing._count.services} dịch vụ liên kết. Đã chuyển sang trạng thái tạm ngưng.`,
         target: updated,
@@ -1115,8 +1118,9 @@ export class AdminService {
 
     await this.prisma.serviceTarget.delete({ where: { id } });
     this._emitCatalogSync('target', 'target_deleted', { id });
-    this.notifyAiServiceSync();
+    const aiSync = await this.notifyAiServiceSync();
     return {
+      aiSync,
       success: true,
       message: `Đã xóa đối tượng "${existing.name}" thành công`,
       id,
@@ -1174,8 +1178,9 @@ export class AdminService {
     });
 
     this._emitCatalogSync('category', 'create', newCategory);
-    this.notifyAiServiceSync();
+    const aiSync = await this.notifyAiServiceSync();
     return {
+      aiSync,
       success: true,
       message: `Tạo mới danh mục "${newCategory.name}" thành công`,
       category: newCategory,
@@ -1246,8 +1251,9 @@ export class AdminService {
     });
 
     this._emitCatalogSync('category', 'update', updated);
-    this.notifyAiServiceSync();
+    const aiSync = await this.notifyAiServiceSync();
     return {
+      aiSync,
       success: true,
       message: `Cập nhật danh mục "${updated.name}" thành công`,
       category: updated,
@@ -1273,9 +1279,10 @@ export class AdminService {
     });
 
     this._emitCatalogSync('category', 'toggle', updated);
-    this.notifyAiServiceSync();
+    const aiSync = await this.notifyAiServiceSync();
 
     return {
+      aiSync,
       success: true,
       message: `Đã ${updated.isActive ? 'kích hoạt' : 'tạm ngưng'} danh mục "${updated.name}"`,
       category: updated,
@@ -1346,7 +1353,7 @@ export class AdminService {
         where: { id },
       });
       this._emitCatalogSync('category', 'delete', { id });
-      this.notifyAiServiceSync();
+      await this.notifyAiServiceSync();
 
       return {
         success: true,
@@ -1366,7 +1373,7 @@ export class AdminService {
         },
       });
       this._emitCatalogSync('category', 'toggle', updated);
-      this.notifyAiServiceSync();
+      await this.notifyAiServiceSync();
       return {
         success: true,
         message: `Danh mục "${existing.name}" đang có ${existing._count.services} dịch vụ liên kết. Đã chuyển sang trạng thái tạm ngưng. Bật "Xóa vĩnh viễn" nếu muốn xóa bỏ hoàn toàn.`,
@@ -1381,9 +1388,10 @@ export class AdminService {
       where: { id },
     });
     this._emitCatalogSync('category', 'delete', { id });
-    this.notifyAiServiceSync();
+    const aiSync = await this.notifyAiServiceSync();
 
     return {
+      aiSync,
       success: true,
       message: `Đã xóa danh mục "${existing.name}" thành công`,
       id,
@@ -1503,7 +1511,7 @@ export class AdminService {
     });
 
     this._emitCatalogSync('service', 'create', newService);
-    this.notifyAiServiceSync();
+    await this.notifyAiServiceSync();
     return {
       success: true,
       message: 'Tạo dịch vụ mới thành công',
@@ -1541,7 +1549,7 @@ export class AdminService {
     });
 
     this._emitCatalogSync('service', 'update', updated);
-    this.notifyAiServiceSync();
+    await this.notifyAiServiceSync();
     return {
       success: true,
       message: 'Cập nhật dịch vụ thành công',
@@ -1567,7 +1575,7 @@ export class AdminService {
     });
 
     this._emitCatalogSync('service', 'toggle', updated);
-    this.notifyAiServiceSync();
+    await this.notifyAiServiceSync();
     return {
       success: true,
       message: `Đã ${updated.isActive ? 'kích hoạt' : 'tạm ngưng'} dịch vụ "${updated.name}"`,
@@ -1628,7 +1636,7 @@ export class AdminService {
 
       await this.prisma.service.delete({ where: { id } });
       this._emitCatalogSync('service', 'delete', { id });
-      this.notifyAiServiceSync();
+      await this.notifyAiServiceSync();
 
       return {
         success: true,
@@ -1646,7 +1654,7 @@ export class AdminService {
         include: { category: true, target: true },
       });
       this._emitCatalogSync('service', 'toggle', updated);
-      this.notifyAiServiceSync();
+      await this.notifyAiServiceSync();
       return {
         success: true,
         message: `Dịch vụ "${existing.name}" đã có dữ liệu liên kết (${existing._count?.orders || 0} đơn). Đã chuyển sang trạng thái tạm ngưng. Bật "Xóa vĩnh viễn" nếu muốn xóa bỏ hoàn toàn.`,
@@ -1659,7 +1667,7 @@ export class AdminService {
     // 3. Nếu không có dữ liệu liên kết -> Xóa vĩnh viễn bình thường
     await this.prisma.service.delete({ where: { id } });
     this._emitCatalogSync('service', 'delete', { id });
-    this.notifyAiServiceSync();
+    await this.notifyAiServiceSync();
 
     return {
       success: true,

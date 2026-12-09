@@ -1,0 +1,14 @@
+{
+  "status": "NOT_RUN_INDEPENDENT_EVALUATION",
+  "modelVersion": "fixgo-ac-smoke-v1",
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "mAP50": null,
+  "mAP50_95": null,
+  "perClass": null,
+  "ood": null,
+  "baselineComparison": null,
+  "validationOnlyCsv": "evidence/smoke-results.csv",
+  "note": "4-image infrastructure smoke cannot serve acceptance;held-out image untouched"
+}

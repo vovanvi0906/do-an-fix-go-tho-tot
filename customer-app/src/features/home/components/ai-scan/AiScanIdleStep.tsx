@@ -11,7 +11,7 @@ interface AiScanIdleStepProps {
 
 const TIPS = [
   { icon: 'sunny-outline', label: 'Đủ ánh sáng' },
-  { icon: 'scan-outline', label: 'Cận vùng lỗi' },
+  { icon: 'scan-outline', label: 'Cận đối tượng' },
   { icon: 'eye-outline', label: 'Rõ nét toàn cảnh' },
 ] as const;
 
@@ -47,7 +47,7 @@ export function AiScanIdleStep({ onLaunchCamera, onLaunchLibrary }: AiScanIdleSt
 
         <Text style={s.title}>Chụp hoặc chọn ảnh thiết bị</Text>
         <Text style={s.desc}>
-          Đưa thiết bị hoặc vị trí hỏng vào giữa khung để AI nhận diện loại máy và gợi ý đúng thợ sửa.
+          Đưa một đối tượng vào giữa khung. Nếu có nhiều đối tượng, hãy chọn vùng ảnh hoặc chụp lại.
         </Text>
 
         <View style={s.tipsRow}>
@@ -75,7 +75,7 @@ export function AiScanIdleStep({ onLaunchCamera, onLaunchLibrary }: AiScanIdleSt
             </View>
             <View style={s.actionTextCol}>
               <Text style={s.primaryText}>Mở máy ảnh (Camera)</Text>
-              <Text style={s.primarySub}>Chụp trực tiếp sự cố hiện tại</Text>
+              <Text style={s.primarySub}>Chụp rõ đối tượng bạn muốn chọn dịch vụ</Text>
             </View>
             <Ionicons name="chevron-forward" size={18} color="#E0F2FE" />
           </LinearGradient>

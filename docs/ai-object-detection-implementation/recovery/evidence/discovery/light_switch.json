@@ -1,0 +1,53 @@
+{
+  "className": "light_switch",
+  "query": "light switch",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "light switch",
+      "url": "https://universe.roboflow.com/fgde/light-switch",
+      "type": "object-detection",
+      "classes": [
+        "1:",
+        "2:",
+        "3:",
+        "4:"
+      ],
+      "classCount": 4,
+      "images": 92,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "light switch",
+      "url": "https://universe.roboflow.com/augmentation-jm9dz/light-switch-do2zh",
+      "type": "object-detection",
+      "classes": [
+        "light switch"
+      ],
+      "classCount": 1,
+      "images": 30,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Light Switch",
+      "url": "https://universe.roboflow.com/graduation-ucjew/light-switch-dedf6",
+      "type": "object-detection",
+      "classes": [
+        "switch - v1 switch_model1",
+        "table - v2 2023-12-30 6:32pm",
+        "undefined"
+      ],
+      "classCount": 3,
+      "images": 301,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "pythonTests": {
+    "passed": 37,
+    "failed": 0,
+    "command": "PYTHONPATH=ai-service ai-service/.venv-detector/bin/python -m unittest ai-service/eval/test_detection_data.py ai-service/eval/test_detection_download.py ai-service/eval/test_detector_runtime.py ai-service/eval/test_detection_recovery.py"
+  },
+  "notebookCells": "PARSE_PASS_NOT_CLOUD_EXECUTED",
+  "liveHealth": "DISABLED_CLIP_ONLINE",
+  "multipartUploadHTTP": 200,
+  "actualFailedManifest": "REJECTED_PASS",
+  "deployedModelHashes": "UNCHANGED",
+  "catalogReadOnlyHash": "UNCHANGED",
+  "passingCandidateE2E": "NOT_RUN_NO_QUALIFIED_CANDIDATE",
+  "physicalPhoneAcceptance": "NOT_RUN",
+  "backendAndMobileTests": "PREVIOUS_TURN_RESULTS_ONLY_NO_BACKEND_UI_CHANGES_THIS_RECOVERY"
+}

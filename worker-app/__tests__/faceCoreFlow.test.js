@@ -166,3 +166,24 @@ it('embedded camera survives the Android camera permission dialog and opens afte
   expect(h.result.current.cameraVisible).toBe(true);
   expect(ImagePicker.launchCameraAsync).not.toHaveBeenCalled();
 });
+
+it('shows success on the first order verification when device time trails server time', async () => {
+  const { syncServerClock } = require('../src/utils/serverClock');
+  const serverTime = Date.now() + 1500;
+  const currentProof = { ...proof('ORDER', 'order-1'), issuedAt: new Date(serverTime - 10).toISOString() };
+  apiClient.post.mockResolvedValueOnce({ data: makeSession('ORDER', 'order-1') })
+    .mockResolvedValueOnce({ data: { verified: true, proof: currentProof } });
+  const h = await hook('order-1');
+  await act(async () => h.result.current.takeSelfie());
+  // The real API interceptor syncs this timestamp from the status response.
+  apiClient.get.mockImplementation(async () => {
+    syncServerClock(new Date(serverTime).toISOString());
+    return { data: { ...ready, canUseOrderProof: true, orderProof: currentProof } };
+  });
+  try {
+    await act(async () => h.result.current.verify());
+    expect(h.result.current.result).toMatchObject({ verified: true, proof: currentProof });
+    expect(h.result.current.showModal).toBe(true);
+    expect(h.result.current.imageUri).toBeNull();
+  } finally { syncServerClock(new Date().toISOString()); }
+});

@@ -48,6 +48,7 @@ const Ionicons = ({ name, ...props }) => {
 import { orderService } from "../../../src/services/api/orderService";
 import { socketService } from "../../../src/services/socket/socketService";
 import { useOrderRecovery } from "../../../src/features/orders/hooks/useOrderRecovery";
+import { useWorkerOfferRecovery } from "../../../src/features/orders/hooks/useWorkerOfferRecovery";
 import { useIncomingOrderAlert } from "../../../src/features/settings/useIncomingOrderAlert";
 import { useAuth } from "../../../src/features/auth";
 import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
@@ -97,6 +98,8 @@ export default function WorkerDashboardScreen() {
     }
   }, [profile]);
   const [incomingOrder, setIncomingOrder] = useState(null);
+  const seenOffers = useRef(new Set());
+  useEffect(() => { seenOffers.current = new Set(); }, [user?.id]);
   const [countdown, setCountdown] = useState(30);
   const [isAccepting, setIsAccepting] = useState(false);
   const [conflictMessage, setConflictMessage] = useState("");
@@ -112,6 +115,16 @@ export default function WorkerDashboardScreen() {
     reload: reloadActive,
   } = useOrderRecovery(loadActive, user?.id);
   useWorkerPresenceLocation(isOnline, Boolean(activeOrder));
+  const showOffer = useCallback(offer => {
+    setIncomingOrder(offer);
+    setCountdown(offer.countdownSeconds || 30);
+    setConflictMessage("");
+  }, []);
+  useWorkerOfferRecovery(
+    isOnline && !activeLoading && !activeError && !activeOrder && !incomingOrder && !isAccepting,
+    seenOffers,
+    showOffer,
+  );
 
   useFocusEffect(
     useCallback(() => {
@@ -189,6 +202,8 @@ export default function WorkerDashboardScreen() {
     const handleNewOrder = (orderData) => {
       console.log("🔔 [Worker Socket] Có đơn hàng mới phát sóng:", orderData);
       if (isOnline && !activeLoading && !activeError && !activeOrder) {
+        if (!orderData?.orderId || seenOffers.current.has(orderData.orderId)) return;
+        seenOffers.current.add(orderData.orderId);
         setIncomingOrder(orderData);
         setCountdown(orderData.countdownSeconds || 30);
         setConflictMessage("");
@@ -253,14 +268,16 @@ export default function WorkerDashboardScreen() {
       return;
     setIsAccepting(true);
     setConflictMessage("");
+    const acceptedOrderId = incomingOrder.orderId;
 
     try {
       console.log(`⚡ [Worker] Gửi yêu cầu nhận đơn #${incomingOrder.orderId}`);
-      const res = await orderService.acceptOrder(incomingOrder.orderId);
+      const res = await orderService.acceptOrder(acceptedOrderId);
 
       console.log("🎉 [Worker] Nhận đơn thành công 200 OK:", res);
-      await reloadActive();
       setIncomingOrder(null);
+      router.push(`/(worker)/job/${acceptedOrderId}`);
+      void reloadActive();
     } catch (error) {
       console.error("❌ [Worker Accept Error]:", error.message);
       // BẮT LỖI TRANH CHẤP RACE CONDITION (HTTP 409 Conflict)

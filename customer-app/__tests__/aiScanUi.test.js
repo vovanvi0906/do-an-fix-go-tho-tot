@@ -19,19 +19,19 @@ jest.mock('expo-image-picker', () => ({
 }));
 
 jest.mock('../src/services/api/aiService', () => ({
-  diagnoseIssueImage: jest.fn(async () => ({
-    status: 'suggested',
-    imageUrl: 'file:///tmp/broken-ac.jpg',
-    categoryName: 'Điện lạnh',
-    suggestedCategoryId: 'cat-03',
-    suggestedServiceId: 'svc-01',
-    suggestedServiceName: 'Vệ sinh máy lạnh treo tường',
-    detectedLabels: ['air-conditioner'],
-    estimatedPriceRange: { formatted: '150.000 đ - 250.000 đ' },
-    availableCategories: [],
-    availableServices: [],
-    questions: [],
-  })),
+  diagnoseIssueImage: jest.fn(async (_uri, _note, answers = {}) => {
+    const target = { id: 'target-ac', name: 'Máy lạnh', categoryId: 'cat-03' };
+    const service = { id: 'svc-01', targetId: target.id, name: 'Vệ sinh máy lạnh treo tường', basePrice: 150000 };
+    const confirmed = !!answers.targetId;
+    return {
+      status: answers.serviceId ? 'suggested' : 'needs_more_info', imageUrl: 'file:///tmp/broken-ac.jpg',
+      categoryName: 'Điện lạnh', suggestedCategoryId: 'cat-03', suggestedTargetId: target.id,
+      suggestedTargetName: target.name, target: confirmed ? target : null, requiresConfirmation: !confirmed,
+      suggestedServiceId: answers.serviceId || null, suggestedServiceName: answers.serviceId ? service.name : null,
+      detectedLabels: [], availableCategories: [], availableTargets: [target],
+      services: confirmed ? [service] : [], availableServices: confirmed ? [service] : [],
+    };
+  }),
 }));
 
 import AiBanner from '../src/features/home/components/AiBanner';
@@ -72,10 +72,13 @@ describe('Redesigned AI Scan Banner & Modal', () => {
     fireEvent.press(ui.getByText('Focus gần'));
     fireEvent.press(ui.getByText('Cắt ảnh & Quét AI'));
 
-    await waitFor(() => {
-      expect(ui.getByText('Vệ sinh máy lạnh treo tường')).toBeTruthy();
-      expect(ui.getByText('Xác nhận dịch vụ')).toBeTruthy();
-    }, { timeout: 3000 });
+    await waitFor(() => expect(ui.getByText('Đúng thiết bị này')).toBeTruthy());
+    expect(ui.queryByText('Xác nhận dịch vụ')).toBeNull();
+    fireEvent.press(ui.getByText('Đúng thiết bị này'));
+    await waitFor(() => expect(ui.getByLabelText('Chọn dịch vụ Vệ sinh máy lạnh treo tường')).toBeTruthy());
+    expect(ui.queryByText('Xác nhận dịch vụ')).toBeNull();
+    fireEvent.press(ui.getByLabelText('Chọn dịch vụ Vệ sinh máy lạnh treo tường'));
+    await waitFor(() => expect(ui.getByText('Xác nhận dịch vụ')).toBeTruthy());
 
     fireEvent.press(ui.getByText('Xác nhận dịch vụ'));
     expect(onConfirmBooking).toHaveBeenCalledWith(expect.objectContaining({

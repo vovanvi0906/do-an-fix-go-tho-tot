@@ -1,0 +1,57 @@
+{
+  "className": "power_outlet",
+  "query": "electrical outlet socket",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "rhineo-electrical-outlet",
+      "url": "https://universe.roboflow.com/rias-workspace/rhineo-electrical-outlet",
+      "type": "object-detection",
+      "classes": [
+        "cover_plate",
+        "outlet",
+        "outlet_box",
+        "outlet_screw",
+        "pliers",
+        "screwdriver_flat",
+        "screwdriver_phillips",
+        "terminal_screw",
+        "voltage_tester",
+        "wire_exposed",
+        "wire_ground",
+        "wire_hot",
+        "wire_neutral",
+        "wire_nut"
+      ],
+      "classCount": 14,
+      "images": 3474,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "outlet",
+      "url": "https://universe.roboflow.com/abel-rwf8u/outlet-4kyxv",
+      "type": "object-detection",
+      "classes": [],
+      "classCount": 0,
+      "images": 31,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Outlet",
+      "url": "https://universe.roboflow.com/abel-rwf8u/outlet-5oegn",
+      "type": "object-detection",
+      "classes": [],
+      "classCount": 0,
+      "images": 31,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

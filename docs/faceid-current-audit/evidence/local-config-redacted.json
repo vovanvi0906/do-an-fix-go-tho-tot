@@ -1,0 +1,78 @@
+{
+  "server/.env": {
+    "safe_values": {
+      "FACE_CORE_ENABLED": "true",
+      "FACE_PAD_MODE": "experimental",
+      "FACE_PAD_THRESHOLD": "0.60",
+      "FACE_BIOMETRIC_CAPTURE_APPROVED": "true",
+      "NODE_ENV": "development"
+    },
+    "presence_only": {
+      "AI_FACE_SERVICE_TOKEN": true,
+      "FACE_TEMPLATE_KEYS_JSON": true,
+      "FACE_NONCE_KEY_BASE64": true,
+      "FACE_TEMPLATE_KEY_ID": true,
+      "FACE_RESEARCH_AI_TOKEN": false,
+      "FACE_TEST_TOKEN": false,
+      "DATABASE_URL": true
+    }
+  },
+  "ai-service/.env": {
+    "safe_values": {
+      "FACE_PAD_MODE": "experimental",
+      "FACE_PAD_THRESHOLD": "0.60",
+      "FACE_MODEL_DIR": "/home/vanvi/Work/do-an-fix-go-tho-tot/ai-service/weights",
+      "FACE_PAD_MODEL_PATH": "/home/vanvi/.cache/fixgo-pad-mn3/anti-spoof-mn3.onnx"
+    },
+    "presence_only": {
+      "AI_FACE_SERVICE_TOKEN": true,
+      "FACE_TEMPLATE_KEYS_JSON": false,
+      "FACE_NONCE_KEY_BASE64": false,
+      "FACE_TEMPLATE_KEY_ID": false,
+      "FACE_RESEARCH_AI_TOKEN": false,
+      "FACE_TEST_TOKEN": false,
+      "DATABASE_URL": false
+    }
+  },
+  "pad_artifact": {
+    "configured": true,
+    "path": "/home/vanvi/.cache/fixgo-pad-mn3/anti-spoof-mn3.onnx",
+    "exists": true,
+    "bytes": 12270179,
+    "sha256": "c4c99af04603b62d7e44f6f4daeb33e0daeccc696008c0b1d62f6f5cebbb3262"
+  },
+  "worker-app/.env": {
+    "safe_values": {},
+    "presence_only": {
+      "AI_FACE_SERVICE_TOKEN": false,
+      "FACE_TEMPLATE_KEYS_JSON": false,
+      "FACE_NONCE_KEY_BASE64": false,
+      "FACE_TEMPLATE_KEY_ID": false,
+      "FACE_RESEARCH_AI_TOKEN": false,
+      "FACE_TEST_TOKEN": false,
+      "DATABASE_URL": false
+    }
+  },
+  "shell_env_presence": {
+    "FACE_CORE_ENABLED": false,
+    "FACE_PAD_MODE": false,
+    "FACE_PAD_THRESHOLD": false,
+    "FACE_IDENTITY_THRESHOLD": false,
+    "FACE_BIOMETRIC_CAPTURE_APPROVED": false,
+    "FACE_CONSENT_VERSION": false,
+    "NODE_ENV": false,
+    "APP_ENV": false,
+    "FACE_MODEL_DIR": false,
+    "FACE_PAD_MODEL_PATH": false,
+    "FACE_RESEARCH_ISOLATED": false,
+    "FACE_RESEARCH_CAPTURE_APPROVED": false,
+    "FACE_TEST_LOCAL_ONLY": false,
+    "AI_FACE_SERVICE_TOKEN": false,
+    "FACE_TEMPLATE_KEYS_JSON": false,
+    "FACE_NONCE_KEY_BASE64": false,
+    "FACE_TEMPLATE_KEY_ID": false,
+    "FACE_RESEARCH_AI_TOKEN": false,
+    "FACE_TEST_TOKEN": false,
+    "DATABASE_URL": false
+  }
+}

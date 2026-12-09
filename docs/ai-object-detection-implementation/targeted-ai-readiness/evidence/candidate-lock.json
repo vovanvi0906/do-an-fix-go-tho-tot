@@ -1,0 +1,41 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "framing": "native_center_crop",
+  "policy": {
+    "threshold": 0.28,
+    "margin": 0.01,
+    "calibrationMetrics": {
+      "positiveImages": 84,
+      "oodImages": 47,
+      "rawTop1": 0.6428571428571429,
+      "rawTop3": 0.7976190476190477,
+      "top1": 0.4523809523809524,
+      "top3": 0.4880952380952381,
+      "correctTargetAvailability": 0.4880952380952381,
+      "autoSelectionPrecision": 0.8837209302325582,
+      "autoSelectedImages": 43,
+      "positiveCoverage": 0.5,
+      "unknownRejection": 0.9787234042553191,
+      "oodFpr": 0.02127659574468085,
+      "falseSuggestionPrimaryImageRate": 0.22137404580152673,
+      "falseAutoSelectionRate": 0.11627906976744186,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 0.0,
+      "latencyP95Ms": 0.0,
+      "acceptedTop3Precision": 0.9534883720930233,
+      "falseSuggestionCandidateRate": 0.5591397849462365,
+      "macroRawTop1": 0.6037037037037037,
+      "macroAcceptedTop1": 0.42314814814814816,
+      "microRawTop1": 0.6428571428571429,
+      "evaluatedTargets": 36
+    }
+  },
+  "experimentSha256": "f97a4328a7aad566ab068e57c83ef7698ac99b77650dd2962958457c06f11aef",
+  "codeSha256": "62cab5145f6ab7f6739965700463a24e842a36bd3b8fb26d17be1a8e0d2d634e",
+  "parentSelectionSha256": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+  "promptSha256": "0c876a5c36de72b0c89b6c8baee9b895f8f05bc7392a874ff96f933bd4834b89",
+  "eligibleForApp": false,
+  "independentTestPerformed": false,
+  "trainingPerformed": false
+}

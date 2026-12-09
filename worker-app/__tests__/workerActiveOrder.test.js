@@ -19,7 +19,7 @@ jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn()
 jest.mock('expo-image-picker', () => ({}));
 jest.mock('../src/features/auth', () => ({ useAuth: () => ({ user: { id: 'worker-1' } }) }));
 jest.mock('../src/services/api/apiClient', () => ({ apiClient: { get: jest.fn(), patch: jest.fn() } }));
-jest.mock('../src/services/api/orderService', () => ({ orderService: { getCurrentWorkerOrder: jest.fn() } }));
+jest.mock('../src/services/api/orderService', () => ({ orderService: { getCurrentWorkerOrder: jest.fn(), acceptOrder: jest.fn() } }));
 jest.mock('../src/services/socket/socketService', () => ({ socketService: {
   connect: jest.fn(), on: jest.fn(), off: jest.fn(), joinOrderRoom: jest.fn(), leaveOrderRoom: jest.fn(),
 } }));
@@ -125,4 +125,37 @@ it('can toggle online, offline, then online again without duplicate status reque
     });
   }
   expect(apiClient.patch).toHaveBeenCalledTimes(3);
+});
+
+async function showIncomingOffer(ui) {
+  await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
+  const handler = socketService.on.mock.calls.filter(([event]) => event === 'order.new').slice(-1)[0][1];
+  act(() => handler({ orderId: 'accepted-order-1', service: { name: 'Dịch vụ mới' } }));
+}
+
+it('opens the accepted job immediately without waiting for active-order refresh', async () => {
+  apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  let resolveAccept;
+  orderService.acceptOrder.mockImplementation(() => new Promise(resolve => { resolveAccept = resolve; }));
+  const ui = render(<WorkerDashboardScreen />);
+  await showIncomingOffer(ui);
+  fireEvent.press(ui.getByText(/NHẬN ĐƠN NGAY/));
+  expect(orderService.acceptOrder).toHaveBeenCalledWith('accepted-order-1');
+  expect(mockPush).not.toHaveBeenCalled();
+  orderService.getCurrentWorkerOrder.mockImplementation(() => new Promise(() => {}));
+  await act(async () => resolveAccept({ success: true }));
+  expect(mockPush).toHaveBeenCalledWith('/(worker)/job/accepted-order-1');
+});
+
+it('stays on the dashboard when acceptance fails', async () => {
+  apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  orderService.acceptOrder.mockRejectedValue(new Error('Đơn đã có thợ khác nhận'));
+  const ui = render(<WorkerDashboardScreen />);
+  await showIncomingOffer(ui);
+  fireEvent.press(ui.getByText(/NHẬN ĐƠN NGAY/));
+  await waitFor(() => expect(ui.getByText('Đơn đã có người nhận')).toBeTruthy());
+  expect(mockPush).not.toHaveBeenCalled();
 });

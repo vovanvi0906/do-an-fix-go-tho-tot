@@ -1,0 +1,58 @@
+{
+  "className": "coffee_machine",
+  "query": "coffee maker",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "coffee maker",
+      "url": "https://universe.roboflow.com/test1-ewabc/coffee-maker",
+      "type": "object-detection",
+      "classes": [
+        "sink",
+        "Coffeemaker",
+        "Coffemaker",
+        "Dish Washer",
+        "Microwave",
+        "Stand Mixer",
+        "Stove",
+        "baking oven",
+        "coffeemachine"
+      ],
+      "classCount": 9,
+      "images": 545,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "coffee-maker",
+      "url": "https://universe.roboflow.com/coffee-y1oil/coffee-maker-rrpeo",
+      "type": "object-detection",
+      "classes": [
+        "coffee-maker",
+        "coffee-maker-brand"
+      ],
+      "classCount": 2,
+      "images": 40,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "coffee-maker-detector",
+      "url": "https://universe.roboflow.com/coffee-maker/coffee-maker-detector",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "Coffeemaker"
+      ],
+      "classCount": 2,
+      "images": 532,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 7
+    }
+  ]
+}
