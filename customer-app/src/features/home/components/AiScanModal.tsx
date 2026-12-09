@@ -3,6 +3,7 @@ import { View, Modal, Animated, Easing, Platform, StyleSheet } from 'react-nativ
 import * as Haptics from 'expo-haptics';
 import { useAppTheme } from '../../../theme';
 import type { AiDiagnosisResponse } from '../../../services/api/aiService';
+import { hasConfirmedServiceSelection } from '../../../services/api/confirmedServiceSelection';
 import { useAiScanFlow } from '../hooks/useAiScanFlow';
 import { AiScanHeader } from './ai-scan/AiScanHeader';
 import { AiScanIdleStep } from './ai-scan/AiScanIdleStep';
@@ -42,7 +43,7 @@ export default function AiScanModal({ visible, onClose, onConfirmBooking }: AiSc
 
   const handleConfirm = () => {
     if (isNative) Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => {});
-    if (!diagnosisResult || diagnosisResult.status !== 'suggested' || !diagnosisResult.suggestedServiceId) return;
+    if (!diagnosisResult || !hasConfirmedServiceSelection(diagnosisResult)) return;
     onConfirmBooking(diagnosisResult);
     handleCloseModal();
   };

@@ -5,6 +5,7 @@ import { isCurrentFaceProof } from '../services/proof';
 import { apiClient } from '../../../services/api/apiClient';
 import { useState, useCallback, useRef, useEffect } from 'react';
 import { AppState } from 'react-native';
+import { serverNow } from '../../../utils/serverClock';
 import * as ImagePicker from 'expo-image-picker';
 
 export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embeddedCamera = false } = {}) => {
@@ -101,14 +102,14 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       if (attempt !== generation.current) return;
       if (!permission.granted) { report('Cần quyền camera. Bạn có thể cấp quyền trong cài đặt rồi thử lại.'); return; }
       const purpose = mode === 'enrollment' ? 'ENROLLMENT' : orderId ? 'ORDER' : 'DAILY';
-      if (captureSession.current && Date.parse(captureSession.current.expiresAt) <= Date.now()) { captureSession.current = null; requestKey.current = null; }
+      if (captureSession.current && Date.parse(captureSession.current.expiresAt) <= serverNow()) { captureSession.current = null; requestKey.current = null; }
       if (!captureSession.current) {
         requestKey.current ||= Crypto.randomUUID();
         const controller = new AbortController(); pending.current = controller;
         const response = await apiClient.post('/workers/me/face/sessions', { purpose, requestKey: requestKey.current, ...(orderId && purpose === 'ORDER' ? { orderId } : {}) }, { signal: controller.signal });
         if (attempt !== generation.current) return;
         const session = response.data || response;
-        if (!session.id || !session.nonce || session.purpose !== purpose || (session.orderId || null) !== (purpose === 'ORDER' ? orderId : null) || !(Date.parse(session.expiresAt) > Date.now())) throw new Error('INVALID_SESSION');
+        if (!session.id || !session.nonce || session.purpose !== purpose || (session.orderId || null) !== (purpose === 'ORDER' ? orderId : null) || !(Date.parse(session.expiresAt) > serverNow())) throw new Error('INVALID_SESSION');
         captureSession.current = session;
       }
       if (embeddedCamera) { setCameraVisible(true); return; }
@@ -120,7 +121,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
 
   const acceptCapture = useCallback(uri => {
     setCameraVisible(false);
-    if (!captureSession.current || Date.parse(captureSession.current.expiresAt) <= Date.now()) {
+    if (!captureSession.current || Date.parse(captureSession.current.expiresAt) <= serverNow()) {
       void deleteCaptureFile(uri); captureSession.current = null; requestKey.current = null;
       report('Phiên chụp đã hết hạn. Vui lòng bắt đầu lượt quét mới.'); return;
     }
@@ -130,7 +131,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
   const verify = useCallback(async () => {
     if (lock.current) return;
     const session = captureSession.current;
-    if (!session || !imageUri || Date.parse(session.expiresAt) <= Date.now()) { report('Phiên xác thực chưa sẵn sàng hoặc đã hết hạn. Vui lòng chụp lại.'); return; }
+    if (!session || !imageUri || Date.parse(session.expiresAt) <= serverNow()) { report('Phiên xác thực chưa sẵn sàng hoặc đã hết hạn. Vui lòng chụp lại.'); return; }
     lock.current = true; setIsAnalyzing(true);
     const attempt = generation.current, controller = new AbortController(); pending.current = controller;
     try {
@@ -146,8 +147,8 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       const current = statusResponse.data || statusResponse; setStatus(current);
       let result;
       if (mode === 'enrollment') {
-        if (!outcome.enrolled || current.enrollmentStatus !== 'ENROLLED' || current.templateVersion !== session.templateVersion) throw new Error('ENROLLMENT_NOT_CONFIRMED');
-        result = { enrolled: true, verified: false, message: 'Máy chủ đã lưu đăng ký khuôn mặt. Xác thực riêng cho từng đơn khi đã đến nơi.' };
+        if (!outcome.enrolled || !['ENROLLED', 'PENDING_IDENTITY_REVIEW'].includes(current.enrollmentStatus) || current.templateVersion !== session.templateVersion) throw new Error('ENROLLMENT_NOT_CONFIRMED');
+        result = { enrolled: true, verified: false, trusted: current.enrollmentStatus === 'ENROLLED', message: current.enrollmentStatus === 'PENDING_IDENTITY_REVIEW' ? 'Mẫu đã lưu và đang chờ Admin đối chiếu danh tính có giám sát. Chưa thể xác thực theo đơn cho đến khi được xác nhận.' : 'Mẫu đã được xác nhận. Xác thực riêng cho từng đơn khi đã đến nơi.' };
       } else {
         const proof = orderId ? current.orderProof : current.dailyProof;
         if (!outcome.verified || outcome.proof?.id !== proof?.id || proof?.templateVersion !== session.templateVersion || !isCurrentFaceProof(proof, orderId ? 'ORDER' : 'DAILY', orderId || null)) throw new Error('PROOF_NOT_CONFIRMED');
@@ -212,7 +213,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
     } finally { if (attempt === generation.current) { lock.current = false; setIsAnalyzing(false); } }
   }, [mode, report]);
   const reset = useCallback(() => {
-    if (captureSession.current && Date.parse(captureSession.current.expiresAt) <= Date.now()) { captureSession.current = null; requestKey.current = null; setImageUri(null); }
+    if (captureSession.current && Date.parse(captureSession.current.expiresAt) <= serverNow()) { captureSession.current = null; requestKey.current = null; setImageUri(null); }
     // Preserve request key/session/capture for an idempotent retry after network failure.
     setShowModal(false); setResult(null);
   }, []);

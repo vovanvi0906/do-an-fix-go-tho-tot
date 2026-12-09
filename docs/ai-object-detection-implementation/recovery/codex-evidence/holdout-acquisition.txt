@@ -1,0 +1,29 @@
+{
+  "status": "REVIEW_REQUIRED_NOT_FINAL_LOCKED",
+  "modelInferencePerformed": false,
+  "sources": [
+    "https://storage.googleapis.com/openimages/web/download_v7.html"
+  ],
+  "positiveCounts": {
+    "toilet": 50,
+    "power_outlet": 29,
+    "refrigerator": 56,
+    "faucet": 67,
+    "microwave": 48,
+    "sink": 61,
+    "ceiling_fan": 3,
+    "blender": 1,
+    "washing_machine": 5
+  },
+  "negativeCandidates": 49,
+  "nearDuplicateRejected": 8,
+  "downloadOrStructureRejected": [],
+  "missingClasses": [
+    "air_conditioner"
+  ],
+  "blockers": [
+    "Per-image all-class completeness review pending; negatives only have partial absence labels",
+    "Cross-source creator/augmentation lineage cannot be fully established from COCO metadata",
+    "No verified air_conditioner holdout source in cached Open Images class mapping"
+  ]
+}

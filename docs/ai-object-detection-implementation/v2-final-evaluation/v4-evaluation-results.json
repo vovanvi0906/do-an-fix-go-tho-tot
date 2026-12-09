@@ -1,0 +1,1285 @@
+{
+  "schema": "fixgo.v4-independent-evaluation.v1",
+  "scope": "RESEARCH_ONLY_ONE_SHOT_FINAL_EVALUATION",
+  "selectionLockVersion": "80aeab519b69efc81e1cf7a5927adfb1bd79ec9b311fd348d1de55cc1fd3044d",
+  "holdoutDatasetVersion": "e42ce76458dd9cba00869a4dcbc055c55baa6db7138da6f6432d0cd59c41fc4b",
+  "holdoutSha256": "ccc596bde174e82bdd54c438b134beb2731e419ac840041132bd610bfda793b7",
+  "disclosureClaim": {
+    "holdoutVersion": "e42ce76458dd9cba00869a4dcbc055c55baa6db7138da6f6432d0cd59c41fc4b",
+    "modelSha256": "2dc3ea187ea1f0acdca7c362eb2e2c8c8f4954f3b5ec7d9776f9a85ec8506ead",
+    "reservedAt": "2026-12-06T22:07:50.151956+00:00",
+    "output": "/home/vanvi/Work/do-an-fix-go-tho-tot/docs/ai-object-detection-implementation/v2-final-evaluation/v4-one-shot-eval",
+    "status": "RESERVED_BEFORE_INFERENCE_NO_AUTOMATIC_RETRY"
+  },
+  "holdoutSummary": {
+    "totalImages": 577,
+    "positiveImages": 508,
+    "oodNegatives": 69,
+    "totalPositiveBoxes": 922
+  },
+  "acceptanceGateCheck": {
+    "primaryModel": "YOLO_V2_0.35",
+    "metricTargetsPassed": false,
+    "acceptancePassed": false,
+    "perClassMinimumRequired": {
+      "precision": 0.85,
+      "recall": 0.8,
+      "mAP50": 0.85,
+      "mAP50_95": 0.6
+    },
+    "maximumOodFalsePositiveImageRate": 0.05,
+    "actualOodFpr": "13/69 (0.1884)",
+    "oodGatePassed": false,
+    "failingClasses": {
+      "air_conditioner": [
+        "precision 0.4583 < 0.85",
+        "recall 0.1250 < 0.8",
+        "mAP50 0.1767 < 0.85",
+        "mAP50_95 0.0735 < 0.6"
+      ],
+      "blender": [
+        "precision 0.7333 < 0.85",
+        "recall 0.6346 < 0.8",
+        "mAP50 0.7369 < 0.85",
+        "mAP50_95 0.3795 < 0.6"
+      ],
+      "ceiling_fan": [
+        "precision 0.6857 < 0.85",
+        "recall 0.7059 < 0.8",
+        "mAP50 0.6732 < 0.85",
+        "mAP50_95 0.2786 < 0.6"
+      ],
+      "faucet": [
+        "precision 0.3889 < 0.85",
+        "recall 0.2023 < 0.8",
+        "mAP50 0.1522 < 0.85",
+        "mAP50_95 0.0584 < 0.6"
+      ],
+      "microwave": [
+        "precision 0.7581 < 0.85",
+        "recall 0.5663 < 0.8",
+        "mAP50 0.6159 < 0.85",
+        "mAP50_95 0.3059 < 0.6"
+      ],
+      "power_outlet": [
+        "precision 0.4762 < 0.85",
+        "recall 0.2041 < 0.8",
+        "mAP50 0.1785 < 0.85",
+        "mAP50_95 0.0627 < 0.6"
+      ],
+      "refrigerator": [
+        "precision 0.7692 < 0.85",
+        "recall 0.5882 < 0.8",
+        "mAP50 0.6609 < 0.85",
+        "mAP50_95 0.3798 < 0.6"
+      ],
+      "sink": [
+        "precision 0.5234 < 0.85",
+        "recall 0.3567 < 0.8",
+        "mAP50 0.3964 < 0.85",
+        "mAP50_95 0.1344 < 0.6"
+      ],
+      "toilet": [
+        "precision 0.6104 < 0.85",
+        "recall 0.7833 < 0.8",
+        "mAP50 0.7762 < 0.85",
+        "mAP50_95 0.4260 < 0.6"
+      ],
+      "washing_machine": [
+        "precision 0.6829 < 0.85",
+        "recall 0.3733 < 0.8",
+        "mAP50 0.4433 < 0.85",
+        "mAP50_95 0.1822 < 0.6"
+      ]
+    },
+    "blockers": [
+      "METRIC_TARGETS_FAILED",
+      "BUSINESS_MAPPING_NOT_ACCEPTED",
+      "CRITERIA_NOT_APPROVED",
+      "TRAINING_IMAGE_RIGHTS_RESEARCH_ONLY",
+      "CATALOG_COVERAGE_10_OF_66_TARGETS"
+    ]
+  },
+  "detectorMetrics": {
+    "YOLO_V2_0.35": {
+      "micro": {
+        "precision": 0.5983606557377049,
+        "recall": 0.3958785249457701,
+        "f1": 0.47650130548302877,
+        "truePositives": 365,
+        "falsePositives": 245,
+        "falseNegatives": 557,
+        "images": 577,
+        "recognitionCoverage": 0.6655112651646448,
+        "falsePositiveImages": 13,
+        "meanLatencyMs": 50.562260019177515
+      },
+      "macroF1": 0.5032442058536437,
+      "macroAP50": 0.4810177184370576,
+      "macroAP50_95": 0.2280956262822292,
+      "oodNegatives": 69,
+      "oodFpImages": 13,
+      "oodFalsePositiveImageRate": 0.18840579710144928,
+      "oodUnknownRejectionRate": 0.8115942028985508,
+      "oodFprCI95": [
+        0.1135,
+        0.2961
+      ],
+      "precisionCI95": [
+        0.559,
+        0.6365
+      ],
+      "recallCI95": [
+        0.3648,
+        0.4278
+      ],
+      "perClass": {
+        "air_conditioner": {
+          "precision": 0.4583333333333333,
+          "recall": 0.125,
+          "f1": 0.19642857142857145,
+          "truePositives": 11,
+          "falsePositives": 13,
+          "falseNegatives": 77,
+          "images": 577,
+          "recognitionCoverage": 0.029462738301559793,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.17669810934748514,
+          "mAP50_95": 0.07350375014122307,
+          "precisionCI95": [
+            0.2789,
+            0.6493
+          ],
+          "recallCI95": [
+            0.0713,
+            0.2101
+          ]
+        },
+        "blender": {
+          "precision": 0.7333333333333333,
+          "recall": 0.6346153846153846,
+          "f1": 0.6804123711340205,
+          "truePositives": 33,
+          "falsePositives": 12,
+          "falseNegatives": 19,
+          "images": 577,
+          "recognitionCoverage": 0.07625649913344887,
+          "falsePositiveImages": 6,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.7368533665678056,
+          "mAP50_95": 0.3795487586580819,
+          "precisionCI95": [
+            0.5896,
+            0.8404
+          ],
+          "recallCI95": [
+            0.4987,
+            0.752
+          ]
+        },
+        "ceiling_fan": {
+          "precision": 0.6857142857142857,
+          "recall": 0.7058823529411765,
+          "f1": 0.6956521739130436,
+          "truePositives": 48,
+          "falsePositives": 22,
+          "falseNegatives": 20,
+          "images": 577,
+          "recognitionCoverage": 0.10398613518197573,
+          "falsePositiveImages": 2,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.6731712504858681,
+          "mAP50_95": 0.278622392742096,
+          "precisionCI95": [
+            0.5697,
+            0.7824
+          ],
+          "recallCI95": [
+            0.5889,
+            0.8008
+          ]
+        },
+        "faucet": {
+          "precision": 0.3888888888888889,
+          "recall": 0.2023121387283237,
+          "f1": 0.2661596958174905,
+          "truePositives": 35,
+          "falsePositives": 55,
+          "falseNegatives": 138,
+          "images": 577,
+          "recognitionCoverage": 0.1195840554592721,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.15218679832773196,
+          "mAP50_95": 0.05843015648110864,
+          "precisionCI95": [
+            0.2947,
+            0.4922
+          ],
+          "recallCI95": [
+            0.1492,
+            0.2683
+          ]
+        },
+        "microwave": {
+          "precision": 0.7580645161290323,
+          "recall": 0.5662650602409639,
+          "f1": 0.6482758620689655,
+          "truePositives": 47,
+          "falsePositives": 15,
+          "falseNegatives": 36,
+          "images": 577,
+          "recognitionCoverage": 0.10398613518197573,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.6158760477184385,
+          "mAP50_95": 0.30585648393744636,
+          "precisionCI95": [
+            0.6385,
+            0.8475
+          ],
+          "recallCI95": [
+            0.4591,
+            0.6676
+          ]
+        },
+        "power_outlet": {
+          "precision": 0.47619047619047616,
+          "recall": 0.20408163265306123,
+          "f1": 0.2857142857142857,
+          "truePositives": 20,
+          "falsePositives": 22,
+          "falseNegatives": 78,
+          "images": 577,
+          "recognitionCoverage": 0.06239168110918544,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.17851965828013908,
+          "mAP50_95": 0.06267637884992118,
+          "precisionCI95": [
+            0.3336,
+            0.6228
+          ],
+          "recallCI95": [
+            0.1362,
+            0.2943
+          ]
+        },
+        "refrigerator": {
+          "precision": 0.7692307692307693,
+          "recall": 0.5882352941176471,
+          "f1": 0.6666666666666667,
+          "truePositives": 40,
+          "falsePositives": 12,
+          "falseNegatives": 28,
+          "images": 577,
+          "recognitionCoverage": 0.08492201039861352,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.6608975099788231,
+          "mAP50_95": 0.3798265145345299,
+          "precisionCI95": [
+            0.6387,
+            0.8628
+          ],
+          "recallCI95": [
+            0.4696,
+            0.6974
+          ]
+        },
+        "sink": {
+          "precision": 0.5233644859813084,
+          "recall": 0.35668789808917195,
+          "f1": 0.4242424242424242,
+          "truePositives": 56,
+          "falsePositives": 51,
+          "falseNegatives": 101,
+          "images": 577,
+          "recognitionCoverage": 0.15424610051993068,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.3964180981712905,
+          "mAP50_95": 0.13437162000165714,
+          "precisionCI95": [
+            0.4296,
+            0.6155
+          ],
+          "recallCI95": [
+            0.286,
+            0.4342
+          ]
+        },
+        "toilet": {
+          "precision": 0.6103896103896104,
+          "recall": 0.7833333333333333,
+          "f1": 0.6861313868613139,
+          "truePositives": 47,
+          "falsePositives": 30,
+          "falseNegatives": 13,
+          "images": 577,
+          "recognitionCoverage": 0.10398613518197573,
+          "falsePositiveImages": 2,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.7762475538190905,
+          "mAP50_95": 0.42596045485856404,
+          "precisionCI95": [
+            0.4987,
+            0.7116
+          ],
+          "recallCI95": [
+            0.6638,
+            0.8688
+          ]
+        },
+        "washing_machine": {
+          "precision": 0.6829268292682927,
+          "recall": 0.37333333333333335,
+          "f1": 0.4827586206896552,
+          "truePositives": 28,
+          "falsePositives": 13,
+          "falseNegatives": 47,
+          "images": 577,
+          "recognitionCoverage": 0.053726169844020795,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 50.562260019177515,
+          "mAP50": 0.4433087916739031,
+          "mAP50_95": 0.18215975261766376,
+          "precisionCI95": [
+            0.5302,
+            0.8044
+          ],
+          "recallCI95": [
+            0.2726,
+            0.4865
+          ]
+        }
+      }
+    },
+    "YOLO_V1_0.35": {
+      "micro": {
+        "precision": 0.5048661800486618,
+        "recall": 0.45010845986984815,
+        "f1": 0.47591743119266056,
+        "truePositives": 415,
+        "falsePositives": 407,
+        "falseNegatives": 507,
+        "images": 577,
+        "recognitionCoverage": 0.7677642980935875,
+        "falsePositiveImages": 23,
+        "meanLatencyMs": 52.23552921285633
+      },
+      "macroF1": 0.505744530388264,
+      "macroAP50": 0.47751503587494987,
+      "macroAP50_95": 0.2500039916214014,
+      "oodNegatives": 69,
+      "oodFpImages": 23,
+      "oodFalsePositiveImageRate": 0.3333333333333333,
+      "oodUnknownRejectionRate": 0.6666666666666667,
+      "oodFprCI95": [
+        0.2335,
+        0.4507
+      ],
+      "precisionCI95": [
+        0.4707,
+        0.5389
+      ],
+      "recallCI95": [
+        0.4183,
+        0.4824
+      ],
+      "perClass": {
+        "air_conditioner": {
+          "precision": 0.6470588235294118,
+          "recall": 0.125,
+          "f1": 0.20952380952380953,
+          "truePositives": 11,
+          "falsePositives": 6,
+          "falseNegatives": 77,
+          "images": 577,
+          "recognitionCoverage": 0.029462738301559793,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.1818428241613012,
+          "mAP50_95": 0.0749969863293442,
+          "precisionCI95": [
+            0.413,
+            0.8269
+          ],
+          "recallCI95": [
+            0.0713,
+            0.2101
+          ]
+        },
+        "blender": {
+          "precision": 0.5909090909090909,
+          "recall": 0.75,
+          "f1": 0.6610169491525425,
+          "truePositives": 39,
+          "falsePositives": 27,
+          "falseNegatives": 13,
+          "images": 577,
+          "recognitionCoverage": 0.10051993067590988,
+          "falsePositiveImages": 7,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.7340411616816716,
+          "mAP50_95": 0.40395249766077945,
+          "precisionCI95": [
+            0.4705,
+            0.7013
+          ],
+          "recallCI95": [
+            0.6179,
+            0.8477
+          ]
+        },
+        "ceiling_fan": {
+          "precision": 0.8245614035087719,
+          "recall": 0.6911764705882353,
+          "f1": 0.7519999999999999,
+          "truePositives": 47,
+          "falsePositives": 10,
+          "falseNegatives": 21,
+          "images": 577,
+          "recognitionCoverage": 0.09185441941074524,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.6645031193775115,
+          "mAP50_95": 0.292355608843231,
+          "precisionCI95": [
+            0.7063,
+            0.9018
+          ],
+          "recallCI95": [
+            0.5736,
+            0.7883
+          ]
+        },
+        "faucet": {
+          "precision": 0.3422818791946309,
+          "recall": 0.2947976878612717,
+          "f1": 0.3167701863354037,
+          "truePositives": 51,
+          "falsePositives": 98,
+          "falseNegatives": 122,
+          "images": 577,
+          "recognitionCoverage": 0.18370883882149047,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.17219383856377812,
+          "mAP50_95": 0.06483771783019861,
+          "precisionCI95": [
+            0.2709,
+            0.4216
+          ],
+          "recallCI95": [
+            0.2319,
+            0.3666
+          ]
+        },
+        "microwave": {
+          "precision": 0.6304347826086957,
+          "recall": 0.6987951807228916,
+          "f1": 0.6628571428571429,
+          "truePositives": 58,
+          "falsePositives": 34,
+          "falseNegatives": 25,
+          "images": 577,
+          "recognitionCoverage": 0.14038128249566725,
+          "falsePositiveImages": 6,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.6967643753389485,
+          "mAP50_95": 0.36965820610529754,
+          "precisionCI95": [
+            0.5284,
+            0.722
+          ],
+          "recallCI95": [
+            0.5931,
+            0.7869
+          ]
+        },
+        "power_outlet": {
+          "precision": 0.3333333333333333,
+          "recall": 0.20408163265306123,
+          "f1": 0.25316455696202533,
+          "truePositives": 20,
+          "falsePositives": 40,
+          "falseNegatives": 78,
+          "images": 577,
+          "recognitionCoverage": 0.08665511265164645,
+          "falsePositiveImages": 6,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.1563219553912187,
+          "mAP50_95": 0.06414829325143595,
+          "precisionCI95": [
+            0.2273,
+            0.4594
+          ],
+          "recallCI95": [
+            0.1362,
+            0.2943
+          ]
+        },
+        "refrigerator": {
+          "precision": 0.5425531914893617,
+          "recall": 0.75,
+          "f1": 0.6296296296296297,
+          "truePositives": 51,
+          "falsePositives": 43,
+          "falseNegatives": 17,
+          "images": 577,
+          "recognitionCoverage": 0.14904679376083188,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.7376433918088596,
+          "mAP50_95": 0.47287336649251194,
+          "precisionCI95": [
+            0.4422,
+            0.6396
+          ],
+          "recallCI95": [
+            0.6356,
+            0.8377
+          ]
+        },
+        "sink": {
+          "precision": 0.36486486486486486,
+          "recall": 0.34394904458598724,
+          "f1": 0.3540983606557377,
+          "truePositives": 54,
+          "falsePositives": 94,
+          "falseNegatives": 103,
+          "images": 577,
+          "recognitionCoverage": 0.19064124783362218,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.26568225084397207,
+          "mAP50_95": 0.09177305533142957,
+          "precisionCI95": [
+            0.2916,
+            0.4449
+          ],
+          "recallCI95": [
+            0.2742,
+            0.4212
+          ]
+        },
+        "toilet": {
+          "precision": 0.6024096385542169,
+          "recall": 0.8333333333333334,
+          "f1": 0.6993006993006993,
+          "truePositives": 50,
+          "falsePositives": 33,
+          "falseNegatives": 10,
+          "images": 577,
+          "recognitionCoverage": 0.11611785095320624,
+          "falsePositiveImages": 2,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.7339901589830942,
+          "mAP50_95": 0.47314876218154167,
+          "precisionCI95": [
+            0.4948,
+            0.7009
+          ],
+          "recallCI95": [
+            0.7197,
+            0.9069
+          ]
+        },
+        "washing_machine": {
+          "precision": 0.6071428571428571,
+          "recall": 0.4533333333333333,
+          "f1": 0.5190839694656489,
+          "truePositives": 34,
+          "falsePositives": 22,
+          "falseNegatives": 41,
+          "images": 577,
+          "recognitionCoverage": 0.058925476603119586,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 52.23552921285633,
+          "mAP50": 0.43216728259914283,
+          "mAP50_95": 0.1922954221882444,
+          "precisionCI95": [
+            0.4763,
+            0.7242
+          ],
+          "recallCI95": [
+            0.3457,
+            0.5655
+          ]
+        }
+      }
+    },
+    "Hybrid_V2_0.35_10Strict": {
+      "micro": {
+        "precision": 0.6909090909090909,
+        "recall": 0.2885032537960954,
+        "f1": 0.4070390206579954,
+        "truePositives": 266,
+        "falsePositives": 119,
+        "falseNegatives": 656,
+        "images": 577,
+        "recognitionCoverage": 0.5251299826689775,
+        "falsePositiveImages": 2,
+        "meanLatencyMs": 128.42488470553877
+      },
+      "macroF1": 0.44490435527258193,
+      "macroAP50": null,
+      "macroAP50_95": null,
+      "oodNegatives": 69,
+      "oodFpImages": 2,
+      "oodFalsePositiveImageRate": 0.028985507246376812,
+      "oodUnknownRejectionRate": 0.9710144927536232,
+      "oodFprCI95": [
+        0.008,
+        0.0997
+      ],
+      "precisionCI95": [
+        0.6431,
+        0.735
+      ],
+      "recallCI95": [
+        0.2602,
+        0.3186
+      ],
+      "perClass": {
+        "air_conditioner": {
+          "precision": 0.5238095238095238,
+          "recall": 0.125,
+          "f1": 0.2018348623853211,
+          "truePositives": 11,
+          "falsePositives": 10,
+          "falseNegatives": 77,
+          "images": 577,
+          "recognitionCoverage": 0.024263431542461005,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.3237,
+            0.7166
+          ],
+          "recallCI95": [
+            0.0713,
+            0.2101
+          ]
+        },
+        "blender": {
+          "precision": 0.8823529411764706,
+          "recall": 0.5769230769230769,
+          "f1": 0.6976744186046512,
+          "truePositives": 30,
+          "falsePositives": 4,
+          "falseNegatives": 22,
+          "images": 577,
+          "recognitionCoverage": 0.058925476603119586,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.7338,
+            0.9533
+          ],
+          "recallCI95": [
+            0.4419,
+            0.7013
+          ]
+        },
+        "ceiling_fan": {
+          "precision": 0.7719298245614035,
+          "recall": 0.6470588235294118,
+          "f1": 0.704,
+          "truePositives": 44,
+          "falsePositives": 13,
+          "falseNegatives": 24,
+          "images": 577,
+          "recognitionCoverage": 0.08838821490467938,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.6479,
+            0.8616
+          ],
+          "recallCI95": [
+            0.5284,
+            0.75
+          ]
+        },
+        "faucet": {
+          "precision": 0.42857142857142855,
+          "recall": 0.13872832369942195,
+          "f1": 0.2096069868995633,
+          "truePositives": 24,
+          "falsePositives": 32,
+          "falseNegatives": 149,
+          "images": 577,
+          "recognitionCoverage": 0.08145580589254767,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.3077,
+            0.5586
+          ],
+          "recallCI95": [
+            0.095,
+            0.1981
+          ]
+        },
+        "microwave": {
+          "precision": 0.7659574468085106,
+          "recall": 0.43373493975903615,
+          "f1": 0.5538461538461538,
+          "truePositives": 36,
+          "falsePositives": 11,
+          "falseNegatives": 47,
+          "images": 577,
+          "recognitionCoverage": 0.07972270363951472,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.6278,
+            0.864
+          ],
+          "recallCI95": [
+            0.3324,
+            0.5409
+          ]
+        },
+        "power_outlet": {
+          "precision": 0.5277777777777778,
+          "recall": 0.19387755102040816,
+          "f1": 0.2835820895522388,
+          "truePositives": 19,
+          "falsePositives": 17,
+          "falseNegatives": 79,
+          "images": 577,
+          "recognitionCoverage": 0.053726169844020795,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.3701,
+            0.6801
+          ],
+          "recallCI95": [
+            0.1278,
+            0.2831
+          ]
+        },
+        "refrigerator": {
+          "precision": 1.0,
+          "recall": 0.39705882352941174,
+          "f1": 0.5684210526315789,
+          "truePositives": 27,
+          "falsePositives": 0,
+          "falseNegatives": 41,
+          "images": 577,
+          "recognitionCoverage": 0.04679376083188908,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.8754,
+            1.0
+          ],
+          "recallCI95": [
+            0.2893,
+            0.5158
+          ]
+        },
+        "sink": {
+          "precision": 0.5625,
+          "recall": 0.05732484076433121,
+          "f1": 0.10404624277456648,
+          "truePositives": 9,
+          "falsePositives": 7,
+          "falseNegatives": 148,
+          "images": 577,
+          "recognitionCoverage": 0.025996533795493933,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.3318,
+            0.769
+          ],
+          "recallCI95": [
+            0.0304,
+            0.1053
+          ]
+        },
+        "toilet": {
+          "precision": 0.7121212121212122,
+          "recall": 0.7833333333333333,
+          "f1": 0.746031746031746,
+          "truePositives": 47,
+          "falsePositives": 19,
+          "falseNegatives": 13,
+          "images": 577,
+          "recognitionCoverage": 0.09185441941074524,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.5936,
+            0.8073
+          ],
+          "recallCI95": [
+            0.6638,
+            0.8688
+          ]
+        },
+        "washing_machine": {
+          "precision": 0.76,
+          "recall": 0.25333333333333335,
+          "f1": 0.38,
+          "truePositives": 19,
+          "falsePositives": 6,
+          "falseNegatives": 56,
+          "images": 577,
+          "recognitionCoverage": 0.029462738301559793,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.5657,
+            0.885
+          ],
+          "recallCI95": [
+            0.1686,
+            0.3621
+          ]
+        }
+      }
+    },
+    "Hybrid_V2_0.35_DualGate_0.75": {
+      "micro": {
+        "precision": 0.6913319238900634,
+        "recall": 0.3546637744034707,
+        "f1": 0.4688172043010752,
+        "truePositives": 327,
+        "falsePositives": 146,
+        "falseNegatives": 595,
+        "images": 577,
+        "recognitionCoverage": 0.5909878682842288,
+        "falsePositiveImages": 4,
+        "meanLatencyMs": 128.42488470553877
+      },
+      "macroF1": 0.5028197210698676,
+      "macroAP50": null,
+      "macroAP50_95": null,
+      "oodNegatives": 69,
+      "oodFpImages": 4,
+      "oodFalsePositiveImageRate": 0.057971014492753624,
+      "oodUnknownRejectionRate": 0.9420289855072463,
+      "oodFprCI95": [
+        0.0228,
+        0.1398
+      ],
+      "precisionCI95": [
+        0.6483,
+        0.7313
+      ],
+      "recallCI95": [
+        0.3244,
+        0.3861
+      ],
+      "perClass": {
+        "air_conditioner": {
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2,
+          "truePositives": 11,
+          "falsePositives": 11,
+          "falseNegatives": 77,
+          "images": 577,
+          "recognitionCoverage": 0.025996533795493933,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.3072,
+            0.6928
+          ],
+          "recallCI95": [
+            0.0713,
+            0.2101
+          ]
+        },
+        "blender": {
+          "precision": 0.8918918918918919,
+          "recall": 0.6346153846153846,
+          "f1": 0.7415730337078652,
+          "truePositives": 33,
+          "falsePositives": 4,
+          "falseNegatives": 19,
+          "images": 577,
+          "recognitionCoverage": 0.06412478336221837,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.7529,
+            0.9571
+          ],
+          "recallCI95": [
+            0.4987,
+            0.752
+          ]
+        },
+        "ceiling_fan": {
+          "precision": 0.7758620689655172,
+          "recall": 0.6617647058823529,
+          "f1": 0.7142857142857142,
+          "truePositives": 45,
+          "falsePositives": 13,
+          "falseNegatives": 23,
+          "images": 577,
+          "recognitionCoverage": 0.09012131715771231,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.6534,
+            0.8641
+          ],
+          "recallCI95": [
+            0.5434,
+            0.7629
+          ]
+        },
+        "faucet": {
+          "precision": 0.4393939393939394,
+          "recall": 0.1676300578034682,
+          "f1": 0.2426778242677824,
+          "truePositives": 29,
+          "falsePositives": 37,
+          "falseNegatives": 144,
+          "images": 577,
+          "recognitionCoverage": 0.09358752166377816,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.3263,
+            0.5592
+          ],
+          "recallCI95": [
+            0.1193,
+            0.2304
+          ]
+        },
+        "microwave": {
+          "precision": 0.7857142857142857,
+          "recall": 0.5301204819277109,
+          "f1": 0.6330935251798562,
+          "truePositives": 44,
+          "falsePositives": 12,
+          "falseNegatives": 39,
+          "images": 577,
+          "recognitionCoverage": 0.09532062391681109,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.6618,
+            0.8729
+          ],
+          "recallCI95": [
+            0.4238,
+            0.6338
+          ]
+        },
+        "power_outlet": {
+          "precision": 0.5128205128205128,
+          "recall": 0.20408163265306123,
+          "f1": 0.291970802919708,
+          "truePositives": 20,
+          "falsePositives": 19,
+          "falseNegatives": 78,
+          "images": 577,
+          "recognitionCoverage": 0.05719237435008666,
+          "falsePositiveImages": 1,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.362,
+            0.6614
+          ],
+          "recallCI95": [
+            0.1362,
+            0.2943
+          ]
+        },
+        "refrigerator": {
+          "precision": 0.8974358974358975,
+          "recall": 0.5147058823529411,
+          "f1": 0.6542056074766355,
+          "truePositives": 35,
+          "falsePositives": 4,
+          "falseNegatives": 33,
+          "images": 577,
+          "recognitionCoverage": 0.06759098786828423,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.7642,
+            0.9594
+          ],
+          "recallCI95": [
+            0.3983,
+            0.6295
+          ]
+        },
+        "sink": {
+          "precision": 0.7254901960784313,
+          "recall": 0.2356687898089172,
+          "f1": 0.3557692307692308,
+          "truePositives": 37,
+          "falsePositives": 14,
+          "falseNegatives": 120,
+          "images": 577,
+          "recognitionCoverage": 0.0831889081455806,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.5905,
+            0.8289
+          ],
+          "recallCI95": [
+            0.1761,
+            0.3079
+          ]
+        },
+        "toilet": {
+          "precision": 0.6619718309859155,
+          "recall": 0.7833333333333333,
+          "f1": 0.717557251908397,
+          "truePositives": 47,
+          "falsePositives": 24,
+          "falseNegatives": 13,
+          "images": 577,
+          "recognitionCoverage": 0.09878682842287695,
+          "falsePositiveImages": 2,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.5462,
+            0.7612
+          ],
+          "recallCI95": [
+            0.6638,
+            0.8688
+          ]
+        },
+        "washing_machine": {
+          "precision": 0.7647058823529411,
+          "recall": 0.3466666666666667,
+          "f1": 0.4770642201834862,
+          "truePositives": 26,
+          "falsePositives": 8,
+          "falseNegatives": 49,
+          "images": 577,
+          "recognitionCoverage": 0.0415944540727903,
+          "falsePositiveImages": 0,
+          "meanLatencyMs": 128.42488470553877,
+          "precisionCI95": [
+            0.6,
+            0.8756
+          ],
+          "recallCI95": [
+            0.2488,
+            0.4595
+          ]
+        }
+      }
+    }
+  },
+  "businessMetrics": {
+    "CLIP_full66_select_only": {
+      "images": 577,
+      "positiveImages": 508,
+      "negativeImages": 69,
+      "targetTop1Accuracy": 0.20275590551181102,
+      "targetTop3Accuracy": 0.20275590551181102,
+      "correctTargetAvailability": 0.20275590551181102,
+      "allExpectedTargetsAvailable": 0.16141732283464566,
+      "falseTargetSuggestionImageRate": 0.38128249566724437,
+      "falseTargetSuggestionRate": 0.6811145510835913,
+      "unknownRejection": 0.5362318840579711,
+      "targetToDatabaseMappingAccuracy": 0.34055727554179566,
+      "correctServiceListAvailability": 0.20275590551181102,
+      "manualConfirmationRate": null,
+      "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+      "confirmationRequiredForEverySuggestion": true,
+      "offlineWallLatencyMeanMs": 76.1464840448639,
+      "offlineWallLatencyP95Ms": 119.09937699965667,
+      "liveEndToEndInferenceLatencyMs": null
+    },
+    "CLIP_full66_top3_prod": {
+      "images": 577,
+      "positiveImages": 508,
+      "negativeImages": 69,
+      "targetTop1Accuracy": 0.33070866141732286,
+      "targetTop3Accuracy": 0.6377952755905512,
+      "correctTargetAvailability": 0.6377952755905512,
+      "allExpectedTargetsAvailable": 0.47834645669291337,
+      "falseTargetSuggestionImageRate": 0.975736568457539,
+      "falseTargetSuggestionRate": 0.7894110648423558,
+      "unknownRejection": 0.043478260869565216,
+      "targetToDatabaseMappingAccuracy": 0.28375966686496135,
+      "correctServiceListAvailability": 0.6377952755905512,
+      "manualConfirmationRate": null,
+      "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+      "confirmationRequiredForEverySuggestion": true,
+      "offlineWallLatencyMeanMs": 76.1464840448639,
+      "offlineWallLatencyP95Ms": 119.09937699965667,
+      "liveEndToEndInferenceLatencyMs": null
+    },
+    "YOLO_V1_0.35": {
+      "images": 577,
+      "positiveImages": 508,
+      "negativeImages": 69,
+      "targetTop1Accuracy": 0.7539370078740157,
+      "targetTop3Accuracy": 0.765748031496063,
+      "correctTargetAvailability": 0.765748031496063,
+      "allExpectedTargetsAvailable": 0.562992125984252,
+      "falseTargetSuggestionImageRate": 0.17850953206239167,
+      "falseTargetSuggestionRate": 0.17001545595054096,
+      "unknownRejection": 0.6666666666666666,
+      "targetToDatabaseMappingAccuracy": 1.0,
+      "correctServiceListAvailability": 0.765748031496063,
+      "manualConfirmationRate": null,
+      "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+      "confirmationRequiredForEverySuggestion": true,
+      "offlineWallLatencyMeanMs": 52.23552921285633,
+      "offlineWallLatencyP95Ms": 79.31299900519662,
+      "liveEndToEndInferenceLatencyMs": null
+    },
+    "YOLO_V2_0.35": {
+      "images": 577,
+      "positiveImages": 508,
+      "negativeImages": 69,
+      "targetTop1Accuracy": 0.6850393700787402,
+      "targetTop3Accuracy": 0.6889763779527559,
+      "correctTargetAvailability": 0.6889763779527559,
+      "allExpectedTargetsAvailable": 0.5,
+      "falseTargetSuggestionImageRate": 0.0831889081455806,
+      "falseTargetSuggestionRate": 0.09393346379647749,
+      "unknownRejection": 0.8115942028985508,
+      "targetToDatabaseMappingAccuracy": 1.0,
+      "correctServiceListAvailability": 0.6889763779527559,
+      "manualConfirmationRate": null,
+      "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+      "confirmationRequiredForEverySuggestion": true,
+      "offlineWallLatencyMeanMs": 50.562260019177515,
+      "offlineWallLatencyP95Ms": 73.27377099136356,
+      "liveEndToEndInferenceLatencyMs": null
+    },
+    "Hybrid_V2_0.35_10Strict": {
+      "images": 577,
+      "positiveImages": 508,
+      "negativeImages": 69,
+      "targetTop1Accuracy": 0.5807086614173228,
+      "targetTop3Accuracy": 0.5807086614173228,
+      "correctTargetAvailability": 0.5807086614173228,
+      "allExpectedTargetsAvailable": 0.36023622047244097,
+      "falseTargetSuggestionImageRate": 0.01386481802426343,
+      "falseTargetSuggestionRate": 0.023880597014925373,
+      "unknownRejection": 0.9710144927536232,
+      "targetToDatabaseMappingAccuracy": 1.0,
+      "correctServiceListAvailability": 0.5807086614173228,
+      "manualConfirmationRate": null,
+      "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+      "confirmationRequiredForEverySuggestion": true,
+      "offlineWallLatencyMeanMs": 128.42488470553877,
+      "offlineWallLatencyP95Ms": 309.675005992176,
+      "liveEndToEndInferenceLatencyMs": null
+    },
+    "Hybrid_V2_0.35_DualGate_0.75": {
+      "images": 577,
+      "positiveImages": 508,
+      "negativeImages": 69,
+      "targetTop1Accuracy": 0.6417322834645669,
+      "targetTop3Accuracy": 0.6437007874015748,
+      "correctTargetAvailability": 0.6437007874015748,
+      "allExpectedTargetsAvailable": 0.4389763779527559,
+      "falseTargetSuggestionImageRate": 0.029462738301559793,
+      "falseTargetSuggestionRate": 0.04106280193236715,
+      "unknownRejection": 0.9420289855072463,
+      "targetToDatabaseMappingAccuracy": 1.0,
+      "correctServiceListAvailability": 0.6437007874015748,
+      "manualConfirmationRate": null,
+      "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+      "confirmationRequiredForEverySuggestion": true,
+      "offlineWallLatencyMeanMs": 128.42488470553877,
+      "offlineWallLatencyP95Ms": 309.675005992176,
+      "liveEndToEndInferenceLatencyMs": null
+    }
+  },
+  "yolov8nClsCategoryTelemetryV4": {
+    "positiveImages": 508,
+    "top1Hits": 177,
+    "accuracy": 0.3484
+  },
+  "oodFalsePositivesByClassV2": {
+    "power_outlet": 1,
+    "blender": 6,
+    "ceiling_fan": 2,
+    "sink": 1,
+    "toilet": 2,
+    "faucet": 1
+  },
+  "oodFalsePositivesByClassV1": {
+    "power_outlet": 7,
+    "blender": 8,
+    "microwave": 6,
+    "toilet": 2,
+    "sink": 1,
+    "air_conditioner": 1,
+    "washing_machine": 1
+  },
+  "oodFalsePositivesByClassHybridStrict": {
+    "power_outlet": 1,
+    "blender": 1
+  },
+  "oodFalsePositivesByClassHybridDual": {
+    "power_outlet": 1,
+    "blender": 1,
+    "toilet": 2
+  },
+  "topV2ConfusionPairsV4": [
+    {
+      "truth": "sink",
+      "pred": "toilet",
+      "count": 2
+    },
+    {
+      "truth": "washing_machine",
+      "pred": "refrigerator",
+      "count": 2
+    },
+    {
+      "truth": "power_outlet",
+      "pred": "toilet",
+      "count": 2
+    },
+    {
+      "truth": "refrigerator",
+      "pred": "washing_machine",
+      "count": 1
+    },
+    {
+      "truth": "power_outlet",
+      "pred": "blender",
+      "count": 1
+    },
+    {
+      "truth": "faucet",
+      "pred": "sink",
+      "count": 1
+    },
+    {
+      "truth": "microwave",
+      "pred": "air_conditioner",
+      "count": 1
+    },
+    {
+      "truth": "washing_machine",
+      "pred": "sink",
+      "count": 1
+    },
+    {
+      "truth": "washing_machine",
+      "pred": "power_outlet",
+      "count": 1
+    }
+  ]
+}

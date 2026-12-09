@@ -1,0 +1,1636 @@
+{
+  "ai-service/eval/face_evaluation.py": [
+    {
+      "line": 42,
+      "symbol": "def wilson(k, n, z=1.96):"
+    },
+    {
+      "line": 53,
+      "symbol": "def rate(k, n):"
+    },
+    {
+      "line": 57,
+      "symbol": "def percentile(values, q):"
+    },
+    {
+      "line": 64,
+      "symbol": "def validate_manifest(entries):"
+    },
+    {
+      "line": 107,
+      "symbol": "def validate_trials(rows, manifest_ids):"
+    },
+    {
+      "line": 135,
+      "symbol": "def _split_of(r, man):"
+    },
+    {
+      "line": 148,
+      "symbol": "def pad_metrics(rows, threshold, man, minimums):"
+    },
+    {
+      "line": 178,
+      "symbol": "def condition_breakdown(rows, threshold, man, min_n):"
+    },
+    {
+      "line": 196,
+      "symbol": "def identity_metrics(rows, threshold, minimums):"
+    },
+    {
+      "line": 216,
+      "symbol": "def select_threshold(rows, task, target):"
+    },
+    {
+      "line": 238,
+      "symbol": "def calibrate_and_evaluate(trials, manifest, targets, minimums=None):"
+    }
+  ],
+  "ai-service/eval/face_metrics.py": [
+    {
+      "line": 13,
+      "symbol": "def rate(n,d):return n/d if d else None"
+    },
+    {
+      "line": 15,
+      "symbol": "def percentile(values,q):"
+    },
+    {
+      "line": 20,
+      "symbol": "def summarize(rows,identity_threshold,pad_threshold):"
+    }
+  ],
+  "ai-service/eval/test_face_evaluation.py": [
+    {
+      "line": 12,
+      "symbol": "def sample(i, subject, attack='bona_fide', split='calibration', device='DEV-A', **cond):"
+    },
+    {
+      "line": 19,
+      "symbol": "def pad(i, label, score, outcome='SCORED', ms=3.0):"
+    },
+    {
+      "line": 24,
+      "symbol": "class ManifestTests(unittest.TestCase):"
+    },
+    {
+      "line": 25,
+      "symbol": "def test_valid(self):"
+    },
+    {
+      "line": 28,
+      "symbol": "def test_rejections(self):"
+    },
+    {
+      "line": 46,
+      "symbol": "class MetricTests(unittest.TestCase):"
+    },
+    {
+      "line": 47,
+      "symbol": "def test_wilson(self):"
+    },
+    {
+      "line": 52,
+      "symbol": "def test_threshold_selected_just_above_worst_attack(self):"
+    },
+    {
+      "line": 58,
+      "symbol": "def test_pad_metrics_separate_acquisition_and_technical(self):"
+    },
+    {
+      "line": 73,
+      "symbol": "def test_identity_metrics(self):"
+    },
+    {
+      "line": 84,
+      "symbol": "class ProcedureTests(unittest.TestCase):"
+    },
+    {
+      "line": 85,
+      "symbol": "def build(self, n_subjects=8):"
+    },
+    {
+      "line": 99,
+      "symbol": "def test_insufficient_data_is_blocked_not_a_pass(self):"
+    },
+    {
+      "line": 107,
+      "symbol": "def test_threshold_chosen_on_calibration_only(self):"
+    },
+    {
+      "line": 117,
+      "symbol": "def test_cross_split_identity_pair_rejected(self):"
+    },
+    {
+      "line": 124,
+      "symbol": "def test_trial_cannot_carry_images_or_unscored_score(self):"
+    },
+    {
+      "line": 130,
+      "symbol": "def test_empty_inputs(self):"
+    }
+  ],
+  "ai-service/eval/test_face_live_bridge.py": [
+    {
+      "line": 22,
+      "symbol": "class LiveTransportSmoke(unittest.TestCase):"
+    },
+    {
+      "line": 23,
+      "symbol": "def test_actual_nest_transport_and_real_models_fail_closed_without_face_or_pad(self):"
+    }
+  ],
+  "ai-service/eval/test_face_metrics.py": [
+    {
+      "line": 7,
+      "symbol": "class MetricsTests(unittest.TestCase):"
+    },
+    {
+      "line": 8,
+      "symbol": "def row(self,id,task,label,score=None,outcome='SCORED',**extra):return dict(trial_id=id,task=task,label=label,score=score,outcome=outcome,**extra)"
+    },
+    {
+      "line": 9,
+      "symbol": "def test_empty_never_becomes_zero_error(self):"
+    },
+    {
+      "line": 11,
+      "symbol": "def test_identity_denominators_keep_nonacquisition_separate(self):"
+    },
+    {
+      "line": 14,
+      "symbol": "def test_pad_species_denominators(self):"
+    },
+    {
+      "line": 17,
+      "symbol": "def test_latency_uses_observed_values_only(self):"
+    },
+    {
+      "line": 20,
+      "symbol": "def test_invalid_duplicate_and_image_payloads_reject(self):"
+    }
+  ],
+  "ai-service/eval/test_face_models.py": [
+    {
+      "line": 19,
+      "symbol": "class EnrollmentBoundaryTests(unittest.TestCase):"
+    },
+    {
+      "line": 20,
+      "symbol": "def test_quality_sample_never_releases_embedding_without_pad(self):"
+    },
+    {
+      "line": 27,
+      "symbol": "def test_identity_match_remains_separate_and_cannot_be_authorization(self):"
+    },
+    {
+      "line": 33,
+      "symbol": "def test_missing_or_wrong_hash_artifacts_fail_closed(self):"
+    },
+    {
+      "line": 40,
+      "symbol": "class ActualModelSmokeTests(unittest.TestCase):"
+    },
+    {
+      "line": 42,
+      "symbol": "def setUpClass(cls):"
+    },
+    {
+      "line": 45,
+      "symbol": "def test_real_detector_rejects_blank_capture_and_real_recognizer_emits_finite_shape(self):"
+    },
+    {
+      "line": 53,
+      "symbol": "def test_actual_router_capabilities_and_enrollment_fail_closed_with_real_loaded_models(self):"
+    }
+  ],
+  "ai-service/eval/test_face_pad_integration.py": [
+    {
+      "line": 16,
+      "symbol": "class EvaluatedProviderTests(unittest.TestCase):"
+    },
+    {
+      "line": 17,
+      "symbol": "def setUp(self):"
+    },
+    {
+      "line": 24,
+      "symbol": "def test_runtime_without_review_never_releases_template(self):"
+    },
+    {
+      "line": 30,
+      "symbol": "def test_approved_exact_provider_can_release_embedding_to_internal_backend(self):"
+    },
+    {
+      "line": 36,
+      "symbol": "def test_fail_or_error_prevents_enrollment(self):"
+    }
+  ],
+  "ai-service/eval/test_face_research.py": [
+    {
+      "line": 13,
+      "symbol": "class Detector:"
+    },
+    {
+      "line": 14,
+      "symbol": "def setInputSize(self,size): pass"
+    },
+    {
+      "line": 15,
+      "symbol": "def detect(self,image): return None,np.array([[10.2,12.7,100.4,102.1]+[30,30]*5+[.99]],dtype=np.float32)"
+    },
+    {
+      "line": 16,
+      "symbol": "class Recognizer:"
+    },
+    {
+      "line": 17,
+      "symbol": "def alignCrop(self,image,face): return image"
+    },
+    {
+      "line": 18,
+      "symbol": "def feature(self,image): return np.ones((1,128),np.float32)"
+    },
+    {
+      "line": 19,
+      "symbol": "def match(self,*args): return .75"
+    },
+    {
+      "line": 20,
+      "symbol": "class ResearchTests(unittest.TestCase):"
+    },
+    {
+      "line": 21,
+      "symbol": "def setUp(self):"
+    },
+    {
+      "line": 27,
+      "symbol": "def test_independent_measurements_no_authority_or_embedding(self):"
+    },
+    {
+      "line": 35,
+      "symbol": "def test_identity_error_does_not_fabricate_or_suppress_pad_score(self):"
+    },
+    {
+      "line": 39,
+      "symbol": "def test_pad_error_does_not_become_pass_or_suppress_identity(self):"
+    },
+    {
+      "line": 43,
+      "symbol": "def test_no_reference_never_releases_embedding(self):"
+    },
+    {
+      "line": 46,
+      "symbol": "def test_quality_recorded_separately(self):"
+    },
+    {
+      "line": 50,
+      "symbol": "def test_bad_capture_no_scores(self):"
+    },
+    {
+      "line": 53,
+      "symbol": "def test_authenticated_synthetic_only_api(self):"
+    },
+    {
+      "line": 66,
+      "symbol": "def test_isolation_missing(self):"
+    },
+    {
+      "line": 74,
+      "symbol": "class Faces:"
+    },
+    {
+      "line": 76,
+      "symbol": "def __init__(self, n, box=(10.2, 12.7, 100.4, 102.1), score=.99): self.n, self.box, self.score = n, box, score"
+    },
+    {
+      "line": 77,
+      "symbol": "def setInputSize(self, size): pass"
+    },
+    {
+      "line": 78,
+      "symbol": "def detect(self, image):"
+    },
+    {
+      "line": 83,
+      "symbol": "class LabDiagnosticsTests(unittest.TestCase):"
+    },
+    {
+      "line": 85,
+      "symbol": "def setUp(self):"
+    },
+    {
+      "line": 87,
+      "symbol": "def run_with(self, image, detector):"
+    },
+    {
+      "line": 91,
+      "symbol": "def texture(self, low=60, high=200):"
+    },
+    {
+      "line": 93,
+      "symbol": "def test_high_pad_real_score_still_not_evaluated(self):"
+    },
+    {
+      "line": 102,
+      "symbol": "def test_detection_geometry_without_landmarks(self):"
+    },
+    {
+      "line": 110,
+      "symbol": "def test_no_face(self):"
+    },
+    {
+      "line": 116,
+      "symbol": "def test_multiple_faces(self):"
+    },
+    {
+      "line": 121,
+      "symbol": "def test_low_confidence_detection(self):"
+    },
+    {
+      "line": 124,
+      "symbol": "def test_small_face(self):"
+    },
+    {
+      "line": 127,
+      "symbol": "def test_dark_and_flat_image_quality_reasons(self):"
+    },
+    {
+      "line": 131,
+      "symbol": "def test_overexposed(self):"
+    },
+    {
+      "line": 134,
+      "symbol": "def test_blurred_texture(self):"
+    },
+    {
+      "line": 137,
+      "symbol": "def test_pad_timeout_is_inconclusive_with_reason(self):"
+    },
+    {
+      "line": 142,
+      "symbol": "def test_capabilities_report_gate_status(self):"
+    }
+  ],
+  "ai-service/eval/test_face_security.py": [
+    {
+      "line": 22,
+      "symbol": "class Detector:"
+    },
+    {
+      "line": 23,
+      "symbol": "def __init__(self, count=1): self.count = count"
+    },
+    {
+      "line": 24,
+      "symbol": "def setInputSize(self, size): self.size = size"
+    },
+    {
+      "line": 25,
+      "symbol": "def detect(self, image):"
+    },
+    {
+      "line": 30,
+      "symbol": "class Recognizer:"
+    },
+    {
+      "line": 31,
+      "symbol": "def __init__(self, score=.8): self.score = score"
+    },
+    {
+      "line": 32,
+      "symbol": "def alignCrop(self, image, face): return image"
+    },
+    {
+      "line": 33,
+      "symbol": "def feature(self, image): return np.ones((1, 128), dtype=np.float32)"
+    },
+    {
+      "line": 34,
+      "symbol": "def match(self, *args): return self.score"
+    },
+    {
+      "line": 37,
+      "symbol": "class FaceTests(unittest.TestCase):"
+    },
+    {
+      "line": 38,
+      "symbol": "def setUp(self):"
+    },
+    {
+      "line": 42,
+      "symbol": "def compare(self, **kw):"
+    },
+    {
+      "line": 49,
+      "symbol": "def test_identity_match_is_not_pad_or_proof(self):"
+    },
+    {
+      "line": 57,
+      "symbol": "def test_non_match(self):"
+    },
+    {
+      "line": 60,
+      "symbol": "def test_missing_models(self):"
+    },
+    {
+      "line": 64,
+      "symbol": "def test_invalid_templates_and_versions(self):"
+    },
+    {
+      "line": 71,
+      "symbol": "def test_no_and_multiple_faces(self):"
+    },
+    {
+      "line": 75,
+      "symbol": "def test_quality(self):"
+    },
+    {
+      "line": 82,
+      "symbol": "def test_invalid_scores(self):"
+    },
+    {
+      "line": 86,
+      "symbol": "def test_feature_and_alignment_failure(self):"
+    },
+    {
+      "line": 93,
+      "symbol": "def test_face_threshold_separate_and_finite(self):"
+    },
+    {
+      "line": 98,
+      "symbol": "def test_decode_inline_only(self):"
+    },
+    {
+      "line": 106,
+      "symbol": "class RouterTests(unittest.TestCase):"
+    },
+    {
+      "line": 107,
+      "symbol": "def setUp(self):"
+    },
+    {
+      "line": 114,
+      "symbol": "def tearDown(self): self.secret.stop()"
+    },
+    {
+      "line": 116,
+      "symbol": "def test_auth_fail_closed(self):"
+    },
+    {
+      "line": 121,
+      "symbol": "def test_json_contract_and_model_unavailable(self):"
+    },
+    {
+      "line": 132,
+      "symbol": "def test_payload_size(self):"
+    }
+  ],
+  "ai-service/eval/test_face_test_app.py": [
+    {
+      "line": 16,
+      "symbol": "class Detector:"
+    },
+    {
+      "line": 17,
+      "symbol": "def setInputSize(self, size): pass"
+    },
+    {
+      "line": 18,
+      "symbol": "def detect(self, image):"
+    },
+    {
+      "line": 20,
+      "symbol": "class Recognizer:"
+    },
+    {
+      "line": 21,
+      "symbol": "def alignCrop(self, image, face): return image"
+    },
+    {
+      "line": 22,
+      "symbol": "def feature(self, image): return np.ones((1, 128), np.float32)"
+    },
+    {
+      "line": 23,
+      "symbol": "def match(self, *args): return .8"
+    },
+    {
+      "line": 25,
+      "symbol": "class FaceSandboxTests(unittest.TestCase):"
+    },
+    {
+      "line": 26,
+      "symbol": "def setUp(self):"
+    },
+    {
+      "line": 39,
+      "symbol": "def tearDown(self):"
+    },
+    {
+      "line": 41,
+      "symbol": "def workspace(self):"
+    },
+    {
+      "line": 45,
+      "symbol": "def session(self, headers, purpose='ENROLL'):"
+    },
+    {
+      "line": 48,
+      "symbol": "def capture(self, headers, session, photo=None):"
+    },
+    {
+      "line": 51,
+      "symbol": "def test_consent_auth_and_local_mode_required(self):"
+    },
+    {
+      "line": 56,
+      "symbol": "def test_enroll_verify_no_authority_or_biometric_output(self):"
+    },
+    {
+      "line": 65,
+      "symbol": "def test_no_template_on_pad_failure_and_technical_error(self):"
+    },
+    {
+      "line": 73,
+      "symbol": "def test_reject_blur_even_when_pad_good(self):"
+    },
+    {
+      "line": 79,
+      "symbol": "def test_single_use_expiry_wrong_nonce_and_workspace(self):"
+    },
+    {
+      "line": 89,
+      "symbol": "def test_mismatch_delete_and_reenrollment_guard(self):"
+    },
+    {
+      "line": 97,
+      "symbol": "def test_bad_image_consumes_session_and_no_external_fetch(self):"
+    }
+  ],
+  "ai-service/eval/test_pad_contract.py": [
+    {
+      "line": 7,
+      "symbol": "class PadContractTests(unittest.TestCase):"
+    },
+    {
+      "line": 8,
+      "symbol": "def test_default_never_passes(self):"
+    },
+    {
+      "line": 11,
+      "symbol": "def test_decisions_need_provenance(self):"
+    }
+  ],
+  "ai-service/eval/test_pad_mn3.py": [
+    {
+      "line": 11,
+      "symbol": "class Mn3Tests(unittest.TestCase):"
+    },
+    {
+      "line": 12,
+      "symbol": "def provider(self, output=None):"
+    },
+    {
+      "line": 19,
+      "symbol": "def test_missing(self):"
+    },
+    {
+      "line": 21,
+      "symbol": "def test_checksum(self):"
+    },
+    {
+      "line": 25,
+      "symbol": "def test_channel_normalization(self):"
+    },
+    {
+      "line": 28,
+      "symbol": "def test_preprocessing_invalid(self):"
+    },
+    {
+      "line": 32,
+      "symbol": "def test_invalid_outputs(self):"
+    },
+    {
+      "line": 35,
+      "symbol": "def test_timeout_poison(self):"
+    },
+    {
+      "line": 41,
+      "symbol": "def test_technical_error(self):"
+    },
+    {
+      "line": 45,
+      "symbol": "def test_valid_scores_never_authorize(self):"
+    },
+    {
+      "line": 48,
+      "symbol": "def test_busy(self):"
+    }
+  ],
+  "ai-service/eval/test_pad_policy.py": [
+    {
+      "line": 13,
+      "symbol": "def record(**change):"
+    },
+    {
+      "line": 26,
+      "symbol": "class RuntimeRegistryTests(unittest.TestCase):"
+    },
+    {
+      "line": 27,
+      "symbol": "def test_runtime_registry_is_empty_so_no_runtime_pass_exists(self):"
+    },
+    {
+      "line": 32,
+      "symbol": "def test_high_real_score_without_evaluation_is_not_evaluated(self):"
+    },
+    {
+      "line": 40,
+      "symbol": "def test_no_environment_switch(self):"
+    },
+    {
+      "line": 46,
+      "symbol": "class DecisionLogicTests(unittest.TestCase):"
+    },
+    {
+      "line": 47,
+      "symbol": "def gate(self, rec=None):"
+    },
+    {
+      "line": 50,
+      "symbol": "def test_measurement_errors_are_inconclusive_never_pass(self):"
+    },
+    {
+      "line": 57,
+      "symbol": "def test_invalid_scores_inconclusive(self):"
+    },
+    {
+      "line": 62,
+      "symbol": "def test_measurement_from_other_model_or_preprocessing_rejected(self):"
+    },
+    {
+      "line": 66,
+      "symbol": "def test_threshold_applied_only_with_acceptable_record(self):"
+    },
+    {
+      "line": 71,
+      "symbol": "def test_record_version_mismatch_blocks(self):"
+    },
+    {
+      "line": 77,
+      "symbol": "def test_insufficient_or_failing_evaluations_block(self):"
+    },
+    {
+      "line": 99,
+      "symbol": "def test_good_evidence_without_approval_is_blocked_approval(self):"
+    },
+    {
+      "line": 104,
+      "symbol": "def test_data_problems_reported_before_approval(self):"
+    },
+    {
+      "line": 108,
+      "symbol": "def test_non_record_registry_entry_rejected(self):"
+    }
+  ],
+  "ai-service/eval/test_pad_threshold.py": [
+    {
+      "line": 12,
+      "symbol": "class ThresholdTests(unittest.TestCase):"
+    },
+    {
+      "line": 13,
+      "symbol": "def provider(self, real=.9):"
+    },
+    {
+      "line": 17,
+      "symbol": "def test_real_model_decision_is_not_evaluation_approval(self):"
+    },
+    {
+      "line": 26,
+      "symbol": "def test_low_spoof_and_invalid_scores_never_pass(self):"
+    },
+    {
+      "line": 29,
+      "symbol": "def test_revised_experimental_boundary_keeps_lower_scores_rejected(self):"
+    },
+    {
+      "line": 37,
+      "symbol": "def test_experimental_threshold_sixty_accepts_indoor_real_and_rejects_spoof(self):"
+    },
+    {
+      "line": 44,
+      "symbol": "def test_experimental_crop_matches_upstream_expansion_without_mutating_evaluated(self):"
+    },
+    {
+      "line": 52,
+      "symbol": "def test_missing_model_and_exceptions_do_not_pass(self):"
+    },
+    {
+      "line": 58,
+      "symbol": "def test_invalid_thresholds_and_production_rejected(self):"
+    }
+  ],
+  "ai-service/face_app.py": [
+    {
+      "line": 19,
+      "symbol": "async def lifespan(app):"
+    }
+  ],
+  "ai-service/face_core.py": [
+    {
+      "line": 18,
+      "symbol": "class FacePolicy:"
+    },
+    {
+      "line": 25,
+      "symbol": "def __post_init__(self):"
+    },
+    {
+      "line": 30,
+      "symbol": "def outcome(decision, code, score=None, quality='NOT_EVALUATED', model=None, version=None):"
+    },
+    {
+      "line": 43,
+      "symbol": "def decode_capture(value):"
+    },
+    {
+      "line": 67,
+      "symbol": "def valid_embedding(value):"
+    },
+    {
+      "line": 73,
+      "symbol": "def extract_embedding(image, detector, recognizer, policy):"
+    },
+    {
+      "line": 103,
+      "symbol": "def compare_capture(capture, template, version, expected_model, detector, recognizer, model_version, policy, pad=None):"
+    },
+    {
+      "line": 134,
+      "symbol": "def enroll_capture(capture, version, expected_model, detector, recognizer, model_version, policy, pad=None):"
+    }
+  ],
+  "ai-service/face_models.py": [
+    {
+      "line": 13,
+      "symbol": "class FaceModels:"
+    },
+    {
+      "line": 20,
+      "symbol": "def load_face_models(directory):"
+    }
+  ],
+  "ai-service/face_pad.py": [
+    {
+      "line": 11,
+      "symbol": "class EvaluatedMn3Pad:"
+    },
+    {
+      "line": 12,
+      "symbol": "def __init__(self, path, model=None, registry=None):"
+    },
+    {
+      "line": 16,
+      "symbol": "def capabilities(self):"
+    },
+    {
+      "line": 23,
+      "symbol": "def assess(self, capture):"
+    },
+    {
+      "line": 43,
+      "symbol": "def _crop_face(self, image, x, y, fw, fh):"
+    },
+    {
+      "line": 49,
+      "symbol": "def decide_measurement(self, measured):"
+    },
+    {
+      "line": 54,
+      "symbol": "class ThresholdMn3Pad(EvaluatedMn3Pad):"
+    },
+    {
+      "line": 56,
+      "symbol": "def __init__(self, path, threshold, model=None):"
+    },
+    {
+      "line": 62,
+      "symbol": "def _crop_face(self, image, x, y, fw, fh):"
+    },
+    {
+      "line": 70,
+      "symbol": "def capabilities(self):"
+    },
+    {
+      "line": 77,
+      "symbol": "def decide_measurement(self, measured):"
+    },
+    {
+      "line": 85,
+      "symbol": "def configured_pad(environ):"
+    }
+  ],
+  "ai-service/face_research.py": [
+    {
+      "line": 19,
+      "symbol": "def _detection(count, image, face=None):"
+    },
+    {
+      "line": 28,
+      "symbol": "def acquire(image, detector, recognizer, pad, timings, prefix='probe', diag=None):"
+    },
+    {
+      "line": 86,
+      "symbol": "def infer_research(body, models, pad):"
+    }
+  ],
+  "ai-service/face_research_app.py": [
+    {
+      "line": 18,
+      "symbol": "def create_app(models=None, pad=None):"
+    },
+    {
+      "line": 23,
+      "symbol": "async def lifespan(app):"
+    },
+    {
+      "line": 32,
+      "symbol": "def authenticate(request):"
+    },
+    {
+      "line": 39,
+      "symbol": "async def capabilities(request: Request):"
+    },
+    {
+      "line": 48,
+      "symbol": "async def infer(request: Request):"
+    },
+    {
+      "line": 77,
+      "symbol": "def run():"
+    }
+  ],
+  "ai-service/face_router.py": [
+    {
+      "line": 15,
+      "symbol": "def _compare(state, body, enrollment=False):"
+    },
+    {
+      "line": 31,
+      "symbol": "def require_face_auth(request):"
+    },
+    {
+      "line": 41,
+      "symbol": "async def face_capabilities(request: Request):"
+    },
+    {
+      "line": 54,
+      "symbol": "async def face_verify(request: Request):"
+    },
+    {
+      "line": 59,
+      "symbol": "async def face_enroll(request: Request):"
+    },
+    {
+      "line": 63,
+      "symbol": "async def _face_inference(request: Request, enrollment=False):"
+    }
+  ],
+  "ai-service/face_test_app.py": [
+    {
+      "line": 31,
+      "symbol": "class Workspace:"
+    },
+    {
+      "line": 38,
+      "symbol": "def create_app(models=None, pad=None, clock=time.monotonic):"
+    },
+    {
+      "line": 43,
+      "symbol": "async def lifespan(app):"
+    },
+    {
+      "line": 48,
+      "symbol": "async def expire():"
+    },
+    {
+      "line": 63,
+      "symbol": "def authenticate(request):"
+    },
+    {
+      "line": 74,
+      "symbol": "def workspace(request):"
+    },
+    {
+      "line": 82,
+      "symbol": "async def body(request, limit=4096):"
+    },
+    {
+      "line": 99,
+      "symbol": "async def capabilities(request: Request):"
+    },
+    {
+      "line": 113,
+      "symbol": "async def new_workspace(request: Request):"
+    },
+    {
+      "line": 125,
+      "symbol": "async def erase(request: Request):"
+    },
+    {
+      "line": 131,
+      "symbol": "async def session(request: Request):"
+    },
+    {
+      "line": 146,
+      "symbol": "def process(photo, ws, purpose):"
+    },
+    {
+      "line": 194,
+      "symbol": "async def capture(sid: str, request: Request):"
+    }
+  ],
+  "ai-service/main.py": [
+    {
+      "line": 78,
+      "symbol": "def decode_image_to_cv2(image_input: Union[bytes, str, None]) -> Optional[np.ndarray]:"
+    },
+    {
+      "line": 122,
+      "symbol": "def compute_ssim_opencv(img1: np.ndarray, img2: np.ndarray) -> float:"
+    },
+    {
+      "line": 156,
+      "symbol": "def compute_hist_correlation(img1: np.ndarray, img2: np.ndarray) -> float:"
+    },
+    {
+      "line": 179,
+      "symbol": "async def lifespan(app: FastAPI):"
+    },
+    {
+      "line": 279,
+      "symbol": "class CompareBeforeAfterRequest(BaseModel):"
+    },
+    {
+      "line": 284,
+      "symbol": "class CompareBeforeAfterResponse(BaseModel):"
+    },
+    {
+      "line": 300,
+      "symbol": "async def diagnose(request: Request, response: Response,"
+    },
+    {
+      "line": 309,
+      "symbol": "def analyze_before_after_opencv("
+    },
+    {
+      "line": 481,
+      "symbol": "async def compare_before_after("
+    },
+    {
+      "line": 562,
+      "symbol": "async def sync_targets(request: Request):"
+    },
+    {
+      "line": 572,
+      "symbol": "async def health_check(request: Request):"
+    }
+  ],
+  "ai-service/pad_contract.py": [
+    {
+      "line": 7,
+      "symbol": "class PadEvidence:"
+    },
+    {
+      "line": 12,
+      "symbol": "def __post_init__(self):"
+    },
+    {
+      "line": 19,
+      "symbol": "class PadProvider(Protocol):"
+    },
+    {
+      "line": 20,
+      "symbol": "def assess(self, capture) -> PadEvidence: ..."
+    },
+    {
+      "line": 23,
+      "symbol": "class UnavailablePad:"
+    },
+    {
+      "line": 24,
+      "symbol": "def assess(self, capture) -> PadEvidence:"
+    }
+  ],
+  "ai-service/pad_mn3.py": [
+    {
+      "line": 18,
+      "symbol": "def preprocess(crop, profile=PROFILE):"
+    },
+    {
+      "line": 24,
+      "symbol": "def validate_output(output):"
+    },
+    {
+      "line": 32,
+      "symbol": "class Measurement:"
+    },
+    {
+      "line": 40,
+      "symbol": "class ExperimentalMn3Pad:"
+    },
+    {
+      "line": 42,
+      "symbol": "def __init__(self, model_path, timeout_ms=1000, threads=2):"
+    },
+    {
+      "line": 67,
+      "symbol": "def measure(self, crop, profile=PROFILE):"
+    },
+    {
+      "line": 85,
+      "symbol": "def assess(self, capture):"
+    }
+  ],
+  "ai-service/pad_policy.py": [
+    {
+      "line": 41,
+      "symbol": "def _rate(v, maximum):"
+    },
+    {
+      "line": 46,
+      "symbol": "class PadEvaluationRecord:"
+    },
+    {
+      "line": 72,
+      "symbol": "def data_problems(self):"
+    },
+    {
+      "line": 106,
+      "symbol": "def approval_problems(self):"
+    },
+    {
+      "line": 115,
+      "symbol": "def problems(self):"
+    },
+    {
+      "line": 120,
+      "symbol": "class PadDecision:"
+    },
+    {
+      "line": 129,
+      "symbol": "def as_dict(self):"
+    },
+    {
+      "line": 134,
+      "symbol": "class PadDecisionGate:"
+    },
+    {
+      "line": 137,
+      "symbol": "def __init__(self, model_version, preprocessing, crop_version, registry=None, artifact_sha256=None):"
+    },
+    {
+      "line": 142,
+      "symbol": "def status(self):"
+    },
+    {
+      "line": 159,
+      "symbol": "def decide(self, measurement=None, error_code=None):"
+    }
+  ],
+  "client/e2e/face-test.spec.js": [
+    {
+      "line": 3,
+      "symbol": "async function fakeCamera(page) {"
+    },
+    {
+      "line": 20,
+      "symbol": "async function detectorStub(page) {"
+    }
+  ],
+  "client/scripts/faceTestPlugin.js": [
+    {
+      "line": 16,
+      "symbol": "export function faceTestPlugin() {"
+    },
+    {
+      "line": 21,
+      "symbol": "async function cleanup() {"
+    },
+    {
+      "line": 26,
+      "symbol": "async function start() {"
+    }
+  ],
+  "client/src/pages/test-ai/hooks/useFaceCamera.js": [
+    {
+      "line": 7,
+      "symbol": "export function useFaceCamera() {"
+    },
+    {
+      "line": 72,
+      "symbol": "function tick(now) {"
+    }
+  ],
+  "client/src/pages/test-ai/hooks/useFaceTest.js": [
+    {
+      "line": 4,
+      "symbol": "export function useFaceTest() {"
+    }
+  ],
+  "client/src/pages/test-ai/utils/faceQuality.js": [
+    {
+      "line": 5,
+      "symbol": "export function assessGeometry(detections, width, height) {"
+    },
+    {
+      "line": 28,
+      "symbol": "export function pixelQuality({ data, width, height }) {"
+    },
+    {
+      "line": 45,
+      "symbol": "export function stableProgress(previous, quality, now, lastAt) {"
+    }
+  ],
+  "client/src/services/test-ai/faceTestService.js": [
+    {
+      "line": 32,
+      "symbol": "export function blobAsDataUrl(blob) {"
+    }
+  ],
+  "server/prisma/schema.prisma": [
+    {
+      "line": 605,
+      "symbol": "model BiometricState {"
+    },
+    {
+      "line": 618,
+      "symbol": "model BiometricReview {"
+    },
+    {
+      "line": 640,
+      "symbol": "model BiometricTemplate {"
+    },
+    {
+      "line": 663,
+      "symbol": "model BiometricSession {"
+    },
+    {
+      "line": 698,
+      "symbol": "model BiometricProof {"
+    },
+    {
+      "line": 727,
+      "symbol": "model BiometricAudit {"
+    }
+  ],
+  "server/scripts/face/snapshot-readonly.py": [
+    {
+      "line": 13,
+      "symbol": "def collect(env):"
+    }
+  ],
+  "server/src/face-research/research.service.js": [
+    {
+      "line": 11,
+      "symbol": "function detection(d){"
+    },
+    {
+      "line": 18,
+      "symbol": "function alignment(a){"
+    },
+    {
+      "line": 24,
+      "symbol": "function padPolicy(p){"
+    },
+    {
+      "line": 30,
+      "symbol": "function identityPolicy(p){"
+    },
+    {
+      "line": 35,
+      "symbol": "function qualityPolicy(p){"
+    },
+    {
+      "line": 41,
+      "symbol": "export function validateMeasurement(r, session) {"
+    },
+    {
+      "line": 54,
+      "symbol": "function quality(q, nullable=false) {"
+    },
+    {
+      "line": 115,
+      "symbol": "async capabilities(userId) {"
+    },
+    {
+      "line": 154,
+      "symbol": "async authorizeCapture(userId,id,nonce) {"
+    },
+    {
+      "line": 162,
+      "symbol": "async submit(userId,id,{nonce,synthetic=false,photo,referencePhoto}) {"
+    }
+  ],
+  "server/src/infrastructure/external/ai/face-result.js": [
+    {
+      "line": 2,
+      "symbol": "export function validFaceResult(r) {"
+    },
+    {
+      "line": 17,
+      "symbol": "export function hasTrustedFaceProof() { return false; }"
+    },
+    {
+      "line": 20,
+      "symbol": "export function validTemplateFaceResult(r, expected) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-core.config.js": [
+    {
+      "line": 1,
+      "symbol": "export function faceCoreConfig() {"
+    }
+  ],
+  "server/src/modules/workers/face/face-core.controller.js": [
+    {
+      "line": 42,
+      "symbol": "function bodyAs(type, value) {"
+    },
+    {
+      "line": 69,
+      "symbol": "async status(req, orderId) {"
+    },
+    {
+      "line": 80,
+      "symbol": "async consent(req, body) {"
+    },
+    {
+      "line": 112,
+      "symbol": "async submit(req, id, body) {"
+    },
+    {
+      "line": 168,
+      "symbol": "async requestReview(req, body) {"
+    },
+    {
+      "line": 183,
+      "symbol": "async withdraw(req) {"
+    },
+    {
+      "line": 231,
+      "symbol": "async review(req, id, body) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-core.service.js": [
+    {
+      "line": 77,
+      "symbol": "async workerTx(userId, fn) {"
+    },
+    {
+      "line": 138,
+      "symbol": "cryptoReady() {"
+    },
+    {
+      "line": 144,
+      "symbol": "padReady(caps) {"
+    },
+    {
+      "line": 152,
+      "symbol": "async ready() {"
+    },
+    {
+      "line": 172,
+      "symbol": "async status(userId, orderId) {"
+    },
+    {
+      "line": 277,
+      "symbol": "async requestReview() { fail('MANUAL_IDENTITY_REVIEW_REMOVED'); }"
+    },
+    {
+      "line": 280,
+      "symbol": "async consent(userId, version) {"
+    },
+    {
+      "line": 293,
+      "symbol": "async review() {"
+    },
+    {
+      "line": 296,
+      "symbol": "async revoke(tx, workerId, actorId, now, withdraw) {"
+    },
+    {
+      "line": 339,
+      "symbol": "async withdraw(userId) {"
+    },
+    {
+      "line": 354,
+      "symbol": "async createSession(userId, { purpose, orderId = null, requestKey }) {"
+    },
+    {
+      "line": 431,
+      "symbol": "async authorizeCapture(userId, sessionId) {"
+    },
+    {
+      "line": 454,
+      "symbol": "async submit(userId, sessionId, { nonce, photo }) {"
+    },
+    {
+      "line": 611,
+      "symbol": "async completed(tx, session) {"
+    },
+    {
+      "line": 646,
+      "symbol": "async finish(userId, id, claimId, caps, evidence) {"
+    },
+    {
+      "line": 793,
+      "symbol": "async requireDaily(tx, workerId) {"
+    },
+    {
+      "line": 818,
+      "symbol": "async requireOrderProof(tx, workerId, orderId) {"
+    },
+    {
+      "line": 847,
+      "symbol": "async consumeOrder(tx, workerId, orderId, actorId) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-evidence.gateway.js": [
+    {
+      "line": 16,
+      "symbol": "async capabilities() {"
+    },
+    {
+      "line": 46,
+      "symbol": "async enroll(input) {"
+    },
+    {
+      "line": 55,
+      "symbol": "async verify(input) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-identity.controller.js": [
+    {
+      "line": 21,
+      "symbol": "async status(req, orderId) { return { success: true, data: await this.service.status(req.user.userId, orderId) }; }"
+    }
+  ],
+  "server/src/modules/workers/face/face-identity.service.js": [
+    {
+      "line": 14,
+      "symbol": "async status(userId, orderId) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-lab-inspector.service.js": [
+    {
+      "line": 11,
+      "symbol": "export function proofLifecycle(p, now) {"
+    },
+    {
+      "line": 19,
+      "symbol": "export function sessionLifecycle(s, now) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-lab.guard.js": [
+    {
+      "line": 8,
+      "symbol": "export function faceLabEnabled(env = process.env) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-lab.http.spec.js": [
+    {
+      "line": 11,
+      "symbol": "async function app(env) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-lab.spec.js": [
+    {
+      "line": 36,
+      "symbol": "function harness({ order = { id: 'o1', workerId: 'w1', status: 'ARRIVED' }, user } = {}) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-memory-store.testkit.js": [
+    {
+      "line": 14,
+      "symbol": "function matches(row, where = {}) {"
+    },
+    {
+      "line": 25,
+      "symbol": "function applyData(row, data) {"
+    },
+    {
+      "line": 34,
+      "symbol": "function table(rows, defaults = () => ({})) {"
+    },
+    {
+      "line": 88,
+      "symbol": "export function faceWorld({"
+    }
+  ],
+  "server/src/modules/workers/face/face-proof-policy.js": [
+    {
+      "line": 9,
+      "symbol": "export function createFaceChallenge() {"
+    },
+    {
+      "line": 16,
+      "symbol": "export function assessFaceSession({ session, actor, nonce, template, evidence, now = new Date(), threshold = .60 }) {"
+    },
+    {
+      "line": 45,
+      "symbol": "export function orderProofConsumptionWhere({ proofId, workerId, orderId, templateVersion, now = new Date() }) {"
+    }
+  ],
+  "server/src/modules/workers/face/face-worker-flow.spec.js": [
+    {
+      "line": 4,
+      "symbol": "function harness() {"
+    }
+  ],
+  "server/src/modules/workers/face/template-crypto.js": [
+    {
+      "line": 4,
+      "symbol": "function aad(context) {"
+    },
+    {
+      "line": 10,
+      "symbol": "function validateKey(key) {"
+    },
+    {
+      "line": 13,
+      "symbol": "function validateEmbedding(embedding) {"
+    },
+    {
+      "line": 20,
+      "symbol": "export function sealTemplate(embedding, context, key) {"
+    },
+    {
+      "line": 28,
+      "symbol": "export function openTemplate(envelope, context, key) {"
+    }
+  ],
+  "server/test/face/core.integration.js": [
+    {
+      "line": 18,
+      "symbol": "function evidence(input, enrollment = false) {"
+    },
+    {
+      "line": 24,
+      "symbol": "async function session(purpose, requestKey = randomUUID()) { return core.createSession(user.id, { purpose, requestKey, ...(purpose === 'ORDER' ? { orderId: order.id } : {}) }); }"
+    },
+    {
+      "line": 25,
+      "symbol": "async function submit(s, capture = photo) { return core.submit(user.id, s.id, { nonce: s.nonce, photo: capture }); }"
+    },
+    {
+      "line": 26,
+      "symbol": "async function enroll() { return submit(await session('ENROLLMENT')); }"
+    },
+    {
+      "line": 27,
+      "symbol": "async function issue(purpose) { return submit(await session(purpose)); }"
+    }
+  ],
+  "worker-app/__tests__/faceCoreFlow.test.js": [
+    {
+      "line": 21,
+      "symbol": "async function hook(orderId, mode='daily') {"
+    }
+  ],
+  "worker-app/__tests__/faceResearchFlow.test.js": [
+    {
+      "line": 14,
+      "symbol": "async function hook(purpose='ENROLLMENT',orderId=null){const h=renderHook(()=>useFaceResearch(client,purpose,orderId));await waitFor(()=>expect(h.result.current.caps).toBeTruthy())"
+    }
+  ],
+  "worker-app/__tests__/faceSecurityUi.test.js": [
+    {
+      "line": 18,
+      "symbol": "function mockCaptureButton({ onCapture }) {"
+    }
+  ],
+  "worker-app/src/features/face-research/client.js": [
+    {
+      "line": 3,
+      "symbol": "export function createResearchClient(baseUrl, token) {"
+    }
+  ],
+  "worker-app/src/features/face-research/useFaceResearch.js": [
+    {
+      "line": 7,
+      "symbol": "export function useFaceResearch(client,purpose='ENROLLMENT',orderId=null){"
+    },
+    {
+      "line": 24,
+      "symbol": "async function ensureSession(signal,g){"
+    },
+    {
+      "line": 35,
+      "symbol": "async function action(fn){"
+    },
+    {
+      "line": 56,
+      "symbol": "function accept(r,s){"
+    }
+  ],
+  "worker-app/src/features/face-verification/components/FaceEnrolledCard.jsx": [
+    {
+      "line": 7,
+      "symbol": "export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw }) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/components/FaceIdentityCard.jsx": [
+    {
+      "line": 7,
+      "symbol": "export function FaceIdentityCard({"
+    }
+  ],
+  "worker-app/src/features/face-verification/components/FaceLoginPrompt.jsx": [
+    {
+      "line": 13,
+      "symbol": "export function FaceLoginPrompt() {"
+    }
+  ],
+  "worker-app/src/features/face-verification/components/LiveFaceCamera.jsx": [
+    {
+      "line": 21,
+      "symbol": "export function LiveFaceCamera({ visible, onCapture, onClose }) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/components/LiveFaceCamera.web.jsx": [
+    {
+      "line": 13,
+      "symbol": "export function LiveFaceCamera({ visible, onCapture, onClose }) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/hooks/useWorkerFaceStatus.js": [
+    {
+      "line": 7,
+      "symbol": "export function useWorkerFaceStatus() {"
+    }
+  ],
+  "worker-app/src/features/face-verification/services/faceIdentityService.js": [
+    {
+      "line": 4,
+      "symbol": "async status(signal) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/services/proof.js": [
+    {
+      "line": 3,
+      "symbol": "export function isCurrentFaceProof(proof, purpose, orderId = null, now = Date.now()) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/utils/captureQuality.js": [
+    {
+      "line": 1,
+      "symbol": "export function assessNativeFaces(faces, width, height) {"
+    },
+    {
+      "line": 38,
+      "symbol": "export function captureStability(previous, quality, now, durationMs = 1300, {processingMs = 0, minSamples = 4} = {}) {"
+    },
+    {
+      "line": 66,
+      "symbol": "export function assessFaceLighting(image, face) {"
+    },
+    {
+      "line": 97,
+      "symbol": "export function choosePictureSize(sizes) {"
+    },
+    {
+      "line": 105,
+      "symbol": "export function readJpegOrientation(bytes) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/utils/faceErrors.js": [
+    {
+      "line": 35,
+      "symbol": "export function faceErrorMessage(error, fallback) {"
+    },
+    {
+      "line": 39,
+      "symbol": "export function faceErrorCode(error) {"
+    },
+    {
+      "line": 49,
+      "symbol": "export function needsNewFaceCapture(error) {"
+    }
+  ],
+  "worker-app/src/features/face-verification/utils/faceStatus.js": [
+    {
+      "line": 20,
+      "symbol": "export function faceSummary(status, profile) {"
+    },
+    {
+      "line": 64,
+      "symbol": "export function facePrompt(status, profile, now) {"
+    },
+    {
+      "line": 74,
+      "symbol": "export function faceShortLabel({ loading, error, status }) {"
+    }
+  ]
+}

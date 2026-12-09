@@ -1,0 +1,476 @@
+{
+  "baseline-http": {
+    "real_roboflow_ai_labeled": {
+      "n": 75,
+      "errors": 0,
+      "rawTop1": 0.30666666666666664,
+      "top3": 0.44,
+      "autoCount": 30,
+      "autoCorrect": 16,
+      "autoWrong": 14,
+      "autoAccuracy": 0.5333333333333333,
+      "coverage": 0.4,
+      "unknown": 0.30666666666666664,
+      "ambiguous": 0.29333333333333333,
+      "p50Ms": 133.04,
+      "p95Ms": 214.08,
+      "perTargetSetMembership": {
+        "cua-kinh-cua-so-ban-cong": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "day-dien-cap-dien": {
+          "TP": 4,
+          "FP": 6,
+          "FN": 4,
+          "precision": 0.4,
+          "recall": 0.5
+        },
+        "san-nha-tuong-tran-noi-that": {
+          "TP": 3,
+          "FP": 0,
+          "FN": 26,
+          "precision": 1.0,
+          "recall": 0.10344827586206896
+        },
+        "o-cam-dien": {
+          "TP": 3,
+          "FP": 1,
+          "FN": 17,
+          "precision": 0.75,
+          "recall": 0.15
+        },
+        "pheu-thoat-san-khu-vuc-phong-tam": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0
+        },
+        "o-cam-thong-minh-hen-gio": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 5,
+          "precision": null,
+          "recall": 0.0
+        },
+        "duong-ong-cap-thoat-nuoc": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "precision": 0.5,
+          "recall": 0.5
+        },
+        "tu-dien-bang-dien": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 4,
+          "precision": null,
+          "recall": 0.0
+        },
+        "bon-cau-ket-nuoc": {
+          "TP": 5,
+          "FP": 0,
+          "FN": 3,
+          "precision": 1.0,
+          "recall": 0.625
+        },
+        "nha-ve-sinh-phong-tam": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 8,
+          "precision": null,
+          "recall": 0.0
+        },
+        "hop-noi-dien-hop-ky-thuat": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "precision": null,
+          "recall": 0.0
+        },
+        "he-thong-dien-toan-nha": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "nha-o-can-ho": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": null,
+          "recall": 0.0
+        },
+        "may-lanh-dieu-hoa": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "voi-nuoc-voi-sen": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "bep-tu-bep-hong-ngoai": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "cong-tac-dien": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": null,
+          "recall": 0.0
+        },
+        "aptomat-cb-mcb": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0
+        }
+      },
+      "confusionAcceptSetToAutoPick": {
+        "cua-kinh-cua-so-ban-cong": {
+          "ABSTAIN": 1,
+          "day-dien-cap-dien": 1
+        },
+        "day-dien-cap-dien": {
+          "ABSTAIN": 4,
+          "day-dien-cap-dien": 3
+        },
+        "san-nha-tuong-tran-noi-that": {
+          "ABSTAIN": 19,
+          "cua-kinh-cua-so-ban-cong": 1,
+          "duong-ong-cap-thoat-nuoc": 1,
+          "may-lanh-dieu-hoa": 2,
+          "san-nha-tuong-tran-noi-that": 3,
+          "o-cam-dien": 1
+        },
+        "o-cam-dien": {
+          "ABSTAIN": 5,
+          "day-dien-cap-dien": 3,
+          "bep-tu-bep-hong-ngoai": 1,
+          "o-cam-dien": 2
+        },
+        "pheu-thoat-san-khu-vuc-phong-tam": {
+          "ABSTAIN": 1
+        },
+        "o-cam-dien OR o-cam-thong-minh-hen-gio": {
+          "ABSTAIN": 3,
+          "day-dien-cap-dien": 2
+        },
+        "duong-ong-cap-thoat-nuoc": {
+          "duong-ong-cap-thoat-nuoc": 1,
+          "voi-nuoc-voi-sen": 1
+        },
+        "tu-dien-bang-dien": {
+          "ABSTAIN": 3
+        },
+        "bon-cau-ket-nuoc OR nha-ve-sinh-phong-tam": {
+          "bon-cau-ket-nuoc": 3,
+          "ABSTAIN": 1
+        },
+        "hop-noi-dien-hop-ky-thuat": {
+          "ABSTAIN": 1,
+          "he-thong-dien-toan-nha": 1
+        },
+        "nha-ve-sinh-phong-tam OR bon-cau-ket-nuoc": {
+          "ABSTAIN": 2,
+          "bon-cau-ket-nuoc": 2
+        },
+        "san-nha-tuong-tran-noi-that OR nha-o-can-ho": {
+          "ABSTAIN": 1
+        },
+        "o-cam-dien OR cong-tac-dien": {
+          "ABSTAIN": 1
+        },
+        "nha-o-can-ho OR san-nha-tuong-tran-noi-that": {
+          "ABSTAIN": 1
+        },
+        "cong-tac-dien OR o-cam-dien": {
+          "o-cam-dien": 1
+        },
+        "aptomat-cb-mcb OR tu-dien-bang-dien": {
+          "ABSTAIN": 1
+        },
+        "o-cam-dien OR hop-noi-dien-hop-ky-thuat": {
+          "ABSTAIN": 1
+        },
+        "day-dien-cap-dien OR o-cam-dien": {
+          "day-dien-cap-dien": 1
+        }
+      }
+    },
+    "synthetic_chatgpt": {
+      "n": 80,
+      "errors": 80,
+      "rawTop1": null,
+      "top3": null,
+      "autoCount": 0,
+      "autoCorrect": 0,
+      "autoWrong": 0,
+      "autoAccuracy": null,
+      "coverage": 0.0,
+      "unknown": 0.0,
+      "ambiguous": 0.0,
+      "p50Ms": null,
+      "p95Ms": null,
+      "perTargetSetMembership": {},
+      "confusionAcceptSetToAutoPick": {}
+    }
+  },
+  "final-http": {
+    "real_roboflow_ai_labeled": {
+      "n": 75,
+      "errors": 0,
+      "rawTop1": 0.5866666666666667,
+      "top3": 0.8133333333333334,
+      "autoCount": 44,
+      "autoCorrect": 32,
+      "autoWrong": 12,
+      "autoAccuracy": 0.7272727272727273,
+      "coverage": 0.5866666666666667,
+      "unknown": 0.0,
+      "ambiguous": 0.41333333333333333,
+      "p50Ms": 87.01,
+      "p95Ms": 172.77,
+      "perTargetSetMembership": {
+        "cua-kinh-cua-so-ban-cong": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "day-dien-cap-dien": {
+          "TP": 7,
+          "FP": 2,
+          "FN": 1,
+          "precision": 0.7777777777777778,
+          "recall": 0.875
+        },
+        "san-nha-tuong-tran-noi-that": {
+          "TP": 13,
+          "FP": 0,
+          "FN": 16,
+          "precision": 1.0,
+          "recall": 0.4482758620689655
+        },
+        "o-cam-dien": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 18,
+          "precision": 0.6666666666666666,
+          "recall": 0.1
+        },
+        "pheu-thoat-san-khu-vuc-phong-tam": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0
+        },
+        "o-cam-thong-minh-hen-gio": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 4,
+          "precision": 0.5,
+          "recall": 0.2
+        },
+        "duong-ong-cap-thoat-nuoc": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "precision": 1.0,
+          "recall": 0.5
+        },
+        "tu-dien-bang-dien": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 4,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "thiet-bi-chong-ro-chong-giat": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "bon-cau-ket-nuoc": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 6,
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "nha-ve-sinh-phong-tam": {
+          "TP": 3,
+          "FP": 0,
+          "FN": 5,
+          "precision": 1.0,
+          "recall": 0.375
+        },
+        "hop-noi-dien-hop-ky-thuat": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "precision": 1.0,
+          "recall": 0.3333333333333333
+        },
+        "quat-thong-gio-quat-hut": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "nha-o-can-ho": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": null,
+          "recall": 0.0
+        },
+        "voi-nuoc-voi-sen": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "bep-tu-bep-hong-ngoai": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "cong-tac-dien": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "precision": null,
+          "recall": 0.0
+        },
+        "tiep-dia-chong-set": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "aptomat-cb-mcb": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0
+        }
+      },
+      "confusionAcceptSetToAutoPick": {
+        "cua-kinh-cua-so-ban-cong": {
+          "cua-kinh-cua-so-ban-cong": 2
+        },
+        "day-dien-cap-dien": {
+          "day-dien-cap-dien": 6,
+          "tiep-dia-chong-set": 1
+        },
+        "san-nha-tuong-tran-noi-that": {
+          "ABSTAIN": 12,
+          "san-nha-tuong-tran-noi-that": 13,
+          "quat-thong-gio-quat-hut": 1,
+          "o-cam-dien": 1
+        },
+        "o-cam-dien": {
+          "ABSTAIN": 6,
+          "day-dien-cap-dien": 1,
+          "bep-tu-bep-hong-ngoai": 1,
+          "o-cam-dien": 2,
+          "o-cam-thong-minh-hen-gio": 1
+        },
+        "pheu-thoat-san-khu-vuc-phong-tam": {
+          "ABSTAIN": 1
+        },
+        "o-cam-dien OR o-cam-thong-minh-hen-gio": {
+          "o-cam-thong-minh-hen-gio": 1,
+          "thiet-bi-chong-ro-chong-giat": 1,
+          "ABSTAIN": 2,
+          "day-dien-cap-dien": 1
+        },
+        "duong-ong-cap-thoat-nuoc": {
+          "duong-ong-cap-thoat-nuoc": 1,
+          "voi-nuoc-voi-sen": 1
+        },
+        "tu-dien-bang-dien": {
+          "thiet-bi-chong-ro-chong-giat": 2,
+          "ABSTAIN": 1
+        },
+        "bon-cau-ket-nuoc OR nha-ve-sinh-phong-tam": {
+          "ABSTAIN": 2,
+          "bon-cau-ket-nuoc": 2
+        },
+        "hop-noi-dien-hop-ky-thuat": {
+          "hop-noi-dien-hop-ky-thuat": 1,
+          "tu-dien-bang-dien": 1
+        },
+        "nha-ve-sinh-phong-tam OR bon-cau-ket-nuoc": {
+          "nha-ve-sinh-phong-tam": 3,
+          "ABSTAIN": 1
+        },
+        "san-nha-tuong-tran-noi-that OR nha-o-can-ho": {
+          "ABSTAIN": 1
+        },
+        "o-cam-dien OR cong-tac-dien": {
+          "ABSTAIN": 1
+        },
+        "nha-o-can-ho OR san-nha-tuong-tran-noi-that": {
+          "ABSTAIN": 1
+        },
+        "cong-tac-dien OR o-cam-dien": {
+          "ABSTAIN": 1
+        },
+        "aptomat-cb-mcb OR tu-dien-bang-dien": {
+          "ABSTAIN": 1
+        },
+        "o-cam-dien OR hop-noi-dien-hop-ky-thuat": {
+          "ABSTAIN": 1
+        },
+        "day-dien-cap-dien OR o-cam-dien": {
+          "day-dien-cap-dien": 1
+        }
+      }
+    },
+    "synthetic_chatgpt": {
+      "n": 80,
+      "errors": 80,
+      "rawTop1": null,
+      "top3": null,
+      "autoCount": 0,
+      "autoCorrect": 0,
+      "autoWrong": 0,
+      "autoAccuracy": null,
+      "coverage": 0.0,
+      "unknown": 0.0,
+      "ambiguous": 0.0,
+      "p50Ms": null,
+      "p95Ms": null,
+      "perTargetSetMembership": {},
+      "confusionAcceptSetToAutoPick": {}
+    }
+  }
+}

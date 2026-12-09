@@ -1,0 +1,52 @@
+{
+  "className": "manhole",
+  "query": "manhole",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "manhole",
+      "url": "https://universe.roboflow.com/guardrail-kfrcg/manhole-g2twv",
+      "type": "object-detection",
+      "classes": [
+        "manhole"
+      ],
+      "classCount": 1,
+      "images": 421,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Manhole",
+      "url": "https://universe.roboflow.com/1-jpj5f/manhole-9hkfm",
+      "type": "object-detection",
+      "classes": [
+        "Broke"
+      ],
+      "classCount": 1,
+      "images": 37,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "manhole",
+      "url": "https://universe.roboflow.com/air-dt089/manhole-6lvhv",
+      "type": "object-detection",
+      "classes": [
+        "circle",
+        "good",
+        "broke",
+        "lose",
+        "uncovered"
+      ],
+      "classCount": 5,
+      "images": 1290,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

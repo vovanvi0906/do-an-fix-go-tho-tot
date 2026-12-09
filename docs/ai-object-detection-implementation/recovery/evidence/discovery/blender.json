@@ -1,0 +1,48 @@
+{
+  "className": "blender",
+  "query": "blender",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Blender",
+      "url": "https://universe.roboflow.com/practicas-preprofecionales/blender-dfdwl",
+      "type": "object-detection",
+      "classes": [
+        "Blender"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "blender",
+      "url": "https://universe.roboflow.com/airbnb-amenity-detection/blender-blqxm",
+      "type": "object-detection",
+      "classes": [
+        "Blender"
+      ],
+      "classCount": 1,
+      "images": 112,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Blender",
+      "url": "https://universe.roboflow.com/jasra-l55mn/blender-y7lip",
+      "type": "object-detection",
+      "classes": [
+        "blender"
+      ],
+      "classCount": 1,
+      "images": 1260,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 19
+    }
+  ]
+}

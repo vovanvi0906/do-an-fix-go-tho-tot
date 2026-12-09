@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy screen exceeds line limit; edits scoped strictly to object-only copy.
 import DiagnosisChoices from '../../components/diagnosis/DiagnosisChoices';
 import React, { useState, useEffect, useRef } from 'react';
 import {
@@ -15,25 +16,19 @@ import { useMutation, useQuery } from '@tanstack/react-query';
 import { orderService } from '../../services/api/orderService';
 import { useOrderStore } from '../../store/useOrderStore';
 
-// Mẫu ảnh sự cố giả lập thực tế giúp kiểm thử nhanh trên Mobile
+// Mẫu ảnh công khai dùng Cloudinary allowlist để kiểm thử nhận diện đối tượng
 const SAMPLE_ISSUES = [
   {
-    id: 'sample_dien',
-    label: 'Chập cầu dao / Aptomat',
-    url: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop&q=80',
-    desc: 'Cầu dao tổng bị chập điện, phát ra tiếng nổ lẹt đẹt và bốc khói nhẹ',
+    id: 'sample_object',
+    label: 'Ảnh mẫu công khai',
+    url: 'https://res.cloudinary.com/demo/image/upload/sample.jpg',
+    desc: '',
   },
   {
-    id: 'sample_nuoc',
-    label: 'Bục đường ống nước',
-    url: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800&auto=format&fit=crop&q=80',
-    desc: 'Đường ống nước dưới bồn rửa bị bục làm ngập sàn nhà tắm',
-  },
-  {
-    id: 'sample_mo',
-    label: 'Ảnh mờ (Test Fallback thủ công)',
-    url: 'https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&auto=format&fit=crop&q=80',
-    desc: 'Ảnh chụp bị tối mờ không rõ vật thể hỏng hóc',
+    id: 'sample_manual',
+    label: 'Ảnh thử chọn thủ công',
+    url: 'https://res.cloudinary.com/demo/image/upload/cld-sample-2.jpg',
+    desc: '',
   },
 ];
 
@@ -110,9 +105,9 @@ export default function DiagnoseScreen({ navigation, onNext }) {
         <View style={styles.stepBadge}>
           <Text style={styles.stepBadgeText}>BƯỚC 1/6</Text>
         </View>
-        <Text style={styles.headerTitle}>AI gợi ý thiết bị và dấu hiệu</Text>
+        <Text style={styles.headerTitle}>AI nhận diện đối tượng</Text>
         <Text style={styles.headerSubtitle}>
-          Chụp ảnh, xác nhận thiết bị và triệu chứng để tìm dịch vụ phù hợp.
+          Chụp rõ một đối tượng, xác nhận và chọn dịch vụ hiện có.
         </Text>
       </View>
 
@@ -127,7 +122,7 @@ export default function DiagnoseScreen({ navigation, onNext }) {
         </View>
 
         {/* Chọn ảnh mẫu nhanh */}
-        <Text style={styles.sectionLabel}>Mẫu sự cố thực tế thử nghiệm:</Text>
+        <Text style={styles.sectionLabel}>Ảnh mẫu thử nghiệm:</Text>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.samplesScroll}>
           {SAMPLE_ISSUES.map((sample) => {
             const isSelected = sample.url === imageUrl;
@@ -145,14 +140,14 @@ export default function DiagnoseScreen({ navigation, onNext }) {
           })}
         </ScrollView>
 
-        {/* Input mô tả sự cố */}
+        {/* Input ghi chú thủ công */}
         <View style={styles.inputGroup}>
-          <Text style={styles.inputLabel}>Mô tả thêm tình trạng sự cố:</Text>
+          <Text style={styles.inputLabel}>Ghi chú thêm cho thợ (tùy chọn):</Text>
           <TextInput
             style={styles.textInput}
             value={description}
             onChangeText={setDescription}
-            placeholder="Ví dụ: Aptomat bốc khói đen, ổ cắm bị tóe lửa..."
+            placeholder="Ví dụ: Cần hỗ trợ ngoài giờ hành chính..."
             placeholderTextColor="#94A3B8"
             multiline
             numberOfLines={3}
@@ -168,12 +163,12 @@ export default function DiagnoseScreen({ navigation, onNext }) {
           {diagnoseMutation.isPending ? (
             <View style={styles.loadingRow}>
               <ActivityIndicator color="#FFFFFF" size="small" />
-              <Text style={styles.actionBtnText}>Đang quét & nhận diện vật thể AI...</Text>
+              <Text style={styles.actionBtnText}>Đang xử lý hình ảnh & nhận diện đối tượng...</Text>
             </View>
           ) : (
             <View style={styles.loadingRow}>
               <Ionicons name="scan-outline" size={20} color="#FFFFFF" />
-              <Text style={styles.actionBtnText}>Phân Tích Bằng AI Vision</Text>
+              <Text style={styles.actionBtnText}>Nhận Diện Đối Tượng</Text>
             </View>
           )}
         </TouchableOpacity>
@@ -199,7 +194,7 @@ export default function DiagnoseScreen({ navigation, onNext }) {
                   color={isHighConfidence ? '#10B981' : '#F59E0B'}
                 />
                 <Text style={styles.resultTitle}>
-                  {isHighConfidence ? 'Kết Quả Nhận Diện AI' : 'Độ Tin Cậy Thấp — Chọn Thủ Công'}
+                  {isHighConfidence ? 'Kết Quả Nhận Diện Đối Tượng' : 'Chưa Chắc Chắn — Chọn Đối Tượng'}
                 </Text>
               </View>
 
@@ -243,10 +238,10 @@ export default function DiagnoseScreen({ navigation, onNext }) {
               </View>
             )}
 
-            {/* Khoảng giá ước tính */}
+            {/* Khoảng giá tham khảo */}
             {diagnoseData.estimatedPriceMin && (
               <View style={styles.priceEstimateRow}>
-                <Text style={styles.priceEstimateLabel}>Ước tính giá sửa chữa:</Text>
+                <Text style={styles.priceEstimateLabel}>Giá tham khảo từ danh mục:</Text>
                 <Text style={styles.priceEstimateValue}>
                   {diagnoseData.estimatedPriceMin?.toLocaleString('vi-VN')} đ ~{' '}
                   {diagnoseData.estimatedPriceMax?.toLocaleString('vi-VN')} đ

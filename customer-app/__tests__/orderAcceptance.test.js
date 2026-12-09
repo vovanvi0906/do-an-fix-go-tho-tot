@@ -9,7 +9,7 @@ beforeEach(() => { jest.clearAllMocks(); });
 afterEach(() => jest.restoreAllMocks());
 it('renders review with genuine photos and only submits after customer confirmation', async () => {
   const updated = jest.fn();
-  orderService.acceptCompletion.mockResolvedValue({ success: true, order: { id: order.id, status: 'AWAITING_PAYMENT' } });
+  orderService.acceptCompletion.mockResolvedValue({ success: true, order: { id: order.id, status: 'COMPLETED' } });
   const ui = render(<OrderAcceptanceCard order={order} onUpdated={updated} />);
   fireEvent.press(ui.getByText('Xác nhận nghiệm thu'));
   expect(orderService.acceptCompletion).not.toHaveBeenCalled();
@@ -21,7 +21,7 @@ it('renders review with genuine photos and only submits after customer confirmat
 it('cannot accept offline or once payment is pending', () => {
   const ui = render(<OrderAcceptanceCard order={order} disabled onUpdated={jest.fn()} />);
   expect(ui.getByText('Xác nhận nghiệm thu')).toBeDisabled();
-  ui.rerender(<OrderAcceptanceCard order={{ ...order, status: 'AWAITING_PAYMENT' }} onUpdated={jest.fn()} />);
+  ui.rerender(<OrderAcceptanceCard order={{ ...order, status: 'COMPLETED' }} onUpdated={jest.fn()} />);
   expect(ui.queryByText('Xác nhận nghiệm thu')).toBeNull();
 });
 it('submits a customer issue through the actual dispute endpoint', async () => {
@@ -49,7 +49,7 @@ it('lets the customer cancel the themed confirmation without accepting', () => {
   const ui = render(<OrderAcceptanceCard order={order} onUpdated={jest.fn()} />);
   fireEvent.press(ui.getByText('Xác nhận nghiệm thu'));
   expect(ui.getByText('Xác nhận kết quả sửa chữa')).toBeTruthy();
-  expect(ui.getByText(/Thao tác này chưa trừ tiền/)).toBeTruthy();
+  expect(ui.getByText(/đơn hàng sẽ hoàn tất ngay/)).toBeTruthy();
   fireEvent.press(ui.getByText('Quay lại kiểm tra'));
   expect(ui.queryByText('Đồng ý nghiệm thu')).toBeNull();
   expect(orderService.acceptCompletion).not.toHaveBeenCalled();

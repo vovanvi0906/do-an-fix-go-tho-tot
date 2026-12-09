@@ -1,0 +1,51 @@
+{
+  "className": "shower_head",
+  "query": "shower head",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Shower",
+      "url": "https://universe.roboflow.com/object-detection-kg64e/shower",
+      "type": "object-detection",
+      "classes": [
+        "toilet",
+        "bathtub",
+        "shower",
+        "washbasin"
+      ],
+      "classCount": 4,
+      "images": 59,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    },
+    {
+      "name": "Shower",
+      "url": "https://universe.roboflow.com/practicas-6jgbv/shower-7mgtv",
+      "type": "object-detection",
+      "classes": [
+        "Shower"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Deteksi Shower",
+      "url": "https://universe.roboflow.com/fahmi-rafi-aufa-zlghd/deteksi-shower",
+      "type": "object-detection",
+      "classes": [
+        "shower"
+      ],
+      "classCount": 1,
+      "images": 98,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

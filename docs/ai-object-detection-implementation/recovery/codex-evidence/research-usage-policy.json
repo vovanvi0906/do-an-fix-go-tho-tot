@@ -1,0 +1,30 @@
+{
+  "schema": "fixgo.dataset.usage-policy.v1",
+  "approved": true,
+  "approvedBy": "USER_EXPLICIT_IN_CONVERSATION",
+  "approvedAt": "2026-12-06T13:49:55.842210+07:00",
+  "scope": "GRADUATION_RESEARCH_NONCOMMERCIAL",
+  "commercialUseApproved": false,
+  "allowedLicenseFamiliesWithAttribution": [
+    "CC0",
+    "CC BY",
+    "CC BY-SA",
+    "CC BY-NC",
+    "CC BY-NC-SA"
+  ],
+  "quarantineLicenseFamilies": [
+    "CC BY-ND",
+    "CC BY-NC-ND",
+    "Unknown or missing original image rights"
+  ],
+  "perImageSourceAndAttributionRequired": true,
+  "datasetVersionRightsMetadataRequired": true,
+  "researchRestrictedModelLabel": "RESEARCH_ONLY",
+  "allowedDeploymentAfterQualityAndDataGates": [
+    "DEVELOPMENT",
+    "GRADUATION_DEMO"
+  ],
+  "productionCommercialDeploymentAllowed": false,
+  "qualityGatesUnchanged": true,
+  "originalUserDecision": "FixGo hiện tại phục vụ đồ án tốt nghiệp và nghiên cứu phi thương mại; không sử dụng ảnh không có quyền sử dụng rõ ràng; không tự hạ quality gates."
+}

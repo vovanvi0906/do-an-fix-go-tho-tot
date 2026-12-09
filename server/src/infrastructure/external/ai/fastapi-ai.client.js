@@ -15,11 +15,7 @@ export class FastApiAiClient {
       process.env.FASTAPI_AI_URL ||
       'http://localhost:8000';
 
-    this.confidenceThreshold = parseFloat(
-      configService.get('AI_CONFIDENCE_THRESHOLD') ||
-        process.env.AI_CONFIDENCE_THRESHOLD ||
-        '0.6',
-    );
+
   }
 
   /**

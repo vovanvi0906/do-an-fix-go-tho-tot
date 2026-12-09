@@ -1,0 +1,4239 @@
+[
+  {
+    "className": "air_conditioner",
+    "query": "air conditioner",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "AIR CONDITIONER",
+        "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp",
+        "type": "object-detection",
+        "classes": [
+          "CASSETTE TYPE",
+          "CELLING TYPE",
+          "ROOM AIR"
+        ],
+        "classCount": 3,
+        "images": 106,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Air Conditioner ",
+        "url": "https://universe.roboflow.com/sidd-zj6ca/air-conditioner-i0thq",
+        "type": "object-detection",
+        "classes": [
+          "AC"
+        ],
+        "classCount": 1,
+        "images": 40,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Air Conditioner",
+        "url": "https://universe.roboflow.com/vinit-yadav-idyrd/air-conditioner-cj2le",
+        "type": "object-detection",
+        "classes": [
+          "AC"
+        ],
+        "classCount": 1,
+        "images": 27,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "air_fryer",
+    "query": "air fryer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "air fryer",
+        "url": "https://universe.roboflow.com/albumproject/air-fryer",
+        "type": "object-detection",
+        "classes": [
+          "air-fryer"
+        ],
+        "classCount": 1,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "air",
+        "url": "https://universe.roboflow.com/od-ub0vv/air-texh6",
+        "type": "object-detection",
+        "classes": [
+          "airplane",
+          "E2D",
+          "F14",
+          "FA-18F",
+          "MH60",
+          "f16"
+        ],
+        "classCount": 6,
+        "images": 149,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Air",
+        "url": "https://universe.roboflow.com/as-hvnhl/air-o93tk",
+        "type": "object-detection",
+        "classes": [
+          "Open Tank"
+        ],
+        "classCount": 1,
+        "images": 1212,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "air_purifier",
+    "query": "air purifier",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Water Purifier",
+        "url": "https://universe.roboflow.com/blindschooldata/water-purifier",
+        "type": "object-detection",
+        "classes": [
+          "Water-Purifier"
+        ],
+        "classCount": 1,
+        "images": 30,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Oil Purifier",
+        "url": "https://universe.roboflow.com/badminton-movement-and-pose-estimation/oil-purifier",
+        "type": "object-detection",
+        "classes": [
+          "Bowl Head",
+          "Bowl cap nut",
+          "Discs Stack",
+          "Disk Nut",
+          "Gravity Disc",
+          "Purifier Bowl"
+        ],
+        "classCount": 6,
+        "images": 85,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "water purifier 2",
+        "url": "https://universe.roboflow.com/lien-nguyen-thi/water-purifier-2",
+        "type": "object-detection",
+        "classes": [
+          "water purifier"
+        ],
+        "classCount": 1,
+        "images": 70,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "automatic_gate",
+    "query": "automatic gate",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "gate",
+        "url": "https://universe.roboflow.com/calvin-wkv6v/gate-y1y1y",
+        "type": "object-detection",
+        "classes": [
+          "automatic door",
+          "door closed",
+          "door open",
+          "door semi-open",
+          "elevator button",
+          "elevator door",
+          "escalator",
+          "pedestrian traffic light green",
+          "pedestrian traffic light red",
+          "stairs",
+          "subway entrance",
+          "subway screen door",
+          "subway ticket gate all",
+          "subway ticket gate each",
+          "subway ticket gate handicap"
+        ],
+        "classCount": 15,
+        "images": 155,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "automatic",
+        "url": "https://universe.roboflow.com/seongje/automatic-v62ff",
+        "type": "object-detection",
+        "classes": [
+          "blue corn",
+          "crimson cone",
+          "yellow corn"
+        ],
+        "classCount": 3,
+        "images": 108,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "automatic",
+        "url": "https://universe.roboflow.com/videos-marilia/automatic-uo14w",
+        "type": "object-detection",
+        "classes": [
+          "fish",
+          "Imagens V\u00eddeos - 1000 frames - v1 2023-10-03 2:00pm"
+        ],
+        "classCount": 2,
+        "images": 202,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "blender",
+    "query": "blender",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Blender",
+        "url": "https://universe.roboflow.com/practicas-preprofecionales/blender-dfdwl",
+        "type": "object-detection",
+        "classes": [
+          "Blender"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "blender",
+        "url": "https://universe.roboflow.com/airbnb-amenity-detection/blender-blqxm",
+        "type": "object-detection",
+        "classes": [
+          "Blender"
+        ],
+        "classCount": 1,
+        "images": 112,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Blender",
+        "url": "https://universe.roboflow.com/jasra-l55mn/blender-y7lip",
+        "type": "object-detection",
+        "classes": [
+          "blender"
+        ],
+        "classCount": 1,
+        "images": 1260,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 19
+      }
+    ]
+  },
+  {
+    "className": "ceiling_fan",
+    "query": "ceiling fan",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Ceiling fan",
+        "url": "https://universe.roboflow.com/myballonproject/ceiling-fan-txfru",
+        "type": "object-detection",
+        "classes": [
+          "LED ceiling-fan",
+          "NonLED ceiling-fan",
+          "ceiling-fan"
+        ],
+        "classCount": 3,
+        "images": 29,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "ceiling-fan-detection",
+        "url": "https://universe.roboflow.com/salman-zyf8o/ceiling-fan-detection",
+        "type": "object-detection",
+        "classes": [
+          "ceiling_fan_off",
+          "ceiling_fan_on"
+        ],
+        "classCount": 2,
+        "images": 81,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "ceiling-fan-video",
+        "url": "https://universe.roboflow.com/salman-zyf8o/ceiling-fan-video",
+        "type": "object-detection",
+        "classes": [
+          "off",
+          "on"
+        ],
+        "classCount": 2,
+        "images": 92,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "chandelier",
+    "query": "chandelier",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "chandelier",
+        "url": "https://universe.roboflow.com/yashaswini-a/chandelier-tmb2f",
+        "type": "object-detection",
+        "classes": [
+          "chandelier"
+        ],
+        "classCount": 1,
+        "images": 29,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "head detection",
+        "url": "https://universe.roboflow.com/learn-2spnz/head-detection-gun9q",
+        "type": "object-detection",
+        "classes": [
+          "no_hard_hat"
+        ],
+        "classCount": 1,
+        "images": 1158,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "hang-weapon",
+        "url": "https://universe.roboflow.com/ai-fwoya/hang-weapon",
+        "type": "object-detection",
+        "classes": [
+          "rope",
+          "hang"
+        ],
+        "classCount": 2,
+        "images": 396,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "circuit_breaker",
+    "query": "MCB circuit breaker",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "circuit breaker",
+        "url": "https://universe.roboflow.com/mytest-xesat/circuit-breaker",
+        "type": "object-detection",
+        "classes": [
+          "cb"
+        ],
+        "classCount": 1,
+        "images": 43,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "Miniature Circuit Breaker",
+        "url": "https://universe.roboflow.com/potholes-ytdve/miniature-circuit-breaker-jhyq2",
+        "type": "object-detection",
+        "classes": [
+          "Miniature-Circuit-Breaker"
+        ],
+        "classCount": 1,
+        "images": 30,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Circuit-breaker Status",
+        "url": "https://universe.roboflow.com/neo-tbdzb/circuit-breaker-status-5yyzg",
+        "type": "object-detection",
+        "classes": [
+          "breaker-01",
+          "breaker-01-Close",
+          "breaker-01-Open",
+          "breaker-02",
+          "breaker-02-Close",
+          "breaker-02-Open",
+          "breaker-03",
+          "breaker-03-Close",
+          "breaker-03-Open",
+          "breaker-04",
+          "breaker-04-Close",
+          "breaker-04-Open",
+          "breaker-05",
+          "breaker-05-Close",
+          "breaker-05-Open",
+          "breaker-06",
+          "breaker-06-Close",
+          "breaker-06-Open",
+          "breaker-07",
+          "breaker-07-Close"
+        ],
+        "classCount": 21,
+        "images": 2284,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 16
+      }
+    ]
+  },
+  {
+    "className": "coffee_machine",
+    "query": "coffee maker",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "coffee maker",
+        "url": "https://universe.roboflow.com/test1-ewabc/coffee-maker",
+        "type": "object-detection",
+        "classes": [
+          "sink",
+          "Coffeemaker",
+          "Coffemaker",
+          "Dish Washer",
+          "Microwave",
+          "Stand Mixer",
+          "Stove",
+          "baking oven",
+          "coffeemachine"
+        ],
+        "classCount": 9,
+        "images": 545,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "coffee-maker",
+        "url": "https://universe.roboflow.com/coffee-y1oil/coffee-maker-rrpeo",
+        "type": "object-detection",
+        "classes": [
+          "coffee-maker",
+          "coffee-maker-brand"
+        ],
+        "classCount": 2,
+        "images": 40,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "coffee-maker-detector",
+        "url": "https://universe.roboflow.com/coffee-maker/coffee-maker-detector",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "Coffeemaker"
+        ],
+        "classCount": 2,
+        "images": 532,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 7
+      }
+    ]
+  },
+  {
+    "className": "dehumidifier",
+    "query": "dehumidifier",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "face-detection",
+        "url": "https://universe.roboflow.com/wayupuk-sommuang/face-detection-vswnd",
+        "type": "object-detection",
+        "classes": [
+          "face"
+        ],
+        "classCount": 1,
+        "images": 5662,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 15
+      },
+      {
+        "name": "none_od",
+        "url": "https://universe.roboflow.com/objectdetection-q3o0b/none_od",
+        "type": "object-detection",
+        "classes": [
+          "Boots-Cig-sunglass",
+          "cig",
+          "sunglass"
+        ],
+        "classCount": 3,
+        "images": 45,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "rectangle",
+        "url": "https://universe.roboflow.com/pbddt/rectangle-zlabt",
+        "type": "object-detection",
+        "classes": [
+          "rectangle"
+        ],
+        "classCount": 1,
+        "images": 35,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "dishwasher",
+    "query": "dishwasher",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Dishwasher",
+        "url": "https://universe.roboflow.com/yolotestworkspace/dishwasher-ioaho",
+        "type": "object-detection",
+        "classes": [
+          "plate_misaligned",
+          "plates_neatly_stacked",
+          "plates_stacked_mixed"
+        ],
+        "classCount": 3,
+        "images": 135,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Dishwasher",
+        "url": "https://universe.roboflow.com/dishwasher-dataset/dishwasher-uoccr",
+        "type": "object-detection",
+        "classes": [
+          "bowl",
+          "cup",
+          "mug",
+          "plate"
+        ],
+        "classCount": 4,
+        "images": 105,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 9
+      },
+      {
+        "name": "Dishwasher",
+        "url": "https://universe.roboflow.com/test-ajz5o/dishwasher-7kcfc",
+        "type": "object-detection",
+        "classes": [
+          "dishwasher"
+        ],
+        "classCount": 1,
+        "images": 352,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "display_refrigerator",
+    "query": "display refrigerator",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Refrigerator",
+        "url": "https://universe.roboflow.com/duo/refrigerator-ib7go",
+        "type": "object-detection",
+        "classes": [
+          "backpack",
+          "bed",
+          "bottle",
+          "bowl",
+          "cell phone",
+          "chair",
+          "cup",
+          "diningtable",
+          "fork",
+          "handbag",
+          "knife",
+          "person",
+          "refrigerator",
+          "sink",
+          "sofa",
+          "spoon",
+          "umbrella",
+          "wine glass"
+        ],
+        "classCount": 18,
+        "images": 115,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Refrigerator",
+        "url": "https://universe.roboflow.com/al-estiqlal-secondary-girls-school/refrigerator-bxskc",
+        "type": "object-detection",
+        "classes": [
+          "door",
+          "no_door"
+        ],
+        "classCount": 2,
+        "images": 980,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "refrigerator",
+        "url": "https://universe.roboflow.com/arailab/refrigerator-8dh7v",
+        "type": "object-detection",
+        "classes": [
+          "refrigerator",
+          "lever_handle",
+          "swing-door"
+        ],
+        "classCount": 3,
+        "images": 38,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "doorbell",
+    "query": "doorbell",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Doorbell",
+        "url": "https://universe.roboflow.com/first-workspace-prszc/doorbell-qcv2w",
+        "type": "object-detection",
+        "classes": [
+          "package",
+          "person",
+          "construction worker",
+          "friend"
+        ],
+        "classCount": 4,
+        "images": 1118,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "doorbell",
+        "url": "https://universe.roboflow.com/myprojects-ook6a/doorbell-nll7y",
+        "type": "object-detection",
+        "classes": [
+          "label",
+          "0",
+          "1",
+          "doorbell"
+        ],
+        "classCount": 4,
+        "images": 714,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 15
+      },
+      {
+        "name": "Doorbell Filter",
+        "url": "https://universe.roboflow.com/ai-camp-h69vi/doorbell-filter",
+        "type": "object-detection",
+        "classes": [
+          "box",
+          "mask",
+          "Human",
+          "Package",
+          "device",
+          "live",
+          "photo"
+        ],
+        "classCount": 7,
+        "images": 2980,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      }
+    ]
+  },
+  {
+    "className": "electric_cooktop",
+    "query": "induction cooker",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detector/cooker",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "pot"
+        ],
+        "classCount": 2,
+        "images": 2358,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "INDUCTION",
+        "url": "https://universe.roboflow.com/ea/induction",
+        "type": "object-detection",
+        "classes": [
+          "Induction stator"
+        ],
+        "classCount": 1,
+        "images": 739,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+        "type": "object-detection",
+        "classes": [
+          "cooker"
+        ],
+        "classCount": 1,
+        "images": 606,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "electric_kettle",
+    "query": "electric kettle",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Kettle",
+        "url": "https://universe.roboflow.com/evan-vjtnj/kettle-lienq",
+        "type": "object-detection",
+        "classes": [
+          "kettle"
+        ],
+        "classCount": 1,
+        "images": 2049,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 19
+      },
+      {
+        "name": "Kettle",
+        "url": "https://universe.roboflow.com/abilayanans-workspace/kettle-nl296",
+        "type": "object-detection",
+        "classes": [
+          "kettle"
+        ],
+        "classCount": 1,
+        "images": 832,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 10
+      },
+      {
+        "name": "Kettle",
+        "url": "https://universe.roboflow.com/praxisphase/kettle-g06eu",
+        "type": "object-detection",
+        "classes": [
+          "kettle"
+        ],
+        "classCount": 1,
+        "images": 347,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      }
+    ]
+  },
+  {
+    "className": "electric_meter",
+    "query": "electric meter",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Electric Meter",
+        "url": "https://universe.roboflow.com/test-voktw/electric-meter-jhrqe",
+        "type": "object-detection",
+        "classes": [
+          "counter"
+        ],
+        "classCount": 1,
+        "images": 2120,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Electric meter ",
+        "url": "https://universe.roboflow.com/em-wpuzn/electric-meter-7mihy",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "1",
+          "3",
+          "4",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "classCount": 8,
+        "images": 42,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "electric meter",
+        "url": "https://universe.roboflow.com/dixitamar6306-gmail-com/electric-meter-7e0en",
+        "type": "object-detection",
+        "classes": [
+          "electric-meter"
+        ],
+        "classCount": 1,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1843719824
+      }
+    ]
+  },
+  {
+    "className": "electric_pressure_cooker",
+    "query": "electric pressure cooker",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Pressure cooker",
+        "url": "https://universe.roboflow.com/talov-ccvzx/pressure-cooker",
+        "type": "object-detection",
+        "classes": [
+          "Pressure-cooker"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detector/cooker",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "pot"
+        ],
+        "classCount": 2,
+        "images": 2358,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+        "type": "object-detection",
+        "classes": [
+          "cooker"
+        ],
+        "classCount": 1,
+        "images": 606,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "electrical_panel",
+    "query": "electrical panel",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Electrical Panel",
+        "url": "https://universe.roboflow.com/bejganas-workspace-atnft/electrical-panel-nby3v",
+        "type": "object-detection",
+        "classes": [
+          "Circuit breaker",
+          "rcd"
+        ],
+        "classCount": 2,
+        "images": 211,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Electrical Panel",
+        "url": "https://universe.roboflow.com/testing-oezri/electrical-panel",
+        "type": "object-detection",
+        "classes": [
+          "1ph",
+          "3ph",
+          "Type",
+          "rcd"
+        ],
+        "classCount": 4,
+        "images": 49,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Electrical panel",
+        "url": "https://universe.roboflow.com/aiadc/electrical-panel-ylezn",
+        "type": "object-detection",
+        "classes": [
+          "Breaker",
+          "Breakers-and-hotspot",
+          "hotspot",
+          "hotspot and loose connection"
+        ],
+        "classCount": 4,
+        "images": 35,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "electrical_wire",
+    "query": "electrical wire",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "WIRE",
+        "url": "https://universe.roboflow.com/waire/wire-mfkfe",
+        "type": "object-detection",
+        "classes": [
+          "break",
+          "loose"
+        ],
+        "classCount": 2,
+        "images": 1413,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 9
+      },
+      {
+        "name": "electrical",
+        "url": "https://universe.roboflow.com/thesis-4pfnk/electrical-42wl4",
+        "type": "object-detection",
+        "classes": [
+          "downlights",
+          "powerpoints"
+        ],
+        "classCount": 2,
+        "images": 86,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Electrical",
+        "url": "https://universe.roboflow.com/sri-sitharth-9k8yc/electrical-kkrff",
+        "type": "object-detection",
+        "classes": [
+          "Blackboxwithplus",
+          "Blackboxwithtoparrow",
+          "Blackcirclewithplus",
+          "Blackcirclewithsingletoparrow",
+          "Blackcirclewithtoparrow",
+          "Blackdot",
+          "Blacksquare",
+          "Blankcirclewithstar",
+          "Bothsidehalfblackcircle",
+          "Boxplus",
+          "BoxwithW",
+          "Boxwithdownarrow",
+          "Boxwithplus",
+          "Boxwithuparrow",
+          "Circle",
+          "CirclewithG",
+          "CirclewithTandG",
+          "CirclewithY",
+          "CirclewithYandstar",
+          "Circlewithdownarrow"
+        ],
+        "classCount": 46,
+        "images": 45,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "emergency_light",
+    "query": "emergency light",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "light",
+        "url": "https://universe.roboflow.com/goals/light-kuqv0",
+        "type": "object-detection",
+        "classes": [
+          "vehicle light turned off",
+          "vehicle light turned on"
+        ],
+        "classCount": 2,
+        "images": 620,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "Emergency Exit",
+        "url": "https://universe.roboflow.com/syed-shabib-hadi-rizvi/emergency-exit-kgc5u",
+        "type": "object-detection",
+        "classes": [
+          "Door",
+          "Emergency-Exit"
+        ],
+        "classCount": 2,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "emergency",
+        "url": "https://universe.roboflow.com/unhappy/emergency-c1pma",
+        "type": "object-detection",
+        "classes": [
+          "Ambulance",
+          "fire truck",
+          "police"
+        ],
+        "classCount": 3,
+        "images": 1294,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "ev_charger",
+    "query": "ev charger",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "ev charger",
+        "url": "https://universe.roboflow.com/object-detection-5jvob/ev-charger-20bqy",
+        "type": "object-detection",
+        "classes": [
+          "charging",
+          "charging gun",
+          "not charging"
+        ],
+        "classCount": 3,
+        "images": 483,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 17
+      },
+      {
+        "name": "ev",
+        "url": "https://universe.roboflow.com/evchargeaero/ev-2cusp",
+        "type": "object-detection",
+        "classes": [
+          "car",
+          "charging cable",
+          "charging socket",
+          "charging station",
+          "pl-charging cable"
+        ],
+        "classCount": 5,
+        "images": 176,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "charger",
+        "url": "https://universe.roboflow.com/galeh/charger-1fzcu",
+        "type": "object-detection",
+        "classes": [
+          "mouse",
+          "Lem",
+          "Moisturizer",
+          "Stabilo",
+          "charger",
+          "objects"
+        ],
+        "classCount": 6,
+        "images": 482,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "evaporative_cooler",
+    "query": "evaporative cooler",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Cooler",
+        "url": "https://universe.roboflow.com/suupuushan/cooler-1achn",
+        "type": "object-detection",
+        "classes": [
+          "AC",
+          "AIO PC-Monitor-TV",
+          "Kursi",
+          "Meja",
+          "w"
+        ],
+        "classCount": 5,
+        "images": 395,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "cooler",
+        "url": "https://universe.roboflow.com/my-workspace-rve0x/cooler-rmiky",
+        "type": "object-detection",
+        "classes": [
+          "cooler"
+        ],
+        "classCount": 1,
+        "images": 122,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Cooler",
+        "url": "https://universe.roboflow.com/ece573/cooler-0omhr",
+        "type": "object-detection",
+        "classes": [
+          "==============================",
+          "Retail Coolers - v12 2023-03-04 5:19pm"
+        ],
+        "classCount": 2,
+        "images": 269,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "exit_sign",
+    "query": "exit sign",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Exit-Sign",
+        "url": "https://universe.roboflow.com/internshippoc/exit-sign-niflv",
+        "type": "object-detection",
+        "classes": [
+          "exit",
+          "lit_exit_sign",
+          "unlit_exit_sign"
+        ],
+        "classCount": 3,
+        "images": 57,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Exit sign",
+        "url": "https://universe.roboflow.com/myspace-4eulx/exit-sign-b2j3t",
+        "type": "object-detection",
+        "classes": [
+          "exit"
+        ],
+        "classCount": 1,
+        "images": 120,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "exit sign finde",
+        "url": "https://universe.roboflow.com/qw-tb1hx/exit-sign-finde",
+        "type": "object-detection",
+        "classes": [
+          "exit",
+          "left exit",
+          "right exit"
+        ],
+        "classCount": 3,
+        "images": 153,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "faucet",
+    "query": "water tap faucet",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "water Tap",
+        "url": "https://universe.roboflow.com/areeba-zarmeen/water-tap",
+        "type": "object-detection",
+        "classes": [
+          "Waste-Tap"
+        ],
+        "classCount": 1,
+        "images": 544,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Water tap leakage",
+        "url": "https://universe.roboflow.com/s-hy6qz/water-tap-leakage",
+        "type": "object-detection",
+        "classes": [
+          "Water-tap-not-running",
+          "Water-tap-running"
+        ],
+        "classCount": 2,
+        "images": 179,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "faucet",
+        "url": "https://universe.roboflow.com/marisha-like/faucet-bzeal",
+        "type": "object-detection",
+        "classes": [
+          "horizontal",
+          "left-bottom",
+          "left-top",
+          "right-bottom",
+          "right-top",
+          "vertical"
+        ],
+        "classCount": 6,
+        "images": 90,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "float_valve",
+    "query": "float valve",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "valve",
+        "url": "https://universe.roboflow.com/kmd-0u5yp/valve-mo95u",
+        "type": "object-detection",
+        "classes": [
+          "closed valve",
+          "opened valve"
+        ],
+        "classCount": 2,
+        "images": 374,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "float",
+        "url": "https://universe.roboflow.com/dx33/float-qer9y",
+        "type": "object-detection",
+        "classes": [
+          "cap",
+          "screw",
+          "float"
+        ],
+        "classCount": 3,
+        "images": 1858,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "float",
+        "url": "https://universe.roboflow.com/xiangs-workspace-tbc6f/float-nqyr1",
+        "type": "object-detection",
+        "classes": [
+          "float"
+        ],
+        "classCount": 1,
+        "images": 267,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      }
+    ]
+  },
+  {
+    "className": "floor_drain",
+    "query": "floor drain",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "drain",
+        "url": "https://universe.roboflow.com/traffic-5rfst/drain-hujlw",
+        "type": "object-detection",
+        "classes": [
+          "empty",
+          "0",
+          "1",
+          "2",
+          "drain",
+          "full",
+          "half"
+        ],
+        "classCount": 7,
+        "images": 315,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "Drain",
+        "url": "https://universe.roboflow.com/siyin/drain-i51mi",
+        "type": "object-detection",
+        "classes": [
+          "drain"
+        ],
+        "classCount": 1,
+        "images": 70,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "drain",
+        "url": "https://universe.roboflow.com/school-prp2a/drain-siyxu",
+        "type": "object-detection",
+        "classes": [
+          "airpod",
+          "moblie-phone"
+        ],
+        "classCount": 2,
+        "images": 326,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      }
+    ]
+  },
+  {
+    "className": "flower_bed",
+    "query": "flower bed",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Flower Bed",
+        "url": "https://universe.roboflow.com/fyp-1yncx/flower-bed-e9sfz",
+        "type": "object-detection",
+        "classes": [
+          "flower bed"
+        ],
+        "classCount": 1,
+        "images": 127,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1083453728
+      },
+      {
+        "name": "Flower",
+        "url": "https://universe.roboflow.com/meow-v4hbw/flower-xx3zc",
+        "type": "object-detection",
+        "classes": [
+          "Dianthus",
+          "Rose",
+          "Supannika flower"
+        ],
+        "classCount": 3,
+        "images": 60,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "flower",
+        "url": "https://universe.roboflow.com/shelena-e-usw7z/flower-aafrl",
+        "type": "object-detection",
+        "classes": [
+          "star",
+          "sunflower"
+        ],
+        "classCount": 2,
+        "images": 100,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      }
+    ]
+  },
+  {
+    "className": "food_mixer",
+    "query": "food mixer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Mixer",
+        "url": "https://universe.roboflow.com/vehicle-cqntc/mixer-u35hb",
+        "type": "object-detection",
+        "classes": [
+          "dumptruck",
+          "mixer"
+        ],
+        "classCount": 2,
+        "images": 738,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Mixer",
+        "url": "https://universe.roboflow.com/hm-sa3o1/mixer-e0wwy",
+        "type": "object-detection",
+        "classes": [
+          "mixer"
+        ],
+        "classCount": 1,
+        "images": 965,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 19
+      },
+      {
+        "name": "mixer",
+        "url": "https://universe.roboflow.com/karthiks-yolo/mixer-kivhh",
+        "type": "object-detection",
+        "classes": [
+          "Datepicker",
+          "accordion",
+          "combobox"
+        ],
+        "classCount": 3,
+        "images": 2693,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "freezer",
+    "query": "freezer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Freezer",
+        "url": "https://universe.roboflow.com/mpstme-wedcm/freezer",
+        "type": "object-detection",
+        "classes": [
+          "Border"
+        ],
+        "classCount": 1,
+        "images": 704,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Freezer-Detection",
+        "url": "https://universe.roboflow.com/chibbitts/freezer-detection",
+        "type": "object-detection",
+        "classes": [
+          "Hand",
+          "ice_cream_container"
+        ],
+        "classCount": 2,
+        "images": 202,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "none_od",
+        "url": "https://universe.roboflow.com/objectdetection-q3o0b/none_od",
+        "type": "object-detection",
+        "classes": [
+          "Boots-Cig-sunglass",
+          "cig",
+          "sunglass"
+        ],
+        "classCount": 3,
+        "images": 45,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "gas_stove",
+    "query": "gas stove",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": " gas stove",
+        "url": "https://universe.roboflow.com/gas-stove-vyfzw/gas-stove-w2ysw",
+        "type": "object-detection",
+        "classes": [
+          "Damaged_Gas Stove",
+          "Fire_Gas Stove",
+          "Gas Stove"
+        ],
+        "classCount": 3,
+        "images": 486,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "gas stove",
+        "url": "https://universe.roboflow.com/1221-rdyxw/gas-stove-pm1cb",
+        "type": "object-detection",
+        "classes": [
+          "butane",
+          "gas stove",
+          "ball valve",
+          "bu-burner",
+          "c-burner",
+          "fuse cock",
+          "lpg cylinder",
+          "regulator"
+        ],
+        "classCount": 8,
+        "images": 94,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "gas stove",
+        "url": "https://universe.roboflow.com/project-1iwh1/gas-stove-wyjhf",
+        "type": "object-detection",
+        "classes": [
+          "gas stove",
+          "fuse cock",
+          "gas-stove",
+          "gasstove"
+        ],
+        "classCount": 4,
+        "images": 546,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "hedge",
+    "query": "hedge",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Hedge",
+        "url": "https://universe.roboflow.com/yolov8-0tyka/hedge",
+        "type": "object-detection",
+        "classes": [
+          "qlvli",
+          "zhuilvli",
+          "zlvli"
+        ],
+        "classCount": 3,
+        "images": 1079,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "cows-hedge-counter",
+        "url": "https://universe.roboflow.com/i-7bhis/cows-hedge-counter",
+        "type": "object-detection",
+        "classes": [
+          "cows-hedhe-counter"
+        ],
+        "classCount": 1,
+        "images": 166,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "Mosquito breeding habitats2",
+        "url": "https://universe.roboflow.com/fumigation-robot/mosquito-breeding-habitats2",
+        "type": "object-detection",
+        "classes": [
+          "bush",
+          "pond",
+          "potted_plants",
+          "probable-stagnant-water-waist",
+          "puddle"
+        ],
+        "classCount": 5,
+        "images": 1286,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "inverter",
+    "query": "inverter",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "asteeee",
+        "url": "https://universe.roboflow.com/anthracnose-73nzl/asteeee",
+        "type": "object-detection",
+        "classes": [
+          "battery"
+        ],
+        "classCount": 1,
+        "images": 954,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "head detection",
+        "url": "https://universe.roboflow.com/learn-2spnz/head-detection-gun9q",
+        "type": "object-detection",
+        "classes": [
+          "no_hard_hat"
+        ],
+        "classCount": 1,
+        "images": 1158,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "2022",
+        "url": "https://universe.roboflow.com/new-workspace-mxpl2/2022-8itvs",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "1",
+          "11",
+          "12",
+          "13",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "8",
+          "9",
+          "Alarm-clock",
+          "Backpack",
+          "Ball",
+          "Barrel",
+          "Baseball-bat",
+          "Bear",
+          "Belt",
+          "Bird"
+        ],
+        "classCount": 88,
+        "images": 16658,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "iron",
+    "query": "iron",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Iron",
+        "url": "https://universe.roboflow.com/cnm-urezm/iron-iga8k",
+        "type": "object-detection",
+        "classes": [
+          "iron"
+        ],
+        "classCount": 1,
+        "images": 160,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "iron",
+        "url": "https://universe.roboflow.com/jacks-workspace-q5drn/iron-0lehf",
+        "type": "object-detection",
+        "classes": [
+          "dog",
+          "iron wire"
+        ],
+        "classCount": 2,
+        "images": 1083,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "iron",
+        "url": "https://universe.roboflow.com/shabdol-abad/iron-qbheq",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "1",
+          "2",
+          "iron"
+        ],
+        "classCount": 4,
+        "images": 436,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "irrigation_sprinkler",
+    "query": "irrigation sprinkler",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "sprinkler",
+        "url": "https://universe.roboflow.com/redball-detection-tuopm/sprinkler-ljnbu",
+        "type": "object-detection",
+        "classes": [
+          "fire sprkinler"
+        ],
+        "classCount": 1,
+        "images": 131,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Irrigation",
+        "url": "https://universe.roboflow.com/isp-ills2/irrigation-twtw7",
+        "type": "object-detection",
+        "classes": [
+          "germination",
+          "tillering"
+        ],
+        "classCount": 2,
+        "images": 94,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Irrigation",
+        "url": "https://universe.roboflow.com/monera/irrigation-wc46l",
+        "type": "object-detection",
+        "classes": [
+          "plant",
+          "water",
+          "bulding",
+          "lining",
+          "polluted"
+        ],
+        "classCount": 5,
+        "images": 70,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "juicer",
+    "query": "juicer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Juicer Detector",
+        "url": "https://universe.roboflow.com/project-tq1lg/juicer-detector",
+        "type": "object-detection",
+        "classes": [
+          "juicer"
+        ],
+        "classCount": 1,
+        "images": 100,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "the juicer labeling",
+        "url": "https://universe.roboflow.com/juicer/the-juicer-labeling",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "juicer"
+        ],
+        "classCount": 2,
+        "images": 170,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "head detection",
+        "url": "https://universe.roboflow.com/learn-2spnz/head-detection-gun9q",
+        "type": "object-detection",
+        "classes": [
+          "no_hard_hat"
+        ],
+        "classCount": 1,
+        "images": 1158,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "junction_box",
+    "query": "junction box",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Raychem junction box",
+        "url": "https://universe.roboflow.com/defect-welding-l6iji/raychem-junction-box",
+        "type": "object-detection",
+        "classes": [
+          "damage",
+          "dent",
+          "powder coating"
+        ],
+        "classCount": 3,
+        "images": 187,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "junction",
+        "url": "https://universe.roboflow.com/king-1onbf/junction-xlpis",
+        "type": "object-detection",
+        "classes": [
+          "Crossroad",
+          "Roundabout",
+          "T-Junction"
+        ],
+        "classCount": 3,
+        "images": 4785,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "junction",
+        "url": "https://universe.roboflow.com/qq-kwjnk/junction-krybl",
+        "type": "object-detection",
+        "classes": [
+          "junction"
+        ],
+        "classCount": 1,
+        "images": 177,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      }
+    ]
+  },
+  {
+    "className": "lawn",
+    "query": "lawn",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "lawn",
+        "url": "https://universe.roboflow.com/michael-ringer/lawn-k1yxg",
+        "type": "object-detection",
+        "classes": [
+          "lawn",
+          "yard"
+        ],
+        "classCount": 2,
+        "images": 437,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 7
+      },
+      {
+        "name": "lawn",
+        "url": "https://universe.roboflow.com/kmitl-r9ttd/lawn-mczja",
+        "type": "object-detection",
+        "classes": [
+          "chair",
+          "dog",
+          "human",
+          "pole",
+          "rock",
+          "trash",
+          "tree",
+          "bush",
+          "sprinkler"
+        ],
+        "classCount": 9,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 13
+      },
+      {
+        "name": "lawn",
+        "url": "https://universe.roboflow.com/kmitl-r9ttd/lawn-oazwp",
+        "type": "object-detection",
+        "classes": [
+          "animal",
+          "chair",
+          "hand",
+          "human",
+          "rock",
+          "trash",
+          "tree",
+          "bin",
+          "bush",
+          "pot",
+          "sprinkler"
+        ],
+        "classCount": 11,
+        "images": 37,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      }
+    ]
+  },
+  {
+    "className": "light_bulb",
+    "query": "light bulb",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "light-bulb",
+        "url": "https://universe.roboflow.com/rafael-cena-santos/light-bulb-fzywe",
+        "type": "object-detection",
+        "classes": [
+          "lampada"
+        ],
+        "classCount": 1,
+        "images": 126,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 9
+      },
+      {
+        "name": "light bulb",
+        "url": "https://universe.roboflow.com/evts-lrnd-university/light-bulb",
+        "type": "object-detection",
+        "classes": [
+          "light bulb"
+        ],
+        "classCount": 1,
+        "images": 100,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Light bulb",
+        "url": "https://universe.roboflow.com/mateo-ojeda/light-bulb-hqx1h",
+        "type": "object-detection",
+        "classes": [
+          "Light-bulb"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "light_switch",
+    "query": "light switch",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "light switch",
+        "url": "https://universe.roboflow.com/fgde/light-switch",
+        "type": "object-detection",
+        "classes": [
+          "1:",
+          "2:",
+          "3:",
+          "4:"
+        ],
+        "classCount": 4,
+        "images": 92,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "light switch",
+        "url": "https://universe.roboflow.com/augmentation-jm9dz/light-switch-do2zh",
+        "type": "object-detection",
+        "classes": [
+          "light switch"
+        ],
+        "classCount": 1,
+        "images": 30,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Light Switch",
+        "url": "https://universe.roboflow.com/graduation-ucjew/light-switch-dedf6",
+        "type": "object-detection",
+        "classes": [
+          "switch - v1 switch_model1",
+          "table - v2 2023-12-30 6:32pm",
+          "undefined"
+        ],
+        "classCount": 3,
+        "images": 301,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "lightning_rod",
+    "query": "lightning rod",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Lightning",
+        "url": "https://universe.roboflow.com/stan-labels/lightning-dsvri",
+        "type": "object-detection",
+        "classes": [
+          "lightning"
+        ],
+        "classCount": 1,
+        "images": 75,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "lightning",
+        "url": "https://universe.roboflow.com/muhammads-workspace-j3irj/lightning-rv52c",
+        "type": "object-detection",
+        "classes": [
+          "lightning"
+        ],
+        "classCount": 1,
+        "images": 235,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "lightning",
+        "url": "https://universe.roboflow.com/plant-disease-kzltw/lightning-ljswy",
+        "type": "object-detection",
+        "classes": [
+          "vehicles"
+        ],
+        "classCount": 1,
+        "images": 62,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "manhole",
+    "query": "manhole",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "manhole",
+        "url": "https://universe.roboflow.com/guardrail-kfrcg/manhole-g2twv",
+        "type": "object-detection",
+        "classes": [
+          "manhole"
+        ],
+        "classCount": 1,
+        "images": 421,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Manhole",
+        "url": "https://universe.roboflow.com/1-jpj5f/manhole-9hkfm",
+        "type": "object-detection",
+        "classes": [
+          "Broke"
+        ],
+        "classCount": 1,
+        "images": 37,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "manhole",
+        "url": "https://universe.roboflow.com/air-dt089/manhole-6lvhv",
+        "type": "object-detection",
+        "classes": [
+          "circle",
+          "good",
+          "broke",
+          "lose",
+          "uncovered"
+        ],
+        "classCount": 5,
+        "images": 1290,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "microwave",
+    "query": "microwave",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Microwave",
+        "url": "https://universe.roboflow.com/muhammadfikriproject/microwave-eqsou",
+        "type": "object-detection",
+        "classes": [
+          "microwave",
+          "Microwave"
+        ],
+        "classCount": 2,
+        "images": 2216,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "microwave",
+        "url": "https://universe.roboflow.com/tinyyolo-pzznf/microwave-fwmmb",
+        "type": "object-detection",
+        "classes": [
+          "person",
+          "hotplateOff",
+          "hotplateOn",
+          "microwaveOff",
+          "microwaveOn"
+        ],
+        "classCount": 5,
+        "images": 3792,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "microwave",
+        "url": "https://universe.roboflow.com/zuzu-n5nm2/microwave-3997o",
+        "type": "object-detection",
+        "classes": [
+          "Food"
+        ],
+        "classCount": 1,
+        "images": 36,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "outdoor_light",
+    "query": "outdoor light",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "outdoor",
+        "url": "https://universe.roboflow.com/new-workspace-jrfdf/outdoor-hadxa",
+        "type": "object-detection",
+        "classes": [],
+        "classCount": 0,
+        "images": 93,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Outdoor",
+        "url": "https://universe.roboflow.com/visionaire-workspace/outdoor-hgju7",
+        "type": "object-detection",
+        "classes": [
+          "bicycle",
+          "green",
+          "red",
+          "yellow",
+          "Barricade",
+          "Bus",
+          "Car",
+          "Ejeep",
+          "Human",
+          "Jeepney",
+          "Motorcycle",
+          "Taxi",
+          "Tricycle",
+          "Truck",
+          "Van",
+          "green_pedestrian_light",
+          "pedestrian_lane",
+          "red_pedestrian_light",
+          "tactile_paving"
+        ],
+        "classCount": 19,
+        "images": 6059,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "OUTDOOR ",
+        "url": "https://universe.roboflow.com/outdoor-od-fqdik/outdoor-109rx",
+        "type": "object-detection",
+        "classes": [
+          "person",
+          "road",
+          "street light",
+          "building ",
+          "foot path",
+          "plants",
+          "trees"
+        ],
+        "classCount": 7,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "oven",
+    "query": "oven",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "oven",
+        "url": "https://universe.roboflow.com/oven-ulitm/oven-bd0ws",
+        "type": "object-detection",
+        "classes": [
+          "Banana",
+          "Basil",
+          "BrChick",
+          "Butter",
+          "CGarlic",
+          "Cake",
+          "Carrot",
+          "Carrot_Sliced",
+          "Cheeze",
+          "Chic_Kebab",
+          "Cocoa",
+          "Coffee",
+          "ComChic",
+          "ComEgg",
+          "ComEggPlant",
+          "ComFish",
+          "ComFish_Nohead",
+          "Dish",
+          "Egg",
+          "EggPlant"
+        ],
+        "classCount": 86,
+        "images": 4272,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 8
+      },
+      {
+        "name": "OVEN",
+        "url": "https://universe.roboflow.com/abhijeet-kumar-syo1w/oven-7azmf",
+        "type": "object-detection",
+        "classes": [
+          "oven"
+        ],
+        "classCount": 1,
+        "images": 404,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Oven",
+        "url": "https://universe.roboflow.com/annotation-4rrq6/oven-ygvme",
+        "type": "object-detection",
+        "classes": [
+          "Hob",
+          "Oven"
+        ],
+        "classCount": 2,
+        "images": 425,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      }
+    ]
+  },
+  {
+    "className": "potted_plant",
+    "query": "potted plant",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Potted-plant",
+        "url": "https://universe.roboflow.com/pottedplant-pjt5s/potted-plant-agstw",
+        "type": "object-detection",
+        "classes": [
+          "Potted-plants"
+        ],
+        "classCount": 1,
+        "images": 133,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Potted Plant",
+        "url": "https://universe.roboflow.com/ugoproject/potted-plant-zizkv",
+        "type": "object-detection",
+        "classes": [
+          "potted-plant"
+        ],
+        "classCount": 1,
+        "images": 187,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Potted Plant",
+        "url": "https://universe.roboflow.com/pejuang-solo/potted-plant-isysk",
+        "type": "object-detection",
+        "classes": [
+          "Plant",
+          "PottedPlant",
+          "r"
+        ],
+        "classCount": 3,
+        "images": 440,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "power_adapter",
+    "query": "power adapter",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Adapter",
+        "url": "https://universe.roboflow.com/poppap/adapter-wbsls",
+        "type": "object-detection",
+        "classes": [
+          "20W",
+          "Adapter"
+        ],
+        "classCount": 2,
+        "images": 30,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "adapter",
+        "url": "https://universe.roboflow.com/achu-tfokq/adapter-zoeoh",
+        "type": "object-detection",
+        "classes": [
+          "adapter"
+        ],
+        "classCount": 1,
+        "images": 25,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "adapter",
+        "url": "https://universe.roboflow.com/adapter/adapter-czrqz",
+        "type": "object-detection",
+        "classes": [
+          "adapter"
+        ],
+        "classCount": 1,
+        "images": 90,
+        "description": null,
+        "license": "MIT",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "power_outlet",
+    "query": "electrical outlet socket",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "rhineo-electrical-outlet",
+        "url": "https://universe.roboflow.com/rias-workspace/rhineo-electrical-outlet",
+        "type": "object-detection",
+        "classes": [
+          "cover_plate",
+          "outlet",
+          "outlet_box",
+          "outlet_screw",
+          "pliers",
+          "screwdriver_flat",
+          "screwdriver_phillips",
+          "terminal_screw",
+          "voltage_tester",
+          "wire_exposed",
+          "wire_ground",
+          "wire_hot",
+          "wire_neutral",
+          "wire_nut"
+        ],
+        "classCount": 14,
+        "images": 3474,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "outlet",
+        "url": "https://universe.roboflow.com/abel-rwf8u/outlet-4kyxv",
+        "type": "object-detection",
+        "classes": [],
+        "classCount": 0,
+        "images": 31,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Outlet",
+        "url": "https://universe.roboflow.com/abel-rwf8u/outlet-5oegn",
+        "type": "object-detection",
+        "classes": [],
+        "classCount": 0,
+        "images": 31,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "range_hood",
+    "query": "range hood",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Range",
+        "url": "https://universe.roboflow.com/project-imwkt/range-msqw1",
+        "type": "object-detection",
+        "classes": [
+          "Range 100Hz",
+          "Range 100kHz",
+          "Range 10Hz",
+          "Range 10kHz",
+          "Range 1Hz",
+          "Range 1MHz",
+          "Range 1kHz"
+        ],
+        "classCount": 7,
+        "images": 210,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "range",
+        "url": "https://universe.roboflow.com/liusir/range-dddmd",
+        "type": "object-detection",
+        "classes": [
+          "target",
+          "self",
+          "target-self"
+        ],
+        "classCount": 3,
+        "images": 25,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Hood",
+        "url": "https://universe.roboflow.com/national-central-university-h5f0i/hood-5qfkc",
+        "type": "object-detection",
+        "classes": [
+          "hood"
+        ],
+        "classCount": 1,
+        "images": 157,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "refrigerator",
+    "query": "refrigerator",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Refrigerator",
+        "url": "https://universe.roboflow.com/al-estiqlal-secondary-girls-school/refrigerator-bxskc",
+        "type": "object-detection",
+        "classes": [
+          "door",
+          "no_door"
+        ],
+        "classCount": 2,
+        "images": 980,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Refrigerator",
+        "url": "https://universe.roboflow.com/duo/refrigerator-ib7go",
+        "type": "object-detection",
+        "classes": [
+          "backpack",
+          "bed",
+          "bottle",
+          "bowl",
+          "cell phone",
+          "chair",
+          "cup",
+          "diningtable",
+          "fork",
+          "handbag",
+          "knife",
+          "person",
+          "refrigerator",
+          "sink",
+          "sofa",
+          "spoon",
+          "umbrella",
+          "wine glass"
+        ],
+        "classCount": 18,
+        "images": 115,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "refrigerator",
+        "url": "https://universe.roboflow.com/arailab/refrigerator-8dh7v",
+        "type": "object-detection",
+        "classes": [
+          "refrigerator",
+          "lever_handle",
+          "swing-door"
+        ],
+        "classCount": 3,
+        "images": 38,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "relay",
+    "query": "relay",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Relay",
+        "url": "https://universe.roboflow.com/test-x5qqd/relay",
+        "type": "object-detection",
+        "classes": [
+          "socket",
+          "coil",
+          "protection",
+          "relay"
+        ],
+        "classCount": 4,
+        "images": 110,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Relay",
+        "url": "https://universe.roboflow.com/oho-z1edw/relay-o6tse",
+        "type": "object-detection",
+        "classes": [
+          "Relay",
+          "objects"
+        ],
+        "classCount": 2,
+        "images": 27,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "relay",
+        "url": "https://universe.roboflow.com/linh-kin-bqcvb/relay-mtfhb",
+        "type": "object-detection",
+        "classes": [
+          "object",
+          "CongNguon",
+          "Cong_NONC",
+          "CuonHut",
+          "a",
+          "linhkien_du",
+          "linhkien_thieuCHvaNC",
+          "linhkien_thieuLow",
+          "linhkien_thieuNguon",
+          "nguon",
+          "relay",
+          "trig"
+        ],
+        "classCount": 12,
+        "images": 28,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "rice_cooker",
+    "query": "rice cooker",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Rice Cooker",
+        "url": "https://universe.roboflow.com/data-set-ricecooker/rice-cooker",
+        "type": "object-detection",
+        "classes": [
+          "Rice-Cooker"
+        ],
+        "classCount": 1,
+        "images": 119,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "small rice cooker",
+        "url": "https://universe.roboflow.com/tomcai/small-rice-cooker",
+        "type": "object-detection",
+        "classes": [
+          "Action 10",
+          "Action13",
+          "Action25",
+          "Action29",
+          "Action57",
+          "Action61",
+          "Action65",
+          "Action69",
+          "Action9",
+          "Object1",
+          "Object13",
+          "Object21",
+          "Object22",
+          "Object23",
+          "Object25",
+          "Object29",
+          "Object57",
+          "Object61",
+          "Object65",
+          "Object69"
+        ],
+        "classCount": 22,
+        "images": 2877,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 8
+      },
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+        "type": "object-detection",
+        "classes": [
+          "cooker"
+        ],
+        "classCount": 1,
+        "images": 606,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "robot_vacuum",
+    "query": "robot vacuum",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Robot Vacuum Cleaner",
+        "url": "https://universe.roboflow.com/superfish-5k9sp/robot-vacuum-cleaner",
+        "type": "object-detection",
+        "classes": [
+          "glasses",
+          "mouse",
+          "wire",
+          "nail",
+          "plasticbag",
+          "stationery",
+          "thread"
+        ],
+        "classCount": 7,
+        "images": 106,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "POV Robot Vacuum",
+        "url": "https://universe.roboflow.com/giang-vlog/pov-robot-vacuum",
+        "type": "object-detection",
+        "classes": [
+          "DayDien",
+          "POV-Robot-Vacuum"
+        ],
+        "classCount": 2,
+        "images": 51,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "vacuum",
+        "url": "https://universe.roboflow.com/new-workspace-qlxde/vacuum",
+        "type": "object-detection",
+        "classes": [
+          "vacuum"
+        ],
+        "classCount": 1,
+        "images": 109,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "roller_shutter",
+    "query": "roller shutter",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "shutter",
+        "url": "https://universe.roboflow.com/yashikas-workspace-ptzdd/shutter-gipyp",
+        "type": "object-detection",
+        "classes": [
+          "closed",
+          "opened",
+          "partially_opened"
+        ],
+        "classCount": 3,
+        "images": 519,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "shutter",
+        "url": "https://universe.roboflow.com/aivision-jsg4v/shutter-cbzwv",
+        "type": "object-detection",
+        "classes": [
+          "frame",
+          "shutter"
+        ],
+        "classCount": 2,
+        "images": 44,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "shutter",
+        "url": "https://universe.roboflow.com/watcharawits-workspace-zov8i/shutter-4m0od",
+        "type": "object-detection",
+        "classes": [
+          "shutter"
+        ],
+        "classCount": 1,
+        "images": 28,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "sensor",
+    "query": "sensor",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "sensor",
+        "url": "https://universe.roboflow.com/hohohomeeee/sensor-np0zv",
+        "type": "object-detection",
+        "classes": [
+          "actuator",
+          "sensor"
+        ],
+        "classCount": 2,
+        "images": 228,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Sensor",
+        "url": "https://universe.roboflow.com/datatest-amrbh/sensor-bxk4q",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "classCount": 10,
+        "images": 5820,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "sensor",
+        "url": "https://universe.roboflow.com/tarboosh/sensor-dvgxe",
+        "type": "object-detection",
+        "classes": [
+          "human",
+          "sensor"
+        ],
+        "classCount": 2,
+        "images": 45,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "septic_tank",
+    "query": "septic tank",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "1118 tank",
+        "url": "https://universe.roboflow.com/20221111/1118-tank",
+        "type": "object-detection",
+        "classes": [
+          "tank"
+        ],
+        "classCount": 1,
+        "images": 25,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "tank",
+        "url": "https://universe.roboflow.com/ml-intern-2023/tank-idqsj",
+        "type": "object-detection",
+        "classes": [
+          "tank",
+          "0",
+          "Tank",
+          "tanks"
+        ],
+        "classCount": 4,
+        "images": 6667,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Tank",
+        "url": "https://universe.roboflow.com/mal-benjamin/tank-ynp7z",
+        "type": "object-detection",
+        "classes": [
+          "Tank"
+        ],
+        "classCount": 1,
+        "images": 800,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "shower_head",
+    "query": "shower head",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Shower",
+        "url": "https://universe.roboflow.com/object-detection-kg64e/shower",
+        "type": "object-detection",
+        "classes": [
+          "toilet",
+          "bathtub",
+          "shower",
+          "washbasin"
+        ],
+        "classCount": 4,
+        "images": 59,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "Shower",
+        "url": "https://universe.roboflow.com/practicas-6jgbv/shower-7mgtv",
+        "type": "object-detection",
+        "classes": [
+          "Shower"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Deteksi Shower",
+        "url": "https://universe.roboflow.com/fahmi-rafi-aufa-zlghd/deteksi-shower",
+        "type": "object-detection",
+        "classes": [
+          "shower"
+        ],
+        "classCount": 1,
+        "images": 98,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "sink",
+    "query": "sink",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Sink",
+        "url": "https://universe.roboflow.com/mukeshkumar-r-s-workspace/sink-lw6us",
+        "type": "object-detection",
+        "classes": [
+          "hand",
+          "sink"
+        ],
+        "classCount": 2,
+        "images": 1388,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Sink",
+        "url": "https://universe.roboflow.com/duo/sink-b4uws",
+        "type": "object-detection",
+        "classes": [
+          "backpack",
+          "bed",
+          "bottle",
+          "bowl",
+          "cell phone",
+          "chair",
+          "cup",
+          "diningtable",
+          "fork",
+          "handbag",
+          "knife",
+          "person",
+          "refrigerator",
+          "sink",
+          "sofa",
+          "spoon",
+          "toilet",
+          "toothbrush",
+          "umbrella",
+          "wine glass"
+        ],
+        "classCount": 20,
+        "images": 115,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "sink",
+        "url": "https://universe.roboflow.com/cups-yjhli/sink-hhipp",
+        "type": "object-detection",
+        "classes": [
+          "sink",
+          "0"
+        ],
+        "classCount": 2,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "solar_panel",
+    "query": "solar panel",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Solar panel",
+        "url": "https://universe.roboflow.com/solar-lmgbx/solar-panel-wpmjk",
+        "type": "object-detection",
+        "classes": [
+          "solar-panel"
+        ],
+        "classCount": 1,
+        "images": 32,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "panel solar",
+        "url": "https://universe.roboflow.com/susan-ifblr/panel-solar-bw945",
+        "type": "object-detection",
+        "classes": [
+          "panel",
+          "bird_drop",
+          "cracked",
+          "dusty"
+        ],
+        "classCount": 4,
+        "images": 6493,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "solar panel",
+        "url": "https://universe.roboflow.com/merve-svkec/solar-panel-qfmfa",
+        "type": "object-detection",
+        "classes": [
+          "dusty_panel"
+        ],
+        "classCount": 1,
+        "images": 101,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "standing_fan",
+    "query": "electric fan",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "electric-fan",
+        "url": "https://universe.roboflow.com/woo-g5h86/electric-fan-lhy14",
+        "type": "object-detection",
+        "classes": [
+          "electric-fan"
+        ],
+        "classCount": 1,
+        "images": 465,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "Electric fan",
+        "url": "https://universe.roboflow.com/9vbatterydetect/electric-fan-cutz7",
+        "type": "object-detection",
+        "classes": [
+          "9v-Battery",
+          "electric fan",
+          "objects"
+        ],
+        "classCount": 3,
+        "images": 46,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "ELECTRIC FAN",
+        "url": "https://universe.roboflow.com/cahlil-john/electric-fan",
+        "type": "object-detection",
+        "classes": [
+          "ELECTRIC-FAN"
+        ],
+        "classCount": 1,
+        "images": 29,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "toilet",
+    "query": "toilet",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "TOILET",
+        "url": "https://universe.roboflow.com/data-sets-ufvph/toilet-ydj8f",
+        "type": "object-detection",
+        "classes": [
+          "toilet"
+        ],
+        "classCount": 1,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Toilet",
+        "url": "https://universe.roboflow.com/z-toilet-woman/toilet-zoq42",
+        "type": "object-detection",
+        "classes": [
+          "toilet"
+        ],
+        "classCount": 1,
+        "images": 500,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Toilet",
+        "url": "https://universe.roboflow.com/pruebas-0f3uc/toilet-loogr",
+        "type": "object-detection",
+        "classes": [
+          "Toilet"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "toilet_cistern",
+    "query": "toilet cistern",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "TOILET",
+        "url": "https://universe.roboflow.com/data-sets-ufvph/toilet-ydj8f",
+        "type": "object-detection",
+        "classes": [
+          "toilet"
+        ],
+        "classCount": 1,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Toilet",
+        "url": "https://universe.roboflow.com/z-toilet-woman/toilet-zoq42",
+        "type": "object-detection",
+        "classes": [
+          "toilet"
+        ],
+        "classCount": 1,
+        "images": 500,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Toilet",
+        "url": "https://universe.roboflow.com/pruebas-0f3uc/toilet-loogr",
+        "type": "object-detection",
+        "classes": [
+          "Toilet"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "tree",
+    "query": "tree",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Tree",
+        "url": "https://universe.roboflow.com/12345678-i0yth/tree-relit",
+        "type": "object-detection",
+        "classes": [
+          "tree"
+        ],
+        "classCount": 1,
+        "images": 405,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "tree",
+        "url": "https://universe.roboflow.com/winnie-ckniw/tree-elxlt",
+        "type": "object-detection",
+        "classes": [
+          "tree"
+        ],
+        "classCount": 1,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Tree",
+        "url": "https://universe.roboflow.com/practicas-preprofesionales/tree-kgbi3",
+        "type": "object-detection",
+        "classes": [
+          "Tree"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "tumble_dryer",
+    "query": "tumble dryer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "dryer",
+        "url": "https://universe.roboflow.com/yolov8-rpyw9/dryer-ozu2l",
+        "type": "object-detection",
+        "classes": [
+          "apple",
+          "backpack",
+          "banana",
+          "bear",
+          "bed",
+          "bench",
+          "bicycle",
+          "bird",
+          "boat",
+          "book",
+          "bottle",
+          "bowl",
+          "broccoli",
+          "bus",
+          "cake",
+          "car",
+          "carrot",
+          "cat",
+          "chair",
+          "clock"
+        ],
+        "classCount": 83,
+        "images": 234,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Hair Dryer",
+        "url": "https://universe.roboflow.com/ssafy-ab11i/hair-dryer",
+        "type": "object-detection",
+        "classes": [
+          "hair dryer"
+        ],
+        "classCount": 1,
+        "images": 86,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 5
+      },
+      {
+        "name": "Trolley Dryer Identification",
+        "url": "https://universe.roboflow.com/rhizoma/trolley-dryer-identification",
+        "type": "object-detection",
+        "classes": [
+          "PlateDryer"
+        ],
+        "classCount": 1,
+        "images": 89,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "ups",
+    "query": "ups",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "ups",
+        "url": "https://universe.roboflow.com/isabella-singer/ups-dqj5l",
+        "type": "object-detection",
+        "classes": [
+          "light-pole",
+          "utility pole",
+          "utility-pole"
+        ],
+        "classCount": 3,
+        "images": 1063,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 1
+      },
+      {
+        "name": "ups",
+        "url": "https://universe.roboflow.com/aidfm/ups-mhllm",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "1",
+          "10",
+          "11",
+          "12",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "DEMO",
+          "click_accept",
+          "click_bill",
+          "click_cart",
+          "click_confirm",
+          "click_download",
+          "click_invoice"
+        ],
+        "classCount": 30,
+        "images": 73,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "UPS",
+        "url": "https://universe.roboflow.com/ups-fnmyy/ups-ehjck",
+        "type": "object-detection",
+        "classes": [
+          "nondefect"
+        ],
+        "classCount": 1,
+        "images": 783,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "vacuum_cleaner",
+    "query": "vacuum cleaner",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "vacuum cleaner",
+        "url": "https://universe.roboflow.com/0-cchkl/vacuum-cleaner",
+        "type": "object-detection",
+        "classes": [
+          "fan",
+          "clean",
+          "cyclone",
+          "durable",
+          "new",
+          "nozzle",
+          "outstanding",
+          "perfect",
+          "powerful",
+          "pro",
+          "slim",
+          "stand-alone",
+          "stylish",
+          "vacuum-cleaner"
+        ],
+        "classCount": 14,
+        "images": 65,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Vacuum cleaner",
+        "url": "https://universe.roboflow.com/s-workspace-raiel/vacuum-cleaner-wmk25",
+        "type": "object-detection",
+        "classes": [
+          "Vacuum-cleaner"
+        ],
+        "classCount": 1,
+        "images": 42,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "vacuum cleaner ",
+        "url": "https://universe.roboflow.com/vacum/vacuum-cleaner-i7hy3",
+        "type": "object-detection",
+        "classes": [
+          "resistor",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "classCount": 6,
+        "images": 5153,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "vegetable_garden",
+    "query": "vegetable garden",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "garden",
+        "url": "https://universe.roboflow.com/calogerogiglio098-gmail-com/garden",
+        "type": "object-detection",
+        "classes": [
+          "empty",
+          "plant",
+          "filled",
+          "half_potted",
+          "potted"
+        ],
+        "classCount": 5,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Garden",
+        "url": "https://universe.roboflow.com/tree-aqsdr/garden-ol10r",
+        "type": "object-detection",
+        "classes": [
+          "1_Tree",
+          "2_Tree",
+          "3_Tree",
+          "4_Tree",
+          "5_Tree",
+          "tree-i6kp"
+        ],
+        "classCount": 6,
+        "images": 62,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "GARDEN",
+        "url": "https://universe.roboflow.com/floorplan-j9qni/garden-po3vf",
+        "type": "object-detection",
+        "classes": [
+          "Garden"
+        ],
+        "classCount": 1,
+        "images": 276,
+        "description": null,
+        "license": null,
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "ventilation_fan",
+    "query": "ventilation fan",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "fan",
+        "url": "https://universe.roboflow.com/qq-kwjnk/fan-4tzbx",
+        "type": "object-detection",
+        "classes": [
+          "fan"
+        ],
+        "classCount": 1,
+        "images": 26,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "fan",
+        "url": "https://universe.roboflow.com/projectvg/fan-s0kl4",
+        "type": "object-detection",
+        "classes": [
+          "data_fan - v1 2023-01-17 8:10pm",
+          "kipas angin model - v2 2023-08-26 9:26am"
+        ],
+        "classCount": 2,
+        "images": 1263,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "fan",
+        "url": "https://universe.roboflow.com/detection-3h20r/fan-moh3b",
+        "type": "object-detection",
+        "classes": [
+          "cardboard",
+          "fan",
+          "pipe",
+          "0",
+          "10",
+          "11",
+          "12",
+          "13",
+          "2",
+          "3",
+          "4",
+          "5",
+          "7",
+          "8",
+          "9",
+          "nulll",
+          "tv"
+        ],
+        "classCount": 17,
+        "images": 985,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "voltage_stabilizer",
+    "query": "voltage stabilizer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "VOLTAGE",
+        "url": "https://universe.roboflow.com/un-eiyzu/voltage-lykyq",
+        "type": "object-detection",
+        "classes": [
+          "VOLTAGE"
+        ],
+        "classCount": 1,
+        "images": 258,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 10
+      },
+      {
+        "name": "high voltage 2",
+        "url": "https://universe.roboflow.com/braker-p7qyl/high-voltage-2",
+        "type": "object-detection",
+        "classes": [
+          "Component Name",
+          "Manufacturer name",
+          "Model",
+          "Rating 1",
+          "Rating 2"
+        ],
+        "classCount": 5,
+        "images": 31,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "low voltage",
+        "url": "https://universe.roboflow.com/low-voltage/low-voltage-y2wfj",
+        "type": "object-detection",
+        "classes": [
+          "hand",
+          "helmet",
+          "screwdriver",
+          "1P_N_circuit_breaker_red",
+          "2P_circuit_breaker_red",
+          "Multimeter",
+          "blue_N_logo",
+          "climbing_prohibit_sign",
+          "conducting_wire_black",
+          "conducting_wire_blue",
+          "conducting_wire_green",
+          "conducting_wire_red",
+          "conducting_wire_yellow",
+          "crimping_pliers",
+          "danger_electricity_sign",
+          "danger_electricity_sign_red",
+          "distribution_box_close",
+          "distribution_box_open",
+          "dropout_fuse_green_dismantling",
+          "dropout_fuse_green_off"
+        ],
+        "classCount": 78,
+        "images": 9237,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      }
+    ]
+  },
+  {
+    "className": "wall_fan",
+    "query": "wall fan",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "wall fan",
+        "url": "https://universe.roboflow.com/razavi/wall-fan-k4usw",
+        "type": "object-detection",
+        "classes": [
+          "wall-fan"
+        ],
+        "classCount": 1,
+        "images": 62,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "fan",
+        "url": "https://universe.roboflow.com/projectvg/fan-s0kl4",
+        "type": "object-detection",
+        "classes": [
+          "data_fan - v1 2023-01-17 8:10pm",
+          "kipas angin model - v2 2023-08-26 9:26am"
+        ],
+        "classCount": 2,
+        "images": 1263,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "Fan",
+        "url": "https://universe.roboflow.com/weerapat-cy1lh/fan-otqzb",
+        "type": "object-detection",
+        "classes": [
+          "clock",
+          "fan"
+        ],
+        "classCount": 2,
+        "images": 460,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "washing_machine",
+    "query": "washing machine",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Washing Machine",
+        "url": "https://universe.roboflow.com/ocr-mlqk4/washing-machine-zebmf",
+        "type": "object-detection",
+        "classes": [
+          "Buttons",
+          "Detergent Drawer",
+          "Display",
+          "Door",
+          "Name",
+          "Selector",
+          "Washing Machine",
+          "washing machine"
+        ],
+        "classCount": 8,
+        "images": 365,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Washing machine",
+        "url": "https://universe.roboflow.com/practicas-preprofesionales/washing-machine-ggl7v",
+        "type": "object-detection",
+        "classes": [
+          "Washing machine"
+        ],
+        "classCount": 1,
+        "images": 200,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "washing machine",
+        "url": "https://universe.roboflow.com/data-entry-for-vehicles-in-the-warehouse/washing-machine-xcpdt",
+        "type": "object-detection",
+        "classes": [
+          "washer",
+          "Lavadora tina",
+          "freezer"
+        ],
+        "classCount": 3,
+        "images": 529,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "water_dispenser",
+    "query": "water dispenser",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Water Dispenser",
+        "url": "https://universe.roboflow.com/dataset-2/water-dispenser-8wgm1",
+        "type": "object-detection",
+        "classes": [
+          "water dispenser"
+        ],
+        "classCount": 1,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "water dispenser",
+        "url": "https://universe.roboflow.com/project-yoa2s/water-dispenser-5vwn2",
+        "type": "object-detection",
+        "classes": [
+          "water dispenser"
+        ],
+        "classCount": 1,
+        "images": 102,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "water dispenser",
+        "url": "https://universe.roboflow.com/xu-chen-ddwvx/water-dispenser-qy6f7",
+        "type": "object-detection",
+        "classes": [
+          "cooler",
+          "water dispenser"
+        ],
+        "classCount": 2,
+        "images": 100,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "water_filter",
+    "query": "water filter",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "AI Water Filter",
+        "url": "https://universe.roboflow.com/yolov8-rfcib/ai-water-filter",
+        "type": "object-detection",
+        "classes": [
+          "Clear Water",
+          "Dirty Water"
+        ],
+        "classCount": 2,
+        "images": 300,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 6
+      },
+      {
+        "name": "filter",
+        "url": "https://universe.roboflow.com/p-jwewf/filter-id3u2",
+        "type": "object-detection",
+        "classes": [
+          "Cavity",
+          "Fillings",
+          "Impacted Tooth",
+          "Implant"
+        ],
+        "classCount": 4,
+        "images": 1269,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Filter",
+        "url": "https://universe.roboflow.com/fruit-classification-dbtxe/filter-btyxs",
+        "type": "object-detection",
+        "classes": [
+          "filter"
+        ],
+        "classCount": 1,
+        "images": 71,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "water_heater",
+    "query": "water heater",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "water heater",
+        "url": "https://universe.roboflow.com/ysk-q8gtz/water-heater-ld6bs",
+        "type": "object-detection",
+        "classes": [],
+        "classCount": 0,
+        "images": 1782,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "heater-detection",
+        "url": "https://universe.roboflow.com/rex-jy68d/heater-detection",
+        "type": "object-detection",
+        "classes": [
+          "boiler",
+          "microwave",
+          "socket",
+          "tap",
+          "water-heater"
+        ],
+        "classCount": 5,
+        "images": 1813,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "20221021gas heater",
+        "url": "https://universe.roboflow.com/project-be6od/20221021gas-heater",
+        "type": "object-detection",
+        "classes": [
+          "gas-heater"
+        ],
+        "classCount": 1,
+        "images": 25,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "water_pipe",
+    "query": "water pipe",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Water Pipe",
+        "url": "https://universe.roboflow.com/water-pipe-f0hcl/water-pipe-joswe",
+        "type": "object-detection",
+        "classes": [
+          "1"
+        ],
+        "classCount": 1,
+        "images": 150,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Water pipe",
+        "url": "https://universe.roboflow.com/hoang-tu-dsspi/water-pipe-xxezu",
+        "type": "object-detection",
+        "classes": [
+          "aeroplane",
+          "backpack",
+          "bicycle",
+          "book",
+          "bottle",
+          "bowl",
+          "bus",
+          "cake",
+          "car",
+          "cell phone",
+          "chair",
+          "clock",
+          "cup",
+          "diningtable",
+          "dog",
+          "elephant",
+          "fork",
+          "frisbee",
+          "giraffe",
+          "horse"
+        ],
+        "classCount": 37,
+        "images": 85,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "pipe",
+        "url": "https://universe.roboflow.com/pipeteste/pipe-bxrdf",
+        "type": "object-detection",
+        "classes": [
+          "pipe"
+        ],
+        "classCount": 1,
+        "images": 680,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 10
+      }
+    ]
+  },
+  {
+    "className": "water_pump",
+    "query": "water pump",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Pump",
+        "url": "https://universe.roboflow.com/nozomi-yonesaki/pump-s4hpm",
+        "type": "object-detection",
+        "classes": [
+          "Pump"
+        ],
+        "classCount": 1,
+        "images": 161,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Pump",
+        "url": "https://universe.roboflow.com/ian-wan/pump-ldb99",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "1",
+          "2"
+        ],
+        "classCount": 3,
+        "images": 239,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "pump",
+        "url": "https://universe.roboflow.com/amir-gazi-omd1r/pump-p6dbo",
+        "type": "object-detection",
+        "classes": [
+          "Concrete_pump_truck",
+          "p"
+        ],
+        "classCount": 2,
+        "images": 3613,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "water_tank",
+    "query": "water tank",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Water Tank",
+        "url": "https://universe.roboflow.com/test-f49sx/water-tank-szdpx",
+        "type": "object-detection",
+        "classes": [
+          "water_tank"
+        ],
+        "classCount": 1,
+        "images": 391,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Water tank",
+        "url": "https://universe.roboflow.com/new-amina/water-tank",
+        "type": "object-detection",
+        "classes": [
+          "Closed",
+          "unclosed"
+        ],
+        "classCount": 2,
+        "images": 241,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 7
+      },
+      {
+        "name": "tank",
+        "url": "https://universe.roboflow.com/1111-iq4b9/tank-fyxld",
+        "type": "object-detection",
+        "classes": [
+          "tank"
+        ],
+        "classCount": 1,
+        "images": 35,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  }
+]

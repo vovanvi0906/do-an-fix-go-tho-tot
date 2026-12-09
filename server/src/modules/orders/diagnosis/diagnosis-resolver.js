@@ -1,330 +1,102 @@
-import {
-  catalogEnabled,
-  fail,
-  listTargetSymptoms,
-  parseSymptomIds,
-  recommendServices,
-  requireCatalog,
-} from '../../symptoms/symptom-catalog';
 import { BadRequestException } from '@nestjs/common';
-import { STATUS, DECISION_SOURCE, REASON_CODES } from './diagnosis-constants';
+import { randomUUID } from 'node:crypto';
 import { validateDiagnosisInput } from './diagnosis-input-validator';
-import { createInitialResult } from './diagnosis-payload-builder';
-import { buildSymptomOptions, SYMPTOM_RULES } from './symptom-taxonomy';
-import { resolveVisualServices } from './visual-service-resolver';
-import { rankServices, formatPriceRange } from './service-ranker';
-import { observableEvidenceFromAI } from './observable-evidence';
+import { formatPriceRange } from './service-pricing';
+import { detectorResult } from './detector-result';
+import { recognitionFeedback } from './recognition-feedback';
 
-export { SYMPTOM_RULES };
-
-async function resolveCategory(prisma, aiClient, input, result, categories) {
-  const { answers = {}, imageUrl, description = '' } = input;
-  if (answers.categoryId) {
-    const category = categories.find((c) => c.id === answers.categoryId);
-    if (!category) throw new BadRequestException('Danh mục không khả dụng');
-    return { category, ai: null };
-  }
-  const ai = await aiClient.diagnoseIncident(imageUrl, description, result.requestId);
-  result.observableAnalysis = observableEvidenceFromAI(ai);
-  const score =
-    typeof ai.confidence === 'number' &&
-    Number.isFinite(ai.confidence) &&
-    ai.confidence >= 0 &&
-    ai.confidence <= 1
-      ? ai.confidence
-      : null;
-  if (ai.engine !== 'model') {
-    Object.assign(result, {
-      status: STATUS.UNAVAILABLE,
-      source: DECISION_SOURCE.UNAVAILABLE,
-      decisionSource: DECISION_SOURCE.UNAVAILABLE,
-      reason: REASON_CODES.AI_UNAVAILABLE,
-      reasonCodes: [REASON_CODES.AI_UNAVAILABLE],
-      message: 'AI chưa khả dụng. Bạn có thể chọn dịch vụ thủ công.',
-    });
-    return { category: null, ai };
-  }
-  result.source = DECISION_SOURCE.MODEL;
-  result.decisionSource = DECISION_SOURCE.MODEL;
-  result.confidence = result.modelScore = score;
-  const threshold = aiClient.confidenceThreshold ?? 0.6;
-  const category =
-    score !== null && score >= threshold
-      ? categories.find(
-          (c) =>
-            c.slug === ai.suggestedCategoryId ||
-            c.id === ai.suggestedCategoryId,
-        )
-      : null;
-  if (!category) {
-    Object.assign(result, {
-      reason: REASON_CODES.IMAGE_UNCERTAIN,
-      reasonCodes: [REASON_CODES.IMAGE_UNCERTAIN],
-      message: 'Chưa xác định được nhóm. Vui lòng chọn danh mục.',
-    });
-  } else {
-    result.detectedLabels = [category.name];
-    result.observableSigns = [`Nhận diện danh mục: ${category.name}`];
-  }
-  return { category, ai };
-}
-
-function resolveService(services, category, answers) {
-  if (answers.serviceId) {
-    const service = services.find((s) => s.id === answers.serviceId);
-    if (!service)
-      throw new BadRequestException(
-        'Dịch vụ không thuộc danh mục hoặc đã ngừng hoạt động',
-      );
-    return {
-      service,
-      source: DECISION_SOURCE.MANUAL,
-      reason: REASON_CODES.CUSTOMER_SELECTED,
-    };
-  }
-  if (answers.symptom) {
-    const rules = SYMPTOM_RULES[category?.slug] || [];
-    const rule = rules.find((r) => r[0] === answers.symptom);
-    if (!rule)
-      fail(
-        'SYMPTOM_NOT_AVAILABLE',
-        'Triệu chứng không được hỗ trợ trong danh mục',
-      );
-    const targetSlug = rule[2];
-    const service = services.find((s) => s.slug === targetSlug);
-    if (!service)
-      throw new BadRequestException(
-        'Triệu chứng không được hỗ trợ trong danh mục',
-      );
-    return {
-      service,
-      source: DECISION_SOURCE.RULES,
-      reason: REASON_CODES.SYMPTOM_CONFIRMED,
-    };
-  }
-  return { service: null, source: null, reason: null };
-}
-
+/** Object recognition proposes identities; only the customer selects a service. */
 export async function resolveDiagnosis(prisma, aiClient, input) {
   validateDiagnosisInput(input);
   const { imageUrl, description = '', answers = {} } = input;
-  const categories = await prisma.serviceCategory.findMany({
-    where: { isActive: true },
-  });
-  const result = createInitialResult(imageUrl, description, categories);
-  if (input.requestId) result.requestId = input.requestId;
-  const { category, ai } = await resolveCategory(
-    prisma,
-    aiClient,
-    input,
-    result,
-    categories,
-  );
-  if (!category) return result;
+  const categories = (await prisma.serviceCategory.findMany({ where: { isActive: true } })).filter(c => c.isActive !== false);
+  const targets = (await prisma.serviceTarget.findMany({
+    where: { isActive: true, categoryId: { in: categories.map(c => c.id) } },
+    orderBy: [{ sortOrder: 'asc' }, { id: 'asc' }],
+  })).filter(t => t.isActive !== false && categories.some(c => c.id === t.categoryId));
+  const result = {
+    requestId: input.requestId || randomUUID(), status: 'manual_selection', recognitionStatus: 'UNKNOWN',
+    source: 'manual', decisionSource: 'manual', modelVersion: 'fixgo-object-v1',
+    modelInfo: { objectRecognition: 'CLIP ViT-B/32', categoryClassification: 'YOLOv8n-cls FixGo' },
+    imageUrl, issueDescription: description, confidence: null, similarity: null,
+    requiresConfirmation: true, requiresManualSelection: true, needsMoreInfo: true,
+    suggestedCategoryId: null, suggestedCategoryName: null, suggestedTargetId: null, suggestedTargetName: null,
+    suggestedServiceId: null, suggestedServiceName: null, category: null, target: null, service: null,
+    detectedLabels: [], targetCandidates: [], aiTargetOptions: [], availableTargets: [],
+    availableCategories: categories.map(c => ({ id:c.id, name:c.name, basePrice:Number(c.basePrice) })),
+    availableServices: [], suggestedServices: [], services: [],
+    estimatedPriceMin: null, estimatedPriceMax: null, estimatedPriceRange: null,
+    message: 'Chọn hoặc xác nhận đối tượng để xem dịch vụ.',
+  };
+  const targetFor = id => typeof id === 'string' && id ? targets.find(t => t.id === id || t.slug === id) : null;
+  const categoryFor = t => categories.find(c => c.id === t?.categoryId);
+  let category = answers.categoryId ? categories.find(c => c.id === answers.categoryId) : null;
+  if (answers.categoryId && !category) throw new BadRequestException('Danh mục không khả dụng');
+  const target = answers.targetId ? targets.find(t => t.id === answers.targetId) : null;
+  if (answers.targetId && !target) throw new BadRequestException('Đối tượng không khả dụng');
+  if (target && category && target.categoryId !== category.id) throw new BadRequestException('TARGET_CATEGORY_MISMATCH');
+  if (target) category = categoryFor(target);
 
-  const [targets, services] = await Promise.all([
-    prisma.serviceTarget?.findMany
-      ? prisma.serviceTarget.findMany({
-          where: { categoryId: category.id, isActive: true },
-          orderBy: { sortOrder: 'asc' },
-        })
-      : Promise.resolve([]),
-    prisma.service.findMany({
-      where: { categoryId: category.id, isActive: true },
-      orderBy: { name: 'asc' },
-    }),
-  ]);
-  // AI catalogs may use slugs; only publish canonical active database IDs.
-  const aiTarget = ai?.suggestedTargetId
-    ? targets.find(
-        (t) => t.id === ai.suggestedTargetId || t.slug === ai.suggestedTargetId,
-      )
-    : null;
-  // When the AI is unsure between targets it returns options instead of a pick;
-  // publish only those that map to active targets of this category.
-  const aiTargetOptions = aiTarget || answers.targetId
-    ? []
-    : (Array.isArray(ai?.targetCandidates) ? ai.targetCandidates : [])
-        .slice(0, 3)
-        .map((c) => targets.find((t) => t.id === c?.targetId || t.slug === c?.targetId))
-        .filter((t, i, all) => t && all.indexOf(t) === i)
-        .map((t) => ({ id: t.id, name: t.name, slug: t.slug }));
-  const target = answers.targetId
-    ? targets.find((t) => t.id === answers.targetId)
-    : null;
-  if (answers.targetId && !target)
-    throw new BadRequestException({
-      code: 'TARGET_CATEGORY_MISMATCH',
-      message:
-        'Thiết bị không thuộc danh mục đã chọn. Vui lòng chọn lại thiết bị.',
-    });
-  const scopedServices = target
-    ? services.filter((s) => s.targetId === target.id)
-    : services;
-  const useCatalog = catalogEnabled();
-  const catalogSymptoms =
-    useCatalog && target
-      ? await listTargetSymptoms(prisma, target.id, category.id)
-      : [];
-  const symptomOptions = useCatalog
-    ? catalogSymptoms.map((s) => ({ value: s.id, label: s.name, kind: s.kind, code: s.code }))
-    : target || !targets.length
-      ? buildSymptomOptions(category.slug, scopedServices, target)
-      : [];
-
-  Object.assign(result, {
-    category: { id: category.id, slug: category.slug, name: category.name },
-    target: target
-      ? { id: target.id, slug: target.slug, name: target.name }
-      : null,
-    suggestedCategoryId: category.id,
-    suggestedCategoryName: category.name,
-    suggestedTargetId: target?.id || aiTarget?.id || null,
-    suggestedTargetName: target?.name || aiTarget?.name || null,
-    status: STATUS.NEEDS_MORE_INFO,
-    needsMoreInfo: true,
-    reason: REASON_CODES.SYMPTOM_REQUIRED,
-    reasonCodes: [
-      REASON_CODES.CATEGORY_DETECTED,
-      REASON_CODES.SYMPTOM_REQUIRED,
-    ],
-    aiTargetOptions,
-    availableTargets: targets.map((t) => ({
-      id: t.id,
-      name: t.name,
-      slug: t.slug,
-      categoryId: t.categoryId,
-    })),
-    availableServices: (target || !targets.length ? scopedServices : []).map(
-      (s) => ({
-        id: s.id,
-        name: s.name,
-        basePrice: s.basePrice == null ? null : Number(s.basePrice),
-        targetId: s.targetId,
-        unit: s.unit,
-      }),
-    ),
-    symptomCatalogEnabled: useCatalog,
-    selectedSymptomIds: [],
-    questions: symptomOptions.length
-      ? [
-          {
-            id: useCatalog ? 'symptomId' : 'symptom',
-            label: 'Thiết bị đang gặp tình trạng nào?',
-            options: symptomOptions,
-          },
-        ]
-      : [],
-    message:
-      'Xác nhận triệu chứng hoặc chọn dịch vụ bên dưới. Ảnh chưa xác định được nguyên nhân hỏng.',
-  });
-
-  // Image evidence offers previews only. It never confirms a user symptom,
-  // books a service, approves a catalog mapping, or claims an invisible cause.
-  if (!Object.keys(answers).length) {
-    const visual = await resolveVisualServices(prisma, ai, category, targets);
-    result.visualAnalysisStatus = visual.status;
-    result.visualServiceSuggestions = visual.suggestions;
-    if (visual.suggestions.length) {
-      result.observableSigns.push(...visual.observations);
-      result.reasonCodes.push('visual_service_candidates');
-      result.message = 'Có dịch vụ gợi ý từ dấu hiệu trong ảnh. Bạn chọn dịch vụ để tiếp tục; thợ sẽ kiểm tra và xác định cách xử lý thực tế.';
+  if (!answers.targetId && !answers.categoryId) {
+    const ai = await aiClient.diagnoseIncident(imageUrl, '', result.requestId);
+    result.recognitionStatus = ['RECOGNIZED','AMBIGUOUS','UNKNOWN','INVALID_IMAGE','MODEL_UNAVAILABLE'].includes(ai.recognitionStatus)
+      ? ai.recognitionStatus : 'MODEL_UNAVAILABLE';
+    if (ai.engine === 'model') {
+      result.source = result.decisionSource = 'model';
+      const detector = detectorResult(ai, targets, categories);
+      if (detector) Object.assign(result, detector);
+      const candidates = (Array.isArray(ai.targetCandidates) ? ai.targetCandidates : []).slice(0, 10);
+      result.targetCandidates = detector ? detector.targetCandidates : candidates.flatMap(c => {
+        const t = targetFor(c?.targetId), cat = categoryFor(t);
+        if (!t || !cat || typeof c.similarity !== 'number' || !Number.isFinite(c.similarity) || c.similarity < .2 || c.similarity > 1) return [];
+        return [{ targetId:t.id, targetName:t.name, targetCategory:cat.slug, categoryId:cat.id,
+          categoryName:cat.name, similarity:c.similarity, rankingScore:c.rankingScore ?? c.similarity }];
+      }).filter((c,i,all) => all.findIndex(v => v.targetId === c.targetId) === i);
+      if (detector) result.recognitionStatus = detector.detections.length === 1 && detector.detections[0].targets.length === 1
+        ? 'RECOGNIZED' : detector.detections.length ? 'AMBIGUOUS' : 'UNKNOWN';
+      const suggested = result.recognitionStatus === 'RECOGNIZED'
+        ? (detector ? detector.targetCandidates[0] : result.targetCandidates.find(c => c.targetId === targetFor(ai.suggestedTargetId)?.id)) : null;
+      if (suggested) {
+        category = categories.find(c => c.id === suggested.categoryId);
+        result.suggestedTargetId = suggested.targetId; result.suggestedTargetName = suggested.targetName;
+        result.similarity = suggested.similarity ?? null; result.detectedLabels = [suggested.targetName];
+      } else if (result.targetCandidates.length) result.recognitionStatus = 'AMBIGUOUS';
+      else result.recognitionStatus = 'UNKNOWN';
+      result.aiTargetOptions = result.targetCandidates.filter((c,i,all) => all.findIndex(v => v.targetId === c.targetId) === i).map(c => ({ id:c.targetId, name:c.targetName, categoryId:c.categoryId }));
+    } else {
+      result.status = 'unavailable'; result.source = result.decisionSource = 'unavailable';
+      result.message = result.recognitionStatus === 'INVALID_IMAGE' ? 'Ảnh chưa hợp lệ. Chụp rõ một đối tượng hoặc chọn thủ công.' : 'AI chưa sẵn sàng. Bạn có thể chọn đối tượng thủ công.';
+      Object.assign(result, recognitionFeedback(ai));
     }
   }
-
-  if (
-    targets.length &&
-    !target &&
-    (answers.symptom ||
-      answers.symptomId ||
-      answers.symptomIds ||
-      answers.serviceId)
-  ) {
-    throw new BadRequestException(
-      'Vui lòng xác nhận thiết bị trước khi chọn dịch vụ.',
-    );
+  if (category) {
+    result.category = { id:category.id, name:category.name, slug:category.slug };
+    result.suggestedCategoryId=category.id; result.suggestedCategoryName=category.name;
+    if (result.status !== 'unavailable') result.status='needs_more_info';
   }
-  const selectedIds = answers.symptomId
-    ? [answers.symptomId]
-    : answers.symptomIds;
-  let recommendations = null;
-  if (selectedIds) {
-    requireCatalog();
-    if (!target) fail('TARGET_REQUIRED', 'Vui lòng xác nhận thiết bị.');
-    const ids = parseSymptomIds(selectedIds);
-    recommendations = await recommendServices(prisma, {
-      targetId: target.id,
-      categoryId: category.id,
-      symptomIds: ids,
-    });
-    Object.assign(result, {
-      selectedSymptomIds: ids,
-      reportedSymptoms: catalogSymptoms
-        .filter((s) => ids.includes(s.id))
-        .map((s) => s.name),
-      suggestedServices: recommendations.items,
-      hasMore: recommendations.hasMore,
-      message: recommendations.items.length
-        ? 'Chọn dịch vụ phù hợp với triệu chứng bạn xác nhận.'
-        : 'Chưa có dịch vụ phù hợp với triệu chứng này. Bạn có thể chọn thủ công.',
-    });
-    if (!answers.serviceId) return result;
-    if (!recommendations.items.some((s) => s.id === answers.serviceId))
-      fail(
-        'SERVICE_SYMPTOM_MISMATCH',
-        'Dịch vụ không phù hợp với triệu chứng đã xác nhận.',
-      );
-  }
-  const { service, source, reason } = resolveService(
-    scopedServices,
-    category,
-    answers,
-  );
-  if (!service) {
-    if (target && scopedServices.length && !result.suggestedServices?.length) {
-      result.suggestedServices = scopedServices.slice(0, 5);
-      if (!result.estimatedPriceRange) {
-        const first = scopedServices[0];
-        result.estimatedPriceRange = formatPriceRange(first.basePrice, first.maxPrice, first.unit);
-      }
-    }
+  // Ambiguous recognition may span categories. Do not hide those candidates.
+  const visibleTargets = answers.categoryId && !target ? targets.filter(t => t.categoryId === category.id) : targets;
+  result.availableTargets=visibleTargets.map(t => ({ id:t.id,name:t.name,slug:t.slug,categoryId:t.categoryId }));
+  if (!target) {
+    if (answers.serviceId) throw new BadRequestException('Vui lòng xác nhận đối tượng trước khi chọn dịch vụ.');
     return result;
   }
-  const priceRange = formatPriceRange(
-    service.basePrice,
-    service.maxPrice,
-    service.unit,
-  );
-  const ranked = rankServices(scopedServices, {
-    targetId: target?.id,
-    symptomSlug: service.slug,
-    description,
-    topK: 1,
+  result.target={id:target.id,name:target.name,slug:target.slug,categoryId:target.categoryId};
+  result.suggestedTargetId=target.id; result.suggestedTargetName=target.name;
+  result.requiresConfirmation=false; result.recognitionStatus='RECOGNIZED';
+  const services=await prisma.service.findMany({
+    where:{ targetId:target.id,categoryId:category.id,isActive:true,category:{isActive:true},target:{isActive:true} },
+    orderBy:[{name:'asc'},{id:'asc'}],
   });
-  return {
-    ...result,
-    status: STATUS.SUGGESTED,
-    source,
-    decisionSource: source,
-    reason,
-    reasonCodes: [reason],
-    requiresManualSelection: false,
-    needsMoreInfo: false,
-    questions: [],
-    service,
-    suggestedServices: ranked,
-    suggestedServiceId: service.id,
-    suggestedServiceName: service.name,
-    estimatedPriceMin: priceRange.min,
-    estimatedPriceMax: priceRange.max,
-    priceEstimate: priceRange,
-    estimatedPriceRange: priceRange,
-    reportedSymptoms: selectedIds
-      ? result.reportedSymptoms
-      : answers.symptom
-        ? [answers.symptom]
-        : [],
-    message:
-      'Dịch vụ theo thông tin bạn xác nhận. Giá tham khảo; thợ kiểm tra và báo giá thực tế.',
-  };
+  const items=services.filter(s => s.isActive !== false && s.targetId === target.id && s.categoryId === category.id).map(s => ({...s,basePrice:s.basePrice==null?null:Number(s.basePrice),maxPrice:s.maxPrice==null?null:Number(s.maxPrice)}));
+  result.services=result.availableServices=result.suggestedServices=items;
+  result.message=items.length ? 'Chọn dịch vụ hiện có cho đối tượng đã xác nhận.' : 'Đối tượng này chưa có dịch vụ đang hoạt động.';
+  if (!answers.serviceId) return result;
+  const service=items.find(s => s.id === answers.serviceId && s.targetId === target.id && s.categoryId === category.id);
+  if (!service) throw new BadRequestException('Dịch vụ không khả dụng hoặc không thuộc đối tượng.');
+  const price=formatPriceRange(service.basePrice,service.maxPrice,service.unit);
+  return {...result,status:'suggested',source:'manual',decisionSource:'manual',needsMoreInfo:false,
+    requiresManualSelection:false,service,suggestedServiceId:service.id,suggestedServiceName:service.name,
+    estimatedPriceMin:price.min,estimatedPriceMax:price.max,estimatedPriceRange:price,
+    message:'Dịch vụ bạn đã chọn. Giá lấy từ danh mục hiện tại.'};
 }

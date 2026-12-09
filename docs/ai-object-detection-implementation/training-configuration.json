@@ -1,0 +1,15 @@
+{
+  "purpose": "PROPOSED_MAIN_TRAINING_NOT_RUN",
+  "architecture": "YOLOv8n-detect",
+  "epochs": 100,
+  "patience": 15,
+  "imageSize": 640,
+  "batch": "choose after resource smoke",
+  "device": "GPU recommended if available;no purchase",
+  "seed": 42,
+  "selectionSplit": "val",
+  "testUsedForSelection": false,
+  "negativeGoalRatio": 0.1,
+  "imagesPerClassGoal": 500,
+  "autoPromote": false
+}

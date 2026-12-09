@@ -1,3 +1,4 @@
+// sizefile-exception: Existing order acceptance demo screen; scoped edit updates completion message.
 import React, { useState, useEffect } from 'react';
 import {
   View,
@@ -30,6 +31,7 @@ const { width } = Dimensions.get('window');
 export default function AcceptanceScreen({ navigation, onNext, onDispute }) {
   const currentOrder = useOrderStore((state) => state.currentOrder);
   const setOrderStatus = useOrderStore((state) => state.setOrderStatus);
+  const setPaymentSuccess = useOrderStore((state) => state.setPaymentSuccess);
   const setAiVerification = useOrderStore((state) => state.setAiVerification);
 
   const orderId = currentOrder?.id || 'demo-order-id';
@@ -88,9 +90,10 @@ export default function AcceptanceScreen({ navigation, onNext, onDispute }) {
     onSuccess: (data) => {
       console.log('✅ [AcceptanceScreen] Nghiệm thu thành công:', data);
       setOrderStatus(data.order.status);
+      if (data.order.status === 'COMPLETED' || data.order.status === 'PAID') setPaymentSuccess(true);
       Alert.alert(
         'Nghiệm thu thành công!',
-        'Cảm ơn bạn đã xác nhận. Mời bạn tiến hành thanh toán và đánh giá chất lượng dịch vụ.',
+        'Cảm ơn bạn đã xác nhận. Đơn hàng đã hoàn tất!',
         [
           {
             text: 'Tiếp tục',

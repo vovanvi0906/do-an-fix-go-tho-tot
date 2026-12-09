@@ -1,0 +1,63 @@
+{
+  "className": "relay",
+  "query": "relay",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Relay",
+      "url": "https://universe.roboflow.com/test-x5qqd/relay",
+      "type": "object-detection",
+      "classes": [
+        "socket",
+        "coil",
+        "protection",
+        "relay"
+      ],
+      "classCount": 4,
+      "images": 110,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Relay",
+      "url": "https://universe.roboflow.com/oho-z1edw/relay-o6tse",
+      "type": "object-detection",
+      "classes": [
+        "Relay",
+        "objects"
+      ],
+      "classCount": 2,
+      "images": 27,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "relay",
+      "url": "https://universe.roboflow.com/linh-kin-bqcvb/relay-mtfhb",
+      "type": "object-detection",
+      "classes": [
+        "object",
+        "CongNguon",
+        "Cong_NONC",
+        "CuonHut",
+        "a",
+        "linhkien_du",
+        "linhkien_thieuCHvaNC",
+        "linhkien_thieuLow",
+        "linhkien_thieuNguon",
+        "nguon",
+        "relay",
+        "trig"
+      ],
+      "classCount": 12,
+      "images": 28,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "method": "exact pixels or pHash<=4 AND dHash<=4",
+  "candidates": [
+    {
+      "a": "S016-I13",
+      "b": "S016-I14",
+      "exact": false,
+      "phash_distance": 0,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S020-I11",
+      "b": "S020-I12",
+      "exact": false,
+      "phash_distance": 4,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S029-I03",
+      "b": "S029-I04",
+      "exact": false,
+      "phash_distance": 2,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S029-I11",
+      "b": "S029-I12",
+      "exact": false,
+      "phash_distance": 0,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S003-I02",
+      "b": "S003-I03",
+      "exact": false,
+      "phash_distance": 4,
+      "dhash_distance": 2
+    },
+    {
+      "a": "S033-I07",
+      "b": "S033-I08",
+      "exact": false,
+      "phash_distance": 4,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S039-I03",
+      "b": "S039-I04",
+      "exact": false,
+      "phash_distance": 4,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S042-I11",
+      "b": "S042-I12",
+      "exact": false,
+      "phash_distance": 2,
+      "dhash_distance": 2
+    },
+    {
+      "a": "S043-I13",
+      "b": "S043-I14",
+      "exact": false,
+      "phash_distance": 0,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S046-I07",
+      "b": "S046-I08",
+      "exact": false,
+      "phash_distance": 4,
+      "dhash_distance": 4
+    },
+    {
+      "a": "S046-I11",
+      "b": "S046-I12",
+      "exact": false,
+      "phash_distance": 4,
+      "dhash_distance": 4
+    }
+  ],
+  "excluded_direct_pairs": 11,
+  "cross_split_candidates": 0
+}

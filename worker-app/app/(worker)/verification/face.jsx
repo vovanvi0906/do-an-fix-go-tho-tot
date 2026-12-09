@@ -23,7 +23,7 @@ export default function FaceVerificationScreen() {
   const orderId = typeof params.orderId === 'string' && params.orderId ? params.orderId : undefined;
   const requestedMode = typeof params.mode === 'string' ? params.mode : undefined;
   const mode = ['enrollment', 'reset', 'daily'].includes(requestedMode) ? requestedMode : orderId ? 'order' : 'enrollment';
-  const [consent, setConsent] = useState(true);
+  const [consent, setConsent] = useState(false);
   const flow = useFaceVerification(orderId, undefined, mode, { embeddedCamera: true });
   const registration = mode === 'enrollment' || mode === 'reset';
   const hasOrderProof = mode === 'order' && flow.status?.canUseOrderProof === true &&
@@ -39,7 +39,7 @@ export default function FaceVerificationScreen() {
     flow.reset();
     if (retake) void flow.takeSelfie(consent);
   };
-  const navigate = next => { flow.cancel(); setConsent(true); router.replace({ pathname: '/(worker)/verification/face', params: { mode: next, ...(orderId ? { orderId } : {}) } }); };
+  const navigate = next => { flow.cancel(); setConsent(false); router.replace({ pathname: '/(worker)/verification/face', params: { mode: next, ...(orderId ? { orderId } : {}) } }); };
   const finishFlow = () => {
     flow.cancel();
     if (orderId) {
@@ -50,7 +50,7 @@ export default function FaceVerificationScreen() {
       else router.replace({ pathname: '/(worker)/job/[id]', params: { id: orderId } });
     } else router.replace('/(worker)/(tabs)');
   };
-  const isAlreadyEnrolled = registration && flow.status?.enrollmentStatus === 'ENROLLED';
+  const isAlreadyEnrolled = registration && ['ENROLLED', 'PENDING_IDENTITY_REVIEW'].includes(flow.status?.enrollmentStatus);
   const busy = flow.loadingStatus || flow.isAnalyzing;
   const blockers = hasOrderProof ? [] : (flow.status?.blockers || []).filter(code => !(canSaveConsentAndCapture && code === 'CONSENT_REQUIRED'));
   const statusText = flow.statusError || (flow.loadingStatus ? 'Đang kiểm tra trạng thái…' : flow.status
@@ -62,13 +62,13 @@ export default function FaceVerificationScreen() {
         <Text style={styles.backText}>← Quay lại</Text>
       </TouchableOpacity>
       {isAlreadyEnrolled ? (
-        <FaceEnrolledCard status={flow.status} busy={busy} onWithdraw={flow.withdraw}
+        <FaceEnrolledCard status={flow.status} busy={busy} onWithdraw={flow.withdraw} onRefresh={flow.refresh}
           backLabel={orderId ? 'Quay lại công việc' : 'Xong'} onBack={orderId ? finishFlow : leave} />
       ) : (
         <>
           <Text nativeID="face-title" accessibilityRole="header" style={styles.title}>{title}</Text>
           <Text nativeID="face-guidance" style={styles.message}>
-            {registration ? 'Lần quét đầu tạo mẫu khuôn mặt cho tài khoản; các lần sau đối chiếu với mẫu này. Chọn nơi đủ sáng và giữ một khuôn mặt trong khung.' : orderId ? 'Xác nhận bạn đã có mặt tại nhà khách: chụp khuôn mặt, sau đó gửi ảnh để xác thực. Khi thành công, quay lại đơn để chụp ảnh hiện trạng trước khi làm.' : 'Chụp khuôn mặt, sau đó gửi ảnh để xác nhận check-in đầu ca. Chọn nơi đủ sáng và nhìn thẳng vào camera.'}
+            {registration ? 'Lần quét đầu lưu mẫu chờ Admin đối chiếu danh tính có giám sát. Chỉ mẫu đã được xác nhận mới dùng để xác thực theo đơn. Chọn nơi đủ sáng và giữ một khuôn mặt trong khung.' : orderId ? 'Xác nhận bạn đã có mặt tại nhà khách: chụp khuôn mặt, sau đó gửi ảnh để xác thực. Khi thành công, quay lại đơn để chụp ảnh hiện trạng trước khi làm.' : 'Chụp khuôn mặt, sau đó gửi ảnh để xác nhận check-in đầu ca. Chọn nơi đủ sáng và nhìn thẳng vào camera.'}
           </Text>
           <View nativeID="face-status-panel" accessibilityLiveRegion="polite" style={[styles.panel, flow.statusError && styles.panelError]}>
             {flow.loadingStatus ? <ActivityIndicator accessibilityLabel="Đang tải trạng thái" /> : null}

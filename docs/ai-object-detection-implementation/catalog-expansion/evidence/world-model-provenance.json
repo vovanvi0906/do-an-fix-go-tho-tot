@@ -1,0 +1,11 @@
+{
+  "downloadedAt": "2026-12-07T08:07:25.648648+00:00",
+  "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s-worldv2.pt",
+  "path": ".detector-data/catalog-expansion/yolov8s-worldv2.pt",
+  "bytes": 25923032,
+  "sha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+  "existingClipExperimentCompletedBeforeDownload": true,
+  "diskFreeGiBAfter": 7.676242828369141,
+  "scope": "RESEARCH_ONLY",
+  "license": "Ultralytics implementation AGPL-3.0; upstream YOLO-World GPL-3.0"
+}

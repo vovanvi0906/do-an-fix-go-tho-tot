@@ -1,0 +1,830 @@
+[
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/1597ntltrla-wall_jpg.rf.c0fc66464263260d32df63d1d1370e9d.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/1597ntltrla-wall_jpg.rf.c0fc66464263260d32df63d1d1370e9d.txt",
+    "sha256": "0ef6b0a9cd9a14b4b3b9b28a85399aec324b68b6da51a358617311e027526cb8",
+    "pixelSha256": "3994586087982b609c65a61c1613e852229b5cec1b154788a58be47df2f4b012",
+    "dhash": 56559912967272512,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5348557692307693,
+          0.4855769230769231,
+          0.24759615384615385,
+          0.3870192307692308
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:1597ntltrla-wall_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/outlet01071_png_jpg.rf.3b60b109323ad68fbdc7e0ad3297719e.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/outlet01071_png_jpg.rf.3b60b109323ad68fbdc7e0ad3297719e.txt",
+    "sha256": "271145beb477304011464d407252b0e5431086da1f959b5ea1fcb7c766a04e77",
+    "pixelSha256": "aa162cc03574db0a2542f4111132009530219c79a7117541e960008663482959",
+    "dhash": 18441374509368918112,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.6526442307692307,
+          0.3641826923076923,
+          0.10096153846153846,
+          0.23798076923076922
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet01071_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/1_outlet01341_png_jpg.rf.cefea066259e4e354d51ded6039dc4da.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/1_outlet01341_png_jpg.rf.cefea066259e4e354d51ded6039dc4da.txt",
+    "sha256": "29fae74dbf89363188183fcde971b0c15a16db7f874af19d7a079be91237f55b",
+    "pixelSha256": "cfc74532d1ba8657dc95b4ec6f7958c744340dc55a08bcb720a16bd74d80a248",
+    "dhash": 299125113689796856,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5721153846153846,
+          0.23557692307692307,
+          0.09615384615384616,
+          0.19951923076923078
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:1_outlet01341_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/1_outlet02101_png_jpg.rf.7ea18baee6afae6c0e4455ef40314189.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/1_outlet02101_png_jpg.rf.7ea18baee6afae6c0e4455ef40314189.txt",
+    "sha256": "286c636dae45fa03f518e4ad682573c97d6c4da9ee235e918e1dc699cb611c24",
+    "pixelSha256": "1c248a47d0cee0e7888303e83b5e04a3fe2b4c3b3d974f0e863613c95f69fe93",
+    "dhash": 13889101526769598528,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.8665865384615384,
+          0.5372596153846154,
+          0.2620192307692308,
+          0.16826923076923078
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:1_outlet02101_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/2_outlet00021_png_jpg.rf.1bab92f534963eb8bfafe8ff49dcc4c5.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/2_outlet00021_png_jpg.rf.1bab92f534963eb8bfafe8ff49dcc4c5.txt",
+    "sha256": "abfabf3a3b32142501270a4058c9afe294ad93d9a0b2b365e29626b4362d73c0",
+    "pixelSha256": "1d6c8ec6a36061dff6bf8d0fdc458fbf0b15f54d3e9f0766a61d3a79d495b689",
+    "dhash": 9549536547459625008,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.6682692307692307,
+          0.6045673076923077,
+          0.057692307692307696,
+          0.15144230769230768
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:2_outlet00021_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/2_outlet00681_png_jpg.rf.2b926b9b3d2235949238ae2caa68f1d1.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/2_outlet00681_png_jpg.rf.2b926b9b3d2235949238ae2caa68f1d1.txt",
+    "sha256": "813fe9a92a483938d827d18dc67de862acd7c97424b985269840be67f26a24d2",
+    "pixelSha256": "5e8bf21d7f0066d7904691774c73d89777e334812d03aaa9a24ed922f2cd57f9",
+    "dhash": 18228593255086095612,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5853365384615384,
+          0.39903846153846156,
+          0.12980769230769232,
+          0.057692307692307696
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:2_outlet00681_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/2_outlet01281_png_jpg.rf.f62c4d1830f26a59826f71b132e5c7de.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/2_outlet01281_png_jpg.rf.f62c4d1830f26a59826f71b132e5c7de.txt",
+    "sha256": "40f4072b7acde4c0885bbcc4c339beec1cf43451753a471ed7693a7ab6067d0e",
+    "pixelSha256": "b88253d63b1e7e49d71ffc69e42c4dc11494956c9c5503e4d07dcd9e771135fb",
+    "dhash": 14510986555478360257,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.4182692307692308,
+          0.6382211538461539,
+          0.09375,
+          0.18028846153846154
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:2_outlet01281_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/2_outlet01921_png_jpg.rf.693c0bf56a39829c29b918ee2721b537.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/2_outlet01921_png_jpg.rf.693c0bf56a39829c29b918ee2721b537.txt",
+    "sha256": "34ae1fd7d8b6ef6fdfe06e91319f6f1f3c399d08334a44998cf938334a3f4970",
+    "pixelSha256": "4ce94f13602a458bfc9bd95fb118b72f14a3bc7decbe79b52d94c77aad5c7339",
+    "dhash": 16708601871860986161,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.46033653846153844,
+          0.3245192307692308,
+          0.057692307692307696,
+          0.14423076923076922
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:2_outlet01921_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/2_outlet02541_png_jpg.rf.96856d469d1e58bdfbe8c450a8a77146.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/2_outlet02541_png_jpg.rf.96856d469d1e58bdfbe8c450a8a77146.txt",
+    "sha256": "84e64ef7b2b678b61cfade076f758689c0e859a4f679d54343052ea402b8e279",
+    "pixelSha256": "aa1d1ce56db0441872e7a5e45e79f86c2db5821536e549ba731c422e29b03f3f",
+    "dhash": 506376785940742593,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5925480769230769,
+          0.26802884615384615,
+          0.15625,
+          0.34615384615384615
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:2_outlet02541_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/3_outlet00521_png_jpg.rf.679ddbc2ec391807c2f5baaab4027f49.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/3_outlet00521_png_jpg.rf.679ddbc2ec391807c2f5baaab4027f49.txt",
+    "sha256": "16c1f644631b9aa84bf9a1afb12179ea67be276a8f269f29c87b1047b370e6ef",
+    "pixelSha256": "ebe13fe78d85f2a69f7fcac1d72b6253f253e01f2b963a8d2a6e408bcdca9043",
+    "dhash": 8027656401511579068,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.6129807692307693,
+          0.6129807692307693,
+          0.19471153846153846,
+          0.0889423076923077
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:3_outlet00521_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/3_outlet01181_png_jpg.rf.425ace74db6902f00678df2db89d18e9.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/3_outlet01181_png_jpg.rf.425ace74db6902f00678df2db89d18e9.txt",
+    "sha256": "82f360db74a093edc571be6895d32558a911e73d28a104fcb700596a50c62b34",
+    "pixelSha256": "329155f0b6f09441e564e73712517f5d1bdbef86bcc5d078d5893e4138ba0d4c",
+    "dhash": 18229723555060571260,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.2980769230769231,
+          0.3918269230769231,
+          0.09134615384615384,
+          0.18990384615384615
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:3_outlet01181_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/3_outlet01841_png_jpg.rf.8826e9abc96cc85fde91e60cf4be5ecf.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/3_outlet01841_png_jpg.rf.8826e9abc96cc85fde91e60cf4be5ecf.txt",
+    "sha256": "8ff5c8f26b53972d991142f46e27488713cc8381d69c649bec05a2fadf480c48",
+    "pixelSha256": "320025e4125e5401ceff3cf897cedbe63d311c1986a4232601b52283144005fd",
+    "dhash": 14974168486907804924,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.7295673076923077,
+          0.6213942307692307,
+          0.23076923076923078,
+          0.10336538461538461
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:3_outlet01841_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/3_outlet02391_png_jpg.rf.f6f3d0f93ea46b70129c6a3785263f5f.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/3_outlet02391_png_jpg.rf.f6f3d0f93ea46b70129c6a3785263f5f.txt",
+    "sha256": "424bb7dfbeeadeb7752416a3977cf09603da1f737500b6b86e835f58ddc81e89",
+    "pixelSha256": "e28b7a9390217296472c533eba3b1cfa2cf90e21d4f57d25862d6c7dd06b34c5",
+    "dhash": 4521191813415042,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.4182692307692308,
+          0.7487980769230769,
+          0.23557692307692307,
+          0.12740384615384615
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:3_outlet02391_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_4926_JPG_jpg.rf.3d3b0ccb3916203ce9db760e355271e0.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_4926_JPG_jpg.rf.3d3b0ccb3916203ce9db760e355271e0.txt",
+    "sha256": "04e6def84a6b1345dc1fedcc89227e57ed8a253b7da5e8400c6bc966ec955a72",
+    "pixelSha256": "54b01350bdeca87a405e545e0190f658c0590738fdb2784b39b6d90e733ce20e",
+    "dhash": 9114852655020048126,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5612980769230769,
+          0.5192307692307693,
+          0.27403846153846156,
+          0.28846153846153844
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_4926_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_4995_JPG_jpg.rf.18c217b9820ed20805a3fee07524186c.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_4995_JPG_jpg.rf.18c217b9820ed20805a3fee07524186c.txt",
+    "sha256": "d2a53b3096ec66f4f37e6e669dbdc892ec28db02ded648910e37cba6b6d3ea31",
+    "pixelSha256": "185d0135e5dfdd5a203b193b1985a85211a2780c231103af484a46707b93767d",
+    "dhash": 18374676578694070271,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.24278846153846154,
+          0.6430288461538461,
+          0.18990384615384615,
+          0.20432692307692307
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_4995_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5047_JPG_jpg.rf.ecc06a9d0a92b49fdd603a2f64f2ce71.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5047_JPG_jpg.rf.ecc06a9d0a92b49fdd603a2f64f2ce71.txt",
+    "sha256": "1014e17a303686d85c6fa9c09b46994fb6f657d70ee646762a27e53902de8a6d",
+    "pixelSha256": "2c7ec7c33930e85f76ebd576d1c412fe796af322d31c2c09ea6f71a678f35343",
+    "dhash": 16499204351684821184,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.4423076923076923,
+          0.40384615384615385,
+          0.14423076923076922,
+          0.15384615384615385
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5047_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5103_JPG_jpg.rf.b3b6e73e873bcd4f4bccd18728e1515d.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5103_JPG_jpg.rf.b3b6e73e873bcd4f4bccd18728e1515d.txt",
+    "sha256": "d1cefea94a9912f356a5b33b68ed4e73a50c96de5e9f7973ff72b1bb79e09816",
+    "pixelSha256": "67fe7f15ef74f05052bdc35c0e735c6e6b4eafd108a13fdc2820b93cc102e035",
+    "dhash": 257,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.24759615384615385,
+          0.8365384615384616,
+          0.20673076923076922,
+          0.18269230769230768
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5103_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5171_JPG_jpg.rf.4387eeee5d9cb60b90bf1318f3488635.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5171_JPG_jpg.rf.4387eeee5d9cb60b90bf1318f3488635.txt",
+    "sha256": "1dc593ad4a2fa622a47f7ba9d3bdf0ec908ecae42ccdf94e12c70bac5000c174",
+    "pixelSha256": "78df887433732421788188ba5a050fbbc34d2fbb1aa7439c324e878a99d6ff0c",
+    "dhash": 4615068185049301023,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.45072115384615385,
+          0.6826923076923077,
+          0.21394230769230768,
+          0.23798076923076922
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5171_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5226_JPG_jpg.rf.857541916a1451d6b170eb7af5e3caa1.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5226_JPG_jpg.rf.857541916a1451d6b170eb7af5e3caa1.txt",
+    "sha256": "43dc96c16fd8e3762ffed4aaea99c340c53f87cc0b497b3bb2c0140d80e80efc",
+    "pixelSha256": "b155eb277a33bf49b89cc28f66a4fa95cd7e07e169e60c4bd6ab4ee01884cda8",
+    "dhash": 18229725728490813054,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5408653846153846,
+          0.21754807692307693,
+          0.16346153846153846,
+          0.14182692307692307
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5226_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5287_JPG_jpg.rf.35c4c73839e4e95cf5eb8f37b7bb8e47.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5287_JPG_jpg.rf.35c4c73839e4e95cf5eb8f37b7bb8e47.txt",
+    "sha256": "10b8539926d6aed4d44548c52aa324c08e24b1c91ca384ae923bb5b90ad3d3e7",
+    "pixelSha256": "ec67ab6e76f45b98049104573a7bb1969fff5511dae0296c5025e464d6a51cca",
+    "dhash": 1048576,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.4699519230769231,
+          0.32211538461538464,
+          0.14182692307692307,
+          0.12740384615384615
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5287_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5385_JPG_jpg.rf.672a741252ef47c9cbba9d27eec10478.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5385_JPG_jpg.rf.672a741252ef47c9cbba9d27eec10478.txt",
+    "sha256": "937483fd04b125a482dbcda1f435bd7c288a569c9e0f175e84566fc0bb6b1d7a",
+    "pixelSha256": "dca391ada7f471ff29857bf76251c0577f3823258f0adfcf84a9e26d01462a36",
+    "dhash": 16715101220890994671,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.6153846153846154,
+          0.23798076923076922,
+          0.16826923076923078,
+          0.20432692307692307
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5385_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5481_JPG_jpg.rf.c25ca4b7a1fa43bbf7e2c05d1668b73b.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5481_JPG_jpg.rf.c25ca4b7a1fa43bbf7e2c05d1668b73b.txt",
+    "sha256": "cdb96c9ad0de59896abe584f8746cc2ac322b39d3eafe84cfaf4233b198d9069",
+    "pixelSha256": "ae8d5e43e099ee589704d39a85d2123471def21acd4fd600aadf3bbec5889cd7",
+    "dhash": 18370023929721872201,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5036057692307693,
+          0.6442307692307693,
+          0.4543269230769231,
+          0.53125
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5481_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/outlet00431_png_jpg.rf.0fc3e0fbda2bc5ab707d22f5c448f64d.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/outlet00431_png_jpg.rf.0fc3e0fbda2bc5ab707d22f5c448f64d.txt",
+    "sha256": "95ee6f2b91c025c0ca53127a103dc5ebce2413f38c95deb5fba50b2e208e18e5",
+    "pixelSha256": "36867ef07b88b81b0cf2f47fc0cc49e29816fcb1d568c6b04e8a7f264f953214",
+    "dhash": 67766066489651280,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.42427884615384615,
+          0.7632211538461539,
+          0.24278846153846154,
+          0.10576923076923077
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet00431_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/outlet01001_png_jpg.rf.a3763c6ca2933450d1c5684a8f259419.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/outlet01001_png_jpg.rf.a3763c6ca2933450d1c5684a8f259419.txt",
+    "sha256": "5ed970a296be3a8a9c5f2deb40cd56fc5297fab929a61a4e064404a9c20d2590",
+    "pixelSha256": "42b2e218ec833d5b251f21c828e0c05a5fe0ae624cd1759ae140f380df22b5dd",
+    "dhash": 17940362863839856648,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.3954326923076923,
+          0.6430288461538461,
+          0.10576923076923077,
+          0.24759615384615385
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet01001_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/outlet01521_png_jpg.rf.c74d7379e1419da92339f36072015b77.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/outlet01521_png_jpg.rf.c74d7379e1419da92339f36072015b77.txt",
+    "sha256": "3603faba5ba06e627344bf099a83813585990badec54d1ecf44b23e855be01b5",
+    "pixelSha256": "899f1d0d359be776bf79b4fd29d6ac08ccad19df770205fb814f9709a2dd278e",
+    "dhash": 17361641409989320736,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.9146634615384616,
+          0.47716346153846156,
+          0.09375,
+          0.24759615384615385
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet01521_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/outlet02011_png_jpg.rf.230536837b129bec6db72c4f61232502.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/outlet02011_png_jpg.rf.230536837b129bec6db72c4f61232502.txt",
+    "sha256": "d023b54db88c6173fba93adfe3cb4022ad326890f6d1649dd888eccd6ea09eaa",
+    "pixelSha256": "340256be84af0e629bafc2ca34351d02011afb868b67f2921b14c962b1981515",
+    "dhash": 36240937816481888,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.43990384615384615,
+          0.5240384615384616,
+          0.25240384615384615,
+          0.12259615384615384
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet02011_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/outlet02551_png_jpg.rf.98f8da353541b77d712398d2e92588c6.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/outlet02551_png_jpg.rf.98f8da353541b77d712398d2e92588c6.txt",
+    "sha256": "2b24d4da1b2fec6e5e8889cebc62ebfe27ccf301e9d765476805535756799561",
+    "pixelSha256": "c2a6d220ead37824201cf89f3c31f4abf4771afc86b5b3e19d232068e0678723",
+    "dhash": 63297650727895072,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5012019230769231,
+          0.5228365384615384,
+          0.41586538461538464,
+          0.21875
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet02551_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/outlet03061_png_jpg.rf.f2377ca402fdab836a2623e68e12daa1.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/outlet03061_png_jpg.rf.f2377ca402fdab836a2623e68e12daa1.txt",
+    "sha256": "1801f8be1f468a278d5e10fc0c158c4ba2f1e72b746c9d067e64f20c966817c3",
+    "pixelSha256": "856776946e71b0a24fdad932a77f4162f9a3aa79d80569bee98c8d079592d028",
+    "dhash": 17361641481138368624,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.515625,
+          0.6610576923076923,
+          0.1466346153846154,
+          0.30288461538461536
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet03061_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/1_outlet00851_png_jpg.rf.3ab036f3b8387e3b1528c80da0e33de1.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/1_outlet00851_png_jpg.rf.3ab036f3b8387e3b1528c80da0e33de1.txt",
+    "sha256": "ef380e4a9f6a64a5e2e184ea254d33bdec258eddd93db02ee338d382c9650387",
+    "pixelSha256": "aafa91ffd91e3aaa36845822d5af4555bda8703b235d0978dd773a209a0d1d40",
+    "dhash": 17940362760344833080,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.5661057692307693,
+          0.796875,
+          0.08413461538461539,
+          0.19230769230769232
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:1_outlet00851_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/3_outlet02351_png_jpg.rf.ac786765cc7f8dd56d66e1e059d5f107.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/3_outlet02351_png_jpg.rf.ac786765cc7f8dd56d66e1e059d5f107.txt",
+    "sha256": "9f8bbfe89fd46291ec7667924ff80d308a4c004043772cc2fbe2f10b6d050b56",
+    "pixelSha256": "9c06f1500bac8eda634229b24f184baffe4703ff1d9bed4c26e64dedd9e32d63",
+    "dhash": 17660905521153,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.27524038461538464,
+          0.6057692307692307,
+          0.1346153846153846,
+          0.24278846153846154
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:3_outlet02351_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/outlet00811_png_jpg.rf.96b815e2f85cc20d56a72d55e99249ae.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/outlet00811_png_jpg.rf.96b815e2f85cc20d56a72d55e99249ae.txt",
+    "sha256": "70388bccdff7c68a434803fa6c0d8105e93fd2d787070cad052ee98cfb5e6c41",
+    "pixelSha256": "a6ee4d0854e1e14ee5774e19afc768b413a0d0aad8c8adf9ffe7c829d6be0976",
+    "dhash": 18296147165482905848,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.3125,
+          0.35216346153846156,
+          0.11057692307692307,
+          0.20432692307692307
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:outlet00811_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/1_outlet00341_png_jpg.rf.2d2215bf825b9985ce76ab777cfcacff.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/1_outlet00341_png_jpg.rf.2d2215bf825b9985ce76ab777cfcacff.txt",
+    "sha256": "c9911ea59d7de63ac2e12fed542125166946eec75acf1547e075855d0d916403",
+    "pixelSha256": "72b4ee412b162d8c1648e019ed73da885b2306fc938edd5cf1eec2538a3c3995",
+    "dhash": 16536229357814808576,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.4182692307692308,
+          0.6081730769230769,
+          0.15144230769230768,
+          0.06009615384615385
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:1_outlet00341_png_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "0bf03b24b84a29027526a71a75848845d9bac5b828721f1743f025a1166bae56"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_4985_JPG_jpg.rf.a42dd0e0cf6e40d5c05241f9d0415209.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_4985_JPG_jpg.rf.a42dd0e0cf6e40d5c05241f9d0415209.txt",
+    "sha256": "b2d91f038c4b8d1dda946596f122e0adfb2bd22a9a6d3d9b535e5955e169b3ad",
+    "pixelSha256": "1b1646ee1a35bbfb2d7cf236266b246852e967eab1fa36aa3013e093fb98fa38",
+    "dhash": 10727839072586827468,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.43028846153846156,
+          0.4387019230769231,
+          0.1778846153846154,
+          0.21634615384615385
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_4985_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "19e8be2548148afa297433d4535bc322416085ba18bcf6f8506fca250efac498"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/1-BusterPunch_US_1G_Duplex_Outlet_Smoked_Bronze_Side-1-scaled_jpg.rf.08d8e5b655d0d36ecd6f4157e0bd50e6.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/1-BusterPunch_US_1G_Duplex_Outlet_Smoked_Bronze_Side-1-scaled_jpg.rf.08d8e5b655d0d36ecd6f4157e0bd50e6.txt",
+    "sha256": "cd80ab3b63a9120a7320a902acd7252c9ca55dcf27dc0a3efe746e82ab802819",
+    "pixelSha256": "82ce6665aafe6424893c71b7c4d60e1c4796f5c0cd35221fc92da257fdf541b5",
+    "dhash": 18131367367745113847,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.49399038461538464,
+          0.5012019230769231,
+          0.3701923076923077,
+          0.7091346153846154
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:1-BusterPunch_US_1G_Duplex_Outlet_Smoked_Bronze_Side-1-scaled_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "87deee6445d9362e0998d8dca9142a5ee5c3e7309dae74a1c4aa63e80e6d85dd"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_4922_JPG_jpg.rf.ea4e4cbe4147a4b88f877cc2ec1b5f12.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_4922_JPG_jpg.rf.ea4e4cbe4147a4b88f877cc2ec1b5f12.txt",
+    "sha256": "185dc0305963abdd3ba70e50ed65851124fa611bf5d43183d6d1d5b13bb79ecc",
+    "pixelSha256": "134c959233aac3a27ad86cef93dbbfe71c68b7c3a16e90b25b9c7ecd191a8d7e",
+    "dhash": 18228593205513484279,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.59375,
+          0.20552884615384615,
+          0.23798076923076922,
+          0.23557692307692307
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_4922_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "5ad4511e37cb280ed88b0bbcb254267e8ec20e28408229a5e0d2e7d4e9af77d3"
+  },
+  {
+    "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5379_JPG_jpg.rf.1203577beb8e64f3db9b79dc59171151.jpg",
+    "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5379_JPG_jpg.rf.1203577beb8e64f3db9b79dc59171151.txt",
+    "sha256": "8d9a990dd4bdfccd3b30f19983f1f51405b4c759baccc49bc7c76c87643a91ab",
+    "pixelSha256": "ade0edd66031cef69f9ba176edda4651cd8e53731ad5f0f7b790e08aaa1c3029",
+    "dhash": 36204996994297864,
+    "boxes": [
+      {
+        "className": "power_outlet",
+        "xywh": [
+          0.8161057692307693,
+          0.7295673076923077,
+          0.20192307692307693,
+          0.22596153846153846
+        ]
+      }
+    ],
+    "sourceId": "outlet",
+    "lineage": "outlet:IMG_5379_JPG_jpg",
+    "negative": false,
+    "hardNegative": false,
+    "leakageGroup": "6f753fe117c1e93c2264134a08d046cb44b0fa6dda0627e4f1f3e0c96a2e2a37"
+  }
+]

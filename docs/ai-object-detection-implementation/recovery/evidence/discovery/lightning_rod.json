@@ -1,0 +1,48 @@
+{
+  "className": "lightning_rod",
+  "query": "lightning rod",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Lightning",
+      "url": "https://universe.roboflow.com/stan-labels/lightning-dsvri",
+      "type": "object-detection",
+      "classes": [
+        "lightning"
+      ],
+      "classCount": 1,
+      "images": 75,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "lightning",
+      "url": "https://universe.roboflow.com/muhammads-workspace-j3irj/lightning-rv52c",
+      "type": "object-detection",
+      "classes": [
+        "lightning"
+      ],
+      "classCount": 1,
+      "images": 235,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "lightning",
+      "url": "https://universe.roboflow.com/plant-disease-kzltw/lightning-ljswy",
+      "type": "object-detection",
+      "classes": [
+        "vehicles"
+      ],
+      "classCount": 1,
+      "images": 62,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    }
+  ]
+}

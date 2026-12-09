@@ -1,0 +1,10 @@
+{
+  "replay": {
+    "status": "FETCH_FAILED",
+    "exception_type": "TimeoutError"
+  },
+  "olivetti": {
+    "status": 200,
+    "type": "application/octet-stream"
+  }
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "air",
+    "status": "METADATA_VERIFIED",
+    "classes": {
+      "CASSETTE TYPE": 25,
+      "CELLING TYPE": 32,
+      "ROOM AIR": 53
+    },
+    "versions": [
+      {
+        "version": "2",
+        "id": "sut-nzvsb/air-conditioner-q7pxp/2"
+      },
+      {
+        "version": "1",
+        "id": "sut-nzvsb/air-conditioner-q7pxp/1"
+      }
+    ]
+  },
+  {
+    "id": "outlet",
+    "status": "METADATA_VERIFIED",
+    "classes": {
+      "OUTLET": 4670
+    },
+    "versions": [
+      {
+        "version": "1",
+        "id": "outletv2/outlet-4xvv4/1"
+      }
+    ]
+  },
+  {
+    "id": "plumbing",
+    "status": "METADATA_VERIFIED",
+    "classes": {
+      "Toilet-Cistern": 120,
+      "Bidet": 115,
+      "Toilet-Brush": 44,
+      "Soap-Dish": 63,
+      "Shower head": 397,
+      "Toilet": 129,
+      "Sink cabinet": 1087,
+      "Faucets": 2042,
+      "Sink": 2498
+    },
+    "versions": [
+      {
+        "version": "4",
+        "id": "plumbing-msfqf/plumbing-2rlki/4"
+      }
+    ]
+  },
+  {
+    "id": "indoor",
+    "status": "METADATA_VERIFIED",
+    "classes": {
+      "medicine": 76,
+      "Belt": 54,
+      "laptops": 64,
+      "pillow": 80,
+      "dog": 92,
+      "book": 51,
+      "earphone": 51,
+      "headphone": 54,
+      "footwear": 92,
+      "remote": 75,
+      "umbrella": 63,
+      "tv": 51,
+      "key": 90,
+      "wrist watch": 53,
+      "eye glass": 53,
+      "phone": 96,
+      "cane": 72,
+      "mirror": 63,
+      "sink": 69,
+      "toilet paper": 97,
+      "dustbin": 61,
+      "toilet seat": 76,
+      "stairs": 61,
+      "iron": 102,
+      "bed": 64,
+      "wall clock": 92,
+      "Candle": 81,
+      "Bowl": 89,
+      "hanger": 119,
+      "charger": 60,
+      "socks": 135,
+      "washing machine": 58,
+      "Bag": 108,
+      "knob": 59,
+      "teapot": 63,
+      "plastic_box": 101,
+      "ceiling_fan_off": 50,
+      "ceiling_fan_on": 52,
+      "braille book": 47,
+      "braille tape": 45,
+      "suitcase": 92,
+      "lighter": 57,
+      "Wheelchair": 67,
+      "mug": 85,
+      "Wallet": 51,
+      "window_closed": 85,
+      "window_open": 40,
+      "door_closed": 58,
+      "door_open": 52,
+      "Plastic-bag": 57,
+      "Bottle-opener": 44,
+      "regulator": 59,
+      "socket": 89,
+      "flashlight": 42,
+      "tissue-holder": 72,
+      "container": 66,
+      "Full-container": 90,
+      "pen": 97,
+      "hairdryer": 148,
+      "lamp": 86,
+      "digital-clock": 46,
+      "SunGlasses": 81,
+      "Water-Purifier": 53,
+      "COMB": 71,
+      "Power bank": 46,
+      "Tap": 52,
+      "fork": 82,
+      "Carpet": 50,
+      "luggage": 152,
+      "shelf": 84,
+      "broom": 70,
+      "cat": 91,
+      "Curtain": 94,
+      "asket": 0,
+      "basket": 98,
+      "bathtub": 90,
+      "bottle": 99,
+      "chair": 92,
+      "cups": 102,
+      "Desk": 88,
+      "e-kettle": 79,
+      "filled-cups": 92,
+      "microwave oven": 95,
+      "pencil-case": 91,
+      "Refrigerator": 100,
+      "scissors": 99,
+      "soap-dispenser": 93,
+      "sofa": 95,
+      "Plate": 157,
+      "switch": 163,
+      "Spatula": 107,
+      "Frying_Pan": 84,
+      "Cooking_pot": 81,
+      "Cutting_board": 93,
+      "Stove": 80,
+      "Grater": 82,
+      "Measuring_cup": 117,
+      "Tongs": 105,
+      "stool": 108,
+      "vase": 138,
+      "Toothbrush": 92,
+      "Towel": 107,
+      "Spoon": 183,
+      "table": 92
+    },
+    "versions": [
+      {
+        "version": "5",
+        "id": "cse498r-je3ip/indoor-object-detection-hgdil/5"
+      },
+      {
+        "version": "3",
+        "id": "cse498r-je3ip/indoor-object-detection-hgdil/3"
+      },
+      {
+        "version": "2",
+        "id": "cse498r-je3ip/indoor-object-detection-hgdil/2"
+      },
+      {
+        "version": "1",
+        "id": "cse498r-je3ip/indoor-object-detection-hgdil/1"
+      }
+    ]
+  }
+]

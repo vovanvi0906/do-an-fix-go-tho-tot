@@ -1,0 +1,83 @@
+{
+  "checks": [
+    {
+      "path": "ai-service/training/detection/v2_commons_discovery.py",
+      "lines": 60,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/v2_commons_recovery.py",
+      "lines": 74,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/business_metrics.py",
+      "lines": 32,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/hybrid_crop_review.py",
+      "lines": 19,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/validation_business_bench.py",
+      "lines": 84,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/v2_oi_recovery_batch.py",
+      "lines": 67,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/validation_resolution_probe.py",
+      "lines": 40,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/v2_lvis_ac_recovery.py",
+      "lines": 97,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/v2_quality_groups.py",
+      "lines": 61,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/v2_quality_audit.py",
+      "lines": 92,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/training/detection/v2_rights_metadata.py",
+      "lines": 36,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/eval/test_v2_business_quality.py",
+      "lines": 97,
+      "oversizedFunctions": [],
+      "pass": true
+    },
+    {
+      "path": "ai-service/eval/test_research_usage.py",
+      "lines": 54,
+      "oversizedFunctions": [],
+      "pass": true
+    }
+  ],
+  "pass": true
+}

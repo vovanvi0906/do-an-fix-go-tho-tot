@@ -1,0 +1,28 @@
+{
+  "schema": "fixgo.ai-finalization-customer-app.v1",
+  "scope": "RESEARCH_ONLY",
+  "status": "SOFTWARE_FINALIZED_DEVICE_USER_TEST_PENDING",
+  "dateInClientTimezone": "2026-12-08",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "researchPhaseClosed": true,
+  "softwareVerification": "PASS",
+  "selectedSoftwareTests": 219,
+  "realDeviceConnectivity": "PASS_USB_AND_LAN",
+  "realDeviceCustomerFlow": "NOT_VERIFIED",
+  "authenticatedBackendHTTPFullFlow": "NOT_VERIFIED",
+  "fullCatalogActivated": false,
+  "v2PreviewState": "existing opt-in preserved; default remains false",
+  "newTraining": false,
+  "newCollection": false,
+  "summary": "evidence/results-summary.json",
+  "handover": "HANDOVER.md",
+  "deviceGuide": "REAL-DEVICE-GUIDE.md",
+  "feedbackGuide": "FEEDBACK-LOG.md",
+  "blockers": [
+    "No model has new acceptance approval; full66 remains disabled",
+    "Camera/upload/confirmation/service selection on actual phone not yet performed",
+    "Live authenticated backend upload flow and phone E2E latency not verified",
+    "No fresh independent quality evidence; no new accuracy claims"
+  ],
+  "nextAction": "User runs existing Development Build via USB bundler127.0.0.1:8083 and records consented manual results; stop before order/payment creation. No further model research without demonstrated need."
+}

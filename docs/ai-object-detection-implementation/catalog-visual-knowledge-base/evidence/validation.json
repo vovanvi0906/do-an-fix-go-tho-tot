@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-07T09:47:52.337672+00:00",
+  "priorArtifactsHashUnchanged": 39,
+  "protectedServingFilesUnchanged": 15,
+  "catalogReadOnlyUnchanged": true,
+  "ontologyTargets": 70,
+  "manualTargets": 4,
+  "referenceTargets": 13,
+  "references": 129,
+  "poolCounts": {
+    "reference": 129,
+    "test": 66,
+    "calibration": 71
+  },
+  "crossPoolExactAuthorPerceptualOverlap": 0,
+  "priorPublishedCalTestStoredHashOverlap": 0,
+  "metricValuesIndependentlyRecomputed": 72,
+  "indexCacheHitsSecondBuild": 129,
+  "indexUpdateRoundTrip": "PASS",
+  "focusedImageNoManualBoxIngestion": "PASS",
+  "oldPocMetricsVerified": {
+    "positive": 16,
+    "ood": 18,
+    "rawTop1": 0.625,
+    "rawTop3": 0.8125
+  },
+  "testLockPrecedesDisclosure": true,
+  "inferenceFilesUnchangedAfterLock": true,
+  "modelInferenceByValidator": false,
+  "packageAbsence": {
+    "clip": true,
+    "ftfy": true,
+    "wcwidth": true
+  },
+  "trackedGitStatusUnchanged": true,
+  "healthUnchanged": true,
+  "diskFreeGiB": 7.533153533935547,
+  "minimumDiskReserveGiB": 6,
+  "productionQualityApproved": false
+}

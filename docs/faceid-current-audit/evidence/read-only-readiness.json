@@ -1,0 +1,6 @@
+{
+  "active_encryption_key_32_bytes": true,
+  "nonce_key_at_least_32_bytes": true,
+  "service_tokens_match": true,
+  "existing_loopback_ai_status": "UNREACHABLE_OR_REQUEST_FAILED"
+}

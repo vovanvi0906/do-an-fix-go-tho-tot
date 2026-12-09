@@ -1,0 +1,14 @@
+{
+  "stage1BestPt": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+  "stage2BestPt": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+  "stage2LastPt": "fd8ff59c7402b8b0b709b775ad4fe1f4a5ac89e4fa0cfb1b2a238a831415073d",
+  "colabBundleZip": "a2bc65ca36ba7bf675bd1da2c8e50f455627c4bd45da10d03a0cb2f1f23dda14",
+  ".detector-data/multiclass-v1/fixgo-stage2-gpu-kit-v1.zip": "f9b36cd60a4470f99e5b3ce4d14b9fe9578def2a4f6e334fc7b72e9c4f667fc9",
+  "ai-service/training/detection/multiclass_train_colab.ipynb": "88abfbbbce40544df242885604da2b0839c1f1021f4da079a46987b27f75fa74",
+  "gpuBestPt": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+  "sealedV3ManifestSha256": "bdcb3cd4933cc0131341e18dbf65cf26deb011a6429bdbe3ecedff06d2d32166",
+  "status": "IMMUTABLE_PINS_PASS",
+  "newInferenceOnV3": false,
+  "newTrainingPerformed": false,
+  "detectorActivated": false
+}

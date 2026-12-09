@@ -1,0 +1,51 @@
+{
+  "className": "emergency_light",
+  "query": "emergency lamp",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "lamp",
+      "url": "https://universe.roboflow.com/ming-zhang-jvzde/lamp-7wuqa",
+      "type": "object-detection",
+      "classes": [
+        "oil lamp",
+        "reading lamp",
+        "street lamp",
+        "table lamp"
+      ],
+      "classCount": 4,
+      "images": 116,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "lamp",
+      "url": "https://universe.roboflow.com/lamp1/lamp-jmkjf",
+      "type": "object-detection",
+      "classes": [
+        "lamp"
+      ],
+      "classCount": 1,
+      "images": 34,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "LAMP",
+      "url": "https://universe.roboflow.com/guillermo-nicolas-rodriguez-jkku0/lamp-wtgng",
+      "type": "object-detection",
+      "classes": [
+        "0"
+      ],
+      "classCount": 1,
+      "images": 184,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

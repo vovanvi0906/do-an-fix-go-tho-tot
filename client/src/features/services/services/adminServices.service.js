@@ -48,6 +48,11 @@ export const adminServicesService = {
     return response.data || response;
   },
 
+  async syncAiCatalog() {
+    const response = await apiClient.post('/admin/services/targets/sync-ai');
+    return response.data || response;
+  },
+
   async getCategories() {
     try {
       const response = await apiClient.get('/admin/service-categories');

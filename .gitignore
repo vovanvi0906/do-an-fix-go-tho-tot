@@ -65,3 +65,7 @@ eval/results/
 # Native build artifacts stay local even if old branches tracked them.
 *.apk
 *.aab
+
+# Isolated detector tooling and local data/checkpoints
+.venv-detector/
+.detector-data/

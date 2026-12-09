@@ -409,8 +409,11 @@ test('verification does not require a manual review or review expiration window'
 });
 
 test('AC-03 enabled Face Core permits professional availability without template or Daily proof', async () => {
+  // Availability still requires the operating-wallet prerequisite. This fixture
+  // isolates the absence of a Daily FaceID gate without bypassing wallet policy.
+  await db.workerWallet.upsert({ where: { workerId: worker.id }, create: { workerId: worker.id, balance: 1000000 }, update: { balance: 1000000 } });
   const offered = await db.service.create({ data: { categoryId: order.categoryId, name: 'Synthetic offered service', basePrice: 100000 } });
-  await db.workerService.create({ data: { workerId: worker.id, serviceId: offered.id } });
+  await db.workerService.create({ data: { workerId: worker.id, serviceId: offered.id, approvalStatus: 'APPROVED', isAvailable: true } });
   const availability = new WorkersService(db, {}, {}, core);
   await expect(availability.updateAvailability(user.id, { isOnline: true, lat: 10, lng: 106 })).resolves.toMatchObject({ isOnline: true });
   expect(await db.biometricTemplate.count()).toBe(0);

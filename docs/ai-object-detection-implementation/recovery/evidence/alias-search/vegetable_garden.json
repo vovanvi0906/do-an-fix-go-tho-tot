@@ -1,0 +1,57 @@
+{
+  "className": "vegetable_garden",
+  "query": "vegetable garden bed",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "garden",
+      "url": "https://universe.roboflow.com/calogerogiglio098-gmail-com/garden",
+      "type": "object-detection",
+      "classes": [
+        "empty",
+        "plant",
+        "filled",
+        "half_potted",
+        "potted"
+      ],
+      "classCount": 5,
+      "images": 1000,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Garden",
+      "url": "https://universe.roboflow.com/tree-aqsdr/garden-ol10r",
+      "type": "object-detection",
+      "classes": [
+        "1_Tree",
+        "2_Tree",
+        "3_Tree",
+        "4_Tree",
+        "5_Tree",
+        "tree-i6kp"
+      ],
+      "classCount": 6,
+      "images": 62,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "GARDEN",
+      "url": "https://universe.roboflow.com/floorplan-j9qni/garden-po3vf",
+      "type": "object-detection",
+      "classes": [
+        "Garden"
+      ],
+      "classCount": 1,
+      "images": 276,
+      "description": null,
+      "license": null,
+      "latestVersion": 1
+    }
+  ]
+}

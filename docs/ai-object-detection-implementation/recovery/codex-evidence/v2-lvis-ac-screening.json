@@ -1,0 +1,182 @@
+{
+  "status": "29_FRAMES_SCREENED_NO_BLANKET_APPROVAL",
+  "screenedImages": 29,
+  "records": [
+    {
+      "id": "coco-403385",
+      "maxAcBoxAreaFraction": 0.013815575770547936,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-000.jpg"
+    },
+    {
+      "id": "coco-293071",
+      "maxAcBoxAreaFraction": 0.001906771940298508,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-000.jpg"
+    },
+    {
+      "id": "coco-559166",
+      "maxAcBoxAreaFraction": 0.0022485253906250023,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-000.jpg"
+    },
+    {
+      "id": "coco-60018",
+      "maxAcBoxAreaFraction": 0.002152295081967213,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-000.jpg"
+    },
+    {
+      "id": "coco-561753",
+      "maxAcBoxAreaFraction": 0.0015019050058548027,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-004.jpg"
+    },
+    {
+      "id": "coco-117796",
+      "maxAcBoxAreaFraction": 0.0005907869037828929,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-004.jpg"
+    },
+    {
+      "id": "coco-318415",
+      "maxAcBoxAreaFraction": 0.0015103908071095616,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-004.jpg"
+    },
+    {
+      "id": "coco-381463",
+      "maxAcBoxAreaFraction": 0.00019120279947916613,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-004.jpg"
+    },
+    {
+      "id": "coco-496411",
+      "maxAcBoxAreaFraction": 0.0009340576171875043,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-008.jpg"
+    },
+    {
+      "id": "coco-66239",
+      "maxAcBoxAreaFraction": 0.0005459824218749979,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-008.jpg"
+    },
+    {
+      "id": "coco-532976",
+      "maxAcBoxAreaFraction": 0.0009868763020833336,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-008.jpg"
+    },
+    {
+      "id": "coco-74458",
+      "maxAcBoxAreaFraction": 0.0028683394320843107,
+      "reviewStatus": "QUARANTINE_REFLECTION_POLICY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-008.jpg"
+    },
+    {
+      "id": "coco-531286",
+      "maxAcBoxAreaFraction": 0.001980043945312504,
+      "reviewStatus": "QUARANTINE_VEHICLE_HVAC_SCOPE",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-012.jpg"
+    },
+    {
+      "id": "coco-331386",
+      "maxAcBoxAreaFraction": 0.0051135963114754095,
+      "reviewStatus": "QUARANTINE_VEHICLE_HVAC_SCOPE",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-012.jpg"
+    },
+    {
+      "id": "coco-126260",
+      "maxAcBoxAreaFraction": 0.0008087588276836193,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-012.jpg"
+    },
+    {
+      "id": "coco-571174",
+      "maxAcBoxAreaFraction": 0.0021358566666666665,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-012.jpg"
+    },
+    {
+      "id": "coco-87363",
+      "maxAcBoxAreaFraction": 0.007010831381733007,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-016.jpg"
+    },
+    {
+      "id": "coco-334850",
+      "maxAcBoxAreaFraction": 0.0009128040364583351,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-016.jpg"
+    },
+    {
+      "id": "coco-210424",
+      "maxAcBoxAreaFraction": 0.0011537313378220128,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-016.jpg"
+    },
+    {
+      "id": "coco-336414",
+      "maxAcBoxAreaFraction": 0.00247449831674473,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-016.jpg"
+    },
+    {
+      "id": "coco-144994",
+      "maxAcBoxAreaFraction": 0.0026395605468749945,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-020.jpg"
+    },
+    {
+      "id": "coco-469197",
+      "maxAcBoxAreaFraction": 0.000983647780373834,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-020.jpg"
+    },
+    {
+      "id": "coco-441943",
+      "maxAcBoxAreaFraction": 0.0012075277777777744,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-020.jpg"
+    },
+    {
+      "id": "coco-439356",
+      "maxAcBoxAreaFraction": 0.0022847999999999996,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-020.jpg"
+    },
+    {
+      "id": "coco-94792",
+      "maxAcBoxAreaFraction": 0.0013670405333333327,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-024.jpg"
+    },
+    {
+      "id": "coco-241974",
+      "maxAcBoxAreaFraction": 0.0012420015999999984,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-024.jpg"
+    },
+    {
+      "id": "coco-154060",
+      "maxAcBoxAreaFraction": 0.0005118277956674455,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-024.jpg"
+    },
+    {
+      "id": "coco-223870",
+      "maxAcBoxAreaFraction": 0.00038315646955503586,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-024.jpg"
+    },
+    {
+      "id": "coco-222006",
+      "maxAcBoxAreaFraction": 0.0008141640624999964,
+      "reviewStatus": "SMALL_OR_PARTIAL_TARGET_FULL_QA_REQUIRED",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-review/lvis-ac-028.jpg"
+    }
+  ],
+  "smallAreaBelowOnePercent": 28,
+  "modelInferencePerformed": false
+}

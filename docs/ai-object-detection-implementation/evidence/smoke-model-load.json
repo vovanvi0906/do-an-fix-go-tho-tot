@@ -1,0 +1,12 @@
+{
+  "task": "detect",
+  "classes": {
+    "0": "air_conditioner"
+  },
+  "artifactBytes": 6460458,
+  "loadPlusOneValidationImageSeconds": 0.738449651999872,
+  "peakProcessRssKiB": 774168,
+  "boxesAtUncalibratedPoint5": 10,
+  "independentEvaluation": false,
+  "scope": "Infrastructure smoke only, not acceptance or representative latency benchmark"
+}

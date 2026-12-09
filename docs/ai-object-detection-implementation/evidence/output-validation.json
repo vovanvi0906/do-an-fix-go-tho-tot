@@ -1,0 +1,36 @@
+{
+  "syntaxAndSizeErrors": [],
+  "requiredDocumentationFiles": 21,
+  "ontologyClasses": 76,
+  "mappedTargets": 59,
+  "snapshotCounts": {
+    "categories": 6,
+    "targets": 70,
+    "services": 693
+  },
+  "discoveryReportsUnchanged": true,
+  "existingRepoWeightsUnchanged": [
+    "ai-service/weights/blaze_face_short_range.tflite",
+    "ai-service/weights/face_detection_yunet_2023mar.onnx",
+    "ai-service/weights/yolov8n-cls-fixgo.pt",
+    "ai-service/weights/face_recognition_sface_2021dec.onnx",
+    "ai-service/weights/yolov8n.pt",
+    "ai-service/weights/multiservice-observer-v3/crack/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v3/general/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v2-gated/crack/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v2-gated/general/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v1/crack/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v1/general/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v2-tested/crack/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v2-tested/general/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v2/crack/weights/best.pt",
+    "ai-service/weights/multiservice-observer-v2/general/weights/best.pt"
+  ],
+  "notebookCellsCompile": true,
+  "cloudExecution": false,
+  "catalogUnchangedAtEnd": true,
+  "detectorFinalStatus": "DISABLED",
+  "keyValuePersisted": false,
+  "finalPythonTests": 31,
+  "rawCacheReuseVerified": true
+}

@@ -1,0 +1,51 @@
+{
+  "className": "septic_tank",
+  "query": "septic tank",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "1118 tank",
+      "url": "https://universe.roboflow.com/20221111/1118-tank",
+      "type": "object-detection",
+      "classes": [
+        "tank"
+      ],
+      "classCount": 1,
+      "images": 25,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "tank",
+      "url": "https://universe.roboflow.com/ml-intern-2023/tank-idqsj",
+      "type": "object-detection",
+      "classes": [
+        "tank",
+        "0",
+        "Tank",
+        "tanks"
+      ],
+      "classCount": 4,
+      "images": 6667,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Tank",
+      "url": "https://universe.roboflow.com/mal-benjamin/tank-ynp7z",
+      "type": "object-detection",
+      "classes": [
+        "Tank"
+      ],
+      "classCount": 1,
+      "images": 800,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

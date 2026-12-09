@@ -1,0 +1,2038 @@
+{
+  "requested": 60,
+  "downloadedValid": 60,
+  "failed": 0,
+  "cleanNonOverlapping": 59,
+  "perClass": {
+    "power_outlet": 25,
+    "microwave": 20,
+    "refrigerator": 1
+  },
+  "negatives": 14,
+  "records": [
+    {
+      "id": "oi-validation-eddf7b61eead02f5",
+      "imageId": "eddf7b61eead02f5",
+      "sourceId": "openimages-v7-validation",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "validation/eddf7b61eead02f5.jpg",
+      "lineage": "oi-author-8cd6f8834d3b",
+      "authorUrl": "https://www.flickr.com/people/jaxzin/",
+      "author": "Brian Jackson",
+      "landingURL": "https://www.flickr.com/photos/jaxzin/5751706244",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.51716067,
+            0.50732216,
+            0.4227768599999999,
+            0.5292886800000001
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-validation-eddf7b61eead02f5.jpg",
+      "sha256": "dad3a79c2b0300baabf2d1fbbccb1f5fd6d26e23a50729c49b4987149e2d99e0",
+      "status": "READY",
+      "pixelSha256": "1f8308263702d5fc13cd2f9c773390dd8b7e8172b1873c533a9b9070bf923c92",
+      "dhash": 1472784149158393878,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "b15f4d43fa540b248905454bb6c35bca082f65f0b5cae95e596c6fd9d56850da"
+    },
+    {
+      "id": "oi-test-00f3addd05a6f8e8",
+      "imageId": "00f3addd05a6f8e8",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/00f3addd05a6f8e8.jpg",
+      "lineage": "oi-author-c2c128f262ab",
+      "authorUrl": "https://www.flickr.com/people/mwichary/",
+      "author": "Marcin Wichary",
+      "landingURL": "https://www.flickr.com/photos/mwichary/2503896186",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.40078125,
+            0.484375,
+            0.4359375000000001,
+            0.58125
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-00f3addd05a6f8e8.jpg",
+      "sha256": "17472ca5aa368612b9aa62ddf9d42060db29c843dd735457c3e739266538dee2",
+      "status": "READY",
+      "pixelSha256": "abeeb17ccd874e6b6e96fc71b43aa19418674fb493b7d1286d8e6de17fae91d7",
+      "dhash": 9547808941751501956,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "84d4b1b29eaef9d7c5b2115ba77841e60fa83e2d6894e91d7f1b108c3e06be2b"
+    },
+    {
+      "id": "oi-test-11ffc65b9acc8d38",
+      "imageId": "11ffc65b9acc8d38",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/11ffc65b9acc8d38.jpg",
+      "lineage": "oi-author-7380b02d476b",
+      "authorUrl": "https://www.flickr.com/people/99781513@N04/",
+      "author": "Scott Lewis",
+      "landingURL": "https://www.flickr.com/photos/99781513@N04/14325702861",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.40888553499999997,
+            0.630952375,
+            0.39608433,
+            0.55194805
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.45105422500000003,
+            0.34307360499999995,
+            0.43825303000000004,
+            0.36147189
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-11ffc65b9acc8d38.jpg",
+      "sha256": "33dac6507163f91c042febdfb8fadd8a9fa0777645de2260e3ed54daeec3bdf2",
+      "status": "READY",
+      "pixelSha256": "d4435ebe6dc337208b39f27d6d4b892d7afbf32b3c32bf4240c3e7f2da84deb1",
+      "dhash": 289922537886002700,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0a1289e062f0a6db1f4328007a384d7e5079363f2886097abba03624f64f3088"
+    },
+    {
+      "id": "oi-test-17081f5883dffef9",
+      "imageId": "17081f5883dffef9",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/17081f5883dffef9.jpg",
+      "lineage": "oi-author-9d15b1f3648d",
+      "authorUrl": "https://www.flickr.com/people/itopic/",
+      "author": "iTopic",
+      "landingURL": "https://www.flickr.com/photos/itopic/3581816584",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.320346305,
+            0.3873456675,
+            0.4155843899999999,
+            0.682098745
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-17081f5883dffef9.jpg",
+      "sha256": "a8cf312b6f203f52da593a79ef87e9f49d4702ed98c14bde9c41a5f1d440a99a",
+      "status": "READY",
+      "pixelSha256": "0441ce5e98ce5e994bfb43a12865b0daba1ec8be2ce125fd577ce5950bf1d50d",
+      "dhash": 10091488329438798595,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "8569afa55f412398127253ec98cde9b7fca48322a0e12d12de1f211f24f410e0"
+    },
+    {
+      "id": "oi-test-2e354a28299870bf",
+      "imageId": "2e354a28299870bf",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/2e354a28299870bf.jpg",
+      "lineage": "oi-author-f5d2d4a62c60",
+      "authorUrl": "https://www.flickr.com/people/yama2k/",
+      "author": "Takahiro Yamagiwa",
+      "landingURL": "https://www.flickr.com/photos/yama2k/19212295686",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.44843750000000004,
+            0.76041665,
+            0.23124999999999996,
+            0.45833330000000005
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-2e354a28299870bf.jpg",
+      "sha256": "3fbd841d963548de94c8a40db05b6ebd2f79123ae5dda5f4a81219ddf91bcafd",
+      "status": "READY",
+      "pixelSha256": "9c98f2754a68081c236fa7376f74acd7a251b417118dfc2759fbe7d6595c0c19",
+      "dhash": 4277108573085670600,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "796b29e8908779d21354c6b195a599f47f6212157c1c635d44f54e58c0a151f7"
+    },
+    {
+      "id": "oi-test-4d32530a18c9b6c9",
+      "imageId": "4d32530a18c9b6c9",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/4d32530a18c9b6c9.jpg",
+      "lineage": "oi-author-92e27948db58",
+      "authorUrl": "https://www.flickr.com/people/56155476@N08/",
+      "author": "Brad Flickinger",
+      "landingURL": "https://www.flickr.com/photos/56155476@N08/7952744340",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.1510840085,
+            0.79927885,
+            0.258807583,
+            0.40144230000000003
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.5819783350000001,
+            0.5420673,
+            0.25338752999999997,
+            0.5649038
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-4d32530a18c9b6c9.jpg",
+      "sha256": "65dcbf2ae2bde3380cda17cc3f22550fa12f450f9bf7d317dc627e07d6b249a3",
+      "status": "READY",
+      "pixelSha256": "323a2730cedc70a5206972c9b541cecad24a463d0b6b030b0cfc3ddaf6f7ef85",
+      "dhash": 8103326809932230880,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "fea387010cb37a230f8d038602fc7536d04f086509643d213019de9e3a805f7a"
+    },
+    {
+      "id": "oi-test-5bd75ade0f5c4efc",
+      "imageId": "5bd75ade0f5c4efc",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/5bd75ade0f5c4efc.jpg",
+      "lineage": "oi-author-413058f18e88",
+      "authorUrl": "https://www.flickr.com/people/seier/",
+      "author": "seier+seier",
+      "landingURL": "https://www.flickr.com/photos/seier/534866892",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.1709531075,
+            0.7403017199999999,
+            0.13615734499999999,
+            0.19181035999999985
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.38880485,
+            0.740301715,
+            0.14523449999999993,
+            0.20043096999999999
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.605143725,
+            0.75215515,
+            0.13918304999999997,
+            0.19827590000000006
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.81543117,
+            0.7553879299999999,
+            0.14523445999999995,
+            0.2004310600000001
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-5bd75ade0f5c4efc.jpg",
+      "sha256": "cb8f8fafdde6040632759f66aded8bbc986cb913773f851c06d57c5667d288d4",
+      "status": "READY",
+      "pixelSha256": "e4940ac2210c70a8e289d4bb81956c8b6144409b34bb18077b5b34a6bfbdf476",
+      "dhash": 17606220137801645818,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "a512fd15bf841d1c91caedc73e28811d66e40c8313ae88991f4ea4aab0f95f9f"
+    },
+    {
+      "id": "oi-test-5d84cc8122ef68a8",
+      "imageId": "5d84cc8122ef68a8",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/5d84cc8122ef68a8.jpg",
+      "lineage": "oi-author-8b324253c2b0",
+      "authorUrl": "https://www.flickr.com/people/beigephotos/",
+      "author": "Michael Pereckas",
+      "landingURL": "https://www.flickr.com/photos/beigephotos/2207731353",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.54406475,
+            0.5154265,
+            0.7176259,
+            0.7078039999999999
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-5d84cc8122ef68a8.jpg",
+      "sha256": "3cd15f3320be9c0d7c88276689c465f2442a36108847f1504b682e94df44e33f",
+      "status": "READY",
+      "pixelSha256": "49e792231f30bc5617a8fe0bfac399e2cf027bdc4a92d9896e8c0d8498a4aeaa",
+      "dhash": 18410520969407594495,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "3c9759e4a5d7c84257a92556b47ab54b8af43da8ba2e8cfd29d1df36f942b18a"
+    },
+    {
+      "id": "oi-test-66a0b49d3b16ba5d",
+      "imageId": "66a0b49d3b16ba5d",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/66a0b49d3b16ba5d.jpg",
+      "lineage": "oi-author-e8e8d28d21b2",
+      "authorUrl": "https://www.flickr.com/people/clurr/",
+      "author": "claire rowland",
+      "landingURL": "https://www.flickr.com/photos/clurr/3888830511",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.515625,
+            0.50234375,
+            0.59375,
+            0.6046875
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-66a0b49d3b16ba5d.jpg",
+      "sha256": "3bdf699bd793aecf0ac8d28df76ab7944c402c8b05f9482355c89968745fbba3",
+      "status": "READY",
+      "pixelSha256": "580c2c6d268bbc18d2f4636f4c9a43028e9393a6ff49c038990c6e0ad8266990",
+      "dhash": 9092431010011052795,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "5f6219de779ebdeea11992e6a2f8cf2012adb7b68c3e9bcf5d44178828841522"
+    },
+    {
+      "id": "oi-test-6737376812210e15",
+      "imageId": "6737376812210e15",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/6737376812210e15.jpg",
+      "lineage": "oi-author-15c81958932b",
+      "authorUrl": "https://www.flickr.com/people/sarchi/",
+      "author": "_sarchi",
+      "landingURL": "https://www.flickr.com/photos/sarchi/3314145220",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.6519174,
+            0.484513285,
+            0.5840708000000001,
+            0.96902657
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-6737376812210e15.jpg",
+      "sha256": "6f459e2dbf83640e36ee4940a864625215108a18b7d1c15215fdba6c64b283d2",
+      "status": "READY",
+      "pixelSha256": "4ce8ff506bd409a6342184d2024a04fe01bec7ddc94613f9f67630235b626880",
+      "dhash": 15914785039706503312,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "7a1e7fa5e8ec1371762f72c66330f5e43a21d078666d44c1f7e0dafbdcf99f79"
+    },
+    {
+      "id": "oi-test-699f2cbc35aae0f0",
+      "imageId": "699f2cbc35aae0f0",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/699f2cbc35aae0f0.jpg",
+      "lineage": "oi-author-1e8e3a34882f",
+      "authorUrl": "https://www.flickr.com/people/31297289@N02/",
+      "author": "rodolfo_isaias",
+      "landingURL": "https://www.flickr.com/photos/31297289@N02/2956766641",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.564,
+            0.55251142,
+            0.556,
+            0.73059362
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-699f2cbc35aae0f0.jpg",
+      "sha256": "2f3196f9a5f855a102fdc8d1cca068c66325f059b8bcc7673b093b50940d9b02",
+      "status": "READY",
+      "pixelSha256": "c10a14105765f5809c255e852b786fc7a711ca859971b75334fe572598b43b7e",
+      "dhash": 11759211011297961210,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "3c7e583e694079f1ff78ccc6ff8e4af85f4e9abcb54a3a8e1469af8c5b093ff4"
+    },
+    {
+      "id": "oi-test-6a5a2bbb354431eb",
+      "imageId": "6a5a2bbb354431eb",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/6a5a2bbb354431eb.jpg",
+      "lineage": "oi-author-f3dc830e66aa",
+      "authorUrl": "https://www.flickr.com/people/azalonis/",
+      "author": "a.zalonis",
+      "landingURL": "https://www.flickr.com/photos/azalonis/6954564639",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.479123165,
+            0.49921875,
+            0.8204592700000001,
+            0.9984375
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-6a5a2bbb354431eb.jpg",
+      "sha256": "308627d127dbdd330e6f1eb286e54bc68723ea0b016c4179ba99a57af7758518",
+      "status": "READY",
+      "pixelSha256": "f7d01aa4b8852976d5cca0ebda578752f3b085154334fdee1e8412fe2c84df2f",
+      "dhash": 3506206853915511936,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "c9eb7442b2c2412bab13bb8880d1e07a7cd594c3b1909cde44e850e4c7d45892"
+    },
+    {
+      "id": "oi-test-6fb7c29f772b4995",
+      "imageId": "6fb7c29f772b4995",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/6fb7c29f772b4995.jpg",
+      "lineage": "oi-author-b11b78d47a90",
+      "authorUrl": "https://www.flickr.com/people/69149038@N00/",
+      "author": "LatinSuD",
+      "landingURL": "https://www.flickr.com/photos/69149038@N00/1571931091",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.521875,
+            0.51458335,
+            0.73125,
+            0.53750002
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-6fb7c29f772b4995.jpg",
+      "sha256": "2acfa19971f49b0cc49a68d5b6422bcd21b73177adfdc240add6d84ec9ca0ed7",
+      "status": "READY",
+      "pixelSha256": "bddab61732ae2152c74d3a4d7e0e63f22e464be91952f2a6b44844b3cdfab643",
+      "dhash": 4629753986332803294,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "c881fe6b71982d9c1d561ec08663ed32807a2eff11adac947f05a76f3a5c1eac"
+    },
+    {
+      "id": "oi-test-764570d4472b13d6",
+      "imageId": "764570d4472b13d6",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/764570d4472b13d6.jpg",
+      "lineage": "oi-author-4ae02078c7bb",
+      "authorUrl": "https://www.flickr.com/people/pablasso/",
+      "author": "Juan Pablo Ortiz Arechiga",
+      "landingURL": "https://www.flickr.com/photos/pablasso/454375662",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.50080777,
+            0.50404041,
+            0.43941845999999996,
+            0.57171718
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-764570d4472b13d6.jpg",
+      "sha256": "fd5f1c1f9bdab4eafbc6c579a05974b8266ab966c8d319a8c1e9b95e340e238c",
+      "status": "READY",
+      "pixelSha256": "32fc35a4c8711e17f1984bed2ca3938637b5d8f9327a19054c941f9d973349fd",
+      "dhash": 13302703295667821816,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "42f7da00eb7201df3c2fdd8c133870f0b0682f1984ae052bc57cffa3170a863e"
+    },
+    {
+      "id": "oi-test-76697b788d20bf06",
+      "imageId": "76697b788d20bf06",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/76697b788d20bf06.jpg",
+      "lineage": "oi-author-d2000e7febe6",
+      "authorUrl": "https://www.flickr.com/people/edkohler/",
+      "author": "edkohler",
+      "landingURL": "https://www.flickr.com/photos/edkohler/2634408062",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.46953124999999996,
+            0.5166666799999999,
+            0.6359375,
+            0.5333333599999999
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-76697b788d20bf06.jpg",
+      "sha256": "d050d7629971706cfa80ff7fbdfd809d63a6ca43397d00073f9c14fa22422179",
+      "status": "READY",
+      "pixelSha256": "ec925eea4bb320a0d0954919ddddc54c9726cb71404e562225e8025c18c35bf4",
+      "dhash": 18446734070445505784,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "e58d78bef5309944ba77514a6d9ff2c275c4d6d955add39428f483369f1ae297"
+    },
+    {
+      "id": "oi-test-8d2e08a1f0dd4453",
+      "imageId": "8d2e08a1f0dd4453",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/8d2e08a1f0dd4453.jpg",
+      "lineage": "oi-author-2b77410a4be6",
+      "authorUrl": "https://www.flickr.com/people/shaireproductions/",
+      "author": "Sherrie Thai",
+      "landingURL": "https://www.flickr.com/photos/shaireproductions/2778963222",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.49375,
+            0.49375,
+            0.596875,
+            0.8125
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-8d2e08a1f0dd4453.jpg",
+      "sha256": "b7d428b5e573a821255b3e14eeadc0d1f0916be0c0ba36c21364647164918147",
+      "status": "READY",
+      "pixelSha256": "ea8d16c40e8a4144221640b8a95002f43ea20a2e2d62ee98bd1b8f4c0f415349",
+      "dhash": 16178486252798449027,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "f150e6f03e0de1197d247829231abb1be2aec45e8c9505f89608e22a338b7694"
+    },
+    {
+      "id": "oi-test-9924bf5efeb21418",
+      "imageId": "9924bf5efeb21418",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/9924bf5efeb21418.jpg",
+      "lineage": "oi-author-abda42983dcf",
+      "authorUrl": "https://www.flickr.com/people/darkbuffet/",
+      "author": "darkbuffet",
+      "landingURL": "https://www.flickr.com/photos/darkbuffet/2657909616",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.365044245,
+            0.516592925,
+            0.33775811,
+            0.7632743499999999
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-9924bf5efeb21418.jpg",
+      "sha256": "ad7f1c4184dc84d5227b2395cb05f3b17beb896f8f19f852f067f2951697578d",
+      "status": "READY",
+      "pixelSha256": "d3ac3589ded44491338be8dab5ec16261525587c3aea9adbb1ea951af0ac6802",
+      "dhash": 14311479289392176320,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0b2d15e9da4e9aed75eb13c9ba82dbb634b3b3786fa2651ef877c1abbcfab024"
+    },
+    {
+      "id": "oi-test-99368f1705ef468d",
+      "imageId": "99368f1705ef468d",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/99368f1705ef468d.jpg",
+      "lineage": "oi-author-07058656dff4",
+      "authorUrl": "https://www.flickr.com/people/vagawi/",
+      "author": "vagawi \uf8ff",
+      "landingURL": "https://www.flickr.com/photos/vagawi/17918801222",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.34765625,
+            0.421875,
+            0.07343750000000004,
+            0.14791668000000002
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-99368f1705ef468d.jpg",
+      "sha256": "d4956fa203d74df502b6fa15256e2210e56b12e9b15f433aef729913fb06195c",
+      "status": "READY",
+      "pixelSha256": "997bc50b394695995c78fc1af072ae2e8ef36e302280f3560021574755ada21d",
+      "dhash": 9034609948111266149,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "51adf0b53ab6cb7f615d149731972b8fe7a2ccb6bfd1a7446bf998093ca4dd5c"
+    },
+    {
+      "id": "oi-test-b3567b7626fc565e",
+      "imageId": "b3567b7626fc565e",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/b3567b7626fc565e.jpg",
+      "lineage": "oi-author-8329fbc25101",
+      "authorUrl": "https://www.flickr.com/people/crucially/",
+      "author": "Artur Bergman",
+      "landingURL": "https://www.flickr.com/photos/crucially/2880761090",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.39518072,
+            0.69824086,
+            0.59759036,
+            0.6035182800000001
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.397590345,
+            0.72530447,
+            0.36626505,
+            0.48443846
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-b3567b7626fc565e.jpg",
+      "sha256": "450fc6386d3637bb008e167eb3b90137364d6f3f3b104691e17e9d349ae70c1f",
+      "status": "READY",
+      "pixelSha256": "7680b69003f2d8e79f670cffaa8515b4cf4ceb2abe6d443d9c102a2c8b4f859f",
+      "dhash": 18061306486285160261,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0c8fe84b998f3694d1d83d1268f5d6adeed681b54ed9ea8dc91bebb1c20ba5d3"
+    },
+    {
+      "id": "oi-test-b3bb0619a5f551e5",
+      "imageId": "b3bb0619a5f551e5",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/b3bb0619a5f551e5.jpg",
+      "lineage": "oi-author-4a51ef996af0",
+      "authorUrl": "https://www.flickr.com/people/trainor/",
+      "author": "John Trainor",
+      "landingURL": "https://www.flickr.com/photos/trainor/2668935639",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.5053571495,
+            0.499999986,
+            0.953571441,
+            0.9744525279999999
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-b3bb0619a5f551e5.jpg",
+      "sha256": "ae862747cfc868e4b8aec17cd2fa93613ce71c701ab94d958200a35717292d3d",
+      "status": "READY",
+      "pixelSha256": "63b75dc2d6504b546f88549cec7ec01005ea8c869093d0353feb51f3e592760a",
+      "dhash": 17766338269060838030,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "58161399a3bc2acdec3d985a893558cf9d965acaebb4140a88e057b9bface406"
+    },
+    {
+      "id": "oi-test-bbaa554220ffa0ae",
+      "imageId": "bbaa554220ffa0ae",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/bbaa554220ffa0ae.jpg",
+      "lineage": "oi-author-79be85727065",
+      "authorUrl": "https://www.flickr.com/people/brendan-c/",
+      "author": "Brendan C",
+      "landingURL": "https://www.flickr.com/photos/brendan-c/5422049397",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.5125261,
+            0.20358815,
+            0.8162839399999999,
+            0.4071763
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.51878913,
+            0.800312,
+            0.74947806,
+            0.39937599999999995
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-bbaa554220ffa0ae.jpg",
+      "sha256": "60229f356e0a05105d3d344ddb9f0257a3b303bf6b710a7ad0e8b89475429a07",
+      "status": "READY",
+      "pixelSha256": "7ae65e5a4a286bce060ce202163edaf1d0bd2072596bf3ab0566b092095b5aa2",
+      "dhash": 14525468934045996694,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "7dfbbe973479f5f6694a017240c9b7735dfdc7a1ccb63661026fe52f8a5d4b49"
+    },
+    {
+      "id": "oi-test-ca7fe91567d8fc97",
+      "imageId": "ca7fe91567d8fc97",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/ca7fe91567d8fc97.jpg",
+      "lineage": "oi-author-67d6dac931a3",
+      "authorUrl": "https://www.flickr.com/people/128448932@N03/",
+      "author": "jaspernoordam",
+      "landingURL": "https://www.flickr.com/photos/128448932@N03/15875158382",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.34933530500000004,
+            0.50772625,
+            0.30280651000000003,
+            0.4415011
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-ca7fe91567d8fc97.jpg",
+      "sha256": "c3dbc295198d146466988bfc54978c388282f9b7ccc03c510bfd489d17290197",
+      "status": "READY",
+      "pixelSha256": "ec4dcda837e6af3413e06f1f3a92418354fcb4a042b919295fe1ebaeac0e4800",
+      "dhash": 14089378975407636704,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "46466db9537708740c8ebe07ddf6099f46ef7f8d672f377c3ed9b90459554fcb"
+    },
+    {
+      "id": "oi-test-d238c00fee7a56d3",
+      "imageId": "d238c00fee7a56d3",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/d238c00fee7a56d3.jpg",
+      "lineage": "oi-author-728d49c1d95c",
+      "authorUrl": "https://www.flickr.com/people/iruben/",
+      "author": "iRub\u00e9n",
+      "landingURL": "https://www.flickr.com/photos/iruben/4004805855",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.286031035,
+            0.341176475,
+            0.37250553,
+            0.40882355000000004
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-d238c00fee7a56d3.jpg",
+      "sha256": "74ce1da739b8daa0801ad6148b223afd15912e267f1bf39d58f085b8fb728e95",
+      "status": "READY",
+      "pixelSha256": "6b93349fd771e79f2bc44c5230bfcc51256a7aefd844b420264507934ca31272",
+      "dhash": 16638169267594031456,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "e2d6636dd10919b5b5f1e92b4d389d35bf51eba45a474834617c6a12b7e370e2"
+    },
+    {
+      "id": "oi-test-ddbf59052d1d8664",
+      "imageId": "ddbf59052d1d8664",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/ddbf59052d1d8664.jpg",
+      "lineage": "oi-author-7dde24091b11",
+      "authorUrl": "https://www.flickr.com/people/unlugarenelmundo/",
+      "author": "josemaria",
+      "landingURL": "https://www.flickr.com/photos/unlugarenelmundo/469798805",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.1421875,
+            0.65729166,
+            0.159375,
+            0.41041668
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-ddbf59052d1d8664.jpg",
+      "sha256": "ff6aa1e21af6d1180f3f35a0fd497f1e73b0484a8aeb61ac84380e08f9f744c4",
+      "status": "READY",
+      "pixelSha256": "7d8c9b449fcc07aeacf179a318a5bf1bff1ecbb39c303f0b0f8d8c34edbae95c",
+      "dhash": 10973267615813901369,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0d34f33b77544fcf1ea643eed9aea2b0cc8006b7e2759c5f76ad515978b2feb5"
+    },
+    {
+      "id": "oi-test-e4701871591c28ec",
+      "imageId": "e4701871591c28ec",
+      "sourceId": "openimages-v7-test",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "test/e4701871591c28ec.jpg",
+      "lineage": "oi-author-3b67307bb613",
+      "authorUrl": "https://www.flickr.com/people/92795775@N00/",
+      "author": "Gavin Tapp",
+      "landingURL": "https://www.flickr.com/photos/92795775@N00/12203365085",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.34433163499999997,
+            0.40847784,
+            0.17766496999999992,
+            0.2003853200000001
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-test-e4701871591c28ec.jpg",
+      "sha256": "3d15fec638dc3c156d7ae797a3dbb9293daf4c970fb30021926b4a6a7ce8ce94",
+      "status": "READY",
+      "pixelSha256": "84205b67cd02af35709131ae3c6dfae46c040aa43074be9bf099616af8a97272",
+      "dhash": 7141331441404353664,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "35546bbfc93d57e222c8ab7775b91afd7cba925c5417ab4bd2692c275aa74bb4"
+    },
+    {
+      "id": "oi-train-12e8ddcac76330c0",
+      "imageId": "12e8ddcac76330c0",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/12e8ddcac76330c0.jpg",
+      "lineage": "oi-author-c526e8c1b658",
+      "authorUrl": "https://www.flickr.com/people/moondance38/",
+      "author": "sailn1",
+      "landingURL": "https://www.flickr.com/photos/moondance38/9061835108",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.6959375,
+            0.36125,
+            0.19062500000000004,
+            0.16249999999999998
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-12e8ddcac76330c0.jpg",
+      "sha256": "87b168d3fc6ff06b729b56d5b7fa27f4c31dc4fbf69eb2aae3322a9d047f426e",
+      "status": "READY",
+      "pixelSha256": "c1f4aeff09bb6022b61f37b925136f07c04fb0cc985319baa2ed279a3fe0c36f",
+      "dhash": 9302498628295017977,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "1d607293e3f1046530f303eeab85685f9fc70b67d8852c686c5179e5735ad2db"
+    },
+    {
+      "id": "oi-train-13d7464f5c948fd7",
+      "imageId": "13d7464f5c948fd7",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/13d7464f5c948fd7.jpg",
+      "lineage": "oi-author-26298f36450b",
+      "authorUrl": "https://www.flickr.com/people/affinity23/",
+      "author": "affinity",
+      "landingURL": "https://www.flickr.com/photos/affinity23/5087962552",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.2156255,
+            0.307243,
+            0.215625,
+            0.16121399999999997
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-13d7464f5c948fd7.jpg",
+      "sha256": "6983013a2f8e7c0d9daa85cad21ddd629149291e941e881a3e09a1100aac4081",
+      "status": "READY",
+      "pixelSha256": "200007adec2035f11b27036995417fc0b3c4ed4f443a64a10108b136284c940e",
+      "dhash": 8124994648000581060,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0e24352754e3b2ae15a6957cf43d0bc75e00557a23b81e523e89ab0fff52fb06"
+    },
+    {
+      "id": "oi-train-142fa8b44df82fd3",
+      "imageId": "142fa8b44df82fd3",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/142fa8b44df82fd3.jpg",
+      "lineage": "oi-author-98dde5e2b31a",
+      "authorUrl": "https://www.flickr.com/people/13985356@N05/",
+      "author": "anamoly23",
+      "landingURL": "https://www.flickr.com/photos/13985356@N05/1809859676",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.501805,
+            0.5697369999999999,
+            0.931408,
+            0.42894800000000005
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-142fa8b44df82fd3.jpg",
+      "sha256": "74abd1d3d4043a97657907fcc25a2542b42482706cdb8784eb031528f218cdbf",
+      "status": "READY",
+      "pixelSha256": "a3b557fa9add90091692ceda14986f40c5715d8e5300da614fd7469144635e11",
+      "dhash": 9187126821723639631,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0f553059763584871f894d18d875c68c0a842592047df482ccd7ff23ac438587"
+    },
+    {
+      "id": "oi-train-1a7f1bf91d31dd81",
+      "imageId": "1a7f1bf91d31dd81",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/1a7f1bf91d31dd81.jpg",
+      "lineage": "oi-author-98dde5e2b31a",
+      "authorUrl": "https://www.flickr.com/people/13985356@N05/",
+      "author": "anamoly23",
+      "landingURL": "https://www.flickr.com/photos/13985356@N05/1733127139",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.5021645,
+            0.4741605,
+            0.8398269999999999,
+            0.891473
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-1a7f1bf91d31dd81.jpg",
+      "sha256": "68ab0236971e4bf150f9def8d5f7a76bd13d4c20718c5bbaf53beaad0a8d4374",
+      "status": "READY",
+      "pixelSha256": "6f55098ed6d24bf8c9cf24dd55e037fabe32a721773018a4306d8f0609f70d11",
+      "dhash": 1101496276585352975,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "0f553059763584871f894d18d875c68c0a842592047df482ccd7ff23ac438587"
+    },
+    {
+      "id": "oi-train-156cf63f8921d66e",
+      "imageId": "156cf63f8921d66e",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/156cf63f8921d66e.jpg",
+      "lineage": "oi-author-71b83672ae71",
+      "authorUrl": "https://www.flickr.com/people/amyselleck/",
+      "author": "Amy Selleck",
+      "landingURL": "https://www.flickr.com/photos/amyselleck/8215017636",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.70875,
+            0.26046,
+            0.1825000000000001,
+            0.18619199999999994
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-156cf63f8921d66e.jpg",
+      "sha256": "0f1876420095edebda378ac0a1c1a84f35c7234c4517b400e8b9208c20cfee70",
+      "status": "READY",
+      "pixelSha256": "041d73eab1bfd9d499b93e75aa9b5035576ec32765f74ec653e9c7c565bed453",
+      "dhash": 2025527154639712513,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "c2f83b45200cdda597406822c13f3a506e1828423e9cb0cba05d7f2f6706220a"
+    },
+    {
+      "id": "oi-train-18a145a7179da785",
+      "imageId": "18a145a7179da785",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/18a145a7179da785.jpg",
+      "lineage": "oi-author-04874d83a819",
+      "authorUrl": "https://www.flickr.com/people/61591845@N06/",
+      "author": "john preus",
+      "landingURL": "https://www.flickr.com/photos/61591845@N06/15622271726",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.840625,
+            0.8574109999999999,
+            0.20500000000000007,
+            0.28330199999999994
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-18a145a7179da785.jpg",
+      "sha256": "93a3f18eccc80969878c2a9362cf593fb0aec62f5f9fd4af46bf083079c3a12c",
+      "status": "READY",
+      "pixelSha256": "2a6b6f66432cf6c867e439e776c8c576321eb9c61fece1dd92e28e1d136dbb62",
+      "dhash": 15805906796376108862,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "c963760e60d567d4c5ef61189be3b6812473cbc93c1ebc86db1f4068e248aca3"
+    },
+    {
+      "id": "oi-train-1a73949b85ebe813",
+      "imageId": "1a73949b85ebe813",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/1a73949b85ebe813.jpg",
+      "lineage": "oi-author-8eb3d92e12c9",
+      "authorUrl": "https://www.flickr.com/people/anonymousmxpt/",
+      "author": "A M",
+      "landingURL": "https://www.flickr.com/photos/anonymousmxpt/8261037784",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.4964285,
+            0.5028575,
+            0.8014290000000001,
+            0.681905
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-1a73949b85ebe813.jpg",
+      "sha256": "5f2fb75186dc52b64b3120599d093fcf42d80869d9cec5c6ec2ec1477de80e8a",
+      "status": "READY",
+      "pixelSha256": "7d315c58cd68e8dae5955237bdc204b7e63eaa9d83b6889acfba107701c3ddcb",
+      "dhash": 17520103135605021136,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "4672c55671c6fcd48718ab49fe0af492bca838b44155fa9cf8d194ebe72c2f58"
+    },
+    {
+      "id": "oi-train-1acd4cb294123601",
+      "imageId": "1acd4cb294123601",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/1acd4cb294123601.jpg",
+      "lineage": "oi-author-d4b267bb9c2b",
+      "authorUrl": "https://www.flickr.com/people/bethanye/",
+      "author": "bethanye",
+      "landingURL": "https://www.flickr.com/photos/bethanye/2218377855",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.5520835000000001,
+            0.31796850000000004,
+            0.8916670000000002,
+            0.504687
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-1acd4cb294123601.jpg",
+      "sha256": "bdd99209eadab16b75891eb36d1d8efabe1886b79a16ceb46801dda0378efdd6",
+      "status": "READY",
+      "pixelSha256": "21a5d43aa721b076c1d4b1e3554e76361b8993e2345708343a6a14fc80f5f71f",
+      "dhash": 17870628504556474206,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "439ebab4826019a161d0a207262e7970e8c2e6f3ad080eceb6954eb6ab4bc987"
+    },
+    {
+      "id": "oi-train-21f6050958f3a711",
+      "imageId": "21f6050958f3a711",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/21f6050958f3a711.jpg",
+      "lineage": "oi-author-957d08ecfa0a",
+      "authorUrl": "https://www.flickr.com/people/samchurchill/",
+      "author": "Sam Churchill",
+      "landingURL": "https://www.flickr.com/photos/samchurchill/15676644490",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.49125,
+            0.4782825,
+            0.9812500000000001,
+            0.6663370000000001
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-21f6050958f3a711.jpg",
+      "sha256": "0000f815350d0f1987b086f464e869f77b138e2366651f1d6555bd6d80b84ecd",
+      "status": "READY",
+      "pixelSha256": "1212491f6c6d06bf15ae8bf37e09b04a9adc6755925aa28b34273ff404061096",
+      "dhash": 13866657908940805304,
+      "boxesFixed": 1,
+      "cohort": "new",
+      "leakageGroup": "ef9d82eb3663ebb7e8d0c4e33ad7971b8eea62407f730a0b495d4b78d8672033"
+    },
+    {
+      "id": "oi-train-235fdb5d486a95a9",
+      "imageId": "235fdb5d486a95a9",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/235fdb5d486a95a9.jpg",
+      "lineage": "oi-author-66161ef690ba",
+      "authorUrl": "https://www.flickr.com/people/jbcurio/",
+      "author": "Jamie",
+      "landingURL": "https://www.flickr.com/photos/jbcurio/2523590146",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "refrigerator",
+          "xywh": [
+            0.715417,
+            0.5605555,
+            0.3225,
+            0.618889
+          ]
+        },
+        {
+          "className": "microwave",
+          "xywh": [
+            0.1833335,
+            0.2605555,
+            0.19333300000000003,
+            0.13888900000000004
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-235fdb5d486a95a9.jpg",
+      "sha256": "2bef85dcf9e87c93367367eca84122ea9a9f7dfae62a812fc092302c0b95899f",
+      "status": "READY",
+      "pixelSha256": "fcbe829be78b7435ee64128b4e01b177e8c7d9a34edae9a97365434bd42008fc",
+      "dhash": 17075616548489099772,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "5419abed2b3830fc6507f2c45cc44eb8e493d79c32cf8717ce1455ef55c47431"
+    },
+    {
+      "id": "oi-train-244eaa8452260576",
+      "imageId": "244eaa8452260576",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/244eaa8452260576.jpg",
+      "lineage": "oi-author-085244644cbf",
+      "authorUrl": "https://www.flickr.com/people/hllewellyn/",
+      "author": "H Dragon",
+      "landingURL": "https://www.flickr.com/photos/hllewellyn/2916704667",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.4090905,
+            0.6582034999999999,
+            0.20821099999999992,
+            0.18945299999999987
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-244eaa8452260576.jpg",
+      "sha256": "ca97015682d512900030634e27beaa0400e4909019c2e7809501768c41454abd",
+      "status": "READY",
+      "pixelSha256": "68dad768264ca6376cb30183e17e94bec05fbb0dc2e2c40d60ec1a9f3d1fc705",
+      "dhash": 4530091422719004,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "bae0d5606a7b96862de1d3e14e399ab94ca0dce86eeccbe29e5bdfe12df0e091"
+    },
+    {
+      "id": "oi-train-26b3732426868e82",
+      "imageId": "26b3732426868e82",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/26b3732426868e82.jpg",
+      "lineage": "oi-author-2763bf204f92",
+      "authorUrl": "https://www.flickr.com/people/speedcandy/",
+      "author": "Rob Harris",
+      "landingURL": "https://www.flickr.com/photos/speedcandy/1105297901",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.3278125,
+            0.2520835,
+            0.501875,
+            0.504167
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-26b3732426868e82.jpg",
+      "sha256": "76c06fcdb2b6d46d538185ff5659023b65da832a1457ed481b2ad43d60c310dc",
+      "status": "READY",
+      "pixelSha256": "e6df8fec150e36742a6f2513f0d0a69c002cf3927581cf0ca2e48b61ea8846dd",
+      "dhash": 16120524424440161251,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "9cfaabaac99ddc50e91696fcb44314a52b07151f8bbdbd80022a92a7a267141d"
+    },
+    {
+      "id": "oi-train-28a46ce2c68622e0",
+      "imageId": "28a46ce2c68622e0",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/28a46ce2c68622e0.jpg",
+      "lineage": "oi-author-187a1b460d8e",
+      "authorUrl": "https://www.flickr.com/people/tecnalia/",
+      "author": "Tecnalia",
+      "landingURL": "https://www.flickr.com/photos/tecnalia/5808435079",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.555625,
+            0.5800000000000001,
+            0.12874999999999992,
+            0.08666600000000013
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-28a46ce2c68622e0.jpg",
+      "sha256": "9a6875c00be8bdaeca6c6105dc2dc1744f4d7bbccbde7a55dc5afe2ffc57996c",
+      "status": "READY",
+      "pixelSha256": "5c5c1306f7de92e309174ad23fe651bad48ec02fdb833181c05491be24e0c9d8",
+      "dhash": 16384484439090258928,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "cceacec24b34f967f6234e082a69153e5fdfd70d8e41f41a5c228d0dba815589"
+    },
+    {
+      "id": "oi-train-29081fc8cc0bd21e",
+      "imageId": "29081fc8cc0bd21e",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/29081fc8cc0bd21e.jpg",
+      "lineage": "oi-author-6023c384b116",
+      "authorUrl": "https://www.flickr.com/people/moria/",
+      "author": "Heather Kennedy",
+      "landingURL": "https://www.flickr.com/photos/moria/80445325",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.4699215,
+            0.5703125,
+            0.792969,
+            0.40312499999999996
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-29081fc8cc0bd21e.jpg",
+      "sha256": "4ddbc8cc53cb855cefce309ea5d0553fa7371d285416f0ef08ccdc1657651a7a",
+      "status": "READY",
+      "pixelSha256": "2200e95025b82858e01db8fe6cf94fefb41624fd2c018a4c65a2164cab5992a3",
+      "dhash": 15408191964733371636,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "b742db06628f8881b16913f79f3807e800f2aa2539abc200caabef3018e2be82"
+    },
+    {
+      "id": "oi-train-2af89187db00ae10",
+      "imageId": "2af89187db00ae10",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/2af89187db00ae10.jpg",
+      "lineage": "oi-author-ba0feafac57d",
+      "authorUrl": "https://www.flickr.com/people/akellogg/",
+      "author": "Amy Kellogg",
+      "landingURL": "https://www.flickr.com/photos/akellogg/77572295",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.2340625,
+            0.2991665,
+            0.443125,
+            0.353333
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-2af89187db00ae10.jpg",
+      "sha256": "43eddacaffddd274d0885f19573b84720f84ee891c8d0460d80ba4dd89d06c70",
+      "status": "READY",
+      "pixelSha256": "7171a5da85017a9137f0ee826616605a5ea775920301e1b0780d735ecf58534d",
+      "dhash": 15591910360204292600,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "476eae7bc424eedee1a48422ca9d2bd76e14904403bf6413a1428dbb068b0c3f"
+    },
+    {
+      "id": "oi-train-2dadb210d4291c42",
+      "imageId": "2dadb210d4291c42",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/2dadb210d4291c42.jpg",
+      "lineage": "oi-author-ce033d885eec",
+      "authorUrl": "https://www.flickr.com/people/fridayinla/",
+      "author": "Stephen Friday",
+      "landingURL": "https://www.flickr.com/photos/fridayinla/3119879826",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.44406249999999997,
+            0.2889305,
+            0.14812499999999995,
+            0.135085
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-2dadb210d4291c42.jpg",
+      "sha256": "b8df7c18d92cd5bdd16450379e9c22ec9971964cc2c128d5513279a021c238b1",
+      "status": "READY",
+      "pixelSha256": "301e607e13685cb6598de845f5dfc81ca34948466c479ca6fe3a4b4f57482cc1",
+      "dhash": 8739597293640838266,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "bc4e12fe4276d2ee9570a32135a594c995e81c0107c779f4cb229eb6d0afc553"
+    },
+    {
+      "id": "oi-train-2ee7dc206046184d",
+      "imageId": "2ee7dc206046184d",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/2ee7dc206046184d.jpg",
+      "lineage": "oi-author-f93c75d53c02",
+      "authorUrl": "https://www.flickr.com/people/aon/",
+      "author": "angela n.",
+      "landingURL": "https://www.flickr.com/photos/aon/6270535699",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.5259375,
+            0.5074695,
+            0.6156250000000001,
+            0.983193
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-2ee7dc206046184d.jpg",
+      "sha256": "e965a53eb5ccb8afd376b6dfdecb1e6b2614933db10c297206d1536de3e85501",
+      "status": "READY",
+      "pixelSha256": "78933ced74df4e33399f02f1d8aaa9cca897305cafd119cad92e881c04ebcb2e",
+      "dhash": 3545021691016400946,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "1135f889b74c421f5bc5e570bdac972d778b629acf01f0a22e7c0125c7f64fdc"
+    },
+    {
+      "id": "oi-train-306538a4adaf17ba",
+      "imageId": "306538a4adaf17ba",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/306538a4adaf17ba.jpg",
+      "lineage": "oi-author-0f62ba09d3a7",
+      "authorUrl": "https://www.flickr.com/people/26715412@N03/",
+      "author": "pgegreenenergy",
+      "landingURL": "https://www.flickr.com/photos/26715412@N03/2605098946",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.6479495,
+            0.6568915,
+            0.588867,
+            0.6217010000000001
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-306538a4adaf17ba.jpg",
+      "sha256": "2ea38c0ef4ff1d8d0861f24c021b9375c06ebfe24f61339e658a72a7a6bc57c1",
+      "status": "READY",
+      "pixelSha256": "7ec5d97134192cd12e704f4af777a7a67c9764de58cd350ad576d9435687022c",
+      "dhash": 4426420292501993808,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "1d85555e86c49894fb5f8a5dbd3c53226460ba96de920a484030a6e35c27273f"
+    },
+    {
+      "id": "oi-train-30860ef22c56e194",
+      "imageId": "30860ef22c56e194",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/30860ef22c56e194.jpg",
+      "lineage": "oi-author-1035ced82016",
+      "authorUrl": "https://www.flickr.com/people/byrnessite/",
+      "author": "Tom Byrne",
+      "landingURL": "https://www.flickr.com/photos/byrnessite/14754305246",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.5134375,
+            0.15125,
+            0.27437500000000004,
+            0.23083399999999998
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-30860ef22c56e194.jpg",
+      "sha256": "309f63f5260de191be54df9127c0051ba11380f4768e5fa4bfb81627b78ad577",
+      "status": "READY",
+      "pixelSha256": "bd35b6171a2eb0d45535750a5b08b803755c5f69eb7feab79a7d041d29924801",
+      "dhash": 15697534931397434074,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "df480ba5cca9d5557b483a3e3d59fa9859824a0648280b14ba821adc8b44d9a9"
+    },
+    {
+      "id": "oi-train-30bb0d6c2c060f12",
+      "imageId": "30bb0d6c2c060f12",
+      "sourceId": "openimages-v7-train",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/30bb0d6c2c060f12.jpg",
+      "lineage": "oi-author-823cefac0718",
+      "authorUrl": "https://www.flickr.com/people/mattjiggins/",
+      "author": "Matt Jiggins",
+      "landingURL": "https://www.flickr.com/photos/mattjiggins/5379184149/",
+      "license": "CC BY 2.0",
+      "boxes": [
+        {
+          "className": "microwave",
+          "xywh": [
+            0.594375,
+            0.458177,
+            0.7737499999999999,
+            0.8392860000000001
+          ]
+        }
+      ],
+      "negative": false,
+      "hardNegative": false,
+      "excludeFromTest": false,
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-30bb0d6c2c060f12.jpg",
+      "sha256": "8492387f9ffe2bea167e104f2623519fbd71cff764c434ec43cc9bb10e7483ca",
+      "status": "READY",
+      "pixelSha256": "ef96b8ad245af8e6157608b4949044f009455699bf1973afd3c38c2afe1481f1",
+      "dhash": 4049777524575810507,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "193a663ea241af1cecb98abe080364b676eede668d7a5f4466fa3282879d0151"
+    },
+    {
+      "id": "oi-train-0076f6b7192586ac",
+      "imageId": "0076f6b7192586ac",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/0076f6b7192586ac.jpg",
+      "lineage": "oi-author-84bc357000ba",
+      "authorUrl": "https://www.flickr.com/people/inafrenzy/",
+      "author": "Satya Murthy",
+      "landingURL": "https://www.flickr.com/photos/inafrenzy/3636413093",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "faucet",
+        "microwave",
+        "sink",
+        "toilet",
+        "washing_machine"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-0076f6b7192586ac.jpg",
+      "sha256": "2dd5b0856c9bf7b584c519656956be3de14a0c2de18803f3dc3776bbaa7de594",
+      "status": "READY",
+      "pixelSha256": "533dd352fd6964b07e7c887390d935cc9a0b74dc6a24c630006936b3f4f1cbac",
+      "dhash": 14070130502748914886,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "499c39367fe2ec50f93773426704a937f097f48e8f62b1900518bd1e362ed84b"
+    },
+    {
+      "id": "oi-train-01304cc4cfe59860",
+      "imageId": "01304cc4cfe59860",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/01304cc4cfe59860.jpg",
+      "lineage": "oi-author-31edd749b043",
+      "authorUrl": "https://www.flickr.com/people/jaygooby/",
+      "author": "Jay Gooby",
+      "landingURL": "https://www.flickr.com/photos/jaygooby/5834254178",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "ceiling_fan",
+        "faucet",
+        "refrigerator",
+        "sink",
+        "toilet"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-01304cc4cfe59860.jpg",
+      "sha256": "02a002943ecbe305c5002341c6d055aa457f7e2214405b864e64eb27a21f7de2",
+      "status": "READY",
+      "pixelSha256": "4b931f2c82b2e5ba3d6e8f141dd11a91fac7b24daf8c5c39d6aadeb92b31f8aa",
+      "dhash": 3662080460867290822,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "2b59788e6aed09c1cb41bfd462471724f830e10d0ed45e6e9ffc9409afba2f08"
+    },
+    {
+      "id": "oi-train-00011aec5d7324f4",
+      "imageId": "00011aec5d7324f4",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/00011aec5d7324f4.jpg",
+      "lineage": "oi-author-7b935d4488fc",
+      "authorUrl": "https://www.flickr.com/people/jorge-11/",
+      "author": "George M. Groutas",
+      "landingURL": "https://www.flickr.com/photos/jorge-11/3036695011",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "blender",
+        "microwave",
+        "refrigerator",
+        "sink"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-00011aec5d7324f4.jpg",
+      "sha256": "bd0756b63156005fc9cb60d96a009ec672407329cddde15625d7613587c534bc",
+      "status": "READY",
+      "pixelSha256": "ae280253b3f5d97ca4fd0f4210183bc8974d326c15fe566c6bf2728915a506cc",
+      "dhash": 9467665915420555127,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "87cb1962a4cc2d3fa58d487f2d70267f06ebaed1682cc35ca130dbd125dea0cd"
+    },
+    {
+      "id": "oi-train-000477fbd201b1ff",
+      "imageId": "000477fbd201b1ff",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/000477fbd201b1ff.jpg",
+      "lineage": "oi-author-a0fb5f1c8fb7",
+      "authorUrl": "https://www.flickr.com/people/teclasorg/",
+      "author": "Daniel Sancho",
+      "landingURL": "https://www.flickr.com/photos/teclasorg/15539598776",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "faucet",
+        "microwave",
+        "refrigerator",
+        "sink"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-000477fbd201b1ff.jpg",
+      "sha256": "93f000394eccf18c2690aa7eaa08ce19e7a8a341fa307cad5ca2e009fde94011",
+      "status": "READY",
+      "pixelSha256": "9edd8bd25589ebb46f64dea28763e90393037d2fa3f286ff47aad8c8c0fc5d06",
+      "dhash": 7058243908922335728,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "e0c3ee11f3aa286a0e9dd5d28efa5394e9a3db24705060f8fd6c82be4dfe3767"
+    },
+    {
+      "id": "oi-train-00247fe3970c8ec9",
+      "imageId": "00247fe3970c8ec9",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/00247fe3970c8ec9.jpg",
+      "lineage": "oi-author-0d44050a6ba5",
+      "authorUrl": "https://www.flickr.com/people/paulstudio/",
+      "author": "Paul Chan",
+      "landingURL": "https://www.flickr.com/photos/paulstudio/15282650296",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "microwave",
+        "refrigerator",
+        "sink",
+        "washing_machine"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-00247fe3970c8ec9.jpg",
+      "sha256": "9fa042b0536168b355141dc0c8d8a85c71c6b913a6cdd2e40eaf7aa1bc05fe51",
+      "status": "READY",
+      "pixelSha256": "d8c0739dfba429845f0dcaa55c62847951f74442dcb7c12e2dd9d7cf76e4ed02",
+      "dhash": 7377657827938329314,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "267c594e7a3958f2d10dd4f378528c79a9350d74eb181327651eb3ee429a894c"
+    },
+    {
+      "id": "oi-train-002ab35b7cc8de83",
+      "imageId": "002ab35b7cc8de83",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/002ab35b7cc8de83.jpg",
+      "lineage": "oi-author-65702bdfe84f",
+      "authorUrl": "https://www.flickr.com/people/nslashdot/",
+      "author": "Deeped Niclas &amp; Amanda Strandh",
+      "landingURL": "https://www.flickr.com/photos/nslashdot/6336694291",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "microwave",
+        "refrigerator",
+        "sink",
+        "washing_machine"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-002ab35b7cc8de83.jpg",
+      "sha256": "319bb153acd127d66946c292b9e34c0d12e4cf389f1e06cac54a56a830151c33",
+      "status": "READY",
+      "pixelSha256": "8aa3d184d0365b997ee1bb08ed6d51e5b0c8dcb442ac77407bdce159ca36ef1b",
+      "dhash": 1082850792726419279,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "d6ac716439fd968f8293eaad3445da3ccc5dafda1029fbf505fa9a253e75f128"
+    },
+    {
+      "id": "oi-train-003597e86268ea7d",
+      "imageId": "003597e86268ea7d",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/003597e86268ea7d.jpg",
+      "lineage": "oi-author-80e77ab41e1e",
+      "authorUrl": "https://www.flickr.com/people/7666989@N04/",
+      "author": "Cecilia",
+      "landingURL": "https://www.flickr.com/photos/7666989@N04/4141432494",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "microwave",
+        "refrigerator",
+        "sink",
+        "washing_machine"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-003597e86268ea7d.jpg",
+      "sha256": "f87817974a429cf98209262a5540f8135f5b5f318daa591b482f619f9f3f8f81",
+      "status": "READY",
+      "pixelSha256": "c91af268c1e1bf9b2199f987d3a805aa312454aa8fc9634fa44b7bb3d2cbc08c",
+      "dhash": 17974848663036596641,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "c585b58569d11ae19fe481a4f2eec6c22113706eee886dd6a70be88bebcb1d2f"
+    },
+    {
+      "id": "oi-train-0038199deace4581",
+      "imageId": "0038199deace4581",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/0038199deace4581.jpg",
+      "lineage": "oi-author-bbd85cb571ae",
+      "authorUrl": "https://www.flickr.com/people/varun/",
+      "author": "varun suresh",
+      "landingURL": "https://www.flickr.com/photos/varun/175165654/",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "ceiling_fan",
+        "microwave",
+        "refrigerator",
+        "sink"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-0038199deace4581.jpg",
+      "sha256": "eafd2e243c306fc7804aa6c5e62d47e13ec7477371f3c0b1989707e66d8e82f8",
+      "status": "READY",
+      "pixelSha256": "428d37f4000e3ee6ffe1761d80d8f62d2929b5293a4c912339d5ac010684055d",
+      "dhash": 1953329272686105587,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "adb7cc82e0751f8aa40446c3835a8263e72d8619bb333f9eb62cf0142f3fd55f"
+    },
+    {
+      "id": "oi-train-0092c60bec0d374d",
+      "imageId": "0092c60bec0d374d",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/0092c60bec0d374d.jpg",
+      "lineage": "oi-author-17fe8f4fdf0a",
+      "authorUrl": "https://www.flickr.com/people/kitmondo/",
+      "author": "Kitmondo Marketplace",
+      "landingURL": "https://www.flickr.com/photos/kitmondo/15980951261",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "blender",
+        "faucet",
+        "refrigerator",
+        "sink"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-0092c60bec0d374d.jpg",
+      "sha256": "ab75937144f7bb4fdeace16ab7185f061e9c61da916820b3abba533edd2211ac",
+      "status": "READY",
+      "pixelSha256": "592ba61e810e3ed6c3463fdb93585e34c8fb57e80b24f88cce275b94fce41e9a",
+      "dhash": 253187846449928248,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "34a5fe6d19769a26654793264aebc1372711d66e284c2683a3b7d166e912359c"
+    },
+    {
+      "id": "oi-train-00b34adad08af621",
+      "imageId": "00b34adad08af621",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/00b34adad08af621.jpg",
+      "lineage": "oi-author-bf3179acf39b",
+      "authorUrl": "https://www.flickr.com/people/lizard_queen/",
+      "author": "Caitlin",
+      "landingURL": "https://www.flickr.com/photos/lizard_queen/104748799",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "faucet",
+        "microwave",
+        "sink",
+        "toilet"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-00b34adad08af621.jpg",
+      "sha256": "ed96cb48d5a1cb8c4a7a6c3b10e6987809d7a575a60c921ff16f14454950a8f1",
+      "status": "READY",
+      "pixelSha256": "3171240e15457c021e026dcdfa31f3af10a1127092c9999e7442c877428c71a2",
+      "dhash": 1095484636426089252,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "c95aa0f18cba0532ceb371a0fa6f965846a38a07ff785d9a1cd1bfc48964c330"
+    },
+    {
+      "id": "oi-train-010647d38d8c44af",
+      "imageId": "010647d38d8c44af",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/010647d38d8c44af.jpg",
+      "lineage": "oi-author-e02b53e88614",
+      "authorUrl": "https://www.flickr.com/people/wrumsby/",
+      "author": "Walter Rumsby",
+      "landingURL": "https://www.flickr.com/photos/wrumsby/169422002",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "ceiling_fan",
+        "microwave",
+        "refrigerator",
+        "sink"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-010647d38d8c44af.jpg",
+      "sha256": "33b833392a314c0c65f66638e12c43b3f7f12c97644d37597a6472329bac9269",
+      "status": "READY",
+      "pixelSha256": "eb7d4f186b2faaebfcfd2069c748b57bac83f2fe8928625bc423bee447fd2d80",
+      "dhash": 658617516135866592,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "5c893d9e6d87a9324a41acf82de313e43ef571e345da1e756111ce5cea0c8ad9"
+    },
+    {
+      "id": "oi-train-01295c956a3f713f",
+      "imageId": "01295c956a3f713f",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/01295c956a3f713f.jpg",
+      "lineage": "oi-author-e86c0d375fa0",
+      "authorUrl": "https://www.flickr.com/people/gusilu/",
+      "author": "chispita_666",
+      "landingURL": "https://www.flickr.com/photos/gusilu/409434081",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "blender",
+        "faucet",
+        "sink",
+        "washing_machine"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-01295c956a3f713f.jpg",
+      "sha256": "7e4708d062be1658ba7970949191321b9f50f38aa0e8b3a2e92a85876a650be0",
+      "status": "READY",
+      "pixelSha256": "4d1e67f9613093b71bcec5d321bd391fde29af2e0d6de0f0bef079ed56f5f328",
+      "dhash": 17932310046968361911,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "f3c3f11f77191a174d7690bfca2252c35d32915a05b62d797e4abd5b598b9e50"
+    },
+    {
+      "id": "oi-train-012f0347bfc38a30",
+      "imageId": "012f0347bfc38a30",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/012f0347bfc38a30.jpg",
+      "lineage": "oi-author-4bf06daa5abc",
+      "authorUrl": "https://www.flickr.com/people/29456235@N04/",
+      "author": "Charleston&#x27;s TheDigitel",
+      "landingURL": "https://www.flickr.com/photos/29456235@N04/6189062695",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "blender",
+        "ceiling_fan",
+        "microwave",
+        "refrigerator"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-012f0347bfc38a30.jpg",
+      "sha256": "a1c26a490ac957f2eb965119141cbcfcb8435671a7cad2465d1fe4d327c3d88e",
+      "status": "READY",
+      "pixelSha256": "4dc5a950bb8b7c5dae9765312866dadfc0a014e9f44c104c8e16ec43497adccf",
+      "dhash": 6853945640827297567,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "f378aa7da65af7bba7be0bfc85672c5c403172e7fd48f7ee7e1fe644ab66b6d2"
+    },
+    {
+      "id": "oi-train-024bf45939e060a8",
+      "imageId": "024bf45939e060a8",
+      "sourceId": "openimages-v7-train-neg",
+      "s3Bucket": "open-images-dataset",
+      "s3Key": "train/024bf45939e060a8.jpg",
+      "lineage": "oi-author-07145834d77b",
+      "authorUrl": "https://www.flickr.com/people/barretthall/",
+      "author": "popofatticus",
+      "landingURL": "https://www.flickr.com/photos/barretthall/2664810684",
+      "license": "CC BY 2.0",
+      "boxes": [],
+      "negative": true,
+      "hardNegative": true,
+      "excludeFromTest": false,
+      "publisherAbsentClasses": [
+        "microwave",
+        "refrigerator",
+        "sink",
+        "washing_machine"
+      ],
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/fresh-holdout-v2-candidates/openimages-expansion-v2/images/oi-train-024bf45939e060a8.jpg",
+      "sha256": "3f436ffbb6f6c0282aa4353546f75ace82ff9a58f318b7173e74cef6574cb8b3",
+      "status": "READY",
+      "pixelSha256": "5ff035662789e85cbec178531725a79b75f34de0bd9a79af1a12fbade0714a7f",
+      "dhash": 14019307159894198669,
+      "boxesFixed": 0,
+      "cohort": "new",
+      "leakageGroup": "72738acc79ab3f9a79e2fc72a63c2722cce46168cfd1b7bccddb791fb8124715"
+    }
+  ]
+}

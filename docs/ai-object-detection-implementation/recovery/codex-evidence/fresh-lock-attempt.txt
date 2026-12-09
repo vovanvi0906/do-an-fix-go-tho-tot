@@ -1,0 +1,99 @@
+{
+  "status": "BLOCKED_NOT_LOCKED",
+  "blockers": [
+    {
+      "id": "commons-158259159",
+      "reason": "RIGHTSSTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-158259159",
+      "reason": "INDEPENDENCESTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-148524268",
+      "reason": "RIGHTSSTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-148524268",
+      "reason": "INDEPENDENCESTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-35051001",
+      "reason": "RIGHTSSTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-35051001",
+      "reason": "INDEPENDENCESTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-150137439",
+      "reason": "RIGHTSSTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-150137439",
+      "reason": "INDEPENDENCESTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-169117474",
+      "reason": "RIGHTSSTATUS_REQUIRED"
+    },
+    {
+      "id": "commons-169117474",
+      "reason": "INDEPENDENCESTATUS_REQUIRED"
+    },
+    {
+      "class": "air_conditioner",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 1
+    },
+    {
+      "class": "blender",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 1
+    },
+    {
+      "class": "ceiling_fan",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 1
+    },
+    {
+      "class": "faucet",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 0
+    },
+    {
+      "class": "microwave",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 0
+    },
+    {
+      "class": "power_outlet",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 2
+    },
+    {
+      "class": "refrigerator",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 0
+    },
+    {
+      "class": "sink",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 0
+    },
+    {
+      "class": "toilet",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 0
+    },
+    {
+      "class": "washing_machine",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 1
+    },
+    {
+      "reason": "BELOW_20_REVIEWED_NEGATIVES"
+    }
+  ],
+  "modelInferencePerformed": false
+}

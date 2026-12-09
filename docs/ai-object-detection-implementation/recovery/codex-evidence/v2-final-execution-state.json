@@ -1,0 +1,13 @@
+{
+  "capturedAt": "2026-12-06T07:22:03.803990+00:00",
+  "datasetReviewVersion": "3e5784b0ca068575f8ea92570a49278fe5dfec004f86ff50dd6976c6327fb858",
+  "crossManifestVersionsMatch": true,
+  "reviewedSubsetRecordsChecked": 7,
+  "localDatasetArtifactWriteDescriptors": [],
+  "localWriteDescriptorAuditErrors": 2,
+  "freeBytes": 12325969920,
+  "minimumFreeBytes": 6442450944,
+  "personalColabAccessedOrControlled": false,
+  "noNewGpuRuntime": true,
+  "inspectionScope": "Current-user local /proc writable file descriptors under project .detector-data and recovery evidence; remote browser runtime not inspected"
+}

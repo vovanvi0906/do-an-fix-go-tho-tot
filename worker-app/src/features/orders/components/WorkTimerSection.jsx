@@ -42,7 +42,7 @@ export function WorkTimerSection({ order, now, pending, onFinish }) {
     {!active ? <Text style={styles.statusBadge}>{['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION'].includes(order.status) ? 'CHỜ KHÁCH NGHIỆM THU' : order.status === 'AWAITING_PAYMENT' ? 'CHỜ THANH TOÁN' : 'ĐÃ HOÀN TẤT'}</Text> : null}
     <Text style={styles.label}>THỜI GIAN ĐÃ LÀM</Text>
     <Text nativeID="worker-work-elapsed" accessibilityLabel="Thời gian đã làm" style={[styles.clock, !active && { fontSize: 34 }]}>{formatWorkElapsed(start, active ? now : end)}</Text>
-    <Text style={styles.description}>{!active ? (end === null ? 'Chưa tải được mốc kết thúc công việc.' : 'Đồng hồ đã dừng. Thời gian chờ nghiệm thu và thanh toán không được tính.') : start === null
+    <Text style={styles.description}>{!active ? (end === null ? 'Chưa tải được mốc kết thúc công việc.' : 'Đồng hồ đã dừng. Thời gian chờ khách nghiệm thu không được tính.') : start === null
       ? 'Chưa tải được thời điểm bắt đầu. Thử tải lại đơn để cập nhật thời gian.'
       : `Đã bắt đầu lúc ${new Date(start).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}. Thời gian đang được ghi nhận.`}</Text>
     {active ? <>
@@ -67,7 +67,11 @@ export function WorkTimerSection({ order, now, pending, onFinish }) {
           </View> : null;
         })}
       </View>
-      <Text style={styles.description}>Kết quả đã gửi cho khách. Trạng thái sẽ cập nhật khi khách phản hồi.</Text>
+      <Text style={styles.description}>
+        {['COMPLETED', 'PAID'].includes(order.status)
+          ? 'Khách đã nghiệm thu và đơn hàng đã hoàn tất.'
+          : 'Kết quả đã gửi cho khách. Trạng thái sẽ cập nhật khi khách phản hồi.'}
+      </Text>
     </>}
 
 

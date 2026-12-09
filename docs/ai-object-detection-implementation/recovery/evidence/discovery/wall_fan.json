@@ -1,0 +1,50 @@
+{
+  "className": "wall_fan",
+  "query": "wall fan",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "wall fan",
+      "url": "https://universe.roboflow.com/razavi/wall-fan-k4usw",
+      "type": "object-detection",
+      "classes": [
+        "wall-fan"
+      ],
+      "classCount": 1,
+      "images": 62,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "fan",
+      "url": "https://universe.roboflow.com/projectvg/fan-s0kl4",
+      "type": "object-detection",
+      "classes": [
+        "data_fan - v1 2023-01-17 8:10pm",
+        "kipas angin model - v2 2023-08-26 9:26am"
+      ],
+      "classCount": 2,
+      "images": 1263,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Fan",
+      "url": "https://universe.roboflow.com/weerapat-cy1lh/fan-otqzb",
+      "type": "object-detection",
+      "classes": [
+        "clock",
+        "fan"
+      ],
+      "classCount": 2,
+      "images": 460,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

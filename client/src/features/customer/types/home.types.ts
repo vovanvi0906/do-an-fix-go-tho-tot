@@ -95,11 +95,12 @@ export interface HomeDataState {
 }
 
 export interface AiDiagnosisResultDTO {
-  issueCategory: string;
-  confidence: number;
-  description: string;
-  recommendedServices: string[];
-  estimatedCostMin: number;
-  estimatedCostMax: number;
-  urgencyLevel: 'LOW' | 'MEDIUM' | 'HIGH';
+  status: string;
+  recognitionStatus: string;
+  imageUrl: string;
+  message?: string;
+  target?: {id:string;name:string};
+  targetCandidates?: Array<{targetId:string;targetName:string;categoryId:string;categoryName:string;similarity:number}>;
+  services?: Array<{id:string;name:string;categoryId:string;targetId:string;basePrice:number}>;
+  confidence: null;
 }

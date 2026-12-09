@@ -1,0 +1,18 @@
+[
+  {
+    "sourceId": "air",
+    "reason": "SOURCE_APPROVAL_REQUIRED"
+  },
+  {
+    "sourceId": "outlet",
+    "reason": "SOURCE_APPROVAL_REQUIRED"
+  },
+  {
+    "sourceId": "plumbing",
+    "reason": "SOURCE_APPROVAL_REQUIRED"
+  },
+  {
+    "sourceId": "indoor",
+    "reason": "SOURCE_APPROVAL_REQUIRED"
+  }
+]

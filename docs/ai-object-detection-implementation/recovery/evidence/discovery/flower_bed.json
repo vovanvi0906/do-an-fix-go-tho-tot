@@ -1,0 +1,51 @@
+{
+  "className": "flower_bed",
+  "query": "flower bed",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Flower Bed",
+      "url": "https://universe.roboflow.com/fyp-1yncx/flower-bed-e9sfz",
+      "type": "object-detection",
+      "classes": [
+        "flower bed"
+      ],
+      "classCount": 1,
+      "images": 127,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1083453728
+    },
+    {
+      "name": "Flower",
+      "url": "https://universe.roboflow.com/meow-v4hbw/flower-xx3zc",
+      "type": "object-detection",
+      "classes": [
+        "Dianthus",
+        "Rose",
+        "Supannika flower"
+      ],
+      "classCount": 3,
+      "images": 60,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "flower",
+      "url": "https://universe.roboflow.com/shelena-e-usw7z/flower-aafrl",
+      "type": "object-detection",
+      "classes": [
+        "star",
+        "sunflower"
+      ],
+      "classCount": 2,
+      "images": 100,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    }
+  ]
+}

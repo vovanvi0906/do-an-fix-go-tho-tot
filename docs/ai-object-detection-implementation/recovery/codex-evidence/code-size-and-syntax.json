@@ -1,0 +1,313 @@
+[
+  {
+    "file": "ai-service/eval/test_colab_resume.py",
+    "lines": 85,
+    "limit": 200,
+    "functions": [
+      [
+        "setUp",
+        23
+      ],
+      [
+        "invoke",
+        3
+      ],
+      [
+        "checkpoint",
+        5
+      ],
+      [
+        "test_warm_start_is_new_optimizer_not_resume",
+        4
+      ],
+      [
+        "test_interrupted_checkpoint_uses_true_resume",
+        7
+      ],
+      [
+        "test_finished_run_does_not_train_again",
+        4
+      ],
+      [
+        "test_unfinished_run_requires_optimizer",
+        4
+      ],
+      [
+        "test_cpu_is_rejected",
+        5
+      ],
+      [
+        "test_modified_resume_checkpoint_is_rejected",
+        5
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/eval/test_detection_metrics.py",
+    "lines": 54,
+    "limit": 200,
+    "functions": [
+      [
+        "row",
+        4
+      ],
+      [
+        "test_wrong_class_overlap_is_false_positive_and_false_negative",
+        4
+      ],
+      [
+        "test_high_confidence_detection_claims_truth_first",
+        5
+      ],
+      [
+        "test_class_filter_preserves_correct_detection",
+        3
+      ],
+      [
+        "test_target_ranking_collapses_duplicate_boxes",
+        9
+      ],
+      [
+        "test_shared_topk_and_ood_definitions",
+        7
+      ],
+      [
+        "test_review_policy_cannot_open_historical_test_as_final_holdout",
+        3
+      ],
+      [
+        "tolist",
+        2
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/eval/verify_colab_handover.py",
+    "lines": 40,
+    "limit": 200,
+    "functions": [],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/colab_export.py",
+    "lines": 67,
+    "limit": 100,
+    "functions": [
+      [
+        "validation_predictions",
+        15
+      ],
+      [
+        "validate",
+        21
+      ],
+      [
+        "export_run",
+        17
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/colab_integrity.py",
+    "lines": 57,
+    "limit": 100,
+    "functions": [
+      [
+        "digest",
+        3
+      ],
+      [
+        "safe_extract",
+        33
+      ],
+      [
+        "verify_files",
+        9
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/colab_training.py",
+    "lines": 88,
+    "limit": 100,
+    "functions": [
+      [
+        "verify_model",
+        5
+      ],
+      [
+        "run_training",
+        37
+      ],
+      [
+        "resume_options",
+        11
+      ],
+      [
+        "persist_run",
+        19
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/comparison_retrieval.py",
+    "lines": 26,
+    "limit": 100,
+    "functions": [
+      [
+        "detection_targets",
+        6
+      ],
+      [
+        "retrieval_row",
+        5
+      ],
+      [
+        "retrieval_summary",
+        8
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/evaluation_inputs.py",
+    "lines": 25,
+    "limit": 100,
+    "functions": [
+      [
+        "validate_evaluation",
+        19
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/mc_clip_bench.py",
+    "lines": 84,
+    "limit": 100,
+    "functions": [
+      [
+        "pick_shared",
+        10
+      ],
+      [
+        "compare",
+        39
+      ],
+      [
+        "main",
+        15
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/mc_colab_bundle.py",
+    "lines": 53,
+    "limit": 100,
+    "functions": [
+      [
+        "main_config",
+        8
+      ],
+      [
+        "nb_cells",
+        4
+      ],
+      [
+        "build_bundle",
+        23
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/mc_gpu_kit.py",
+    "lines": 60,
+    "limit": 100,
+    "functions": [
+      [
+        "build_kit",
+        31
+      ],
+      [
+        "patch_notebook",
+        15
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/mc_holdout_candidates.py",
+    "lines": 89,
+    "limit": 100,
+    "functions": [
+      [
+        "select_candidates",
+        22
+      ],
+      [
+        "acquire",
+        13
+      ],
+      [
+        "main",
+        30
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/mc_select_threshold.py",
+    "lines": 44,
+    "limit": 100,
+    "functions": [
+      [
+        "main",
+        31
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/ood_evaluation.py",
+    "lines": 19,
+    "limit": 100,
+    "functions": [
+      [
+        "evaluate_negatives",
+        15
+      ]
+    ],
+    "syntax": "PASS"
+  },
+  {
+    "file": "ai-service/training/detection/operating_metrics.py",
+    "lines": 50,
+    "limit": 100,
+    "functions": [
+      [
+        "iou",
+        4
+      ],
+      [
+        "predictions",
+        11
+      ],
+      [
+        "summarize",
+        23
+      ],
+      [
+        "measure",
+        2
+      ]
+    ],
+    "syntax": "PASS"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "className": "hedge",
+  "query": "garden hedge shrub",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Hedge",
+      "url": "https://universe.roboflow.com/yolov8-0tyka/hedge",
+      "type": "object-detection",
+      "classes": [
+        "qlvli",
+        "zhuilvli",
+        "zlvli"
+      ],
+      "classCount": 3,
+      "images": 1079,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Shrub",
+      "url": "https://universe.roboflow.com/hazwan/shrub-u65tl",
+      "type": "object-detection",
+      "classes": [
+        "shrub"
+      ],
+      "classCount": 1,
+      "images": 424,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "garden",
+      "url": "https://universe.roboflow.com/calogerogiglio098-gmail-com/garden",
+      "type": "object-detection",
+      "classes": [
+        "empty",
+        "plant",
+        "filled",
+        "half_potted",
+        "potted"
+      ],
+      "classCount": 5,
+      "images": 1000,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

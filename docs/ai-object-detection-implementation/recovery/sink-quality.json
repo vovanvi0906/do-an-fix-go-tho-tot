@@ -1,0 +1,37 @@
+{
+  "status": "READY_FOR_TRIAL",
+  "counts": {
+    "train": {
+      "images": 115,
+      "positive": 104,
+      "negative": 11,
+      "instances": 123
+    },
+    "val": {
+      "images": 25,
+      "positive": 23,
+      "negative": 2,
+      "instances": 25
+    },
+    "test": {
+      "images": 26,
+      "positive": 24,
+      "negative": 2,
+      "instances": 24
+    },
+    "ood": {
+      "images": 40,
+      "positive": 0,
+      "negative": 40,
+      "instances": 0
+    }
+  },
+  "leakageAudit": "PASS",
+  "excluded": 30,
+  "duplicates": 0,
+  "conflicts": 0,
+  "limitations": [
+    "Publisher labels plus thumbnail review, not professional reannotation",
+    "Creator and dHash grouping cannot prove absolute content or pretraining independence"
+  ]
+}

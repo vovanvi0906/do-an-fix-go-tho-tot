@@ -1,0 +1,48 @@
+{
+  "className": "light_bulb",
+  "query": "light bulb",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "light-bulb",
+      "url": "https://universe.roboflow.com/rafael-cena-santos/light-bulb-fzywe",
+      "type": "object-detection",
+      "classes": [
+        "lampada"
+      ],
+      "classCount": 1,
+      "images": 126,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 9
+    },
+    {
+      "name": "light bulb",
+      "url": "https://universe.roboflow.com/evts-lrnd-university/light-bulb",
+      "type": "object-detection",
+      "classes": [
+        "light bulb"
+      ],
+      "classCount": 1,
+      "images": 100,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Light bulb",
+      "url": "https://universe.roboflow.com/mateo-ojeda/light-bulb-hqx1h",
+      "type": "object-detection",
+      "classes": [
+        "Light-bulb"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": 1
+    }
+  ]
+}

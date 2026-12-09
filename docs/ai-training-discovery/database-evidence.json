@@ -1,0 +1,143 @@
+{
+  "constraints": [
+    {
+      "table_name": "ai_analyses",
+      "conname": "ai_analyses_orderId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"orderId\") REFERENCES orders(id) ON UPDATE CASCADE ON DELETE CASCADE"
+    },
+    {
+      "table_name": "ai_analyses",
+      "conname": "ai_analyses_orderImageId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"orderImageId\") REFERENCES order_images(id) ON UPDATE CASCADE ON DELETE SET NULL"
+    },
+    {
+      "table_name": "ai_analyses",
+      "conname": "ai_analyses_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "service_categories",
+      "conname": "service_categories_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "service_targets",
+      "conname": "service_targets_categoryId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"categoryId\") REFERENCES service_categories(id) ON UPDATE CASCADE ON DELETE CASCADE"
+    },
+    {
+      "table_name": "service_targets",
+      "conname": "service_targets_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "services",
+      "conname": "services_categoryId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"categoryId\") REFERENCES service_categories(id) ON UPDATE CASCADE ON DELETE CASCADE"
+    },
+    {
+      "table_name": "services",
+      "conname": "services_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "services",
+      "conname": "services_targetId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"targetId\") REFERENCES service_targets(id) ON UPDATE CASCADE ON DELETE SET NULL"
+    },
+    {
+      "table_name": "symptom_services",
+      "conname": "symptom_services_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (\"symptomId\", \"serviceId\")"
+    },
+    {
+      "table_name": "symptom_services",
+      "conname": "symptom_services_priority_check",
+      "contype": "c",
+      "definition": "CHECK (((priority >= 0) AND (priority <= 100000)))"
+    },
+    {
+      "table_name": "symptom_services",
+      "conname": "symptom_services_review_active_check",
+      "contype": "c",
+      "definition": "CHECK (((NOT \"isActive\") OR (\"reviewStatus\" = 'APPROVED'::\"CatalogReviewStatus\")))"
+    },
+    {
+      "table_name": "symptom_services",
+      "conname": "symptom_services_serviceId_targetId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"serviceId\", \"targetId\") REFERENCES services(id, \"targetId\") ON UPDATE RESTRICT ON DELETE RESTRICT"
+    },
+    {
+      "table_name": "symptom_services",
+      "conname": "symptom_services_symptomId_targetId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"symptomId\", \"targetId\") REFERENCES symptoms(id, \"targetId\") ON UPDATE RESTRICT ON DELETE RESTRICT"
+    },
+    {
+      "table_name": "symptoms",
+      "conname": "symptoms_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "symptoms",
+      "conname": "symptoms_review_active_check",
+      "contype": "c",
+      "definition": "CHECK (((NOT \"isActive\") OR (\"reviewStatus\" = 'APPROVED'::\"CatalogReviewStatus\")))"
+    },
+    {
+      "table_name": "symptoms",
+      "conname": "symptoms_sort_order_check",
+      "contype": "c",
+      "definition": "CHECK (((\"sortOrder\" >= 0) AND (\"sortOrder\" <= 100000)))"
+    },
+    {
+      "table_name": "symptoms",
+      "conname": "symptoms_targetId_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (\"targetId\") REFERENCES service_targets(id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+    }
+  ],
+  "extensions": [
+    {
+      "extname": "plpgsql",
+      "extversion": "1.0"
+    },
+    {
+      "extname": "postgis",
+      "extversion": "3.4.3"
+    },
+    {
+      "extname": "postgis_topology",
+      "extversion": "3.4.3"
+    },
+    {
+      "extname": "fuzzystrmatch",
+      "extversion": "1.2"
+    },
+    {
+      "extname": "postgis_tiger_geocoder",
+      "extversion": "3.4.3"
+    },
+    {
+      "extname": "btree_gist",
+      "extversion": "1.7"
+    }
+  ],
+  "transactionReadOnly": [
+    {
+      "transaction_read_only": "on"
+    }
+  ]
+}

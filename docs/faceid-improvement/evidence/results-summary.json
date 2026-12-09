@@ -1,0 +1,330 @@
+{
+  "latest_selected_tests": {
+    "backend": 225,
+    "worker": 85,
+    "admin": 8,
+    "python_face": 72,
+    "python_pad": 35,
+    "supervised_postgresql": 36
+  },
+  "total_latest_selected_tests": 461,
+  "latest_selected_failures": 0,
+  "real_model_reports": {
+    "att-baseline-final": {
+      "images": 400,
+      "subjects": 40,
+      "subjects_per_split": {
+        "calibration": 20,
+        "test": 20
+      },
+      "pair_counts": {
+        "calibration": {
+          "genuine": 900,
+          "impostor": 19000
+        },
+        "test": {
+          "genuine": 900,
+          "impostor": 19000
+        }
+      },
+      "detection_success": {
+        "k": 400,
+        "n": 400,
+        "rate": 1.0,
+        "ci95": [
+          0.9904873594003194,
+          1.0
+        ]
+      },
+      "acquisition_failure": {
+        "k": 389,
+        "n": 400,
+        "rate": 0.9725,
+        "ci95": [
+          0.951434030711826,
+          0.984576523921476
+        ]
+      },
+      "acquisition_reasons": {
+        "FACE_SIZE_OR_CROP": 389,
+        "PASS": 11
+      },
+      "baseline_test": {
+        "threshold": 0.6,
+        "genuine_attempts": 900,
+        "impostor_attempts": 19000,
+        "genuine_scored": 3,
+        "impostor_scored": 42,
+        "fmr": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.08380161250916197
+          ]
+        },
+        "fnmr": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "tar": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "acquisition_failure": {
+          "k": 19855,
+          "n": 19900,
+          "rate": 0.9977386934673367,
+          "ci95": [
+            0.9969757734769087,
+            0.9983094783912532
+          ]
+        },
+        "operational_genuine_rejection": {
+          "k": 897,
+          "n": 900,
+          "rate": 0.9966666666666667,
+          "ci95": [
+            0.9902456136265191,
+            0.9988657527898973
+          ]
+        },
+        "operational_impostor_acceptance": {
+          "k": 0,
+          "n": 19000,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.00020214860136489457
+          ]
+        }
+      },
+      "calibrated_test": {
+        "0.01": {
+          "status": "INSUFFICIENT_CALIBRATION_SCORES"
+        },
+        "0.001": {
+          "status": "INSUFFICIENT_CALIBRATION_SCORES"
+        }
+      },
+      "latency": {
+        "detection_feature": {
+          "n": 400,
+          "p50_ms": 0.5749310075771064,
+          "p95_ms": 0.8105118518869846
+        },
+        "cosine_match": {
+          "n": 45,
+          "p50_ms": 0.0016200065147131681,
+          "p95_ms": 0.008581596193835134
+        }
+      },
+      "test_adequacy": {
+        "scored_genuine_minimum_300": false,
+        "scored_impostor_minimum_3000": false,
+        "note": "Descriptive EER/FMR/FNMR can be computed below these minima but cannot support release claims"
+      }
+    },
+    "fei-baseline-final": {
+      "images": 700,
+      "subjects": 50,
+      "subjects_per_split": {
+        "calibration": 25,
+        "test": 25
+      },
+      "pair_counts": {
+        "calibration": {
+          "genuine": 2269,
+          "impostor": 5000
+        },
+        "test": {
+          "genuine": 2270,
+          "impostor": 5000
+        }
+      },
+      "detection_success": {
+        "k": 693,
+        "n": 700,
+        "rate": 0.99,
+        "ci95": [
+          0.9795033261166142,
+          0.9951477885660076
+        ]
+      },
+      "acquisition_failure": {
+        "k": 559,
+        "n": 700,
+        "rate": 0.7985714285714286,
+        "ci95": [
+          0.7672667342210583,
+          0.8266168895943004
+        ]
+      },
+      "acquisition_reasons": {
+        "PASS": 141,
+        "BLUR": 532,
+        "LIGHTING": 20,
+        "NO_FACE": 7
+      },
+      "baseline_test": {
+        "threshold": 0.6,
+        "genuine_attempts": 2270,
+        "impostor_attempts": 5000,
+        "genuine_scored": 252,
+        "impostor_scored": 137,
+        "fmr": {
+          "k": 0,
+          "n": 137,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.027276032081430486
+          ]
+        },
+        "fnmr": {
+          "k": 4,
+          "n": 252,
+          "rate": 0.015873015873015872,
+          "ci95": [
+            0.006189471067791771,
+            0.04009541770713772
+          ]
+        },
+        "tar": {
+          "k": 248,
+          "n": 252,
+          "rate": 0.9841269841269841,
+          "ci95": [
+            0.9599045822928622,
+            0.9938105289322081
+          ]
+        },
+        "acquisition_failure": {
+          "k": 6881,
+          "n": 7270,
+          "rate": 0.9464924346629986,
+          "ci95": [
+            0.9410794680987062,
+            0.9514337810212634
+          ]
+        },
+        "operational_genuine_rejection": {
+          "k": 2022,
+          "n": 2270,
+          "rate": 0.8907488986784141,
+          "ci95": [
+            0.8772494373970049,
+            0.9029280384658697
+          ]
+        },
+        "operational_impostor_acceptance": {
+          "k": 0,
+          "n": 5000,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.000767730137580694
+          ]
+        }
+      },
+      "calibrated_test": {
+        "0.01": {
+          "threshold": 0.3786922820031578,
+          "genuine_attempts": 2270,
+          "impostor_attempts": 5000,
+          "genuine_scored": 252,
+          "impostor_scored": 137,
+          "fmr": {
+            "k": 0,
+            "n": 137,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.027276032081430486
+            ]
+          },
+          "fnmr": {
+            "k": 0,
+            "n": 252,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.015015540865910781
+            ]
+          },
+          "tar": {
+            "k": 252,
+            "n": 252,
+            "rate": 1.0,
+            "ci95": [
+              0.9849844591340893,
+              1.0
+            ]
+          },
+          "acquisition_failure": {
+            "k": 6881,
+            "n": 7270,
+            "rate": 0.9464924346629986,
+            "ci95": [
+              0.9410794680987062,
+              0.9514337810212634
+            ]
+          },
+          "operational_genuine_rejection": {
+            "k": 2018,
+            "n": 2270,
+            "rate": 0.8889867841409692,
+            "ci95": [
+              0.875400368903776,
+              0.9012588319833922
+            ]
+          },
+          "operational_impostor_acceptance": {
+            "k": 0,
+            "n": 5000,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000767730137580694
+            ]
+          }
+        },
+        "0.001": {
+          "status": "INSUFFICIENT_CALIBRATION_SCORES"
+        }
+      },
+      "latency": {
+        "detection_feature": {
+          "n": 700,
+          "p50_ms": 6.6592155053513125,
+          "p95_ms": 11.130528803914782
+        },
+        "cosine_match": {
+          "n": 798,
+          "p50_ms": 0.0012210075510665774,
+          "p95_ms": 0.001977594365598634
+        }
+      },
+      "test_adequacy": {
+        "scored_genuine_minimum_300": false,
+        "scored_impostor_minimum_3000": false,
+        "note": "Descriptive EER/FMR/FNMR can be computed below these minima but cannot support release claims"
+      }
+    }
+  },
+  "pad_accuracy": "BLOCKED_DATA_NOT_MEASURED",
+  "paper_fnmr_26_84_comparison": "NOT_COMPARABLE",
+  "project_migration_applied": false,
+  "policy_user_authorized": "supervised initial enrollment, no Daily, ARRIVED One-Scan"
+}

@@ -35,6 +35,8 @@ afterEach(() => { act(() => jest.runOnlyPendingTimers()); jest.useRealTimers(); 
 it('camera permission denied: explains, opens no backend session', async () => {
   ImagePicker.requestCameraPermissionsAsync.mockResolvedValue({ granted: false });
   const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByRole('checkbox')).toHaveAccessibilityState({ checked: false }));
+  fireEvent.press(ui.getByRole('checkbox'));
   await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
   fireEvent.press(ui.getByText('Chụp khuôn mặt'));
   await waitFor(() => expect(ui.getByText(/Cần quyền camera/)).toBeTruthy());
@@ -45,6 +47,8 @@ it('cancel while the permission dialog is open: leaves and never creates a sessi
   let grant;
   ImagePicker.requestCameraPermissionsAsync.mockReturnValue(new Promise(resolve => { grant = resolve; }));
   const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByRole('checkbox')).toHaveAccessibilityState({ checked: false }));
+  fireEvent.press(ui.getByRole('checkbox'));
   await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
   fireEvent.press(ui.getByText('Chụp khuôn mặt'));
   fireEvent.press(ui.getByLabelText('Quay lại và hủy xác thực'));
@@ -60,6 +64,9 @@ it('status API error is shown as an error with retry, never as "not enrolled"', 
   expect(ui.queryByText(/Chưa có mẫu khuôn mặt/)).toBeNull();
   expect(ui.getByText('Chụp ảnh — chưa sẵn sàng')).toBeDisabled();
   fireEvent.press(ui.getByText('Kiểm tra lại trạng thái'));
+  await waitFor(() => expect(ui.getByText('Chụp ảnh — chưa sẵn sàng')).toBeDisabled());
+  expect(ui.getByRole('checkbox')).toHaveAccessibilityState({ checked: false });
+  fireEvent.press(ui.getByRole('checkbox'));
   await waitFor(() => expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled());
 });
 
@@ -129,4 +136,37 @@ it('after order face capture shows one submit action and removes the camera star
   expect(apiClient.post.mock.calls.filter(([url]) => url.endsWith('/capture'))).toHaveLength(0);
   fireEvent.press(ui.getByText('Gửi ảnh để xác thực'));
   await waitFor(() => expect(apiClient.post).toHaveBeenCalledWith('/workers/me/face/sessions/session-1/capture', expect.anything(), expect.anything()));
+});
+
+// Consent is a user action on every enrollment screen, even when stored consent exists.
+it('does not request camera or create a session before explicit enrollment consent', async () => {
+  const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByRole('checkbox')).toHaveAccessibilityState({ checked: false }));
+  const capture = ui.getByText('Chụp ảnh — chưa sẵn sàng');
+  expect(capture).toBeDisabled();
+  fireEvent.press(capture);
+  expect(ImagePicker.requestCameraPermissionsAsync).not.toHaveBeenCalled();
+  expect(sessionPosts()).toHaveLength(0);
+  fireEvent.press(ui.getByRole('checkbox'));
+  expect(ui.getByText('Chụp khuôn mặt')).toBeEnabled();
+  fireEvent.press(ui.getByText('Cần cấp lại đăng ký?'));
+  expect(ui.getByRole('checkbox')).toHaveAccessibilityState({ checked: false });
+});
+
+it('pending supervised enrollment is not verified and offers no new capture', async () => {
+  apiClient.get.mockResolvedValue({ ...ready, enrollmentStatus: 'PENDING_IDENTITY_REVIEW', canEnroll: false, trusted: false, canVerifyOrder: false, blockers: ['INITIAL_IDENTITY_REVIEW_REQUIRED'] });
+  const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByText('CHỜ ĐỐI CHIẾU DANH TÍNH')).toBeTruthy());
+  expect(ui.queryByText('Chụp khuôn mặt')).toBeNull();
+  expect(ui.getByText(/Mẫu này chưa được dùng để xác thực theo đơn/)).toBeTruthy();
+  expect(apiClient.post).not.toHaveBeenCalled();
+  apiClient.get.mockResolvedValue({ ...ready, enrollmentStatus: 'ENROLLED', canEnroll: false, trusted: true });
+  fireEvent.press(ui.getByText('Kiểm tra kết quả đối chiếu'));
+  await waitFor(() => expect(ui.getByText('✓ ĐÃ ĐĂNG KÝ')).toBeTruthy());
+});
+it('expired supervision asks for deletion and a new supervised enrollment', async () => {
+  apiClient.get.mockResolvedValue({ ...ready, enrollmentStatus: 'PENDING_IDENTITY_REVIEW', canEnroll: false, reviewWindowExpired: true, blockers: ['INITIAL_IDENTITY_REVIEW_REQUIRED'] });
+  const ui = render(<FaceScreen />);
+  await waitFor(() => expect(ui.getByText(/Lượt đăng ký đã hết thời gian đối chiếu/)).toBeTruthy());
+  expect(ui.queryByText('Chụp khuôn mặt')).toBeNull();
 });

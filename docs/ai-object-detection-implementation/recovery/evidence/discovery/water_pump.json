@@ -1,0 +1,51 @@
+{
+  "className": "water_pump",
+  "query": "water pump",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Pump",
+      "url": "https://universe.roboflow.com/nozomi-yonesaki/pump-s4hpm",
+      "type": "object-detection",
+      "classes": [
+        "Pump"
+      ],
+      "classCount": 1,
+      "images": 161,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Pump",
+      "url": "https://universe.roboflow.com/ian-wan/pump-ldb99",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "1",
+        "2"
+      ],
+      "classCount": 3,
+      "images": 239,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "pump",
+      "url": "https://universe.roboflow.com/amir-gazi-omd1r/pump-p6dbo",
+      "type": "object-detection",
+      "classes": [
+        "Concrete_pump_truck",
+        "p"
+      ],
+      "classCount": 2,
+      "images": 3613,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

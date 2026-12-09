@@ -1,0 +1,50 @@
+{
+  "className": "dehumidifier",
+  "query": "dehumidifier",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "face-detection",
+      "url": "https://universe.roboflow.com/wayupuk-sommuang/face-detection-vswnd",
+      "type": "object-detection",
+      "classes": [
+        "face"
+      ],
+      "classCount": 1,
+      "images": 5662,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 15
+    },
+    {
+      "name": "none_od",
+      "url": "https://universe.roboflow.com/objectdetection-q3o0b/none_od",
+      "type": "object-detection",
+      "classes": [
+        "Boots-Cig-sunglass",
+        "cig",
+        "sunglass"
+      ],
+      "classCount": 3,
+      "images": 45,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "rectangle",
+      "url": "https://universe.roboflow.com/pbddt/rectangle-zlabt",
+      "type": "object-detection",
+      "classes": [
+        "rectangle"
+      ],
+      "classCount": 1,
+      "images": 35,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

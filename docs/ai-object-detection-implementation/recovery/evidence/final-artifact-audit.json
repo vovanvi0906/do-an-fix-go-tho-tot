@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "manifestVersion": "3cc17b298f43ab9e272b771e3a01853f9b0223fab98e0d1a4de5ce57e6b58789",
+  "imagesChecked": 206,
+  "orientationIssues": [],
+  "exportedPins": "PASS",
+  "crossSplitLeakage": "PASS",
+  "failedReleaseRejected": "PASS"
+}

@@ -1,0 +1,22 @@
+# Task checklist
+
+- [x] Đọc audit và34 evidence artifacts, verify hashes/source snapshot.
+- [x] Sửa OrderAfterMediaService test wiring, chạy6 capture cases và regressions.
+- [x] Consent default/reset false; không camera/session trước affirmative action.
+- [x] Trình bày assurance options; user chọn supervised initial enrollment.
+- [x] Implement pending/trusted policy layer, Admin review/capture binding, SQL defense, Worker/Admin UI.
+- [x] Giữ no-Daily và ARRIVED One-Scan, one-use worker/order-bound proof.
+- [x] Chặn experimental proof carryover khi policy không cho experimental; không đổi PAD approval.
+- [x] Survey key/rotation/retention/deletion; test old-key/missing-key behavior trong DB riêng.
+- [x] ORL/FEI official research data, manifests, identity split, duplicate/leakage screen.
+- [x] Real YuNet/SFace baselines: scores/outcomes/distributions/ROC/EER/TAR/CI/latency, acquisition tách matcher.
+- [x] Freeze calibration thresholds trước test; không triển khai candidate.
+- [x] Tìm official PAD sources, không vượt EULA/access; blockers + participant consent collection protocol.
+- [x] PAD evaluator + authorization/leakage/denominator tests; unauthorized template rejected.
+- [x] Supervised PostgreSQL/Nest/proof/BEFORE/start/concurrency/rollback/expiry/revoke integration.
+- [x] Checkpoint sau các nhóm task, evidence index, handover và final integrity.
+- [ ] PAD accuracy trial APCER/BPCER/ACER thật: BLOCKED_DATA, chưa có grant/data đủ.
+- [ ] Physical Worker camera/PAD/device E2E: NOT_VERIFIED, cần consent/device QA.
+- [ ] Project DB migration/deployment: chưa thực hiện theo giới hạn user.
+- [ ] In-domain FixGo dataset và tái lập metric26,84%: chưa đủ provenance/consent.
+- [ ] Full KMS/rotation/purge/backup-deletion rollout: ngoài phần survey, cần policy/implementation tiếp.

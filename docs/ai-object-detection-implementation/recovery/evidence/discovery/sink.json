@@ -1,0 +1,69 @@
+{
+  "className": "sink",
+  "query": "sink",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Sink",
+      "url": "https://universe.roboflow.com/mukeshkumar-r-s-workspace/sink-lw6us",
+      "type": "object-detection",
+      "classes": [
+        "hand",
+        "sink"
+      ],
+      "classCount": 2,
+      "images": 1388,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Sink",
+      "url": "https://universe.roboflow.com/duo/sink-b4uws",
+      "type": "object-detection",
+      "classes": [
+        "backpack",
+        "bed",
+        "bottle",
+        "bowl",
+        "cell phone",
+        "chair",
+        "cup",
+        "diningtable",
+        "fork",
+        "handbag",
+        "knife",
+        "person",
+        "refrigerator",
+        "sink",
+        "sofa",
+        "spoon",
+        "toilet",
+        "toothbrush",
+        "umbrella",
+        "wine glass"
+      ],
+      "classCount": 20,
+      "images": 115,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "sink",
+      "url": "https://universe.roboflow.com/cups-yjhli/sink-hhipp",
+      "type": "object-detection",
+      "classes": [
+        "sink",
+        "0"
+      ],
+      "classCount": 2,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

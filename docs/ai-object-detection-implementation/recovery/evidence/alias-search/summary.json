@@ -1,0 +1,805 @@
+[
+  {
+    "className": "dehumidifier",
+    "query": "dehumidifier appliance",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "appliance",
+        "url": "https://universe.roboflow.com/furniture-pp9ke/appliance-hnlxr",
+        "type": "object-detection",
+        "classes": [
+          "bed",
+          "chair",
+          "refrigerator",
+          "table",
+          "tv",
+          "washing_machine"
+        ],
+        "classCount": 6,
+        "images": 441,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Appliance",
+        "url": "https://universe.roboflow.com/project-b0wgj/appliance-eapen",
+        "type": "object-detection",
+        "classes": [
+          "air conditioner",
+          "drum washing machine",
+          "washing machine"
+        ],
+        "classCount": 3,
+        "images": 1170,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "appliance",
+        "url": "https://universe.roboflow.com/work-qajsv/appliance-qngfn",
+        "type": "object-detection",
+        "classes": [
+          "microwave",
+          "refrigerator",
+          "tvmonitor"
+        ],
+        "classCount": 3,
+        "images": 6081,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "emergency_light",
+    "query": "emergency lamp",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "lamp",
+        "url": "https://universe.roboflow.com/ming-zhang-jvzde/lamp-7wuqa",
+        "type": "object-detection",
+        "classes": [
+          "oil lamp",
+          "reading lamp",
+          "street lamp",
+          "table lamp"
+        ],
+        "classCount": 4,
+        "images": 116,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "lamp",
+        "url": "https://universe.roboflow.com/lamp1/lamp-jmkjf",
+        "type": "object-detection",
+        "classes": [
+          "lamp"
+        ],
+        "classCount": 1,
+        "images": 34,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "LAMP",
+        "url": "https://universe.roboflow.com/guillermo-nicolas-rodriguez-jkku0/lamp-wtgng",
+        "type": "object-detection",
+        "classes": [
+          "0"
+        ],
+        "classCount": 1,
+        "images": 184,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "float_valve",
+    "query": "water float valve",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "valve",
+        "url": "https://universe.roboflow.com/kmd-0u5yp/valve-mo95u",
+        "type": "object-detection",
+        "classes": [
+          "closed valve",
+          "opened valve"
+        ],
+        "classCount": 2,
+        "images": 374,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "float",
+        "url": "https://universe.roboflow.com/dx33/float-qer9y",
+        "type": "object-detection",
+        "classes": [
+          "cap",
+          "screw",
+          "float"
+        ],
+        "classCount": 3,
+        "images": 1858,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "float",
+        "url": "https://universe.roboflow.com/xiangs-workspace-tbc6f/float-nqyr1",
+        "type": "object-detection",
+        "classes": [
+          "float"
+        ],
+        "classCount": 1,
+        "images": 267,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      }
+    ]
+  },
+  {
+    "className": "hedge",
+    "query": "garden hedge shrub",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Hedge",
+        "url": "https://universe.roboflow.com/yolov8-0tyka/hedge",
+        "type": "object-detection",
+        "classes": [
+          "qlvli",
+          "zhuilvli",
+          "zlvli"
+        ],
+        "classCount": 3,
+        "images": 1079,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Shrub",
+        "url": "https://universe.roboflow.com/hazwan/shrub-u65tl",
+        "type": "object-detection",
+        "classes": [
+          "shrub"
+        ],
+        "classCount": 1,
+        "images": 424,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "garden",
+        "url": "https://universe.roboflow.com/calogerogiglio098-gmail-com/garden",
+        "type": "object-detection",
+        "classes": [
+          "empty",
+          "plant",
+          "filled",
+          "half_potted",
+          "potted"
+        ],
+        "classCount": 5,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "inverter",
+    "query": "solar inverter",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "solar",
+        "url": "https://universe.roboflow.com/hasan-aybyk/solar-rwcsu",
+        "type": "object-detection",
+        "classes": [
+          "panel",
+          "BakimGereken",
+          "Saglam",
+          "bird_drop",
+          "cracked",
+          "dusty"
+        ],
+        "classCount": 6,
+        "images": 2813,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      },
+      {
+        "name": "solar ",
+        "url": "https://universe.roboflow.com/fyp-vbq9y/solar-6svfs",
+        "type": "object-detection",
+        "classes": [
+          "solar-panel"
+        ],
+        "classCount": 1,
+        "images": 628,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "solar",
+        "url": "https://universe.roboflow.com/solar-i3nim/solar-jsetl",
+        "type": "object-detection",
+        "classes": [
+          "panel"
+        ],
+        "classCount": 1,
+        "images": 98,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      }
+    ]
+  },
+  {
+    "className": "irrigation_sprinkler",
+    "query": "lawn sprinkler",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "lawn",
+        "url": "https://universe.roboflow.com/kmitl-r9ttd/lawn-mczja",
+        "type": "object-detection",
+        "classes": [
+          "chair",
+          "dog",
+          "human",
+          "pole",
+          "rock",
+          "trash",
+          "tree",
+          "bush",
+          "sprinkler"
+        ],
+        "classCount": 9,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 13
+      },
+      {
+        "name": "sprinkler",
+        "url": "https://universe.roboflow.com/redball-detection-tuopm/sprinkler-ljnbu",
+        "type": "object-detection",
+        "classes": [
+          "fire sprkinler"
+        ],
+        "classCount": 1,
+        "images": 131,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "lawn",
+        "url": "https://universe.roboflow.com/michael-ringer/lawn-k1yxg",
+        "type": "object-detection",
+        "classes": [
+          "lawn",
+          "yard"
+        ],
+        "classCount": 2,
+        "images": 437,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 7
+      }
+    ]
+  },
+  {
+    "className": "lightning_rod",
+    "query": "lightning protection rod",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Lightning",
+        "url": "https://universe.roboflow.com/stan-labels/lightning-dsvri",
+        "type": "object-detection",
+        "classes": [
+          "lightning"
+        ],
+        "classCount": 1,
+        "images": 75,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "lightning",
+        "url": "https://universe.roboflow.com/muhammads-workspace-j3irj/lightning-rv52c",
+        "type": "object-detection",
+        "classes": [
+          "lightning"
+        ],
+        "classCount": 1,
+        "images": 235,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "lightning",
+        "url": "https://universe.roboflow.com/plant-disease-kzltw/lightning-ljswy",
+        "type": "object-detection",
+        "classes": [
+          "vehicles"
+        ],
+        "classCount": 1,
+        "images": 62,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "outdoor_light",
+    "query": "streetlight outdoor lamp",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "streetlight",
+        "url": "https://universe.roboflow.com/viswaa/streetlight-ixyni",
+        "type": "object-detection",
+        "classes": [
+          "street-light",
+          "street_light(condition_not_ok)",
+          "street_light(condition_ok)"
+        ],
+        "classCount": 3,
+        "images": 48,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "StreetLight",
+        "url": "https://universe.roboflow.com/chen-chen-mvuwh/streetlight",
+        "type": "object-detection",
+        "classes": [
+          "streetlight"
+        ],
+        "classCount": 1,
+        "images": 729,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "streetLight",
+        "url": "https://universe.roboflow.com/gb-edrki/streetlight-igcyd",
+        "type": "object-detection",
+        "classes": [
+          "light_off",
+          "light_on"
+        ],
+        "classCount": 2,
+        "images": 51,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      }
+    ]
+  },
+  {
+    "className": "range_hood",
+    "query": "cooker hood exhaust",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+        "type": "object-detection",
+        "classes": [
+          "cooker"
+        ],
+        "classCount": 1,
+        "images": 606,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "exhaust",
+        "url": "https://universe.roboflow.com/exhaust-detection/exhaust",
+        "type": "object-detection",
+        "classes": [
+          "motor",
+          "Knalpot Tidak Standar",
+          "KnalpotStandar",
+          "knalpot standar",
+          "knalpot tidak standar"
+        ],
+        "classCount": 5,
+        "images": 98,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      },
+      {
+        "name": "cooker",
+        "url": "https://universe.roboflow.com/object-detector/cooker",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "pot"
+        ],
+        "classCount": 2,
+        "images": 2358,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 5
+      }
+    ]
+  },
+  {
+    "className": "septic_tank",
+    "query": "septic tank cover",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Cover",
+        "url": "https://universe.roboflow.com/safety-detection-rawzd/cover-nx1fa",
+        "type": "object-detection",
+        "classes": [
+          "Br",
+          "BrKn",
+          "HtKnv",
+          "Htm",
+          "Kng"
+        ],
+        "classCount": 5,
+        "images": 1900,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 10
+      },
+      {
+        "name": "cover",
+        "url": "https://universe.roboflow.com/object-detection-project-pjwab/cover-s2j6p",
+        "type": "object-detection",
+        "classes": [
+          "cover"
+        ],
+        "classCount": 1,
+        "images": 52,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "cover",
+        "url": "https://universe.roboflow.com/syc-dhufl/cover-zgamm",
+        "type": "object-detection",
+        "classes": [
+          "cover"
+        ],
+        "classCount": 1,
+        "images": 734,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 3
+      }
+    ]
+  },
+  {
+    "className": "tumble_dryer",
+    "query": "clothes dryer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "dryer",
+        "url": "https://universe.roboflow.com/yolov8-rpyw9/dryer-ozu2l",
+        "type": "object-detection",
+        "classes": [
+          "apple",
+          "backpack",
+          "banana",
+          "bear",
+          "bed",
+          "bench",
+          "bicycle",
+          "bird",
+          "boat",
+          "book",
+          "bottle",
+          "bowl",
+          "broccoli",
+          "bus",
+          "cake",
+          "car",
+          "carrot",
+          "cat",
+          "chair",
+          "clock"
+        ],
+        "classCount": 83,
+        "images": 234,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Hair Dryer",
+        "url": "https://universe.roboflow.com/ssafy-ab11i/hair-dryer",
+        "type": "object-detection",
+        "classes": [
+          "hair dryer"
+        ],
+        "classCount": 1,
+        "images": 86,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 5
+      },
+      {
+        "name": "clothes",
+        "url": "https://universe.roboflow.com/sookmyung-women-university/clothes-r5t9d",
+        "type": "object-detection",
+        "classes": [
+          "short-pants"
+        ],
+        "classCount": 1,
+        "images": 99,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "ups",
+    "query": "uninterruptible power supply",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "Power Supply",
+        "url": "https://universe.roboflow.com/adamson-university-w02nl/power-supply",
+        "type": "object-detection",
+        "classes": [
+          "DC"
+        ],
+        "classCount": 1,
+        "images": 50,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      },
+      {
+        "name": "Power Supply",
+        "url": "https://universe.roboflow.com/mario-myhoa/power-supply-ajp3i",
+        "type": "object-detection",
+        "classes": [
+          "0",
+          "Power-Supply"
+        ],
+        "classCount": 2,
+        "images": 5624,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 4
+      },
+      {
+        "name": "Power Supply dataset",
+        "url": "https://universe.roboflow.com/xla-e62si/power-supply-dataset",
+        "type": "object-detection",
+        "classes": [
+          "Nguon"
+        ],
+        "classCount": 1,
+        "images": 475,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": null
+      }
+    ]
+  },
+  {
+    "className": "vegetable_garden",
+    "query": "vegetable garden bed",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "garden",
+        "url": "https://universe.roboflow.com/calogerogiglio098-gmail-com/garden",
+        "type": "object-detection",
+        "classes": [
+          "empty",
+          "plant",
+          "filled",
+          "half_potted",
+          "potted"
+        ],
+        "classCount": 5,
+        "images": 1000,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "Garden",
+        "url": "https://universe.roboflow.com/tree-aqsdr/garden-ol10r",
+        "type": "object-detection",
+        "classes": [
+          "1_Tree",
+          "2_Tree",
+          "3_Tree",
+          "4_Tree",
+          "5_Tree",
+          "tree-i6kp"
+        ],
+        "classCount": 6,
+        "images": 62,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 2
+      },
+      {
+        "name": "GARDEN",
+        "url": "https://universe.roboflow.com/floorplan-j9qni/garden-po3vf",
+        "type": "object-detection",
+        "classes": [
+          "Garden"
+        ],
+        "classCount": 1,
+        "images": 276,
+        "description": null,
+        "license": null,
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "voltage_stabilizer",
+    "query": "voltage regulator stabilizer",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "regulator",
+        "url": "https://universe.roboflow.com/1221-rdyxw/regulator-fephn",
+        "type": "object-detection",
+        "classes": [
+          "boiler",
+          "gas stove",
+          "ball valve",
+          "c-burner",
+          "fuse cock",
+          "lpg cylinder",
+          "regulator"
+        ],
+        "classCount": 7,
+        "images": 34,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "regulator",
+        "url": "https://universe.roboflow.com/1108/regulator-dxcxf",
+        "type": "object-detection",
+        "classes": [
+          "regulator"
+        ],
+        "classCount": 1,
+        "images": 27,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      },
+      {
+        "name": "regulator",
+        "url": "https://universe.roboflow.com/1111-iq4b9/regulator-gdspi",
+        "type": "object-detection",
+        "classes": [
+          "regulator"
+        ],
+        "classCount": 1,
+        "images": 28,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  },
+  {
+    "className": "electrical_wire",
+    "query": "insulated cable wire",
+    "filter": "object-detection",
+    "httpStatus": 200,
+    "status": "RESULTS",
+    "candidates": [
+      {
+        "name": "WIRE",
+        "url": "https://universe.roboflow.com/waire/wire-mfkfe",
+        "type": "object-detection",
+        "classes": [
+          "break",
+          "loose"
+        ],
+        "classCount": 2,
+        "images": 1413,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 9
+      },
+      {
+        "name": "insulated-glove",
+        "url": "https://universe.roboflow.com/project-ezw8u/insulated-glove",
+        "type": "object-detection",
+        "classes": [
+          "insulated-glove"
+        ],
+        "classCount": 1,
+        "images": 54,
+        "description": null,
+        "license": "Public Domain",
+        "latestVersion": 1
+      },
+      {
+        "name": "Insulated shoes",
+        "url": "https://universe.roboflow.com/max-n0nbr/insulated-shoes",
+        "type": "object-detection",
+        "classes": [
+          "Insulated-shoes"
+        ],
+        "classCount": 1,
+        "images": 103,
+        "description": null,
+        "license": "CC BY 4.0",
+        "latestVersion": 1
+      }
+    ]
+  }
+]

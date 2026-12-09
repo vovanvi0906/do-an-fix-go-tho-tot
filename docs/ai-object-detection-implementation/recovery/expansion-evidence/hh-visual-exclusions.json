@@ -1,0 +1,55 @@
+{
+  "hhAirConditionerExclusions": [
+    "idefwh1td5",
+    "ndl5cstu",
+    "r9gj9ipw",
+    "uxmcnu9y",
+    "iarhb5bn",
+    "ndu2dzxk",
+    "j597oulik7",
+    "odiyogwn",
+    "raiunn7i",
+    "z5fz5x5avn",
+    "iyxhp4cq"
+  ],
+  "hhNegExclusions": [
+    "51ioC-jrRmL",
+    "61PTc5P5SHL"
+  ],
+  "note": "Excluded portable evaporative air coolers, multi-unit diagrams with unlabeled AC units, and 2 negative images showing faucet/sink",
+  "hhAirConditionerExcludedStems": [
+    "idefwh1td5_jpg.rf.e28c4255c5beb4ad5cfb69ef60f3f90d",
+    "j597oulik7_jpg.rf.acaab49b56c67f56c0fe98fed7b7a1c9",
+    "ndl5cstu_jpg.rf.448cd37ddfafc5479e6a240e9595e4be",
+    "odiyogwn_jpg.rf.9bfd8138245c1533aabb466fd636ed62",
+    "r9gj9ipw_jpg.rf.8f846b9888f3e0b40ca99bfd73efe3a3",
+    "raiunn7i_jpg.rf.0e0014172f5f5318f4483a77c4a437bd",
+    "uxmcnu9y_jpg.rf.97b33cf7d4aacaf92075145ecb255b76",
+    "vn-11134103-22080-3bu52wlwf9fv56_jpg.rf.d7dec5e85941711fcf70cc8e7dfe09f2",
+    "vn-11134103-7qukw-lgx9v99rjl6b63_jpg.rf.2e76e988e344286a235c9fbf922ec86c",
+    "vn-11134103-7qukw-lhlirxeqcgp1c3_png.rf.0c7f423dc636ee87eada8e4383e4b12c",
+    "vn-11134103-7qukw-li2ytk91pgb6e3_jpg.rf.002e7344ec1bd9344d05ffb9ef7d7ce3",
+    "vn-11134103-7r98o-lnqxiapaub9648_jpg.rf.13ebe7be023fe9edf41c4913ccd7377a",
+    "yp5yrhzu_jpg.rf.2ba1467ad2b933763abd64f9fe72539f",
+    "z5fz5x5avn_jpg.rf.76bbf26547680f44df0399112ffb6c72",
+    "iarhb5bn_jpg.rf.39b6662115ab5a2c3b5ce50661ecbaa8",
+    "ndu2dzxk_jpg.rf.4f40870aa18f423cc8f4e9f192d89bbb",
+    "vn-11134103-7qukw-lhvvm8muxry94f_jpg.rf.ecd444957893105562e4040fc6433313",
+    "vn-11134103-7qukw-lk0ogaujbjjo7e_jpg.rf.f29369ba2312734e66d54bd3e9b34a00",
+    "iyxhp4cq_jpg.rf.fe2856d95026d75e206333c8e6959447",
+    "vn-11134103-7qukw-lgx9v78sidirf5_jpg.rf.6783ff5ce56a79ce289d04749b810287"
+  ],
+  "hhBlenderExcludedStems": [
+    "5n0n5htq_jpg.rf.9252fdba021b25dca4f456b377f4356f",
+    "IMG_3609_JPG.rf.8321d0b2c8343ecaed3b37ea81ed4a65",
+    "IMG_3616_JPG.rf.b9a18def545112ddcb94a6e1be1a6d80",
+    "IMG_3618_JPG.rf.7104a26d0c6f38b940e3a7e5539cd2e6",
+    "IMG_3620_JPG.rf.a67691db82a9cf7e2ca4acc118d93a49",
+    "IMG_3628_JPG.rf.864b66ce612b0affb01938188d5b6dd2",
+    "hnqgp3ga_jpg.rf.214422f6271cfc113f33bd0183912fbc",
+    "toxyn7f4s0_jpg.rf.73cbe6aa37e96ad40bcc5e94c6e270d9",
+    "IMG_3613_JPG.rf.b07401b4bcad43bee1e98c6d5d41434a",
+    "IMG_3624_JPG.rf.541f625538a766104c87efdb488b04f3",
+    "IMG_3627_JPG.rf.99893add89b0c96adf942bcdc509c7c3"
+  ]
+}

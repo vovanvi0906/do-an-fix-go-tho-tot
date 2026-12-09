@@ -1,0 +1,55 @@
+{
+  "className": "electrical_panel",
+  "query": "electrical panel",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Electrical Panel",
+      "url": "https://universe.roboflow.com/bejganas-workspace-atnft/electrical-panel-nby3v",
+      "type": "object-detection",
+      "classes": [
+        "Circuit breaker",
+        "rcd"
+      ],
+      "classCount": 2,
+      "images": 211,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Electrical Panel",
+      "url": "https://universe.roboflow.com/testing-oezri/electrical-panel",
+      "type": "object-detection",
+      "classes": [
+        "1ph",
+        "3ph",
+        "Type",
+        "rcd"
+      ],
+      "classCount": 4,
+      "images": 49,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Electrical panel",
+      "url": "https://universe.roboflow.com/aiadc/electrical-panel-ylezn",
+      "type": "object-detection",
+      "classes": [
+        "Breaker",
+        "Breakers-and-hotspot",
+        "hotspot",
+        "hotspot and loose connection"
+      ],
+      "classCount": 4,
+      "images": 35,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

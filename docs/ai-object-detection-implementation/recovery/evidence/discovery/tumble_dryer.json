@@ -1,0 +1,67 @@
+{
+  "className": "tumble_dryer",
+  "query": "tumble dryer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "dryer",
+      "url": "https://universe.roboflow.com/yolov8-rpyw9/dryer-ozu2l",
+      "type": "object-detection",
+      "classes": [
+        "apple",
+        "backpack",
+        "banana",
+        "bear",
+        "bed",
+        "bench",
+        "bicycle",
+        "bird",
+        "boat",
+        "book",
+        "bottle",
+        "bowl",
+        "broccoli",
+        "bus",
+        "cake",
+        "car",
+        "carrot",
+        "cat",
+        "chair",
+        "clock"
+      ],
+      "classCount": 83,
+      "images": 234,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Hair Dryer",
+      "url": "https://universe.roboflow.com/ssafy-ab11i/hair-dryer",
+      "type": "object-detection",
+      "classes": [
+        "hair dryer"
+      ],
+      "classCount": 1,
+      "images": 86,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": 5
+    },
+    {
+      "name": "Trolley Dryer Identification",
+      "url": "https://universe.roboflow.com/rhizoma/trolley-dryer-identification",
+      "type": "object-detection",
+      "classes": [
+        "PlateDryer"
+      ],
+      "classCount": 1,
+      "images": 89,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

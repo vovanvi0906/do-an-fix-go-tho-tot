@@ -1,0 +1,28 @@
+
+> customer-app@1.0.0 test:ci
+> jest --runInBand --watch=false --runTestsByPath src/components/diagnosis/DetectionPreview.test.jsx src/components/diagnosis/DiagnosisChoices.test.jsx __tests__/objectRecognitionFlow.test.jsx src/services/api/aiService.test.js
+
+PASS src/services/api/aiService.test.js
+PASS src/components/diagnosis/DiagnosisChoices.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS __tests__/objectRecognitionFlow.test.jsx
+  ● Console
+
+    console.log
+      🌐 [API Client] Đã khởi tạo kết nối Base URL: http://localhost:3000/api (Platform: ios)
+
+      at Object.log (src/services/api/apiClient.js:9:9)
+
+PASS src/components/diagnosis/DetectionPreview.test.jsx
+
+Test Suites: 4 passed, 4 total
+Tests:       38 passed, 38 total
+Snapshots:   0 total
+Time:        7.643 s
+Ran all test suites within paths "src/components/diagnosis/DetectionPreview.test.jsx", "src/components/diagnosis/DiagnosisChoices.test.jsx", "__tests__/objectRecognitionFlow.test.jsx", "src/services/api/aiService.test.js".

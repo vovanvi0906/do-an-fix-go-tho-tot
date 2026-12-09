@@ -1,0 +1,27 @@
+{
+  "id": "outlet",
+  "url": "https://universe.roboflow.com/outletv2/outlet-4xvv4",
+  "workspace": "outletv2",
+  "project": "outlet-4xvv4",
+  "datasetVersion": 1,
+  "publishedLicense": "CC BY 4.0",
+  "reportedImageCount": 4668,
+  "annotationType": "Object Detection",
+  "sourceClasses": [
+    "OUTLET"
+  ],
+  "classMapping": {
+    "OUTLET": "power_outlet"
+  },
+  "licenseReviewed": true,
+  "mappingReviewed": true,
+  "annotationCompletenessReviewed": false,
+  "approved": true,
+  "downloadedImageCount": null,
+  "validUniqueImageCount": null,
+  "sourceChecksum": null,
+  "downloadDate": null,
+  "knownAugmentation": "Project count; not11204 historical augmented local images",
+  "status": "APPROVED_FOR_BOUNDED_DOWNLOAD_NOT_TRAINING",
+  "provenanceNotes": "Published project CC BY4.0; version1 and OUTLET class verified by official SDK. Per-image completeness and source rights not yet reviewed."
+}

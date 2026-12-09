@@ -1,0 +1,51 @@
+{
+  "className": "food_mixer",
+  "query": "food mixer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Mixer",
+      "url": "https://universe.roboflow.com/vehicle-cqntc/mixer-u35hb",
+      "type": "object-detection",
+      "classes": [
+        "dumptruck",
+        "mixer"
+      ],
+      "classCount": 2,
+      "images": 738,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Mixer",
+      "url": "https://universe.roboflow.com/hm-sa3o1/mixer-e0wwy",
+      "type": "object-detection",
+      "classes": [
+        "mixer"
+      ],
+      "classCount": 1,
+      "images": 965,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 19
+    },
+    {
+      "name": "mixer",
+      "url": "https://universe.roboflow.com/karthiks-yolo/mixer-kivhh",
+      "type": "object-detection",
+      "classes": [
+        "Datepicker",
+        "accordion",
+        "combobox"
+      ],
+      "classCount": 3,
+      "images": 2693,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

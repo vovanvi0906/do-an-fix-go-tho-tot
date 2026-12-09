@@ -1,0 +1,49 @@
+{
+  "className": "electric_pressure_cooker",
+  "query": "electric pressure cooker",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Pressure cooker",
+      "url": "https://universe.roboflow.com/talov-ccvzx/pressure-cooker",
+      "type": "object-detection",
+      "classes": [
+        "Pressure-cooker"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detector/cooker",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "pot"
+      ],
+      "classCount": 2,
+      "images": 2358,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "cooker",
+      "url": "https://universe.roboflow.com/object-detection-hxeyx/cooker-irpp4",
+      "type": "object-detection",
+      "classes": [
+        "cooker"
+      ],
+      "classCount": 1,
+      "images": 606,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

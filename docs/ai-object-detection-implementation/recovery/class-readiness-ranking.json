@@ -1,0 +1,1630 @@
+{
+  "summary": {
+    "totalConcepts": 76,
+    "selectedTopClasses": [
+      "air_conditioner",
+      "blender",
+      "faucet",
+      "microwave",
+      "power_outlet",
+      "refrigerator",
+      "sink",
+      "toilet",
+      "ceiling_fan",
+      "washing_machine"
+    ],
+    "statusCounts": {
+      "SELECTED_FOR_MULTICLASS_ACQUISITION": 10,
+      "READY_FOR_REVIEW": 31,
+      "ONTOLOGY_AMBIGUOUS": 16,
+      "PARTIAL_DATA": 2,
+      "NO_DATA_FOUND": 13,
+      "ANNOTATION_INCOMPLETE": 4
+    }
+  },
+  "ranking": [
+    {
+      "visualClass": "air_conditioner",
+      "vietnameseName": "Máy lạnh",
+      "englishName": "air conditioner",
+      "relatedTargets": [
+        {
+          "id": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "slug": "may-lanh-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        },
+        {
+          "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "slug": "may-lam-mat-quat-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "lvis": 411,
+        "household_v1": 112,
+        "air_v1_clean": 92
+      },
+      "dedupedCandidatePool": 615,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "blender",
+      "vietnameseName": "Máy xay",
+      "englishName": "blender",
+      "relatedTargets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "lvis": 294,
+        "household_v1": 83,
+        "oi_train": 144,
+        "oi_val": 8,
+        "oi_test": 32
+      },
+      "dedupedCandidatePool": 561,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "faucet",
+      "vietnameseName": "Vòi nước",
+      "englishName": "faucet",
+      "relatedTargets": [
+        {
+          "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+          "slug": "voi-nuoc-voi-sen",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "lvis": 2251,
+        "oi_train": 1159,
+        "oi_val": 40,
+        "oi_test": 96
+      },
+      "dedupedCandidatePool": 3546,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "microwave",
+      "vietnameseName": "Lò vi sóng",
+      "englishName": "microwave",
+      "relatedTargets": [
+        {
+          "id": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "slug": "lo-vi-song",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "coco": 1601,
+        "lvis": 1176,
+        "oi_train": 428,
+        "oi_val": 25,
+        "oi_test": 67
+      },
+      "dedupedCandidatePool": 2149,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "power_outlet",
+      "vietnameseName": "Ổ cắm",
+      "englishName": "power outlet",
+      "relatedTargets": [
+        {
+          "id": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+          "slug": "o-cam-thong-minh-hen-gio",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+          "slug": "bo-sac-xe-dien-o-cam-sac",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "slug": "o-cam-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "lvis": 2110,
+        "outlet_v1_clean": 44,
+        "oi_train": 145,
+        "oi_val": 15,
+        "oi_test": 37
+      },
+      "dedupedCandidatePool": 2351,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "refrigerator",
+      "vietnameseName": "Tủ lạnh",
+      "englishName": "refrigerator",
+      "relatedTargets": [
+        {
+          "id": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+          "slug": "tu-lanh-tu-lanh-side-by-side",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "coco": 2461,
+        "lvis": 1739,
+        "oi_train": 546,
+        "oi_val": 24,
+        "oi_test": 108
+      },
+      "dedupedCandidatePool": 3195,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "sink",
+      "vietnameseName": "Lavabo",
+      "englishName": "sink",
+      "relatedTargets": [
+        {
+          "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+          "slug": "lavabo-chau-rua-bon-rua",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "coco": 4865,
+        "lvis": 2529,
+        "oi_train": 1425,
+        "oi_val": 49,
+        "oi_test": 115
+      },
+      "dedupedCandidatePool": 6504,
+      "licenseVerified": true,
+      "priorStatus": "PARTIAL_DATA",
+      "blocker": "151 reviewed positives support main trial; below 500-image goal, independent evaluation failed; EXPERIMENTAL only"
+    },
+    {
+      "visualClass": "toilet",
+      "vietnameseName": "Bồn cầu",
+      "englishName": "toilet",
+      "relatedTargets": [
+        {
+          "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+          "slug": "bon-cau-ket-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 100,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "coco": 3502,
+        "lvis": 2250,
+        "oi_train": 849,
+        "oi_val": 28,
+        "oi_test": 62
+      },
+      "dedupedCandidatePool": 4459,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "ceiling_fan",
+      "vietnameseName": "Quạt trần",
+      "englishName": "ceiling fan",
+      "relatedTargets": [
+        {
+          "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "slug": "quat-tran-quat-treo-tuong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 99,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "oi_train": 429,
+        "oi_val": 11,
+        "oi_test": 36
+      },
+      "dedupedCandidatePool": 476,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "washing_machine",
+      "vietnameseName": "Máy giặt",
+      "englishName": "washing machine",
+      "relatedTargets": [
+        {
+          "id": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+          "slug": "may-giat-may-giat-say",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 98,
+      "readinessStatus": "SELECTED_FOR_MULTICLASS_ACQUISITION",
+      "verifiedSourceCounts": {
+        "lvis": 62,
+        "oi_train": 302,
+        "oi_val": 22,
+        "oi_test": 74
+      },
+      "dedupedCandidatePool": 460,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "coffee_machine",
+      "vietnameseName": "Máy pha cà phê",
+      "englishName": "coffee machine",
+      "relatedTargets": [
+        {
+          "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "slug": "may-pha-ca-phe-am-sieu-toc",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 85,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "lvis": 279,
+        "oi_train": 220,
+        "oi_val": 20,
+        "oi_test": 53
+      },
+      "dedupedCandidatePool": 572,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "gas_stove",
+      "vietnameseName": "Bếp gas",
+      "englishName": "gas stove",
+      "relatedTargets": [
+        {
+          "id": "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "slug": "bep-gas-bep-gas-am",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 85,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "oi_train": 456,
+        "oi_val": 22,
+        "oi_test": 57
+      },
+      "dedupedCandidatePool": 535,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "light_bulb",
+      "vietnameseName": "Bóng đèn",
+      "englishName": "light bulb",
+      "relatedTargets": [
+        {
+          "id": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "slug": "bong-den-den-led",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 85,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "lvis": 710,
+        "oi_train": 400,
+        "oi_val": 17,
+        "oi_test": 47
+      },
+      "dedupedCandidatePool": 1174,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "oven",
+      "vietnameseName": "Lò nướng",
+      "englishName": "oven",
+      "relatedTargets": [
+        {
+          "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "slug": "lo-nuong-noi-chien-khong-dau",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 85,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "coco": 2992,
+        "lvis": 812,
+        "oi_train": 502,
+        "oi_val": 34,
+        "oi_test": 77
+      },
+      "dedupedCandidatePool": 3622,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "potted_plant",
+      "vietnameseName": "Cây cảnh",
+      "englishName": "potted plant",
+      "relatedTargets": [
+        {
+          "id": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+          "slug": "cay-canh-chau-cay",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 85,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "coco": 4624,
+        "oi_train": 8429,
+        "oi_val": 224,
+        "oi_test": 611
+      },
+      "dedupedCandidatePool": 13888,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "dishwasher",
+      "vietnameseName": "Máy rửa chén",
+      "englishName": "dishwasher",
+      "relatedTargets": [
+        {
+          "id": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "slug": "may-rua-chen-may-rua-bat",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 83,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "lvis": 384,
+        "oi_train": 66,
+        "oi_val": 3,
+        "oi_test": 3
+      },
+      "dedupedCandidatePool": 456,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "electric_kettle",
+      "vietnameseName": "Ấm siêu tốc",
+      "englishName": "electric kettle",
+      "relatedTargets": [
+        {
+          "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "slug": "may-pha-ca-phe-am-sieu-toc",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 75,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {
+        "household_v1": 170,
+        "oi_train": 442,
+        "oi_val": 28,
+        "oi_test": 99
+      },
+      "dedupedCandidatePool": 739,
+      "licenseVerified": true,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "shower_head",
+      "vietnameseName": "Vòi sen",
+      "englishName": "shower head",
+      "relatedTargets": [
+        {
+          "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+          "slug": "voi-nuoc-voi-sen",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 75,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {
+        "lvis": 445,
+        "oi_train": 202,
+        "oi_val": 8,
+        "oi_test": 29
+      },
+      "dedupedCandidatePool": 684,
+      "licenseVerified": true,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "chandelier",
+      "vietnameseName": "Đèn chùm",
+      "englishName": "chandelier",
+      "relatedTargets": [
+        {
+          "id": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+          "slug": "den-trang-tri-den-chum",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 69,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "lvis": 296
+      },
+      "dedupedCandidatePool": 296,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "vacuum_cleaner",
+      "vietnameseName": "Máy hút bụi",
+      "englishName": "vacuum cleaner",
+      "relatedTargets": [
+        {
+          "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "slug": "may-hut-bui-robot-hut-bui",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 69,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "lvis": 48,
+        "household_v1": 250
+      },
+      "dedupedCandidatePool": 298,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "range_hood",
+      "vietnameseName": "Máy hút mùi",
+      "englishName": "range hood",
+      "relatedTargets": [
+        {
+          "id": "42c03e7a-0da1-446a-ae1e-db7783716016",
+          "slug": "may-hut-mui",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 63,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "lvis": 222
+      },
+      "dedupedCandidatePool": 222,
+      "licenseVerified": true,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "iron",
+      "vietnameseName": "Bàn ủi",
+      "englishName": "iron",
+      "relatedTargets": [
+        {
+          "id": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+          "slug": "ban-ui-ban-la-hoi-nuoc",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 53,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "household_v1": 283
+      },
+      "dedupedCandidatePool": 283,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "light_switch",
+      "vietnameseName": "Công tắc",
+      "englishName": "light switch",
+      "relatedTargets": [
+        {
+          "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+          "slug": "cong-tac-thong-minh-relay",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "slug": "cong-tac-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 52,
+      "readinessStatus": "PARTIAL_DATA",
+      "verifiedSourceCounts": {
+        "oi_train": 78,
+        "oi_val": 9,
+        "oi_test": 5
+      },
+      "dedupedCandidatePool": 92,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "air_purifier",
+      "vietnameseName": "Máy lọc không khí",
+      "englishName": "air purifier",
+      "relatedTargets": [
+        {
+          "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "slug": "may-loc-khong-khi-may-hut-am",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 49,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "household_v1": 228
+      },
+      "dedupedCandidatePool": 228,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "water_filter",
+      "vietnameseName": "Máy lọc nước",
+      "englishName": "water filter",
+      "relatedTargets": [
+        {
+          "id": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "slug": "may-loc-nuoc-ro-nano",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 45,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "household_v1": 182
+      },
+      "dedupedCandidatePool": 182,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "juicer",
+      "vietnameseName": "Máy ép",
+      "englishName": "juicer",
+      "relatedTargets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 44,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {
+        "household_v1": 179
+      },
+      "dedupedCandidatePool": 179,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "water_heater",
+      "vietnameseName": "Bình nóng lạnh",
+      "englishName": "water heater",
+      "relatedTargets": [
+        {
+          "id": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+          "slug": "binh-nong-lanh-dien",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 35,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {
+        "household_v1": 183
+      },
+      "dedupedCandidatePool": 183,
+      "licenseVerified": true,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "rice_cooker",
+      "vietnameseName": "Nồi cơm điện",
+      "englishName": "rice cooker",
+      "relatedTargets": [
+        {
+          "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+          "slug": "noi-com-dien-noi-ap-suat-dien",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 34,
+      "readinessStatus": "PARTIAL_DATA",
+      "verifiedSourceCounts": {
+        "household_v1": 50
+      },
+      "dedupedCandidatePool": 50,
+      "licenseVerified": true,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "air_fryer",
+      "vietnameseName": "Nồi chiên không dầu",
+      "englishName": "air fryer",
+      "relatedTargets": [
+        {
+          "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "slug": "lo-nuong-noi-chien-khong-dau",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "circuit_breaker",
+      "vietnameseName": "Aptomat",
+      "englishName": "circuit breaker",
+      "relatedTargets": [
+        {
+          "id": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+          "slug": "aptomat-cb-mcb",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "slug": "thiet-bi-chong-ro-chong-giat",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "dehumidifier",
+      "vietnameseName": "Máy hút ẩm",
+      "englishName": "dehumidifier",
+      "relatedTargets": [
+        {
+          "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "slug": "may-loc-khong-khi-may-hut-am",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "doorbell",
+      "vietnameseName": "Chuông cửa",
+      "englishName": "doorbell",
+      "relatedTargets": [
+        {
+          "id": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "slug": "chuong-cua-nut-nhan",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "electric_cooktop",
+      "vietnameseName": "Bếp từ",
+      "englishName": "electric cooktop",
+      "relatedTargets": [
+        {
+          "id": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "slug": "bep-tu-bep-hong-ngoai",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "electric_meter",
+      "vietnameseName": "Công tơ điện",
+      "englishName": "electric meter",
+      "relatedTargets": [
+        {
+          "id": "93797cd8-e539-456e-a38f-f76316e84107",
+          "slug": "thiet-bi-do-dien-cong-to-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "electrical_wire",
+      "vietnameseName": "Dây điện",
+      "englishName": "electrical wire",
+      "relatedTargets": [
+        {
+          "id": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+          "slug": "day-dien-cap-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "emergency_light",
+      "vietnameseName": "Đèn sự cố",
+      "englishName": "emergency light",
+      "relatedTargets": [
+        {
+          "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "slug": "den-su-co-den-thoat-hiem",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "exit_sign",
+      "vietnameseName": "Đèn thoát hiểm",
+      "englishName": "exit sign",
+      "relatedTargets": [
+        {
+          "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "slug": "den-su-co-den-thoat-hiem",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "float_valve",
+      "vietnameseName": "Phao nước",
+      "englishName": "float valve",
+      "relatedTargets": [
+        {
+          "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "slug": "bon-nuoc-may-bom-phao-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "flower_bed",
+      "vietnameseName": "Bồn hoa",
+      "englishName": "flower bed",
+      "relatedTargets": [
+        {
+          "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "freezer",
+      "vietnameseName": "Tủ đông",
+      "englishName": "freezer",
+      "relatedTargets": [
+        {
+          "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "slug": "dien-cua-cuon-cong-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "slug": "cam-bien-thiet-bi-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "slug": "tu-dong-tu-mat",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "ANNOTATION_INCOMPLETE",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ANNOTATION_INCOMPLETE",
+      "blocker": "Retrieved labels cover parts/contents or numeric categories, not verified whole object"
+    },
+    {
+      "visualClass": "hedge",
+      "vietnameseName": "Hàng rào cây",
+      "englishName": "hedge",
+      "relatedTargets": [
+        {
+          "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "inverter",
+      "vietnameseName": "Inverter",
+      "englishName": "inverter",
+      "relatedTargets": [
+        {
+          "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "slug": "dien-mat-troi-inverter",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "irrigation_sprinkler",
+      "vietnameseName": "Hệ thống tưới",
+      "englishName": "irrigation sprinkler",
+      "relatedTargets": [
+        {
+          "id": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "slug": "he-thong-tuoi-san-vuon-tong-the",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "junction_box",
+      "vietnameseName": "Hộp nối điện",
+      "englishName": "junction box",
+      "relatedTargets": [
+        {
+          "id": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "slug": "hop-noi-dien-hop-ky-thuat",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "ANNOTATION_INCOMPLETE",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ANNOTATION_INCOMPLETE",
+      "blocker": "Retrieved labels cover parts/contents or numeric categories, not verified whole object"
+    },
+    {
+      "visualClass": "lawn",
+      "vietnameseName": "Thảm cỏ",
+      "englishName": "lawn",
+      "relatedTargets": [
+        {
+          "id": "32acffd8-6255-49b1-8035-eb34a5dff180",
+          "slug": "tham-co-bai-co",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "lightning_rod",
+      "vietnameseName": "Chống sét",
+      "englishName": "lightning rod",
+      "relatedTargets": [
+        {
+          "id": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+          "slug": "tiep-dia-chong-set",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "manhole",
+      "vietnameseName": "Hố ga",
+      "englishName": "manhole",
+      "relatedTargets": [
+        {
+          "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+          "slug": "be-tu-hoai-ho-ga-cong-thoat",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "power_adapter",
+      "vietnameseName": "Adapter",
+      "englishName": "power adapter",
+      "relatedTargets": [
+        {
+          "id": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "slug": "nguon-dien-adapter-bo-nguon",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "relay",
+      "vietnameseName": "Relay",
+      "englishName": "relay",
+      "relatedTargets": [
+        {
+          "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+          "slug": "cong-tac-thong-minh-relay",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "robot_vacuum",
+      "vietnameseName": "Robot hút bụi",
+      "englishName": "robot vacuum",
+      "relatedTargets": [
+        {
+          "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "slug": "may-hut-bui-robot-hut-bui",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "ANNOTATION_INCOMPLETE",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ANNOTATION_INCOMPLETE",
+      "blocker": "Retrieved labels cover parts/contents or numeric categories, not verified whole object"
+    },
+    {
+      "visualClass": "roller_shutter",
+      "vietnameseName": "Cửa cuốn",
+      "englishName": "roller shutter",
+      "relatedTargets": [
+        {
+          "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "slug": "dien-cua-cuon-cong-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "sensor",
+      "vietnameseName": "Cảm biến",
+      "englishName": "sensor",
+      "relatedTargets": [
+        {
+          "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "slug": "cam-bien-thiet-bi-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "septic_tank",
+      "vietnameseName": "Bể tự hoại",
+      "englishName": "septic tank",
+      "relatedTargets": [
+        {
+          "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+          "slug": "be-tu-hoai-ho-ga-cong-thoat",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "solar_panel",
+      "vietnameseName": "Điện mặt trời",
+      "englishName": "solar panel",
+      "relatedTargets": [
+        {
+          "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "slug": "dien-mat-troi-inverter",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "tree",
+      "vietnameseName": "Cây bóng mát",
+      "englishName": "tree",
+      "relatedTargets": [
+        {
+          "id": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+          "slug": "cay-bong-mat-cay-lon",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "tumble_dryer",
+      "vietnameseName": "Máy sấy quần áo",
+      "englishName": "tumble dryer",
+      "relatedTargets": [
+        {
+          "id": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "slug": "may-say-quan-ao",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "ups",
+      "vietnameseName": "UPS",
+      "englishName": "ups",
+      "relatedTargets": [
+        {
+          "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "slug": "on-ap-ups-bo-luu-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "vegetable_garden",
+      "vietnameseName": "Vườn rau",
+      "englishName": "vegetable garden",
+      "relatedTargets": [
+        {
+          "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "voltage_stabilizer",
+      "vietnameseName": "Ổn áp",
+      "englishName": "voltage stabilizer",
+      "relatedTargets": [
+        {
+          "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "slug": "on-ap-ups-bo-luu-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "NO_DATA_FOUND",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "NO_DATA_FOUND",
+      "blocker": "No semantically verified match in bounded survey; raw search hits are not evidence of absence"
+    },
+    {
+      "visualClass": "wall_fan",
+      "vietnameseName": "Quạt treo tường",
+      "englishName": "wall fan",
+      "relatedTargets": [
+        {
+          "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "slug": "quat-tran-quat-treo-tuong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "water_dispenser",
+      "vietnameseName": "Máy nước uống nóng lạnh",
+      "englishName": "water dispenser",
+      "relatedTargets": [
+        {
+          "id": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "slug": "may-nuoc-uong-nong-lanh",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "water_pipe",
+      "vietnameseName": "Đường ống",
+      "englishName": "water pipe",
+      "relatedTargets": [
+        {
+          "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+          "slug": "duong-ong-cap-thoat-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "ANNOTATION_INCOMPLETE",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ANNOTATION_INCOMPLETE",
+      "blocker": "Retrieved labels cover parts/contents or numeric categories, not verified whole object"
+    },
+    {
+      "visualClass": "water_tank",
+      "vietnameseName": "Bồn nước",
+      "englishName": "water tank",
+      "relatedTargets": [
+        {
+          "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "slug": "bon-nuoc-may-bom-phao-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 30,
+      "readinessStatus": "READY_FOR_REVIEW",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "READY_FOR_REVIEW",
+      "blocker": "Candidate labels/completeness/lineage and per-image quality not approved"
+    },
+    {
+      "visualClass": "electric_pressure_cooker",
+      "vietnameseName": "Nồi áp suất điện",
+      "englishName": "electric pressure cooker",
+      "relatedTargets": [
+        {
+          "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+          "slug": "noi-com-dien-noi-ap-suat-dien",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 23,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {
+        "household_v1": 41
+      },
+      "dedupedCandidatePool": 41,
+      "licenseVerified": true,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "automatic_gate",
+      "vietnameseName": "Cổng tự động",
+      "englishName": "automatic gate",
+      "relatedTargets": [
+        {
+          "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "slug": "dien-cua-cuon-cong-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "display_refrigerator",
+      "vietnameseName": "Tủ mát",
+      "englishName": "display refrigerator",
+      "relatedTargets": [
+        {
+          "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "slug": "tu-dong-tu-mat",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "electrical_panel",
+      "vietnameseName": "Tủ điện",
+      "englishName": "electrical panel",
+      "relatedTargets": [
+        {
+          "id": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+          "slug": "tu-dien-bang-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "ev_charger",
+      "vietnameseName": "Bộ sạc xe điện",
+      "englishName": "ev charger",
+      "relatedTargets": [
+        {
+          "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+          "slug": "bo-sac-xe-dien-o-cam-sac",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "evaporative_cooler",
+      "vietnameseName": "Máy làm mát",
+      "englishName": "evaporative cooler",
+      "relatedTargets": [
+        {
+          "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "slug": "may-lam-mat-quat-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "floor_drain",
+      "vietnameseName": "Phễu thoát sàn",
+      "englishName": "floor drain",
+      "relatedTargets": [
+        {
+          "id": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+          "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "food_mixer",
+      "vietnameseName": "Máy đánh trứng",
+      "englishName": "food mixer",
+      "relatedTargets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "outdoor_light",
+      "vietnameseName": "Đèn ngoài trời",
+      "englishName": "outdoor light",
+      "relatedTargets": [
+        {
+          "id": "2f246a0e-3617-4083-83da-2713460741cb",
+          "slug": "den-ngoai-troi-san-vuon",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "standing_fan",
+      "vietnameseName": "Quạt điện",
+      "englishName": "standing fan",
+      "relatedTargets": [
+        {
+          "id": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "slug": "quat-dien-quat-dung-quat-ban",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "toilet_cistern",
+      "vietnameseName": "Két nước",
+      "englishName": "toilet cistern",
+      "relatedTargets": [
+        {
+          "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+          "slug": "bon-cau-ket-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "ventilation_fan",
+      "vietnameseName": "Quạt thông gió",
+      "englishName": "ventilation fan",
+      "relatedTargets": [
+        {
+          "id": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "slug": "quat-thong-gio-quat-hut",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    },
+    {
+      "visualClass": "water_pump",
+      "vietnameseName": "Máy bơm",
+      "englishName": "water pump",
+      "relatedTargets": [
+        {
+          "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "slug": "bon-nuoc-may-bom-phao-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        },
+        {
+          "id": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "slug": "may-bom-nuoc-phan-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "rankScore": 20,
+      "readinessStatus": "ONTOLOGY_AMBIGUOUS",
+      "verifiedSourceCounts": {},
+      "dedupedCandidatePool": 0,
+      "licenseVerified": false,
+      "priorStatus": "ONTOLOGY_AMBIGUOUS",
+      "blocker": "Source subtype/extent differs from canonical object; mapping review required"
+    }
+  ]
+}

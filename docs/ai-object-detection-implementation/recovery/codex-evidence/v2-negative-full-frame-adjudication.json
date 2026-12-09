@@ -1,0 +1,54 @@
+{
+  "status": "FIVE_ADDITIONAL_FULL_FRAME_REVIEWS_COMPLETE",
+  "records": [
+    {
+      "id": "oi-train-03a4ce7908b524f6",
+      "path": ".detector-data/correction-proposals-v2/v2-additions/oi/images/oi-train-03a4ce7908b524f6.jpg",
+      "sha256": "a1430449b985ca7d485e146cab9d7eebdde99c1699e3fd928d0b2e3cd8dfd923",
+      "reviewMethod": "NATIVE_FULL_FRAME_HUMAN_VISUAL_REVIEW",
+      "decision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY",
+      "review": "Two stacked built-in cooking cavities with horizontal handles. Upper unit may be conventional/combi oven; microwave identity cannot be established from visible appearance. No inferred microwave annotation; excluded from negative export.",
+      "newBoxesProposed": false
+    },
+    {
+      "id": "oi-train-05181b413fb21a05",
+      "path": ".detector-data/correction-proposals-v2/v2-additions/oi/images/oi-train-05181b413fb21a05.jpg",
+      "sha256": "268b7624d1fc1ed05a828f3dc5f329d1ab220004c27c6e9142ca2e31c3badabd",
+      "reviewMethod": "NATIVE_FULL_FRAME_HUMAN_VISUAL_REVIEW",
+      "decision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY",
+      "review": "Shower enclosure, overhead shower head, round wall control and towel rail. No visible basin, sink tap or other target. Shower control scope remains excluded pending canonical faucet definition.",
+      "newBoxesProposed": false
+    },
+    {
+      "id": "oi-train-0e4022756fa251a5",
+      "path": ".detector-data/correction-proposals-v2/v2-additions/oi/images/oi-train-0e4022756fa251a5.jpg",
+      "sha256": "4abf950be52cee544cb2695e889e17d07f098826073197a31acbc2ab4976b08f",
+      "reviewMethod": "NATIVE_FULL_FRAME_HUMAN_VISUAL_REVIEW",
+      "decision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY",
+      "review": "Shower enclosure, wall controls and shower hardware; no visible basin or toilet. Blurred wall hardware prevents dependable distinction between valve and faucet; exclude.",
+      "newBoxesProposed": false
+    },
+    {
+      "id": "oi-train-0e474516a816b53c",
+      "path": ".detector-data/correction-proposals-v2/v2-additions/oi/images/oi-train-0e474516a816b53c.jpg",
+      "sha256": "27497b8bc4f680fca7db2bb5543249e3701f56a5365a2ed760b0b8571ed2ab3b",
+      "reviewMethod": "NATIVE_FULL_FRAME_HUMAN_VISUAL_REVIEW",
+      "decision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY",
+      "review": "Three wall-mounted shower heads and three lower plumbing controls/outlets; no sink basin or toilet. Visible lower fixtures need canonical faucet versus shower-control adjudication; exclude rather than assert target absence.",
+      "newBoxesProposed": false
+    },
+    {
+      "id": "oi-train-0fabcc99704a066a",
+      "path": ".detector-data/correction-proposals-v2/v2-additions/oi/images/oi-train-0fabcc99704a066a.jpg",
+      "sha256": "b78a36d80dfcc611dd647fb8c642c69f26a5d71310e32728004b5f612020d913",
+      "reviewMethod": "NATIVE_FULL_FRAME_HUMAN_VISUAL_REVIEW",
+      "decision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY",
+      "review": "Shower tray and shower column with bottom mixer/spout assembly. No sink basin, toilet or other clear target. Faucet versus shower-mixer scope remains unresolved; exclude.",
+      "newBoxesProposed": false
+    }
+  ],
+  "sourceImagesOrOriginalAnnotationsModified": false,
+  "modelInferencePerformed": false,
+  "reviewApprovalsAdded": 0,
+  "reason": "Evidence excludes ambiguous frames without assuming shower controls are canonical sink faucets or ovens are microwaves"
+}

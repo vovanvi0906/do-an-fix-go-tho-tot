@@ -1,0 +1,65 @@
+{
+  "preexistingTrackedChanges": {
+    "customer-app/app/(user)/order/[id].jsx": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "server/src/modules/orders/orders.controller.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "server/src/modules/orders/orders.service.js": {
+      "sameAsTaskStart": false,
+      "expectedTaskEdit": true
+    },
+    "server/src/modules/workers/face/face-core.service.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/__tests__/apiClient.test.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/__tests__/faceCoreFlow.test.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/__tests__/faceScreen.test.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/__tests__/workerActiveOrder.test.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/app/(worker)/(tabs)/index.jsx": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/src/features/face-verification/hooks/useFaceVerification.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/src/features/face-verification/services/proof.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    },
+    "worker-app/src/services/api/apiClient.js": {
+      "sameAsTaskStart": true,
+      "expectedTaskEdit": false
+    }
+  },
+  "otherAiFunctionsAstUnchanged": {
+    "decode_image_to_cv2": true,
+    "compute_ssim_opencv": true,
+    "compute_hist_correlation": true,
+    "analyze_before_after_opencv": true,
+    "compare_before_after": true,
+    "sync_targets": false
+  },
+  "weightsSha256": {
+    "ai-service/weights/yolov8n-cls-fixgo.pt": "959d3e9823c55ae0948ce08d75261dca630678d22228404ae03dd4ee7dc7532d",
+    "ai-service/weights/yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36"
+  },
+  "schemaUnchanged": true
+}

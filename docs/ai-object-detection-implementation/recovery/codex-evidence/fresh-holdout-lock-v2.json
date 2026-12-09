@@ -1,0 +1,72 @@
+{
+  "status": "CURATED_V2_LOCK_BLOCKED",
+  "modelInferencePerformed": false,
+  "curatedImages": 238,
+  "handboxedImages": 59,
+  "crossCohortLeakageCount": 0,
+  "positiveImagesByClass": {
+    "air_conditioner": 13,
+    "blender": 13,
+    "ceiling_fan": 21,
+    "faucet": 34,
+    "microwave": 7,
+    "power_outlet": 30,
+    "refrigerator": 28,
+    "sink": 25,
+    "toilet": 26,
+    "washing_machine": 4
+  },
+  "verifiedNegativeImages": 68,
+  "blockers": [
+    {
+      "class": "power_outlet",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 30
+    },
+    {
+      "class": "toilet",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 26
+    },
+    {
+      "class": "sink",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 25
+    },
+    {
+      "class": "faucet",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 34
+    },
+    {
+      "class": "refrigerator",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 28
+    },
+    {
+      "class": "blender",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 13
+    },
+    {
+      "class": "microwave",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 7
+    },
+    {
+      "class": "air_conditioner",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 13
+    },
+    {
+      "class": "ceiling_fan",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 21
+    },
+    {
+      "class": "washing_machine",
+      "reason": "BELOW_50_REVIEWED_POSITIVE_IMAGES",
+      "count": 4
+    }
+  ]
+}

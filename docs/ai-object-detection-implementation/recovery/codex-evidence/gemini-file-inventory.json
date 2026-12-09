@@ -1,0 +1,732 @@
+{
+  "savedAt": "2026-12-06T03:47:32.730409+07:00",
+  "scope": "Codex relevant work and evidence; full dirty status is separate and includes inherited user/Gemini changes",
+  "files": [
+    {
+      "path": ".detector-data/coco/image-license-index.json",
+      "bytes": 779227,
+      "sha256": "39a542846fe5e2f6844b2cc0ee78b3d24d1849cf531027efcd9cf3a62edf21aa"
+    },
+    {
+      "path": ".detector-data/correction-proposals-v2/multiclass-v2-correction-draft.json",
+      "bytes": 1884153,
+      "sha256": "645d09b1c6094c886731518771c1914e385534fbc6296d339905c4243ac8139f"
+    },
+    {
+      "path": ".detector-data/lvis/image-license-index.json",
+      "bytes": 36099523,
+      "sha256": "7d05f19b78ca4f8d0342caf1e06e278351d4887efef69fd73cd45f9d6fbdeabc"
+    },
+    {
+      "path": ".detector-data/multiclass-v1/fixgo-multiclass-colab-v1.zip",
+      "bytes": 634360955,
+      "sha256": "a2bc65ca36ba7bf675bd1da2c8e50f455627c4bd45da10d03a0cb2f1f23dda14"
+    },
+    {
+      "path": ".detector-data/multiclass-v1/fixgo-stage2-gpu-kit-v1.zip",
+      "bytes": 6813271,
+      "sha256": "f9b36cd60a4470f99e5b3ce4d14b9fe9578def2a4f6e334fc7b72e9c4f667fc9"
+    },
+    {
+      "path": ".detector-data/raw-reference-fingerprints-v2.json",
+      "bytes": 2486470,
+      "sha256": "d7ffd08662c9eee2568b537f8864d1b3e055f54ed65c382d8c7235fc8136e9cc"
+    },
+    {
+      "path": "ai-service/eval/test_colab_resume.py",
+      "bytes": 3753,
+      "sha256": "40f4901dc0b91be9437c40ad1191469f9a3d74fe037c30cfbfa4ece20010f524"
+    },
+    {
+      "path": "ai-service/eval/test_detection_metrics.py",
+      "bytes": 2674,
+      "sha256": "4e7d78bfca3b81668689024d2d771c7a9e9716c0606dc50e905abc097b64979e"
+    },
+    {
+      "path": "ai-service/eval/test_fresh_disclosure.py",
+      "bytes": 2630,
+      "sha256": "f1df3940090768652b741da8940b8d435b5de91fbe4787f9a99d29a4778d66c7"
+    },
+    {
+      "path": "ai-service/eval/test_gpu_intake.py",
+      "bytes": 9010,
+      "sha256": "16eac9a19345e3c1b750ffc35ced9091ebfcf61a7663873a0381c16d1aeba387"
+    },
+    {
+      "path": "ai-service/eval/test_holdout_quality.py",
+      "bytes": 5137,
+      "sha256": "73b2de47b6e0d63bca17ff13dee7c56a6f4853a4d83497453f44452ad83dc3fb"
+    },
+    {
+      "path": "ai-service/training/detection/annotation_proposals.py",
+      "bytes": 4094,
+      "sha256": "e73585d11b6dbf7afd736b704251f228d23f90260225935dbd53427676f14265"
+    },
+    {
+      "path": "ai-service/training/detection/audit_snapshot.py",
+      "bytes": 456,
+      "sha256": "ac6bb327fff821e6eba1518e4c0cb590c9144221be5b42d062c19f634038333a"
+    },
+    {
+      "path": "ai-service/training/detection/coco_image_rights.py",
+      "bytes": 2028,
+      "sha256": "15d38aaf4110810249b9f3eb36790f5787b8ef412dcd38365a7b15e7ed22fbc6"
+    },
+    {
+      "path": "ai-service/training/detection/coco_rights_metadata.py",
+      "bytes": 2213,
+      "sha256": "879b462740a495495c1b4c3efcd24a09d45eeb453e2a3aacb0677c1baaf17a77"
+    },
+    {
+      "path": "ai-service/training/detection/colab_export.py",
+      "bytes": 3629,
+      "sha256": "c1c52da837b0baa405f9f9b9cdb3b240d32b5fc6b1869999c5118f84a00932da"
+    },
+    {
+      "path": "ai-service/training/detection/colab_integrity.py",
+      "bytes": 2446,
+      "sha256": "8e992ed5ba34bc0a618e2e39979b27665008f9b2eb036308255ee1238c5bcfbb"
+    },
+    {
+      "path": "ai-service/training/detection/commons_candidates.py",
+      "bytes": 5290,
+      "sha256": "5727078f2c3972dbf21daa72fe1e0fb47134b1e0a105bd446da337114c0cc994"
+    },
+    {
+      "path": "ai-service/training/detection/commons_download.py",
+      "bytes": 955,
+      "sha256": "95c8a08e85f1f50d43afa0cad5f45b47933352c91faf761daabf57292ad49370"
+    },
+    {
+      "path": "ai-service/training/detection/correction_draft.py",
+      "bytes": 2378,
+      "sha256": "d2696a451ec64b0f4633781523cbf0d4154849ea5ab25a674b916131aa8ac9e6"
+    },
+    {
+      "path": "ai-service/training/detection/evaluate.py",
+      "bytes": 3840,
+      "sha256": "9249bff568b8eeeb3a137ef80522fc47d85abb2e32092298b5bdc6927a9576d6"
+    },
+    {
+      "path": "ai-service/training/detection/evaluation_inputs.py",
+      "bytes": 1473,
+      "sha256": "77797c1e5fa4e6ba1a7faecfc6564e5bd9c97796e28662cd5622d245106877e1"
+    },
+    {
+      "path": "ai-service/training/detection/export_dataset.py",
+      "bytes": 2092,
+      "sha256": "4e9dd1640cf339ee219663a80e652ff14fa9b8f216eaca1b64b39e0c65f8eee2"
+    },
+    {
+      "path": "ai-service/training/detection/flickr_attribution.py",
+      "bytes": 2791,
+      "sha256": "f0a7f7bbc71366c6d1014533bb30ff5aae3b025c1dde398271c4e28b6005649d"
+    },
+    {
+      "path": "ai-service/training/detection/fresh_holdout_lock.py",
+      "bytes": 4048,
+      "sha256": "67df7f678fe13ea731e3b9eece8af627be633ef8220819315e4a511095d867ee"
+    },
+    {
+      "path": "ai-service/training/detection/fresh_inventory.py",
+      "bytes": 3448,
+      "sha256": "d2aa3156a2c3ab95e98fd7a526d1cda4b799865b3ffd3f42f70428fb783c615c"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_checkpoint.py",
+      "bytes": 1735,
+      "sha256": "f304ad25d7acae2bb55e17c04ed40066e17e995ef871fdfcb02b7562cef68522"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_final_evaluation.py",
+      "bytes": 5255,
+      "sha256": "01f625479e8a4bdd96df31d54e8e1db3b138d72293592260fb446d4dc07f4982"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_import.py",
+      "bytes": 3591,
+      "sha256": "7e6f94ab8c2ea9fd945ba4f069f9e571dac58b97635fc3218ed770adebe1cb9c"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_model_selection.py",
+      "bytes": 3933,
+      "sha256": "9a84ed8f448f177bd2549caca1e77e3f5efed987d8389d43f6fa113cc36f5bcc"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_provenance.py",
+      "bytes": 2993,
+      "sha256": "ea4bdfa2dc8a2819e34ebdc9424f7986ec12e9e3948f2421bdb81953975ea23a"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_receive.py",
+      "bytes": 2005,
+      "sha256": "935f78ce2235fd9e149d0c786080c22f8139b51537a7b0f0880b7f74a75d2287"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_validation.py",
+      "bytes": 1630,
+      "sha256": "f65dfb7ea0b92c37fda648aaf45cce25d432aa7ef5a49127a13039efa44c0ec0"
+    },
+    {
+      "path": "ai-service/training/detection/gpu_validation_contract.py",
+      "bytes": 1041,
+      "sha256": "5b11860249c30842de1651371f19f60e7ce2991bd13fd8a7a640d85943c6e140"
+    },
+    {
+      "path": "ai-service/training/detection/holdout_disclosure.py",
+      "bytes": 1231,
+      "sha256": "b876a453f28f2a50e3cc2c20dd4a9b8e68f6b460f53a7b6dd1632a6867f98eb9"
+    },
+    {
+      "path": "ai-service/training/detection/holdout_overlap_audit.py",
+      "bytes": 4572,
+      "sha256": "88543b1cd4bc9efb4210c3245b655d54c5a320c40ab21e316fe4981501aba579"
+    },
+    {
+      "path": "ai-service/training/detection/image_rights_audit.py",
+      "bytes": 4442,
+      "sha256": "c1c77cf1318e2f901176455ed16dde8979192de2afdcf5017c2af73e2dd20ae0"
+    },
+    {
+      "path": "ai-service/training/detection/multiclass_train_colab.ipynb",
+      "bytes": 10312,
+      "sha256": "88abfbbbce40544df242885604da2b0839c1f1021f4da079a46987b27f75fa74"
+    },
+    {
+      "path": "ai-service/training/detection/oi_holdout_expansion.py",
+      "bytes": 3812,
+      "sha256": "bfcfff45417e6a73cad4e87456d30cc98e58f00983a281bc2a4732e3ee63d29b"
+    },
+    {
+      "path": "ai-service/training/detection/oi_ood_candidates.py",
+      "bytes": 3880,
+      "sha256": "f7cca3930ceb866d6bd0010580244d04073f434e02db286459531c2ef0835534"
+    },
+    {
+      "path": "ai-service/training/detection/operating_metrics.py",
+      "bytes": 2532,
+      "sha256": "071c2986bd3b15451499a81aef74ef133ca2b850d182c354084eeab89da124c4"
+    },
+    {
+      "path": "ai-service/training/detection/raw_reference_fingerprints.py",
+      "bytes": 1680,
+      "sha256": "3a14e4aaa28d7f90b9e1e4f007e7381e3b91fb60d100017453a30d621c844702"
+    },
+    {
+      "path": "ai-service/training/detection/release_data_review.py",
+      "bytes": 940,
+      "sha256": "65b986d95c638bbc0b30d469ac35626f7cdee69336291d3af021bba5d7064f6f"
+    },
+    {
+      "path": "ai-service/training/detection/requirements-audit.txt",
+      "bytes": 107,
+      "sha256": "1967c58d7f125bf73d1a712f21594dd8cddbe4ae312aace08309e7db761f2343"
+    },
+    {
+      "path": "ai-service/training/detection/s3_range_reader.py",
+      "bytes": 2255,
+      "sha256": "f5bdddb01e875ab4c587a5b54fbc6549964516dc0387062cf0e273ccc6f84eeb"
+    },
+    {
+      "path": "customer-app/__tests__/roleGuard.test.js",
+      "bytes": 2844,
+      "sha256": "5f272d2967ceec7f81d8cfc02883586a5beb533ac43ba95638c3bd3fcdfcc933"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/16-limitations-and-blockers.md",
+      "bytes": 9177,
+      "sha256": "cb06526f79c21cb13e59c9fe4bc3cdb26df81e4bd97df6ee47c8600746404e18"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/17-evidence-index.md",
+      "bytes": 45114,
+      "sha256": "57a7c2a744f5e0a054a68d0282ce2256e890e33faba5d6663dd30441d0fc1cc9"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/MASTER-IMPLEMENTATION-REPORT.md",
+      "bytes": 125095,
+      "sha256": "313be5d1de15b634faf04ad18a65145904773fb92aa6133e7ec7aede700a9069"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/TASK-CHECKLIST.md",
+      "bytes": 18620,
+      "sha256": "dd2e35f1042ee3cd78ae099d77e4a18f04b3648dfaf259e37387f4b8905e63ab"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/FT-EXECUTION-TRACKER.md",
+      "bytes": 23116,
+      "sha256": "80b3f7b7f7e00081279ceaa2c90943eccda3ed2d5ea39e5224d5eb74c51071ba"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/HANDOVER-TO-CODEX.md",
+      "bytes": 23551,
+      "sha256": "0930d87efc318701aa05a03cf1efc1f559bf6f15b7e78f7f641faf7dec71ceaa"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/HANDOVER-TO-GEMINI.md",
+      "bytes": 18656,
+      "sha256": "1a027a5c041bd1380b25a88f3bcb6945866195212b0228b576638b4bde7cec68"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/RECOVERY-REPORT.md",
+      "bytes": 24354,
+      "sha256": "cc1bdbc59b860832159371d0b74cea110aff5044dcd300b2d76e5cfda4657bf8"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/checkpoint.json",
+      "bytes": 7018,
+      "sha256": "1b54f5c6f04af920990f5663839b1ea2528cf2f006f0db0bc287d8e92e741bff"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/ai.txt",
+      "bytes": 202,
+      "sha256": "61d361ce936523dcdbf10dac459c6b46f50365545b8b2e413692903485ea4dcb"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/annotation-correction-proposals.json",
+      "bytes": 49703,
+      "sha256": "159aad5e3b4fae1425b223a27498039367128eadd28981955ef4fb083adc23f5"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/annotation-proposals.txt",
+      "bytes": 143,
+      "sha256": "dfbd80fc9f7bca9f127239facb0e1a4100075235735e73eba64b0e81309a1c8e"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/artifact-verification.json",
+      "bytes": 3237,
+      "sha256": "735036250796014cece42aa542ef164303bb04f55ce988bdcaed410683028c3f"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/audit-parser-install.txt",
+      "bytes": 327,
+      "sha256": "4bfb538460d16ec65f0c7e5715464c4de4d8666a96b4616242a1bb1950669a90"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/autonomous-ai-regression.txt",
+      "bytes": 202,
+      "sha256": "6539316b3484e47cef83306e7424338970bea4d65fedcfa95e76e88a2767cd50"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/autonomous-code-quality.json",
+      "bytes": 5877,
+      "sha256": "99cefb0e8b3e60b92e86fbb789c83a76ea678a4386f843b10d00c2056db7473b"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/autonomous-integrity-final.json",
+      "bytes": 513,
+      "sha256": "b954a4850266a6f6a7187dcfd01d2811e798899db0f7975d5eb89d63605ae261"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/autonomous-integrity-final.txt",
+      "bytes": 513,
+      "sha256": "b954a4850266a6f6a7187dcfd01d2811e798899db0f7975d5eb89d63605ae261"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/autonomous-regression.txt",
+      "bytes": 395,
+      "sha256": "22b9f74c9bf5c8a9603e0d2eaae7f16f56f2fe0358441c68d60e196c1e89188e"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/backend.txt",
+      "bytes": 1258,
+      "sha256": "0c6c9ee4c254dde6e26a98ddb9aca7b3e2bfc6212dc6edd198aaddf51ede2edb"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/browser-cloud-capability-audit.json",
+      "bytes": 1458,
+      "sha256": "ab1993f3ebd5a1926c37fe0295297078fc446d34d54e09a4fc0d10229692bd0a"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/catalog-readonly.json",
+      "bytes": 530173,
+      "sha256": "8aa951e26b5f484c6e854fb7dac8442001180e08ab1a16aff3f10d8fcbec5ce5"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/checks.json",
+      "bytes": 1406,
+      "sha256": "fdb6c3b8610ea2b2abc22d79d921c99ab401dc12182742bf409d6806f73375fc"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/clip-yolo-normalized-historical.json",
+      "bytes": 195456,
+      "sha256": "03205f0d826f1b66a28f639cde30c3614f9369c981c374021575797f298ae5b2"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/clip-yolo-normalized-historical.txt",
+      "bytes": 757,
+      "sha256": "9f68a80fb23d49fbd634e0c31b8ca2f58524b297e1f7077e8ff1657963875ab1"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/coco-metadata-access.json",
+      "bytes": 50,
+      "sha256": "c47bde95f42be702d7b1515b18c55f9ac1e40f4fcd22c7bff1381ba287d8747f"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/coco-metadata-cli.txt",
+      "bytes": 93,
+      "sha256": "4a2c15990815ecdd035a51d8c6c010dffbef59c102249dd37ae9333a06294832"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/coco-metadata-index.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/coco-range-metadata.txt",
+      "bytes": 82,
+      "sha256": "391c2941cc1c42e32aa506b39f7781e57faa20a70885aa9cd0d90f2942bc9bd8"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/code-size-and-syntax.json",
+      "bytes": 5079,
+      "sha256": "5750525742aab8d1db95dbe9368924105d4741bad158ff4b1684c4af874b7fbd"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/colab-browser-probe.json",
+      "bytes": 273,
+      "sha256": "4a443c35b69e01149682a1845f91b718ed53003a711ea544d43f155f722c6832"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/colab-cli-help.txt",
+      "bytes": 6614,
+      "sha256": "018558027dca9b6d759da3ee85853c2826bfb164126627f4e078927756596735"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/colab-cli-install.txt",
+      "bytes": 15286,
+      "sha256": "604e8bf15f210e92a2607ee0c13c150b05e591d67455400b61c6fe67dd898200"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/colab-initial-page.png",
+      "bytes": 158490,
+      "sha256": "2de184ad0a2f604fc017cb7ed05b4f0afb0a4111e8f2f02b2e0d41761206f977"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/colab-public-tool-links.json",
+      "bytes": 458,
+      "sha256": "d749df6bb67195d988ba9ffb5b2a81dfeb7094a5dea0e5959b8d3f809048ad95"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/colab-upload-probe.json",
+      "bytes": 386,
+      "sha256": "f79a68ce9b9666750b0a1d7748834ed13ced47d77e2adce0e2fe809146b99ddc"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-acquisition.txt",
+      "bytes": 3668,
+      "sha256": "aad3d2865059d6dbc8e1b4e419f91c27f8e4840e3ea1da2b238bb755a1b28bdc"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-category-discovery.json",
+      "bytes": 2718,
+      "sha256": "eb9346b51be92e528ca81ff9be68414135a7ad6dad1426d52ae074b4bbc2d3fb"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-expansion.txt",
+      "bytes": 112,
+      "sha256": "86f11d8d98bb55ce58d45cd9a26ac9e84ed7500ea7443ab4fc263b2e4c68845a"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-holdout-candidates.json",
+      "bytes": 457052,
+      "sha256": "80656658eb57488913793f104540ac2802be1ff3bde898186337123b4ed813e4"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-holdout-expansion.json",
+      "bytes": 10637,
+      "sha256": "9c76233227abbfe9a7a08b4d78eb6e86e6a2a65c2710e89818b29601e5fbfe46"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-overlap-audit.json",
+      "bytes": 556241,
+      "sha256": "6fd39a12e3b821eacd2b5a5feab0a6ed6c96975b8363d873790c82878b1f1936"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-overlap-audit.txt",
+      "bytes": 185,
+      "sha256": "0950f30642543b3ca1a06d6fcd6de293bd0d09d216a992a4e329e4c812d5afe5"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/commons-visual-curation.json",
+      "bytes": 610078,
+      "sha256": "1b81650a67c06ccfaf0f210514725c7121ae0e7eaddaaefd24b4abaf3fb6b160"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/correction-draft-summary.json",
+      "bytes": 693,
+      "sha256": "3fcccf06bbb8a8cd59b301a89a4ef33dd56041f3196214e84034bc68e32ba833"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/correction-draft.txt",
+      "bytes": 693,
+      "sha256": "3fcccf06bbb8a8cd59b301a89a4ef33dd56041f3196214e84034bc68e32ba833"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/customer-lint-final.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/customer-lint.config.mjs",
+      "bytes": 933,
+      "sha256": "103e45a332feb72c29f65e368e85bc5667c7c12c25ed3a86fd9883ffac9fa669"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/customer-lint.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/customer.txt",
+      "bytes": 2283,
+      "sha256": "01b9b0f162948779b6f45140dd21f6e3154eeb733d61bed80fe7ff5cbea0a9e8"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/detection-final.txt",
+      "bytes": 368,
+      "sha256": "c192851dba2c4301805e36ca1c5a0bd2484e12c84be912b904ad8891f92cb68b"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/detector.txt",
+      "bytes": 279,
+      "sha256": "006e342c654e1bd5a86549894ce097ec9bebc7592f12530965b15e61ee043db2"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/device-inventory.txt",
+      "bytes": 26,
+      "sha256": "36f15c2fe32964a6fbe902e914a47739d4e6304b0d3e812bf08096ff0419b7ae"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/execution-commands.json",
+      "bytes": 4161,
+      "sha256": "90924645fa8c4b029257c420e22c18c89c6a9ae565a7e2f5cfd0aeafa5572377"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/fail-closed.json",
+      "bytes": 97,
+      "sha256": "f52338d478b2dbb8c9fa3fb4a570ebc742e059d032ac47ccc1edd5e77806f15b"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-attribution-acquisition.txt",
+      "bytes": 1119,
+      "sha256": "557bb0489f8aa4598e7dddee42b8f403abaf46499d420f85e6556644e3e1893b"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-attribution-probes.json",
+      "bytes": 271,
+      "sha256": "d601b49cccd8edb95b1f098fbdd09205e1606124b2d127f95c4089a1ec1aee12"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-attribution-probes.txt",
+      "bytes": 271,
+      "sha256": "d601b49cccd8edb95b1f098fbdd09205e1606124b2d127f95c4089a1ec1aee12"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-canonical-attribution.json",
+      "bytes": 4383,
+      "sha256": "f435aaaf80b5188921903058794f8a81ae8171854859d9c3a804b063aa90af54"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-canonical-probes.txt",
+      "bytes": 4383,
+      "sha256": "f435aaaf80b5188921903058794f8a81ae8171854859d9c3a804b063aa90af54"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-image-attribution.json",
+      "bytes": 63828,
+      "sha256": "d7039da847f15f788be7f5d3b0a87283585a8ed1b7a9b35d4ac7c4f3ca4f13ea"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/flickr-image-attribution.jsonl",
+      "bytes": 52197,
+      "sha256": "517f993372de493a4ff06419975b7533b3021eb0108ffb5df9af0457d32aed61"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/fresh-holdout-candidates.json",
+      "bytes": 436740,
+      "sha256": "b81a2fad565a54f15617d50a6d6d83bfd6e7864b935e88a42ae3de226dfaa0f4"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/fresh-inventory-audit.json",
+      "bytes": 1190639,
+      "sha256": "c53efad2e12ffaf306f5eda8b2863b7d7d4f39329d3af2d31ad2474ef95094d7"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/fresh-inventory-audit.txt",
+      "bytes": 915,
+      "sha256": "65caad02b7a7644d8894320a4847962221bf5a6930d0e82c870a5d57f900a71b"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/fresh-lock-attempt.txt",
+      "bytes": 2157,
+      "sha256": "64f0bb379b3325af9c288dbaf730206a4ccedadac06f2f4a2e61be25e7b3ff25"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/ft-self-audit.json",
+      "bytes": 49582,
+      "sha256": "2f6b817cdc864f1dc8d548fb96030a9bf8590748fca1fc46ba97145e19b5363f"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/gemini-process-verification.json",
+      "bytes": 554,
+      "sha256": "1f1d2a1dec4cd93cdcd2f20a285512317ed8b850e708ff3e577e4a2d273c1502"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/gemini-workspace-status.txt",
+      "bytes": 7273,
+      "sha256": "bcb56f265d92622bd17850c1690f9c113f50e4e024890b56c102a6c09bf1f936"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/gpu-export-discovery.json",
+      "bytes": 237,
+      "sha256": "9fc133c30335c62cd70b8135100f5e297b154c178034671d724063a675a35870"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/gpu-intake-tests.txt",
+      "bytes": 111,
+      "sha256": "4786bfc63fb3cd9b922f39ff0821387c9b633632a64a47d4c0b5ad16c93c75dd"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/gpu-kit-build.txt",
+      "bytes": 1507,
+      "sha256": "329bc814b5053318ea42df7fca346c84cfb016766329e11317370ff059e5aa84"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/gpu-kit.json",
+      "bytes": 1507,
+      "sha256": "329bc814b5053318ea42df7fca346c84cfb016766329e11317370ff059e5aa84"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/holdout-acquisition.txt",
+      "bytes": 834,
+      "sha256": "9ffc4f720080c224e73f33e83fd42275a41d33fd72a1873611ce96eb587795ed"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/legacy-evaluation-negative-review.json",
+      "bytes": 223058,
+      "sha256": "29e0725df98dd0a2fa9704924026cc9124b479ca37840c6db1ea9dda5a4bbdc5"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/lvis-metadata-index.txt",
+      "bytes": 946,
+      "sha256": "0587a5d5bc8b95b71309401bc2353a6f717529b3a7791ae9ea7e8cc753cbc251"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/manual-holdout-annotations.json",
+      "bytes": 14262,
+      "sha256": "9c0fa4d926b8938230b0720337a0d42f4096a14c741d2201d535c89c9560c0ed"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/notebook-validation.txt",
+      "bytes": 210,
+      "sha256": "975cc48db634bc9eaeeab822b2f226bee5682956123af485318c2fa895f605d3"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/ood-lookalike-candidates.json",
+      "bytes": 36247,
+      "sha256": "27c7194a8fb33619a6b4c27fea2428caaf9d9dcf960bbf48503863a634049384"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/ood-lookalike-candidates.txt",
+      "bytes": 121,
+      "sha256": "bf9973a3999b65ff9df17965da8b06ac18b298afc0a83de1bd762911d10e3b55"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/openimages-holdout-expansion.json",
+      "bytes": 12957,
+      "sha256": "ad021cb2ba1b27f0508a345eb27f9bc4c053a8e7f30104cc69076353b76b30ec"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/openimages-holdout-expansion.txt",
+      "bytes": 1109,
+      "sha256": "ef9c2ce7940d692a6d5e06588b8c018f43448285e00268a63ef701478ff591fb"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/per-image-rights-audit.json",
+      "bytes": 3250736,
+      "sha256": "ae7a6d153a27e5d7b7505ce269b5a788cc85da264b49feee6dd29f9e75c89e91"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/per-image-rights-audit.txt",
+      "bytes": 745,
+      "sha256": "a590c96953a04a82c888ac91830be0e4186a708f9ec71f78a069ee1ff6d3f8e3"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/pipeline.txt",
+      "bytes": 920,
+      "sha256": "90a649f0fc5185636c60a789bdc67c3d53aac7f7d0278c60485a8ba9e107d581"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/resume-tests.txt",
+      "bytes": 171,
+      "sha256": "526dad523e9419844348b129706ccc21b9eefe2c79a79c982d550bacdac2926c"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/roboflow-image-rights-evidence.json",
+      "bytes": 2898,
+      "sha256": "6e4939d32edee67f83fd52ccbfc9cc2b720f3900f31631e95eaaf9d7c490021f"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/roleGuard-before.txt",
+      "bytes": 940,
+      "sha256": "92d4432356c0045ca95cf2ea96d7a0633e5f55609ec3b6929019da1b8bbe8e8f"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/runtime.txt",
+      "bytes": 106,
+      "sha256": "1b9010f3ee76d9299c23d33a008e23fde33424e267614ab416c262a38d66483f"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/source-access-probes.json",
+      "bytes": 8170,
+      "sha256": "855a2fb39065f494ea2df9abbc209ca199f990a669032ff2ad57423a47eb42d4"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/target-services-readonly.json",
+      "bytes": 94177,
+      "sha256": "ab6e9735fd9700a4696a9943dfb55ce46d1331141b2936c5129cee3ad30a0b91"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/typecheck.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/unused-oi-class-availability.json",
+      "bytes": 387,
+      "sha256": "e074b2047c39d81e2a32de04c4bec17e702939b6faacaa8cf050a9813caecbe8"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/validation-data-audit.json",
+      "bytes": 6162,
+      "sha256": "e52035e66edccd7cf38a3860c951c54ce4361579c9f2e6e8dcfa61b63db3cd18"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/validation-threshold-review.txt",
+      "bytes": 554,
+      "sha256": "b2fe8b50b84d1c3de2d2e2801fab1d26537da98eecc8fca395b9aadc70b0512d"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/web.txt",
+      "bytes": 6650,
+      "sha256": "16bf041e0b0363ca398a85b0cd0ff7f84dbe69614485921a9b68f20e92567d70"
+    },
+    {
+      "path": "docs/ai-object-detection-implementation/recovery/codex-evidence/workspace-current.json",
+      "bytes": 483,
+      "sha256": "8a6ff431f5b346cdd976e3d4317cfeb35f1d0723d40db303c31c1ee316916e75"
+    }
+  ],
+  "candidateImageRoots": [
+    ".detector-data/fresh-holdout-v2-candidates/images",
+    ".detector-data/fresh-holdout-v2-candidates/commons",
+    ".detector-data/fresh-holdout-v2-candidates/openimages-expansion",
+    ".detector-data/fresh-holdout-v2-candidates/ood-lookalikes"
+  ],
+  "candidateRecordManifest": "fresh-inventory-audit.json",
+  "notes": [
+    "Final snapshot includes handover and updated execution checkpoint/docs; inventory excludes its own recursive checksum",
+    "Full workspace status includes inherited changes; no reset or attribution of all dirty files to Codex"
+  ]
+}

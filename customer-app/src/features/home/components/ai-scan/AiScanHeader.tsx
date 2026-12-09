@@ -37,7 +37,7 @@ export function AiScanHeader({ step, onClose }: AiScanHeaderProps) {
           nativeID="btn-close-modal"
           accessible
           accessibilityRole="button"
-          accessibilityLabel="Đóng cửa sổ chẩn đoán AI"
+          accessibilityLabel="Đóng cửa sổ nhận diện đối tượng"
           hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
           onPress={onClose}
           style={({ pressed }) => [s.closeBtn, pressed && { opacity: 0.7 }]}

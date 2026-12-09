@@ -1,0 +1,64 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 55305.23it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "clip": {
+    "images": 56,
+    "positiveImages": 54,
+    "negativeImages": 2,
+    "targetTop1Accuracy": 0.6851851851851852,
+    "targetTop3Accuracy": 0.7592592592592593,
+    "correctTargetAvailability": 0.7592592592592593,
+    "allExpectedTargetsAvailable": 0.7037037037037037,
+    "falseTargetSuggestionImageRate": 0.6785714285714286,
+    "falseTargetSuggestionRate": 0.5573770491803278,
+    "unknownRejection": 1.0,
+    "targetToDatabaseMappingAccuracy": 1.0,
+    "correctServiceListAvailability": 0.7592592592592593,
+    "manualConfirmationRate": null,
+    "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+    "confirmationRequiredForEverySuggestion": true,
+    "offlineWallLatencyMeanMs": 61.327253410256944,
+    "offlineWallLatencyP95Ms": 68.51841999741737,
+    "liveEndToEndInferenceLatencyMs": null
+  },
+  "yolo": {
+    "images": 56,
+    "positiveImages": 54,
+    "negativeImages": 2,
+    "targetTop1Accuracy": 0.8333333333333334,
+    "targetTop3Accuracy": 0.8703703703703703,
+    "correctTargetAvailability": 0.8703703703703703,
+    "allExpectedTargetsAvailable": 0.7037037037037037,
+    "falseTargetSuggestionImageRate": 0.10714285714285714,
+    "falseTargetSuggestionRate": 0.11940298507462686,
+    "unknownRejection": 1.0,
+    "targetToDatabaseMappingAccuracy": 1.0,
+    "correctServiceListAvailability": 0.8703703703703703,
+    "manualConfirmationRate": null,
+    "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+    "confirmationRequiredForEverySuggestion": true,
+    "offlineWallLatencyMeanMs": 43.21901408976763,
+    "offlineWallLatencyP95Ms": 52.982655994128436,
+    "liveEndToEndInferenceLatencyMs": null
+  },
+  "hybrid_crop_verify": {
+    "images": 56,
+    "positiveImages": 54,
+    "negativeImages": 2,
+    "targetTop1Accuracy": 0.7222222222222222,
+    "targetTop3Accuracy": 0.7407407407407407,
+    "correctTargetAvailability": 0.7407407407407407,
+    "allExpectedTargetsAvailable": 0.5185185185185185,
+    "falseTargetSuggestionImageRate": 0.017857142857142856,
+    "falseTargetSuggestionRate": 0.022727272727272728,
+    "unknownRejection": 1.0,
+    "targetToDatabaseMappingAccuracy": 1.0,
+    "correctServiceListAvailability": 0.7407407407407407,
+    "manualConfirmationRate": null,
+    "confirmationMeasurementStatus": "NO_HUMAN_INTERACTION_MEASURED",
+    "confirmationRequiredForEverySuggestion": true,
+    "offlineWallLatencyMeanMs": 119.98263203622628,
+    "offlineWallLatencyP95Ms": 221.75631799473194,
+    "liveEndToEndInferenceLatencyMs": null
+  }
+}

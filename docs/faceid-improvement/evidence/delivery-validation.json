@@ -1,0 +1,12 @@
+{
+  "required_management_documents_present": 7,
+  "markdown_files": 11,
+  "broken_local_links": [],
+  "secret_value_matches": [],
+  "source_hash_mismatches": [],
+  "historical_audit_changed": [],
+  "diff_whitespace_check": "PASS",
+  "owned_test_containers_remaining": [],
+  "no_personal_images_or_embedding_arrays_exported": true,
+  "project_database_used": false
+}

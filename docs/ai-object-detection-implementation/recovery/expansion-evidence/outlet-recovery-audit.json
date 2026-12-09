@@ -1,0 +1,532 @@
+{
+  "sourceId": "outlet-4xvv4-v1",
+  "url": "https://universe.roboflow.com/outletv2/outlet-4xvv4/dataset/1",
+  "license": "CC BY 4.0",
+  "totalRawImages": 11204,
+  "burstVideoShootImages": 10866,
+  "polygonImagesInRaw": 15,
+  "nonBurstUniquePrefixes": 50,
+  "acceptedCleanNonBurstRepresentatives": 44,
+  "rejectedNonBurstGroups": 6,
+  "accepted": [
+    {
+      "prefix": "0f19c606-c8eb-40bb-a99e-f3629caddf01_1-8a50a871f24f053b74b86ce6fba5f132_jpeg_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/0f19c606-c8eb-40bb-a99e-f3629caddf01_1-8a50a871f24f053b74b86ce6fba5f132_jpeg_jpg.rf.ee009a00afde7a11cbfe39675552ed1b.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/0f19c606-c8eb-40bb-a99e-f3629caddf01_1-8a50a871f24f053b74b86ce6fba5f132_jpeg_jpg.rf.ee009a00afde7a11cbfe39675552ed1b.txt",
+      "boxes": [
+        "0 0.5 0.4807692307692308 0.5384615384615384 0.8846153846153846"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "1-BusterPunch_US_1G_Duplex_Outlet_Smoked_Bronze_Side-1-scaled_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/1-BusterPunch_US_1G_Duplex_Outlet_Smoked_Bronze_Side-1-scaled_jpg.rf.08d8e5b655d0d36ecd6f4157e0bd50e6.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/1-BusterPunch_US_1G_Duplex_Outlet_Smoked_Bronze_Side-1-scaled_jpg.rf.08d8e5b655d0d36ecd6f4157e0bd50e6.txt",
+      "boxes": [
+        "0 0.49399038461538464 0.5012019230769231 0.3701923076923077 0.7091346153846154"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "1597ntltrbk-wall_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/1597ntltrbk-wall_jpg.rf.77c244774424b32da8914627622907d3.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/1597ntltrbk-wall_jpg.rf.77c244774424b32da8914627622907d3.txt",
+      "boxes": [
+        "0 0.5060096153846154 0.48197115384615385 0.2403846153846154 0.38221153846153844"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "1597ntltrla-wall_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/1597ntltrla-wall_jpg.rf.c0fc66464263260d32df63d1d1370e9d.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/1597ntltrla-wall_jpg.rf.c0fc66464263260d32df63d1d1370e9d.txt",
+      "boxes": [
+        "0 0.5348557692307693 0.4855769230769231 0.24759615384615385 0.3870192307692308"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "1597ntltrw-wall_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/1597ntltrw-wall_jpg.rf.0b051df8f582abfdc66fd49d74062264.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/1597ntltrw-wall_jpg.rf.0b051df8f582abfdc66fd49d74062264.txt",
+      "boxes": [
+        "0 0.5108173076923077 0.49038461538461536 0.22115384615384615 0.3581730769230769"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "185d40e5-d959-4841-abcf-350322c8f3ce_1-d69bcc1b8e09758b08012376ad787e6a_jpeg_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/185d40e5-d959-4841-abcf-350322c8f3ce_1-d69bcc1b8e09758b08012376ad787e6a_jpeg_jpg.rf.b99740425feeb32b040ee4ae4b2ccc05.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/185d40e5-d959-4841-abcf-350322c8f3ce_1-d69bcc1b8e09758b08012376ad787e6a_jpeg_jpg.rf.b99740425feeb32b040ee4ae4b2ccc05.txt",
+      "boxes": [
+        "0 0.2980769230769231 0.4855769230769231 0.5697115384615384 0.9447115384615384"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "2f3efa0a-bf19-4341-ac5c-ba81f95ca1fb_1-4ecaca4f2a5824fab5c719aa77ff7e04_jpeg_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/2f3efa0a-bf19-4341-ac5c-ba81f95ca1fb_1-4ecaca4f2a5824fab5c719aa77ff7e04_jpeg_jpg.rf.3b4320c743c1c7bf80e671da568e99c3.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/2f3efa0a-bf19-4341-ac5c-ba81f95ca1fb_1-4ecaca4f2a5824fab5c719aa77ff7e04_jpeg_jpg.rf.3b4320c743c1c7bf80e671da568e99c3.txt",
+      "boxes": [
+        "0 0.49278846153846156 0.49278846153846156 0.6802884615384616 0.40384615384615385"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "435_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/435_jpg.rf.1498e457f29026e40268ba1d168a1f7e.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/435_jpg.rf.1498e457f29026e40268ba1d168a1f7e.txt",
+      "boxes": [
+        "0 0.5348557692307693 0.5024038461538461 0.25 0.4735576923076923"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "786_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/786_jpg.rf.f0c400b1b7d8b285d84083992e270a15.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/786_jpg.rf.f0c400b1b7d8b285d84083992e270a15.txt",
+      "boxes": [
+        "0 0.5132211538461539 0.4735576923076923 0.31971153846153844 0.9471153846153846"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "988_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/988_jpg.rf.8c955c35b3a2b04f51a0f8770d8b2aaa.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/988_jpg.rf.8c955c35b3a2b04f51a0f8770d8b2aaa.txt",
+      "boxes": [
+        "0 0.4951923076923077 0.49759615384615385 0.33413461538461536 0.6322115384615384"
+      ],
+      "isPolygon": false,
+      "variantsCount": 3
+    },
+    {
+      "prefix": "Screenshot-84-1024x694_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/Screenshot-84-1024x694_jpg.rf.4feaf7ee741b99ed857f802e3d3c26bf.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/Screenshot-84-1024x694_jpg.rf.4feaf7ee741b99ed857f802e3d3c26bf.txt",
+      "boxes": [
+        "0 0.5300480769230769 0.5192307692307693 0.15384615384615385 0.3918269230769231"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "b7055c19387ccfe48400edfd83353734_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/b7055c19387ccfe48400edfd83353734_jpg.rf.b9a1e0cf1f36263a1754991f4b3c59f5.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/b7055c19387ccfe48400edfd83353734_jpg.rf.b9a1e0cf1f36263a1754991f4b3c59f5.txt",
+      "boxes": [
+        "0 0.5084134615384616 0.5036057692307693 0.8509615384615384 0.9110576923076923"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "download-1-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/download-1-_jpg.rf.c6237ddcabfea9c3cbe5ce1f8d2c7d0a.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/download-1-_jpg.rf.c6237ddcabfea9c3cbe5ce1f8d2c7d0a.txt",
+      "boxes": [
+        "0 0.5048076923076923 0.5048076923076923 0.5216346153846154 0.8341346153846154"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "download-2-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/download-2-_jpg.rf.1b65347eadafa6ec21202acd6d0d1989.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/download-2-_jpg.rf.1b65347eadafa6ec21202acd6d0d1989.txt",
+      "boxes": [
+        "0 0.4855769230769231 0.4951923076923077 0.6514423076923077 0.9807692307692307"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "download-3-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/download-3-_jpg.rf.b146fb9759b9ca60297e21e69f131875.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/download-3-_jpg.rf.b146fb9759b9ca60297e21e69f131875.txt",
+      "boxes": [
+        "0 0.5600961538461539 0.44350961538461536 0.65625 0.2644230769230769"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "download-4-_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/download-4-_jpg.rf.29c4692e6ebbedc436f29888fb7f4b48.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/download-4-_jpg.rf.29c4692e6ebbedc436f29888fb7f4b48.txt",
+      "boxes": [
+        "0 0.33533653846153844 0.4963942307692308 0.2283653846153846 0.9326923076923077"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "download-5-_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/download-5-_jpg.rf.202e0b8f0db863cbbefbf75d0fb7f029.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/download-5-_jpg.rf.202e0b8f0db863cbbefbf75d0fb7f029.txt",
+      "boxes": [
+        "0 0.5192307692307693 0.515625 0.8846153846153846 0.9447115384615384"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "download-6-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/download-6-_jpg.rf.4d50f6626db3bf8111fdd6374e4f4289.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/download-6-_jpg.rf.4d50f6626db3bf8111fdd6374e4f4289.txt",
+      "boxes": [
+        "0 0.47716346153846156 0.5504807692307693 0.6177884615384616 0.25240384615384615"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "download_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/download_jpg.rf.8c7b4a208afffbde92863fba4d9fd514.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/download_jpg.rf.8c7b4a208afffbde92863fba4d9fd514.txt",
+      "boxes": [
+        "0 0.5072115384615384 0.4483173076923077 0.7620192307692307 0.47836538461538464"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images-1-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-1-_jpg.rf.efb31da5f8f98f21d1afedcedd5dbe11.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-1-_jpg.rf.efb31da5f8f98f21d1afedcedd5dbe11.txt",
+      "boxes": [
+        "0 0.4519230769230769 0.4182692307692308 0.25961538461538464 0.7043269230769231"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "images-10-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-10-_jpg.rf.5a88cb6d21549501b8e471747c3fe1a5.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-10-_jpg.rf.5a88cb6d21549501b8e471747c3fe1a5.txt",
+      "boxes": [
+        "0 0.29927884615384615 0.28966346153846156 0.08413461538461539 0.23798076923076922"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-11-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-11-_jpg.rf.76e24ea016ba5532a297e0d194e4e1c5.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-11-_jpg.rf.76e24ea016ba5532a297e0d194e4e1c5.txt",
+      "boxes": [
+        "0 0.5132211538461539 0.49399038461538464 0.5384615384615384 0.75"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-13-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-13-_jpg.rf.842809de000064d0c59862bb207a3180.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-13-_jpg.rf.842809de000064d0c59862bb207a3180.txt",
+      "boxes": [
+        "0 0.47836538461538464 0.5420673076923077 0.20192307692307693 0.5841346153846154"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images-16-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-16-_jpg.rf.e36435e5e8ebedc83ed7e4033421d7a3.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-16-_jpg.rf.e36435e5e8ebedc83ed7e4033421d7a3.txt",
+      "boxes": [
+        "0 0.5649038461538461 0.5480769230769231 0.17908653846153846 0.4831730769230769",
+        "0 0.5024038461538461 0.5240384615384616 0.4387019230769231 0.5913461538461539",
+        "0 0.46634615384615385 0.5132211538461539 0.5697115384615384 0.7451923076923077"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-17-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-17-_jpg.rf.545629bf3234d6e3e01647c8adb6e524.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-17-_jpg.rf.545629bf3234d6e3e01647c8adb6e524.txt",
+      "boxes": [
+        "0 0.4879807692307692 0.5204326923076923 0.8485576923076923 0.5288461538461539"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images-18-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-18-_jpg.rf.19427965a27916491e777272ab50e3c3.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-18-_jpg.rf.19427965a27916491e777272ab50e3c3.txt",
+      "boxes": [
+        "0 0.78125 0.5528846153846154 0.18269230769230768 0.4326923076923077"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-19-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-19-_jpg.rf.b3e0d695cb1e3d63fbcbadc4773f7b8a.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-19-_jpg.rf.b3e0d695cb1e3d63fbcbadc4773f7b8a.txt",
+      "boxes": [
+        "0 0.6286057692307693 0.5360576923076923 0.25721153846153844 0.2620192307692308"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images-2-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-2-_jpg.rf.6bbe322467e20a42fbf939b004f32f5e.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-2-_jpg.rf.6bbe322467e20a42fbf939b004f32f5e.txt",
+      "boxes": [
+        "0 0.5240384615384616 0.49278846153846156 0.5745192307692307 0.8509615384615384"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "images-20-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-20-_jpg.rf.2fc8cc2e27e376c6822a9ff6dbf1252d.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-20-_jpg.rf.2fc8cc2e27e376c6822a9ff6dbf1252d.txt",
+      "boxes": [
+        "0 0.46274038461538464 0.4651442307692308 0.24519230769230768 0.8870192307692307"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-21-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-21-_jpg.rf.64f2c1b3f57f4ba106f2c3476ec9a97e.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-21-_jpg.rf.64f2c1b3f57f4ba106f2c3476ec9a97e.txt",
+      "boxes": [
+        "0 0.5300480769230769 0.4963942307692308 0.6442307692307693 0.7283653846153846"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "images-22-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-22-_jpg.rf.db94db32782a819ee0893daa1c4426e9.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-22-_jpg.rf.db94db32782a819ee0893daa1c4426e9.txt",
+      "boxes": [
+        "0 0.4951923076923077 0.5048076923076923 0.5144230769230769 0.875"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-3-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-3-_jpg.rf.24c8661edbaee1e51cb68c0e5a376614.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-3-_jpg.rf.24c8661edbaee1e51cb68c0e5a376614.txt",
+      "boxes": [
+        "0 0.5300480769230769 0.5024038461538461 0.8533653846153846 0.6370192307692307"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images-4-_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/images-4-_jpg.rf.9acddfc2be0215154292c242926e824e.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/images-4-_jpg.rf.9acddfc2be0215154292c242926e824e.txt",
+      "boxes": [
+        "0 0.7704326923076923 0.5564903846153846 0.4326923076923077 0.7908653846153846"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    },
+    {
+      "prefix": "images-6-_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/images-6-_jpg.rf.f4af9a1c80f68923d99b8031b10ca826.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/images-6-_jpg.rf.f4af9a1c80f68923d99b8031b10ca826.txt",
+      "boxes": [
+        "0 0.6887019230769231 0.4074519230769231 0.17067307692307693 0.7451923076923077"
+      ],
+      "isPolygon": false,
+      "variantsCount": 1
+    },
+    {
+      "prefix": "images-7-_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/images/images-7-_jpg.rf.ae534d8d0e3dbeedb7c0e1607ce8379e.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/test/labels/images-7-_jpg.rf.ae534d8d0e3dbeedb7c0e1607ce8379e.txt",
+      "boxes": [
+        "0 0.36778846153846156 0.44471153846153844 0.3317307692307692 0.8173076923076923"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "images-8-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-8-_jpg.rf.eb1549ad7237e11a8bcf3f35df6b63d9.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-8-_jpg.rf.eb1549ad7237e11a8bcf3f35df6b63d9.txt",
+      "boxes": [
+        "0 0.4963942307692308 0.3449519230769231 0.9663461538461539 0.27884615384615385"
+      ],
+      "isPolygon": false,
+      "variantsCount": 3
+    },
+    {
+      "prefix": "images-9-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-9-_jpg.rf.f079524e53d6532efe89c6b92acd849f.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images-9-_jpg.rf.f079524e53d6532efe89c6b92acd849f.txt",
+      "boxes": [
+        "0 0.5072115384615384 0.4795673076923077 0.8533653846153846 0.4206730769230769"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images12_png_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images12_png_jpg.rf.253ad7ef961c4bfd54e05db113cd2510.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images12_png_jpg.rf.253ad7ef961c4bfd54e05db113cd2510.txt",
+      "boxes": [
+        "0 0.49038461538461536 0.5324519230769231 0.32211538461538464 0.5384615384615384"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "images_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images_jpg.rf.eab65662321f28067fb4928930c47591.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/images_jpg.rf.eab65662321f28067fb4928930c47591.txt",
+      "boxes": [
+        "0 0.5132211538461539 0.3918269230769231 0.6754807692307693 0.21634615384615385"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "img_6477-1_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/img_6477-1_jpg.rf.78fdbaa412864c8fae1784134948f469.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/img_6477-1_jpg.rf.78fdbaa412864c8fae1784134948f469.txt",
+      "boxes": [
+        "0 0.4795673076923077 0.4362980769230769 0.10817307692307693 0.1971153846153846"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "legrand-1597ntltriccd4-6991388_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/legrand-1597ntltriccd4-6991388_jpg.rf.2a3dfc2dfc7a6051ac85d0eba3168db5.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/legrand-1597ntltriccd4-6991388_jpg.rf.2a3dfc2dfc7a6051ac85d0eba3168db5.txt",
+      "boxes": [
+        "0 0.4951923076923077 0.5048076923076923 0.6153846153846154 0.96875"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "legrand-1597ntltrwccd4-6991388_png_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/legrand-1597ntltrwccd4-6991388_png_jpg.rf.e361ec4b9d4d43526c553dfac0e13d42.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/legrand-1597ntltrwccd4-6991388_png_jpg.rf.e361ec4b9d4d43526c553dfac0e13d42.txt",
+      "boxes": [
+        "0 0.5324519230769231 0.5 0.6514423076923077 0.9951923076923077"
+      ],
+      "isPolygon": false,
+      "variantsCount": 7
+    },
+    {
+      "prefix": "legrand-885trgcc12-6991388_png_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/legrand-885trgcc12-6991388_png_jpg.rf.cefe78c1930018c6a0e54a2ab8040c1b.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/legrand-885trgcc12-6991388_png_jpg.rf.cefe78c1930018c6a0e54a2ab8040c1b.txt",
+      "boxes": [
+        "0 0.5 0.5048076923076923 0.9927884615384616 0.6322115384615384"
+      ],
+      "isPolygon": false,
+      "variantsCount": 9
+    },
+    {
+      "prefix": "legrand-885tri-6991388_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/images/legrand-885tri-6991388_jpg.rf.fb86fdf500117f1acc23656e0f1384f7.jpg",
+      "label": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/valid/labels/legrand-885tri-6991388_jpg.rf.fb86fdf500117f1acc23656e0f1384f7.txt",
+      "boxes": [
+        "0 0.5192307692307693 0.5036057692307693 0.6346153846153846 0.9879807692307693"
+      ],
+      "isPolygon": false,
+      "variantsCount": 5
+    }
+  ],
+  "rejected": [
+    {
+      "prefix": "c7ee8966-9b57-4e56-81a8-953e84e3bcf6_1-b3410af9533c2452a8b3b56b98e2d4e4_jpeg_jpg",
+      "count": 7,
+      "reason": "UNMOUNTED_HARDWARE_OR_GRAPHIC_OR_POLYGON_ONLY"
+    },
+    {
+      "prefix": "images-12-_jpg",
+      "count": 3,
+      "reason": "UNMOUNTED_HARDWARE_OR_GRAPHIC_OR_POLYGON_ONLY"
+    },
+    {
+      "prefix": "images-14-_jpg",
+      "count": 5,
+      "reason": "UNMOUNTED_HARDWARE_OR_GRAPHIC_OR_POLYGON_ONLY"
+    },
+    {
+      "prefix": "images-15-_jpg",
+      "count": 7,
+      "reason": "UNMOUNTED_HARDWARE_OR_GRAPHIC_OR_POLYGON_ONLY"
+    },
+    {
+      "prefix": "images-5-_jpg",
+      "count": 9,
+      "reason": "UNMOUNTED_HARDWARE_OR_GRAPHIC_OR_POLYGON_ONLY"
+    },
+    {
+      "prefix": "images7_jpg",
+      "count": 1,
+      "reason": "UNMOUNTED_HARDWARE_OR_GRAPHIC_OR_POLYGON_ONLY"
+    }
+  ],
+  "note": "Burst/video frames (10866 imgs from 5 shoots) and multi-outlet incomplete polygon proposals kept outside main training."
+}

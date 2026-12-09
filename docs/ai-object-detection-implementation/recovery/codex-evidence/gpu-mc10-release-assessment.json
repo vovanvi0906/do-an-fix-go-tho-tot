@@ -1,0 +1,40 @@
+{
+  "modelVersion": "fixgo-verified-selection-b85ebbd82a0c",
+  "releaseStatus": "EXPERIMENTAL",
+  "activated": false,
+  "objectDetectorEnabled": false,
+  "activeServingModels": [
+    "CLIP ViT-B/32",
+    "YOLOv8n-cls FixGo"
+  ],
+  "acceptancePassed": false,
+  "metricTargetsPassed": false,
+  "criteriaApproved": false,
+  "candidatePrepared": false,
+  "independentEvaluation": true,
+  "sha256": "b85ebbd82a0cc855f067fd5ca598cf5daa9025fa145d5f280b8acf99c7d6864e",
+  "archiveSha256": "e6c2639b90b887811f210d38637002d381354720358adaee2a5cbeff17cc64c7",
+  "holdoutDatasetVersion": "911efbebc72b4c1de4fb34558c992213092d87ac316f24118366019f676bd745",
+  "operatingThreshold": 0.35,
+  "validationMetrics": {
+    "images": 581,
+    "macroAP50": 0.6712,
+    "macroAP50_95": 0.4705,
+    "microPrecision": 0.7282,
+    "microRecall": 0.622,
+    "macroF1": 0.6865
+  },
+  "independentHoldoutMetrics": {
+    "positiveImages": 461,
+    "oodImages": 68,
+    "totalImages": 529,
+    "macroPrecision": 0.6806,
+    "macroRecall": 0.5609,
+    "mAP50": 0.5897,
+    "mAP50_95": 0.3547,
+    "oodFalsePositiveImageRate": 0.2206,
+    "oodUnknownRejectionRate": 0.7794,
+    "meanLatencyMs": 45.33
+  },
+  "releaseBlocker": "METRIC_TARGETS_FAILED; BUSINESS_MAPPING_NOT_ACCEPTED; CRITERIA_NOT_APPROVED; TRAINING_IMAGE_RIGHTS_REVIEW_UNRESOLVED; TRAINING_ANNOTATION_CORRECTIONS_UNRESOLVED"
+}

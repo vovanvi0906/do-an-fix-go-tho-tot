@@ -1,0 +1,20 @@
+{
+  "status": "BLOCKED_DATASET_NOT_READY_NO_TRAINING",
+  "datasetReviewManifest": ".detector-data/v2-recovery-20261206/v2-adjudicated-e7be21356a03.json",
+  "datasetReviewVersion": "e7be21356a0399319890e5294f0becfc7937c772b31e7319cb1b337b590922a6",
+  "usagePolicy": "docs/ai-object-detection-implementation/recovery/codex-evidence/research-usage-policy.json",
+  "usagePolicySha256": "95e5defce6b6a27f2ea1d922907293864591fec282a0a325554226c84a1adc3d",
+  "requiredModelUsageLabel": "RESEARCH_ONLY",
+  "commercialDeploymentAllowed": false,
+  "developmentDemoAllowedOnlyAfterDataAndQualityGates": true,
+  "qualityGatesUnchanged": true,
+  "trainingAllowed": false,
+  "datasetZipPrepared": false,
+  "newColabNotebookPrepared": false,
+  "colabActionRequestedFromUser": false,
+  "initializationNotYetSelected": "Compare generic COCO pretrained vs imported GPU-v1 warm start with common approved v2 data and Validation controls",
+  "experimentStrategy": "docs/ai-object-detection-implementation/recovery/codex-evidence/v2-controlled-experiment-strategy.json",
+  "nextCondition": "Expand reviewed accepted coverage from33 images;1721 review-required rows; v4 incomplete; finalize grouped split and all quality gates before any ZIP/notebook or GPU request",
+  "acceptedImageManifest": ".detector-data/v2-recovery-20261206/accepted-images-2cef932cb809-e7be2135.json",
+  "versionedRightsManifest": ".detector-data/v2-recovery-20261206/research-rights-e7be21356a03.json"
+}

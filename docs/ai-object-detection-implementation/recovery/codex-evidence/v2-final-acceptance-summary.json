@@ -1,0 +1,57 @@
+{
+  "reviewManifest": ".detector-data/v2-recovery-20261206/v2-final-adjudicated-562fbd3780ac.json",
+  "acceptedManifest": ".detector-data/v2-recovery-20261206/v2-final-accepted-904f5df14921.json",
+  "rightsManifest": ".detector-data/v2-recovery-20261206/v2-per-image-rights-manifest.json",
+  "version": "562fbd3780ace4d44f6e4cfde559cb1c0e3f9006367eae169f5ab25017cd9d8f",
+  "acceptedVersion": "904f5df1492170a2b7c9fd7fb4ce048d1eef1e60bc8438e1dd5a7d74f1e26806",
+  "statusCounts": {
+    "APPROVED": 1643,
+    "EXCLUDED": 1272,
+    "QUARANTINED": 133,
+    "RESERVED_HOLDOUT": 24
+  },
+  "splitCounts": {
+    "train": 1179,
+    "val": 227,
+    "test": 237
+  },
+  "approvedPositiveImagesPerClass": {
+    "air_conditioner": 96,
+    "blender": 126,
+    "ceiling_fan": 430,
+    "faucet": 239,
+    "microwave": 178,
+    "power_outlet": 183,
+    "refrigerator": 193,
+    "sink": 228,
+    "toilet": 156,
+    "washing_machine": 233
+  },
+  "approvedInstancesPerClass": {
+    "air_conditioner": 102,
+    "blender": 135,
+    "ceiling_fan": 469,
+    "faucet": 292,
+    "microwave": 180,
+    "power_outlet": 214,
+    "refrigerator": 202,
+    "sink": 256,
+    "toilet": 156,
+    "washing_machine": 377
+  },
+  "approvedNegativeImages": 150,
+  "nearDupsDhashLe4": [
+    [
+      "oi-train-2f967529d6a2bc7f",
+      "oi-test-6f17dcc342355b2e",
+      4
+    ],
+    [
+      "oi-train-e086c4fe4413808b",
+      "oi-test-6f17dcc342355b2e",
+      4
+    ]
+  ],
+  "eligibleCrossSplitConflicts": {},
+  "exportAndTrainingReady": true
+}

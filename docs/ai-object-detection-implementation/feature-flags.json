@@ -1,0 +1,8 @@
+{
+  "OBJECT_DETECTOR_ENABLED": "false",
+  "OBJECT_DETECTOR_MANIFEST": null,
+  "OBJECT_DETECTOR_TIMEOUT_SECONDS": "4",
+  "NODE_ENV": "development",
+  "activation": "Only evaluated CANDIDATE or APPROVED/ACTIVE;EXPERIMENTAL smoke always refused",
+  "rollback": "Set OBJECT_DETECTOR_ENABLED=false then restart AI; CLIP/manual flow stays"
+}

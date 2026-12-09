@@ -1,0 +1,116 @@
+[
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/MODEL-COMPARISON.md",
+    "sha256": "be2705fa0fb65080dc062597a24bd0e7b7175c2e7cd6d43e35418b80551e6234",
+    "bytes": 5052,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/TRAINING-ANALYSIS.md",
+    "sha256": "b56216e485f642fcb4b3b45afb3d906fab754cfc449a048f615ea7e4c0a3ac5a",
+    "bytes": 6604,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/CUSTOMER-APP-USER-TEST-GUIDE.md",
+    "sha256": "a68b0c91e9c798148596c0d6e0bc641171b463dd4a1e574fc3aaa372ff981a58",
+    "bytes": 3664,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/EXECUTION-TRACKER.md",
+    "sha256": "9a82fb763abc9d2b0eb460fe7de3550d6d51a3ae2f1a78d720cdd0bf7568666e",
+    "bytes": 3062,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/selection-lock-v2.json",
+    "sha256": "edb063f647ec235941885a59b68007448541f3b4ccab19f188469c5f8ce24144",
+    "bytes": 3195,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/gpu-v2-model-manifest.json",
+    "sha256": "b035b7ee09134b164af5cabb7de519173a02dc9848d7141ea23e25c85e06ae53",
+    "bytes": 1809,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/V4-INDEPENDENT-EVALUATION.md",
+    "sha256": "dd98cbf63e8f05047e34f9837ebff54b5eca7cb12f106f663664618eec8a10b2",
+    "bytes": 7423,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/EVIDENCE-INDEX.md",
+    "sha256": "6b768ab8d4fa83bc156d33431ba8f7e7c93ba8c175afd0bfa82f98b96a63f560",
+    "bytes": 4549,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/per-class-analysis.json",
+    "sha256": "d595570fa6337837dfc288fbdb8da7f4e9ae2ec08e081135247911b3b9ee7360",
+    "bytes": 13609,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/gpu-v2-integrity.json",
+    "sha256": "223555a77e2eb084fc104329113fc4fe6de6efb53b678adaeb16660c2b5d5c3a",
+    "bytes": 2513,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/v4-evaluation-results.json",
+    "sha256": "753ee198bdacfb1fe7b714493cfe78fb698ff27bf89b671632bf27679c9c8cdf",
+    "bytes": 37944,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/catalog-mapping-audit.json",
+    "sha256": "dd41cf67104ec9710505f59e18a1495a2a4696c6389fd986da6c0c3a9296ff66",
+    "bytes": 2316,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/MASTER-CHECKLIST.md",
+    "sha256": "51b731336dcd2ce4fb6e470d0d1a0a1de26dcf80d7353b1d017dc652f396894e",
+    "bytes": 1796,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/REAL-DEVICE-TEST-LOG.md",
+    "sha256": "2d2eda4a8b2e94942e8175de7a9478641d27690d474736b8608597ae0c841b55",
+    "bytes": 2882,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/GPU-V2-INTAKE-REPORT.md",
+    "sha256": "267aa5baebe5c256c63dd8a0609b539be6dc7aeb985cc512afdb5b69358665ef",
+    "bytes": 3166,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/HANDOVER.md",
+    "sha256": "8f24a85e68e8e666d1d2b79dc7903ed0d05c9274be753773f7fd8e7ca43ec50c",
+    "bytes": 6699,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/checkpoint.json",
+    "sha256": "0ef5b9e7a80159513c4f8056cfe5fb957559788214d858527eb556c57cc3532d",
+    "bytes": 1265,
+    "parsed": true
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/FINAL-EVALUATION-REPORT.md",
+    "sha256": "4a47a67ec580214ad8af4f76f8798d80fcbcd219d1efea1ef6f6f8a10437ddfd",
+    "bytes": 8120,
+    "parsed": false
+  },
+  {
+    "path": "docs/ai-object-detection-implementation/v2-final-evaluation/model-comparison.json",
+    "sha256": "37234cf3cd65924b1206ceb9a32feeefc1d2e31d778f8071200231c2f629d8fc",
+    "bytes": 13939,
+    "parsed": true
+  }
+]

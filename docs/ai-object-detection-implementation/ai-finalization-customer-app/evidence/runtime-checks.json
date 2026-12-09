@@ -1,0 +1,89 @@
+{
+  "ai": {
+    "status": 200,
+    "response": {
+      "status": "online",
+      "service": "FixGo Pro AI Service",
+      "version": "2.0.0",
+      "clip": true,
+      "classifier_mode": "object_first",
+      "objectDetector": {
+        "status": "EXPERIMENTAL_PREVIEW",
+        "modelVersion": "fixgo-mc10-v2-experimental"
+      },
+      "engine": "model",
+      "models_loaded": {
+        "yolo_cls": true,
+        "face_detector": true,
+        "face_recognizer": true,
+        "opencv_cv": true,
+        "clip": true
+      },
+      "weights_available": [
+        "blaze_face_short_range.tflite",
+        "face_detection_yunet_2023mar.onnx",
+        "yolov8n-cls-fixgo.pt",
+        "face_recognition_sface_2021dec.onnx",
+        "yolov8n.pt"
+      ],
+      "recommendationModels": {
+        "objectRecognition": "openai/clip-vit-base-patch32",
+        "categoryClassification": "yolov8n-cls-fixgo.pt"
+      }
+    }
+  },
+  "catalog": {
+    "status": 200,
+    "response": {
+      "source": "backend",
+      "version": "cdcdf23c6840",
+      "updatedAt": 1796659732.5089192,
+      "targetCount": 70,
+      "visualTargetCount": 66
+    }
+  },
+  "metro": {
+    "status": 200,
+    "response": "packager-status:running"
+  },
+  "backendCatalog": {
+    "status": 200,
+    "response": {
+      "count": 70
+    }
+  },
+  "deviceConnectivity": {
+    "usbBackend": {
+      "http200": true,
+      "metroStatusRunning": false,
+      "exitCode": 0,
+      "probe": "stdin kept open for response; no app or camera interaction"
+    },
+    "usbMetroAlternate": {
+      "http200": true,
+      "metroStatusRunning": true,
+      "exitCode": 0,
+      "probe": "stdin kept open for response; no app or camera interaction"
+    },
+    "lanMetro": {
+      "http200": true,
+      "metroStatusRunning": true,
+      "exitCode": 0
+    },
+    "lanBackend": {
+      "http200": true,
+      "metroStatusRunning": false,
+      "exitCode": 0,
+      "probe": "stdin kept open for response; no app or camera interaction"
+    }
+  },
+  "adbReverse": [
+    "UsbFfs tcp:3000 tcp:3000",
+    "UsbFfs tcp:8000 tcp:8000",
+    "UsbFfs tcp:8083 tcp:8081",
+    ""
+  ],
+  "metro8081DeviceConflict": "Device already listens on8081; no existing listener stopped. USB alternate8083->host8081 configured.",
+  "realDeviceUserFlowVerified": false,
+  "installedCustomerBuild": "com.fixgo.app1.0.0 DEBUGGABLE (package metadata only)"
+}

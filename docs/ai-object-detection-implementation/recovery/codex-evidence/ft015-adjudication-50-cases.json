@@ -1,0 +1,690 @@
+{
+  "status": "ADJUDICATED_50_CASES_SEPARATE_V2_OVERLAY",
+  "baseDatasetVersion": "dff27d1b65b3903119ae5b310173287ba231a8f75f98878033e29e377b518445",
+  "baseBundleModified": false,
+  "totalCases": 50,
+  "byClassification": {
+    "INCORRECT_CLASS": 21,
+    "CONFIRMED_ERROR": 5,
+    "CORRECT_ANNOTATION": 7,
+    "AMBIGUOUS": 8,
+    "INCORRECT_NEGATIVE": 9
+  },
+  "byDecision": {
+    "EXCLUDED": 38,
+    "RETAIN_VERIFIED_SUBSET_BOXES": 5,
+    "KEEP_AS_IS": 7
+  },
+  "visualSheet": ".detector-data/correction-proposals-v2/highres-review/adjudicated-v2-overlay-boxes.jpg",
+  "cases": [
+    {
+      "id": "oi-train-0dd42b6907f9d661",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "90474c2c4c08ba820ebf188aefdf0309c6281386b75f0828d02dadcb75bf04f5",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-0.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-bb3c7c92fb675714",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "3d3e001bb32e9d5ad6e05319cd2787ccb782d1824327422290c1216e2be6acb7",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-0.jpg",
+      "classification": "CONFIRMED_ERROR",
+      "decision": "RETAIN_VERIFIED_SUBSET_BOXES",
+      "reason": "Retain canonical multi-gang power strip b0 only; drop male plug b1 and travel adapter b2",
+      "correctedBoxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.4068625,
+            0.4362745,
+            0.813725,
+            0.872549
+          ]
+        }
+      ],
+      "excluded": false
+    },
+    {
+      "id": "oi-train-4fd545f57742bc27",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "1934500514540df46a4d484c9a6521c41b8d4e0d7c786ddc0bd36e376b1a0dd8",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-0.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-e38c40c24feec4e3",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "1813fdb552c6fedead546194320464b4d8b55a99773529c143fb093a9741a05d",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-0.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-b85fcf93198ad80a",
+      "sourceId": "openimages-v7-validation",
+      "split": "train",
+      "imageSha256": "c98ef844789802dae941f5cbd439b85e240a5f84b6fed6e0e3e0c36b89c1ffd0",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-0.jpg",
+      "classification": "CONFIRMED_ERROR",
+      "decision": "RETAIN_VERIFIED_SUBSET_BOXES",
+      "reason": "Retain canonical AC wall outlets b0, b2 only; drop telecom/USB/RJ45 plates b1, b3",
+      "correctedBoxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.28249098,
+            0.32129964499999997,
+            0.35559567999999997,
+            0.36101085
+          ]
+        },
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.719314095,
+            0.2915162575,
+            0.43140793,
+            0.424187745
+          ]
+        }
+      ],
+      "excluded": false
+    },
+    {
+      "id": "oi-train-c2d67c6417686308",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "958f9bda46e495c4ab4c837c26367084987f5f81ad5b3a6e746914be34c9a079",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-2c558a2d13528bd2",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "242ad7b66359b6fb1152587e89cab9a4e369fb0bc0797f4ad9a33a1375b0de96",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "CONFIRMED_ERROR",
+      "decision": "RETAIN_VERIFIED_SUBSET_BOXES",
+      "reason": "Retain canonical duplex AC wall outlet b1 only; drop USB 5V port b0",
+      "correctedBoxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.6699999999999999,
+            0.39812499999999995,
+            0.35000000000000003,
+            0.21875
+          ]
+        }
+      ],
+      "excluded": false
+    },
+    {
+      "id": "oi-train-c24e47e5ee6a3113",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "e2f4c1f1f13d016751ece37f14f3f39f829890651641bc79bd6c1df28abdcf1e",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-27d0197cc9e4f0a3",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "154a716cb431a6334bfcb68a7339b2b5a0fec4a49c603b00fb51e502be26e72c",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "CONFIRMED_ERROR",
+      "decision": "RETAIN_VERIFIED_SUBSET_BOXES",
+      "reason": "Retain canonical switched UK wall outlet b1 only; drop detached male plug b0",
+      "correctedBoxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.681875,
+            0.46331100000000003,
+            0.49750000000000005,
+            0.682032
+          ]
+        }
+      ],
+      "excluded": false
+    },
+    {
+      "id": "oi-train-4e3139d069f30167",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "82b1320f347c49e0e5999370f43517cbe025e50ee85938c223f9d6dd438d76b0",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-970b6484c22e5b8d",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "8a92745cc1ce9f8827088f00fa97160f26d83c4f810a3dd2c106d69d6001c72f",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-8424a65679e1bc75",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "24948a35dc2c191886af474aa73cf15b73cc52897963920703001c5912a19056",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-af0c15de50ba9d23",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "74e9f31f88fcf57ee6d67fc15ca898f6ea7a4efb04cd22ec7050b2d988f63be8",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-855ceffe75e0f2fa",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "ee70e1d65047f1e112b718cd0f46388101888b2b02f7724e137bc612dea7032c",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-30.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-0a9b267449654fb5",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "8241eec700be7ea2293ba11ab13431f356e53f5e7a98f79777447a6d629d9468",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-13144eeddd67a3dc",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "8bccfffcd44eabd7612b3ab3e2abedda8cc8ec78868f49302a0b6b2ae3418d06",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-4b6c9752bd89ff20",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "ecc5a419ad6720d00957cbd149b69514a3f9b9998f29613d54a26a921db15448",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-04234cffc3e51a9b",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "fc812b293d807106e25cfa193c46ebb7e129c787dc0c14640d8c9a8a9ea36d6a",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Verified 3-way multi-socket floor tap with single valid box b0",
+      "correctedBoxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.33406250000000004,
+            0.556754,
+            0.14937500000000004,
+            0.301126
+          ]
+        }
+      ],
+      "excluded": false
+    },
+    {
+      "id": "oi-train-fb31afc7bf053a4a",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "088947d06c7ca7f63f3642c59075e19f3bbc6f22bb9d8ae7607a9654cd420d14",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-0e6150077e6228ef",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "b6471e1b0f2f3007281731f8d90a49de38a9b9c7dddec39e19c6a0859ddae165",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "CONFIRMED_ERROR",
+      "decision": "RETAIN_VERIFIED_SUBSET_BOXES",
+      "reason": "Retain canonical EU Schuko wall outlet b0 only; drop inserted red plug b1",
+      "correctedBoxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.4875,
+            0.4534375,
+            0.6849999999999999,
+            0.906875
+          ]
+        }
+      ],
+      "excluded": false
+    },
+    {
+      "id": "oi-train-48645a62fc30bd38",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "eb297b7e021c968c4020e3085d93f8be48c3eeba1333f67eadfe73321d12352a",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-af611d2b47626d20",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "6c02d30891f0455d72b41bba68b43ddfc0a429342ed70116c51f44462f73b253",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-60.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-0aabf32513ebb99e",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "83e50ba860cadeb0597522896d523c64cce0ab83d063ce3016629e5c164a60ff",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Catalog sample sheet mixing light switches and Swiss outlets (depiction)",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-b21909f8638b45ac",
+      "sourceId": "openimages-v7-validation",
+      "split": "train",
+      "imageSha256": "48ed6e58e29f23516376c93744c9c2bf3c66dc7d5067d93248a3856e9b4451d0",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Mercury UPS back-panel AC receptacles (device output domain vs wall/strip outlet)",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-3cc7f2445d49a7f8",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "619d674a91fe64061e513da544c65d1f618c271efaa85ae5e586d54b67842299",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-3ec1d2183cbb45f7",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "63b76fc6e1efbb8637406bdff003db1291d52629ab4c82fdb27f8913a7f8a3e9",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-172030ddb3dc06da",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "7af4c81031a1631da3d95c07c7b500cb9954d6a93ffe2b9a7ec0a5097875b6c7",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-b207e125798ded4d",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "033d01366379ba114e8ed8343c2ef80936d57b51c22c94b38dd869dd0eb8c948",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-train-a174ec1488675e9d",
+      "sourceId": "openimages-v7-train",
+      "split": "train",
+      "imageSha256": "e41d530f80c79a6ec82f4fcaf5d373f65c0c798d3a8b603898645bbf0a1ece19",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/outlet-openimages-90.jpg",
+      "classification": "INCORRECT_CLASS",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed plug/adapter/switch/USB/PC port outside canonical power_outlet scope",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-fb6e35f4e8ad790f",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "079d68ea56514486700796e12dcc2d2c0180f038c9e516f940e7cd962d0b485e",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-30.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Full-res verified white cabinet with bowls; zero FixGo targets",
+      "correctedBoxes": [],
+      "excluded": false
+    },
+    {
+      "id": "rf-hh-neg-51ioC-jrRmL-_SY250__jpg.rf.36be267f848066d97a88a910295b9697",
+      "sourceId": "roboflow-household-v1-neg",
+      "split": "train",
+      "imageSha256": "5b292052b957af59e795405536aa822595dfea8a8403d8a2e8da8cc16a97dcc7",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-60.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed visible faucet and sink; exclude (do not guess boxes)",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-7c4cc3b73b2b6281",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "158046a7bcb97b9029ef08f8f47e9f3290f3fdd9ec49114037662dcd9baa747e",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-60.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Full-res verified electric bass guitar jack and knobs; not a power outlet",
+      "correctedBoxes": [],
+      "excluded": false
+    },
+    {
+      "id": "oi-validation-29119f3785417a76",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "13c58a9bc408b25dfc2d209a75084d907d34761d809ccc81f1aa4ac5c0f267ea",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-90.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed ceiling fan; exclude from negatives",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "rf-hh-neg-61PTCsP5SHL-_SY250__jpg.rf.b81413d06ac956ad7a145c05a7028136",
+      "sourceId": "roboflow-household-v1-neg",
+      "split": "train",
+      "imageSha256": "061ce59585532e2871848b660054b653ea82c4a50c910c8bc5a327e41455b04b",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-120.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed two bathroom faucets and sink; exclude from negatives",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-cce5c3b34c5c735e",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "0205c6e2b9288b5cb398d80840f5daef09fb7d07a3ca9a10e7b41e703d8c9a51",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-120.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Full-res shows partial white sink edge at far bottom-left and glass toilet reflection",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "coco-287347",
+      "sourceId": "coco-lvis-2017",
+      "split": "train",
+      "imageSha256": "13276f8d15148d023ebcc28e52226350b95332533c778d1f87d44633e7c4304d",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-150.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed kitchen sink and faucet behind pizza; exclude from negatives",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-10c183f776fe5e73",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "b51265a6e5b103bea44245a96994d965e801c98d512df9f093b22c221dc67794",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-180.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed partial stainless sink and faucet on left counter; exclude",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "coco-171757",
+      "sourceId": "coco-lvis-2017",
+      "split": "train",
+      "imageSha256": "2b1f3289118def85d351803e8afce0429c2deaa6e5bc290e3ca8eb50cacd3edd",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-240.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Full-res shows blurry dark room corner with wall vent and indistinct appliances",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-0f8b7904cd67e36b",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "cf993e81300d202cee14f3975e56567d19f2d4cac5a34c9c412f074b611bc1f5",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-270.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Full-res verified wall-mounted baby chair (TOTO); zero sink/toilet/faucet",
+      "correctedBoxes": [],
+      "excluded": false
+    },
+    {
+      "id": "oi-validation-71b8ac9ff61c789f",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "9b57dc0f8172a4a2397562738c04a8fa02331c74f4d59df5b8ad74c70a668a97",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-270.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Urinal bowl closeup; ambiguous against canonical seated toilet",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-c791971d84ef6ae6",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "1f9fbefc355891aaac708b7a1bb88c63f09a65a34bb9fbdf9c0c4e4f238a87fe",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-270.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed metal basin and overhead flexible sprayer faucet; exclude",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-1074868d9da05783",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "train",
+      "imageSha256": "95b7f182aa11e6cfdee3b8f3a5929173cf85ecfdf78d22adff565780d26ee059",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/sheets/negative-300.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Overhead rain showerhead and handheld shower; scope ambiguous vs sink faucet",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-3eeea61d9adf15e4",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "test",
+      "imageSha256": "9f26596f4bf55d0b349d58aceec1d9b313715df329b2334e2c788f6bb34d61fa",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-0.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Full-res hyperbaric chamber wall brass manifolds/valves (industrial plumbing lookalike)",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-e6ec25328efef10a",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "val",
+      "imageSha256": "4bf598dd80f85774f7c8c430e70dd945008887b88a84fb5d3dc0251012c73574",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-0.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed duplex wall power outlet behind coffee maker; exclude",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-e7d31d4d5be667ff",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "test",
+      "imageSha256": "b1f28d3c2de8b819cf50d724991a575bf51be0026a47ea11d2d6f8ecf3d6d89d",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-0.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Full-res verified hotel mini-bar counter and ice bucket; zero FixGo targets",
+      "correctedBoxes": [],
+      "excluded": false
+    },
+    {
+      "id": "oi-validation-c625df190e5902fb",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "test",
+      "imageSha256": "a4d6bcf6a39b423770de5af21ed8ac6454b4b625131942e2ca19922543c9e6a6",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-30.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Full-res confirmed wall power outlets on right counter wall and inside CT bore; exclude",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-4416c2f5a9b33f21",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "test",
+      "imageSha256": "8e38d2d39c9a171f3363801d650c3c89f03d4d4bfb6cef4b2493cf2bef59f8e6",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-60.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Full-res verified gas hob, range hood, and kettle; zero of the 10 trained targets",
+      "correctedBoxes": [],
+      "excluded": false
+    },
+    {
+      "id": "oi-validation-c68aadc05eef3cd3",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "val",
+      "imageSha256": "b76eb185eee97d417c9ebb0a9919457fdc603aa0fb88086db9f4e0bbf1d4bb4b",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-120.jpg",
+      "classification": "AMBIGUOUS",
+      "decision": "EXCLUDED",
+      "reason": "Full-res shows partial obscured shower mixing lever on right curtain edge",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "oi-validation-5ec0b3f63b3695ab",
+      "sourceId": "openimages-v7-validation-neg",
+      "split": "val",
+      "imageSha256": "6a3f0131475adca9ac26c2e2a2ea9809e6e766dd146b053b7b5e9d3db0af3e7b",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-120.jpg",
+      "classification": "INCORRECT_NEGATIVE",
+      "decision": "EXCLUDED",
+      "reason": "Confirmed dual EU Schuko wall power outlet on left wall plus urinal; exclude",
+      "correctedBoxes": null,
+      "excluded": true
+    },
+    {
+      "id": "coco-559543",
+      "sourceId": "coco-lvis-2017",
+      "split": "ood",
+      "imageSha256": "6ab54d1e486e59158fdd792e0c529d14eb546a16664acbc67599cba334895684",
+      "evidenceSheet": ".detector-data/correction-proposals-v2/evaluation-negative-sheets/negative-210.jpg",
+      "classification": "CORRECT_ANNOTATION",
+      "decision": "KEEP_AS_IS",
+      "reason": "Full-res verified hallway chandelier (no ceiling fan); valid OOD negative",
+      "correctedBoxes": [],
+      "excluded": false
+    }
+  ]
+}

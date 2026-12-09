@@ -1,0 +1,109 @@
+{
+  "schema": "fixgo.detector.dataset_v2_overlay.v1",
+  "nonMutating": true,
+  "exportAndTrainingReady": false,
+  "baseManifestSha256": "82269b4db0a907525a4385e87e8bab5bf98918dba02926058461222b1e906c5a",
+  "ft015RepairedCount": 5,
+  "ft015ExcludedCount": 38,
+  "leakageAudit": {
+    "crossSplitOverlapCount": 0,
+    "passed": true
+  },
+  "allAnnotationCleaned": {
+    "images": 3894,
+    "bySplit": {
+      "train": 2625,
+      "val": 578,
+      "test": 571,
+      "ood": 120
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 258,
+      "blender": 483,
+      "ceiling_fan": 468,
+      "faucet": 726,
+      "microwave": 492,
+      "power_outlet": 520,
+      "refrigerator": 499,
+      "sink": 687,
+      "toilet": 500,
+      "washing_machine": 397
+    },
+    "negativeImages": 534
+  },
+  "academicNcCleared": {
+    "images": 1447,
+    "bySplit": {
+      "train": 975,
+      "val": 237,
+      "test": 235
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 40,
+      "blender": 180,
+      "ceiling_fan": 468,
+      "faucet": 84,
+      "microwave": 101,
+      "power_outlet": 156,
+      "refrigerator": 72,
+      "sink": 78,
+      "toilet": 92,
+      "washing_machine": 361
+    },
+    "negativeImages": 32
+  },
+  "commercialCleared": {
+    "images": 1387,
+    "bySplit": {
+      "train": 931,
+      "val": 229,
+      "test": 227
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 16,
+      "blender": 180,
+      "ceiling_fan": 468,
+      "faucet": 70,
+      "microwave": 97,
+      "power_outlet": 151,
+      "refrigerator": 63,
+      "sink": 64,
+      "toilet": 80,
+      "washing_machine": 360
+    },
+    "negativeImages": 22
+  },
+  "flickrOembed": {
+    "attempted": 135,
+    "resolved": 108,
+    "stopReason": null
+  },
+  "newOiAdditions": 136,
+  "newLvisAdditions": 13,
+  "newHardNegatives": 63,
+  "freshHoldoutOverlap": 0,
+  "v2CombinedCommercial": {
+    "images": 1536,
+    "bySplit": {
+      "train": 1051,
+      "val": 258,
+      "test": 227
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 16,
+      "blender": 180,
+      "ceiling_fan": 468,
+      "faucet": 103,
+      "microwave": 98,
+      "power_outlet": 153,
+      "refrigerator": 90,
+      "sink": 100,
+      "toilet": 81,
+      "washing_machine": 360
+    },
+    "negativeImages": 85
+  },
+  "blockers": [
+    "Remaining unresolved COCO Flickr / Roboflow rows stay quarantined; do not retrain yet."
+  ]
+}

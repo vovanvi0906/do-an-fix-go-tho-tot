@@ -64,17 +64,18 @@ class ObserverTests(unittest.TestCase):
             p.write_text(json.dumps({'schema':'fixgo.multiservice-observer.v1','status':'PILOT_AI_UNVERIFIED','modelVersion':'fixture','models':[{'id':'general','manifest':'bundle.json','manifestSha256':'0'*64}]}))
             with patch.dict(os.environ,{'MULTISERVICE_OBSERVER_ENABLED':'true','MULTISERVICE_OBSERVER_MANIFEST':str(p)}),patch('recommendation.multiservice_observer.load_candidate') as load:
                 self.assertIsNone(load_observer());load.assert_not_called()
-    def test_api_preserves_evidence_even_without_category_and_never_selects_service(self):
+    def test_api_ignores_old_observer_state_and_flags(self):
         router=importlib.import_module('recommendation.router')
-        clip=types.SimpleNamespace(is_ready=lambda:False,get_target_embeddings=lambda:None)
-        request=types.SimpleNamespace(headers={},state=types.SimpleNamespace(),app=types.SimpleNamespace(state=types.SimpleNamespace(multiservice_observer=observer(),yolo_cls_model=None,visual_service_detector=None)))
-        async def extract(*args):return b'fixture',None,''
-        with patch.dict(sys.modules,{'clip_classifier':clip}),patch.dict(os.environ,{'MULTISERVICE_OBSERVER_ENABLED':'true','VISUAL_SERVICE_DETECTOR_ENABLED':'false'}),patch.object(router,'extract_request_data',extract),patch.object(router,'decode_image_to_cv2',lambda _:object()),patch.object(router,'get_catalog_state',lambda:{'targets':{}}):
+        from unittest.mock import Mock
+        model=Mock()
+        clip=types.SimpleNamespace(predict_clip_full=lambda _:None)
+        async def body():return {'imageUrl':'https://res.cloudinary.com/demo/a.jpg'}
+        request=types.SimpleNamespace(headers={},json=body,app=types.SimpleNamespace(state=types.SimpleNamespace(multiservice_observer=model,yolo_cls_model=None)))
+        with patch.dict(sys.modules,{'clip_classifier':clip}),patch.dict(os.environ,{'MULTISERVICE_OBSERVER_ENABLED':'true'}),patch.object(router,'decode_scan_image',lambda *_:object()):
             result=asyncio.run(router.diagnose_v2(request,types.SimpleNamespace(headers={}),None,None,None))
-        self.assertIsNone(result.suggestedCategoryId);self.assertIsNone(result.suggestedTargetId)
-        self.assertEqual(result.observableAnalysis.modelVersion,'TEST-PILOT');self.assertEqual(len(result.observableAnalysis.proposals),2)
-        self.assertEqual(result.model_version,'fixgo-ai-rec-v2-multiservice')
-        self.assertEqual(result.engine,'model')
+        model.predict.assert_not_called()
+        self.assertEqual(result.recognitionStatus,'MODEL_UNAVAILABLE')
+        self.assertNotIn('observableAnalysis',result.model_dump())
 
     def test_default_release_enables_only_signs_that_passed_held_out_gate(self):
         from recommendation.multiservice_observer import DEFAULT_MANIFEST

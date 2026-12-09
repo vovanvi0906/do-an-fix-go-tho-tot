@@ -1,0 +1,84 @@
+{
+  "aggregateMacro": {
+    "precision": 0.6697,
+    "recall": 0.5995,
+    "f1": 0.6241,
+    "mAP50": 0.6492,
+    "mAP50_95": 0.428
+  },
+  "oodOnlyEvaluation": {
+    "status": "MEASURED",
+    "images": 120,
+    "falsePositiveImageRate": 0.09166666666666666,
+    "unknownRejectionRate": 0.9083333333333333,
+    "meanLatencyMs": 48.42880350826514
+  },
+  "testNegativesOnly": {
+    "status": "MEASURED",
+    "images": 62,
+    "falsePositiveImageRate": 0.11290322580645161,
+    "unknownRejectionRate": 0.8870967741935484,
+    "meanLatencyMs": 44.865611677338286
+  },
+  "modelSizeMB": 6.48,
+  "perClassGates": {
+    "air_conditioner": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "blender": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "ceiling_fan": [
+      "precision",
+      "mAP50_95"
+    ],
+    "faucet": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "microwave": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "power_outlet": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "refrigerator": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "sink": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "toilet": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ],
+    "washing_machine": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50_95"
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { Alert, Platform } from 'react-native';
-import * as ImagePicker from 'expo-image-picker';
+import { Platform } from 'react-native';
+import { useScanImagePicker } from './useScanImagePicker';
+import { createScanFallback } from '../../../services/api/scanFallback';
 import * as Haptics from 'expo-haptics';
 import { diagnoseIssueImage, type AiDiagnosisResponse, type FocusBox } from '../../../services/api/aiService';
 
@@ -9,8 +10,8 @@ export type AiScanStep = 'idle' | 'focus' | 'scanning' | 'result';
 export const SCAN_MESSAGES = [
   'Đang tải & tối ưu hình ảnh...',
   'Đang nhận diện thiết bị bằng AI Vision...',
-  'Đang đối chiếu dấu hiệu hư hỏng...',
-  'Đang chuẩn bị gợi ý dịch vụ & báo giá...',
+  'Đang tìm đối tượng phù hợp...',
+  'Đang chuẩn bị kết quả nhận diện...',
 ];
 
 export function useAiScanFlow(visible: boolean, onClose: () => void) {
@@ -22,7 +23,10 @@ export function useAiScanFlow(visible: boolean, onClose: () => void) {
   const scanGeneration = useRef(0);
 
   useEffect(() => {
-    if (!visible) scanGeneration.current += 1;
+    if (!visible) {
+      scanGeneration.current += 1;
+      setModalStep('idle'); setSelectedImageUri(null); setFocusSelection(null); setDiagnosisResult(null);
+    }
     return () => { scanGeneration.current += 1; };
   }, [visible]);
 
@@ -46,25 +50,22 @@ export function useAiScanFlow(visible: boolean, onClose: () => void) {
     const gen = ++scanGeneration.current;
     setDiagnosisResult(null);
     setSelectedImageUri(uri);
+    setStatusTextIndex(0);
     setModalStep('scanning');
     if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => {});
-    const startedAt = Date.now();
     try {
       const result = await diagnoseIssueImage(uri, '', {}, focusBox);
       if (gen !== scanGeneration.current) return;
-      const waitMs = Math.max(1600 - (Date.now() - startedAt), 0);
-      setTimeout(() => {
-        if (gen !== scanGeneration.current) return;
-        if (result?.imageUrl) setSelectedImageUri(result.imageUrl);
-        setDiagnosisResult(result);
-        setModalStep('result');
-        if (Platform.OS !== 'web') Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-      }, waitMs);
+      if (result?.imageUrl) setSelectedImageUri(result.imageUrl);
+      setDiagnosisResult(result);
+      setModalStep('result');
+      if (Platform.OS !== 'web') Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
     } catch (error: any) {
       if (gen !== scanGeneration.current) return;
-      setDiagnosisResult({ status: 'unavailable', imageUrl: uri, availableCategories: [], availableServices: [], questions: [], categoryName: 'Chọn thiết bị thủ công', notes: 'Không thể phân tích ảnh. Thử lại hoặc chọn danh mục thủ công.' } as unknown as AiDiagnosisResponse);
+      const fallback = await createScanFallback(uri, error);
+      if (gen !== scanGeneration.current) return;
+      setDiagnosisResult(fallback);
       setModalStep('result');
-      Alert.alert('Không thể phân tích', error?.message || 'Không thể kết nối máy chủ. Vui lòng thử lại sau.');
     }
   };
 
@@ -73,22 +74,7 @@ export function useAiScanFlow(visible: boolean, onClose: () => void) {
     if (selectedImageUri) void startAiScanProcess(selectedImageUri, focusBox);
   };
   const openFocusStep = (uri: string) => { setSelectedImageUri(uri); setFocusSelection(null); setDiagnosisResult(null); setModalStep('focus'); };
-  const handleLaunchCamera = async () => {
-    try {
-      const { status } = await ImagePicker.requestCameraPermissionsAsync();
-      if (status !== 'granted') return Alert.alert('Cấp quyền máy ảnh', 'Vui lòng cấp quyền máy ảnh để chụp ảnh sự cố.');
-      const res = await ImagePicker.launchCameraAsync({ mediaTypes: ['images'], quality: 0.85 });
-      if (!res.canceled && res.assets?.[0]?.uri) openFocusStep(res.assets[0].uri);
-    } catch { Alert.alert('Thông báo', 'Không thể mở máy ảnh. Vui lòng thử chọn ảnh từ thư viện.'); }
-  };
-  const handleLaunchLibrary = async () => {
-    try {
-      const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
-      if (status !== 'granted') return Alert.alert('Cấp quyền thư viện ảnh', 'Vui lòng cấp quyền thư viện để chọn ảnh sự cố.');
-      const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.85 });
-      if (!res.canceled && res.assets?.[0]?.uri) openFocusStep(res.assets[0].uri);
-    } catch { Alert.alert('Thông báo', 'Không thể mở thư viện ảnh.'); }
-  };
+  const { handleLaunchCamera, handleLaunchLibrary } = useScanImagePicker(openFocusStep, scanGeneration);
 
   return {
     modalStep, setModalStep, selectedImageUri, focusSelection, diagnosisResult, setDiagnosisResult,

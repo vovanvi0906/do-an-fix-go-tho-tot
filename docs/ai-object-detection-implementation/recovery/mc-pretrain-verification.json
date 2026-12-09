@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "datasetVersion": "dff27d1b65b3903119ae5b310173287ba231a8f75f98878033e29e377b518445",
+  "ontologyVersion": "5330d72fb0e5623d2734c1dee7cb60eb37c522354dbad2211fe2001eafee3900",
+  "weights": "/home/vanvi/Work/do-an-fix-go-tho-tot/ai-service/weights/yolov8n.pt",
+  "weightsSha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "classes": 10
+}

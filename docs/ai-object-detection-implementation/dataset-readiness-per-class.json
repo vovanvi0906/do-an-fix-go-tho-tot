@@ -1,0 +1,458 @@
+[
+  {
+    "className": "air_conditioner",
+    "status": "SMOKE_ONLY_NOT_ACCEPTANCE",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "air_fryer",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "air_purifier",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "automatic_gate",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "blender",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "ceiling_fan",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "chandelier",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "circuit_breaker",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "coffee_machine",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "dehumidifier",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "dishwasher",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "display_refrigerator",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "doorbell",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "electric_cooktop",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "electric_kettle",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "electric_meter",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "electric_pressure_cooker",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "electrical_panel",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "electrical_wire",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "emergency_light",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "ev_charger",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "evaporative_cooler",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "exit_sign",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "faucet",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "float_valve",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "floor_drain",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "flower_bed",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "food_mixer",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "freezer",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "gas_stove",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "hedge",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "inverter",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "iron",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "irrigation_sprinkler",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "juicer",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "junction_box",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "lawn",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "light_bulb",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "light_switch",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "lightning_rod",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "manhole",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "microwave",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "outdoor_light",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "oven",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "potted_plant",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "power_adapter",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "power_outlet",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "range_hood",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "refrigerator",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "relay",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "rice_cooker",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "robot_vacuum",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "roller_shutter",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "sensor",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "septic_tank",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "shower_head",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "sink",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "solar_panel",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "standing_fan",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "toilet",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "toilet_cistern",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "tree",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "tumble_dryer",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "ups",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "vacuum_cleaner",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "vegetable_garden",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "ventilation_fan",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "voltage_stabilizer",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "wall_fan",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "washing_machine",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "water_dispenser",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "water_filter",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "water_heater",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "water_pipe",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "water_pump",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  },
+  {
+    "className": "water_tank",
+    "status": "BLOCKED",
+    "readyForMainTraining": false,
+    "reason": "No approved complete independent dataset/negatives/evaluation for this class"
+  }
+]

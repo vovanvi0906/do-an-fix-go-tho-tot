@@ -1,0 +1,69 @@
+{
+  "schema": "fixgo.object-detector.v1",
+  "task": "detect",
+  "modelId": "fixgo-object-detector",
+  "modelVersion": "fixgo-sink-main-v1-experimental",
+  "architecture": "YOLOv8n",
+  "artifactPath": "best.pt",
+  "sha256": "a5e519348e0a6c4b867e94da72743fc03a2b9feb2403ec4dee61dbb758bdb96f",
+  "artifactProvenance": "LOCAL_TRAINED",
+  "license": "AGPL-3.0",
+  "datasetVersion": "3cc17b298f43ab9e272b771e3a01853f9b0223fab98e0d1a4de5ce57e6b58789",
+  "ontologyVersion": "162a5b3a8d08024682d5e351e23c93ac8df61e7e0f1e12ccf60369f68b7fbc7d",
+  "classes": [
+    {
+      "classId": 0,
+      "name": "sink",
+      "targets": [
+        {
+          "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+          "slug": "lavabo-chau-rua-bon-rua",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": 0.15
+    }
+  ],
+  "imageSize": 640,
+  "trainingConfiguration": {
+    "purpose": "TRAINING",
+    "epochs": 30,
+    "imageSize": 640,
+    "batch": 2,
+    "device": "cpu",
+    "cpuThreads": 2,
+    "seed": 42,
+    "patience": 8,
+    "selectionSplit": "val",
+    "experimentRoot": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/experiments",
+    "pretrainedPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/ai-service/weights/yolov8n.pt",
+    "pretrainedSha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "pretrainedSourceVerified": true,
+    "pretrainedSource": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt"
+  },
+  "pretrainedSource": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt",
+  "releaseStatus": "EXPERIMENTAL",
+  "evaluation": {
+    "path": "independent-evaluation.json",
+    "sha256": "7898922285ee3284983250be499f8b85af53e6b7f05773fdfb4abe9e95552776"
+  },
+  "metrics": {
+    "className": "sink",
+    "precision": 0.2222222222222222,
+    "recall": 0.08333333333333333,
+    "f1": 0.12121212121212122,
+    "mAP50": 0.12290144141785841,
+    "mAP50_95": 0.06706312578647647
+  },
+  "supportedTargets": [],
+  "unsupportedTargets": null,
+  "configuredTargetIds": [
+    "4f2dd034-f575-49b6-a913-cea3a620b618"
+  ],
+  "rollback": "OBJECT_DETECTOR_ENABLED=false",
+  "releaseBlockers": [
+    "METRIC_TARGETS_FAILED",
+    "CRITERIA_NOT_APPROVED"
+  ]
+}

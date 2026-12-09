@@ -1,4 +1,6 @@
 export const FACE_BLOCKERS = {
+  INITIAL_IDENTITY_REVIEW_REQUIRED: 'Mẫu đang chờ Admin đối chiếu danh tính có giám sát trước khi được tin cậy.',
+  PROOF_POLICY_NOT_APPROVED: 'Bằng chứng thử nghiệm không được dùng khi chính sách hiện tại chưa cho phép.',
   FACE_CORE_DISABLED:
     'Chức năng xác thực khuôn mặt chưa được mở trên máy chủ. Vui lòng liên hệ quản trị viên.',
   WORKER_APPROVAL_REQUIRED:
@@ -34,6 +36,7 @@ export function faceSummary(status, profile) {
       mode: "enrollment",
       tone: "warning",
     };
+  if (status.enrollmentStatus === 'PENDING_IDENTITY_REVIEW') return { title: 'Chờ đối chiếu danh tính', message: 'Admin cần xác nhận lượt đăng ký có giám sát. Chưa thể xác thực theo đơn.', action: 'Xem mẫu chờ xác nhận', mode: 'enrollment', tone: 'warning' };
   const enrolled = status.enrollmentStatus === "ENROLLED";
   if (enrolled && !status.consentRequired && !(status.blockers || []).includes('TEMPLATE_MODEL_CHANGED'))
     return {
@@ -74,6 +77,7 @@ export const faceExpiry = (proof) => {
 export function faceShortLabel({ loading, error, status }) {
   if (loading) return { text: 'Đang kiểm tra trạng thái khuôn mặt…', tone: 'muted' };
   if (!status) return { text: error ? 'Không tải được trạng thái khuôn mặt' : 'Chưa tải được trạng thái khuôn mặt', tone: 'warning' };
+  if (status.enrollmentStatus === 'PENDING_IDENTITY_REVIEW') return { text: 'Chờ đối chiếu danh tính', tone: 'warning' };
   if (status.enrollmentStatus === 'ENROLLED')
     return status.consentRequired || (status.blockers || []).includes('TEMPLATE_MODEL_CHANGED')
       ? { text: 'Cần kiểm tra lại đăng ký khuôn mặt', tone: 'warning' }

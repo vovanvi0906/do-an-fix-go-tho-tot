@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-07T14:55:42.416314+00:00",
+  "unchangedPriorArtifacts": 145,
+  "unchangedProtectedFiles": 15,
+  "catalogReadOnlyUnchanged": true,
+  "uuidMapping": "all ontology/raw/accepted UUIDs valid; accepted UUID/category/service relationships valid",
+  "newCandidates": 983,
+  "downloadedBytes": 179539239,
+  "poolRecords": 669,
+  "crossPoolSHApixelAuthorSeriesDhashOverlap": 0,
+  "knownPriorPublishedMetadataOverlap": 0,
+  "deviceInstanceAlwaysVerifiable": false,
+  "priorPublishedPixelsOpenedByValidator": false,
+  "reusedPriorVectorsBitwiseEqual": 129,
+  "cacheRebuildHits": 217,
+  "independentMetricValuesRecomputed": 90,
+  "selectionPrecedesTest": true,
+  "frozenInferenceHashesUnchanged": true,
+  "trackedGitStatusUnchanged": true,
+  "servingHealthUnchanged": true,
+  "servingHealth": {
+    "status": "online",
+    "service": "FixGo Pro AI Service",
+    "version": "2.0.0",
+    "clip": true,
+    "classifier_mode": "object_first",
+    "objectDetector": {
+      "status": "EXPERIMENTAL_PREVIEW",
+      "modelVersion": "fixgo-mc10-v2-experimental"
+    },
+    "engine": "model",
+    "models_loaded": {
+      "yolo_cls": true,
+      "face_detector": true,
+      "face_recognizer": true,
+      "opencv_cv": true,
+      "clip": true
+    },
+    "weights_available": [
+      "blaze_face_short_range.tflite",
+      "face_detection_yunet_2023mar.onnx",
+      "yolov8n-cls-fixgo.pt",
+      "face_recognition_sface_2021dec.onnx",
+      "yolov8n.pt"
+    ],
+    "recommendationModels": {
+      "objectRecognition": "openai/clip-vit-base-patch32",
+      "categoryClassification": "yolov8n-cls-fixgo.pt"
+    }
+  },
+  "packageAbsence": {
+    "clip": true,
+    "ftfy": true,
+    "wcwidth": true
+  },
+  "diskFreeGiB": 7.291477203369141,
+  "appIntegrationChanged": false,
+  "newQualityApproval": false
+}

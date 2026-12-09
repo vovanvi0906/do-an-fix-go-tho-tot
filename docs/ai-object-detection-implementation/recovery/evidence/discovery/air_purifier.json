@@ -1,0 +1,53 @@
+{
+  "className": "air_purifier",
+  "query": "air purifier",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Water Purifier",
+      "url": "https://universe.roboflow.com/blindschooldata/water-purifier",
+      "type": "object-detection",
+      "classes": [
+        "Water-Purifier"
+      ],
+      "classCount": 1,
+      "images": 30,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Oil Purifier",
+      "url": "https://universe.roboflow.com/badminton-movement-and-pose-estimation/oil-purifier",
+      "type": "object-detection",
+      "classes": [
+        "Bowl Head",
+        "Bowl cap nut",
+        "Discs Stack",
+        "Disk Nut",
+        "Gravity Disc",
+        "Purifier Bowl"
+      ],
+      "classCount": 6,
+      "images": 85,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "water purifier 2",
+      "url": "https://universe.roboflow.com/lien-nguyen-thi/water-purifier-2",
+      "type": "object-detection",
+      "classes": [
+        "water purifier"
+      ],
+      "classCount": 1,
+      "images": 70,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

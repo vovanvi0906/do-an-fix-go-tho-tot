@@ -1,0 +1,53 @@
+{
+  "className": "dishwasher",
+  "query": "dishwasher",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Dishwasher",
+      "url": "https://universe.roboflow.com/yolotestworkspace/dishwasher-ioaho",
+      "type": "object-detection",
+      "classes": [
+        "plate_misaligned",
+        "plates_neatly_stacked",
+        "plates_stacked_mixed"
+      ],
+      "classCount": 3,
+      "images": 135,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Dishwasher",
+      "url": "https://universe.roboflow.com/dishwasher-dataset/dishwasher-uoccr",
+      "type": "object-detection",
+      "classes": [
+        "bowl",
+        "cup",
+        "mug",
+        "plate"
+      ],
+      "classCount": 4,
+      "images": 105,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 9
+    },
+    {
+      "name": "Dishwasher",
+      "url": "https://universe.roboflow.com/test-ajz5o/dishwasher-7kcfc",
+      "type": "object-detection",
+      "classes": [
+        "dishwasher"
+      ],
+      "classCount": 1,
+      "images": 352,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

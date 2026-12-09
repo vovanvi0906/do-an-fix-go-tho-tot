@@ -1,3 +1,4 @@
+// sizefile-exception: Existing OrdersController exceeds line limit; scoped edit updates accept-completion docs.
 import { DirectPaymentDto } from '../worker-wallet/dto/wallet.dto';
 import { validateInput } from '../support/domain/validate-input';
 import { OrderAfterMediaService } from './order-after-media.service';
@@ -141,6 +142,8 @@ export class OrdersController {
   })
   @ApiQuery({ name: 'page', required: false, type: Number, example: 1 })
   @ApiQuery({ name: 'limit', required: false, type: Number, example: 10 })
+  @ApiQuery({ name: 'fromDate', required: false, type: String, description: 'Ngày tạo từ thời điểm ISO 8601 (bao gồm)' })
+  @ApiQuery({ name: 'toDate', required: false, type: String, description: 'Ngày tạo trước thời điểm ISO 8601 (không bao gồm)' })
   @ApiQuery({
     name: 'status',
     required: false,
@@ -160,6 +163,15 @@ export class OrdersController {
   /**
    * Compatibility: GET /orders/worker/current
    */
+  @Get('worker/offers')
+  @Roles('WORKER')
+  @ApiOperation({ summary: 'Lấy lại đơn phù hợp trong bán kính 5km khi thợ bỏ lỡ thông báo' })
+  @ApiResponse({ status: 200, description: 'Đơn đang tìm thợ và còn phù hợp với tài khoản hiện tại' })
+  @Bind(Req())
+  async getWorkerOffers(req) {
+    return { success: true, data: await this.ordersService.getWorkerOffers(req.user.userId) };
+  }
+
   @Get('worker/current')
   @Roles('WORKER')
   @ApiOperation({
@@ -413,18 +425,18 @@ export class OrdersController {
   }
 
   /**
-   * 12. POST /orders/:id/accept-completion: Khách xác nhận nghiệm thu -> status AWAITING_PAYMENT
+   * 12. POST /orders/:id/accept-completion: Khách xác nhận nghiệm thu -> status COMPLETED
    */
   @Post(':id/accept-completion')
   @Roles('CUSTOMER')
   @ApiOperation({
     summary:
-      'Khách hàng xác nhận nghiệm thu kết quả công việc -> chuyển status AWAITING_PAYMENT',
+      'Khách hàng xác nhận nghiệm thu kết quả công việc -> thanh toán trực tiếp & hoàn tất đơn COMPLETED',
   })
   @ApiParam({ name: 'id', description: 'Order UUID' })
   @ApiResponse({
     status: 200,
-    description: 'Nghiệm thu thành công, sẵn sàng thanh toán',
+    description: 'Nghiệm thu thành công, đơn hàng đã hoàn tất',
   })
   @ApiResponse({
     status: 403,

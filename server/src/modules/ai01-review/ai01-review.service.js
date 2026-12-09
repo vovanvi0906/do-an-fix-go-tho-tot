@@ -35,7 +35,7 @@ export class Ai01ReviewService {
     const id = String(user.userId || user.id).toLowerCase(), admin = user.role === 'ADMIN';
     if (admin) {
       const principal = soloPrincipalFor(user);
-      return { enabled: this.config.enabled, assigned: true, canManagePermissions: true, canUseSolo: true,
+      return { enabled: this.config.enabled, assigned: true, canManagePermissions: true, canUseSolo: true, recognitionEnabled: true,
         userId: id, role: principal.role, expert: false, mode: 'SOLO_THESIS',
         message: this.config.enabled ? 'ACTIVE / ADMIN có toàn quyền quản lý AI trong chế độ SOLO.' : 'Module AI-01 chưa được bật trên backend.' };
     }
@@ -47,6 +47,10 @@ export class Ai01ReviewService {
   }
 
   principal(user, operation) {
+    if (operation === 'management_status') {
+      if (user.role !== 'ADMIN') throw new ForbiddenException('ADMIN_REQUIRED');
+      return soloPrincipalFor(user);
+    }
     if (!this.config.enabled || !this.config.pilotDir || !this.config.stateDir) throw new ServiceUnavailableException('AI01_SETUP_REQUIRED: Module/dataset/state chưa được cấu hình.');
     if (operation.startsWith('solo_') || operation.startsWith('fast_') || operation === 'management_status') {
       if (user.role !== 'ADMIN') throw new ForbiddenException('Gán nhãn phát triển một người chỉ dành cho ADMIN active.');
@@ -54,11 +58,26 @@ export class Ai01ReviewService {
     }
     const principal = principalFor(user, readPolicy(this.config.policyFile)); requireOperation(principal, operation); return principal;
   }
+  async objectRecognitionStatus() {
+    const base = process.env.AI_SERVICE_URL || 'http://localhost:8000';
+    try {
+      const [healthResponse, catalogResponse] = await Promise.all([
+        fetch(`${base}/health`, {signal: AbortSignal.timeout(2500)}),
+        fetch(`${base}/ai/v2/catalog/status`, {signal: AbortSignal.timeout(2500)}),
+      ]);
+      if (!healthResponse.ok || !catalogResponse.ok) throw new Error('unavailable');
+      const health = await healthResponse.json(), catalog = await catalogResponse.json();
+      return { status:'online', models:{ clip:health.models_loaded?.clip === true,
+        yoloClassifier:health.models_loaded?.yolo_cls === true }, catalog };
+    } catch { return {status:'unavailable',models:{clip:false,yoloClassifier:false},catalog:null}; }
+  }
+
   async read(user, operation, query = {}) {
     if (!READS.has(operation)) throw new BadRequestException('Không có thao tác đọc này.');
     const principal = this.principal(user, operation);
     if (operation === 'management_status') return {
       mode: 'SOLO_THESIS',
+      recognition: await this.objectRecognitionStatus(),
       labeling: { supported: true, source: 'TASK03B + FastReview', exportType: 'solo-development' },
       training: { supported: false, status: 'not_integrated', cliSource: 'server/scripts/ai01/train_prepared.py',
         reason: 'Đã có pipeline CLI kiểm dataset và cấu hình thử nghiệm nguồn riêng. Admin Web chưa có job API training/fine-tuning; trang này không khởi chạy training.' },

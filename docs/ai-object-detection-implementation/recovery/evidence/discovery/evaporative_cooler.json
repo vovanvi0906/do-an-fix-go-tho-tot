@@ -1,0 +1,53 @@
+{
+  "className": "evaporative_cooler",
+  "query": "evaporative cooler",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Cooler",
+      "url": "https://universe.roboflow.com/suupuushan/cooler-1achn",
+      "type": "object-detection",
+      "classes": [
+        "AC",
+        "AIO PC-Monitor-TV",
+        "Kursi",
+        "Meja",
+        "w"
+      ],
+      "classCount": 5,
+      "images": 395,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    },
+    {
+      "name": "cooler",
+      "url": "https://universe.roboflow.com/my-workspace-rve0x/cooler-rmiky",
+      "type": "object-detection",
+      "classes": [
+        "cooler"
+      ],
+      "classCount": 1,
+      "images": 122,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Cooler",
+      "url": "https://universe.roboflow.com/ece573/cooler-0omhr",
+      "type": "object-detection",
+      "classes": [
+        "==============================",
+        "Retail Coolers - v12 2023-03-04 5:19pm"
+      ],
+      "classCount": 2,
+      "images": 269,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

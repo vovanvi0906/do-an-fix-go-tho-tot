@@ -1,0 +1,139 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "status": "WORK_COMPLETED_WITH_QUALITY_AND_DEVICE_BLOCKERS",
+  "catalogTargets": 70,
+  "visualTargets": 66,
+  "visualWithAnyEvidence": 55,
+  "visualWithoutEvidence": 11,
+  "referenceImages": 218,
+  "referenceTargets": 32,
+  "newReferences": 1,
+  "newReferencesIndexed": false,
+  "calibrationImages": 131,
+  "calibrationPositive": 84,
+  "calibrationOOD": 47,
+  "publishedTestPositive": 217,
+  "publishedTestOOD": 104,
+  "publishedTestTargets": 47,
+  "missingIndependentTestTargets": 19,
+  "freshIndependentTestPerformed": false,
+  "publishedTestInferenceRepeated": false,
+  "gateStatuses": {
+    "INSUFFICIENT_EVIDENCE": 66,
+    "MANUAL_ONLY": 4
+  },
+  "trainingDecisions": {
+    "NEED_REFERENCE_DATA": 28,
+    "SCENE_RECOGNITION": 12,
+    "NEED_MORE_EVIDENCE": 26,
+    "MANUAL_ONLY": 4
+  },
+  "newTraining": false,
+  "developmentExperiment": {
+    "nativeCacheParity": true,
+    "letterboxCalibrationPrecision": 0.7727272727272727,
+    "nativeCalibrationPrecision": 0.8837209302325582,
+    "selectedFraming": "native_center_crop",
+    "qualityGateChanged": false
+  },
+  "businessMetrics": {
+    "source": "unchanged full-catalog frozen predictions, no inference",
+    "A_single_accepted_confirmation": {
+      "positiveImages": 217,
+      "oodImages": 104,
+      "acceptedImages": 135,
+      "acceptedTop1Precision": 0.8740740740740741,
+      "acceptedTop3HitRate": 0.8740740740740741,
+      "acceptedTop3HitRatePositiveOnly": 0.8939393939393939,
+      "coverage": 0.6082949308755761,
+      "correctTargetAvailability": 0.543778801843318,
+      "oodFpr": 0.028846153846153848,
+      "falseSuggestionPrimaryImageRate": 0.0529595015576324,
+      "fullFrameFalseSuggestionRate": null,
+      "confirmationRequired": true,
+      "mappingCorrectness": 1.0,
+      "cpuLatency": "reuse frozen inference; slicing adds no measured latency",
+      "endToEndLatencyMs": null
+    },
+    "B_up_to_three_accepted_confirmation": {
+      "positiveImages": 217,
+      "oodImages": 104,
+      "acceptedImages": 135,
+      "acceptedTop1Precision": 0.8740740740740741,
+      "acceptedTop3HitRate": 0.9333333333333333,
+      "acceptedTop3HitRatePositiveOnly": 0.9545454545454546,
+      "coverage": 0.6082949308755761,
+      "correctTargetAvailability": 0.5806451612903226,
+      "oodFpr": 0.028846153846153848,
+      "falseSuggestionPrimaryImageRate": 0.27102803738317754,
+      "fullFrameFalseSuggestionRate": null,
+      "confirmationRequired": true,
+      "mappingCorrectness": 1.0,
+      "cpuLatency": "reuse frozen inference; slicing adds no measured latency",
+      "endToEndLatencyMs": null
+    },
+    "C_manual": {
+      "images": 321,
+      "aiCoverage": 0,
+      "humanSelectionRequired": true,
+      "humanAccuracy": null,
+      "catalogTargets": 70
+    },
+    "rawTop3IsNotAccepted": true,
+    "latencyP95Ms": 67.03255349808994
+  },
+  "tests": {
+    "customerApp": {
+      "passed": 51,
+      "suites": 4
+    },
+    "backendContractWithMockPrismaAI": {
+      "passed": 37,
+      "suites": 4
+    },
+    "pythonSoftware": {
+      "passed": 28
+    },
+    "totalSelectedSoftwareTests": 116,
+    "typescript": "PASS",
+    "gitDiffCheck": "PASS",
+    "realInference": "131 letterbox calibration images, one native cache parity check, one calibration CLI contract; NOT independent accuracy",
+    "artifactToAppAdapter": "real CLI JSON plus catalog snapshot in Jest; no HTTP/device integration",
+    "phone": "NOT_RUN",
+    "liveComparisonHTTP": "NOT_IMPLEMENTED"
+  },
+  "integrity": {
+    "status": "PASS",
+    "unchangedInputAndProtectedFiles": 350,
+    "uuidCatalogTargets": 70,
+    "dbServicesSnapshot": 693,
+    "dbAccessThisRun": false,
+    "publishedTestInferenceThisRun": false,
+    "newIndependentTestPerformed": false,
+    "calibrationContractRealInference": true,
+    "businessCounts": {
+      "correctTop1": 118,
+      "accepted": 135,
+      "correctTop3": 126,
+      "positiveAccepted": 132,
+      "oodFalseAccept": 3
+    },
+    "newReferences": 1,
+    "newReferenceIndexed": false,
+    "diskFreeGiB": 7.082401275634766
+  },
+  "servingHealth": "PASS",
+  "appReadiness": "PREPARATION_ONLY_BLOCKED_ACTIVATION",
+  "newComparisonEnabled": false,
+  "dbAccessThisRun": false,
+  "paidCloud": false,
+  "commitPushMerge": false,
+  "diskFreeGiB": 7.073520660400391,
+  "blockers": [
+    "Every visual target has <30 independent positive test samples",
+    "Accepted precision, coverage and accepted availability below unchanged gate",
+    "No fresh independent test pool; owner adjudication and device lineage incomplete",
+    "Full-catalog internal activation prohibited under current quality/data policy",
+    "No phone, HTTP comparison, E2E latency or load evidence"
+  ]
+}

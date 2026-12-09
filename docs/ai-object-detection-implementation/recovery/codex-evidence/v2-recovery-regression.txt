@@ -1,0 +1,8 @@
+........................................................./usr/lib/python3.14/zipfile/__init__.py:1721: UserWarning: Duplicate name: 'data.yaml'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+........................................
+----------------------------------------------------------------------
+Ran 97 tests in 3.035s
+
+OK
+Completed run: export existing checkpoints; no additional training.

@@ -2,7 +2,7 @@
 import { getMinimumBalance } from '../worker-wallet/wallet.domain';
 import { orderAmounts } from '../worker-wallet/wallet.domain';
 import { OrderBeforeMediaService } from './order-before-media.service';
-import { catalogRead } from '../symptoms/symptom-catalog';
+import { catalogRead } from '../services/catalog-read';
 import { validFaceResult } from '../../infrastructure/external/ai/face-result';
 import { ORDER_STATUS } from './constants/order-status';
 import { resolveDiagnosis } from './diagnosis/diagnosis-resolver';
@@ -25,6 +25,7 @@ import { OrderQueueService } from './order-queue.service';
 import { eligibleServiceSql } from '../worker-services/domain/eligibility';
 import { Prisma } from '@prisma/client';
 import { expandOrderSearch } from './radius-expansion';
+import { getWorkerOffers } from './worker-offers';
 
 /**
  * OrdersService
@@ -109,6 +110,7 @@ export class OrdersService {
     const {
       categoryId,
       serviceId,
+      targetId,
       lat,
       lng,
       pickupLat,
@@ -135,13 +137,18 @@ export class OrdersService {
     let category = null;
     if (serviceId) {
       service = await this.prisma.service.findFirst({
-        where: { id: serviceId, isActive: true, category: { isActive: true } },
-        include: { category: true },
+        where: { id: serviceId, isActive: true, category: { isActive: true },
+          OR: [{ targetId: null }, { target: { isActive: true, category: { isActive: true } } }] },
+        include: { category: true, target: true },
       });
-      if (!service || (categoryId && categoryId !== service.categoryId)) {
+      if (!service || (categoryId && categoryId !== service.categoryId) ||
+          (targetId && targetId !== service.targetId) ||
+          (service.targetId && (!service.target?.isActive || service.target.categoryId !== service.categoryId))) {
         throw new BadRequestException('Dịch vụ không khả dụng hoặc không thuộc danh mục đã chọn');
       }
       category = service.category;
+    } else if (targetId) {
+      throw new BadRequestException('Vui lòng chọn dịch vụ thuộc đối tượng.');
     } else if (categoryId) {
       category = await this.prisma.serviceCategory.findFirst({
         where: { id: categoryId, isActive: true },
@@ -310,6 +317,15 @@ export class OrdersService {
       where.status = query.status;
     }
 
+    if (query.fromDate || query.toDate) {
+      const from = query.fromDate ? new Date(query.fromDate) : null;
+      const to = query.toDate ? new Date(query.toDate) : null;
+      if ((from && !Number.isFinite(from.getTime())) || (to && !Number.isFinite(to.getTime())) || (from && to && from > to)) {
+        throw new BadRequestException('Khoảng ngày không hợp lệ');
+      }
+      where.createdAt = { ...(from ? { gte: from } : {}), ...(to ? { lt: to } : {}) };
+    }
+
     if (userRole === 'CUSTOMER') {
       where.customerId = userId;
     } else if (userRole === 'WORKER') {
@@ -372,6 +388,10 @@ export class OrdersService {
 
   // minRadiusKm > 0 restricts to the ring (minRadiusKm, radiusKm] so a radius expansion only
   // reaches workers that were outside the previous radius (no duplicate popups).
+  async getWorkerOffers(userId) {
+    return getWorkerOffers(this, userId);
+  }
+
   async matchNearbyWorkers(orderId, radiusKm = 5, minRadiusKm = 0) {
     const order = await this.prisma.order.findUnique({
       where: { id: orderId },
@@ -592,10 +612,13 @@ export class OrdersService {
   }
 
   /**
-   * 12. Khách xác nhận nghiệm thu -> AWAITING_PAYMENT (chưa hoàn tất đơn)
+   * 12. Khách xác nhận nghiệm thu -> thanh toán trực tiếp (CASH) và hoàn tất đơn (COMPLETED)
    */
   async acceptCompletion(orderId, userId) {
-    return this.orderWorkflowService.transition(orderId, userId, 'AWAITING_PAYMENT');
+    return this.orderWorkflowService.transition(orderId, userId, 'COMPLETED', {
+      directPayment: 'CASH',
+      note: 'Khách xác nhận nghiệm thu & hoàn tất đơn',
+    });
   }
 
   async disputeOrder(orderId, userId, dto) {

@@ -1,0 +1,62 @@
+{
+  "CLIP_full66_candidates": {
+    "top1Wilson95": [
+      0.3864064709793481,
+      0.815190174452472
+    ],
+    "unknownRejectionWilson95": [
+      0.24559231101389126,
+      0.6628393057174837
+    ]
+  },
+  "CLIP_full66_selected": {
+    "top1Wilson95": [
+      0.33178195606776517,
+      0.7690163666481448
+    ],
+    "unknownRejectionWilson95": [
+      0.6719975513339578,
+      0.9689811315464172
+    ]
+  },
+  "CLIP_shared_reference_universe": {
+    "top1Wilson95": [
+      0.5050123107060135,
+      0.8981809801576265
+    ],
+    "unknownRejectionWilson95": [
+      0.7424220019799247,
+      0.9901250641690756
+    ]
+  },
+  "Hybrid": {
+    "top1Wilson95": [
+      0,
+      0.19361341827271994
+    ],
+    "unknownRejectionWilson95": [
+      0.8241154494176252,
+      1
+    ]
+  },
+  "Visual_retrieval": {
+    "top1Wilson95": [
+      0.034976749337057134,
+      0.3602333143674828
+    ],
+    "unknownRejectionWilson95": [
+      0.8241154494176252,
+      1
+    ]
+  },
+  "YOLOWorld": {
+    "top1Wilson95": [
+      0,
+      0.19361341827271994
+    ],
+    "unknownRejectionWilson95": [
+      0.8241154494176252,
+      1
+    ]
+  }
+}

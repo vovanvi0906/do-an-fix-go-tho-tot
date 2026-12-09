@@ -1,0 +1,1210 @@
+{
+  "scope": "descriptive errors of already-frozen selected candidate; not used to tune this run",
+  "targets": [
+    {
+      "targetId": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+      "nameVi": "Máy nước uống nóng lạnh",
+      "positiveTest": 2,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-65081964",
+          "source": "https://commons.wikimedia.org/wiki/File:Water_cooler_with_an_error_message,_Oude_Pekela_(2017).jpg",
+          "rawCandidates": [
+            "8e1a07e4-134d-4214-8841-ad2969a584fa",
+            "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+            "31a46f93-b19d-46e0-89ec-de97705944e4"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+      "nameVi": "Khu vực bếp / Thiết bị bếp bên ngoài",
+      "positiveTest": 3,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "nameVi": "Máy rửa chén / Máy rửa bát",
+          "count": 1
+        },
+        {
+          "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+          "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-35865823",
+          "source": "https://commons.wikimedia.org/wiki/File:Negro_domestic_servant,_Atlanta,_Georgia._May_1939._(3110575890).jpg",
+          "rawCandidates": [
+            "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+            "812864e5-2682-4d13-bbd4-5c22aba656cd",
+            "863b2a1d-05f2-4792-beaa-4073e6197141"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-94134457",
+          "source": "https://commons.wikimedia.org/wiki/File:Marengo_Street_Uptown_New_Orleans_1990_-_Kitchen_Refrigerator.jpg",
+          "rawCandidates": [
+            "ee850727-ccde-4173-8b16-41e7be8065ca",
+            "5ef7b978-d4dc-4287-b119-19926b473bac",
+            "a9f91e3c-16d5-484d-92bf-68c526ac9606"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+      "nameVi": "Máy sấy quần áo",
+      "positiveTest": 3,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+          "nameVi": "Máy giặt / Máy giặt sấy",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-193983525",
+          "source": "https://commons.wikimedia.org/wiki/File:Wascomat_TD30x30_tumble_dryer.jpg",
+          "rawCandidates": [
+            "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+            "1746c918-2fb7-41ac-a111-5c3e807616bf",
+            "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+      "nameVi": "Nguồn điện / Adapter / Bộ nguồn",
+      "positiveTest": 2,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "nameVi": "Ổn áp / UPS / Bộ lưu điện",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-150202056",
+          "source": "https://commons.wikimedia.org/wiki/File:Canon_AC_POWER_SUPPLY_ADAPTER_K30352.jpg",
+          "rawCandidates": [
+            "ec503642-d273-4742-bf35-e8b3d509e7e5",
+            "93797cd8-e539-456e-a38f-f76316e84107",
+            "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+          ],
+          "acceptedCandidates": [
+            "ec503642-d273-4742-bf35-e8b3d509e7e5",
+            "93797cd8-e539-456e-a38f-f76316e84107",
+            "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+          ]
+        }
+      ]
+    },
+    {
+      "targetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+      "nameVi": "Sofa / Nệm / Thảm / Rèm",
+      "positiveTest": 2,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "nameVi": "Máy sấy quần áo",
+          "count": 1
+        },
+        {
+          "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-113546809",
+          "source": "https://commons.wikimedia.org/wiki/File:Time_for_a_Four-Mattress_Award_-2.jpg",
+          "rawCandidates": [
+            "1746c918-2fb7-41ac-a111-5c3e807616bf",
+            "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+            "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-8393809",
+          "source": "https://commons.wikimedia.org/wiki/File:Den_(jnewland).jpg",
+          "rawCandidates": [
+            "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+            "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+            "cf864eb2-ba2a-4dd8-8b8f-d13602981783"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+      "nameVi": "Dây điện / Cáp điện",
+      "positiveTest": 5,
+      "rawTop1Errors": 3,
+      "confusions": [
+        {
+          "targetId": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+          "nameVi": "Tiếp địa / Chống sét",
+          "count": 2
+        },
+        {
+          "targetId": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "nameVi": "Thiết bị chống rò / Chống giật",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-83371917",
+          "source": "https://commons.wikimedia.org/wiki/File:Mt._Vernon,_MO_-_old_spools_with_wire_(7306620994).jpg",
+          "rawCandidates": [
+            "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+            "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-27905202",
+          "source": "https://commons.wikimedia.org/wiki/File:Copper_wires.JPG",
+          "rawCandidates": [
+            "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+            "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-50535627",
+          "source": "https://commons.wikimedia.org/wiki/File:1920s_Electrical_Conductor.jpg",
+          "rawCandidates": [
+            "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+            "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57"
+          ],
+          "acceptedCandidates": [
+            "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+            "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57"
+          ]
+        }
+      ]
+    },
+    {
+      "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+      "nameVi": "Máy rửa chén / Máy rửa bát",
+      "positiveTest": 10,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "nameVi": "Bếp từ / Bếp hồng ngoại",
+          "count": 1
+        },
+        {
+          "targetId": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+          "nameVi": "Tủ lạnh / Tủ lạnh side-by-side",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-199628629",
+          "source": "https://commons.wikimedia.org/wiki/File:Dishwasher_is_in_operation_with_clean_dishes_inside_a_kitchen_setting.jpg",
+          "rawCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-105806528",
+          "source": "https://commons.wikimedia.org/wiki/File:24-inch_Built-In_Dishwasher_(F89088VI-M-1).jpg",
+          "rawCandidates": [
+            "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+            "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+            "42c03e7a-0da1-446a-ae1e-db7783716016"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+      "nameVi": "Aptomat / CB / MCB",
+      "positiveTest": 1,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+          "nameVi": "Tủ điện / Bảng điện",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-140297924",
+          "source": "https://commons.wikimedia.org/wiki/File:Circuit_Breaker_3.png",
+          "rawCandidates": [
+            "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+            "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+            "1c1b61c3-be55-4d27-8a32-46410e2a2017"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+      "nameVi": "Lavabo / Chậu rửa / Bồn rửa",
+      "positiveTest": 2,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+          "nameVi": "Nhà vệ sinh / Phòng tắm",
+          "count": 2
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-118182397",
+          "source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rwanda_2021_-_007_-_A_bathroom_and_a_wash_basin_-_H%C3%B4tel_des_Mille_Collines,_Kigali.jpg",
+          "rawCandidates": [
+            "5ef7b978-d4dc-4287-b119-19926b473bac",
+            "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+            "520cae18-9d24-4109-850f-1752f26f05ee"
+          ],
+          "acceptedCandidates": [
+            "5ef7b978-d4dc-4287-b119-19926b473bac"
+          ]
+        },
+        {
+          "testId": "commons-50883783",
+          "source": "https://commons.wikimedia.org/wiki/File:Bath,_bathtub,_bathroom,_mirror,_washbasin_Fortepan_77078.jpg",
+          "rawCandidates": [
+            "5ef7b978-d4dc-4287-b119-19926b473bac",
+            "4f2dd034-f575-49b6-a913-cea3a620b618",
+            "520cae18-9d24-4109-850f-1752f26f05ee"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+      "nameVi": "Cảm biến / Thiết bị tự động",
+      "positiveTest": 3,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "nameVi": "Công tắc điện",
+          "count": 1
+        },
+        {
+          "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "nameVi": "Hệ thống tưới / Sân vườn tổng thể",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-52560378",
+          "source": "https://commons.wikimedia.org/wiki/File:PIR_Sensor_Visonic_Next%2BMCW.jpg",
+          "rawCandidates": [
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+            "56725529-2a0c-4bdf-a437-4f18d98b5939",
+            "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c"
+          ],
+          "acceptedCandidates": [
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+            "56725529-2a0c-4bdf-a437-4f18d98b5939",
+            "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c"
+          ]
+        },
+        {
+          "testId": "commons-85262677",
+          "source": "https://commons.wikimedia.org/wiki/File:Motion_detector_of_Dinoadventure_Nagoya.jpg",
+          "rawCandidates": [
+            "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+            "34f7d2f7-e63f-4081-b968-2b8275cab527",
+            "93797cd8-e539-456e-a38f-f76316e84107"
+          ],
+          "acceptedCandidates": [
+            "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb"
+          ]
+        }
+      ]
+    },
+    {
+      "targetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+      "nameVi": "Hộp nối điện / Hộp kỹ thuật",
+      "positiveTest": 2,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "nameVi": "Ổ cắm điện",
+          "count": 1
+        },
+        {
+          "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "nameVi": "Máy hút bụi / Robot hút bụi",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-140299854",
+          "source": "https://commons.wikimedia.org/wiki/File:Meba_Aluminum_Weatherproof_Electrical_Device_Box_01.png",
+          "rawCandidates": [
+            "ca1e389e-6302-4a19-a086-5c815a836473",
+            "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+            "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+          ],
+          "acceptedCandidates": [
+            "ca1e389e-6302-4a19-a086-5c815a836473",
+            "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+            "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+          ]
+        },
+        {
+          "testId": "commons-28166398",
+          "source": "https://commons.wikimedia.org/wiki/File:Electrical_box03.jpg",
+          "rawCandidates": [
+            "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+            "56725529-2a0c-4bdf-a437-4f18d98b5939",
+            "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+      "nameVi": "Nồi cơm điện / Nồi áp suất điện",
+      "positiveTest": 15,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-88978664",
+          "source": "https://commons.wikimedia.org/wiki/File:2020-03-27_13.50.55_CUCKOO_rice_cooker.jpg",
+          "rawCandidates": [
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+            "65f531cd-165d-4feb-b69f-922398fde6db",
+            "812864e5-2682-4d13-bbd4-5c22aba656cd"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+      "nameVi": "Bếp gas / Bếp gas âm",
+      "positiveTest": 12,
+      "rawTop1Errors": 7,
+      "confusions": [
+        {
+          "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "nameVi": "Bếp từ / Bếp hồng ngoại",
+          "count": 4
+        },
+        {
+          "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "nameVi": "Hệ thống tưới / Sân vườn tổng thể",
+          "count": 1
+        },
+        {
+          "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+          "count": 1
+        },
+        {
+          "targetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "nameVi": "Khu vực bếp / Thiết bị bếp bên ngoài",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-2527190",
+          "source": "https://commons.wikimedia.org/wiki/File:Portable_gas_stove_and_frying_pan.jpg",
+          "rawCandidates": [
+            "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+            "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+            "56725529-2a0c-4bdf-a437-4f18d98b5939"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-117600723",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_Central_IFC_showflat_The_Henley_II_by_Henderson_Land_April_2022_Px3_T2C32_011.jpg",
+          "rawCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-134570293",
+          "source": "https://commons.wikimedia.org/wiki/File:Gas_stove_cooking.jpg",
+          "rawCandidates": [
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+            "65f531cd-165d-4feb-b69f-922398fde6db",
+            "043e30bc-6493-4f96-82b6-e6a2f26e4bf2"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-45173689",
+          "source": "https://commons.wikimedia.org/wiki/File:GlemGas_Gas_Stove_(1023).jpg",
+          "rawCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-124413648",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_Central_IFC_showflat_%E5%87%B1%E6%9F%8F%E5%B3%B0_Villa_Grada_showflat_%E7%A4%BA%E7%AF%84%E5%96%AE%E4%BD%8D_April_2022_Px3_068.jpg",
+          "rawCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "07174301-9fd2-4a3e-b3da-2b43303663e6"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-192501133",
+          "source": "https://commons.wikimedia.org/wiki/File:Built-in_Gas_Stove_at_Aeon_Town_Higashi-Osaka.jpg",
+          "rawCandidates": [
+            "07174301-9fd2-4a3e-b3da-2b43303663e6",
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-15796786",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_ICC_Imperial_Cullinan_showflats_%E8%A5%BF%E4%B9%9D%E9%BE%8D_%E7%93%8F%E7%92%BD_%E6%88%BF%E5%B1%95_%E7%A4%BA%E7%AF%84%E5%96%AE%E4%BD%8D_kitchen_July-2011_Ip4.jpg",
+          "rawCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+          ],
+          "acceptedCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "863b2a1d-05f2-4792-beaa-4073e6197141",
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+          ]
+        }
+      ]
+    },
+    {
+      "targetId": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+      "nameVi": "Bình nóng lạnh điện",
+      "positiveTest": 2,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-97012120",
+          "source": "https://commons.wikimedia.org/wiki/File:THERMABANK_ELECTRIC_WATER_HEATER_-_DPLA_-_940059a6315127dd0451aa29a8b46615.jpg",
+          "rawCandidates": [
+            "8e1a07e4-134d-4214-8841-ad2969a584fa",
+            "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+            "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+      "nameVi": "Máy làm mát / Quạt điều hòa",
+      "positiveTest": 2,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "nameVi": "Máy lạnh / Điều hòa",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-106196021",
+          "source": "https://commons.wikimedia.org/wiki/File:Room_cooler.jpg",
+          "rawCandidates": [
+            "3d946ff9-d116-4d07-9f38-c175669f74ed",
+            "31a46f93-b19d-46e0-89ec-de97705944e4",
+            "8e1a07e4-134d-4214-8841-ad2969a584fa"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+      "nameVi": "Cửa kính / Cửa sổ / Ban công",
+      "positiveTest": 17,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+          "nameVi": "Cây cảnh / Chậu cây",
+          "count": 1
+        },
+        {
+          "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "nameVi": "Đèn sự cố / Đèn thoát hiểm",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-27813211",
+          "source": "https://commons.wikimedia.org/wiki/File:Window_garden_(7566012778).jpg",
+          "rawCandidates": [
+            "fbcd5b31-5530-43ba-b35b-a32d25479477",
+            "3d946ff9-d116-4d07-9f38-c175669f74ed",
+            "8ea8b042-3418-4ec9-8cd7-5c71b899a183"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-27053632",
+          "source": "https://commons.wikimedia.org/wiki/File:13_Tereshchenkivska_1.JPG",
+          "rawCandidates": [
+            "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+            "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+            "3d946ff9-d116-4d07-9f38-c175669f74ed"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+      "nameVi": "Thiết bị chống rò / Chống giật",
+      "positiveTest": 1,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "nameVi": "Công tắc điện",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-99922076",
+          "source": "https://commons.wikimedia.org/wiki/File:Residential_GFCI_receptacle.jpg",
+          "rawCandidates": [
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+            "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+            "ca1e389e-6302-4a19-a086-5c815a836473"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+      "nameVi": "Lò nướng / Nồi chiên không dầu",
+      "positiveTest": 7,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+          "count": 1
+        },
+        {
+          "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "nameVi": "Bếp từ / Bếp hồng ngoại",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-78351293",
+          "source": "https://commons.wikimedia.org/wiki/File:Airfryer.jpg",
+          "rawCandidates": [
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+            "65f531cd-165d-4feb-b69f-922398fde6db",
+            "812864e5-2682-4d13-bbd4-5c22aba656cd"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-115112221",
+          "source": "https://commons.wikimedia.org/wiki/File:Baking_cookies_in_the_oven.jpg",
+          "rawCandidates": [
+            "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+            "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+      "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+      "positiveTest": 9,
+      "rawTop1Errors": 3,
+      "confusions": [
+        {
+          "targetId": "2f246a0e-3617-4083-83da-2713460741cb",
+          "nameVi": "Đèn ngoài trời / Sân vườn",
+          "count": 1
+        },
+        {
+          "targetId": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "nameVi": "Máy xay / Máy ép / Máy đánh trứng",
+          "count": 1
+        },
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-185283482",
+          "source": "https://commons.wikimedia.org/wiki/File:Gugi_Caf%C3%A9_by_night_01-03-2026.jpg",
+          "rawCandidates": [
+            "2f246a0e-3617-4083-83da-2713460741cb",
+            "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+            "8e1a07e4-134d-4214-8841-ad2969a584fa"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-154517145",
+          "source": "https://commons.wikimedia.org/wiki/File:Holtzer-Cabot_type_F_electric_fan_(NMAH_EM.310608).jpg",
+          "rawCandidates": [
+            "812864e5-2682-4d13-bbd4-5c22aba656cd",
+            "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+            "bc70283c-4093-4574-aa3f-f5ef1fcdb353"
+          ],
+          "acceptedCandidates": [
+            "812864e5-2682-4d13-bbd4-5c22aba656cd",
+            "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+            "bc70283c-4093-4574-aa3f-f5ef1fcdb353"
+          ]
+        },
+        {
+          "testId": "commons-151301723",
+          "source": "https://commons.wikimedia.org/wiki/File:Foundation_staff_building_fans_at_Wikimania_2024.jpg",
+          "rawCandidates": [
+            "8e1a07e4-134d-4214-8841-ad2969a584fa",
+            "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+            "a9f91e3c-16d5-484d-92bf-68c526ac9606"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+      "nameVi": "Máy hút bụi / Robot hút bụi",
+      "positiveTest": 9,
+      "rawTop1Errors": 3,
+      "confusions": [
+        {
+          "targetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+          "nameVi": "Bàn ủi / Bàn là hơi nước",
+          "count": 1
+        },
+        {
+          "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "nameVi": "Máy làm mát / Quạt điều hòa",
+          "count": 1
+        },
+        {
+          "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-145656298",
+          "source": "https://commons.wikimedia.org/wiki/File:C002005_Electrolux_vacuum_cleaner_demonstration_Te_Papa_116698_492132.jpg",
+          "rawCandidates": [
+            "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+            "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+            "3a9061ae-55b0-4130-b48c-7b6f1c281247"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-140909533",
+          "source": "https://commons.wikimedia.org/wiki/File:Sebo_Felix_%27Fun%27_Upright_Vacuum_Cleaner_Hoover.jpg",
+          "rawCandidates": [
+            "8e1a07e4-134d-4214-8841-ad2969a584fa",
+            "34f7d2f7-e63f-4081-b968-2b8275cab527",
+            "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb"
+          ],
+          "acceptedCandidates": [
+            "8e1a07e4-134d-4214-8841-ad2969a584fa"
+          ]
+        },
+        {
+          "testId": "commons-119187602",
+          "source": "https://commons.wikimedia.org/wiki/File:Vintage_Hoover_vacuum_at_the_Ohio_History_Center_June_2022.jpg",
+          "rawCandidates": [
+            "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+            "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+            "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+      "nameVi": "Bóng đèn / Đèn LED",
+      "positiveTest": 11,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "nameVi": "Bồn nước / Máy bơm / Phao nước",
+          "count": 1
+        },
+        {
+          "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "nameVi": "Đèn sự cố / Đèn thoát hiểm",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-29411619",
+          "source": "https://commons.wikimedia.org/wiki/File:Compact_fluorescent_lamp_wall_mounted.JPG",
+          "rawCandidates": [
+            "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+            "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+            "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+          ],
+          "acceptedCandidates": [
+            "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+            "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+            "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+          ]
+        },
+        {
+          "testId": "commons-80933087",
+          "source": "https://commons.wikimedia.org/wiki/File:Cold-cathode_fluorescent_lamp_connected_to_transformer.jpg",
+          "rawCandidates": [
+            "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+            "56725529-2a0c-4bdf-a437-4f18d98b5939",
+            "b45c19d2-93d2-43ac-8330-87d223d941b4"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+      "nameVi": "Chuông cửa / Nút nhấn",
+      "positiveTest": 3,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "nameVi": "Nguồn điện / Adapter / Bộ nguồn",
+          "count": 1
+        },
+        {
+          "targetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "nameVi": "Cảm biến / Thiết bị tự động",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-51392095",
+          "source": "https://commons.wikimedia.org/wiki/File:Electric_doorbell.JPG",
+          "rawCandidates": [
+            "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+            "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+            "56725529-2a0c-4bdf-a437-4f18d98b5939"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-51412212",
+          "source": "https://commons.wikimedia.org/wiki/File:Battery-powered_doorbell.JPG",
+          "rawCandidates": [
+            "56725529-2a0c-4bdf-a437-4f18d98b5939",
+            "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+      "nameVi": "Lò vi sóng",
+      "positiveTest": 1,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "nameVi": "Máy rửa chén / Máy rửa bát",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-132112754",
+          "source": "https://commons.wikimedia.org/wiki/File:Hamilton_Beach_Easy_Reach_Sure-Crisp_Toaster_Oven_-_01.jpg",
+          "rawCandidates": [
+            "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+            "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+      "nameVi": "Nhà ở / Căn hộ",
+      "positiveTest": 2,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+          "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-89046296",
+          "source": "https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg",
+          "rawCandidates": [
+            "ee850727-ccde-4173-8b16-41e7be8065ca",
+            "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+            "cf864eb2-ba2a-4dd8-8b8f-d13602981783"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+      "nameVi": "Cây bóng mát / Cây lớn",
+      "positiveTest": 8,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+          "nameVi": "Cây cảnh / Chậu cây",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-143898763",
+          "source": "https://commons.wikimedia.org/wiki/File:House_with_a_comparatively_large_tree_-_geograph.org.uk_-_6121926.jpg",
+          "rawCandidates": [
+            "fbcd5b31-5530-43ba-b35b-a32d25479477",
+            "e6e9a725-4058-4af4-83b7-a35fc91af354",
+            "059da690-c6be-46a8-83d5-d96e250cbe4f"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+      "nameVi": "Máy giặt / Máy giặt sấy",
+      "positiveTest": 1,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "nameVi": "Máy sấy quần áo",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-162852230",
+          "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_WASHING_MACHINE_(2).jpg",
+          "rawCandidates": [
+            "1746c918-2fb7-41ac-a111-5c3e807616bf",
+            "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+            "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420"
+          ],
+          "acceptedCandidates": [
+            "1746c918-2fb7-41ac-a111-5c3e807616bf"
+          ]
+        }
+      ]
+    },
+    {
+      "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+      "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+      "positiveTest": 3,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "nameVi": "Quạt thông gió / Quạt hút",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-114279338",
+          "source": "https://commons.wikimedia.org/wiki/File:Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_(3c19df38-9767-4989-9005-a9562b2e1851).jpg",
+          "rawCandidates": [
+            "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+            "ee850727-ccde-4173-8b16-41e7be8065ca"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+      "nameVi": "Đường ống cấp / thoát nước",
+      "positiveTest": 7,
+      "rawTop1Errors": 1,
+      "confusions": [
+        {
+          "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+          "nameVi": "Dây điện / Cáp điện",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-145635535",
+          "source": "https://commons.wikimedia.org/wiki/File:Water_pipe_eaten_by_mice.jpg",
+          "rawCandidates": [
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+            "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+            "31a46f93-b19d-46e0-89ec-de97705944e4"
+          ],
+          "acceptedCandidates": [
+            "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+            "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+            "31a46f93-b19d-46e0-89ec-de97705944e4"
+          ]
+        }
+      ]
+    },
+    {
+      "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+      "nameVi": "Công tắc điện",
+      "positiveTest": 13,
+      "rawTop1Errors": 3,
+      "confusions": [
+        {
+          "targetId": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "nameVi": "Chuông cửa / Nút nhấn",
+          "count": 2
+        },
+        {
+          "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "nameVi": "Ổ cắm điện",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-5753822",
+          "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_Oder_Round_Light_Switch.jpg",
+          "rawCandidates": [
+            "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+            "ca1e389e-6302-4a19-a086-5c815a836473"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-6880321",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_rotary_light_switch_in_Czech_Republic_near_Host%C3%A1kov,_Vladislav,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+          "rawCandidates": [
+            "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+            "ca1e389e-6302-4a19-a086-5c815a836473"
+          ],
+          "acceptedCandidates": []
+        },
+        {
+          "testId": "commons-204147867",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_light_switch_and_electrical_outlets_on_the_wall.jpg",
+          "rawCandidates": [
+            "ca1e389e-6302-4a19-a086-5c815a836473",
+            "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+            "215bc4ef-6d9d-49ec-841f-4a9fb91868f5"
+          ],
+          "acceptedCandidates": []
+        }
+      ]
+    },
+    {
+      "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+      "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+      "positiveTest": 12,
+      "rawTop1Errors": 2,
+      "confusions": [
+        {
+          "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "nameVi": "Lò nướng / Nồi chiên không dầu",
+          "count": 1
+        },
+        {
+          "targetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "nameVi": "Lò vi sóng",
+          "count": 1
+        }
+      ],
+      "samples": [
+        {
+          "testId": "commons-37293289",
+          "source": "https://commons.wikimedia.org/wiki/File:Electric_water_boiler_2014.JPG",
+          "rawCandidates": [
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+            "65f531cd-165d-4feb-b69f-922398fde6db"
+          ],
+          "acceptedCandidates": [
+            "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+            "65f531cd-165d-4feb-b69f-922398fde6db"
+          ]
+        },
+        {
+          "testId": "commons-133712832",
+          "source": "https://commons.wikimedia.org/wiki/File:New_coffee_machine_with_blue_LEDs!.jpg",
+          "rawCandidates": [
+            "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+            "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+          ],
+          "acceptedCandidates": [
+            "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+            "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+          ]
+        }
+      ]
+    }
+  ],
+  "oodFalseAccepts": [
+    {
+      "id": "commons-87683321",
+      "negative": true,
+      "expectedTargetId": null,
+      "rawCandidates": [
+        "ee850727-ccde-4173-8b16-41e7be8065ca",
+        "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+        "ca1e389e-6302-4a19-a086-5c815a836473"
+      ],
+      "candidates": [
+        "ee850727-ccde-4173-8b16-41e7be8065ca"
+      ],
+      "autoSelectedTargetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+      "bestScore": 0.294483482837677,
+      "margin": 0.01771301031112671,
+      "negativePromptRejected": false,
+      "latencyMs": 55.480468001434694,
+      "encodeMs": 55.47448998549953,
+      "rankingMs": 0.005978015935166724
+    },
+    {
+      "id": "oi-ood-2a8b321ec6b68648",
+      "negative": true,
+      "expectedTargetId": null,
+      "rawCandidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "56725529-2a0c-4bdf-a437-4f18d98b5939",
+        "47c02e77-5604-49ae-8ca7-a38f619acd0d"
+      ],
+      "candidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527"
+      ],
+      "autoSelectedTargetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+      "bestScore": 0.2858838438987732,
+      "margin": 0.06563256680965424,
+      "negativePromptRejected": false,
+      "latencyMs": 54.534497608362535,
+      "encodeMs": 54.52581599820405,
+      "rankingMs": 0.008681610158485611
+    },
+    {
+      "id": "oi-ood-c761f068ed048a43",
+      "negative": true,
+      "expectedTargetId": null,
+      "rawCandidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "bc70283c-4093-4574-aa3f-f5ef1fcdb353"
+      ],
+      "candidates": [
+        "34f7d2f7-e63f-4081-b968-2b8275cab527"
+      ],
+      "autoSelectedTargetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+      "bestScore": 0.28046688437461853,
+      "margin": 0.05199086666107178,
+      "negativePromptRejected": false,
+      "latencyMs": 62.585091621546844,
+      "encodeMs": 62.57641001138836,
+      "rankingMs": 0.008681610158485611
+    }
+  ],
+  "noTrainingNecessityProven": true
+}

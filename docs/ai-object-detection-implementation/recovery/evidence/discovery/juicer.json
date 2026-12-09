@@ -1,0 +1,49 @@
+{
+  "className": "juicer",
+  "query": "juicer",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Juicer Detector",
+      "url": "https://universe.roboflow.com/project-tq1lg/juicer-detector",
+      "type": "object-detection",
+      "classes": [
+        "juicer"
+      ],
+      "classCount": 1,
+      "images": 100,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "the juicer labeling",
+      "url": "https://universe.roboflow.com/juicer/the-juicer-labeling",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "juicer"
+      ],
+      "classCount": 2,
+      "images": 170,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "head detection",
+      "url": "https://universe.roboflow.com/learn-2spnz/head-detection-gun9q",
+      "type": "object-detection",
+      "classes": [
+        "no_hard_hat"
+      ],
+      "classCount": 1,
+      "images": 1158,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    }
+  ]
+}

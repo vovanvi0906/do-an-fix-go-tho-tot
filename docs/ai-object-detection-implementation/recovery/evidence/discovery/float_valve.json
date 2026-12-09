@@ -1,0 +1,51 @@
+{
+  "className": "float_valve",
+  "query": "float valve",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "valve",
+      "url": "https://universe.roboflow.com/kmd-0u5yp/valve-mo95u",
+      "type": "object-detection",
+      "classes": [
+        "closed valve",
+        "opened valve"
+      ],
+      "classCount": 2,
+      "images": 374,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    },
+    {
+      "name": "float",
+      "url": "https://universe.roboflow.com/dx33/float-qer9y",
+      "type": "object-detection",
+      "classes": [
+        "cap",
+        "screw",
+        "float"
+      ],
+      "classCount": 3,
+      "images": 1858,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    },
+    {
+      "name": "float",
+      "url": "https://universe.roboflow.com/xiangs-workspace-tbc6f/float-nqyr1",
+      "type": "object-detection",
+      "classes": [
+        "float"
+      ],
+      "classCount": 1,
+      "images": 267,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 5
+    }
+  ]
+}

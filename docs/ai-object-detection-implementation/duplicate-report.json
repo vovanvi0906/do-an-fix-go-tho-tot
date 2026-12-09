@@ -1,0 +1,150 @@
+{
+  "method": "exact pixel duplicates;near dHash/filename grouping kept together,not independent originals",
+  "physicalFilesDeleted": 0,
+  "excludedCandidatePixelDuplicates": [
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1378349735-2013090509-o_jpg.rf.e5d062791fa992b0154f3dbdc003a695.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1378349735-2013090509-o_jpg.rf.e5d062791fa992b0154f3dbdc003a695.txt",
+      "sha256": "f91834a32af3615e540fc4ee90c77f7c26a7a4ce7e0ebe1d77db45b8e2539d03",
+      "pixelSha256": "96601b5fc2ce3f4f5367bf1c99a913646e08ac011df5dea73a57577c42e66f5c",
+      "dhash": 18320381125845053664,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.48671875,
+            0.63359375,
+            0.915625,
+            0.50703125
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "air:1378349735-2013090509-o_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "ef3b4e1ee19b2732d893bfd784d22417bd64a275a373996a874976f24e522e04",
+      "reason": "EXACT_OR_PIXEL_DUPLICATE"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/fha-768x576_jpg.rf.6657a5524d67fe4a278abf7be72fea02.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/fha-768x576_jpg.rf.6657a5524d67fe4a278abf7be72fea02.txt",
+      "sha256": "1534db9f6509130407748dbb18e60356a2674587ab2efc528528ff12ee9a71d1",
+      "pixelSha256": "85acdd41b25a1ce02ed7665a028700b01cce033a8dd22fdd1e3089be72fa98cf",
+      "dhash": 307948343629709313,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.48359375,
+            0.509375,
+            0.8828125,
+            0.4203125
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "air:fha-768x576_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "a59c83a2fe3b223bf1e80bae08b71f8cdab454656b7247cad640463eddefd147",
+      "reason": "EXACT_OR_PIXEL_DUPLICATE"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/pool-house-design-15_jpg.rf.e3afe90a72b175b1044a9d7b7ae4869e.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/pool-house-design-15_jpg.rf.e3afe90a72b175b1044a9d7b7ae4869e.txt",
+      "sha256": "de239dc81e5f8a43792e0f0f14e7533d7e6a497cbbd75db5705f0129e0c16b71",
+      "pixelSha256": "ead77e270c3253ef632a26ed9199d14e52e6271464c67a48c699db97eb46d40f",
+      "dhash": 10272304629512585408,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.4265625,
+            0.18828125,
+            0.16328125,
+            0.17421875
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "air:pool-house-design-15_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "7b6ce7b931f209df4239f4fa2400224a99d526205f28c9f0b444d100e82de323",
+      "reason": "EXACT_OR_PIXEL_DUPLICATE"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/stock-photo-air-conditioner-consumption_jpg.rf.8229d27c47fe0c0114791405b6fbf1b4.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/stock-photo-air-conditioner-consumption_jpg.rf.8229d27c47fe0c0114791405b6fbf1b4.txt",
+      "sha256": "63b1f7593a740f452edadc0f0a4c5bf60ede9c27ae56352e2552e14b467f2c85",
+      "pixelSha256": "8a9c24f6f9160cbc250a9c0fac84ed1eeb8713c18d98642a2b6ac5fd5b2ed56c",
+      "dhash": 18320325284285065503,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.5421875,
+            0.4625,
+            0.725,
+            0.878125
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "air:stock-photo-air-conditioner-consumption_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "672f4aea620518a256556e5d611b7b78dc2c222a46801af8d7140002b69f325e",
+      "reason": "EXACT_OR_PIXEL_DUPLICATE"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/1_outlet01671_png_jpg.rf.f00708fb307b38fa170d4183dfc1ee08.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/1_outlet01671_png_jpg.rf.f00708fb307b38fa170d4183dfc1ee08.txt",
+      "sha256": "bfca15c85afea2cdb9c0bf5b0c3da6f079c7728f0f876b8668be25d945bb13dc",
+      "pixelSha256": "6290ad8af1bb710f4254753640717d5044e0bef23b750d4383610e5c411075b9",
+      "dhash": 18155106229368191216,
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.24879807692307693,
+            0.6478365384615384,
+            0.16826923076923078,
+            0.3557692307692308
+          ]
+        }
+      ],
+      "sourceId": "outlet",
+      "lineage": "outlet:1_outlet01671_png_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83",
+      "reason": "EXACT_OR_PIXEL_DUPLICATE"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5243_JPG_jpg.rf.ec30c586754da1efa77d4e49031a1cc4.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/labels/IMG_5243_JPG_jpg.rf.ec30c586754da1efa77d4e49031a1cc4.txt",
+      "sha256": "ae2f5fc8bcfd37ba41d30b51225908386a4655fc056520af697e3be73dba71c5",
+      "pixelSha256": "f1b9f26e6b9aec28d3ad1f803422480733084b68cd42e3ab10f669481f828a26",
+      "dhash": 18442222744456921087,
+      "boxes": [
+        {
+          "className": "power_outlet",
+          "xywh": [
+            0.40384615384615385,
+            0.6322115384615384,
+            0.16346153846153846,
+            0.12259615384615384
+          ]
+        }
+      ],
+      "sourceId": "outlet",
+      "lineage": "outlet:IMG_5243_JPG_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "5872b93f2a7117bc2ba340ca6bb635305634d24767ab4c888e704e594bdf7f83",
+      "reason": "EXACT_OR_PIXEL_DUPLICATE"
+    }
+  ]
+}

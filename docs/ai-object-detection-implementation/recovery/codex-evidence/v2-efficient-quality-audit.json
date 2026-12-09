@@ -1,0 +1,2824 @@
+{
+  "reviewManifest": ".detector-data/v2-recovery-20261206/v2-adjudicated-e7be21356a03.json",
+  "acceptedManifest": ".detector-data/v2-recovery-20261206/accepted-images-2cef932cb809-e7be2135.json",
+  "version": "e7be21356a0399319890e5294f0becfc7937c772b31e7319cb1b337b590922a6",
+  "acceptedVersion": "2cef932cb80974f18f35b619041c9de903bf8d60d20eedc6f2236cedf06b6079",
+  "statusCounts": {
+    "RAW_CANDIDATE": 0,
+    "REVIEW_REQUIRED": 1721,
+    "APPROVED": 33,
+    "EXCLUDED": 130,
+    "QUARANTINED": 38,
+    "RESERVED_HOLDOUT": 24
+  },
+  "approvedPositiveImagesPerClass": {
+    "air_conditioner": 13,
+    "blender": 0,
+    "ceiling_fan": 1,
+    "faucet": 5,
+    "microwave": 1,
+    "power_outlet": 13,
+    "refrigerator": 3,
+    "sink": 5,
+    "toilet": 2,
+    "washing_machine": 0
+  },
+  "approvedNegativeImages": 3,
+  "resolvedSplitGroups": 10,
+  "eligibleCrossSplitConflicts": {},
+  "exportAndTrainingReady": false,
+  "priorKnownCases": 121,
+  "knownCaseDispositions": {
+    "APPROVED": 4,
+    "EXCLUDED": 114,
+    "RESERVED_HOLDOUT": 3
+  },
+  "acceptedManifestSha256": "339f5b941d84325635316f2476b8675dd995b9dd563c57091c5f4bd43e132b5f",
+  "reviewManifestSha256": "f8457ad690ed735663a1d92aa20ee5794d61c24e96b47dd21b7d3451a954cdab",
+  "parentReviewVersion": "3e5784b0ca068575f8ea92570a49278fe5dfec004f86ff50dd6976c6327fb858",
+  "originalManifestsModified": false,
+  "protectedV3Quarantined": 25,
+  "reservedV4Preserved": 24,
+  "knownCaseDecisions": [
+    {
+      "id": "oi-train-14257ba8c6144c4a",
+      "sha256": "e55ff822e3754e335219e7348e9a89c29a8e8e1f07aeb40913c5cb7816f94688",
+      "disposition": "APPROVED",
+      "reason": "FULL_FRAME_ALL_CLASS_REVIEW_WITH_RIGHTS",
+      "priorEvidence": {
+        "id": "oi-train-14257ba8c6144c4a",
+        "imageSha256": "e55ff822e3754e335219e7348e9a89c29a8e8e1f07aeb40913c5cb7816f94688",
+        "index": 150,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-144.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": {
+        "id": "oi-train-14257ba8c6144c4a",
+        "sha256": "e55ff822e3754e335219e7348e9a89c29a8e8e1f07aeb40913c5cb7816f94688",
+        "decision": "APPROVED",
+        "boxes": [
+          {
+            "className": "refrigerator",
+            "xywh": [
+              0.1005859375,
+              0.6998697916666666,
+              0.201171875,
+              0.6002604166666666
+            ]
+          },
+          {
+            "className": "microwave",
+            "xywh": [
+              0.25830078125,
+              0.6354166666666666,
+              0.1298828125,
+              0.2604166666666667
+            ]
+          },
+          {
+            "className": "sink",
+            "xywh": [
+              0.7880859375,
+              0.6842447916666666,
+              0.232421875,
+              0.06640625
+            ]
+          },
+          {
+            "className": "faucet",
+            "xywh": [
+              0.8017578125,
+              0.6432291666666666,
+              0.044921875,
+              0.0546875
+            ]
+          },
+          {
+            "className": "faucet",
+            "xywh": [
+              0.8818359375,
+              0.6217447916666666,
+              0.029296875,
+              0.06380208333333333
+            ]
+          }
+        ],
+        "negative": false,
+        "allTargetClassesReviewed": true,
+        "method": "NATIVE_FULL_FRAME_VISUAL_REVIEW_AND_MANUAL_BOXES",
+        "overlay": ".detector-data/v2-recovery-20261206/efficient-review-overlays/oi-train-14257ba8c6144c4a.jpg",
+        "domain": "INDOOR_DEVICE_PHOTOGRAPH",
+        "instanceConvention": "Each clearly separable receptacle socket or AC unit; visible clipped extent only",
+        "imageRightsEvidenceStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION"
+      },
+      "annotationRepaired": true
+    },
+    {
+      "id": "oi-train-069a12e2c1d57680",
+      "sha256": "00670105cb59ce81c12cdde713fcf665e014be42778897d93d93cc65ebfcd32b",
+      "disposition": "APPROVED",
+      "reason": "FULL_FRAME_ALL_CLASS_REVIEW_WITH_RIGHTS",
+      "priorEvidence": {
+        "id": "oi-train-069a12e2c1d57680",
+        "imageSha256": "00670105cb59ce81c12cdde713fcf665e014be42778897d93d93cc65ebfcd32b",
+        "index": 203,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": {
+        "id": "oi-train-069a12e2c1d57680",
+        "sha256": "00670105cb59ce81c12cdde713fcf665e014be42778897d93d93cc65ebfcd32b",
+        "decision": "APPROVED",
+        "boxes": [
+          {
+            "className": "toilet",
+            "xywh": [
+              0.4990234375,
+              0.5390625,
+              0.3828125,
+              0.611328125
+            ]
+          }
+        ],
+        "negative": false,
+        "allTargetClassesReviewed": true,
+        "method": "NATIVE_FULL_FRAME_VISUAL_REVIEW_AND_MANUAL_BOXES",
+        "overlay": ".detector-data/v2-recovery-20261206/efficient-review-overlays/oi-train-069a12e2c1d57680.jpg",
+        "domain": "INDOOR_DEVICE_PHOTOGRAPH",
+        "instanceConvention": "Each clearly separable receptacle socket or AC unit; visible clipped extent only",
+        "imageRightsEvidenceStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION"
+      },
+      "annotationRepaired": true
+    },
+    {
+      "id": "oi-train-246092384ee2655c",
+      "sha256": "ffc123b19e31ba0f6e33122326d632946f55753f3772dfa81c25c46a5cee5037",
+      "disposition": "EXCLUDED",
+      "reason": "FULL_FRAME_SCOPE_OR_COMPLETENESS_EXCLUSION",
+      "priorEvidence": {
+        "id": "oi-train-246092384ee2655c",
+        "imageSha256": "ffc123b19e31ba0f6e33122326d632946f55753f3772dfa81c25c46a5cee5037",
+        "index": 140,
+        "reasons": [
+          "Washing appliance or blender may be present without annotation; inspect canonical class and extent"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-135.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-3cae290937da2ea4",
+      "sha256": "9a8655fdebf828e8b1f91efae21171844577d84ca5f0a6de9896d7c193abcdae",
+      "disposition": "APPROVED",
+      "reason": "FULL_FRAME_ALL_CLASS_REVIEW_WITH_RIGHTS",
+      "priorEvidence": {
+        "id": "oi-train-3cae290937da2ea4",
+        "imageSha256": "9a8655fdebf828e8b1f91efae21171844577d84ca5f0a6de9896d7c193abcdae",
+        "index": 173,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required",
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": {
+        "id": "oi-train-3cae290937da2ea4",
+        "sha256": "9a8655fdebf828e8b1f91efae21171844577d84ca5f0a6de9896d7c193abcdae",
+        "decision": "APPROVED",
+        "boxes": [
+          {
+            "className": "refrigerator",
+            "xywh": [
+              0.80126953125,
+              0.6131339401820546,
+              0.3974609375,
+              0.7711313394018205
+            ]
+          }
+        ],
+        "negative": false,
+        "allTargetClassesReviewed": true,
+        "method": "NATIVE_FULL_FRAME_VISUAL_REVIEW_AND_MANUAL_BOXES",
+        "overlay": ".detector-data/v2-recovery-20261206/efficient-review-overlays/oi-train-3cae290937da2ea4.jpg",
+        "domain": "INDOOR_DEVICE_PHOTOGRAPH",
+        "instanceConvention": "Each clearly separable receptacle socket or AC unit; visible clipped extent only",
+        "imageRightsEvidenceStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION"
+      },
+      "annotationRepaired": true
+    },
+    {
+      "id": "oi-train-09221feb8b5ba74a",
+      "sha256": "7ead389c470094321fd20cf41eb65bd43c526ea111103ee87d8a6c2165a82c61",
+      "disposition": "EXCLUDED",
+      "reason": "FULL_FRAME_SCOPE_OR_COMPLETENESS_EXCLUSION",
+      "priorEvidence": {
+        "id": "oi-train-09221feb8b5ba74a",
+        "imageSha256": "7ead389c470094321fd20cf41eb65bd43c526ea111103ee87d8a6c2165a82c61",
+        "index": 68,
+        "reasons": [
+          "Visible toilet or partial toilet lacks complete annotation"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-063.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0e65809d7dfb4af4",
+      "sha256": "a2bb3b95237b72c71feeb2aafe68ec17880fc0d716c91513861088942ef09064",
+      "disposition": "EXCLUDED",
+      "reason": "FULL_FRAME_SCOPE_OR_COMPLETENESS_EXCLUSION",
+      "priorEvidence": {
+        "id": "oi-train-0e65809d7dfb4af4",
+        "imageSha256": "a2bb3b95237b72c71feeb2aafe68ec17880fc0d716c91513861088942ef09064",
+        "index": 72,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-072.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-11ff4e61cdf7af84",
+      "sha256": "2994b5cbac4ec39661dcb8b63490cb55fd38d6caf8462053ade7ee3c933c91c6",
+      "disposition": "APPROVED",
+      "reason": "FULL_FRAME_ALL_CLASS_REVIEW_WITH_RIGHTS",
+      "priorEvidence": {
+        "id": "oi-train-11ff4e61cdf7af84",
+        "imageSha256": "2994b5cbac4ec39661dcb8b63490cb55fd38d6caf8462053ade7ee3c933c91c6",
+        "index": 73,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-072.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": {
+        "id": "oi-train-11ff4e61cdf7af84",
+        "sha256": "2994b5cbac4ec39661dcb8b63490cb55fd38d6caf8462053ade7ee3c933c91c6",
+        "decision": "APPROVED",
+        "boxes": [
+          {
+            "className": "sink",
+            "xywh": [
+              0.30322265625,
+              0.6106770833333334,
+              0.2236328125,
+              0.049479166666666664
+            ]
+          },
+          {
+            "className": "faucet",
+            "xywh": [
+              0.25732421875,
+              0.55859375,
+              0.1103515625,
+              0.0625
+            ]
+          },
+          {
+            "className": "power_outlet",
+            "xywh": [
+              0.50927734375,
+              0.4680989583333333,
+              0.0224609375,
+              0.05859375
+            ]
+          },
+          {
+            "className": "ceiling_fan",
+            "xywh": [
+              0.9228515625,
+              0.11067708333333333,
+              0.154296875,
+              0.13020833333333334
+            ]
+          }
+        ],
+        "negative": false,
+        "allTargetClassesReviewed": true,
+        "method": "NATIVE_FULL_FRAME_VISUAL_REVIEW_AND_MANUAL_BOXES",
+        "overlay": ".detector-data/v2-recovery-20261206/efficient-review-overlays/oi-train-11ff4e61cdf7af84.jpg",
+        "domain": "INDOOR_DEVICE_PHOTOGRAPH",
+        "instanceConvention": "Each clearly separable receptacle socket or AC unit; visible clipped extent only",
+        "imageRightsEvidenceStatus": "PUBLISHER_PER_IMAGE_CC_BY2_ATTRIBUTION"
+      },
+      "annotationRepaired": true
+    },
+    {
+      "id": "oi-train-04b194eb67efa407",
+      "sha256": "fadf030d51ae19c292714485a648d7b4929aca3eba33a7b706f978ac9bf2c0a2",
+      "disposition": "EXCLUDED",
+      "reason": "FULL_FRAME_SCOPE_OR_COMPLETENESS_EXCLUSION",
+      "priorEvidence": {
+        "id": "oi-train-04b194eb67efa407",
+        "imageSha256": "fadf030d51ae19c292714485a648d7b4929aca3eba33a7b706f978ac9bf2c0a2",
+        "index": 200,
+        "reasons": [
+          "Visible toilet or partial toilet lacks complete annotation"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-263523d1754e3381",
+      "sha256": "83de2d415d669410752789197fb4a7aa88456af1f0048073f63885a5d45df9ed",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-263523d1754e3381",
+        "imageSha256": "83de2d415d669410752789197fb4a7aa88456af1f0048073f63885a5d45df9ed",
+        "index": 143,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-135.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-3365c12e6b19b2ee",
+      "sha256": "f0ebae5f67a7ee741590f901c44e76b676ef7faa5a2e26003c954f124764a27f",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-3365c12e6b19b2ee",
+        "imageSha256": "f0ebae5f67a7ee741590f901c44e76b676ef7faa5a2e26003c954f124764a27f",
+        "index": 168,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-480cc8a790bd1caa",
+      "sha256": "267f59ae27f7d64098a1240df25e03dc6721a3d56eafad075fbbd7ecf1900e58",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-480cc8a790bd1caa",
+        "imageSha256": "267f59ae27f7d64098a1240df25e03dc6721a3d56eafad075fbbd7ecf1900e58",
+        "index": 180,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-180.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-01c07a252e621523",
+      "sha256": "401b4ecd0fc61064be115fab78d2e94475f7d0e0d2c40886ad55db036ff70de8",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-01c07a252e621523",
+        "imageSha256": "401b4ecd0fc61064be115fab78d2e94475f7d0e0d2c40886ad55db036ff70de8",
+        "index": 51,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-045.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0655daa487b3187e",
+      "sha256": "3c3d9afe895c0b167e896571af35b6735eefeb9875f935fc6bdaa8fe1169f574",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0655daa487b3187e",
+        "imageSha256": "3c3d9afe895c0b167e896571af35b6735eefeb9875f935fc6bdaa8fe1169f574",
+        "index": 64,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-063.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-015d8018977452e1",
+      "sha256": "50feb8f395aaca41c74aa8368a8a2ad08f3f2c1fdafe7369c4da6671784b8a90",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-015d8018977452e1",
+        "imageSha256": "50feb8f395aaca41c74aa8368a8a2ad08f3f2c1fdafe7369c4da6671784b8a90",
+        "index": 100,
+        "reasons": [
+          "Washing appliance or blender may be present without annotation; inspect canonical class and extent"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-099.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0d247403cf376e18",
+      "sha256": "5c8e1b906fe2d6287549706570092483289bdafc27b986ac68a487c571dba268",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0d247403cf376e18",
+        "imageSha256": "5c8e1b906fe2d6287549706570092483289bdafc27b986ac68a487c571dba268",
+        "index": 40,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-036.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-166207aac94d75ad",
+      "sha256": "2585e8234fb93b958f6740800bb1c593fdceb91f7b484e165e840ad2e01e4e3f",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-166207aac94d75ad",
+        "imageSha256": "2585e8234fb93b958f6740800bb1c593fdceb91f7b484e165e840ad2e01e4e3f",
+        "index": 131,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-126.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0fed17bace91bec5",
+      "sha256": "2310969a5dbf07d8b1aa3bfc0aafafa4d55d5131bdb79cda507843fe28e755bc",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0fed17bace91bec5",
+        "imageSha256": "2310969a5dbf07d8b1aa3bfc0aafafa4d55d5131bdb79cda507843fe28e755bc",
+        "index": 121,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-117.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-142745fd0af3aae6",
+      "sha256": "8a04e5004ee454a550b64414e8ea2265b33e2fd1cf0e37a42398ab031bbc8980",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-142745fd0af3aae6",
+        "imageSha256": "8a04e5004ee454a550b64414e8ea2265b33e2fd1cf0e37a42398ab031bbc8980",
+        "index": 124,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-117.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-12006db7869257b6",
+      "sha256": "4ccb0fc061603fbbb4f2309dd495ab6e4e491f60b9cd9887e442588f386e51c3",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-12006db7869257b6",
+        "imageSha256": "4ccb0fc061603fbbb4f2309dd495ab6e4e491f60b9cd9887e442588f386e51c3",
+        "index": 49,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-045.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0bbe8bb88a6e0509",
+      "sha256": "cc700c30be520231834356c8812bcd352292ebc036b5b2df71bb2f03b1b86550",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0bbe8bb88a6e0509",
+        "imageSha256": "cc700c30be520231834356c8812bcd352292ebc036b5b2df71bb2f03b1b86550",
+        "index": 214,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-207.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-03aec658e63e5ba8",
+      "sha256": "b81c2a3c68feea6b78f31044194556da5d1c9393fec194a117edc3ee266f3310",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-03aec658e63e5ba8",
+        "imageSha256": "b81c2a3c68feea6b78f31044194556da5d1c9393fec194a117edc3ee266f3310",
+        "index": 19,
+        "reasons": [
+          "Microwave appears without annotation; inspect partial/occluded extent",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-018.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-17083d5cea0b2bde",
+      "sha256": "ec693196512111af45e0d53a1b85c8204e2c3e352e8170176ddf6eb0d6318ee6",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-17083d5cea0b2bde",
+        "imageSha256": "ec693196512111af45e0d53a1b85c8204e2c3e352e8170176ddf6eb0d6318ee6",
+        "index": 132,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-126.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-39f79fef71b82b09",
+      "sha256": "6c07c0cda9bcaf9f9be79a48b68b21ef018e3852b24734c3bd57dc746e3c7f6c",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-39f79fef71b82b09",
+        "imageSha256": "6c07c0cda9bcaf9f9be79a48b68b21ef018e3852b24734c3bd57dc746e3c7f6c",
+        "index": 170,
+        "reasons": [
+          "Collage, depiction or third-party meme complicates semantics and original image rights; exclude pending evidence"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-082ea6bbf15055dd",
+      "sha256": "a01753a7a5608e700e1482b2f54496af7f2a90dae910b55b35481818d85bca80",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-082ea6bbf15055dd",
+        "imageSha256": "a01753a7a5608e700e1482b2f54496af7f2a90dae910b55b35481818d85bca80",
+        "index": 67,
+        "reasons": [
+          "Visible air conditioner lacks annotation; review domestic scope and all visible targets"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-063.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1594b7c29a320b0d",
+      "sha256": "b5e49a613ff19ba2d526b9890bce4be602b976f1f589be824d6d033766812f58",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1594b7c29a320b0d",
+        "imageSha256": "b5e49a613ff19ba2d526b9890bce4be602b976f1f589be824d6d033766812f58",
+        "index": 127,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-126.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-02a9c760af8f7a08",
+      "sha256": "c0c78064d12c59300b1269c22cd94eea861b4b03cc34b69e0e14314da273ea87",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-02a9c760af8f7a08",
+        "imageSha256": "c0c78064d12c59300b1269c22cd94eea861b4b03cc34b69e0e14314da273ea87",
+        "index": 105,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-099.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-25a64554a8e28176",
+      "sha256": "3ef6b222d85f1bf61f66731e546718e2f9c278c209bb21db9fca75196bddc252",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-25a64554a8e28176",
+        "imageSha256": "3ef6b222d85f1bf61f66731e546718e2f9c278c209bb21db9fca75196bddc252",
+        "index": 141,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-135.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-14daa1803f78fcc9",
+      "sha256": "7133f58d6735080aa7764ee2d07c071702a9d14136bb30a6c5f828fbee4fb019",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-14daa1803f78fcc9",
+        "imageSha256": "7133f58d6735080aa7764ee2d07c071702a9d14136bb30a6c5f828fbee4fb019",
+        "index": 152,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-144.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-145f548d2fcc926c",
+      "sha256": "0e7e829df6b9176fe0056d4d98a72d1bcd4da453b7da519f56d332dcebfc9c62",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-145f548d2fcc926c",
+        "imageSha256": "0e7e829df6b9176fe0056d4d98a72d1bcd4da453b7da519f56d332dcebfc9c62",
+        "index": 151,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-144.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-17e0d070f039ca3f",
+      "sha256": "9a9f65998030ef2d0d26f9109b9aa6bfc847499b7ce774128f840d10652eef7d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-17e0d070f039ca3f",
+        "imageSha256": "9a9f65998030ef2d0d26f9109b9aa6bfc847499b7ce774128f840d10652eef7d",
+        "index": 155,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-3209c0aeb2ab6b62",
+      "sha256": "9023ce4576b647fc716dd35879549caead478b0aaae01a8be51b686486be150b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-3209c0aeb2ab6b62",
+        "imageSha256": "9023ce4576b647fc716dd35879549caead478b0aaae01a8be51b686486be150b",
+        "index": 167,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-3bae67b9ccdd2b37",
+      "sha256": "77176407b24ee18e9df9a419ef16bfcdf5c2dd6a0462d8733084a47ba7a730f5",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-3bae67b9ccdd2b37",
+        "imageSha256": "77176407b24ee18e9df9a419ef16bfcdf5c2dd6a0462d8733084a47ba7a730f5",
+        "index": 171,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-049df7942743b207",
+      "sha256": "f7a82699a057501588d2d9acc6492be7a5c060bc167d556caa67d3814f10ab93",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-049df7942743b207",
+        "imageSha256": "f7a82699a057501588d2d9acc6492be7a5c060bc167d556caa67d3814f10ab93",
+        "index": 109,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-108.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-06a7eb0a25f737b7",
+      "sha256": "5318de41c3a628ce17b3d2f9d8ea97985102b67a0640b75138e9759deef6bbff",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-06a7eb0a25f737b7",
+        "imageSha256": "5318de41c3a628ce17b3d2f9d8ea97985102b67a0640b75138e9759deef6bbff",
+        "index": 204,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-05867de435365596",
+      "sha256": "49fbc0500a5f172a67c79ab09c998f849dabde9a90eb59ccf13b8617c2535bc1",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-05867de435365596",
+        "imageSha256": "49fbc0500a5f172a67c79ab09c998f849dabde9a90eb59ccf13b8617c2535bc1",
+        "index": 114,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-108.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-5b454521189a0c5f",
+      "sha256": "30f25ae7ba78a1dc9a3a125beeba1a77d7c5587ebbe04d682933ce628d0eb9db",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-5b454521189a0c5f",
+        "imageSha256": "30f25ae7ba78a1dc9a3a125beeba1a77d7c5587ebbe04d682933ce628d0eb9db",
+        "index": 194,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-189.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-16cd1c57de419483",
+      "sha256": "f0008b19baada55a6c85b6e4df774389db75af13755ab1a46c02f7a111f69076",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-16cd1c57de419483",
+        "imageSha256": "f0008b19baada55a6c85b6e4df774389db75af13755ab1a46c02f7a111f69076",
+        "index": 229,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-225.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-07c2f5386217448a",
+      "sha256": "f290e1860e2930a9055a4e162d3cd9e66d4b7ff41d96ab61e9947a490b83a8fe",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-07c2f5386217448a",
+        "imageSha256": "f290e1860e2930a9055a4e162d3cd9e66d4b7ff41d96ab61e9947a490b83a8fe",
+        "index": 66,
+        "reasons": [
+          "Visible toilet or partial toilet lacks complete annotation"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-063.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0523b641cddd9cbb",
+      "sha256": "b800e9becfe077c189188ade6132c62abcfaacf0b050794ce25691bf465fa718",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0523b641cddd9cbb",
+        "imageSha256": "b800e9becfe077c189188ade6132c62abcfaacf0b050794ce25691bf465fa718",
+        "index": 112,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-108.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1c917fc8253010c7",
+      "sha256": "f75f68aff32e92bb40df560cf8f04c0bb42205ac8ee4e35d0fb97182d59f3f85",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1c917fc8253010c7",
+        "imageSha256": "f75f68aff32e92bb40df560cf8f04c0bb42205ac8ee4e35d0fb97182d59f3f85",
+        "index": 234,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-234.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0fa2960d145c66b8",
+      "sha256": "df7c9f50159878d18a841e71ef76f58f699bc6261f8099144f7c21c6909e8238",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0fa2960d145c66b8",
+        "imageSha256": "df7c9f50159878d18a841e71ef76f58f699bc6261f8099144f7c21c6909e8238",
+        "index": 44,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-036.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-2a2188ed26f970d6",
+      "sha256": "2f26de9f3181427a8ee17b611c7fb21143d65cc2702606ae7c79c216583e75c4",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-2a2188ed26f970d6",
+        "imageSha256": "2f26de9f3181427a8ee17b611c7fb21143d65cc2702606ae7c79c216583e75c4",
+        "index": 164,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-29d000c2e0127523",
+      "sha256": "27a8cac8aad7589c1753fadd7c3e941e89e168e83747bf55b7aa4c1b51b68c94",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-29d000c2e0127523",
+        "imageSha256": "27a8cac8aad7589c1753fadd7c3e941e89e168e83747bf55b7aa4c1b51b68c94",
+        "index": 148,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-144.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0be49fe17e959264",
+      "sha256": "9c8b734f12ed2ded08bdd65a804ef39a338d4bec71f87e8275d80f794ea2ddf0",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0be49fe17e959264",
+        "imageSha256": "9c8b734f12ed2ded08bdd65a804ef39a338d4bec71f87e8275d80f794ea2ddf0",
+        "index": 37,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-036.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0883f821518e2084",
+      "sha256": "2d44a96021dbd4bae3e84f1fa39bc820940aac49f83b4eb5fac2b30db1ebd69d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0883f821518e2084",
+        "imageSha256": "2d44a96021dbd4bae3e84f1fa39bc820940aac49f83b4eb5fac2b30db1ebd69d",
+        "index": 208,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-207.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-4574465391dc1235",
+      "sha256": "24592c862838cf6a97fc1d56506c4ad6d840d5647609585aa5a46ec1873b410a",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-4574465391dc1235",
+        "imageSha256": "24592c862838cf6a97fc1d56506c4ad6d840d5647609585aa5a46ec1873b410a",
+        "index": 176,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-4ece6c92c9c19df3",
+      "sha256": "adb5ac5e1dd2a1f0a499f78362ef1bec73d071184cefd69207558fa19df890d6",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-4ece6c92c9c19df3",
+        "imageSha256": "adb5ac5e1dd2a1f0a499f78362ef1bec73d071184cefd69207558fa19df890d6",
+        "index": 184,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-180.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-02ef96216ee804d5",
+      "sha256": "0bfef9aec21543be5c9642ce3a3c55f531276700a74098a541aa2cf6c24a7abb",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-02ef96216ee804d5",
+        "imageSha256": "0bfef9aec21543be5c9642ce3a3c55f531276700a74098a541aa2cf6c24a7abb",
+        "index": 14,
+        "reasons": [
+          "Microwave appears without annotation; inspect partial/occluded extent"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-009.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1403b52ca719f419",
+      "sha256": "e4f6e4085aa131b7ff23794ed7e851f9d54058615cf31a8d40f348cd129168c0",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1403b52ca719f419",
+        "imageSha256": "e4f6e4085aa131b7ff23794ed7e851f9d54058615cf31a8d40f348cd129168c0",
+        "index": 225,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-225.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0a3707c9ee23d913",
+      "sha256": "2a09e844fef236154e54a7a0e0d0014ac726142b7a59941e2193a9e291d3a2b5",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0a3707c9ee23d913",
+        "imageSha256": "2a09e844fef236154e54a7a0e0d0014ac726142b7a59941e2193a9e291d3a2b5",
+        "index": 32,
+        "reasons": [
+          "Visible toilet or partial toilet lacks complete annotation"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-027.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-4e4ecaaaeb0eda1e",
+      "sha256": "e273e005b3b350a3dff9da91829f48610b4f88ec43de9c756e28d39162ab4720",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-4e4ecaaaeb0eda1e",
+        "imageSha256": "e273e005b3b350a3dff9da91829f48610b4f88ec43de9c756e28d39162ab4720",
+        "index": 183,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-180.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1535961adba83c6a",
+      "sha256": "f0848c56f4a0b962ca0f6ac0ddf6769ef13e94836556f0bf1b61e57c733d55a6",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1535961adba83c6a",
+        "imageSha256": "f0848c56f4a0b962ca0f6ac0ddf6769ef13e94836556f0bf1b61e57c733d55a6",
+        "index": 227,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-225.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-162f2ee74d2a3631",
+      "sha256": "825720d0c7123538ccbdc9444b5c77e9aabec2739b97d7105b1172aa074ebffd",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-162f2ee74d2a3631",
+        "imageSha256": "825720d0c7123538ccbdc9444b5c77e9aabec2739b97d7105b1172aa074ebffd",
+        "index": 228,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-225.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-20b9c9b4136b4bc2",
+      "sha256": "e71fcdee67dff6863da531860dc85f5470cba0c1af305addee4d69a237dd974d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-20b9c9b4136b4bc2",
+        "imageSha256": "e71fcdee67dff6863da531860dc85f5470cba0c1af305addee4d69a237dd974d",
+        "index": 138,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-135.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-023e7d7762d540b4",
+      "sha256": "a2845f9ce32876bac621cdde0f68237859b2c2845bcacc45a6fd848180e3c068",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-023e7d7762d540b4",
+        "imageSha256": "a2845f9ce32876bac621cdde0f68237859b2c2845bcacc45a6fd848180e3c068",
+        "index": 9,
+        "reasons": [
+          "Overlapping/duplicate or implausible faucet boxes; source labels require correction"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-009.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0ae23cd5ce5f2e1d",
+      "sha256": "83a830de8ebd54eeaba94212a7fd0b9021a38ec69978877505dc5c8f182034af",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0ae23cd5ce5f2e1d",
+        "imageSha256": "83a830de8ebd54eeaba94212a7fd0b9021a38ec69978877505dc5c8f182034af",
+        "index": 34,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-027.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-4875cbad7ac3abe8",
+      "sha256": "07634d85fd4d76170341f070a1aec88fe6f778e2190fc47deb1cb4c16c381098",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-4875cbad7ac3abe8",
+        "imageSha256": "07634d85fd4d76170341f070a1aec88fe6f778e2190fc47deb1cb4c16c381098",
+        "index": 181,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-180.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1f840e3398e3e1ce",
+      "sha256": "0044e3b05ae2b8934dd4d40added5340a40f170f23de302d96f32724f7482a75",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1f840e3398e3e1ce",
+        "imageSha256": "0044e3b05ae2b8934dd4d40added5340a40f170f23de302d96f32724f7482a75",
+        "index": 239,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-234.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-15bfb7b213f62bba",
+      "sha256": "04188cdec0f673f65b8f2daa1fc02d29f4f4338d7d3635208b017e827fc311a5",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-15bfb7b213f62bba",
+        "imageSha256": "04188cdec0f673f65b8f2daa1fc02d29f4f4338d7d3635208b017e827fc311a5",
+        "index": 154,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0247ab48a8495a62",
+      "sha256": "ef3afa724565e85d81fb22690baabf84617fddc6dbfb0bcf5325a8df68384f8d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0247ab48a8495a62",
+        "imageSha256": "ef3afa724565e85d81fb22690baabf84617fddc6dbfb0bcf5325a8df68384f8d",
+        "index": 10,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-009.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-19797eb3e38916c1",
+      "sha256": "0a07c971cfe003cb6c617f59cf7bf5e4469c778f6b5e578b75bceab8c73c8267",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-19797eb3e38916c1",
+        "imageSha256": "0a07c971cfe003cb6c617f59cf7bf5e4469c778f6b5e578b75bceab8c73c8267",
+        "index": 159,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-159dd40a40630821",
+      "sha256": "a2ac9900800daaf0f12764ab95c5c170a75c41d01c2f1e82dba9c5509fce808a",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-159dd40a40630821",
+        "imageSha256": "a2ac9900800daaf0f12764ab95c5c170a75c41d01c2f1e82dba9c5509fce808a",
+        "index": 128,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-126.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-04c8d075e0799a97",
+      "sha256": "85c264af98ec35546d244bbe8253fdea113b68e4961c93614945552f9c74a9a4",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-04c8d075e0799a97",
+        "imageSha256": "85c264af98ec35546d244bbe8253fdea113b68e4961c93614945552f9c74a9a4",
+        "index": 201,
+        "reasons": [
+          "Visible toilet or partial toilet lacks complete annotation",
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-54f8ac707db76e21",
+      "sha256": "8c74c0d42d291007f6d9c5945439eed43268a036bd7e379a72d3ac9c708e4822",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-54f8ac707db76e21",
+        "imageSha256": "8c74c0d42d291007f6d9c5945439eed43268a036bd7e379a72d3ac9c708e4822",
+        "index": 189,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-189.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0d2dfc3c5325f672",
+      "sha256": "9c850976753b0bbe0825ba1cab60941eddce312347ff90d5aaa15342a2a22ff2",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0d2dfc3c5325f672",
+        "imageSha256": "9c850976753b0bbe0825ba1cab60941eddce312347ff90d5aaa15342a2a22ff2",
+        "index": 71,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-063.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1ca5ca2c4bf58521",
+      "sha256": "5b7e2024b58c40cac45710c7721dbd1d5803ef3e2b11c5cfe8acbf2f9ebbc47f",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1ca5ca2c4bf58521",
+        "imageSha256": "5b7e2024b58c40cac45710c7721dbd1d5803ef3e2b11c5cfe8acbf2f9ebbc47f",
+        "index": 236,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-234.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1874dc5efc12d957",
+      "sha256": "89b78f775e2ab6b1a4034d52888fabc272a7dc961d46419a24834839e52229bb",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1874dc5efc12d957",
+        "imageSha256": "89b78f775e2ab6b1a4034d52888fabc272a7dc961d46419a24834839e52229bb",
+        "index": 133,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-126.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-188171400cec6037",
+      "sha256": "fe41400d064fb9084be077c4619148616e32fea0b1c18301edb5d7a8df6bec8d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-188171400cec6037",
+        "imageSha256": "fe41400d064fb9084be077c4619148616e32fea0b1c18301edb5d7a8df6bec8d",
+        "index": 81,
+        "reasons": [
+          "Visible toilet or partial toilet lacks complete annotation"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-081.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0ab97be41ad8a8f3",
+      "sha256": "7c0f5c339ba99562073d907fef38bac66aecbc3b67b9b95912e5b9e615982b6f",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0ab97be41ad8a8f3",
+        "imageSha256": "7c0f5c339ba99562073d907fef38bac66aecbc3b67b9b95912e5b9e615982b6f",
+        "index": 213,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-207.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0a3b47fc91a7c4fc",
+      "sha256": "86aae597526bc730b7f427f851f574170556000b70f5c7940fe2372e4d2fff65",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0a3b47fc91a7c4fc",
+        "imageSha256": "86aae597526bc730b7f427f851f574170556000b70f5c7940fe2372e4d2fff65",
+        "index": 212,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-207.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0f2f36bf06cc0514",
+      "sha256": "a0334820226899cc7e41516b12361298c2a658a4de4a4c8f7f0eeaf0dbd59ff5",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0f2f36bf06cc0514",
+        "imageSha256": "a0334820226899cc7e41516b12361298c2a658a4de4a4c8f7f0eeaf0dbd59ff5",
+        "index": 120,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-117.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-18bc0ad1eabd77b4",
+      "sha256": "835f1408f0c78cfc9085c0412d12d9b1f7f774892e292ad21ec4ffd2f479ba92",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-18bc0ad1eabd77b4",
+        "imageSha256": "835f1408f0c78cfc9085c0412d12d9b1f7f774892e292ad21ec4ffd2f479ba92",
+        "index": 158,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-60f634489460645f",
+      "sha256": "e7eac991302fdeea6ea2dfab49dd9533e19cc88884fdd15eb213d8d816c51af5",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-60f634489460645f",
+        "imageSha256": "e7eac991302fdeea6ea2dfab49dd9533e19cc88884fdd15eb213d8d816c51af5",
+        "index": 196,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-189.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-096b48ea11a4a85b",
+      "sha256": "8380428c031fb5b70fec1305aae33b7668285a4258dd3234e363af0b77500e20",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-096b48ea11a4a85b",
+        "imageSha256": "8380428c031fb5b70fec1305aae33b7668285a4258dd3234e363af0b77500e20",
+        "index": 210,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-207.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-4671747793e495f3",
+      "sha256": "c637c71f4689269fd87de8950667a94f4686a1784f52b9a0d64a36d0664db921",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-4671747793e495f3",
+        "imageSha256": "c637c71f4689269fd87de8950667a94f4686a1784f52b9a0d64a36d0664db921",
+        "index": 177,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1d45f265b19abdbb",
+      "sha256": "2e1cffacbf4005d2ccdb4cac5572f02fc28813a34c185ecc6b6151dd84388c3d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1d45f265b19abdbb",
+        "imageSha256": "2e1cffacbf4005d2ccdb4cac5572f02fc28813a34c185ecc6b6151dd84388c3d",
+        "index": 237,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-234.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-007db7e01f3941d2",
+      "sha256": "f175517d409879ec36878ee78469ef82a116afdc3adc698ce9afc1e0be4ac688",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-007db7e01f3941d2",
+        "imageSha256": "f175517d409879ec36878ee78469ef82a116afdc3adc698ce9afc1e0be4ac688",
+        "index": 3,
+        "reasons": [
+          "Overlapping/duplicate or implausible faucet boxes; source labels require correction"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-000.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-183f48c6bdb9eb39",
+      "sha256": "844dda015fe6b66f83baf471e7cedc2e3a242f9ee124aded1d17b1b2228162a8",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-183f48c6bdb9eb39",
+        "imageSha256": "844dda015fe6b66f83baf471e7cedc2e3a242f9ee124aded1d17b1b2228162a8",
+        "index": 232,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-225.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0dd28180c8b06ac1",
+      "sha256": "02629d17493c3b772e7d333819111afe3aea4fdb02dcdd5f5a80ce74ad8e200f",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0dd28180c8b06ac1",
+        "imageSha256": "02629d17493c3b772e7d333819111afe3aea4fdb02dcdd5f5a80ce74ad8e200f",
+        "index": 216,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required",
+          "Possible repeated scene/burst; require pixel/near/creator grouping, not independent-positive counting"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-216.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-19e50244dbe54fd9",
+      "sha256": "d9119cea70f14a5105f42e1bef8b93315a8f6a5404a44a6ed76e26adec4bd800",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-19e50244dbe54fd9",
+        "imageSha256": "d9119cea70f14a5105f42e1bef8b93315a8f6a5404a44a6ed76e26adec4bd800",
+        "index": 233,
+        "reasons": [
+          "Possible repeated scene/burst; require pixel/near/creator grouping, not independent-positive counting"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-225.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-263154604ac2b498",
+      "sha256": "3753782a1ebb7f654cc1416506b211f02bc4364bfddcc5a7c248210dd6e5c003",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-263154604ac2b498",
+        "imageSha256": "3753782a1ebb7f654cc1416506b211f02bc4364bfddcc5a7c248210dd6e5c003",
+        "index": 161,
+        "reasons": [
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-27a2cc02545caa90",
+      "sha256": "913cdc49f17e6cd8e2aaecae43b203228f347713a5fb6059942192ac997c726a",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-27a2cc02545caa90",
+        "imageSha256": "913cdc49f17e6cd8e2aaecae43b203228f347713a5fb6059942192ac997c726a",
+        "index": 162,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-086cec44abf9e05d",
+      "sha256": "8eb07b558a669ea24286d01f57c889246e752957aa859c0e849bd4be20e49848",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-086cec44abf9e05d",
+        "imageSha256": "8eb07b558a669ea24286d01f57c889246e752957aa859c0e849bd4be20e49848",
+        "index": 207,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-207.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-02e54a34b6aca0b5",
+      "sha256": "e0e7dc9099cde54a9b61eee7863133c7678f853c9563d7c4acefc794f7d79d9c",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-02e54a34b6aca0b5",
+        "imageSha256": "e0e7dc9099cde54a9b61eee7863133c7678f853c9563d7c4acefc794f7d79d9c",
+        "negativeIndex": 24,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Partial bathroom fixtures: visible sink/faucet extent uncertain; quarantine instead of blanket negative",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-018.jpg"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-03a4ce7908b524f6",
+      "sha256": "a1430449b985ca7d485e146cab9d7eebdde99c1699e3fd928d0b2e3cd8dfd923",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-03a4ce7908b524f6",
+        "imageSha256": "a1430449b985ca7d485e146cab9d7eebdde99c1699e3fd928d0b2e3cd8dfd923",
+        "negativeIndex": 29,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Background built-in appliance identity/extent uncertain; possible microwave",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-027.jpg",
+        "fullImageReviewed": true,
+        "fullImageObservation": "Two stacked built-in cooking cavities with horizontal handles. Upper unit may be conventional/combi oven; microwave identity cannot be established from visible appearance. No inferred microwave annotation; excluded from negative export.",
+        "exportDecision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-05181b413fb21a05",
+      "sha256": "268b7624d1fc1ed05a828f3dc5f329d1ab220004c27c6e9142ca2e31c3badabd",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-05181b413fb21a05",
+        "imageSha256": "268b7624d1fc1ed05a828f3dc5f329d1ab220004c27c6e9142ca2e31c3badabd",
+        "negativeIndex": 33,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Shower mixer scope relative to canonical faucet needs adjudication",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-027.jpg",
+        "fullImageReviewed": true,
+        "fullImageObservation": "Shower enclosure, overhead shower head, round wall control and towel rail. No visible basin, sink tap or other target. Shower control scope remains excluded pending canonical faucet definition.",
+        "exportDecision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-05b36a4d704142ee",
+      "sha256": "1045649d670ff12f62aaf1c6757694cd319ab926c85d9fc596e89897868b0da8",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-05b36a4d704142ee",
+        "imageSha256": "1045649d670ff12f62aaf1c6757694cd319ab926c85d9fc596e89897868b0da8",
+        "negativeIndex": 34,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Cropped wall-mounted plumbing fixture may be faucet; full canonical adjudication required",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-027.jpg"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-05d342a7271a3336",
+      "sha256": "7af21ee604e725e28fca719e66c31f60271b5f668f425c02a42e5ea275cc30d8",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-05d342a7271a3336",
+        "imageSha256": "7af21ee604e725e28fca719e66c31f60271b5f668f425c02a42e5ea275cc30d8",
+        "negativeIndex": 35,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": true,
+        "reason": "Confirmed background sink in a globally negative kitchen image",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-027.jpg"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0e4022756fa251a5",
+      "sha256": "4abf950be52cee544cb2695e889e17d07f098826073197a31acbc2ab4976b08f",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0e4022756fa251a5",
+        "imageSha256": "4abf950be52cee544cb2695e889e17d07f098826073197a31acbc2ab4976b08f",
+        "negativeIndex": 43,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Shower mixer scope ambiguity",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-036.jpg",
+        "fullImageReviewed": true,
+        "fullImageObservation": "Shower enclosure, wall controls and shower hardware; no visible basin or toilet. Blurred wall hardware prevents dependable distinction between valve and faucet; exclude.",
+        "exportDecision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0e474516a816b53c",
+      "sha256": "27497b8bc4f680fca7db2bb5543249e3701f56a5365a2ed760b0b8571ed2ab3b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0e474516a816b53c",
+        "imageSha256": "27497b8bc4f680fca7db2bb5543249e3701f56a5365a2ed760b0b8571ed2ab3b",
+        "negativeIndex": 44,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Visible plumbing taps: canonical faucet review required",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-036.jpg",
+        "fullImageReviewed": true,
+        "fullImageObservation": "Three wall-mounted shower heads and three lower plumbing controls/outlets; no sink basin or toilet. Visible lower fixtures need canonical faucet versus shower-control adjudication; exclude rather than assert target absence.",
+        "exportDecision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0fabcc99704a066a",
+      "sha256": "b78a36d80dfcc611dd647fb8c642c69f26a5d71310e32728004b5f612020d913",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0fabcc99704a066a",
+        "imageSha256": "b78a36d80dfcc611dd647fb8c642c69f26a5d71310e32728004b5f612020d913",
+        "negativeIndex": 46,
+        "decision": "QUARANTINE_NEGATIVE_UNTIL_ALL_CLASS_REVIEW",
+        "confirmedError": false,
+        "reason": "Shower/tub plumbing scope ambiguity",
+        "evidence": ".detector-data/correction-proposals-v2/v2-additions/sheets/v2-hard-neg-045.jpg",
+        "fullImageReviewed": true,
+        "fullImageObservation": "Shower tray and shower column with bottom mixer/spout assembly. No sink basin, toilet or other clear target. Faucet versus shower-mixer scope remains unresolved; exclude.",
+        "exportDecision": "EXCLUDE_FROM_CURRENT_EXPORT_SCOPE_AMBIGUITY"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-015ec5d4111e0a1c",
+      "sha256": "20a63c41e47cfbef4900e2e535b98f535e5d7ff7dfbcfe221bef65a35bb97046",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-015ec5d4111e0a1c",
+        "imageSha256": "20a63c41e47cfbef4900e2e535b98f535e5d7ff7dfbcfe221bef65a35bb97046",
+        "index": 6,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-000.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0370d1890ef2f7e5",
+      "sha256": "6a0a983100b8b2ce28770ad7697925cc33b0c1913f83bbec7435b59c885ab36e",
+      "disposition": "RESERVED_HOLDOUT",
+      "reason": "V4_RESERVED_NEVER_TRAIN_OR_TUNE",
+      "priorEvidence": {
+        "id": "oi-train-0370d1890ef2f7e5",
+        "imageSha256": "6a0a983100b8b2ce28770ad7697925cc33b0c1913f83bbec7435b59c885ab36e",
+        "index": 17,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-009.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-14e3ac76a6c9c96b",
+      "sha256": "9dc7631e0b0c0c6dca348d312a10893751322ed1aba71105ee34a5fc4e273621",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-14e3ac76a6c9c96b",
+        "imageSha256": "9dc7631e0b0c0c6dca348d312a10893751322ed1aba71105ee34a5fc4e273621",
+        "index": 153,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-13d49576558c2204",
+      "sha256": "a2719d48ffdbe72e2baed3aa7de769eaade811f93fbac87444021fd05b33ac7b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-13d49576558c2204",
+        "imageSha256": "a2719d48ffdbe72e2baed3aa7de769eaade811f93fbac87444021fd05b33ac7b",
+        "index": 224,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-216.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-5875e0365d6719c4",
+      "sha256": "b2f59889861f80be4a1ef634ad7e7f9f83c671557d09dd1ad12d679921bab4d5",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-5875e0365d6719c4",
+        "imageSha256": "b2f59889861f80be4a1ef634ad7e7f9f83c671557d09dd1ad12d679921bab4d5",
+        "index": 191,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-189.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-6684a488dbbe173d",
+      "sha256": "fd5b02e642eca9e207c42a202116e91e145279c70fc2535d09ea2a9080d2836b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-6684a488dbbe173d",
+        "imageSha256": "fd5b02e642eca9e207c42a202116e91e145279c70fc2535d09ea2a9080d2836b",
+        "index": 197,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-189.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-172b83832a6e7a2e",
+      "sha256": "7ab44aa018cc21817412c4afb69f88aeece545c677fb99d620207e89e53b6917",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-172b83832a6e7a2e",
+        "imageSha256": "7ab44aa018cc21817412c4afb69f88aeece545c677fb99d620207e89e53b6917",
+        "index": 78,
+        "reasons": [
+          "Overlapping/duplicate or implausible faucet boxes; source labels require correction"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-072.jpg",
+        "tileIndexZeroBased": 6
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1ef292160e8ddef1",
+      "sha256": "2b5ad9c822fb1618abb5553cc4cf46dd12d6fe26f76145f798aa8d0c8ca76c76",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1ef292160e8ddef1",
+        "imageSha256": "2b5ad9c822fb1618abb5553cc4cf46dd12d6fe26f76145f798aa8d0c8ca76c76",
+        "index": 238,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-234.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-18f588e52dabc34a",
+      "sha256": "f387a8a54def33e06a6f3a0b6c856ae3b542984ef5acb370895da21292736d1b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-18f588e52dabc34a",
+        "imageSha256": "f387a8a54def33e06a6f3a0b6c856ae3b542984ef5acb370895da21292736d1b",
+        "index": 83,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-081.jpg",
+        "tileIndexZeroBased": 2
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1d99591c2a613315",
+      "sha256": "ceda502f9390567da0cc3c25ae27b929f3cad0e08d663de6aa0e3c708bd9f34b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1d99591c2a613315",
+        "imageSha256": "ceda502f9390567da0cc3c25ae27b929f3cad0e08d663de6aa0e3c708bd9f34b",
+        "index": 93,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Overlapping/duplicate or implausible faucet boxes; source labels require correction"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-090.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1e27dacab516157c",
+      "sha256": "151e3366ddaf7d87d95901bed21d6bc303fd80cd8c0b370865246605949ac1f4",
+      "disposition": "RESERVED_HOLDOUT",
+      "reason": "V4_RESERVED_NEVER_TRAIN_OR_TUNE",
+      "priorEvidence": {
+        "id": "oi-train-1e27dacab516157c",
+        "imageSha256": "151e3366ddaf7d87d95901bed21d6bc303fd80cd8c0b370865246605949ac1f4",
+        "index": 94,
+        "reasons": [
+          "Microwave appears without annotation; inspect partial/occluded extent",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-090.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-207b4eb963c62655",
+      "sha256": "80e0bcd03382cd20971e4ea91eb2a8eb0943bb61d750f3d642f50d797b69cd07",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-207b4eb963c62655",
+        "imageSha256": "80e0bcd03382cd20971e4ea91eb2a8eb0943bb61d750f3d642f50d797b69cd07",
+        "index": 97,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-090.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-185175594b121824",
+      "sha256": "1b0b39085f654558af25a09eb4308d2030085c01dccee8b07326e8ba7f6d0726",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-185175594b121824",
+        "imageSha256": "1b0b39085f654558af25a09eb4308d2030085c01dccee8b07326e8ba7f6d0726",
+        "index": 156,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0934a6117d4ff7b3",
+      "sha256": "7c4fcce8b52051de84d30cb57b33ec5abbaaefea6dea2114609702d9b3bd727c",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-0934a6117d4ff7b3",
+        "imageSha256": "7c4fcce8b52051de84d30cb57b33ec5abbaaefea6dea2114609702d9b3bd727c",
+        "index": 116,
+        "reasons": [
+          "Collage, depiction or third-party meme complicates semantics and original image rights; exclude pending evidence"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-108.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-3485e5f3ded77ab0",
+      "sha256": "8addb99670998d867dc9031f6ce24d8e769df59a6b16751332e17853e035952d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-3485e5f3ded77ab0",
+        "imageSha256": "8addb99670998d867dc9031f6ce24d8e769df59a6b16751332e17853e035952d",
+        "index": 169,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-11739cf765a3f3d5",
+      "sha256": "98bad159cf0fca282368cf213979f8b12dce4c69ec6ef5c3dfac6bd783e8617d",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-11739cf765a3f3d5",
+        "imageSha256": "98bad159cf0fca282368cf213979f8b12dce4c69ec6ef5c3dfac6bd783e8617d",
+        "index": 122,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-117.jpg",
+        "tileIndexZeroBased": 5
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-163ced3084c0d06f",
+      "sha256": "6cac3239b73c1843294306c8c623ac7f56004f07916f5bd7a57eeeb41da2634a",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-163ced3084c0d06f",
+        "imageSha256": "6cac3239b73c1843294306c8c623ac7f56004f07916f5bd7a57eeeb41da2634a",
+        "index": 130,
+        "reasons": [
+          "Collage, depiction or third-party meme complicates semantics and original image rights; exclude pending evidence"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-126.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1a7a1723ca12cd46",
+      "sha256": "969a9d042ff63f761177ed559e29fb197a2453b4d2045ccda67f66062e7efbdf",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1a7a1723ca12cd46",
+        "imageSha256": "969a9d042ff63f761177ed559e29fb197a2453b4d2045ccda67f66062e7efbdf",
+        "index": 135,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Microwave appears without annotation; inspect partial/occluded extent"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-135.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-1ac25417b18b6ce5",
+      "sha256": "d2c750592d0e01174f76279ca7334778b15f0b1f6e6ef169f5ce2c4a7b9a84b8",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-1ac25417b18b6ce5",
+        "imageSha256": "d2c750592d0e01174f76279ca7334778b15f0b1f6e6ef169f5ce2c4a7b9a84b8",
+        "index": 160,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-153.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-2814e52cd125dbd9",
+      "sha256": "96d1ea2e0e5679088ba16bdb6d357910c28ede81962ee711346a9e8bc6426491",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-2814e52cd125dbd9",
+        "imageSha256": "96d1ea2e0e5679088ba16bdb6d357910c28ede81962ee711346a9e8bc6426491",
+        "index": 163,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-2fac827679f2b700",
+      "sha256": "8c90b48a025bab6747682a6186ee11f5b9e97102d009e3e5c7ae6810e4d0d351",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-2fac827679f2b700",
+        "imageSha256": "8c90b48a025bab6747682a6186ee11f5b9e97102d009e3e5c7ae6810e4d0d351",
+        "index": 165,
+        "reasons": [
+          "Built-in oven/combination appliance or bounding box extent ambiguity; do not approve microwave from source label alone"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-162.jpg",
+        "tileIndexZeroBased": 3
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-3be83abbcf05b421",
+      "sha256": "c7226d690afe9a36cfa1ddca4ebebd5d8d536a8d2b91abba5fcd308d0fb7fa1b",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-3be83abbcf05b421",
+        "imageSha256": "c7226d690afe9a36cfa1ddca4ebebd5d8d536a8d2b91abba5fcd308d0fb7fa1b",
+        "index": 172,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-437f012286738051",
+      "sha256": "4848c18ba4f322eba8dd340943b105a21273b91307658454d4b8647542a8e372",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-437f012286738051",
+        "imageSha256": "4848c18ba4f322eba8dd340943b105a21273b91307658454d4b8647542a8e372",
+        "index": 175,
+        "reasons": [
+          "Visible sink/faucet co-occurrence has incomplete labels or fixture scope needs adjudication",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 4
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-47d036ac6fcaba37",
+      "sha256": "158e2b6bc9e781d911c59b186e2cddd557f286f1af53537d581c6e873e85c515",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-47d036ac6fcaba37",
+        "imageSha256": "158e2b6bc9e781d911c59b186e2cddd557f286f1af53537d581c6e873e85c515",
+        "index": 178,
+        "reasons": [
+          "Visible or suspected wall power outlet lacks target annotation; full image extent review required",
+          "Additional refrigerator/target appliance may be missing; all-class review required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-171.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-526cde2fd8fbd12f",
+      "sha256": "2fdfe97e4e735b9097a54e32dac3047c32560294120681ba7ff3193b4a98aacf",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-526cde2fd8fbd12f",
+        "imageSha256": "2fdfe97e4e735b9097a54e32dac3047c32560294120681ba7ff3193b4a98aacf",
+        "index": 187,
+        "reasons": [
+          "Possible repeated scene/burst; require pixel/near/creator grouping, not independent-positive counting"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-180.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-575c964415275bd0",
+      "sha256": "f75e1b9b80e5863fc824959e1d06f2e64a2c1fff0bc7f767520f635fc66ec2aa",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-575c964415275bd0",
+        "imageSha256": "f75e1b9b80e5863fc824959e1d06f2e64a2c1fff0bc7f767520f635fc66ec2aa",
+        "index": 190,
+        "reasons": [
+          "Possible repeated scene/burst; require pixel/near/creator grouping, not independent-positive counting"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-189.jpg",
+        "tileIndexZeroBased": 1
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-66a294564caaf429",
+      "sha256": "7a6233fd762ef1c203a33370b821e52805ca41b8f7c7b5817f5156990081b27a",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-66a294564caaf429",
+        "imageSha256": "7a6233fd762ef1c203a33370b821e52805ca41b8f7c7b5817f5156990081b27a",
+        "index": 198,
+        "reasons": [
+          "Oven/stove/toaster oven or cabinet labelled as microwave/refrigerator; source semantic error/ambiguity requires exclusion or relabel"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 0
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-07b4668677a5b72a",
+      "sha256": "e8e2e626ee9f9068864249180f30829f5484b085b8b63d366bc896b0114d1512",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "oi-train-07b4668677a5b72a",
+        "imageSha256": "e8e2e626ee9f9068864249180f30829f5484b085b8b63d366bc896b0114d1512",
+        "index": 205,
+        "reasons": [
+          "Toilet box misses tank/lid or visible unit extent; full-image repair required"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 7
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "oi-train-0816a46ef71fa4c3",
+      "sha256": "3a998dd1acd3aa623ad43f30706d23da5c365a378191bd256dad07c439f38dbe",
+      "disposition": "RESERVED_HOLDOUT",
+      "reason": "V4_RESERVED_NEVER_TRAIN_OR_TUNE",
+      "priorEvidence": {
+        "id": "oi-train-0816a46ef71fa4c3",
+        "imageSha256": "3a998dd1acd3aa623ad43f30706d23da5c365a378191bd256dad07c439f38dbe",
+        "index": 206,
+        "reasons": [
+          "Urinal or mixed sanitary fixtures need canonical toilet scope adjudication; do not automatically treat urinal as toilet"
+        ],
+        "decision": "QUARANTINE_REANNOTATION_REQUIRED",
+        "evidence": ".detector-data/v2-recovery-20261206/oi-review-sheets/oi-new-198.jpg",
+        "tileIndexZeroBased": 8
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    },
+    {
+      "id": "coco-70192",
+      "sha256": "0b4a04ef0a90abecc41e7ebeaaeedb391d31277a2cd2aaf4c20edf1a703f0023",
+      "disposition": "EXCLUDED",
+      "reason": "KNOWN_ANNOTATION_CASE_EXCLUDED_NOT_REPAIRED",
+      "priorEvidence": {
+        "id": "coco-70192",
+        "status": "QUARANTINE_INCOMPLETE_AND_UNCERTAIN_CLASS",
+        "reason": "Partial sink/faucet and uncertain dark tall appliance require further canonical adjudication; no blanket approval"
+      },
+      "manualReview": null,
+      "annotationRepaired": false
+    }
+  ],
+  "splitGroupResolutions": [
+    {
+      "group": "3dda34b9121197ce35d040fb2b0f770660e2a370185862423059ee87d0ed3ffb",
+      "previousSplits": [
+        "test",
+        "train",
+        "val"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "oi-train-00c948791a2767e8",
+        "oi-train-01017856bd2da59b",
+        "oi-train-013e77a70355f66b",
+        "oi-train-02f8641eaaa3b3cc",
+        "oi-train-07b96748064241cf",
+        "oi-train-0a07b864255b5dd3",
+        "oi-train-0a91304d0bad72c4",
+        "oi-train-0beb6fd014c9ca95",
+        "oi-train-0c71b1464fc89a5f",
+        "oi-train-0ef0fa2e0d4f520d",
+        "oi-train-11f16bfcdad28b25",
+        "oi-train-14765027f8833137",
+        "oi-train-1958ee70aec22efb",
+        "oi-train-198e6010d62e1e91",
+        "oi-train-1d63c57b0bc1a1f3",
+        "oi-train-1e6e1ff9004cf745",
+        "oi-train-1fa644abe14ea28e",
+        "oi-train-2429e3ddbe6ba8e6",
+        "oi-train-2448a34605c83d1f",
+        "oi-train-24a4932939b6b0d9",
+        "oi-train-24bdbcd0ddebbcdb",
+        "oi-train-27649d2f6af05faf",
+        "oi-train-2a5de8fef106349d",
+        "oi-train-2d620ac0f8e2d2ad",
+        "oi-train-3019dde58d2a2f9b",
+        "oi-train-30834bc3fc48edfe",
+        "oi-train-330c9b632f9bc000",
+        "oi-train-358f22d7b105f7d0",
+        "oi-train-358fd723344a6049",
+        "oi-train-376def7d5f3a241a",
+        "oi-train-3ce054a93a7b2b8e",
+        "oi-train-41b5a2da3e1c1db7",
+        "oi-train-43807fb8c312253a",
+        "oi-train-4bbe066c6ccbd5a5",
+        "oi-train-4fb639729e8627ba",
+        "oi-train-522f7d62849e408d",
+        "oi-train-57f09131458c9a39",
+        "oi-train-5a9114e7052070ff",
+        "oi-train-60ae3b2f2dcde9b6",
+        "oi-train-6392ae0cb7c8e9d6",
+        "oi-train-63ed9535c6d91626",
+        "oi-train-657254d177097d79",
+        "oi-train-688acd5e6d7f16f3",
+        "oi-train-69242599f631ad51",
+        "oi-train-732fe6dc1899e18f",
+        "oi-train-77c1f598c3f4e7e1",
+        "oi-train-789818dbe0a84c79",
+        "oi-train-7c3eae46be841487",
+        "oi-train-82f2e5e705bd32d1",
+        "oi-train-97b403426e886c89",
+        "oi-train-9981ef002b48cf91",
+        "oi-train-9fe732e820cda038",
+        "oi-train-a251b43d9a9dc96d",
+        "oi-train-a45ba8f37228b3d4",
+        "oi-train-b197a0fe186ed7e7",
+        "oi-train-b3721afb2e12364d",
+        "oi-train-b69ebffb5b63e08e",
+        "oi-train-bf7dedfc3be60300",
+        "oi-train-c6f2f1bfea9a7735",
+        "oi-train-cd7c3b097327e120",
+        "oi-train-cf3640bc52bf45af",
+        "oi-train-cfc3680822b3c511",
+        "oi-train-ddee2ce39c7bfe66",
+        "oi-train-ec00b3252480eac2",
+        "oi-train-f651168d20e88b06",
+        "oi-train-fd25267126a2cd4e",
+        "oi-train-ff5be20d625ea920",
+        "oi-test-47c8c280ca3f97b7",
+        "oi-test-6f17dcc342355b2e",
+        "oi-train-2f967529d6a2bc7f",
+        "oi-train-ba8d8b6406b49474",
+        "oi-train-e086c4fe4413808b",
+        "oi-test-9b8d812a433df9cf",
+        "oi-train-3ff1904d4bb971f4",
+        "oi-train-4e34ba85ad937051",
+        "oi-test-6e83cabca60035eb",
+        "oi-train-78f7cc18dd1bb02f",
+        "oi-train-8d5d65691a7e2be3",
+        "oi-train-01052b9ad24f99f3",
+        "oi-train-1785db77708d7704",
+        "oi-validation-e69488fc94d53f21",
+        "oi-train-116f57150a54a10e",
+        "oi-train-38808cf7ddf9dd70",
+        "oi-test-3588594948dd52b3",
+        "oi-train-166d3561a650bfbe",
+        "oi-test-9b4bde655182d630",
+        "oi-train-02dab39fea1a092b",
+        "oi-train-26173ee27cd10426",
+        "oi-train-e5c615fe7e4e4d9a",
+        "oi-train-01bca544d1768a84",
+        "oi-train-5aebb871d2874cf9",
+        "oi-train-43967016be523d86",
+        "oi-validation-a29d8d429633555f",
+        "oi-train-2c889cb666ca2f11",
+        "oi-train-0b6612de14c7f1a7",
+        "oi-train-3e2668d42717b4ca",
+        "oi-train-2e8116ee7fc30d89",
+        "oi-train-11672fd03f1beb9f",
+        "coco-12153",
+        "oi-train-05f5fdc84c2d31ef",
+        "oi-train-0163224fa6285087",
+        "oi-train-02a945cc2b6f4daf",
+        "oi-train-022594ed9ec74a86",
+        "oi-train-0b56e5ed51a8a321",
+        "oi-train-11e991d02bbb83a9",
+        "oi-train-236a3e3f89a05843",
+        "oi-train-14257ba8c6144c4a",
+        "oi-train-589a8e65a0a98b94",
+        "oi-train-6b99efe4233e2b4c",
+        "oi-train-069a12e2c1d57680",
+        "oi-train-17cb5cb7160319c0"
+      ],
+      "changedAssignments": 26,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "5b45be16db00d006a5aabcb5c46af0e838b3b3209ece4cd034345dca5c211653",
+      "previousSplits": [
+        "test",
+        "train"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "oi-train-002729cb73943ee8",
+        "oi-train-028555974e8341ad",
+        "oi-train-12d69d20af022e99",
+        "oi-train-4914230f89175f8b",
+        "oi-train-6221eb0f625d330c",
+        "coco-520975",
+        "oi-train-0fed17bace91bec5",
+        "oi-train-142745fd0af3aae6"
+      ],
+      "changedAssignments": 3,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "ae79b4a832161bd5980eae8957b70d492b31ccbc7a21fd787095076f72a598de",
+      "previousSplits": [
+        "test",
+        "train"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "oi-train-0f034c589495ad4e",
+        "oi-train-ba92c46ac644525b",
+        "coco-347930",
+        "oi-train-16cd1c57de419483"
+      ],
+      "changedAssignments": 3,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "831be5ceb3e98ecf4051f5b6b0119a0be09189a69e79ded136ab91470b7c5bdf",
+      "previousSplits": [
+        "train",
+        "val"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "oi-train-bf6c251052000c84",
+        "oi-train-c694d1e7bd5a61a5",
+        "coco-545250"
+      ],
+      "changedAssignments": 2,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "61e8ea4e2c23eba3ea80dde5bc981872a8c559a17f748b49e0112f86f2f44689",
+      "previousSplits": [
+        "train",
+        "val"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "coco-429228",
+        "coco-479936"
+      ],
+      "changedAssignments": 1,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "2c011e92db7334e41593411dd9d66addf9b5156e83436fb84091ce6f7be2b98b",
+      "previousSplits": [
+        "test",
+        "train"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "coco-292419",
+        "oi-validation-83eead6c29129724",
+        "oi-train-054c07fbb812cc07"
+      ],
+      "changedAssignments": 2,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "f0c246160d0fbeb8d0ea84ebdf5bdbc3b48d4b7d0c5c4cfdcf6293de3ce946c8",
+      "previousSplits": [
+        "test",
+        "train"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "coco-260871",
+        "coco-359033"
+      ],
+      "changedAssignments": 1,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "139f31694b86290a304e0f604d6ebf8088986a77b9b0848eb953b4ee38f7b92c",
+      "previousSplits": [
+        "train",
+        "val"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "coco-542548",
+        "coco-516175",
+        "coco-174964"
+      ],
+      "changedAssignments": 1,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "776077469230359c3b271a99f7cbb508690bb1b858b727c5f086ef9a172f0c68",
+      "previousSplits": [
+        "train",
+        "val"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "coco-352807",
+        "oi-train-02fa5fabe4fed5e8"
+      ],
+      "changedAssignments": 1,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    },
+    {
+      "group": "1e2c06e746c698e30e28fbc766f553357b5ce9e2609740805a2ac87fe1ce538f",
+      "previousSplits": [
+        "test",
+        "train"
+      ],
+      "newSplit": "train",
+      "recordIds": [
+        "coco-323133",
+        "coco-236424"
+      ],
+      "changedAssignments": 1,
+      "reason": "Keep entire conservative creator/duplicate component together; future v2 val cannot use this group; v1 split files remain untouched"
+    }
+  ],
+  "rightsEvidenceRestoredImages": 136,
+  "rightsEvidenceCsvSha256": "4234160c14662e8e3f4611533ad8ce4bcb41ba45b327c4064378a87e076e2268",
+  "targetedCachedFullFrameReview": {
+    "images": 46,
+    "bySource": {
+      "openimages-v7-train": {
+        "APPROVED": 12,
+        "EXCLUDED": 11
+      },
+      "coco-lvis-2017": {
+        "APPROVED": 11,
+        "EXCLUDED": 7
+      },
+      "openimages-v7-validation": {
+        "EXCLUDED": 2,
+        "APPROVED": 3
+      }
+    },
+    "selectionBias": "Largest target areas and known cases; NOT an unbiased source pilot acceptance estimate"
+  },
+  "approvedBoxes": 49,
+  "approvedBoxRelativeAreaDistribution": {
+    "large_at_least_10pct": 20,
+    "medium_1_to_10pct": 24,
+    "small_under_1pct": 5
+  },
+  "approvedBoxNativePixelAreaDistribution": {
+    "large_at_least_96sq": 35,
+    "medium_32sq_to_96sq": 14
+  },
+  "newPositiveManualAnnotations": {
+    "images": 25,
+    "boxes": 36,
+    "meaning": "Manually replaced/refined boxes; does not imply every previous source box was incorrect"
+  },
+  "newVerifiedNegativeImages": 1,
+  "zeroApprovedClasses": [
+    "blender",
+    "washing_machine"
+  ],
+  "trainingReadinessBlockers": [
+    "Only 33 approved images; per-class coverage/counts insufficient",
+    "1721 candidates still need all-class review; 13 legacy LVIS image-rights rows remain unresolved",
+    "Three known cases remain reserved-v4 quality review, not training tasks",
+    "V4 only 24 reserved candidates, not locked or complete",
+    "Need final grouped split/coverage readiness after accepted pool expansion"
+  ],
+  "modelInferencePerformedOnV3OrV4": false,
+  "newTrainingPerformed": false,
+  "versionedRightsManifest": ".detector-data/v2-recovery-20261206/research-rights-e7be21356a03.json",
+  "newConfirmedSourceLabelErrorRepairedAsNegative": "oi-train-33c9e360f7518634",
+  "trainingReviewInferenceImages": 8,
+  "reservedKnownCasesNotAdjudicatedForGroundTruth": 3
+}

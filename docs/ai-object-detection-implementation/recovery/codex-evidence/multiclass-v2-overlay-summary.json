@@ -1,0 +1,81 @@
+{
+  "schema": "fixgo.detector.dataset_v2_overlay.v1",
+  "nonMutating": true,
+  "baseManifestSha256": "82269b4db0a907525a4385e87e8bab5bf98918dba02926058461222b1e906c5a",
+  "exportAndTrainingReady": false,
+  "ft015RepairedCount": 5,
+  "ft015ExcludedCount": 38,
+  "leakageAudit": {
+    "crossSplitOverlapCount": 0,
+    "passed": true
+  },
+  "allAnnotationCleaned": {
+    "images": 3894,
+    "bySplit": {
+      "train": 2625,
+      "val": 578,
+      "test": 571,
+      "ood": 120
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 258,
+      "blender": 483,
+      "ceiling_fan": 468,
+      "faucet": 726,
+      "microwave": 492,
+      "power_outlet": 520,
+      "refrigerator": 499,
+      "sink": 687,
+      "toilet": 500,
+      "washing_machine": 397
+    },
+    "negativeImages": 534
+  },
+  "academicNcCleared": {
+    "images": 1341,
+    "bySplit": {
+      "train": 912,
+      "val": 218,
+      "test": 211
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 2,
+      "blender": 177,
+      "ceiling_fan": 468,
+      "faucet": 44,
+      "microwave": 86,
+      "power_outlet": 129,
+      "refrigerator": 42,
+      "sink": 42,
+      "toilet": 76,
+      "washing_machine": 360
+    },
+    "negativeImages": 32
+  },
+  "commercialCleared": {
+    "images": 1303,
+    "bySplit": {
+      "train": 883,
+      "val": 213,
+      "test": 207
+    },
+    "perClassPositiveImages": {
+      "air_conditioner": 0,
+      "blender": 177,
+      "ceiling_fan": 468,
+      "faucet": 30,
+      "microwave": 82,
+      "power_outlet": 124,
+      "refrigerator": 33,
+      "sink": 28,
+      "toilet": 64,
+      "washing_machine": 359
+    },
+    "negativeImages": 22
+  },
+  "blockers": [
+    "Commercial/academic rights-cleared subset loses air_conditioner training images (0 left without COCO/Roboflow attribution)",
+    "COCO Flickr 429 attribution block (2,126 imgs) and Roboflow upstream gaps (399 imgs) remain unresolved",
+    "Active external GPU training uses frozen v1 artifacts; do not export or retrain until fresh holdout and rights clear"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "selectedClasses": [
+    "air_conditioner",
+    "blender",
+    "ceiling_fan",
+    "faucet",
+    "microwave",
+    "power_outlet",
+    "refrigerator",
+    "sink",
+    "toilet",
+    "washing_machine"
+  ],
+  "classPositiveImageGoal": 500,
+  "negativeRatioGoal": 0.1,
+  "poolTotals": {
+    "all": 4216,
+    "positive": 3666,
+    "mainNegativeCandidate": 430,
+    "oodNegativeCandidate": 120,
+    "sources": {
+      "coco-lvis-2017": 2451,
+      "openimages-v7-train": 1115,
+      "openimages-v7-validation": 52,
+      "openimages-v7-test": 137,
+      "openimages-v7-validation-neg": 30,
+      "roboflow-air-v1": 92,
+      "roboflow-outlet-v1": 44,
+      "roboflow-household-v1": 195,
+      "roboflow-household-v1-neg": 100
+    }
+  },
+  "perClassPlanned": {
+    "air_conditioner": {
+      "images": 430,
+      "boxes": 557
+    },
+    "blender": {
+      "images": 502,
+      "boxes": 631
+    },
+    "ceiling_fan": {
+      "images": 470,
+      "boxes": 522
+    },
+    "faucet": {
+      "images": 731,
+      "boxes": 1142
+    },
+    "microwave": {
+      "images": 500,
+      "boxes": 551
+    },
+    "power_outlet": {
+      "images": 634,
+      "boxes": 912
+    },
+    "refrigerator": {
+      "images": 503,
+      "boxes": 604
+    },
+    "sink": {
+      "images": 692,
+      "boxes": 1025
+    },
+    "toilet": {
+      "images": 500,
+      "boxes": 620
+    },
+    "washing_machine": {
+      "images": 400,
+      "boxes": 700
+    }
+  }
+}

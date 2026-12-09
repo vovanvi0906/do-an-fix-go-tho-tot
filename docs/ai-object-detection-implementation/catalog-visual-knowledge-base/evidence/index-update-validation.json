@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "kind": "structural_only_not_independent_accuracy",
+  "updates": [
+    {
+      "version": "c3a4b6454e046f73eaf55f9f113e4282e253aa7540a0da17dd13eb65ef9ee617",
+      "references": 128,
+      "targets": 12
+    },
+    {
+      "version": "58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+      "references": 129,
+      "targets": 13
+    }
+  ],
+  "addedTargetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+  "queryImageInferencePerformed": false,
+  "servingPointerChanged": false,
+  "note": "Reference self-match is used only to verify UUID/index row round-trip, never added to benchmark metrics"
+}

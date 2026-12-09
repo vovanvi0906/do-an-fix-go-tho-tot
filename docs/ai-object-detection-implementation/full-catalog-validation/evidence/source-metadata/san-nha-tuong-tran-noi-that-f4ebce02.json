@@ -1,0 +1,2033 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 18,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "34375143": {
+        "pageid": 34375143,
+        "ns": 6,
+        "title": "File:Building 105, Facilities Engineering Building, 1830, interior, 1st floor, crib area of building, showing electrical and plumbing cribs, wall and ceiling detail, looking S. - HAER NY,1-WAVL,1-105-14.tif",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14924212,
+            "width": 4353,
+            "height": 3428,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Building_105%2C_Facilities_Engineering_Building%2C_1830%2C_interior%2C_1st_floor%2C_crib_area_of_building%2C_showing_electrical_and_plumbing_cribs%2C_wall_and_ceiling_detail%2C_looking_S._-_HAER_NY%2C1-WAVL%2C1-105-14.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 504,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Building_105%2C_Facilities_Engineering_Building%2C_1830%2C_interior%2C_1st_floor%2C_crib_area_of_building%2C_showing_electrical_and_plumbing_cribs%2C_wall_and_ceiling_detail%2C_looking_S._-_HAER_NY%2C1-WAVL%2C1-105-14.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Building_105%2C_Facilities_Engineering_Building%2C_1830%2C_interior%2C_1st_floor%2C_crib_area_of_building%2C_showing_electrical_and_plumbing_cribs%2C_wall_and_ceiling_detail%2C_looking_S._-_HAER_NY%2C1-WAVL%2C1-105-14.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 504,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Building_105%2C_Facilities_Engineering_Building%2C_1830%2C_interior%2C_1st_floor%2C_crib_area_of_building%2C_showing_electrical_and_plumbing_cribs%2C_wall_and_ceiling_detail%2C_looking_S._-_HAER_NY%2C1-WAVL%2C1-105-14.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Building_105%2C_Facilities_Engineering_Building%2C_1830%2C_interior%2C_1st_floor%2C_crib_area_of_building%2C_showing_electrical_and_plumbing_cribs%2C_wall_and_ceiling_detail%2C_looking_S._-_HAER_NY%2C1-WAVL%2C1-105-14.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Building_105,_Facilities_Engineering_Building,_1830,_interior,_1st_floor,_crib_area_of_building,_showing_electrical_and_plumbing_cribs,_wall_and_ceiling_detail,_looking_S._-_HAER_NY,1-WAVL,1-105-14.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34375143",
+            "sha1": "38bf1789b4a3e02fc40b78257f4f172a7d2b1f77",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-08-01 01:51:23",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nBuilding 105, Facilities Engineering Building, 1830, interior, 1st floor, crib area of building, showing electrical and plumbing cribs, wall and ceiling detail, looking S. - Watervliet Arsenal, Building 105, South Broadway, on Hudson River, Watervliet, Albany County, NY</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Watervliet Arsenal|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|National Register of Historic Places with known IDs|GWToolset Batch Upload",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "42.730000",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-73.701669",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\n<p>Related names:\n</p>\n<dl><dd>Prokrym, Charles A, photographer</dd></dl></div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Documentation compiled after 1968",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/ny1630.photos.114836p\">https://www.loc.gov/pictures/item/ny1630.photos.114836p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "129486262": {
+        "pageid": 129486262,
+        "ns": 6,
+        "title": "File:Ceiling, Second Floor Hallway, ‘Iolani Palace, King Street, Honolulu, HI.jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3604873,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg/960px-Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg/1280px-Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg/960px-Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg/1280px-Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ceiling%2C_Second_Floor_Hallway%2C_%E2%80%98Iolani_Palace%2C_King_Street%2C_Honolulu%2C_HI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ceiling,_Second_Floor_Hallway,_%E2%80%98Iolani_Palace,_King_Street,_Honolulu,_HI.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/129486262",
+            "sha1": "9ac09586c51461819acd3591b099893d1db1c69f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-03-10 23:02:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ceiling, Second Floor Hallway, ‘Iolani Palace, King Street, Honolulu, HI",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Interior of Iolani Palace|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Photographs by Warren LeMay in Hawaii",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "21.306806",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-157.858978",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Built between 1879 and 1882, this American Florentine Revival-style building was the former royal palace for the Kingdom of Hawaii, designed by Thomas J. Baker, Charles J. Wall, and Isaac Moore for King David Kalākaua.  The palace was the home of the monarchs of the Kingdom of Hawaii between 1882 and 1893, the executive building of the provisional government and Republic of Hawaii from 1893 until 1898, the capitol building of the Territory of Hawaii from 1898 until 1959, and the capitol building of the State of Hawaii from 1959 until 1969.  During its time as a territorial and state capitol, the building was altered and renovated, removing or neglecting several original features, enclosing parts of the lanais that encircle the building’s exterior, adding additional office space outside of the building’s original footprint, and replacing some of the original windows with french doors.  The building replaced an earlier ‘Iolani Palace, a western-style structure with elements reminiscent of the Greek Revival style and Creole cottages in the United States, which stood on the same site, and was built in 1844-45.  The earlier palace was an aliʻi, which featured no sleeping quarters, but included a dining room, throne room, and a reception room, being only about ⅓ the size of the present building.  The previous building had similarities to the present structure, including a raised lanai wrapping around the entire structure, with a hipped roof, a doric colonnade, large windows, and separate homes on the grounds where the royal family lived and slept.  By 1874, when King David Kalākaua ascended to power, the original palace, built of wood was in poor condition, and in 1879, the building was demolished and construction began on the present palace.  Inspired by knowledge of European royal palaces and architecture, the palace features four corner towers and towers on the front and rear facades, which all feature mansard roofs topped with cornices and cresting, arched double-hung windows, quoins, decorative relief panels, circular medallions on the arched and circular roof dormers, and flagpoles atop each mansard roof.  Between the towers and on the second and third floors of the front and rear towers are lanais on the first and second floors of each side of the building, with staircases to the entrances on the front and rear at the foot of the towers, corinthian columns supporting arches, decorative balustrades, iron railings on the second floor, large windows and door openings with decorative trim surrounds, decorative tile floors, decorative ceilings, a cornice above, and a decorative railing wrapping the base of the building’s large low-slope and hipped roof.  Underneath the lanais and enclosed spaces of the second and third floors of the palace is the basement, which is surrounded by a light well, with access provided to exterior entrances on the sides of the building via staircases.  Inside, the palace has a layout with large rooms on either side of a central hallway on the first and second floors, which are linked via a large grand staircase, with the first floor hallway known as the Grand Hall.  On one side of the Grand Hall is the throne room, taking up the entirety of this part of the first floor, with a dressing room behind the thrones, while on the other side of the Grand Hall is the Blue Room, a reception hall, and the State Dining Room, with a bathroom, and butler’s pantry between the State Dining Room and the Grand Hall.  On the second floor, the hallway features a ceiling with two decorative medallions on either side of a central stained glass dome, with the room where Queen Liliʻuokalani was imprisoned for 9 months following the second of the Wilcox rebellions in 1895 sitting on the ocean-facing side of this end of the building, with a restroom and closet between this room and the Queen’s Bedroom.  All bedrooms on this floor are linked via diagonal hallways to the second floor rooms in the corner towers, which are utilized as small sitting rooms.  On the opposite side of the hallway is the King’s Bedroom, King’s Office, and Music Room, as well as an additional bathroom.  In the basement, the building is split by two hallways that intersect at the base of the basement stairs, running between the building’s service areas, including the kitchen, as well as administrative offices for the Kingdom of Hawaii, with most of the space now mostly housing exhibits and display cases.  The interior of the building features extensive detailing and decoration that was restored after the building ceased being utilized as the State Capitol in 1969, including grand carved and reproduction staircases and balusters, decorative plaster ceilings with medallions, decorative crown moulding, carved wood doors and trim, wood floors, bathrooms with built-in water closets, sinks, bathtubs, and showers, period appropriate light fixtures, as well as period and reproduction furnishings and pieces of art that were in the building during the Kingdom of Hawaii period.  The palace was designated as a National Historic Landmark in 1962, and was listed on the National Register of Historic Places in 1966.  Following the completion of the Hawaii State capitol in 1969, a 9-year restoration program was carried out on the palace, with the palace opening in 1978 as a museum, run by the nonprofit organization Friends of ʻIolani Palace, that preserves the structure and tells the story of the Hawaiian Royal family who once resided and ruled from the palace, as well as allowing for visitors to admire the beautiful restored and preserved details of the interior and exterior of the building.  On January 17, 1993, a vigil was held on the grounds of the palace, commemorating the 100th anniversary of the overthrow of the Kingdom of Hawaii by a group consisting of primarily white American businessmen, deposing the monarchy that had ruled the kingdom from 1795 until 1893.  The grounds of the palace features restored landscaping intended to show what the palace looked like at the time of its completion, and the relocated ‘Iolani Barracks that once stood on the present site of the present state capitol, which now sits to the northeast of the main palace.  The building is the only former royal Palace in the United States, and sits in the middle of park-like grounds surrounded by state, federal, and local government buildings in the heart of Downtown Honolulu.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-05-11 12:11:58",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/59081381@N03/52223348699/\">https://www.flickr.com/photos/59081381@N03/52223348699/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "w_lemay",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "34341819": {
+        "pageid": 34341819,
+        "ns": 6,
+        "title": "File:FIRST FLOOR, ENTRY HALL ON WEST SIDE, SOUTH SIDE OF INTERIOR PARTITION WALL LOOKING NORTH, DETAIL OF SECTION BETWEEN DOOR HEADER AND CEILING - Stiegel House, East side State HABS PA,38-SCHAF,1-14.tif",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19767800,
+            "width": 3953,
+            "height": 5000,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/FIRST_FLOOR%2C_ENTRY_HALL_ON_WEST_SIDE%2C_SOUTH_SIDE_OF_INTERIOR_PARTITION_WALL_LOOKING_NORTH%2C_DETAIL_OF_SECTION_BETWEEN_DOOR_HEADER_AND_CEILING_-_Stiegel_House%2C_East_side_State_HABS_PA%2C38-SCHAF%2C1-14.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 810,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/FIRST_FLOOR%2C_ENTRY_HALL_ON_WEST_SIDE%2C_SOUTH_SIDE_OF_INTERIOR_PARTITION_WALL_LOOKING_NORTH%2C_DETAIL_OF_SECTION_BETWEEN_DOOR_HEADER_AND_CEILING_-_Stiegel_House%2C_East_side_State_HABS_PA%2C38-SCHAF%2C1-14.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/FIRST_FLOOR%2C_ENTRY_HALL_ON_WEST_SIDE%2C_SOUTH_SIDE_OF_INTERIOR_PARTITION_WALL_LOOKING_NORTH%2C_DETAIL_OF_SECTION_BETWEEN_DOOR_HEADER_AND_CEILING_-_Stiegel_House%2C_East_side_State_HABS_PA%2C38-SCHAF%2C1-14.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 810,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/FIRST_FLOOR%2C_ENTRY_HALL_ON_WEST_SIDE%2C_SOUTH_SIDE_OF_INTERIOR_PARTITION_WALL_LOOKING_NORTH%2C_DETAIL_OF_SECTION_BETWEEN_DOOR_HEADER_AND_CEILING_-_Stiegel_House%2C_East_side_State_HABS_PA%2C38-SCHAF%2C1-14.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/FIRST_FLOOR%2C_ENTRY_HALL_ON_WEST_SIDE%2C_SOUTH_SIDE_OF_INTERIOR_PARTITION_WALL_LOOKING_NORTH%2C_DETAIL_OF_SECTION_BETWEEN_DOOR_HEADER_AND_CEILING_-_Stiegel_House%2C_East_side_State_HABS_PA%2C38-SCHAF%2C1-14.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:FIRST_FLOOR,_ENTRY_HALL_ON_WEST_SIDE,_SOUTH_SIDE_OF_INTERIOR_PARTITION_WALL_LOOKING_NORTH,_DETAIL_OF_SECTION_BETWEEN_DOOR_HEADER_AND_CEILING_-_Stiegel_House,_East_side_State_HABS_PA,38-SCHAF,1-14.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34341819",
+            "sha1": "bbdf0234143e2403d58473f74574c78734029f22",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-30 16:58:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nFIRST FLOOR, ENTRY HALL ON WEST SIDE, SOUTH SIDE OF INTERIOR PARTITION WALL LOOKING NORTH, DETAIL OF SECTION BETWEEN DOOR HEADER AND CEILING - Stiegel House, East side State Route 419, North of intersection of State Route 419 and State Route 897 (Heidelberg Township), Schaefferstown, Lebanon County, PA</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Lebanon County, Pennsylvania|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|Files with coordinates missing SDC location of creation|Partition walls",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "40.298330",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-76.294720",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nAmes, David</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nHerman, B, historian; Herman, Bernard, delineator; Macintire, William, delineator</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1983<div style=\"display: none;\">date QS:P571,+1983-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/pa1665.photos.135159p\">https://www.loc.gov/pictures/item/pa1665.photos.135159p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33894350": {
+        "pageid": 33894350,
+        "ns": 6,
+        "title": "File:First floor of rear ell- view of exposed framing on north wall, floor, and ceiling, looking north - McCrone House, Rear Ell, New Castle Hundred, 1 mile South of intersection of HABS DEL,2-NEWCA.V,10-3.tif",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20352808,
+            "width": 5000,
+            "height": 4070,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/First_floor_of_rear_ell-_view_of_exposed_framing_on_north_wall%2C_floor%2C_and_ceiling%2C_looking_north_-_McCrone_House%2C_Rear_Ell%2C_New_Castle_Hundred%2C_1_mile_South_of_intersection_of_HABS_DEL%2C2-NEWCA.V%2C10-3.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 521,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/First_floor_of_rear_ell-_view_of_exposed_framing_on_north_wall%2C_floor%2C_and_ceiling%2C_looking_north_-_McCrone_House%2C_Rear_Ell%2C_New_Castle_Hundred%2C_1_mile_South_of_intersection_of_HABS_DEL%2C2-NEWCA.V%2C10-3.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/First_floor_of_rear_ell-_view_of_exposed_framing_on_north_wall%2C_floor%2C_and_ceiling%2C_looking_north_-_McCrone_House%2C_Rear_Ell%2C_New_Castle_Hundred%2C_1_mile_South_of_intersection_of_HABS_DEL%2C2-NEWCA.V%2C10-3.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 521,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/First_floor_of_rear_ell-_view_of_exposed_framing_on_north_wall%2C_floor%2C_and_ceiling%2C_looking_north_-_McCrone_House%2C_Rear_Ell%2C_New_Castle_Hundred%2C_1_mile_South_of_intersection_of_HABS_DEL%2C2-NEWCA.V%2C10-3.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/First_floor_of_rear_ell-_view_of_exposed_framing_on_north_wall%2C_floor%2C_and_ceiling%2C_looking_north_-_McCrone_House%2C_Rear_Ell%2C_New_Castle_Hundred%2C_1_mile_South_of_intersection_of_HABS_DEL%2C2-NEWCA.V%2C10-3.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:First_floor_of_rear_ell-_view_of_exposed_framing_on_north_wall,_floor,_and_ceiling,_looking_north_-_McCrone_House,_Rear_Ell,_New_Castle_Hundred,_1_mile_South_of_intersection_of_HABS_DEL,2-NEWCA.V,10-3.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33894350",
+            "sha1": "cdb7d3efb59278fc64bfdb1d50364c454ba62107",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-11 00:50:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nFirst floor of rear ell- view of exposed framing on north wall, floor, and ceiling, looking north - McCrone House, Rear Ell, New Castle Hundred, 1 mile South of intersection of U.S. Route 13 and Route 40, west of Route 13, New Castle, New Castle County, DE</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Historic American Buildings Survey of Delaware|Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|Buildings in New Castle, Delaware|Black and white photographs of Delaware|Building interiors in Delaware|GWToolset Batch Upload|Files with coordinates missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "39.661940",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-75.566670",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "Documentation compiled after 1933",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/de0476.photos.331516p\">https://www.loc.gov/pictures/item/de0476.photos.331516p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33843203": {
+        "pageid": 33843203,
+        "ns": 6,
+        "title": "File:INTERIOR, FIRST FLOOR, DETAIL OF CEILING, MEETING OF CEILING AND WALL - Z. D. Gilman's Drug Store, 627 Pennsylvania Avenue Northwest, Washington, District of Columbia, DC HABS DC,WASH,327-4.tif",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20092776,
+            "width": 5000,
+            "height": 4018,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/INTERIOR%2C_FIRST_FLOOR%2C_DETAIL_OF_CEILING%2C_MEETING_OF_CEILING_AND_WALL_-_Z._D._Gilman%27s_Drug_Store%2C_627_Pennsylvania_Avenue_Northwest%2C_Washington%2C_District_of_Columbia%2C_DC_HABS_DC%2CWASH%2C327-4.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 514,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/INTERIOR%2C_FIRST_FLOOR%2C_DETAIL_OF_CEILING%2C_MEETING_OF_CEILING_AND_WALL_-_Z._D._Gilman%27s_Drug_Store%2C_627_Pennsylvania_Avenue_Northwest%2C_Washington%2C_District_of_Columbia%2C_DC_HABS_DC%2CWASH%2C327-4.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/INTERIOR%2C_FIRST_FLOOR%2C_DETAIL_OF_CEILING%2C_MEETING_OF_CEILING_AND_WALL_-_Z._D._Gilman%27s_Drug_Store%2C_627_Pennsylvania_Avenue_Northwest%2C_Washington%2C_District_of_Columbia%2C_DC_HABS_DC%2CWASH%2C327-4.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 514,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/INTERIOR%2C_FIRST_FLOOR%2C_DETAIL_OF_CEILING%2C_MEETING_OF_CEILING_AND_WALL_-_Z._D._Gilman%27s_Drug_Store%2C_627_Pennsylvania_Avenue_Northwest%2C_Washington%2C_District_of_Columbia%2C_DC_HABS_DC%2CWASH%2C327-4.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/INTERIOR%2C_FIRST_FLOOR%2C_DETAIL_OF_CEILING%2C_MEETING_OF_CEILING_AND_WALL_-_Z._D._Gilman%27s_Drug_Store%2C_627_Pennsylvania_Avenue_Northwest%2C_Washington%2C_District_of_Columbia%2C_DC_HABS_DC%2CWASH%2C327-4.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR,_FIRST_FLOOR,_DETAIL_OF_CEILING,_MEETING_OF_CEILING_AND_WALL_-_Z._D._Gilman%27s_Drug_Store,_627_Pennsylvania_Avenue_Northwest,_Washington,_District_of_Columbia,_DC_HABS_DC,WASH,327-4.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33843203",
+            "sha1": "7b346d6d46d8a3705f6d492562cda9d94528f1e7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-08 17:24:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR, FIRST FLOOR, DETAIL OF CEILING, MEETING OF CEILING AND WALL - Z. D. Gilman's Drug Store, 627 Pennsylvania Avenue Northwest, Washington, District of Columbia, DC</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Historic American Buildings Survey of Washington, D.C.|Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|Files with coordinates missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "38.895000",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-77.036670",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "Documentation compiled after 1933",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/dc0123.photos.028196p\">https://www.loc.gov/pictures/item/dc0123.photos.028196p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33829469": {
+        "pageid": 33829469,
+        "ns": 6,
+        "title": "File:INTERIOR DETAIL OF 'BATTLESHIP DECK' WALL PARTITION AND CEILING OF FIRST FLOOR OF 1930 ADDITION TO OFFICE BUILDING - Midwest Steel and Iron Works Company, 25 Larimer Street, HAER COLO,16-DENV,53-5.tif",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20866064,
+            "width": 5116,
+            "height": 4078,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/INTERIOR_DETAIL_OF_%27BATTLESHIP_DECK%27_WALL_PARTITION_AND_CEILING_OF_FIRST_FLOOR_OF_1930_ADDITION_TO_OFFICE_BUILDING_-_Midwest_Steel_and_Iron_Works_Company%2C_25_Larimer_Street%2C_HAER_COLO%2C16-DENV%2C53-5.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 510,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/INTERIOR_DETAIL_OF_%27BATTLESHIP_DECK%27_WALL_PARTITION_AND_CEILING_OF_FIRST_FLOOR_OF_1930_ADDITION_TO_OFFICE_BUILDING_-_Midwest_Steel_and_Iron_Works_Company%2C_25_Larimer_Street%2C_HAER_COLO%2C16-DENV%2C53-5.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/INTERIOR_DETAIL_OF_%27BATTLESHIP_DECK%27_WALL_PARTITION_AND_CEILING_OF_FIRST_FLOOR_OF_1930_ADDITION_TO_OFFICE_BUILDING_-_Midwest_Steel_and_Iron_Works_Company%2C_25_Larimer_Street%2C_HAER_COLO%2C16-DENV%2C53-5.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 510,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/INTERIOR_DETAIL_OF_%27BATTLESHIP_DECK%27_WALL_PARTITION_AND_CEILING_OF_FIRST_FLOOR_OF_1930_ADDITION_TO_OFFICE_BUILDING_-_Midwest_Steel_and_Iron_Works_Company%2C_25_Larimer_Street%2C_HAER_COLO%2C16-DENV%2C53-5.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/INTERIOR_DETAIL_OF_%27BATTLESHIP_DECK%27_WALL_PARTITION_AND_CEILING_OF_FIRST_FLOOR_OF_1930_ADDITION_TO_OFFICE_BUILDING_-_Midwest_Steel_and_Iron_Works_Company%2C_25_Larimer_Street%2C_HAER_COLO%2C16-DENV%2C53-5.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_DETAIL_OF_%27BATTLESHIP_DECK%27_WALL_PARTITION_AND_CEILING_OF_FIRST_FLOOR_OF_1930_ADDITION_TO_OFFICE_BUILDING_-_Midwest_Steel_and_Iron_Works_Company,_25_Larimer_Street,_HAER_COLO,16-DENV,53-5.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33829469",
+            "sha1": "feaf0eb06591a6a892074e586e1b87efe667cb1e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-08 04:17:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR DETAIL OF 'BATTLESHIP DECK' WALL PARTITION AND CEILING OF FIRST FLOOR OF 1930 ADDITION TO OFFICE BUILDING - Midwest Steel and Iron Works Company, 25 Larimer Street, Denver, Denver County, CO</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|Midwest Steel and Iron Works Company",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/co0012.photos.020998p\">https://www.loc.gov/pictures/item/co0012.photos.020998p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33756956": {
+        "pageid": 33756956,
+        "ns": 6,
+        "title": "File:INTERIOR OF ROOM 106 LOOKING SOUTHEAST. EXPOSED BEAM AT CEILING IS PAINTED. FLOOR IS VINYL COMPOSITION TILE. WALLS AND CEILING ARE PAINTED GYPSUM BOARD. - Presidio of San HABS CAL,38-SANFRA,175-18.tif",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17690534,
+            "width": 4693,
+            "height": 3769,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/INTERIOR_OF_ROOM_106_LOOKING_SOUTHEAST._EXPOSED_BEAM_AT_CEILING_IS_PAINTED._FLOOR_IS_VINYL_COMPOSITION_TILE._WALLS_AND_CEILING_ARE_PAINTED_GYPSUM_BOARD._-_Presidio_of_San_HABS_CAL%2C38-SANFRA%2C175-18.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 514,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/INTERIOR_OF_ROOM_106_LOOKING_SOUTHEAST._EXPOSED_BEAM_AT_CEILING_IS_PAINTED._FLOOR_IS_VINYL_COMPOSITION_TILE._WALLS_AND_CEILING_ARE_PAINTED_GYPSUM_BOARD._-_Presidio_of_San_HABS_CAL%2C38-SANFRA%2C175-18.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/INTERIOR_OF_ROOM_106_LOOKING_SOUTHEAST._EXPOSED_BEAM_AT_CEILING_IS_PAINTED._FLOOR_IS_VINYL_COMPOSITION_TILE._WALLS_AND_CEILING_ARE_PAINTED_GYPSUM_BOARD._-_Presidio_of_San_HABS_CAL%2C38-SANFRA%2C175-18.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 514,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/INTERIOR_OF_ROOM_106_LOOKING_SOUTHEAST._EXPOSED_BEAM_AT_CEILING_IS_PAINTED._FLOOR_IS_VINYL_COMPOSITION_TILE._WALLS_AND_CEILING_ARE_PAINTED_GYPSUM_BOARD._-_Presidio_of_San_HABS_CAL%2C38-SANFRA%2C175-18.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/INTERIOR_OF_ROOM_106_LOOKING_SOUTHEAST._EXPOSED_BEAM_AT_CEILING_IS_PAINTED._FLOOR_IS_VINYL_COMPOSITION_TILE._WALLS_AND_CEILING_ARE_PAINTED_GYPSUM_BOARD._-_Presidio_of_San_HABS_CAL%2C38-SANFRA%2C175-18.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_OF_ROOM_106_LOOKING_SOUTHEAST._EXPOSED_BEAM_AT_CEILING_IS_PAINTED._FLOOR_IS_VINYL_COMPOSITION_TILE._WALLS_AND_CEILING_ARE_PAINTED_GYPSUM_BOARD._-_Presidio_of_San_HABS_CAL,38-SANFRA,175-18.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33756956",
+            "sha1": "18577052dfe8f308db5dc6778485fafe4ceb0bf6",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-05 08:29:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR OF ROOM 106 LOOKING SOUTHEAST. EXPOSED BEAM AT CEILING IS PAINTED. FLOOR IS VINYL COMPOSITION TILE. WALLS AND CEILING ARE PAINTED GYPSUM BOARD. - Presidio of San Francisco, Cavalry Stables, Cowles Street, between Lincoln Boulevard and McDowell Street, San Francisco, San Francisco County, CA</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|Presidio of San Francisco before 1995|GWToolset Batch Upload|Files with coordinates missing SDC location of creation|Vinyl floor tiles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "37.775000",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-122.418330",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/ca1983.photos.181651p\">https://www.loc.gov/pictures/item/ca1983.photos.181651p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "34542858": {
+        "pageid": 34542858,
+        "ns": 6,
+        "title": "File:INTERIOR PERSPECTIVE (EAST) SHOWING THIRD FLOOR BARREL VAULTED CEILING AND WALL MOULDINGS - Masonic Hall, Shenandoah Street, Harpers Ferry, Jefferson County, WV HABS WVA,19-HARF,36-2.tif",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17972320,
+            "width": 4993,
+            "height": 3599,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/INTERIOR_PERSPECTIVE_%28EAST%29_SHOWING_THIRD_FLOOR_BARREL_VAULTED_CEILING_AND_WALL_MOULDINGS_-_Masonic_Hall%2C_Shenandoah_Street%2C_Harpers_Ferry%2C_Jefferson_County%2C_WV_HABS_WVA%2C19-HARF%2C36-2.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 461,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/INTERIOR_PERSPECTIVE_%28EAST%29_SHOWING_THIRD_FLOOR_BARREL_VAULTED_CEILING_AND_WALL_MOULDINGS_-_Masonic_Hall%2C_Shenandoah_Street%2C_Harpers_Ferry%2C_Jefferson_County%2C_WV_HABS_WVA%2C19-HARF%2C36-2.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/INTERIOR_PERSPECTIVE_%28EAST%29_SHOWING_THIRD_FLOOR_BARREL_VAULTED_CEILING_AND_WALL_MOULDINGS_-_Masonic_Hall%2C_Shenandoah_Street%2C_Harpers_Ferry%2C_Jefferson_County%2C_WV_HABS_WVA%2C19-HARF%2C36-2.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 461,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/INTERIOR_PERSPECTIVE_%28EAST%29_SHOWING_THIRD_FLOOR_BARREL_VAULTED_CEILING_AND_WALL_MOULDINGS_-_Masonic_Hall%2C_Shenandoah_Street%2C_Harpers_Ferry%2C_Jefferson_County%2C_WV_HABS_WVA%2C19-HARF%2C36-2.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/INTERIOR_PERSPECTIVE_%28EAST%29_SHOWING_THIRD_FLOOR_BARREL_VAULTED_CEILING_AND_WALL_MOULDINGS_-_Masonic_Hall%2C_Shenandoah_Street%2C_Harpers_Ferry%2C_Jefferson_County%2C_WV_HABS_WVA%2C19-HARF%2C36-2.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_PERSPECTIVE_(EAST)_SHOWING_THIRD_FLOOR_BARREL_VAULTED_CEILING_AND_WALL_MOULDINGS_-_Masonic_Hall,_Shenandoah_Street,_Harpers_Ferry,_Jefferson_County,_WV_HABS_WVA,19-HARF,36-2.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34542858",
+            "sha1": "20269b5d768467c87f0084fdac48ef8e6f05c5f3",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-08-05 09:25:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR PERSPECTIVE (EAST) SHOWING THIRD FLOOR BARREL VAULTED CEILING AND WALL MOULDINGS - Masonic Hall, Shenandoah Street, Harpers Ferry, Jefferson County, WV</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|Masonic Hall (Harpers Ferry, West Virginia)|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|HABS images of Harpers Ferry, West Virginia (photographs)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "Documentation compiled after 1933",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/wv0374.photos.172528p\">https://www.loc.gov/pictures/item/wv0374.photos.172528p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33984934": {
+        "pageid": 33984934,
+        "ns": 6,
+        "title": "File:INTERIOR VIEW OF LIVING ROOM, ORIGINAL FIREPLACE, BEADED BOARD WALLS, DRY WALL CEILINGS, ORIGINAL WOOD FLOOR - 913 G Street (House), Waycross, Ware County, GA HABS GA-2229-8.tif",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 23222210,
+            "width": 5401,
+            "height": 4299,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/INTERIOR_VIEW_OF_LIVING_ROOM%2C_ORIGINAL_FIREPLACE%2C_BEADED_BOARD_WALLS%2C_DRY_WALL_CEILINGS%2C_ORIGINAL_WOOD_FLOOR_-_913_G_Street_%28House%29%2C_Waycross%2C_Ware_County%2C_GA_HABS_GA-2229-8.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 509,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/INTERIOR_VIEW_OF_LIVING_ROOM%2C_ORIGINAL_FIREPLACE%2C_BEADED_BOARD_WALLS%2C_DRY_WALL_CEILINGS%2C_ORIGINAL_WOOD_FLOOR_-_913_G_Street_%28House%29%2C_Waycross%2C_Ware_County%2C_GA_HABS_GA-2229-8.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/INTERIOR_VIEW_OF_LIVING_ROOM%2C_ORIGINAL_FIREPLACE%2C_BEADED_BOARD_WALLS%2C_DRY_WALL_CEILINGS%2C_ORIGINAL_WOOD_FLOOR_-_913_G_Street_%28House%29%2C_Waycross%2C_Ware_County%2C_GA_HABS_GA-2229-8.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 509,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/INTERIOR_VIEW_OF_LIVING_ROOM%2C_ORIGINAL_FIREPLACE%2C_BEADED_BOARD_WALLS%2C_DRY_WALL_CEILINGS%2C_ORIGINAL_WOOD_FLOOR_-_913_G_Street_%28House%29%2C_Waycross%2C_Ware_County%2C_GA_HABS_GA-2229-8.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/INTERIOR_VIEW_OF_LIVING_ROOM%2C_ORIGINAL_FIREPLACE%2C_BEADED_BOARD_WALLS%2C_DRY_WALL_CEILINGS%2C_ORIGINAL_WOOD_FLOOR_-_913_G_Street_%28House%29%2C_Waycross%2C_Ware_County%2C_GA_HABS_GA-2229-8.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_VIEW_OF_LIVING_ROOM,_ORIGINAL_FIREPLACE,_BEADED_BOARD_WALLS,_DRY_WALL_CEILINGS,_ORIGINAL_WOOD_FLOOR_-_913_G_Street_(House),_Waycross,_Ware_County,_GA_HABS_GA-2229-8.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33984934",
+            "sha1": "31d1d1b4cb01b113afe1b9f0893f5c90deb80f6b",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-14 16:27:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR VIEW OF LIVING ROOM, ORIGINAL FIREPLACE, BEADED BOARD WALLS, DRY WALL CEILINGS, ORIGINAL WOOD FLOOR - 913 G Street (House), Waycross, Ware County, GA</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|913 G Street (House), Waycross|Building interiors in Ware County, Georgia|GWToolset Batch Upload",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nRashba, Neal, creator</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1988<div style=\"display: none;\">date QS:P571,+1988-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/ga0600.photos.208405p\">https://www.loc.gov/pictures/item/ga0600.photos.208405p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33734656": {
+        "pageid": 33734656,
+        "ns": 6,
+        "title": "File:INTERIOR VIEW ON SEVENTH FLOOR ALONG EAST (CLAY STREET) FRONT. TYPICAL INTERIOR CONDITIONS OF PARTIAL DEMOLITION; SUSPENDED CEILING AND MOVABLE PARTITION WALLS REMOVED, REMAINS OF HABS CAL,1-OAK,20-11.tif",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20032768,
+            "width": 5000,
+            "height": 4006,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/INTERIOR_VIEW_ON_SEVENTH_FLOOR_ALONG_EAST_%28CLAY_STREET%29_FRONT._TYPICAL_INTERIOR_CONDITIONS_OF_PARTIAL_DEMOLITION%3B_SUSPENDED_CEILING_AND_MOVABLE_PARTITION_WALLS_REMOVED%2C_REMAINS_OF_HABS_CAL%2C1-OAK%2C20-11.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 513,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/INTERIOR_VIEW_ON_SEVENTH_FLOOR_ALONG_EAST_%28CLAY_STREET%29_FRONT._TYPICAL_INTERIOR_CONDITIONS_OF_PARTIAL_DEMOLITION%3B_SUSPENDED_CEILING_AND_MOVABLE_PARTITION_WALLS_REMOVED%2C_REMAINS_OF_HABS_CAL%2C1-OAK%2C20-11.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/INTERIOR_VIEW_ON_SEVENTH_FLOOR_ALONG_EAST_%28CLAY_STREET%29_FRONT._TYPICAL_INTERIOR_CONDITIONS_OF_PARTIAL_DEMOLITION%3B_SUSPENDED_CEILING_AND_MOVABLE_PARTITION_WALLS_REMOVED%2C_REMAINS_OF_HABS_CAL%2C1-OAK%2C20-11.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 513,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/INTERIOR_VIEW_ON_SEVENTH_FLOOR_ALONG_EAST_%28CLAY_STREET%29_FRONT._TYPICAL_INTERIOR_CONDITIONS_OF_PARTIAL_DEMOLITION%3B_SUSPENDED_CEILING_AND_MOVABLE_PARTITION_WALLS_REMOVED%2C_REMAINS_OF_HABS_CAL%2C1-OAK%2C20-11.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/INTERIOR_VIEW_ON_SEVENTH_FLOOR_ALONG_EAST_%28CLAY_STREET%29_FRONT._TYPICAL_INTERIOR_CONDITIONS_OF_PARTIAL_DEMOLITION%3B_SUSPENDED_CEILING_AND_MOVABLE_PARTITION_WALLS_REMOVED%2C_REMAINS_OF_HABS_CAL%2C1-OAK%2C20-11.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:INTERIOR_VIEW_ON_SEVENTH_FLOOR_ALONG_EAST_(CLAY_STREET)_FRONT._TYPICAL_INTERIOR_CONDITIONS_OF_PARTIAL_DEMOLITION;_SUSPENDED_CEILING_AND_MOVABLE_PARTITION_WALLS_REMOVED,_REMAINS_OF_HABS_CAL,1-OAK,20-11.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33734656",
+            "sha1": "f711893cf32cebec80247aed99d6a29c5546aa0e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-04 02:26:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nINTERIOR VIEW ON SEVENTH FLOOR ALONG EAST (CLAY STREET) FRONT. TYPICAL INTERIOR CONDITIONS OF PARTIAL DEMOLITION; SUSPENDED CEILING AND MOVABLE PARTITION WALLS REMOVED, REMAINS OF DEMOLISHED SHEET METAL CORNICE FROM BUILDING EXTERIOR VISIBLE ON FLOOR - John Breuner and Company Building, 1515 Clay Street, Oakland, Alameda County, CA</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|John Breuner and Company Building (HABS images)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/ca1603.photos.322680p\">https://www.loc.gov/pictures/item/ca1603.photos.322680p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "34116523": {
+        "pageid": 34116523,
+        "ns": 6,
+        "title": "File:Interior, first floor, sw room (clock on west wall), ceiling detail - Boston City Hall, 41-45 School Street, Boston, Suffolk County, MA HABS MASS,13-BOST,70-13.tif",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17902520,
+            "width": 3580,
+            "height": 5000,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Interior%2C_first_floor%2C_sw_room_%28clock_on_west_wall%29%2C_ceiling_detail_-_Boston_City_Hall%2C_41-45_School_Street%2C_Boston%2C_Suffolk_County%2C_MA_HABS_MASS%2C13-BOST%2C70-13.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 894,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Interior%2C_first_floor%2C_sw_room_%28clock_on_west_wall%29%2C_ceiling_detail_-_Boston_City_Hall%2C_41-45_School_Street%2C_Boston%2C_Suffolk_County%2C_MA_HABS_MASS%2C13-BOST%2C70-13.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Interior%2C_first_floor%2C_sw_room_%28clock_on_west_wall%29%2C_ceiling_detail_-_Boston_City_Hall%2C_41-45_School_Street%2C_Boston%2C_Suffolk_County%2C_MA_HABS_MASS%2C13-BOST%2C70-13.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 894,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Interior%2C_first_floor%2C_sw_room_%28clock_on_west_wall%29%2C_ceiling_detail_-_Boston_City_Hall%2C_41-45_School_Street%2C_Boston%2C_Suffolk_County%2C_MA_HABS_MASS%2C13-BOST%2C70-13.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Interior%2C_first_floor%2C_sw_room_%28clock_on_west_wall%29%2C_ceiling_detail_-_Boston_City_Hall%2C_41-45_School_Street%2C_Boston%2C_Suffolk_County%2C_MA_HABS_MASS%2C13-BOST%2C70-13.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior,_first_floor,_sw_room_(clock_on_west_wall),_ceiling_detail_-_Boston_City_Hall,_41-45_School_Street,_Boston,_Suffolk_County,_MA_HABS_MASS,13-BOST,70-13.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34116523",
+            "sha1": "686982c0d46143524d74a3e54b566c776a181c16",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-20 18:29:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\ninterior, first floor, sw room (clock on west wall), ceiling detail - Boston City Hall, 41-45 School Street, Boston, Suffolk County, MA</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|Old City Hall, Boston (interior)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nRobinson, Cervin, creator</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nBryant, Gridley J, Fox; Gilman, Arthur; Graham, Edward T, P</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Documentation compiled after 1933; 1961",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/ma0445.photos.076408p\">https://www.loc.gov/pictures/item/ma0445.photos.076408p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "33828958": {
+        "pageid": 33828958,
+        "ns": 6,
+        "title": "File:Interior building details of Building C, Room C-003 and Room C-002 catwalk above false ceiling, east brick retaining wall, brick north wall, 1930 retrofit pillars, wood floor joints; HABS CA-2804-A-81.tif",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 40198804,
+            "width": 5004,
+            "height": 4014,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Interior_building_details_of_Building_C%2C_Room_C-003_and_Room_C-002_catwalk_above_false_ceiling%2C_east_brick_retaining_wall%2C_brick_north_wall%2C_1930_retrofit_pillars%2C_wood_floor_joints%3B_HABS_CA-2804-A-81.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 513,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Interior_building_details_of_Building_C%2C_Room_C-003_and_Room_C-002_catwalk_above_false_ceiling%2C_east_brick_retaining_wall%2C_brick_north_wall%2C_1930_retrofit_pillars%2C_wood_floor_joints%3B_HABS_CA-2804-A-81.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Interior_building_details_of_Building_C%2C_Room_C-003_and_Room_C-002_catwalk_above_false_ceiling%2C_east_brick_retaining_wall%2C_brick_north_wall%2C_1930_retrofit_pillars%2C_wood_floor_joints%3B_HABS_CA-2804-A-81.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 513,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Interior_building_details_of_Building_C%2C_Room_C-003_and_Room_C-002_catwalk_above_false_ceiling%2C_east_brick_retaining_wall%2C_brick_north_wall%2C_1930_retrofit_pillars%2C_wood_floor_joints%3B_HABS_CA-2804-A-81.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Interior_building_details_of_Building_C%2C_Room_C-003_and_Room_C-002_catwalk_above_false_ceiling%2C_east_brick_retaining_wall%2C_brick_north_wall%2C_1930_retrofit_pillars%2C_wood_floor_joints%3B_HABS_CA-2804-A-81.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior_building_details_of_Building_C,_Room_C-003_and_Room_C-002_catwalk_above_false_ceiling,_east_brick_retaining_wall,_brick_north_wall,_1930_retrofit_pillars,_wood_floor_joints;_HABS_CA-2804-A-81.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33828958",
+            "sha1": "f96f14dfea0e9bc352c2a788ec2f95437bc09684",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-08 03:27:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nInterior building details of Building C, Room C-003 and Room C-002 catwalk above false ceiling, east brick retaining wall, brick north wall, 1930 retrofit pillars, wood floor joints; northeasterly view - San Quentin State Prison, Building 22, Point San Quentin, San Quentin, Marin County, CA</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images uploaded by Fæ|PD US NPS|Files from the Historic American Buildings Survey|GWToolset Batch Upload|HABS images of San Quentin State Prison (2007)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nHicks, Robert A., creator</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/ca3606.photos.576043p\">https://www.loc.gov/pictures/item/ca3606.photos.576043p</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "191808468": {
+        "pageid": 191808468,
+        "ns": 6,
+        "title": "File:Interior of a Historic Room with Decorative Ceiling and Tiled Walls (55253986350).jpg",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 22847805,
+            "width": 4032,
+            "height": 6048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg/960px-Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg/1280px-Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg/960px-Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg/1280px-Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_%2855253986350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Historic_Room_with_Decorative_Ceiling_and_Tiled_Walls_(55253986350).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/191808468",
+            "sha1": "bbcb234bc9e0af064d0630a2eb387c977db8e177",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-05-11 19:37:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Interior of a Historic Room with Decorative Ceiling and Tiled Walls (55253986350)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images missing SDC creator|Flickr images missing SDC inception|Flickr images missing SDC source of file|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Sala das Pegas|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "38.794000",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-9.375900",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "An interior view of a grand room featuring a highly decorated triangular-patterned ceiling with bird motifs, walls covered in intricate green tiling, a stone fireplace, and a dark wooden table adorned with two large ceramic vases and a decorative plate. The floor is laid with a complex geometric parquet pattern. Two individuals are visible near a large window on the left.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-04-26 13:43",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/mgaylard/55253986350/\">Interior of a Historic Room with Decorative Ceiling and Tiled Walls</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/16564965@N04\">Michael Gaylard</a> from Horsham, UK",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "94261214": {
+        "pageid": 94261214,
+        "ns": 6,
+        "title": "File:Interior view of the Wangz hotel lounge with shining parquet curved ceiling and round table Singapore.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11130203,
+            "width": 6686,
+            "height": 4457,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg/960px-Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg/1280px-Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg/960px-Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg/1280px-Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Wangz_hotel_lounge_with_shining_parquet_curved_ceiling_and_round_table_Singapore.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94261214",
+            "sha1": "a6fd22536ecf86e092f5fea961cdc56979ad96c9",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-20 11:22:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Interior view of the Wangz hotel lounge with shining parquet curved ceiling and round table Singapore",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 5D Mark IV and Canon EF 11-24mm F4L USM|Parquetry|Round tables|Self-published work|Ceilings in Singapore|Singapore photographs taken on 2018-06-11|Curved structures|Hotel lobbies in Singapore|Hotel lounges in Singapore|Files with coordinates missing SDC location of creation|Photographs by Basile Morin|Curved walls|Lighting design in hotels|Reflections on floors",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "1.284392",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "103.835150",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Interior view of the Wangz hotel lounge with shining parquet flooring, curved walls, pillars and ceiling, and round white table, 231 Outram Road <a href=\"https://en.wikipedia.org/wiki/Singapore\" class=\"extiw\" title=\"en:Singapore\">Singapore</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-06-11 22:46:45",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "114279338": {
+        "pageid": 114279338,
+        "ns": 6,
+        "title": "File:Interior walls on the 2nd floor receive a coat of plaster to help consolidate the wall and create a more uniform interior (3c19df38-9767-4989-9005-a9562b2e1851).jpg",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1202866,
+            "width": 4142,
+            "height": 3107,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_%283c19df38-9767-4989-9005-a9562b2e1851%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_%283c19df38-9767-4989-9005-a9562b2e1851%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_%283c19df38-9767-4989-9005-a9562b2e1851%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_%283c19df38-9767-4989-9005-a9562b2e1851%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_%283c19df38-9767-4989-9005-a9562b2e1851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior_walls_on_the_2nd_floor_receive_a_coat_of_plaster_to_help_consolidate_the_wall_and_create_a_more_uniform_interior_(3c19df38-9767-4989-9005-a9562b2e1851).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/114279338",
+            "sha1": "96389818623e0dbd01f8ed0a50324fb5e63b0865",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-01-14 04:14:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "18. Plaster Coating.",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US NPS|Media needing category review with 3 suggested categories|Photographs taken on 2020-11-27|Images from NPGallery|Media needing category review as of 13 January 2022|James Warfield House restoration",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "NPS Photo",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<p>A black and white sign sits on a wood beam that supports the ceiling that reads \"Gettysburg NMP Warfield House Parging Interior South Wall Second Floor PEPC 85531 11-27-20 Smith.\"</p>\n<p>Interior walls on the 2nd floor receive a coat of plaster to help consolidate the wall and create a more uniform interior surface.</p>\n<ul><li>Keywords: Gettysburg; Gettysburg National Military Park; Battlefield; Civil War; homes</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 27 November 2020",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://npgallery.nps.gov/\">NPGallery</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "38570287": {
+        "pageid": 38570287,
+        "ns": 6,
+        "title": "File:Kiasma 5th floor hall - curved ceiling, 2011.jpg",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4754127,
+            "width": 3681,
+            "height": 5521,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg/960px-Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg/1280px-Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg/960px-Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg/1280px-Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Kiasma_5th_floor_hall_-_curved_ceiling%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kiasma_5th_floor_hall_-_curved_ceiling,_2011.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/38570287",
+            "sha1": "a6cb529f6d88725832d8d55e80eac2cf0542271b",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-02-24 11:51:55",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kiasma 5th floor hall - curved ceiling, 2011",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 5D Mark II|Interior of Kiasma|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|GWToolset Batch Upload|Media released by the Finnish National Gallery|Wikimedia Suomi GLAM uploads|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\n<a href=\"//commons.wikimedia.org/w/index.php?title=Creator:Pirje_Mykk%C3%A4nen&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"Creator:Pirje Mykkänen (page does not exist)\">Creator:Pirje Mykkänen</a></div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "5. kerroksen suuren salin ylevän tunnelman luovat valkoinen rapattu seinä, kaartuva katto ja luonnonvalo.\nPhoto: Finnish National Gallery / Pirje Mykkänen; The lofty mood of the large fifth-floor gallery is created by the white plastered wall, the curved ceiling and natural light.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "20 December 2011, 11:58:16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.kansallisgalleria.fi/en\">The Finnish National Gallery</a> has created and shares this file  Photograph: Finnish National Gallery / Pirje Mykkänen.",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Museum of Contemporary Art Kiasma</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Museum of Contemporary Art Kiasma",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "74756768": {
+        "pageid": 74756768,
+        "ns": 6,
+        "title": "File:Long corridor with someone sitting on the floor in the distance at Marina Bay MRT Station Singapore.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2770053,
+            "width": 5268,
+            "height": 3282,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg/960px-Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 399,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg/1280px-Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg/960px-Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 399,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg/1280px-Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/74756768",
+            "sha1": "5ab4d7c327fe95c39ecaf59f143b64fa66b6c786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-09 05:14:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Long corridor with someone sitting on the floor in the distance at Marina Bay MRT Station Singapore",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 5D Mark IV and Canon EF 11-24mm F4L USM|Featured pictures of Singapore|Liminal spaces|Self-published work|Commons featured widescreen desktop backgrounds|Corridors in Singapore|Long exposure photographs of Singapore|Centered tunnel perspective|Exposure time 3/5 sec|White walls|White ceilings|Floor tiles in Singapore|Featured pictures of building interiors|Files with coordinates missing SDC location of creation|Featured pictures by Basile Morin|Singapore photographs taken on 2018-06-10|Photographs by Basile Morin|Symmetry impressions of building interiors|People sitting in corridors|Concourse of Marina Bay MRT Station",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|featured",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "1.300678",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "103.856212",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Long corridor and strong perspective impression with bare walls and ceiling, with someone sitting on the floor, alone in the distance, at Marina Bay MRT Station, Singapore",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-06-10 17:34:36",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "24680637": {
+        "pageid": 24680637,
+        "ns": 6,
+        "title": "File:TW 台北 Taipei 兄弟大飯店 Brother Hotel lift lobby interior glass tile wall n ceiling lamp Feb-2013.JPG",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1516002,
+            "width": 2048,
+            "height": 1536,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG/960px-TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG/1280px-TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG/960px-TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG/1280px-TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E5%8C%97_Taipei_%E5%85%84%E5%BC%9F%E5%A4%A7%E9%A3%AF%E5%BA%97_Brother_Hotel_lift_lobby_interior_glass_tile_wall_n_ceiling_lamp_Feb-2013.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/24680637",
+            "sha1": "79b90061749be0662ee655114fe0e378ae29d8dd",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-02-16 01:01:59",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "TW 台北 Taipei 兄弟大飯店 Brother Hotel lift lobby interior glass tile wall n ceiling lamp Feb-2013",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taiwan photographs taken on 2013-02-12|Ceiling light fixtures in Taiwan|Planters in Taiwan|Lift lobbies in Taiwan|Hotel stairs in Taiwan|Glass block walls in Taiwan|Self-published work|2013 photographs of Taipei|Photographs by Anonymous Hong Kong Photographer 1|Restaurants in Brother Hotel, Taiwan|Signs in Brother Hotel, Taiwan|Tile floors in Taiwan",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "​兄弟大飯店13樓電梯門廳。",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-02-12 09:59:34",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ahbmamiat\" title=\"User:Ahbmamiat\">Ahbmamiat</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

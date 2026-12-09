@@ -1,0 +1,121 @@
+{
+  "schema": "fixgo.detector.dataset.v1",
+  "classes": [
+    "air_conditioner"
+  ],
+  "ontologyVersion": "ee90b86ee98f6725fc3099d1473169d25e1e45014701a37bf6ac384b0b7705be",
+  "seed": 42,
+  "independentTestLocked": true,
+  "records": [
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/1420692209941_jpeg.rf.b11c18def0c82d24bb4f2454908dd84c.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/1420692209941_jpeg.rf.b11c18def0c82d24bb4f2454908dd84c.txt",
+      "sha256": "76c2487dff1677608e926df9888abd4c46bf119059ef1f16e09e38835671dd50",
+      "pixelSha256": "ab9ddbf6eaa78f131351e8859287b42b5b40e63901c26a03907d7512dfef89f9",
+      "dhash": 10995688682293355720,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.6265625,
+            0.2875,
+            0.5953125,
+            0.575
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "1420692209941_jpeg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "febcb58e83841800ffcf3929ed679c3537aef19f116ea51a63af05a3e6ad5d09",
+      "split": "train",
+      "reviewScope": "AGENT_VISUAL_SAMPLE",
+      "reviewEvidence": "evidence/air-samples-boxes.jpg; only indices1,2,7,13 zero-based approved for infrastructure smoke, not final ground truth"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/20190722_131548_jpg.rf.3f7e98fd1fe43653b03365a0b24dd66b.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/20190722_131548_jpg.rf.3f7e98fd1fe43653b03365a0b24dd66b.txt",
+      "sha256": "0e86cdf649934e821401c796722b66ac21702d8312725e00f1260226e8a72018",
+      "pixelSha256": "76056c055de2606a6f9377248056b0f61bd09eb4581ba00c395eb3dea083a70b",
+      "dhash": 9623493666266154496,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.47890625,
+            0.3859375,
+            0.3375,
+            0.3984375
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "20190722_131548_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "4e986b4f98abad36fe50d33fd36e336543a93a6555aacf9337fad8ef71031c1d",
+      "split": "train",
+      "reviewScope": "AGENT_VISUAL_SAMPLE",
+      "reviewEvidence": "evidence/air-samples-boxes.jpg; only indices1,2,7,13 zero-based approved for infrastructure smoke, not final ground truth"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/80132813-white-split-air-conditioner-on-a-white-wall-home-interior-in-a-small-apartment_jpg.rf.4ad4f71fd1afaa24142b0fb91b627924.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/80132813-white-split-air-conditioner-on-a-white-wall-home-interior-in-a-small-apartment_jpg.rf.4ad4f71fd1afaa24142b0fb91b627924.txt",
+      "sha256": "692da888596664f9ee3cae3aa5beafd620a15616774ff181d2be1a5d01aa280b",
+      "pixelSha256": "917e6b23a47632a5e2c40b1378b9c9ff79c9ae907ea17bf5783d23ee3f1ada79",
+      "dhash": 13872426124501814652,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.62734375,
+            0.3953125,
+            0.675,
+            0.37578125
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "80132813-white-split-air-conditioner-on-a-white-wall-home-interior-in-a-small-apartment_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "d359c64e42694bc3b3dbdc5f29df418284c568b7710918c42dd995e99f7ca43d",
+      "split": "val",
+      "reviewScope": "AGENT_VISUAL_SAMPLE",
+      "reviewEvidence": "evidence/air-samples-boxes.jpg; only indices1,2,7,13 zero-based approved for infrastructure smoke, not final ground truth"
+    },
+    {
+      "path": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/shutterstock_1712693032-edit-1024x662_jpg.rf.54caf14353f6152197e72ff7bc1f5008.jpg",
+      "labelPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/shutterstock_1712693032-edit-1024x662_jpg.rf.54caf14353f6152197e72ff7bc1f5008.txt",
+      "sha256": "c6662e4a7e5230bad29b207056043e29a63cdd279fa96350b775cf02fa41f747",
+      "pixelSha256": "8a091ccc446b61ed091cb68192701cf11ccc2768b4e8c70a12cff238872f1eea",
+      "dhash": 8529623302363612931,
+      "boxes": [
+        {
+          "className": "air_conditioner",
+          "xywh": [
+            0.42578125,
+            0.43515625,
+            0.7453125,
+            0.7890625
+          ]
+        }
+      ],
+      "sourceId": "air",
+      "lineage": "shutterstock_1712693032-edit-1024x662_jpg",
+      "negative": false,
+      "hardNegative": false,
+      "leakageGroup": "eb7f6b7ef8a1ce6686fe2c68a739ed6fcdc2dabf17f74c9032f477746cd4c905",
+      "split": "test",
+      "reviewScope": "AGENT_VISUAL_SAMPLE",
+      "reviewEvidence": "evidence/air-samples-boxes.jpg; only indices1,2,7,13 zero-based approved for infrastructure smoke, not final ground truth"
+    }
+  ],
+  "sourceVersions": [
+    "4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4"
+  ],
+  "testSelectionPolicy": "Four visually inspected source groups; 1 held-out image not sufficient independent quality benchmark",
+  "purpose": "SMOKE_ONLY_NOT_ACCEPTANCE",
+  "version": "565626a7a5de043af9375f458975b08ba00b99d31bb999873fd482abed1ad2e9"
+}

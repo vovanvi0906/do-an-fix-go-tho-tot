@@ -1,0 +1,14 @@
+{
+  "status": "BLOCKED_DATA",
+  "uniqueImages": 0,
+  "removedImages": 0,
+  "reviewImagesOrSources": 4,
+  "instances": 0,
+  "negativeImages": 0,
+  "hardNegatives": 0,
+  "classDistribution": {},
+  "splitCounts": {},
+  "leakage": "NOT_EVALUATED",
+  "classGoalUniquePositiveImages": 500,
+  "negativeGoalRatio": 0.1
+}

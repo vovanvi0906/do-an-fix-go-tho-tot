@@ -1,0 +1,158 @@
+{
+  "status": "READY_FOR_TRIAL",
+  "counts": {
+    "train": 2658,
+    "val": 581,
+    "test": 573,
+    "ood": 120
+  },
+  "uniqueImages": 3932,
+  "positiveImages": 3383,
+  "mainNegativeImages": 429,
+  "oodImages": 120,
+  "instances": 6778,
+  "splitCounts": {
+    "train": 2658,
+    "val": 581,
+    "test": 573,
+    "ood": 120
+  },
+  "rejectedOrExcluded": 284,
+  "duplicatesRemoved": 0,
+  "conflicts": 0,
+  "leakageAudit": "PASS",
+  "perClass": {
+    "air_conditioner": {
+      "uniquePositiveImages": 258,
+      "instances": 282,
+      "train": 175,
+      "val": 41,
+      "test": 42,
+      "sources": [
+        "coco-lvis-2017",
+        "roboflow-air-v1",
+        "roboflow-household-v1"
+      ],
+      "approved": true
+    },
+    "blender": {
+      "uniquePositiveImages": 483,
+      "instances": 598,
+      "train": 314,
+      "val": 87,
+      "test": 82,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-test",
+        "openimages-v7-train",
+        "openimages-v7-validation",
+        "roboflow-household-v1"
+      ],
+      "approved": true
+    },
+    "ceiling_fan": {
+      "uniquePositiveImages": 468,
+      "instances": 512,
+      "train": 318,
+      "val": 75,
+      "test": 75,
+      "sources": [
+        "openimages-v7-test",
+        "openimages-v7-train",
+        "openimages-v7-validation"
+      ],
+      "approved": true
+    },
+    "faucet": {
+      "uniquePositiveImages": 726,
+      "instances": 1135,
+      "train": 457,
+      "val": 133,
+      "test": 136,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-train"
+      ],
+      "approved": true
+    },
+    "microwave": {
+      "uniquePositiveImages": 492,
+      "instances": 540,
+      "train": 338,
+      "val": 76,
+      "test": 78,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-test",
+        "openimages-v7-train"
+      ],
+      "approved": true
+    },
+    "power_outlet": {
+      "uniquePositiveImages": 543,
+      "instances": 792,
+      "train": 350,
+      "val": 100,
+      "test": 93,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-train",
+        "openimages-v7-validation",
+        "roboflow-outlet-v1"
+      ],
+      "approved": true
+    },
+    "refrigerator": {
+      "uniquePositiveImages": 499,
+      "instances": 600,
+      "train": 327,
+      "val": 86,
+      "test": 86,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-train",
+        "openimages-v7-validation"
+      ],
+      "approved": true
+    },
+    "sink": {
+      "uniquePositiveImages": 687,
+      "instances": 1016,
+      "train": 436,
+      "val": 127,
+      "test": 124,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-train"
+      ],
+      "approved": true
+    },
+    "toilet": {
+      "uniquePositiveImages": 500,
+      "instances": 619,
+      "train": 327,
+      "val": 89,
+      "test": 84,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-test",
+        "openimages-v7-train"
+      ],
+      "approved": true
+    },
+    "washing_machine": {
+      "uniquePositiveImages": 397,
+      "instances": 684,
+      "train": 233,
+      "val": 83,
+      "test": 81,
+      "sources": [
+        "coco-lvis-2017",
+        "openimages-v7-test",
+        "openimages-v7-train",
+        "openimages-v7-validation"
+      ],
+      "approved": true
+    }
+  }
+}

@@ -55,7 +55,7 @@ describe('DiagnosisChoices Target and Flow Tests', () => {
       expect(diagnoseIssueImage).toHaveBeenCalledWith(
         mockResultWithTarget.imageUrl,
         '',
-        { categoryId: 'cat-elec', targetId: 'tgt-switch' }
+        { targetId: 'tgt-switch' }
       )
     );
   });
@@ -74,7 +74,7 @@ describe('DiagnosisChoices Target and Flow Tests', () => {
       expect(diagnoseIssueImage).toHaveBeenCalledWith(
         mockResultWithTarget.imageUrl,
         '',
-        { categoryId: 'cat-elec', targetId: 'tgt-outlet' }
+        { targetId: 'tgt-outlet' }
       )
     );
   });
@@ -113,8 +113,8 @@ it('shows progress then a confirmed state and prevents duplicate confirmations',
   await act(async () => finish(mockResultWithTarget));
   expect(screen.getByText('✓ Đã xác nhận')).toBeTruthy();
   expect(screen.queryByText('Đúng thiết bị này')).toBeNull();
-  expect(screen.getByText('Tiếp theo: chọn triệu chứng bên dưới để tìm dịch vụ.')).toBeTruthy();
-  expect(screen.getByText('Không hoạt động')).toBeTruthy();
+  expect(screen.getByText('Tiếp theo: chọn một dịch vụ hiện có bên dưới.')).toBeTruthy();
+  expect(screen.queryByText('Không hoạt động')).toBeNull();
   fireEvent.press(screen.getByText('✓ Đã xác nhận'));
   expect(diagnoseIssueImage).toHaveBeenCalledTimes(1);
   fireEvent.press(screen.getByText('Đổi thiết bị'));

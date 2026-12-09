@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "offline CLI only; selected already-disclosed test examples used solely for contract parity; no new quality evidence",
+  "cases": [
+    {
+      "case": "positive_contract",
+      "testId": "commons-2527190",
+      "coldProcessWallSeconds": 3.5723922809993383,
+      "response": {
+        "scope": "RESEARCH_ONLY",
+        "pipelineVersion": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+        "candidate": "A_calibrated",
+        "status": "UNKNOWN",
+        "candidates": [],
+        "confirmationRequired": true,
+        "manualPickerRequired": true,
+        "latencyMs": 63.00785599160008,
+        "servicesQueried": false,
+        "note": "After explicit confirmation, serving application must query current DB by UUID; this offline CLI creates no order and queries no services."
+      }
+    },
+    {
+      "case": "unknown_contract",
+      "testId": "commons-2527190",
+      "coldProcessWallSeconds": 3.5274305479833856,
+      "response": {
+        "scope": "RESEARCH_ONLY",
+        "pipelineVersion": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+        "candidate": "A_calibrated",
+        "status": "UNKNOWN",
+        "candidates": [],
+        "confirmationRequired": true,
+        "manualPickerRequired": true,
+        "latencyMs": 69.3300690036267,
+        "servicesQueried": false,
+        "note": "After explicit confirmation, serving application must query current DB by UUID; this offline CLI creates no order and queries no services."
+      }
+    },
+    {
+      "case": "explicit_scene_scope_contract",
+      "testId": "commons-196010779",
+      "coldProcessWallSeconds": 3.7173568540019915,
+      "response": {
+        "scope": "RESEARCH_ONLY",
+        "pipelineVersion": "7f44ff9b87f6a0d074ba7926529fc2a4020541132bada26253466852b4411df2",
+        "candidate": "S_scene",
+        "status": "AWAIT_CUSTOMER_CONFIRMATION",
+        "candidates": [
+          {
+            "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+            "nameVi": "Hệ thống tưới / Sân vườn tổng thể"
+          },
+          {
+            "targetId": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+            "nameVi": "Tiếp địa / Chống sét"
+          }
+        ],
+        "confirmationRequired": true,
+        "manualPickerRequired": false,
+        "latencyMs": 72.947688982822,
+        "servicesQueried": false,
+        "note": "After explicit confirmation, serving application must query current DB by UUID; this offline CLI creates no order and queries no services."
+      }
+    }
+  ],
+  "childPeakRssKiB": 1317900,
+  "servingApiTested": false
+}

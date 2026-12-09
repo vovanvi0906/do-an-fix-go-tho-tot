@@ -5,6 +5,7 @@ import { tokenStorage } from '../storage/tokenStorage';
 import { API_BASE_URL } from './apiConfig';
 import { handleTokenRefresh } from './tokenRefreshHandler';
 import { sendErrorToLog } from '../../utils/remoteLogger';
+import { syncServerClock } from '../../utils/serverClock';
 
 export { API_BASE_URL };
 console.log(`🌐 [API Client] Đã khởi tạo kết nối Base URL: ${API_BASE_URL} (Platform: ${Platform.OS})`);
@@ -48,6 +49,7 @@ apiClient.interceptors.request.use(
     return config;
   },
   (error) => {
+    if (axios.isCancel(error) || error.code === 'ERR_CANCELED') return Promise.reject(error);
     console.error('❌ [API Request Error]:', error);
     return Promise.reject(error);
   }
@@ -60,9 +62,16 @@ apiClient.interceptors.response.use(
       durationMs: Date.now() - (response.config.metadata?.startedAt || Date.now()),
     });
     sessionEpoch.assert(response.config.sessionEpoch);
+    if (response.config.url === '/workers/me/face/status') {
+      const status = response.data?.data || response.data;
+      syncServerClock(status?.serverTime);
+    }
     return response.data;
   },
   async (error) => {
+    // Cancellation is expected on reload/blur. Preserve its identity for callers
+    // without reporting it as a network failure or retrying the request.
+    if (axios.isCancel(error) || error.code === 'ERR_CANCELED') return Promise.reject(error);
     const originalRequest = error.config;
     if (originalRequest?.sessionEpoch !== undefined) sessionEpoch.assert(originalRequest.sessionEpoch);
     const status = error.response?.status;

@@ -1,0 +1,36 @@
+{
+  "reviewManifest": ".detector-data/v2-recovery-20261206/v2-adjudicated-e7be21356a03.json",
+  "acceptedManifest": ".detector-data/v2-recovery-20261206/accepted-images-2cef932cb809-e7be2135.json",
+  "version": "e7be21356a0399319890e5294f0becfc7937c772b31e7319cb1b337b590922a6",
+  "acceptedVersion": "2cef932cb80974f18f35b619041c9de903bf8d60d20eedc6f2236cedf06b6079",
+  "statusCounts": {
+    "RAW_CANDIDATE": 0,
+    "REVIEW_REQUIRED": 1721,
+    "APPROVED": 33,
+    "EXCLUDED": 130,
+    "QUARANTINED": 38,
+    "RESERVED_HOLDOUT": 24
+  },
+  "approvedPositiveImagesPerClass": {
+    "air_conditioner": 13,
+    "blender": 0,
+    "ceiling_fan": 1,
+    "faucet": 5,
+    "microwave": 1,
+    "power_outlet": 13,
+    "refrigerator": 3,
+    "sink": 5,
+    "toilet": 2,
+    "washing_machine": 0
+  },
+  "approvedNegativeImages": 3,
+  "resolvedSplitGroups": 10,
+  "eligibleCrossSplitConflicts": {},
+  "exportAndTrainingReady": false,
+  "priorKnownCases": 121,
+  "knownCaseDispositions": {
+    "APPROVED": 4,
+    "EXCLUDED": 114,
+    "RESERVED_HOLDOUT": 3
+  }
+}

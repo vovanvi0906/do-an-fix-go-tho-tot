@@ -1,0 +1,3602 @@
+[
+  {
+    "sample_id": "S001-I01",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7323040044866502
+  },
+  {
+    "sample_id": "S001-I10",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5909949977649376
+  },
+  {
+    "sample_id": "S001-I02",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5749949923483655
+  },
+  {
+    "sample_id": "S001-I03",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.576883991016075
+  },
+  {
+    "sample_id": "S001-I04",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5024120036978275
+  },
+  {
+    "sample_id": "S001-I05",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 17.992976994719356
+  },
+  {
+    "sample_id": "S001-I06",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5746849928982556
+  },
+  {
+    "sample_id": "S001-I07",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5059099930804223
+  },
+  {
+    "sample_id": "S001-I08",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5154630052857101
+  },
+  {
+    "sample_id": "S001-I09",
+    "split": "test",
+    "subject_id": "S001",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5025979917263612
+  },
+  {
+    "sample_id": "S010-I01",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5935499939369038
+  },
+  {
+    "sample_id": "S010-I10",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.48080900160130113
+  },
+  {
+    "sample_id": "S010-I02",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5266890075290576
+  },
+  {
+    "sample_id": "S010-I03",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5176909908186644
+  },
+  {
+    "sample_id": "S010-I04",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5151630030013621
+  },
+  {
+    "sample_id": "S010-I05",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.46817200200166553
+  },
+  {
+    "sample_id": "S010-I06",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5020050011808053
+  },
+  {
+    "sample_id": "S010-I07",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5340400093700737
+  },
+  {
+    "sample_id": "S010-I08",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5266660009510815
+  },
+  {
+    "sample_id": "S010-I09",
+    "split": "calibration",
+    "subject_id": "S010",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5200369923841208
+  },
+  {
+    "sample_id": "S011-I01",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5502679996425286
+  },
+  {
+    "sample_id": "S011-I10",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6096010038163513
+  },
+  {
+    "sample_id": "S011-I02",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5903050041524693
+  },
+  {
+    "sample_id": "S011-I03",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5606880004052073
+  },
+  {
+    "sample_id": "S011-I04",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5763679946539924
+  },
+  {
+    "sample_id": "S011-I05",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5373679887270555
+  },
+  {
+    "sample_id": "S011-I06",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4810289974557236
+  },
+  {
+    "sample_id": "S011-I07",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5429459997685626
+  },
+  {
+    "sample_id": "S011-I08",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5320540076354519
+  },
+  {
+    "sample_id": "S011-I09",
+    "split": "test",
+    "subject_id": "S011",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4614240024238825
+  },
+  {
+    "sample_id": "S012-I01",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5749010015279055
+  },
+  {
+    "sample_id": "S012-I10",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5456579965539277
+  },
+  {
+    "sample_id": "S012-I02",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.49494500854052603
+  },
+  {
+    "sample_id": "S012-I03",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5360950017347932
+  },
+  {
+    "sample_id": "S012-I04",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.45790999138262123
+  },
+  {
+    "sample_id": "S012-I05",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.546673996723257
+  },
+  {
+    "sample_id": "S012-I06",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.508019991684705
+  },
+  {
+    "sample_id": "S012-I07",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5590110085904598
+  },
+  {
+    "sample_id": "S012-I08",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5546269967453554
+  },
+  {
+    "sample_id": "S012-I09",
+    "split": "test",
+    "subject_id": "S012",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5295870068948716
+  },
+  {
+    "sample_id": "S013-I01",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5610099906334653
+  },
+  {
+    "sample_id": "S013-I10",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6827609904576093
+  },
+  {
+    "sample_id": "S013-I02",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6003360031172633
+  },
+  {
+    "sample_id": "S013-I03",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6129099929239601
+  },
+  {
+    "sample_id": "S013-I04",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5300430057104677
+  },
+  {
+    "sample_id": "S013-I05",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5705649964511395
+  },
+  {
+    "sample_id": "S013-I06",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5948109901510179
+  },
+  {
+    "sample_id": "S013-I07",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5304090009303764
+  },
+  {
+    "sample_id": "S013-I08",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5961179995210841
+  },
+  {
+    "sample_id": "S013-I09",
+    "split": "test",
+    "subject_id": "S013",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5622500029858202
+  },
+  {
+    "sample_id": "S014-I01",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.47174800420179963
+  },
+  {
+    "sample_id": "S014-I10",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5746069946326315
+  },
+  {
+    "sample_id": "S014-I02",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5571100045926869
+  },
+  {
+    "sample_id": "S014-I03",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.48978099948726594
+  },
+  {
+    "sample_id": "S014-I04",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5622939934255555
+  },
+  {
+    "sample_id": "S014-I05",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5541349964914843
+  },
+  {
+    "sample_id": "S014-I06",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5002769903512672
+  },
+  {
+    "sample_id": "S014-I07",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5201849999139085
+  },
+  {
+    "sample_id": "S014-I08",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5768749979324639
+  },
+  {
+    "sample_id": "S014-I09",
+    "split": "test",
+    "subject_id": "S014",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.47878699842840433
+  },
+  {
+    "sample_id": "S015-I01",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5340079951565713
+  },
+  {
+    "sample_id": "S015-I10",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6941649917280301
+  },
+  {
+    "sample_id": "S015-I02",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6087000074330717
+  },
+  {
+    "sample_id": "S015-I03",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5060239927843213
+  },
+  {
+    "sample_id": "S015-I04",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6258709909161553
+  },
+  {
+    "sample_id": "S015-I05",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5914189969189465
+  },
+  {
+    "sample_id": "S015-I06",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.471962004667148
+  },
+  {
+    "sample_id": "S015-I07",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5194450059207156
+  },
+  {
+    "sample_id": "S015-I08",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4928009875584394
+  },
+  {
+    "sample_id": "S015-I09",
+    "split": "test",
+    "subject_id": "S015",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6142030033515766
+  },
+  {
+    "sample_id": "S016-I01",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5456180078908801
+  },
+  {
+    "sample_id": "S016-I10",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.46833499800413847
+  },
+  {
+    "sample_id": "S016-I02",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5254410061752424
+  },
+  {
+    "sample_id": "S016-I03",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5512380012078211
+  },
+  {
+    "sample_id": "S016-I04",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4995399940526113
+  },
+  {
+    "sample_id": "S016-I05",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5239279998932034
+  },
+  {
+    "sample_id": "S016-I06",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.481509996461682
+  },
+  {
+    "sample_id": "S016-I07",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5549749912461266
+  },
+  {
+    "sample_id": "S016-I08",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5296289891703054
+  },
+  {
+    "sample_id": "S016-I09",
+    "split": "calibration",
+    "subject_id": "S016",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5009220039937645
+  },
+  {
+    "sample_id": "S017-I01",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5030969914514571
+  },
+  {
+    "sample_id": "S017-I10",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7467340037692338
+  },
+  {
+    "sample_id": "S017-I02",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7721369911450893
+  },
+  {
+    "sample_id": "S017-I03",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6123579951236024
+  },
+  {
+    "sample_id": "S017-I04",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5506129964487627
+  },
+  {
+    "sample_id": "S017-I05",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5813940078951418
+  },
+  {
+    "sample_id": "S017-I06",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5226130015216768
+  },
+  {
+    "sample_id": "S017-I07",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5389360012486577
+  },
+  {
+    "sample_id": "S017-I08",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5482320120790973
+  },
+  {
+    "sample_id": "S017-I09",
+    "split": "test",
+    "subject_id": "S017",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5725299997720867
+  },
+  {
+    "sample_id": "S018-I01",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5033769994042814
+  },
+  {
+    "sample_id": "S018-I10",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5404440016718581
+  },
+  {
+    "sample_id": "S018-I02",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5219279992161319
+  },
+  {
+    "sample_id": "S018-I03",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5205669876886532
+  },
+  {
+    "sample_id": "S018-I04",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5645089986501262
+  },
+  {
+    "sample_id": "S018-I05",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4584929993143305
+  },
+  {
+    "sample_id": "S018-I06",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5365469987737015
+  },
+  {
+    "sample_id": "S018-I07",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5254639982013032
+  },
+  {
+    "sample_id": "S018-I08",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5408170109149069
+  },
+  {
+    "sample_id": "S018-I09",
+    "split": "calibration",
+    "subject_id": "S018",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.532438003574498
+  },
+  {
+    "sample_id": "S019-I01",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4668439942179248
+  },
+  {
+    "sample_id": "S019-I10",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5550530040636659
+  },
+  {
+    "sample_id": "S019-I02",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 4.644065993488766
+  },
+  {
+    "sample_id": "S019-I03",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 4.4954660115763545
+  },
+  {
+    "sample_id": "S019-I04",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5862349935341626
+  },
+  {
+    "sample_id": "S019-I05",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6513590051326901
+  },
+  {
+    "sample_id": "S019-I06",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.520911009516567
+  },
+  {
+    "sample_id": "S019-I07",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5493810022016987
+  },
+  {
+    "sample_id": "S019-I08",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5330400017555803
+  },
+  {
+    "sample_id": "S019-I09",
+    "split": "test",
+    "subject_id": "S019",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5723409994971007
+  },
+  {
+    "sample_id": "S002-I01",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5925360019318759
+  },
+  {
+    "sample_id": "S002-I10",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5710929981432855
+  },
+  {
+    "sample_id": "S002-I02",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4999519878765568
+  },
+  {
+    "sample_id": "S002-I03",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.46759500401094556
+  },
+  {
+    "sample_id": "S002-I04",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4932549927616492
+  },
+  {
+    "sample_id": "S002-I05",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5142110021552071
+  },
+  {
+    "sample_id": "S002-I06",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4913019947707653
+  },
+  {
+    "sample_id": "S002-I07",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.653074006550014
+  },
+  {
+    "sample_id": "S002-I08",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5434250051621348
+  },
+  {
+    "sample_id": "S002-I09",
+    "split": "calibration",
+    "subject_id": "S002",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.624466993031092
+  },
+  {
+    "sample_id": "S020-I01",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6117179873399436
+  },
+  {
+    "sample_id": "S020-I10",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5461839900817722
+  },
+  {
+    "sample_id": "S020-I02",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5356979963835329
+  },
+  {
+    "sample_id": "S020-I03",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4913969896733761
+  },
+  {
+    "sample_id": "S020-I04",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.520239002071321
+  },
+  {
+    "sample_id": "S020-I05",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7008609973127022
+  },
+  {
+    "sample_id": "S020-I06",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5314510053722188
+  },
+  {
+    "sample_id": "S020-I07",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5018230003770441
+  },
+  {
+    "sample_id": "S020-I08",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5281880003167316
+  },
+  {
+    "sample_id": "S020-I09",
+    "split": "calibration",
+    "subject_id": "S020",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5204010085435584
+  },
+  {
+    "sample_id": "S021-I01",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.48211000103037804
+  },
+  {
+    "sample_id": "S021-I10",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5177480052225292
+  },
+  {
+    "sample_id": "S021-I02",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5312169960234314
+  },
+  {
+    "sample_id": "S021-I03",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4863350040977821
+  },
+  {
+    "sample_id": "S021-I04",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5310609994921833
+  },
+  {
+    "sample_id": "S021-I05",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5358319904189557
+  },
+  {
+    "sample_id": "S021-I06",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6945060013094917
+  },
+  {
+    "sample_id": "S021-I07",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6550369871547446
+  },
+  {
+    "sample_id": "S021-I08",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6466010090662166
+  },
+  {
+    "sample_id": "S021-I09",
+    "split": "calibration",
+    "subject_id": "S021",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6047269998816773
+  },
+  {
+    "sample_id": "S022-I01",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5934979999437928
+  },
+  {
+    "sample_id": "S022-I10",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5095309898024425
+  },
+  {
+    "sample_id": "S022-I02",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 4.544028997770511
+  },
+  {
+    "sample_id": "S022-I03",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.540267996257171
+  },
+  {
+    "sample_id": "S022-I04",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5775390018243343
+  },
+  {
+    "sample_id": "S022-I05",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 4.913181997835636
+  },
+  {
+    "sample_id": "S022-I06",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6538610032293946
+  },
+  {
+    "sample_id": "S022-I07",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5690649995813146
+  },
+  {
+    "sample_id": "S022-I08",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5659640009980649
+  },
+  {
+    "sample_id": "S022-I09",
+    "split": "test",
+    "subject_id": "S022",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5607540078926831
+  },
+  {
+    "sample_id": "S023-I01",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5294770089676604
+  },
+  {
+    "sample_id": "S023-I10",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6238950008992106
+  },
+  {
+    "sample_id": "S023-I02",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5176350096007809
+  },
+  {
+    "sample_id": "S023-I03",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5572139925789088
+  },
+  {
+    "sample_id": "S023-I04",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5104150041006505
+  },
+  {
+    "sample_id": "S023-I05",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.513307997607626
+  },
+  {
+    "sample_id": "S023-I06",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5028109881095588
+  },
+  {
+    "sample_id": "S023-I07",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5230129900155589
+  },
+  {
+    "sample_id": "S023-I08",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5097450048197061
+  },
+  {
+    "sample_id": "S023-I09",
+    "split": "calibration",
+    "subject_id": "S023",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4617360100382939
+  },
+  {
+    "sample_id": "S024-I01",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6523330084746704
+  },
+  {
+    "sample_id": "S024-I10",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.8858119981596246
+  },
+  {
+    "sample_id": "S024-I02",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5096240056445822
+  },
+  {
+    "sample_id": "S024-I03",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5069300095783547
+  },
+  {
+    "sample_id": "S024-I04",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5247160006547347
+  },
+  {
+    "sample_id": "S024-I05",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4639450053218752
+  },
+  {
+    "sample_id": "S024-I06",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 1.033856999129057
+  },
+  {
+    "sample_id": "S024-I07",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.541457993676886
+  },
+  {
+    "sample_id": "S024-I08",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5479950050357729
+  },
+  {
+    "sample_id": "S024-I09",
+    "split": "calibration",
+    "subject_id": "S024",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5300379998516291
+  },
+  {
+    "sample_id": "S025-I01",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5228109948802739
+  },
+  {
+    "sample_id": "S025-I10",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6494539993582293
+  },
+  {
+    "sample_id": "S025-I02",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5545110034290701
+  },
+  {
+    "sample_id": "S025-I03",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6096040015108883
+  },
+  {
+    "sample_id": "S025-I04",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5929469916736707
+  },
+  {
+    "sample_id": "S025-I05",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.509193996549584
+  },
+  {
+    "sample_id": "S025-I06",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5092720093671232
+  },
+  {
+    "sample_id": "S025-I07",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.49694100744090974
+  },
+  {
+    "sample_id": "S025-I08",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5298280011629686
+  },
+  {
+    "sample_id": "S025-I09",
+    "split": "test",
+    "subject_id": "S025",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5315669986885041
+  },
+  {
+    "sample_id": "S026-I01",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5025030113756657
+  },
+  {
+    "sample_id": "S026-I10",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5304290098138154
+  },
+  {
+    "sample_id": "S026-I02",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5090110062155873
+  },
+  {
+    "sample_id": "S026-I03",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5306380044203252
+  },
+  {
+    "sample_id": "S026-I04",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5509299953700975
+  },
+  {
+    "sample_id": "S026-I05",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5470030009746552
+  },
+  {
+    "sample_id": "S026-I06",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5095840024296194
+  },
+  {
+    "sample_id": "S026-I07",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.488477002363652
+  },
+  {
+    "sample_id": "S026-I08",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5143290036357939
+  },
+  {
+    "sample_id": "S026-I09",
+    "split": "calibration",
+    "subject_id": "S026",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5398939974838868
+  },
+  {
+    "sample_id": "S027-I01",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5666100041707978
+  },
+  {
+    "sample_id": "S027-I10",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.513716004206799
+  },
+  {
+    "sample_id": "S027-I02",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5440020031528547
+  },
+  {
+    "sample_id": "S027-I03",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5805979890283197
+  },
+  {
+    "sample_id": "S027-I04",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5988319899188355
+  },
+  {
+    "sample_id": "S027-I05",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5512549978448078
+  },
+  {
+    "sample_id": "S027-I06",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5049769970355555
+  },
+  {
+    "sample_id": "S027-I07",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5659989983541891
+  },
+  {
+    "sample_id": "S027-I08",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5607909988611937
+  },
+  {
+    "sample_id": "S027-I09",
+    "split": "calibration",
+    "subject_id": "S027",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5447370058391243
+  },
+  {
+    "sample_id": "S028-I01",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5135870014782995
+  },
+  {
+    "sample_id": "S028-I10",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5532649956876412
+  },
+  {
+    "sample_id": "S028-I02",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5427370051620528
+  },
+  {
+    "sample_id": "S028-I03",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5162529996596277
+  },
+  {
+    "sample_id": "S028-I04",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 5.121146998135373
+  },
+  {
+    "sample_id": "S028-I05",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6249459984246641
+  },
+  {
+    "sample_id": "S028-I06",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6146490050014108
+  },
+  {
+    "sample_id": "S028-I07",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6333299970719963
+  },
+  {
+    "sample_id": "S028-I08",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5451330071082339
+  },
+  {
+    "sample_id": "S028-I09",
+    "split": "test",
+    "subject_id": "S028",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5484010034706444
+  },
+  {
+    "sample_id": "S029-I01",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5588019994320348
+  },
+  {
+    "sample_id": "S029-I10",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5703239876311272
+  },
+  {
+    "sample_id": "S029-I02",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.542303008842282
+  },
+  {
+    "sample_id": "S029-I03",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.56412500271108
+  },
+  {
+    "sample_id": "S029-I04",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5611700034933165
+  },
+  {
+    "sample_id": "S029-I05",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.8331290009664372
+  },
+  {
+    "sample_id": "S029-I06",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5206640053074807
+  },
+  {
+    "sample_id": "S029-I07",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5425460112746805
+  },
+  {
+    "sample_id": "S029-I08",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.564334011869505
+  },
+  {
+    "sample_id": "S029-I09",
+    "split": "calibration",
+    "subject_id": "S029",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5382849922170863
+  },
+  {
+    "sample_id": "S003-I01",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5540540005313233
+  },
+  {
+    "sample_id": "S003-I10",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5585140024777502
+  },
+  {
+    "sample_id": "S003-I02",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6008570053381845
+  },
+  {
+    "sample_id": "S003-I03",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6077839934732765
+  },
+  {
+    "sample_id": "S003-I04",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.601509993430227
+  },
+  {
+    "sample_id": "S003-I05",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.931065995246172
+  },
+  {
+    "sample_id": "S003-I06",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7734370010439306
+  },
+  {
+    "sample_id": "S003-I07",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7368079968728125
+  },
+  {
+    "sample_id": "S003-I08",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6634980090893805
+  },
+  {
+    "sample_id": "S003-I09",
+    "split": "test",
+    "subject_id": "S003",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5178449937375262
+  },
+  {
+    "sample_id": "S030-I01",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5407330027082935
+  },
+  {
+    "sample_id": "S030-I10",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5472089978866279
+  },
+  {
+    "sample_id": "S030-I02",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6322979897959158
+  },
+  {
+    "sample_id": "S030-I03",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6195589958224446
+  },
+  {
+    "sample_id": "S030-I04",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5908220045967028
+  },
+  {
+    "sample_id": "S030-I05",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5712480051442981
+  },
+  {
+    "sample_id": "S030-I06",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5462920089485124
+  },
+  {
+    "sample_id": "S030-I07",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5818019999423996
+  },
+  {
+    "sample_id": "S030-I08",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5493350035976619
+  },
+  {
+    "sample_id": "S030-I09",
+    "split": "test",
+    "subject_id": "S030",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5490909970831126
+  },
+  {
+    "sample_id": "S031-I01",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5493920034496114
+  },
+  {
+    "sample_id": "S031-I10",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5793059972347692
+  },
+  {
+    "sample_id": "S031-I02",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.8544090087525547
+  },
+  {
+    "sample_id": "S031-I03",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 6.586632996913977
+  },
+  {
+    "sample_id": "S031-I04",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6336919905152172
+  },
+  {
+    "sample_id": "S031-I05",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7018549949862063
+  },
+  {
+    "sample_id": "S031-I06",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5683700001100078
+  },
+  {
+    "sample_id": "S031-I07",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.568363000638783
+  },
+  {
+    "sample_id": "S031-I08",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5205060006119311
+  },
+  {
+    "sample_id": "S031-I09",
+    "split": "test",
+    "subject_id": "S031",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5011500034015626
+  },
+  {
+    "sample_id": "S032-I01",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5272150010569021
+  },
+  {
+    "sample_id": "S032-I10",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5464930000016466
+  },
+  {
+    "sample_id": "S032-I02",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 5.3788149962201715
+  },
+  {
+    "sample_id": "S032-I03",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6045140034984797
+  },
+  {
+    "sample_id": "S032-I04",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.7011289999354631
+  },
+  {
+    "sample_id": "S032-I05",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6169840053189546
+  },
+  {
+    "sample_id": "S032-I06",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5663390038534999
+  },
+  {
+    "sample_id": "S032-I07",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5479159881360829
+  },
+  {
+    "sample_id": "S032-I08",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5911970074521378
+  },
+  {
+    "sample_id": "S032-I09",
+    "split": "test",
+    "subject_id": "S032",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6689839938189834
+  },
+  {
+    "sample_id": "S033-I01",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6963799969526008
+  },
+  {
+    "sample_id": "S033-I10",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5383640091167763
+  },
+  {
+    "sample_id": "S033-I02",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5802769883302972
+  },
+  {
+    "sample_id": "S033-I03",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5550240020966157
+  },
+  {
+    "sample_id": "S033-I04",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5663579941028729
+  },
+  {
+    "sample_id": "S033-I05",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5404070107033476
+  },
+  {
+    "sample_id": "S033-I06",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5300819902913645
+  },
+  {
+    "sample_id": "S033-I07",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6032020028214902
+  },
+  {
+    "sample_id": "S033-I08",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5754750018240884
+  },
+  {
+    "sample_id": "S033-I09",
+    "split": "test",
+    "subject_id": "S033",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5846659914823249
+  },
+  {
+    "sample_id": "S034-I01",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5084660078864545
+  },
+  {
+    "sample_id": "S034-I10",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5243389896349981
+  },
+  {
+    "sample_id": "S034-I02",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6279289955273271
+  },
+  {
+    "sample_id": "S034-I03",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5531990027520806
+  },
+  {
+    "sample_id": "S034-I04",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5325759993866086
+  },
+  {
+    "sample_id": "S034-I05",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5200270097702742
+  },
+  {
+    "sample_id": "S034-I06",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 4.688208995503373
+  },
+  {
+    "sample_id": "S034-I07",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5447000003186986
+  },
+  {
+    "sample_id": "S034-I08",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5172060045879334
+  },
+  {
+    "sample_id": "S034-I09",
+    "split": "calibration",
+    "subject_id": "S034",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5060770054114982
+  },
+  {
+    "sample_id": "S035-I01",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5237150035100058
+  },
+  {
+    "sample_id": "S035-I10",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5397079949034378
+  },
+  {
+    "sample_id": "S035-I02",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5415109917521477
+  },
+  {
+    "sample_id": "S035-I03",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5347050027921796
+  },
+  {
+    "sample_id": "S035-I04",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5858799995621666
+  },
+  {
+    "sample_id": "S035-I05",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6022320012561977
+  },
+  {
+    "sample_id": "S035-I06",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 6.122753999079578
+  },
+  {
+    "sample_id": "S035-I07",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "PASS",
+    "reason": null,
+    "single_face_detected": true,
+    "detection_feature_ms": 5.439985994598828
+  },
+  {
+    "sample_id": "S035-I08",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6102490006014705
+  },
+  {
+    "sample_id": "S035-I09",
+    "split": "test",
+    "subject_id": "S035",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5432670004665852
+  },
+  {
+    "sample_id": "S036-I01",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5812680028611794
+  },
+  {
+    "sample_id": "S036-I10",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5427889991551638
+  },
+  {
+    "sample_id": "S036-I02",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5525370070245117
+  },
+  {
+    "sample_id": "S036-I03",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5668520025210455
+  },
+  {
+    "sample_id": "S036-I04",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5420309898909181
+  },
+  {
+    "sample_id": "S036-I05",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5267849919619039
+  },
+  {
+    "sample_id": "S036-I06",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.541928005986847
+  },
+  {
+    "sample_id": "S036-I07",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5379459907999262
+  },
+  {
+    "sample_id": "S036-I08",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5509470065589994
+  },
+  {
+    "sample_id": "S036-I09",
+    "split": "calibration",
+    "subject_id": "S036",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5773239972768351
+  },
+  {
+    "sample_id": "S037-I01",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5402309907367453
+  },
+  {
+    "sample_id": "S037-I10",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 1.0902139911195263
+  },
+  {
+    "sample_id": "S037-I02",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6418030097847804
+  },
+  {
+    "sample_id": "S037-I03",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5782340012956411
+  },
+  {
+    "sample_id": "S037-I04",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5634319968521595
+  },
+  {
+    "sample_id": "S037-I05",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5575419927481562
+  },
+  {
+    "sample_id": "S037-I06",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5518799880519509
+  },
+  {
+    "sample_id": "S037-I07",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5238180019659922
+  },
+  {
+    "sample_id": "S037-I08",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5635239940602332
+  },
+  {
+    "sample_id": "S037-I09",
+    "split": "test",
+    "subject_id": "S037",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5695330037269741
+  },
+  {
+    "sample_id": "S038-I01",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5290440021781251
+  },
+  {
+    "sample_id": "S038-I10",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6043870089342818
+  },
+  {
+    "sample_id": "S038-I02",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5521990096895024
+  },
+  {
+    "sample_id": "S038-I03",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5765989917563275
+  },
+  {
+    "sample_id": "S038-I04",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5443900008685887
+  },
+  {
+    "sample_id": "S038-I05",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5664569907821715
+  },
+  {
+    "sample_id": "S038-I06",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5622460012091324
+  },
+  {
+    "sample_id": "S038-I07",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5254459974821657
+  },
+  {
+    "sample_id": "S038-I08",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5591650115093216
+  },
+  {
+    "sample_id": "S038-I09",
+    "split": "calibration",
+    "subject_id": "S038",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.579687999561429
+  },
+  {
+    "sample_id": "S039-I01",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6697970093227923
+  },
+  {
+    "sample_id": "S039-I10",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6591479905182496
+  },
+  {
+    "sample_id": "S039-I02",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6939180020708591
+  },
+  {
+    "sample_id": "S039-I03",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5927849997533485
+  },
+  {
+    "sample_id": "S039-I04",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5672330007655546
+  },
+  {
+    "sample_id": "S039-I05",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5540909914998338
+  },
+  {
+    "sample_id": "S039-I06",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5448880110634491
+  },
+  {
+    "sample_id": "S039-I07",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5367999983718619
+  },
+  {
+    "sample_id": "S039-I08",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5555749958148226
+  },
+  {
+    "sample_id": "S039-I09",
+    "split": "calibration",
+    "subject_id": "S039",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5572869995376095
+  },
+  {
+    "sample_id": "S004-I01",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5098289984744042
+  },
+  {
+    "sample_id": "S004-I10",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5391099984990433
+  },
+  {
+    "sample_id": "S004-I02",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5531789938686416
+  },
+  {
+    "sample_id": "S004-I03",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.527506010257639
+  },
+  {
+    "sample_id": "S004-I04",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5431489989859983
+  },
+  {
+    "sample_id": "S004-I05",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5555479874601588
+  },
+  {
+    "sample_id": "S004-I06",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5326109967427328
+  },
+  {
+    "sample_id": "S004-I07",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5613499961327761
+  },
+  {
+    "sample_id": "S004-I08",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5405150004662573
+  },
+  {
+    "sample_id": "S004-I09",
+    "split": "test",
+    "subject_id": "S004",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5934200016781688
+  },
+  {
+    "sample_id": "S040-I01",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5488599999807775
+  },
+  {
+    "sample_id": "S040-I10",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5652269901474938
+  },
+  {
+    "sample_id": "S040-I02",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5923810094827786
+  },
+  {
+    "sample_id": "S040-I03",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5262660124571994
+  },
+  {
+    "sample_id": "S040-I04",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5619910079985857
+  },
+  {
+    "sample_id": "S040-I05",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6104380008764565
+  },
+  {
+    "sample_id": "S040-I06",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5314209993230179
+  },
+  {
+    "sample_id": "S040-I07",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5797869962407276
+  },
+  {
+    "sample_id": "S040-I08",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5270690016914159
+  },
+  {
+    "sample_id": "S040-I09",
+    "split": "calibration",
+    "subject_id": "S040",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5590249929809943
+  },
+  {
+    "sample_id": "S005-I01",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5458210071083158
+  },
+  {
+    "sample_id": "S005-I10",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5280580080579966
+  },
+  {
+    "sample_id": "S005-I02",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5309730040607974
+  },
+  {
+    "sample_id": "S005-I03",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.533543003257364
+  },
+  {
+    "sample_id": "S005-I04",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5363910022424534
+  },
+  {
+    "sample_id": "S005-I05",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.49774600483942777
+  },
+  {
+    "sample_id": "S005-I06",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5371769948396832
+  },
+  {
+    "sample_id": "S005-I07",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5376049957703799
+  },
+  {
+    "sample_id": "S005-I08",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5343439988791943
+  },
+  {
+    "sample_id": "S005-I09",
+    "split": "calibration",
+    "subject_id": "S005",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5693200073437765
+  },
+  {
+    "sample_id": "S006-I01",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5865350103704259
+  },
+  {
+    "sample_id": "S006-I10",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5659320013364777
+  },
+  {
+    "sample_id": "S006-I02",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5786959955003113
+  },
+  {
+    "sample_id": "S006-I03",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5718000029446557
+  },
+  {
+    "sample_id": "S006-I04",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5844600091222674
+  },
+  {
+    "sample_id": "S006-I05",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5884659913135692
+  },
+  {
+    "sample_id": "S006-I06",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.695597002049908
+  },
+  {
+    "sample_id": "S006-I07",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.53695599490311
+  },
+  {
+    "sample_id": "S006-I08",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5063839926151559
+  },
+  {
+    "sample_id": "S006-I09",
+    "split": "calibration",
+    "subject_id": "S006",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5060469993622974
+  },
+  {
+    "sample_id": "S007-I01",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5372920131776482
+  },
+  {
+    "sample_id": "S007-I10",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5718960019294173
+  },
+  {
+    "sample_id": "S007-I02",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5421709938673303
+  },
+  {
+    "sample_id": "S007-I03",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5295839946484193
+  },
+  {
+    "sample_id": "S007-I04",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5488530005095527
+  },
+  {
+    "sample_id": "S007-I05",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5471289914567024
+  },
+  {
+    "sample_id": "S007-I06",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.543162997928448
+  },
+  {
+    "sample_id": "S007-I07",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.8766070095589384
+  },
+  {
+    "sample_id": "S007-I08",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6008920026943088
+  },
+  {
+    "sample_id": "S007-I09",
+    "split": "calibration",
+    "subject_id": "S007",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.581979998969473
+  },
+  {
+    "sample_id": "S008-I01",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5503410066012293
+  },
+  {
+    "sample_id": "S008-I10",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5427959986263886
+  },
+  {
+    "sample_id": "S008-I02",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.544373004231602
+  },
+  {
+    "sample_id": "S008-I03",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5095020023873076
+  },
+  {
+    "sample_id": "S008-I04",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.6280499947024509
+  },
+  {
+    "sample_id": "S008-I05",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5555009993258864
+  },
+  {
+    "sample_id": "S008-I06",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5394390027504414
+  },
+  {
+    "sample_id": "S008-I07",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5605469923466444
+  },
+  {
+    "sample_id": "S008-I08",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5811430019093677
+  },
+  {
+    "sample_id": "S008-I09",
+    "split": "test",
+    "subject_id": "S008",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5624269979307428
+  },
+  {
+    "sample_id": "S009-I01",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5052480119047686
+  },
+  {
+    "sample_id": "S009-I10",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5122400034451857
+  },
+  {
+    "sample_id": "S009-I02",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.4980789963155985
+  },
+  {
+    "sample_id": "S009-I03",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.49071700777858496
+  },
+  {
+    "sample_id": "S009-I04",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5305200029397383
+  },
+  {
+    "sample_id": "S009-I05",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5615260015474632
+  },
+  {
+    "sample_id": "S009-I06",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5499810067703947
+  },
+  {
+    "sample_id": "S009-I07",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5823430110467598
+  },
+  {
+    "sample_id": "S009-I08",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5875339993508533
+  },
+  {
+    "sample_id": "S009-I09",
+    "split": "calibration",
+    "subject_id": "S009",
+    "quality": "FAIL",
+    "reason": "FACE_SIZE_OR_CROP",
+    "single_face_detected": true,
+    "detection_feature_ms": 0.5902939883526415
+  }
+]

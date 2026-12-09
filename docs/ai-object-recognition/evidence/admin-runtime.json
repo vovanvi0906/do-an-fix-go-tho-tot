@@ -1,0 +1,23 @@
+{
+  "kind": "REAL_CATALOG_SYNC_AND_MODEL_STATUS_NO_DB_WRITE",
+  "sync": {
+    "status": "synced",
+    "version": "cdcdf23c6840",
+    "categoryCount": 6,
+    "targetCount": 70
+  },
+  "status": {
+    "status": "online",
+    "models": {
+      "clip": true,
+      "yoloClassifier": true
+    },
+    "catalog": {
+      "source": "backend",
+      "version": "cdcdf23c6840",
+      "updatedAt": 1796390710.503546,
+      "targetCount": 70,
+      "visualTargetCount": 66
+    }
+  }
+}

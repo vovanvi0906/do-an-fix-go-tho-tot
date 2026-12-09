@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 59914.33it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "clip": {
+    "positiveImages": 180,
+    "oodImages": 50,
+    "top1TargetHitRate": 0.5333333333333333,
+    "top3TargetHitRate": 0.6055555555555555,
+    "oodFalseAcceptanceRate": 0.14,
+    "meanWallLatencyMs": 67.77387403040927
+  },
+  "yolo": {
+    "positiveImages": 180,
+    "oodImages": 50,
+    "top1TargetHitRate": 0.8055555555555556,
+    "top3TargetHitRate": 0.8222222222222222,
+    "oodFalseAcceptanceRate": 0.06,
+    "meanWallLatencyMs": 45.64569281302165
+  }
+}

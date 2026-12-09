@@ -1,0 +1,3105 @@
+[
+  {
+    "targetId": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+    "nameVi": "Máy nước uống nóng lạnh",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.5,
+      "rawTop3": 1.0,
+      "top1": 0.5,
+      "top3": 0.5,
+      "correctTargetAvailability": 0.5,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.5,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.5,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 66.35600230365526,
+      "latencyP95Ms": 66.4538444558275
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=50.00%, yêu cầu 85.00%.",
+      "top3=50.00%, yêu cầu 95.00%.",
+      "positiveCoverage=50.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+    "nameVi": "Hàng rào cây / Bồn hoa / Vườn rau",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 2,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+    "nameVi": "Khu vực bếp / Thiết bị bếp bên ngoài",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 1,
+      "calibration": 2,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 0.3333333333333333,
+      "rawTop3": 0.3333333333333333,
+      "top1": 0.3333333333333333,
+      "top3": 0.3333333333333333,
+      "correctTargetAvailability": 0.3333333333333333,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.3333333333333333,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.508552486581415,
+      "latencyP95Ms": 63.61210715549532
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "top1=33.33%, yêu cầu 85.00%.",
+      "top3=33.33%, yêu cầu 95.00%.",
+      "positiveCoverage=33.33%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+    "nameVi": "Máy sấy quần áo",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 0.6666666666666666,
+      "rawTop3": 1.0,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 0.6666666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.3333333333333333,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 57.85395367032228,
+      "latencyP95Ms": 59.737522707049116
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=66.67%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+    "nameVi": "Nguồn điện / Adapter / Bộ nguồn",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.5,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.5,
+      "correctTargetAvailability": 0.5,
+      "autoSelectionPrecision": 0.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.5,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.5,
+      "falseAutoSelectionRate": 1.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 62.93450561740125,
+      "latencyP95Ms": 63.382295671423584
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=50.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=0.00%, yêu cầu 95.00%.",
+      "positiveCoverage=50.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+    "nameVi": "Công tắc thông minh / Relay",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+    "nameVi": "Ổ cắm thông minh / Hẹn giờ",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+    "nameVi": "Sofa / Nệm / Thảm / Rèm",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 29,
+      "calibration": 2,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 0.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 58.70584802263087,
+      "latencyP95Ms": 59.02327171728151
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "2f246a0e-3617-4083-83da-2713460741cb",
+    "nameVi": "Đèn ngoài trời / Sân vườn",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+    "nameVi": "Điện cửa cuốn / Cổng tự động",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "31a46f93-b19d-46e0-89ec-de97705944e4",
+    "nameVi": "Máy lọc không khí / Máy hút ẩm",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 64.44383250588241,
+      "latencyP95Ms": 64.44383250588241
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "32acffd8-6255-49b1-8035-eb34a5dff180",
+    "nameVi": "Thảm cỏ / Bãi cỏ",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+    "nameVi": "Văn phòng / Cửa hàng",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 59.44647721803954,
+      "latencyP95Ms": 59.44647721803954
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+    "nameVi": "Bộ sạc xe điện / Ổ cắm sạc",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 0.6666666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 64.41240711137652,
+      "latencyP95Ms": 65.4380720089345
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=66.67%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+    "nameVi": "Dây điện / Cáp điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 13,
+    "counts": {
+      "reference": 3,
+      "calibration": 0,
+      "test": 5
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 5,
+      "oodImages": 0,
+      "rawTop1": 0.4,
+      "rawTop3": 1.0,
+      "top1": 0.4,
+      "top3": 0.6,
+      "correctTargetAvailability": 0.6,
+      "autoSelectionPrecision": 0.6666666666666666,
+      "autoSelectedImages": 3,
+      "positiveCoverage": 0.6,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.6,
+      "falseAutoSelectionRate": 0.3333333333333333,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 59.753223083680496,
+      "latencyP95Ms": 63.62290309043601
+    },
+    "blockers": [
+      "Chỉ 5/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=40.00%, yêu cầu 85.00%.",
+      "top3=60.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=60.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+    "nameVi": "Phễu thoát sàn / Khu vực phòng tắm",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 67.88092849698539,
+      "latencyP95Ms": 67.88092849698539
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+    "nameVi": "Máy lạnh / Điều hòa",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 17,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "42c03e7a-0da1-446a-ae1e-db7783716016",
+    "nameVi": "Máy hút mùi",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+    "nameVi": "Máy rửa chén / Máy rửa bát",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 12,
+      "calibration": 2,
+      "test": 10
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 10,
+      "oodImages": 0,
+      "rawTop1": 0.8,
+      "rawTop3": 0.9,
+      "top1": 0.8,
+      "top3": 0.8,
+      "correctTargetAvailability": 0.8,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 8,
+      "positiveCoverage": 0.8,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.7,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 60.58360342370482,
+      "latencyP95Ms": 74.80170332940662
+    },
+    "blockers": [
+      "Chỉ 10/30 positive test theo gate đã đề xuất.",
+      "top1=80.00%, yêu cầu 85.00%.",
+      "top3=80.00%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+    "nameVi": "Tủ điện / Bảng điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+    "nameVi": "Bồn nước / Máy bơm / Phao nước",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 12,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "481e60aa-a20b-466e-8ae0-c581284e67ee",
+    "nameVi": "Hệ thống điện toàn nhà",
+    "recognitionKind": "NON_VISUAL",
+    "serviceCount": 13,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "MANUAL_ONLY",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Target phi thị giác theo audit DB; giữ chọn thủ công."
+    ],
+    "nextStep": "Manual picker."
+  },
+  {
+    "targetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+    "nameVi": "Aptomat / CB / MCB",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 56.19279635074135,
+      "latencyP95Ms": 56.19279635074135
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+    "nameVi": "Quạt trần / Quạt treo tường",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 69.61159640923142,
+      "latencyP95Ms": 69.61159640923142
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+    "nameVi": "Lavabo / Chậu rửa / Bồn rửa",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 0.5,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": 0.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.5,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.5,
+      "falseAutoSelectionRate": 1.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 65.6117585094762,
+      "latencyP95Ms": 69.38009586010594
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=0.00%, yêu cầu 95.00%.",
+      "positiveCoverage=50.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+    "nameVi": "Vòi nước / Vòi sen",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 59.97419937921222,
+      "latencyP95Ms": 60.396452380518895
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+    "nameVi": "Tủ lạnh / Tủ lạnh side-by-side",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 16,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.05197940208018,
+      "latencyP95Ms": 59.15657999867108
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "53a59ef2-9ffe-4206-940f-bc364951b917",
+    "nameVi": "Kiểm tra / Khảo sát sự cố điện",
+    "recognitionKind": "NON_VISUAL",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "MANUAL_ONLY",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Target phi thị giác theo audit DB; giữ chọn thủ công."
+    ],
+    "nextStep": "Manual picker."
+  },
+  {
+    "targetId": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+    "nameVi": "Cảm biến / Thiết bị tự động",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 0.3333333333333333,
+      "rawTop3": 0.6666666666666666,
+      "top1": 0.3333333333333333,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 0.3333333333333333,
+      "autoSelectedImages": 3,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.6666666666666666,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 57.295861007231814,
+      "latencyP95Ms": 59.4200340471515
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=33.33%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=33.33%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+    "nameVi": "Hộp nối điện / Hộp kỹ thuật",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 0.5,
+      "top1": 0.0,
+      "top3": 0.5,
+      "correctTargetAvailability": 0.5,
+      "autoSelectionPrecision": 0.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.5,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.5,
+      "falseAutoSelectionRate": 1.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 56.74871264948576,
+      "latencyP95Ms": 57.12335340233819
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=50.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=0.00%, yêu cầu 95.00%.",
+      "positiveCoverage=50.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+    "nameVi": "Tủ đông / Tủ mát",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 12,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+    "nameVi": "Nhà vệ sinh / Phòng tắm",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 3,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.6666666666666666,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 56.94472155624276,
+      "latencyP95Ms": 61.60143051852679
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+    "nameVi": "Nồi cơm điện / Nồi áp suất điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 8,
+      "calibration": 2,
+      "test": 15
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 15,
+      "oodImages": 0,
+      "rawTop1": 0.9333333333333333,
+      "rawTop3": 1.0,
+      "top1": 0.8666666666666667,
+      "top3": 0.8666666666666667,
+      "correctTargetAvailability": 0.8666666666666667,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 13,
+      "positiveCoverage": 0.8666666666666667,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.7333333333333333,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 56.96816775198387,
+      "latencyP95Ms": 57.81457530477686
+    },
+    "blockers": [
+      "Chỉ 15/30 positive test theo gate đã đề xuất.",
+      "top3=86.67%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Text pretrained có tín hiệu khả thi; bổ sung test/subtype và OOD địa phương trước tích hợp."
+  },
+  {
+    "targetId": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+    "nameVi": "Đèn trang trí / Đèn chùm",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+    "nameVi": "Điện mặt trời / Inverter",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+    "nameVi": "Bồn cầu / Két nước",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+    "nameVi": "Bếp từ / Bếp hồng ngoại",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 54.708535834732984,
+      "latencyP95Ms": 54.9003001848986
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+    "nameVi": "Máy xay / Máy ép / Máy đánh trứng",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+    "nameVi": "Máy lọc nước RO / Nano",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 64.4361481494603,
+      "latencyP95Ms": 64.4361481494603
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+    "nameVi": "Bếp gas / Bếp gas âm",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 14,
+      "calibration": 3,
+      "test": 12
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 12,
+      "oodImages": 0,
+      "rawTop1": 0.4166666666666667,
+      "rawTop3": 0.75,
+      "top1": 0.0,
+      "top3": 0.08333333333333333,
+      "correctTargetAvailability": 0.08333333333333333,
+      "autoSelectionPrecision": 0.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.08333333333333333,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.08333333333333333,
+      "falseAutoSelectionRate": 1.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 56.00671889296195,
+      "latencyP95Ms": 61.80007021648038
+    },
+    "blockers": [
+      "Chỉ 12/30 positive test theo gate đã đề xuất.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=8.33%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=0.00%, yêu cầu 95.00%.",
+      "positiveCoverage=8.33%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+    "nameVi": "Bình nóng lạnh điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.5,
+      "rawTop3": 0.5,
+      "top1": 0.5,
+      "top3": 0.5,
+      "correctTargetAvailability": 0.5,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.5,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.5,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 73.83701661698676,
+      "latencyP95Ms": 83.15394396728759
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=50.00%, yêu cầu 85.00%.",
+      "top3=50.00%, yêu cầu 95.00%.",
+      "positiveCoverage=50.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+    "nameVi": "Máy làm mát / Quạt điều hòa",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.5,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 64.78722960552356,
+      "latencyP95Ms": 66.03856485987005
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+    "nameVi": "Đèn sự cố / Đèn thoát hiểm",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 63.09311948522615,
+      "latencyP95Ms": 63.09311948522615
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+    "nameVi": "Cửa kính / Cửa sổ / Ban công",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 22,
+      "calibration": 6,
+      "test": 17
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 17,
+      "oodImages": 0,
+      "rawTop1": 0.8823529411764706,
+      "rawTop3": 1.0,
+      "top1": 0.29411764705882354,
+      "top3": 0.29411764705882354,
+      "correctTargetAvailability": 0.29411764705882354,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 5,
+      "positiveCoverage": 0.29411764705882354,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.122036725227886,
+      "latencyP95Ms": 64.47847309173085
+    },
+    "blockers": [
+      "Chỉ 17/30 positive test theo gate đã đề xuất.",
+      "top1=29.41%, yêu cầu 85.00%.",
+      "top3=29.41%, yêu cầu 95.00%.",
+      "positiveCoverage=29.41%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Text pretrained có tín hiệu khả thi; bổ sung test/subtype và OOD địa phương trước tích hợp."
+  },
+  {
+    "targetId": "93797cd8-e539-456e-a38f-f76316e84107",
+    "nameVi": "Thiết bị đo điện / Công tơ điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 1,
+      "calibration": 1,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 0.6666666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.6666666666666666,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 64.44673050039758,
+      "latencyP95Ms": 66.74286769800044
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=66.67%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+    "nameVi": "Thiết bị chống rò / Chống giật",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 0.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 65.80347479903139,
+      "latencyP95Ms": 65.80347479903139
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+    "nameVi": "Quạt thông gió / Quạt hút",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 62.89485015024963,
+      "latencyP95Ms": 62.89485015024963
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "9e70ad4f-39e3-44f9-90d6-cb70c8ce9fbe",
+    "nameVi": "Nguồn cấp cho thiết bị cố định",
+    "recognitionKind": "NON_VISUAL",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "MANUAL_ONLY",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Target phi thị giác theo audit DB; giữ chọn thủ công."
+    ],
+    "nextStep": "Manual picker."
+  },
+  {
+    "targetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+    "nameVi": "Bàn ủi / Bàn là hơi nước",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 7,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 1.0,
+      "top3": 1.0,
+      "correctTargetAvailability": 1.0,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.5,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 55.40692380745895,
+      "latencyP95Ms": 57.49800271587446
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+    "nameVi": "Lò nướng / Nồi chiên không dầu",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 11,
+      "calibration": 3,
+      "test": 7
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 7,
+      "oodImages": 0,
+      "rawTop1": 0.7142857142857143,
+      "rawTop3": 0.8571428571428571,
+      "top1": 0.42857142857142855,
+      "top3": 0.42857142857142855,
+      "correctTargetAvailability": 0.42857142857142855,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 3,
+      "positiveCoverage": 0.42857142857142855,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.2857142857142857,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.44645277829841,
+      "latencyP95Ms": 59.53128487453796
+    },
+    "blockers": [
+      "Chỉ 7/30 positive test theo gate đã đề xuất.",
+      "top1=42.86%, yêu cầu 85.00%.",
+      "top3=42.86%, yêu cầu 95.00%.",
+      "positiveCoverage=42.86%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+    "nameVi": "Quạt điện / Quạt đứng / Quạt bàn",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 4,
+      "calibration": 5,
+      "test": 9
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 9,
+      "oodImages": 0,
+      "rawTop1": 0.6666666666666666,
+      "rawTop3": 0.7777777777777778,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 0.8571428571428571,
+      "autoSelectedImages": 7,
+      "positiveCoverage": 0.7777777777777778,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.7777777777777778,
+      "falseAutoSelectionRate": 0.14285714285714285,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.43591435101795,
+      "latencyP95Ms": 62.777260007836354
+    },
+    "blockers": [
+      "Chỉ 9/30 positive test theo gate đã đề xuất.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=85.71%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+    "nameVi": "Tiếp địa / Chống sét",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+    "nameVi": "Máy hút bụi / Robot hút bụi",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 4,
+      "calibration": 5,
+      "test": 9
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 9,
+      "oodImages": 0,
+      "rawTop1": 0.6666666666666666,
+      "rawTop3": 0.7777777777777778,
+      "top1": 0.4444444444444444,
+      "top3": 0.4444444444444444,
+      "correctTargetAvailability": 0.4444444444444444,
+      "autoSelectionPrecision": 0.8,
+      "autoSelectedImages": 5,
+      "positiveCoverage": 0.5555555555555556,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.2222222222222222,
+      "falseAutoSelectionRate": 0.2,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 55.45695649278868,
+      "latencyP95Ms": 57.887913507875055
+    },
+    "blockers": [
+      "Chỉ 9/30 positive test theo gate đã đề xuất.",
+      "top1=44.44%, yêu cầu 85.00%.",
+      "top3=44.44%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=80.00%, yêu cầu 95.00%.",
+      "positiveCoverage=55.56%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+    "nameVi": "Bóng đèn / Đèn LED",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 18,
+      "calibration": 6,
+      "test": 11
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 11,
+      "oodImages": 0,
+      "rawTop1": 0.8181818181818182,
+      "rawTop3": 0.9090909090909091,
+      "top1": 0.7272727272727273,
+      "top3": 0.7272727272727273,
+      "correctTargetAvailability": 0.7272727272727273,
+      "autoSelectionPrecision": 0.8888888888888888,
+      "autoSelectedImages": 9,
+      "positiveCoverage": 0.8181818181818182,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.6363636363636364,
+      "falseAutoSelectionRate": 0.1111111111111111,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 57.24664870090055,
+      "latencyP95Ms": 64.14920208807729
+    },
+    "blockers": [
+      "Chỉ 11/30 positive test theo gate đã đề xuất.",
+      "top1=72.73%, yêu cầu 85.00%.",
+      "top3=72.73%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=88.89%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+    "nameVi": "Chuông cửa / Nút nhấn",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 0.3333333333333333,
+      "rawTop3": 0.3333333333333333,
+      "top1": 0.3333333333333333,
+      "top3": 0.3333333333333333,
+      "correctTargetAvailability": 0.3333333333333333,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 0.3333333333333333,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.3333333333333333,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 57.61965866097146,
+      "latencyP95Ms": 60.25288443714898
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=33.33%, yêu cầu 85.00%.",
+      "top3=33.33%, yêu cầu 95.00%.",
+      "positiveCoverage=33.33%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+    "nameVi": "Máy bơm nước – Phần điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+    "nameVi": "Lò vi sóng",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 58.17264701909153,
+      "latencyP95Ms": 58.17264701909153
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+    "nameVi": "Ổ cắm điện",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+    "nameVi": "Hệ thống tưới / Sân vườn tổng thể",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 12,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 0.6666666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 57.111083505636394,
+      "latencyP95Ms": 57.40619376010727
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=66.67%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "cc357a32-647e-4598-9c0c-86c6d62f2427",
+    "nameVi": "Hệ thống điện phòng",
+    "recognitionKind": "NON_VISUAL",
+    "serviceCount": 11,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "MANUAL_ONLY",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Target phi thị giác theo audit DB; giữ chọn thủ công."
+    ],
+    "nextStep": "Manual picker."
+  },
+  {
+    "targetId": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+    "nameVi": "Nhà ở / Căn hộ",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 2
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 2,
+      "oodImages": 0,
+      "rawTop1": 0.5,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": 0.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 61.08359321984204,
+      "latencyP95Ms": 62.54273801346749
+    },
+    "blockers": [
+      "Chỉ 2/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=0.00%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "d9924692-19d1-4185-9e35-b381953c42a3",
+    "nameVi": "Bể tự hoại / Hố ga / Cống thoát",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 0
+    },
+    "milestones": [
+      "ONTOLOGY_READY"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 0,
+      "oodImages": 0,
+      "rawTop1": null,
+      "rawTop3": null,
+      "top1": null,
+      "top3": null,
+      "correctTargetAvailability": null,
+      "autoSelectionPrecision": null,
+      "autoSelectedImages": 0,
+      "positiveCoverage": null,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": null,
+      "falseAutoSelectionRate": null,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": null,
+      "latencyMeanMs": null,
+      "latencyP95Ms": null
+    },
+    "blockers": [
+      "Chỉ 0/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=N/A, yêu cầu 85.00%.",
+      "top3=N/A, yêu cầu 95.00%.",
+      "autoSelectionPrecision=N/A, yêu cầu 95.00%.",
+      "positiveCoverage=N/A, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+    "nameVi": "Cây bóng mát / Cây lớn",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 18,
+      "calibration": 5,
+      "test": 8
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 8,
+      "oodImages": 0,
+      "rawTop1": 0.875,
+      "rawTop3": 1.0,
+      "top1": 0.75,
+      "top3": 0.75,
+      "correctTargetAvailability": 0.75,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 6,
+      "positiveCoverage": 0.75,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 56.43665631250173,
+      "latencyP95Ms": 60.49985436438278
+    },
+    "blockers": [
+      "Chỉ 8/30 positive test theo gate đã đề xuất.",
+      "top1=75.00%, yêu cầu 85.00%.",
+      "top3=75.00%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Text pretrained có tín hiệu khả thi; bổ sung test/subtype và OOD địa phương trước tích hợp."
+  },
+  {
+    "targetId": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+    "nameVi": "Máy giặt / Máy giặt sấy",
+    "recognitionKind": "YOLO_TRAINED",
+    "serviceCount": 19,
+    "counts": {
+      "reference": 0,
+      "calibration": 0,
+      "test": 1
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 1,
+      "oodImages": 0,
+      "rawTop1": 0.0,
+      "rawTop3": 1.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "correctTargetAvailability": 0.0,
+      "autoSelectionPrecision": 0.0,
+      "autoSelectedImages": 1,
+      "positiveCoverage": 1.0,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 1.0,
+      "falseAutoSelectionRate": 1.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 73.4192290037754,
+      "latencyP95Ms": 73.4192290037754
+    },
+    "blockers": [
+      "Chỉ 1/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=0.00%, yêu cầu 85.00%.",
+      "top3=0.00%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=0.00%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+    "nameVi": "Ổn áp / UPS / Bộ lưu điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 0,
+      "calibration": 1,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 0.6666666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 63.48373179761915,
+      "latencyP95Ms": 70.10370632217798
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có reference hợp lệ; text-only vẫn được thử nếu có test.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=66.67%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "ee850727-ccde-4173-8b16-41e7be8065ca",
+    "nameVi": "Sàn nhà / Tường / Trần / Nội thất",
+    "recognitionKind": "CONTEXT",
+    "serviceCount": 9,
+    "counts": {
+      "reference": 1,
+      "calibration": 0,
+      "test": 3
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 3,
+      "oodImages": 0,
+      "rawTop1": 0.6666666666666666,
+      "rawTop3": 1.0,
+      "top1": 0.6666666666666666,
+      "top3": 0.6666666666666666,
+      "correctTargetAvailability": 0.6666666666666666,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 2,
+      "positiveCoverage": 0.6666666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.09231421961966,
+      "latencyP95Ms": 60.28337702187451
+    },
+    "blockers": [
+      "Chỉ 3/30 positive test theo gate đã đề xuất.",
+      "Chưa có calibration riêng cho target; global gate chưa chứng minh được cho target này.",
+      "top1=66.67%, yêu cầu 85.00%.",
+      "top3=66.67%, yêu cầu 95.00%.",
+      "positiveCoverage=66.67%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Thu thập ảnh độc lập có quyền sử dụng; chưa có căn cứ chỉ định training."
+  },
+  {
+    "targetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "nameVi": "Đường ống cấp / thoát nước",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 12,
+    "counts": {
+      "reference": 4,
+      "calibration": 4,
+      "test": 7
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 7,
+      "oodImages": 0,
+      "rawTop1": 0.8571428571428571,
+      "rawTop3": 1.0,
+      "top1": 0.42857142857142855,
+      "top3": 0.5714285714285714,
+      "correctTargetAvailability": 0.5714285714285714,
+      "autoSelectionPrecision": 0.75,
+      "autoSelectedImages": 4,
+      "positiveCoverage": 0.5714285714285714,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.14285714285714285,
+      "falseAutoSelectionRate": 0.25,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.580391911423895,
+      "latencyP95Ms": 59.91340068576392
+    },
+    "blockers": [
+      "Chỉ 7/30 positive test theo gate đã đề xuất.",
+      "top1=42.86%, yêu cầu 85.00%.",
+      "top3=57.14%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=75.00%, yêu cầu 95.00%.",
+      "positiveCoverage=57.14%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Text pretrained có tín hiệu khả thi; bổ sung test/subtype và OOD địa phương trước tích hợp."
+  },
+  {
+    "targetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+    "nameVi": "Công tắc điện",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 14,
+      "calibration": 6,
+      "test": 13
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 13,
+      "oodImages": 0,
+      "rawTop1": 0.7692307692307693,
+      "rawTop3": 1.0,
+      "top1": 0.6153846153846154,
+      "top3": 0.6153846153846154,
+      "correctTargetAvailability": 0.6153846153846154,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 8,
+      "positiveCoverage": 0.6153846153846154,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.6153846153846154,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 57.80246822129846,
+      "latencyP95Ms": 66.93666226528278
+    },
+    "blockers": [
+      "Chỉ 13/30 positive test theo gate đã đề xuất.",
+      "top1=61.54%, yêu cầu 85.00%.",
+      "top3=61.54%, yêu cầu 95.00%.",
+      "positiveCoverage=61.54%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+    "nameVi": "Máy pha cà phê / Ấm siêu tốc",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 8,
+    "counts": {
+      "reference": 18,
+      "calibration": 6,
+      "test": 12
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 12,
+      "oodImages": 0,
+      "rawTop1": 0.8333333333333334,
+      "rawTop3": 1.0,
+      "top1": 0.75,
+      "top3": 0.9166666666666666,
+      "correctTargetAvailability": 0.9166666666666666,
+      "autoSelectionPrecision": 0.8181818181818182,
+      "autoSelectedImages": 11,
+      "positiveCoverage": 0.9166666666666666,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.6666666666666666,
+      "falseAutoSelectionRate": 0.18181818181818182,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 58.33066118248099,
+      "latencyP95Ms": 69.24381202055275
+    },
+    "blockers": [
+      "Chỉ 12/30 positive test theo gate đã đề xuất.",
+      "top1=75.00%, yêu cầu 85.00%.",
+      "top3=91.67%, yêu cầu 95.00%.",
+      "autoSelectionPrecision=81.82%, yêu cầu 95.00%."
+    ],
+    "nextStep": "Rà soát lỗi identity/subtype và ảnh khách hàng; thử reference hợp lệ hoặc classification pilot ở run mới sau khi đủ dữ liệu. Chưa chứng minh cần bounding box."
+  },
+  {
+    "targetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+    "nameVi": "Cây cảnh / Chậu cây",
+    "recognitionKind": "UNTRAINED_OBJECT",
+    "serviceCount": 10,
+    "counts": {
+      "reference": 22,
+      "calibration": 5,
+      "test": 17
+    },
+    "milestones": [
+      "ONTOLOGY_READY",
+      "REFERENCES_READY",
+      "CALIBRATION_READY",
+      "EVALUATED"
+    ],
+    "status": "INSUFFICIENT_EVIDENCE",
+    "selectedCandidateMetrics": {
+      "positiveImages": 17,
+      "oodImages": 0,
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "top1": 0.5294117647058824,
+      "top3": 0.5294117647058824,
+      "correctTargetAvailability": 0.5294117647058824,
+      "autoSelectionPrecision": 1.0,
+      "autoSelectedImages": 9,
+      "positiveCoverage": 0.5294117647058824,
+      "unknownRejection": null,
+      "oodFpr": null,
+      "falseSuggestionPrimaryImageRate": 0.0,
+      "falseAutoSelectionRate": 0.0,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 56.08585007183825,
+      "latencyP95Ms": 58.19291906263374
+    },
+    "blockers": [
+      "Chỉ 17/30 positive test theo gate đã đề xuất.",
+      "top1=52.94%, yêu cầu 85.00%.",
+      "top3=52.94%, yêu cầu 95.00%.",
+      "positiveCoverage=52.94%, yêu cầu 70.00%."
+    ],
+    "nextStep": "Text pretrained có tín hiệu khả thi; bổ sung test/subtype và OOD địa phương trước tích hợp."
+  }
+]

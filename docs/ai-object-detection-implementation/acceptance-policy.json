@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "perClassMinimum": {
+    "precision": 0.85,
+    "recall": 0.8,
+    "mAP50": 0.85,
+    "mAP50_95": 0.6
+  },
+  "validationSelectedThreshold": null,
+  "imageSize": 640,
+  "negativeAcceptanceRequired": true,
+  "businessMappingAcceptanceRequired": true,
+  "validationSelectedModelSha256": null,
+  "businessMappingAcceptanceVerified": false,
+  "minimumTestNegatives": 20,
+  "maximumFalsePositiveImageRate": 0.05
+}

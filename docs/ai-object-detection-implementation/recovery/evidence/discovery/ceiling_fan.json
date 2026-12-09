@@ -1,0 +1,52 @@
+{
+  "className": "ceiling_fan",
+  "query": "ceiling fan",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Ceiling fan",
+      "url": "https://universe.roboflow.com/myballonproject/ceiling-fan-txfru",
+      "type": "object-detection",
+      "classes": [
+        "LED ceiling-fan",
+        "NonLED ceiling-fan",
+        "ceiling-fan"
+      ],
+      "classCount": 3,
+      "images": 29,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "ceiling-fan-detection",
+      "url": "https://universe.roboflow.com/salman-zyf8o/ceiling-fan-detection",
+      "type": "object-detection",
+      "classes": [
+        "ceiling_fan_off",
+        "ceiling_fan_on"
+      ],
+      "classCount": 2,
+      "images": 81,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "ceiling-fan-video",
+      "url": "https://universe.roboflow.com/salman-zyf8o/ceiling-fan-video",
+      "type": "object-detection",
+      "classes": [
+        "off",
+        "on"
+      ],
+      "classCount": 2,
+      "images": 92,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

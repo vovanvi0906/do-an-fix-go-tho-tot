@@ -1,3 +1,4 @@
+import { availabilityChange } from '../src/features/availability/availabilityChange';
 import React from 'react';
 import { AppState } from 'react-native';
 import { render, waitFor, act } from '@testing-library/react-native';
@@ -44,4 +45,15 @@ it('notifies once for background offers and opens the worker dashboard', async (
   const response = Notifications.addNotificationResponseReceivedListener.mock.calls[0][0];
   response({ notification: { request: { content: { data: { kind: 'worker-order' } } } } });
   expect(mockPush).toHaveBeenCalledWith('/(worker)/(tabs)');
+});
+
+it('ignores an offline restore response that predates a manual availability change', async () => {
+  let resolve;
+  apiClient.get.mockImplementationOnce(() => new Promise(done => { resolve = done; }));
+  render(<WorkerBackgroundAvailability userId="user" />);
+  availabilityChange.begin();
+  availabilityChange.end();
+  await act(async () => resolve({ isOnline: false }));
+  expect(stopBackgroundAvailability).not.toHaveBeenCalled();
+  expect(startBackgroundAvailability).not.toHaveBeenCalled();
 });

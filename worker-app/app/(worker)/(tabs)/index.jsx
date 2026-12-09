@@ -1,4 +1,6 @@
 // sizefile-exception: Legacy dashboard screen exceeds line limit; edits scoped strictly to realtime wallet threshold banner.
+import { getAvailabilityPosition } from '../../../src/features/availability/getAvailabilityPosition';
+import { availabilityChange } from '../../../src/features/availability/availabilityChange';
 import { prepareBackgroundAvailability, startBackgroundAvailability, stopBackgroundAvailability } from '../../../src/features/availability/backgroundAvailability';
 import { WalletStatusBanner } from '../../../src/features/wallet';
 import { WorkerApprovalForm } from "../../../src/features/auth/components/WorkerApprovalForm";
@@ -46,6 +48,7 @@ const Ionicons = ({ name, ...props }) => {
 import { orderService } from "../../../src/services/api/orderService";
 import { socketService } from "../../../src/services/socket/socketService";
 import { useOrderRecovery } from "../../../src/features/orders/hooks/useOrderRecovery";
+import { useWorkerOfferRecovery } from "../../../src/features/orders/hooks/useWorkerOfferRecovery";
 import { useIncomingOrderAlert } from "../../../src/features/settings/useIncomingOrderAlert";
 import { useAuth } from "../../../src/features/auth";
 import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
@@ -61,9 +64,14 @@ export default function WorkerDashboardScreen() {
   // State
   const [isOnline, setIsOnline] = useState(false);
   const statusLock = useRef(false);
+  const confirmedOnline = useRef(null);
   const loadProfile = useCallback(async () => {
+    const version = availabilityChange.version;
     const response = await apiClient.get("/workers/me");
     const profile = response.data || response;
+    if ((statusLock.current || version !== availabilityChange.version) && confirmedOnline.current !== null) {
+      return { ...profile, isOnline: confirmedOnline.current };
+    }
     return profile;
   }, []);
   const {
@@ -84,9 +92,14 @@ export default function WorkerDashboardScreen() {
     }, [reloadFaceStatus]),
   );
   useEffect(() => {
-    if (typeof profile?.isOnline === 'boolean') setIsOnline(profile.isOnline);
+    if (!statusLock.current && typeof profile?.isOnline === 'boolean') {
+      confirmedOnline.current = profile.isOnline;
+      setIsOnline(profile.isOnline);
+    }
   }, [profile]);
   const [incomingOrder, setIncomingOrder] = useState(null);
+  const seenOffers = useRef(new Set());
+  useEffect(() => { seenOffers.current = new Set(); }, [user?.id]);
   const [countdown, setCountdown] = useState(30);
   const [isAccepting, setIsAccepting] = useState(false);
   const [conflictMessage, setConflictMessage] = useState("");
@@ -102,6 +115,16 @@ export default function WorkerDashboardScreen() {
     reload: reloadActive,
   } = useOrderRecovery(loadActive, user?.id);
   useWorkerPresenceLocation(isOnline, Boolean(activeOrder));
+  const showOffer = useCallback(offer => {
+    setIncomingOrder(offer);
+    setCountdown(offer.countdownSeconds || 30);
+    setConflictMessage("");
+  }, []);
+  useWorkerOfferRecovery(
+    isOnline && !activeLoading && !activeError && !activeOrder && !incomingOrder && !isAccepting,
+    seenOffers,
+    showOffer,
+  );
 
   useFocusEffect(
     useCallback(() => {
@@ -116,6 +139,7 @@ export default function WorkerDashboardScreen() {
   const changeAvailability = async (online) => {
     if (statusLock.current) return;
     statusLock.current = true;
+    availabilityChange.begin();
     setIsChangingStatus(true);
     try {
       if (online) {
@@ -133,9 +157,7 @@ export default function WorkerDashboardScreen() {
         const permission = await Location.requestForegroundPermissionsAsync();
         if (permission.status !== "granted")
           throw new Error("Cần quyền vị trí để bật nhận đơn");
-        const position = await Location.getCurrentPositionAsync({
-          accuracy: Location.Accuracy.High,
-        });
+        const position = await getAvailabilityPosition();
         coords = {
           lat: position.coords.latitude,
           lng: position.coords.longitude,
@@ -154,16 +176,19 @@ export default function WorkerDashboardScreen() {
           if (!await startBackgroundAvailability(user.id)) throw new Error('Chưa khởi động được nhận đơn nền. Kiểm tra quyền vị trí của FixGo.');
         } catch (error) {
           await apiClient.patch('/workers/status', { isOnline: false });
+          confirmedOnline.current = false;
           setIsOnline(false);
           throw error;
         }
       } else await stopBackgroundAvailability();
+      confirmedOnline.current = ack.isOnline;
       setIsOnline(ack.isOnline);
-      await reloadProfile();
+      void reloadProfile();
       if (!online) setIncomingOrder(null);
     } catch (error) {
       Alert.alert("Chưa cập nhật trạng thái", error.message);
     } finally {
+      availabilityChange.end();
       statusLock.current = false;
       setIsChangingStatus(false);
     }
@@ -177,6 +202,8 @@ export default function WorkerDashboardScreen() {
     const handleNewOrder = (orderData) => {
       console.log("🔔 [Worker Socket] Có đơn hàng mới phát sóng:", orderData);
       if (isOnline && !activeLoading && !activeError && !activeOrder) {
+        if (!orderData?.orderId || seenOffers.current.has(orderData.orderId)) return;
+        seenOffers.current.add(orderData.orderId);
         setIncomingOrder(orderData);
         setCountdown(orderData.countdownSeconds || 30);
         setConflictMessage("");
@@ -241,14 +268,16 @@ export default function WorkerDashboardScreen() {
       return;
     setIsAccepting(true);
     setConflictMessage("");
+    const acceptedOrderId = incomingOrder.orderId;
 
     try {
       console.log(`⚡ [Worker] Gửi yêu cầu nhận đơn #${incomingOrder.orderId}`);
-      const res = await orderService.acceptOrder(incomingOrder.orderId);
+      const res = await orderService.acceptOrder(acceptedOrderId);
 
       console.log("🎉 [Worker] Nhận đơn thành công 200 OK:", res);
-      await reloadActive();
       setIncomingOrder(null);
+      router.push(`/(worker)/job/${acceptedOrderId}`);
+      void reloadActive();
     } catch (error) {
       console.error("❌ [Worker Accept Error]:", error.message);
       // BẮT LỖI TRANH CHẤP RACE CONDITION (HTTP 409 Conflict)
@@ -317,7 +346,7 @@ export default function WorkerDashboardScreen() {
               {isOnline ? "ĐANG BẬT NHẬN ĐƠN" : "TẠM NGHỈ"}
             </Text>
             <Text style={styles.heroSub}>
-              {isOnline
+              {isChangingStatus ? "Đang cập nhật trạng thái…" : isOnline
                 ? "Sẵn sàng cho công việc tiếp theo"
                 : "Bật nhận việc khi bạn đã sẵn sàng"}
             </Text>
@@ -340,12 +369,15 @@ export default function WorkerDashboardScreen() {
               </Text>
             </TouchableOpacity>
           </View>
+          {isChangingStatus && <ActivityIndicator accessibilityLabel="Đang cập nhật trạng thái nhận đơn" color={C.paper} />}
           <Switch
+            accessibilityLabel="Bật nhận đơn"
+            accessibilityState={{ busy: isChangingStatus }}
             value={isOnline}
             onValueChange={changeAvailability}
             disabled={
               isChangingStatus ||
-              profileLoading ||
+              (!isOnline && profileLoading) ||
               (!isOnline &&
                 (!!profileRestriction(profile) ||
                   !!activeOrder ||

@@ -1,0 +1,92 @@
+{
+  "stage1Best": {
+    "sha256": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+    "names": {
+      "0": "air_conditioner",
+      "1": "blender",
+      "2": "ceiling_fan",
+      "3": "faucet",
+      "4": "microwave",
+      "5": "power_outlet",
+      "6": "refrigerator",
+      "7": "sink",
+      "8": "toilet",
+      "9": "washing_machine"
+    },
+    "task": "detect"
+  },
+  "stage2Best": {
+    "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+    "names": {
+      "0": "air_conditioner",
+      "1": "blender",
+      "2": "ceiling_fan",
+      "3": "faucet",
+      "4": "microwave",
+      "5": "power_outlet",
+      "6": "refrigerator",
+      "7": "sink",
+      "8": "toilet",
+      "9": "washing_machine"
+    },
+    "task": "detect"
+  },
+  "stage2Last": {
+    "sha256": "fd8ff59c7402b8b0b709b775ad4fe1f4a5ac89e4fa0cfb1b2a238a831415073d",
+    "names": {
+      "0": "air_conditioner",
+      "1": "blender",
+      "2": "ceiling_fan",
+      "3": "faucet",
+      "4": "microwave",
+      "5": "power_outlet",
+      "6": "refrigerator",
+      "7": "sink",
+      "8": "toilet",
+      "9": "washing_machine"
+    },
+    "task": "detect"
+  },
+  "multiclass-dataset-manifest.json": "82269b4db0a907525a4385e87e8bab5bf98918dba02926058461222b1e906c5a",
+  "multiclass-class-mapping.json": "d9e2350302db24b9b6526adefbd7999858efa85b9e464a6ac67f45c444b41008",
+  "multiclass-ontology.json": "772451b1438fdcd369a81635b2e37091a4369f1f3cffc03ac8209ecc094476e7",
+  "datasetFilesVerified": 7872,
+  "splits": {
+    "train": 2658,
+    "val": 581,
+    "test": 573,
+    "ood": 120
+  },
+  "crossSplitDisjointFields": [
+    "sha256",
+    "pixelSha256",
+    "leakageGroup",
+    "lineage"
+  ],
+  "bundle": {
+    "sha256": "a2bc65ca36ba7bf675bd1da2c8e50f455627c4bd45da10d03a0cb2f1f23dda14",
+    "bytes": 634360955
+  },
+  "fixgo-mc10-stage1-v1": {
+    "weights/best.pt": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+    "weights/last.pt": "22b33ac0fa49e928d6c52c788c566d7620d64bad1e025517c1acbcd9de1c64d4",
+    "results.csv": "5f9fcbf7be414276e761aa2be94f9958123d503509b626f77b3485d6d013b69b",
+    "args.yaml": "83ca520209e1e160cf28252cb50261d007565877c71fbec10196e3518202a0d8",
+    "training-record.json": "ad95916f63dd5d92f74f49076c2c5e6269de3bd11c3ebb99a0b1190229c82c3b"
+  },
+  "fixgo-mc10-stage2-v1": {
+    "weights/best.pt": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+    "weights/last.pt": "fd8ff59c7402b8b0b709b775ad4fe1f4a5ac89e4fa0cfb1b2a238a831415073d",
+    "results.csv": "6223cb7d975e9179c10d81b48e46d427b3af3e7233d84378f274eeddebf90581",
+    "args.yaml": "584d113b4e92315cbaeb2509740f1049dc7eecf5998bc0edfc75c15ce09c5c99",
+    "training-record.json": "851ef9aebe84d829b6a0b87e946ca52b8efee0cec1e40cc1ea6bd8980efe43d3"
+  },
+  "datasetVersion": "dff27d1b65b3903119ae5b310173287ba231a8f75f98878033e29e377b518445",
+  "mappingVersion": "fde477cd51a6ee92072b5c5f82b3f0fcc33d77d39563bfb4e74143a53e283269",
+  "verifiedOn": "2026-12-06",
+  "registry": {
+    "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+    "manifestSha256": "4a6252ccb7f12d801da42a9730bacf7a4844e2b641daf6895c1ef3c9bb1d6031",
+    "releaseStatus": "EXPERIMENTAL"
+  }
+}

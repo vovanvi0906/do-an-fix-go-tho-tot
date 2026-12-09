@@ -1,0 +1,42 @@
+[
+  {
+    "id": "household-appliances",
+    "status": "METADATA_VERIFIED",
+    "classes": {
+      "shaver": 213,
+      "air": 130,
+      "iron": 290,
+      "blender": 92,
+      "electriccooker": 41,
+      "electric cooker": 52,
+      "moden wifi": 294,
+      "microwave oven": 250,
+      "hair dryer": 85,
+      "super kettle": 210,
+      "vacuum cleaner": 262,
+      "juicer": 183,
+      "air purifier": 233,
+      "electric toothbrush": 517,
+      "water purifier": 200,
+      "hot water shower machine": 203
+    },
+    "versions": [
+      {
+        "version": "4",
+        "id": "household-appliances/household-appliances-3zh8e/4"
+      },
+      {
+        "version": "3",
+        "id": "household-appliances/household-appliances-3zh8e/3"
+      },
+      {
+        "version": "2",
+        "id": "household-appliances/household-appliances-3zh8e/2"
+      },
+      {
+        "version": "1",
+        "id": "household-appliances/household-appliances-3zh8e/1"
+      }
+    ]
+  }
+]

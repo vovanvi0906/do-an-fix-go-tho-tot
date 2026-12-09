@@ -1,0 +1,179 @@
+{
+  "schema": "fixgo.catalog-expansion.checkpoint.v1",
+  "scope": "RESEARCH_ONLY",
+  "updatedAt": "2026-12-07T08:15:50.361208+00:00",
+  "status": "RESEARCH_AND_BOUNDED_POC_COMPLETE_WITH_LIMITATIONS",
+  "productionApproved": false,
+  "newTargetsApproved": [],
+  "trainedModels": false,
+  "databaseWrites": false,
+  "servingChanged": false,
+  "tasks": {
+    "01": "COMPLETE_70_TARGET_READONLY_AUDIT",
+    "02": "COMPLETE_PRIMARY_SOURCE_RESEARCH",
+    "03": "PROMPT_AUDIT_66_EMPIRICAL_9_TARGETS",
+    "04": "COMPLETE_15_TARGET_SHORTLIST",
+    "05": "COMPLETE_BOUNDED_POC_PARTIAL_CATALOG_AND_FSR_PROXY",
+    "06": "COMPLETE_EVIDENCE_BASED_CONDITIONAL_DECISION"
+  },
+  "catalogVersion": "25e75aa9ecfbb8a494a58c5e940688cd546b054178a71afb658bc374cec673d9",
+  "catalogCounts": {
+    "categories": 6,
+    "targets": 70,
+    "visual": 66,
+    "nonVisual": 4,
+    "services": 693
+  },
+  "groups": {
+    "UNTRAINED_OBJECT": 44,
+    "CONTEXT": 12,
+    "YOLO_TRAINED": 10,
+    "NON_VISUAL": 4
+  },
+  "shortlist": {
+    "targets": 15,
+    "services": 145
+  },
+  "dataset": {
+    "manifestSha256": "e11114ecd721dbc2029aef59758faf453af9e21a7e2580059a5b12a7123a32ed",
+    "candidateImages": 95,
+    "rejected": 24,
+    "retained": 71,
+    "splitCounts": {
+      "reference": 11,
+      "calibration": 26,
+      "evaluation": 34
+    },
+    "evaluatedPositiveTargets": 9,
+    "evaluationPositives": 16,
+    "evaluationOod": 18,
+    "referenceTargetCount": 7
+  },
+  "metrics": {
+    "CLIP_full66_candidates": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.8125,
+      "top1": 0.625,
+      "top3": 0.8125,
+      "unknownRejection": 0.4444444444444444,
+      "falseSuggestionImageRate": 0.7647058823529411,
+      "positiveCoverage": 1.0,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.51078056256451,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "CLIP_full66_selected": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.8125,
+      "top1": 0.5625,
+      "top3": 0.5625,
+      "unknownRejection": 0.8888888888888888,
+      "falseSuggestionImageRate": 0.08823529411764706,
+      "positiveCoverage": 0.625,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.51078056256451,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "CLIP_shared_reference_universe": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.75,
+      "rawTop3": 0.75,
+      "top1": 0.75,
+      "top3": 0.75,
+      "unknownRejection": 0.9444444444444444,
+      "falseSuggestionImageRate": 0.47058823529411764,
+      "positiveCoverage": 1.0,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.51078056256451,
+      "latencyP95Ms": 76.12178899580613
+    },
+    "Hybrid": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.625,
+      "rawTop3": 0.75,
+      "top1": 0.0,
+      "top3": 0.0,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.0,
+      "positiveCoverage": 0.0,
+      "mappingCorrectness": null,
+      "latencyMeanMs": 61.579764794099475,
+      "latencyP95Ms": 76.24217399279587
+    },
+    "Visual_retrieval": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.375,
+      "rawTop3": 0.625,
+      "top1": 0.125,
+      "top3": 0.125,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.058823529411764705,
+      "positiveCoverage": 0.25,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 61.52357408513233,
+      "latencyP95Ms": 76.15650800289586
+    },
+    "YOLOWorld": {
+      "positiveImages": 16,
+      "oodImages": 18,
+      "rawTop1": 0.0,
+      "rawTop3": 0.0,
+      "top1": 0.0,
+      "top3": 0.0,
+      "unknownRejection": 1.0,
+      "falseSuggestionImageRate": 0.029411764705882353,
+      "positiveCoverage": 0.0625,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 112.70283949938054,
+      "latencyP95Ms": 177.96219399315305
+    }
+  },
+  "worldWeights": {
+    "downloadedAt": "2026-12-07T08:07:25.648648+00:00",
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s-worldv2.pt",
+    "path": ".detector-data/catalog-expansion/yolov8s-worldv2.pt",
+    "bytes": 25923032,
+    "sha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+    "existingClipExperimentCompletedBeforeDownload": true,
+    "diskFreeGiBAfter": 7.676242828369141,
+    "scope": "RESEARCH_ONLY",
+    "license": "Ultralytics implementation AGPL-3.0; upstream YOLO-World GPL-3.0"
+  },
+  "safety": {
+    "minimumDiskFreeGiB": 6,
+    "v1v2Overwrite": false,
+    "v3v4PixelsOrTuning": false,
+    "commitPushMerge": false,
+    "dependencyAutoInstallIncident": "clip/ftfy/wcwidth installed by inspection import, then fully removed; script now disables AutoUpdate"
+  },
+  "limitations": [
+    "Only 9/66 target identities evaluated; subtypes incomplete",
+    "Agent visual screening, no independent human adjudication",
+    "Oracle GT crops; no end-to-end localization guarantee",
+    "Primary-target FSR proxy, no exhaustive full-frame false-suggestion metric",
+    "Old perceptual duplicates not exhaustively ruled out; pretrained data overlap unknown",
+    "Reference-only not superior; hybrid abstains all",
+    "World fixed vocabulary/policy failure is not universal open-vocabulary model verdict"
+  ],
+  "nextAction": "Curate subtype references and representative dev/eval for first 3–5 targets; no bulk acquisition/training started",
+  "documents": [
+    "FULL-CATALOG-AUDIT.md",
+    "TARGET-COVERAGE-MATRIX.md",
+    "ALTERNATIVE-MODEL-COMPARISON.md",
+    "EXPANSION-EXPERIMENTS.md",
+    "IMPLEMENTATION-ROADMAP.md",
+    "TASK-CHECKLIST.md"
+  ],
+  "verification": {
+    "status": "PASS",
+    "evidence": "evidence/safety-verification.json",
+    "diskFreeGiB": 7.654350280761719
+  }
+}

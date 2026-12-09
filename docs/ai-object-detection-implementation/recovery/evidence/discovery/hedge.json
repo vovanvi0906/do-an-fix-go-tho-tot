@@ -1,0 +1,54 @@
+{
+  "className": "hedge",
+  "query": "hedge",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Hedge",
+      "url": "https://universe.roboflow.com/yolov8-0tyka/hedge",
+      "type": "object-detection",
+      "classes": [
+        "qlvli",
+        "zhuilvli",
+        "zlvli"
+      ],
+      "classCount": 3,
+      "images": 1079,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "cows-hedge-counter",
+      "url": "https://universe.roboflow.com/i-7bhis/cows-hedge-counter",
+      "type": "object-detection",
+      "classes": [
+        "cows-hedhe-counter"
+      ],
+      "classCount": 1,
+      "images": 166,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "Mosquito breeding habitats2",
+      "url": "https://universe.roboflow.com/fumigation-robot/mosquito-breeding-habitats2",
+      "type": "object-detection",
+      "classes": [
+        "bush",
+        "pond",
+        "potted_plants",
+        "probable-stagnant-water-waist",
+        "puddle"
+      ],
+      "classCount": 5,
+      "images": 1286,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

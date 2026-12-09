@@ -1,0 +1,69 @@
+{
+  "className": "electrical_wire",
+  "query": "electrical wire",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "WIRE",
+      "url": "https://universe.roboflow.com/waire/wire-mfkfe",
+      "type": "object-detection",
+      "classes": [
+        "break",
+        "loose"
+      ],
+      "classCount": 2,
+      "images": 1413,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 9
+    },
+    {
+      "name": "electrical",
+      "url": "https://universe.roboflow.com/thesis-4pfnk/electrical-42wl4",
+      "type": "object-detection",
+      "classes": [
+        "downlights",
+        "powerpoints"
+      ],
+      "classCount": 2,
+      "images": 86,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Electrical",
+      "url": "https://universe.roboflow.com/sri-sitharth-9k8yc/electrical-kkrff",
+      "type": "object-detection",
+      "classes": [
+        "Blackboxwithplus",
+        "Blackboxwithtoparrow",
+        "Blackcirclewithplus",
+        "Blackcirclewithsingletoparrow",
+        "Blackcirclewithtoparrow",
+        "Blackdot",
+        "Blacksquare",
+        "Blankcirclewithstar",
+        "Bothsidehalfblackcircle",
+        "Boxplus",
+        "BoxwithW",
+        "Boxwithdownarrow",
+        "Boxwithplus",
+        "Boxwithuparrow",
+        "Circle",
+        "CirclewithG",
+        "CirclewithTandG",
+        "CirclewithY",
+        "CirclewithYandstar",
+        "Circlewithdownarrow"
+      ],
+      "classCount": 46,
+      "images": 45,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

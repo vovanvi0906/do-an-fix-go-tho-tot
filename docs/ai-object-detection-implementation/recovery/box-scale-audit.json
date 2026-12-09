@@ -1,0 +1,17 @@
+{
+  "train": {
+    "instances": 123,
+    "under1PercentArea": 18,
+    "medianArea": 0.029233224546341908
+  },
+  "val": {
+    "instances": 25,
+    "under1PercentArea": 2,
+    "medianArea": 0.02356131325000001
+  },
+  "test": {
+    "instances": 24,
+    "under1PercentArea": 5,
+    "medianArea": 0.05156249999999998
+  }
+}

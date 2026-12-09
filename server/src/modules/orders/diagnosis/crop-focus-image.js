@@ -7,7 +7,10 @@ from PIL import Image, ImageOps
 box = json.loads(sys.argv[1])
 mime = sys.argv[2]
 raw = sys.stdin.buffer.read()
-img = ImageOps.exif_transpose(Image.open(io.BytesIO(raw)))
+img = Image.open(io.BytesIO(raw))
+if img.width * img.height > 16000000:
+    raise ValueError("IMAGE_DIMENSIONS_INVALID")
+img = ImageOps.exif_transpose(img)
 w, h = img.size
 x0 = max(0, min(w - 1, int(round(box['x'] * w))))
 y0 = max(0, min(h - 1, int(round(box['y'] * h))))
@@ -50,10 +53,12 @@ export function cropBufferToFocus(buffer, mime, rawFocusBox) {
   if (!box) return Promise.resolve(buffer);
   return new Promise((resolve) => {
     const child = spawn('python3', ['-c', CROP_SCRIPT, JSON.stringify(box), mime]);
+    const timeout = setTimeout(() => child.kill('SIGKILL'), 5000);
     const chunks = [];
     child.stdout.on('data', (c) => chunks.push(c));
-    child.on('error', () => resolve(buffer));
+    child.on('error', () => { clearTimeout(timeout); resolve(buffer); });
     child.on('close', (code) => {
+      clearTimeout(timeout);
       const out = code === 0 ? Buffer.concat(chunks) : null;
       resolve(out?.length ? out : buffer);
     });

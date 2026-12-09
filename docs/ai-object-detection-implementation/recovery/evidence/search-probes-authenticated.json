@@ -1,0 +1,53 @@
+[
+  {
+    "type": null,
+    "status": 200,
+    "topKeys": [
+      "query",
+      "query_type",
+      "page",
+      "page_size",
+      "count",
+      "results"
+    ],
+    "listLengths": {
+      "results": 1
+    },
+    "resultType": "list",
+    "errorCategory": null
+  },
+  {
+    "type": "dataset",
+    "status": 200,
+    "topKeys": [
+      "query",
+      "query_type",
+      "page",
+      "page_size",
+      "count",
+      "results"
+    ],
+    "listLengths": {
+      "results": 0
+    },
+    "resultType": "list",
+    "errorCategory": null
+  },
+  {
+    "type": "object-detection",
+    "status": 200,
+    "topKeys": [
+      "query",
+      "query_type",
+      "page",
+      "page_size",
+      "count",
+      "results"
+    ],
+    "listLengths": {
+      "results": 1
+    },
+    "resultType": "list",
+    "errorCategory": null
+  }
+]

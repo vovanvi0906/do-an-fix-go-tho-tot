@@ -1,9 +1,11 @@
+// sizefile-exception: Existing animated result screen; scoped confirmation validation preserves current booking layout.
 import React, { useRef } from 'react';
 import { View, Text, ScrollView, Pressable, Animated, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useAppTheme } from '../../../../theme';
 import type { AiDiagnosisResponse } from '../../../../services/api/aiService';
+import { hasConfirmedServiceSelection } from '../../../../services/api/confirmedServiceSelection';
 import DiagnosisChoices from '../../../../components/diagnosis/DiagnosisChoices';
 
 interface AiScanResultStepProps {
@@ -22,7 +24,19 @@ export function AiScanResultStep({
   const { colors, isDark } = useAppTheme();
   const scrollRef = useRef<ScrollView>(null);
   const revealCategories = useRef(false);
-  const canConfirm = result.status === 'suggested' && !!result.suggestedServiceId;
+  const canConfirm = hasConfirmedServiceSelection(result);
+  const objectTitle = result.target?.name || result.suggestedTargetName;
+  const multipleInstances = (result.detections?.length || 0) > 1;
+  const statusEyebrow = multipleInstances ? 'NHIỀU ĐỐI TƯỢNG TRONG ẢNH' : objectTitle
+    ? (result.target ? 'ĐỐI TƯỢNG ĐÃ XÁC NHẬN' : 'ĐỐI TƯỢNG TRONG ẢNH')
+    : result.recognitionStatus === 'AMBIGUOUS' ? 'CHƯA CHẮC CHẮN ĐỐI TƯỢNG' : 'CHỌN ĐỐI TƯỢNG THỦ CÔNG';
+  const statusTitle = multipleInstances ? 'Chọn đối tượng cần dịch vụ' : objectTitle || (result.recognitionStatus === 'AMBIGUOUS'
+    ? 'Chọn đối tượng phù hợp' : result.recognitionStatus === 'INVALID_IMAGE' ? 'Ảnh chưa hợp lệ' : 'Chưa nhận diện được đối tượng');
+  const statusSub = multipleInstances ? 'Ảnh có nhiều vật thể. Chọn đối tượng bên dưới để xác nhận.' : objectTitle
+    ? `Danh mục: ${result.categoryName} • ${result.target ? 'Chọn dịch vụ bên dưới' : 'Xác nhận đối tượng để xem dịch vụ'}`
+    : result.recognitionStatus === 'AMBIGUOUS'
+      ? 'AI tìm thấy các đối tượng gần giống — chọn bên dưới hoặc tìm thủ công'
+      : (result.notes || 'Chụp lại rõ một đối tượng hoặc chọn danh mục thủ công');
 
   return (
     <>
@@ -42,9 +56,9 @@ export function AiScanResultStep({
                 <Ionicons name={canConfirm ? 'checkmark-circle' : 'sparkles'} size={18} color={canConfirm ? colors.emerald : colors.primary} />
               </View>
               <View style={{ flex: 1 }}>
-                <Text style={[s.catEyebrow, { color: colors.primary }]}>NHÓM DỊCH VỤ PHÙ HỢP</Text>
-                <Text style={[s.catTitle, { color: colors.textDark }]}>{result.categoryName}</Text>
-                <Text style={[s.subText, { color: colors.textSub }]}>AI gợi ý — xác nhận thiết bị & triệu chứng bên dưới</Text>
+                <Text style={[s.catEyebrow, { color: colors.primary }]}>{statusEyebrow}</Text>
+                <Text style={[s.catTitle, { color: colors.textDark }]}>{statusTitle}</Text>
+                <Text style={[s.subText, { color: colors.textSub }]}>{statusSub}</Text>
               </View>
             </View>
 

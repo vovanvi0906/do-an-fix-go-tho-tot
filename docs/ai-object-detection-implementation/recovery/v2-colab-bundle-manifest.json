@@ -1,0 +1,13 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "dataZip": ".detector-data/multiclass-v2-research/fixgo-multiclass-colab-v2-research.zip",
+  "dataZipBytes": 352987956,
+  "dataZipSha256": "f626f6ead0bc04bf796ea33f5d98fb62e5a3d5af57d7ae64cfe817ad0ce2a0a6",
+  "dataZipFileCount": 3296,
+  "kitZip": ".detector-data/multiclass-v2-research/fixgo-v2-gpu-kit-research.zip",
+  "kitZipBytes": 6504760,
+  "kitZipSha256": "02d10b085908039ed67a92b417784eb36c4b68b29fc5f14431172762b53f809d",
+  "notebook": "ai-service/training/detection/multiclass_v2_train_colab.ipynb",
+  "config": "docs/ai-object-detection-implementation/recovery/v2-gpu-train-config.json",
+  "freeGiB": 7.71
+}

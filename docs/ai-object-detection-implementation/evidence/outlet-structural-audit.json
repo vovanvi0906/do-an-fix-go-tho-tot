@@ -1,0 +1,72 @@
+{
+  "status": "STRUCTURAL_AUDIT_ONLY_NOT_TRAINING_APPROVAL",
+  "files": 11189,
+  "groups": 227,
+  "uniquePixels": 11187,
+  "duplicates": 2,
+  "conflicts": 0,
+  "invalidOrReview": [
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.0d268757329f262731acd8bda978d845.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.1b14690b9c5f4645efb7252ae7fc6bc0.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.2ccd0f7e882050aa6670a9aba37bb6fe.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.34c83feaefe96fcdb4514ea5d7251ec4.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.3c494011245151899f5b012accf398c1.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.a4705446c01fe1f80320d738f990f89c.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.deb7490851680ddcedb70b19a3e7d09e.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.e9b04cf77341ce7d9925eb0408cf91bf.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/IMG_5282_JPG_jpg.rf.ee17f3a53370eeb9d93ae57e58070085.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.3bd1999341113df6b13a01838fb71299.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.4ec16a6191ef6ebe5349dc306ab7f816.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.5fab1023fba879f2107eb753251c3605.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.74e83a3ce661d45d022624266e3cd24b.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.7bf3e0fb66bf4cd930da0646993fba4a.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    },
+    {
+      "path": ".detector-data/raw/eafa53d347abd39d34024b049ad1ce7c1d4658a04b1e65a3e64192720daf4e29/train/images/images-16-_jpg.rf.7d0418c35517500fa2df92da2182cb68.jpg",
+      "reason": "INVALID_YOLO_BOX"
+    }
+  ],
+  "instanceCount": 11189,
+  "annotationReview": "sample rendering only; not all labels human-reviewed"
+}

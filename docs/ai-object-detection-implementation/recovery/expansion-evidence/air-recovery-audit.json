@@ -1,0 +1,1123 @@
+{
+  "sourceId": "air-conditioner-q7pxp-v1",
+  "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp/dataset/1",
+  "license": "CC BY 4.0",
+  "totalRawImages": 254,
+  "totalPrefixGroups": 101,
+  "quarantinedEmptyLabelImages": 7,
+  "rejectedVisualOrDuplicateCount": 12,
+  "acceptedUniqueRepresentatives": 92,
+  "accepted": [
+    {
+      "prefix": "-12000-BTU-LG_27092021153846big_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/-12000-BTU-LG_27092021153846big_jpg.rf.a9e5b01d8f54c229e670f42b572c470c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/-12000-BTU-LG_27092021153846big_jpg.rf.a9e5b01d8f54c229e670f42b572c470c.txt",
+      "boxes": [
+        "2 0.4703125 0.496875 0.940625 0.7296875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "-1_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/-1_jpg.rf.2ec797891e7467734116ced7232556a8.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/-1_jpg.rf.2ec797891e7467734116ced7232556a8.txt",
+      "boxes": [
+        "1 0.56640625 0.421875 0.83046875 0.2046875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "-2_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/-2_jpg.rf.f78dee48ea6517db79df93c5112bcc79.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/-2_jpg.rf.f78dee48ea6517db79df93c5112bcc79.txt",
+      "boxes": [
+        "0 0.17109375 0.58515625 0.3421875 0.35",
+        "1 0.353125 0.84140625 0.4703125 0.21640625",
+        "2 0.78984375 0.540625 0.4203125 0.2890625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "-36000-01_png",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/-36000-01_png.rf.8cae7698ce0d9e4036e9a679590501d7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/-36000-01_png.rf.8cae7698ce0d9e4036e9a679590501d7.txt",
+      "boxes": [
+        "2 0.4546875 0.44921875 0.79375 0.4953125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/-_jpg.rf.2d0ee152cabf0ec6466acf3f6ec0f1f3.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/-_jpg.rf.2d0ee152cabf0ec6466acf3f6ec0f1f3.txt",
+      "boxes": [
+        "1 0.4625 0.55 0.92421875 0.746875"
+      ],
+      "variantsCount": 4
+    },
+    {
+      "prefix": "01_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/01_jpg.rf.1cf5e9becf71a95ae9f475e64508f4cc.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/01_jpg.rf.1cf5e9becf71a95ae9f475e64508f4cc.txt",
+      "boxes": [
+        "0 0.525 0.41171875 0.64765625 0.7265625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "04_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/04_jpg.rf.07b752fff58347a4454cb9e10d7a5300.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/04_jpg.rf.07b752fff58347a4454cb9e10d7a5300.txt",
+      "boxes": [
+        "0 0.2328125 0.20703125 0.33671875 0.19453125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "0ea61d24d36ad7e8a362435d3a64b525_full_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/0ea61d24d36ad7e8a362435d3a64b525_full_jpg.rf.1b228e6f5764d837fbc00d4d7db0c5f0.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/0ea61d24d36ad7e8a362435d3a64b525_full_jpg.rf.1b228e6f5764d837fbc00d4d7db0c5f0.txt",
+      "boxes": [
+        "1 0.309375 0.3484375 0.61484375 0.55625"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "10_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/10_jpg.rf.f4a9080407692e35e683f94f5c520dfc.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/10_jpg.rf.f4a9080407692e35e683f94f5c520dfc.txt",
+      "boxes": [
+        "2 0.51796875 0.296875 0.5359375 0.184375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "1168b3dc4593d9d27f0ace46384b7ebd_full_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1168b3dc4593d9d27f0ace46384b7ebd_full_jpg.rf.1b5deb8a17a9ba75bb907a2822c343e8.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1168b3dc4593d9d27f0ace46384b7ebd_full_jpg.rf.1b5deb8a17a9ba75bb907a2822c343e8.txt",
+      "boxes": [
+        "1 0.5171875 0.42578125 0.64765625 0.2140625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "11_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/11_jpg.rf.148f5e967ca4dcd66671535e227528d8.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/11_jpg.rf.148f5e967ca4dcd66671535e227528d8.txt",
+      "boxes": [
+        "2 0.49765625 0.475 0.5140625 0.3640625"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "128249443-air-conditioner-hanging-on-the-wall-no-people_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/128249443-air-conditioner-hanging-on-the-wall-no-people_jpg.rf.3d9a540ef7f4962aa38e4d7fd091801c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/128249443-air-conditioner-hanging-on-the-wall-no-people_jpg.rf.3d9a540ef7f4962aa38e4d7fd091801c.txt",
+      "boxes": [
+        "2 0.5984375 0.36171875 0.71171875 0.70859375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "12_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/12_jpg.rf.b33100e2e4320ac19578a83b6cdaa1d7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/12_jpg.rf.b33100e2e4320ac19578a83b6cdaa1d7.txt",
+      "boxes": [
+        "2 0.52734375 0.4765625 0.82265625 0.46328125"
+      ],
+      "variantsCount": 4
+    },
+    {
+      "prefix": "1369372837-DSC00173JP-o_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/1369372837-DSC00173JP-o_jpg.rf.ee3e0602a4fcded6767ed5f407d71c52.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/1369372837-DSC00173JP-o_jpg.rf.ee3e0602a4fcded6767ed5f407d71c52.txt",
+      "boxes": [
+        "1 0.5390625 0.37734375 0.71640625 0.35859375"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "1378349735-2013090509-o_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1378349735-2013090509-o_jpg.rf.98ccc21c84b77bbd4550f442b27d03f7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1378349735-2013090509-o_jpg.rf.98ccc21c84b77bbd4550f442b27d03f7.txt",
+      "boxes": [
+        "2 0.48671875 0.63359375 0.915625 0.50703125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "1420692209941_jpeg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/1420692209941_jpeg.rf.b11c18def0c82d24bb4f2454908dd84c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/1420692209941_jpeg.rf.b11c18def0c82d24bb4f2454908dd84c.txt",
+      "boxes": [
+        "1 0.6265625 0.2875 0.5953125 0.575"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "1443252750-photo-o_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1443252750-photo-o_jpg.rf.be473724ddd44a0e1985ea6523f8c1f8.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1443252750-photo-o_jpg.rf.be473724ddd44a0e1985ea6523f8c1f8.txt",
+      "boxes": [
+        "0 0.45546875 0.21171875 0.3859375 0.34921875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "1_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1_jpg.rf.3b61f94d3a29e4028ff46bf81f9c43c5.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1_jpg.rf.3b61f94d3a29e4028ff46bf81f9c43c5.txt",
+      "boxes": [
+        "0 0.56796875 0.5171875 0.7421875 0.43203125"
+      ],
+      "variantsCount": 6
+    },
+    {
+      "prefix": "20190722_131548_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/20190722_131548_jpg.rf.3f7e98fd1fe43653b03365a0b24dd66b.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/20190722_131548_jpg.rf.3f7e98fd1fe43653b03365a0b24dd66b.txt",
+      "boxes": [
+        "2 0.47890625 0.3859375 0.3375 0.3984375"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "325764593d19e72ddd71f49edc4c7af2_400x300_png",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/325764593d19e72ddd71f49edc4c7af2_400x300_png.rf.c867310821ca0f5c1e2dfb0f6df411ab.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/325764593d19e72ddd71f49edc4c7af2_400x300_png.rf.c867310821ca0f5c1e2dfb0f6df411ab.txt",
+      "boxes": [
+        "0 0.48359375 0.425 0.5328125 0.4609375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "360_F_351268327_sVMmVOfNPnqx86lv0UozZh7CpYKGLV43_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/360_F_351268327_sVMmVOfNPnqx86lv0UozZh7CpYKGLV43_jpg.rf.979507a7a3f3cf35ac8cecbc6f17cb69.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/360_F_351268327_sVMmVOfNPnqx86lv0UozZh7CpYKGLV43_jpg.rf.979507a7a3f3cf35ac8cecbc6f17cb69.txt",
+      "boxes": [
+        "2 0.49609375 0.31875 0.94609375 0.51953125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "45643209-air-conditioner-on-wall-background_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/45643209-air-conditioner-on-wall-background_jpg.rf.0eec68a7941b50a84ee136c31e3ec87a.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/45643209-air-conditioner-on-wall-background_jpg.rf.0eec68a7941b50a84ee136c31e3ec87a.txt",
+      "boxes": [
+        "2 0.690625 0.4859375 0.5078125 0.6421875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "582797_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/582797_jpg.rf.722eccfa41142be6c5732b0f5ce861ee.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/582797_jpg.rf.722eccfa41142be6c5732b0f5ce861ee.txt",
+      "boxes": [
+        "2 0.51328125 0.43984375 0.83203125 0.565625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "5bb4ee85df293041840b58f7b37516fd_full_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/5bb4ee85df293041840b58f7b37516fd_full_jpg.rf.c869b73f30e10198b7709c1692240a75.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/5bb4ee85df293041840b58f7b37516fd_full_jpg.rf.c869b73f30e10198b7709c1692240a75.txt",
+      "boxes": [
+        "1 0.57421875 0.48046875 0.71953125 0.33828125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "6_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/6_jpg.rf.4ec91a52103157d786f0af1d3f73746c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/6_jpg.rf.4ec91a52103157d786f0af1d3f73746c.txt",
+      "boxes": [
+        "1 0.3375 0.48203125 0.6328125 0.5296875"
+      ],
+      "variantsCount": 4
+    },
+    {
+      "prefix": "6e84555ebf902b147ca7f0fdfb52d8c7_full_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/6e84555ebf902b147ca7f0fdfb52d8c7_full_jpg.rf.adf6317c454fbfaecd6cba11b227a41f.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/6e84555ebf902b147ca7f0fdfb52d8c7_full_jpg.rf.adf6317c454fbfaecd6cba11b227a41f.txt",
+      "boxes": [
+        "1 0.38984375 0.4875 0.696875 0.88984375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "7_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/7_jpg.rf.794abb78b27e741fd620f50006cd39f4.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/7_jpg.rf.794abb78b27e741fd620f50006cd39f4.txt",
+      "boxes": [
+        "0 0.50859375 0.5078125 0.9828125 0.78203125"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "80132813-white-split-air-conditioner-on-a-white-wall-home-interior-in-a-small-apartment_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/80132813-white-split-air-conditioner-on-a-white-wall-home-interior-in-a-small-apartment_jpg.rf.4ad4f71fd1afaa24142b0fb91b627924.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/80132813-white-split-air-conditioner-on-a-white-wall-home-interior-in-a-small-apartment_jpg.rf.4ad4f71fd1afaa24142b0fb91b627924.txt",
+      "boxes": [
+        "2 0.62734375 0.3953125 0.675 0.37578125"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "88a55d63697c5575d58b7e36c9f0b9da_full_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/88a55d63697c5575d58b7e36c9f0b9da_full_jpg.rf.d92d49821aa11c64cbdb48af28d5ed30.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/88a55d63697c5575d58b7e36c9f0b9da_full_jpg.rf.d92d49821aa11c64cbdb48af28d5ed30.txt",
+      "boxes": [
+        "2 0.46484375 0.47890625 0.71796875 0.215625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "8_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/8_jpg.rf.1a1f257b4bf015dee1e28e95a4c97448.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/8_jpg.rf.1a1f257b4bf015dee1e28e95a4c97448.txt",
+      "boxes": [
+        "2 0.56328125 0.5 0.61796875 0.3546875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "987-3_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/987-3_jpg.rf.034d2cee7660efed04a65cf12d19b01b.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/987-3_jpg.rf.034d2cee7660efed04a65cf12d19b01b.txt",
+      "boxes": [
+        "0 0.4625 0.34140625 0.61015625 0.315625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "9_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/9_jpg.rf.d8187dc4b3e194067054c0f2b8231dd5.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/9_jpg.rf.d8187dc4b3e194067054c0f2b8231dd5.txt",
+      "boxes": [
+        "2 0.621875 0.65703125 0.3390625 0.18671875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "Air-Conditioning-1_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/Air-Conditioning-1_jpg.rf.bdbce78474d4c80c64c5fb01350c7f19.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/Air-Conditioning-1_jpg.rf.bdbce78474d4c80c64c5fb01350c7f19.txt",
+      "boxes": [
+        "2 0.56484375 0.3953125 0.50078125 0.5203125"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "Air-_Conditioner_gallery_two_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/Air-_Conditioner_gallery_two_jpg.rf.c9243bd79de3fb1100070ad148715302.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/Air-_Conditioner_gallery_two_jpg.rf.c9243bd79de3fb1100070ad148715302.txt",
+      "boxes": [
+        "2 0.48984375 0.5125 0.4828125 0.50625"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "DSC04209_m_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/DSC04209_m_jpg.rf.b5bddff484b09bcbfee6aa07194f2dd6.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/DSC04209_m_jpg.rf.b5bddff484b09bcbfee6aa07194f2dd6.txt",
+      "boxes": [
+        "2 0.48515625 0.484375 0.96953125 0.9671875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "GREE_Inverter_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/GREE_Inverter_jpg.rf.a829638acac1ebe25794e0ceb83a71d7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/GREE_Inverter_jpg.rf.a829638acac1ebe25794e0ceb83a71d7.txt",
+      "boxes": [
+        "0 0.47734375 0.47578125 0.75078125 0.9"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "Hisense_air-conditioners_AS-09HR4SVDTE5_gallery-images-1080-x-1080px2_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/Hisense_air-conditioners_AS-09HR4SVDTE5_gallery-images-1080-x-1080px2_jpg.rf.a36adec7137304c1d43838c08eb9c9cf.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/Hisense_air-conditioners_AS-09HR4SVDTE5_gallery-images-1080-x-1080px2_jpg.rf.a36adec7137304c1d43838c08eb9c9cf.txt",
+      "boxes": [
+        "2 0.5 0.5328125 1 0.57578125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "Hisense_air-conditioners_AS-12UR4SVETD12_gallery-images-1080-x-1080px_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/Hisense_air-conditioners_AS-12UR4SVETD12_gallery-images-1080-x-1080px_jpg.rf.ab08d3366081c3e40434bc62edc3a0d6.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/Hisense_air-conditioners_AS-12UR4SVETD12_gallery-images-1080-x-1080px_jpg.rf.ab08d3366081c3e40434bc62edc3a0d6.txt",
+      "boxes": [
+        "2 0.5 0.48125 1 0.48515625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "LG_218aad4ce3_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/LG_218aad4ce3_jpg.rf.66daa5c7a0a6b217a6bcf7a736b2930e.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/LG_218aad4ce3_jpg.rf.66daa5c7a0a6b217a6bcf7a736b2930e.txt",
+      "boxes": [
+        "0 0.47421875 0.21640625 0.60390625 0.2859375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "MESI0053_LR_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/MESI0053_LR_jpg.rf.57b54e59b4c6a60aee238b6dc0b7a230.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/MESI0053_LR_jpg.rf.57b54e59b4c6a60aee238b6dc0b7a230.txt",
+      "boxes": [
+        "2 0.49765625 0.2140625 0.3453125 0.22734375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "ac615141a9bb74c6a16bd700969a3f9c_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/ac615141a9bb74c6a16bd700969a3f9c_jpg.rf.feb247b0d5b559841bc58274898281b5.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/ac615141a9bb74c6a16bd700969a3f9c_jpg.rf.feb247b0d5b559841bc58274898281b5.txt",
+      "boxes": [
+        "2 0.3890625 0.56640625 0.778125 0.7703125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "air-conditioner-6605973_640_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/air-conditioner-6605973_640_jpg.rf.276e96cc2d12034e9ee1ac09a0f14198.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/air-conditioner-6605973_640_jpg.rf.276e96cc2d12034e9ee1ac09a0f14198.txt",
+      "boxes": [
+        "2 0.471875 0.41953125 0.9078125 0.7078125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "air-conditioner-768x512_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/air-conditioner-768x512_jpg.rf.aff819740d282b1ad4bd3da0d9c4a6e4.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/air-conditioner-768x512_jpg.rf.aff819740d282b1ad4bd3da0d9c4a6e4.txt",
+      "boxes": [
+        "2 0.496875 0.4328125 0.75703125 0.50625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "bangkok3_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/bangkok3_jpg.rf.55417bda9c30222b249b8301399f9b51.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/bangkok3_jpg.rf.55417bda9c30222b249b8301399f9b51.txt",
+      "boxes": [
+        "1 0.3921875 0.48359375 0.7640625 0.44609375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "best-cassette-air-conditioner-1_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/best-cassette-air-conditioner-1_jpg.rf.c070eef216fb84d955da9fec5caa5df4.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/best-cassette-air-conditioner-1_jpg.rf.c070eef216fb84d955da9fec5caa5df4.txt",
+      "boxes": [
+        "0 0.41171875 0.52890625 0.63671875 0.47265625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "bk3szp-1-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/bk3szp-1-_jpg.rf.a745dede0b1bb96a8490b26ff1de7151.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/bk3szp-1-_jpg.rf.a745dede0b1bb96a8490b26ff1de7151.txt",
+      "boxes": [
+        "1 0.4625 0.409375 0.66953125 0.240625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "broken-air-con-in-our_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/broken-air-con-in-our_jpg.rf.cbb37b7acf8b28bf2a7700834ba152ae.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/broken-air-con-in-our_jpg.rf.cbb37b7acf8b28bf2a7700834ba152ae.txt",
+      "boxes": [
+        "2 0.5046875 0.44140625 0.990625 0.8109375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "broken-air-con_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/broken-air-con_jpg.rf.71d4e1c3ea5bba1696ed80f5ecd79404.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/broken-air-con_jpg.rf.71d4e1c3ea5bba1696ed80f5ecd79404.txt",
+      "boxes": [
+        "2 0.53984375 0.40234375 0.778125 0.48203125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "c4d5f89968b03faff2a297c02330cf79_full_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/c4d5f89968b03faff2a297c02330cf79_full_jpg.rf.c157b6b67d8c084fdaa469b9930af9fd.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/c4d5f89968b03faff2a297c02330cf79_full_jpg.rf.c157b6b67d8c084fdaa469b9930af9fd.txt",
+      "boxes": [
+        "1 0.5484375 0.4546875 0.52109375 0.3078125"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "cassette-air-conditioner-5-300x300_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/cassette-air-conditioner-5-300x300_jpg.rf.5b9d45a3c13561bf58f65712e0551bbb.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/cassette-air-conditioner-5-300x300_jpg.rf.5b9d45a3c13561bf58f65712e0551bbb.txt",
+      "boxes": [
+        "0 0.48515625 0.5234375 0.9625 0.559375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "ceiling-air-conditioner_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/ceiling-air-conditioner_jpg.rf.28536b60794222a19afab2154ae75f00.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/ceiling-air-conditioner_jpg.rf.28536b60794222a19afab2154ae75f00.txt",
+      "boxes": [
+        "0 0.46328125 0.23515625 0.59296875 0.4421875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "crop-1606215195594_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/crop-1606215195594_jpg.rf.0579ce1b44dfae3ef3bb640f7bc9a6c7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/crop-1606215195594_jpg.rf.0579ce1b44dfae3ef3bb640f7bc9a6c7.txt",
+      "boxes": [
+        "1 0.5859375 0.45859375 0.63828125 0.90390625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "crop-1606215286111_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/crop-1606215286111_jpg.rf.5fb6134ecf9a84f5df719606ab1d66f9.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/crop-1606215286111_jpg.rf.5fb6134ecf9a84f5df719606ab1d66f9.txt",
+      "boxes": [
+        "1 0.49765625 0.52109375 0.79375 0.70078125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "demo3-ct-img3_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/demo3-ct-img3_jpg.rf.dfd70bb466e233324127c2b2ecdb082d.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/demo3-ct-img3_jpg.rf.dfd70bb466e233324127c2b2ecdb082d.txt",
+      "boxes": [
+        "2 0.5296875 0.23984375 0.5703125 0.4796875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "depositphotos_139877300-stock-photo-technician-repairing-air-conditioner_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/depositphotos_139877300-stock-photo-technician-repairing-air-conditioner_jpg.rf.27297a6eea3caf9d5f9045b36edd35ef.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/depositphotos_139877300-stock-photo-technician-repairing-air-conditioner_jpg.rf.27297a6eea3caf9d5f9045b36edd35ef.txt",
+      "boxes": [
+        "2 0.3921875 0.184375 0.27578125 0.32265625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "depositphotos_308195888-stock-photo-close-up-technician-service-cleaning_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/depositphotos_308195888-stock-photo-close-up-technician-service-cleaning_jpg.rf.e9776ad4df5ffca3a035790db1489054.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/depositphotos_308195888-stock-photo-close-up-technician-service-cleaning_jpg.rf.e9776ad4df5ffca3a035790db1489054.txt",
+      "boxes": [
+        "2 0.5 0.403125 1 0.80625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "depositphotos_332870814-stock-photo-smiling-boyfriend-girlfriend-pointing-fingers_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/depositphotos_332870814-stock-photo-smiling-boyfriend-girlfriend-pointing-fingers_jpg.rf.5f9ab23a39c3062d1c0eff63236beaa7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/depositphotos_332870814-stock-photo-smiling-boyfriend-girlfriend-pointing-fingers_jpg.rf.5f9ab23a39c3062d1c0eff63236beaa7.txt",
+      "boxes": [
+        "2 0.4859375 0.334375 0.48515625 0.3671875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "depositphotos_61918931-stock-photo-air-conditioner-system-isolated-on_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/depositphotos_61918931-stock-photo-air-conditioner-system-isolated-on_jpg.rf.efed38c2f1732ef6285100f38909735c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/depositphotos_61918931-stock-photo-air-conditioner-system-isolated-on_jpg.rf.efed38c2f1732ef6285100f38909735c.txt",
+      "boxes": [
+        "2 0.49453125 0.47578125 0.9890625 0.64375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "depositphotos_64643841-stock-photo-electrician-repairing-air-conditioner_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/depositphotos_64643841-stock-photo-electrician-repairing-air-conditioner_jpg.rf.bdf8260cb9894445c323507a1d218003.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/depositphotos_64643841-stock-photo-electrician-repairing-air-conditioner_jpg.rf.bdf8260cb9894445c323507a1d218003.txt",
+      "boxes": [
+        "2 0.6875 0.43671875 0.625 0.8734375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "e0b981e0b8ade0b8a3e0b98ce0b895e0b8b1e0b989e0b887e0b981e0b882e0b8a7e0b899_cace_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/e0b981e0b8ade0b8a3e0b98ce0b895e0b8b1e0b989e0b887e0b981e0b882e0b8a7e0b899_cace_jpg.rf.b98ac54464263e017cca4476436da022.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/e0b981e0b8ade0b8a3e0b98ce0b895e0b8b1e0b989e0b887e0b981e0b882e0b8a7e0b899_cace_jpg.rf.b98ac54464263e017cca4476436da022.txt",
+      "boxes": [
+        "1 0.4890625 0.56484375 0.83046875 0.8015625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "f09e53c5e8b3328b86b6b3adb4bb86ad_full_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/f09e53c5e8b3328b86b6b3adb4bb86ad_full_jpg.rf.788fa319009ccc9e7399719070344488.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/f09e53c5e8b3328b86b6b3adb4bb86ad_full_jpg.rf.788fa319009ccc9e7399719070344488.txt",
+      "boxes": [
+        "1 0.6796875 0.29296875 0.640625 0.2515625"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "fha-768x576_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/fha-768x576_jpg.rf.4bc5afaa139b06b0c501fcce4c6b4723.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/fha-768x576_jpg.rf.4bc5afaa139b06b0c501fcce4c6b4723.txt",
+      "boxes": [
+        "1 0.48359375 0.509375 0.8828125 0.4203125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "gettyimages-1325708905-612x612_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/gettyimages-1325708905-612x612_jpg.rf.46aab27cc92d4f10b62c9b08aec281c5.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/gettyimages-1325708905-612x612_jpg.rf.46aab27cc92d4f10b62c9b08aec281c5.txt",
+      "boxes": [
+        "2 0.31015625 0.1953125 0.43125 0.38984375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "gettyimages-1351448892-612x612_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/gettyimages-1351448892-612x612_jpg.rf.2b5a4792856df4d1173aa1683977b95a.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/gettyimages-1351448892-612x612_jpg.rf.2b5a4792856df4d1173aa1683977b95a.txt",
+      "boxes": [
+        "2 0.49140625 0.4265625 0.77265625 0.3546875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "gettyimages-157482774-612x612_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/gettyimages-157482774-612x612_jpg.rf.9d23777e803b9a7d43cae7c1846aaadf.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/gettyimages-157482774-612x612_jpg.rf.9d23777e803b9a7d43cae7c1846aaadf.txt",
+      "boxes": [
+        "2 0.5015625 0.31015625 0.6875 0.45859375"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "heating-company-corvallis-gallery-8-9_jpeg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/heating-company-corvallis-gallery-8-9_jpeg.rf.0cb75356bcda0be8287381d9ed3ba047.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/heating-company-corvallis-gallery-8-9_jpeg.rf.0cb75356bcda0be8287381d9ed3ba047.txt",
+      "boxes": [
+        "2 0.5 0.30703125 1 0.46875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "images-1-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/images-1-_jpg.rf.f0cc2750f8c6208e4b02e9b2a1fbc4f7.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/images-1-_jpg.rf.f0cc2750f8c6208e4b02e9b2a1fbc4f7.txt",
+      "boxes": [
+        "2 0.55234375 0.19296875 0.62109375 0.37265625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "istockphoto-1215430465-612x612_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/istockphoto-1215430465-612x612_jpg.rf.8732619074af59e1e9814fd7a7ded1aa.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/istockphoto-1215430465-612x612_jpg.rf.8732619074af59e1e9814fd7a7ded1aa.txt",
+      "boxes": [
+        "2 0.38359375 0.42734375 0.7671875 0.8546875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "istockphoto-1368514998-612x612_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/istockphoto-1368514998-612x612_jpg.rf.b29968e11e52a5566be3ebd743bd7687.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/istockphoto-1368514998-612x612_jpg.rf.b29968e11e52a5566be3ebd743bd7687.txt",
+      "boxes": [
+        "2 0.2984375 0.39453125 0.596875 0.78828125"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "lg-air-conditioner-dualsplit-900012000-btu-inverter-artcool-gallery-heat-pump-max-surface-area-3050-m-1-_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/lg-air-conditioner-dualsplit-900012000-btu-inverter-artcool-gallery-heat-pump-max-surface-area-3050-m-1-_jpg.rf.5f697a72dd063205fb7b476096fb82c6.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/lg-air-conditioner-dualsplit-900012000-btu-inverter-artcool-gallery-heat-pump-max-surface-area-3050-m-1-_jpg.rf.5f697a72dd063205fb7b476096fb82c6.txt",
+      "boxes": [
+        "2 0.5265625 0.47890625 0.90859375 0.65859375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "lg-air-conditioner-dualsplit-900012000-btu-inverter-artcool-gallery-heat-pump-max-surface-area-3050-m_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/lg-air-conditioner-dualsplit-900012000-btu-inverter-artcool-gallery-heat-pump-max-surface-area-3050-m_jpg.rf.9e3eb35820f6f329f31ed85fc4f1285e.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/lg-air-conditioner-dualsplit-900012000-btu-inverter-artcool-gallery-heat-pump-max-surface-area-3050-m_jpg.rf.9e3eb35820f6f329f31ed85fc4f1285e.txt",
+      "boxes": [
+        "2 0.484375 0.4640625 0.94453125 0.8328125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "maxresdefault_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/maxresdefault_jpg.rf.86d2c8c6560999688df33583d54c6f52.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/maxresdefault_jpg.rf.86d2c8c6560999688df33583d54c6f52.txt",
+      "boxes": [
+        "0 0.4875 0.171875 0.40546875 0.30859375"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "modern-air-conditioner-unit-service-cleaning-the-filter-fumigation-air-conditioner-service-2AEJTB4_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/modern-air-conditioner-unit-service-cleaning-the-filter-fumigation-air-conditioner-service-2AEJTB4_jpg.rf.b03ec6a66f97727a54b7a3a40b3500ca.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/modern-air-conditioner-unit-service-cleaning-the-filter-fumigation-air-conditioner-service-2AEJTB4_jpg.rf.b03ec6a66f97727a54b7a3a40b3500ca.txt",
+      "boxes": [
+        "2 0.4375 0.39609375 0.83203125 0.7921875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "mqdefault_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/mqdefault_jpg.rf.91d9730e35720450e8a601e760c0fd4b.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/mqdefault_jpg.rf.91d9730e35720450e8a601e760c0fd4b.txt",
+      "boxes": [
+        "0 0.50546875 0.3515625 0.32890625 0.65390625"
+      ],
+      "variantsCount": 6
+    },
+    {
+      "prefix": "nwc2_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/nwc2_jpg.rf.6377a6a7084bf31a05475832b175e054.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/nwc2_jpg.rf.6377a6a7084bf31a05475832b175e054.txt",
+      "boxes": [
+        "0 0.46953125 0.51875 0.909375 0.546875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "original-1606278808452_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/original-1606278808452_jpg.rf.653c508172766b3ef495052b7d69b511.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/original-1606278808452_jpg.rf.653c508172766b3ef495052b7d69b511.txt",
+      "boxes": [
+        "0 0.4984375 0.52109375 0.96484375 0.42421875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "original-1613988496258_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/original-1613988496258_jpg.rf.7d551cd0430ef4c18a828aeea6a938b0.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/original-1613988496258_jpg.rf.7d551cd0430ef4c18a828aeea6a938b0.txt",
+      "boxes": [
+        "1 0.54609375 0.4375 0.71328125 0.31796875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "panasonic-cassette_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/panasonic-cassette_jpg.rf.6633b77a90c6fe6efdd1c5d78ba31e22.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/panasonic-cassette_jpg.rf.6633b77a90c6fe6efdd1c5d78ba31e22.txt",
+      "boxes": [
+        "0 0.503125 0.56328125 0.66171875 0.6359375"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "pool-house-design-12_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/pool-house-design-12_jpg.rf.0abe917232be6d51abf1b129ce9f091e.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/pool-house-design-12_jpg.rf.0abe917232be6d51abf1b129ce9f091e.txt",
+      "boxes": [
+        "0 0.5921875 0.2421875 0.16015625 0.1734375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "pool-house-design-14_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/pool-house-design-14_jpg.rf.9ea7f0cc1fb83a3a37a2ac55af242537.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/pool-house-design-14_jpg.rf.9ea7f0cc1fb83a3a37a2ac55af242537.txt",
+      "boxes": [
+        "0 0.37265625 0.2046875 0.13515625 0.11328125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "pool-house-design-15_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/pool-house-design-15_jpg.rf.44961a2922697da36261c2885d91fbde.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/pool-house-design-15_jpg.rf.44961a2922697da36261c2885d91fbde.txt",
+      "boxes": [
+        "0 0.4265625 0.18828125 0.16328125 0.17421875"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "qknjgzdh2BD45yS9yN6-o_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/qknjgzdh2BD45yS9yN6-o_jpg.rf.a12221d3b5e1f567ce635c4c65b5cf6c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/qknjgzdh2BD45yS9yN6-o_jpg.rf.a12221d3b5e1f567ce635c4c65b5cf6c.txt",
+      "boxes": [
+        "2 0.4953125 0.409375 0.990625 0.59765625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "resize-1606472910724_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/resize-1606472910724_jpg.rf.f2221b5707aab1d0895c4198a2cfe052.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/resize-1606472910724_jpg.rf.f2221b5707aab1d0895c4198a2cfe052.txt",
+      "boxes": [
+        "1 0.4828125 0.384375 0.96328125 0.2890625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "shutterstock_1712693032-edit-1024x662_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/shutterstock_1712693032-edit-1024x662_jpg.rf.54caf14353f6152197e72ff7bc1f5008.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/shutterstock_1712693032-edit-1024x662_jpg.rf.54caf14353f6152197e72ff7bc1f5008.txt",
+      "boxes": [
+        "2 0.42578125 0.43515625 0.7453125 0.7890625"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "spd_2018102891955_b_jpg",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/spd_2018102891955_b_jpg.rf.e0dfd67c05753b3ee19f929a804ca45b.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/spd_2018102891955_b_jpg.rf.e0dfd67c05753b3ee19f929a804ca45b.txt",
+      "boxes": [
+        "1 0.571875 0.41796875 0.63828125 0.3375"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "spd_20181029145458_b_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/spd_20181029145458_b_jpg.rf.1fda846ac48acecbb932569d6520c0ab.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/spd_20181029145458_b_jpg.rf.1fda846ac48acecbb932569d6520c0ab.txt",
+      "boxes": [
+        "1 0.4484375 0.475 0.828125 0.54765625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "spd_20181101100440_b_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/spd_20181101100440_b_jpg.rf.0eac60169a083e292dde8c64badfba3d.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/spd_20181101100440_b_jpg.rf.0eac60169a083e292dde8c64badfba3d.txt",
+      "boxes": [
+        "1 0.44765625 0.54296875 0.7765625 0.4625"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "spd_20181101130249_b_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/spd_20181101130249_b_jpg.rf.3ac631f66e257b91e80b1413253adb75.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/spd_20181101130249_b_jpg.rf.3ac631f66e257b91e80b1413253adb75.txt",
+      "boxes": [
+        "1 0.4296875 0.34453125 0.859375 0.62421875"
+      ],
+      "variantsCount": 1
+    },
+    {
+      "prefix": "spd_20181101132455_b_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/spd_20181101132455_b_jpg.rf.ce7d250d01d94809cd8139c98909b80b.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/spd_20181101132455_b_jpg.rf.ce7d250d01d94809cd8139c98909b80b.txt",
+      "boxes": [
+        "1 0.3203125 0.42578125 0.521875 0.52265625",
+        "1 0.72578125 0.62265625 0.20390625 0.22109375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "spd_20181225123101_b_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/spd_20181225123101_b_jpg.rf.050329bd4c43fc12f31c4225e4d756cf.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/spd_20181225123101_b_jpg.rf.050329bd4c43fc12f31c4225e4d756cf.txt",
+      "boxes": [
+        "0 0.4421875 0.6421875 0.6078125 0.27109375"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "stock-photo-air-conditioner-consumption_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/stock-photo-air-conditioner-consumption_jpg.rf.10dbe22c1ac67176aee584e2408987a9.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/stock-photo-air-conditioner-consumption_jpg.rf.10dbe22c1ac67176aee584e2408987a9.txt",
+      "boxes": [
+        "2 0.5421875 0.4625 0.725 0.878125"
+      ],
+      "variantsCount": 3
+    },
+    {
+      "prefix": "technician-checking-air-conditioner_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/technician-checking-air-conditioner_jpg.rf.c9643967034d1df21548b7f4ee59326c.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/technician-checking-air-conditioner_jpg.rf.c9643967034d1df21548b7f4ee59326c.txt",
+      "boxes": [
+        "2 0.4609375 0.46953125 0.921875 0.80546875"
+      ],
+      "variantsCount": 1
+    }
+  ],
+  "quarantined": [
+    {
+      "prefix": "670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.2f219491fecd2c854cb1541cde0091a2.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.2f219491fecd2c854cb1541cde0091a2.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    },
+    {
+      "prefix": "670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.5afbba44cec39cc24ecafef57e55b82e.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.5afbba44cec39cc24ecafef57e55b82e.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    },
+    {
+      "prefix": "670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.b8243fdf88469af58263847eca5c9e27.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.b8243fdf88469af58263847eca5c9e27.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    },
+    {
+      "prefix": "72577068_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.d7a764c3d7c43c54c2afba9f3ccdefbb.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/72577068_jpg.rf.d7a764c3d7c43c54c2afba9f3ccdefbb.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    },
+    {
+      "prefix": "72577068_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.ecf24f4737bcc20787a30ea97f4da10a.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/72577068_jpg.rf.ecf24f4737bcc20787a30ea97f4da10a.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    },
+    {
+      "prefix": "72577068_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.fa74374a1c2d9b7b18817851440c46ef.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/72577068_jpg.rf.fa74374a1c2d9b7b18817851440c46ef.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    },
+    {
+      "prefix": "retro-old-air-conditioner-air-conditioning-cooling-C74RE3_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/retro-old-air-conditioner-air-conditioning-cooling-C74RE3_jpg.rf.a32779cf5c06dbfcd8c93310174ecbfd.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/retro-old-air-conditioner-air-conditioning-cooling-C74RE3_jpg.rf.a32779cf5c06dbfcd8c93310174ecbfd.txt",
+      "boxes": [],
+      "reason": "EMPTY_LABEL_VISIBLE_AC_NEVER_NEGATIVE"
+    }
+  ],
+  "rejected": [
+    {
+      "prefix": "-500x400_png",
+      "split": "test",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/images/-500x400_png.rf.a8a3c97c658367c7c9daa4a6309d6626.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/test/labels/-500x400_png.rf.a8a3c97c658367c7c9daa4a6309d6626.txt",
+      "boxes": [
+        "1 0.49453125 0.72265625 0.30703125 0.24296875",
+        "0 0.1734375 0.68046875 0.265625 0.25234375",
+        "2 0.19375 0.35625 0.315625 0.26015625"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "1384415422-1369984648-o_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1384415422-1369984648-o_jpg.rf.6a906c654d1a877dd4e136730644eca9.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1384415422-1369984648-o_jpg.rf.6a906c654d1a877dd4e136730644eca9.txt",
+      "boxes": [
+        "1 0.7140625 0.4828125 0.57109375 0.965625"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "1384415422-1369984648-o_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1384415422-1369984648-o_jpg.rf.7435a26c4e594b4091fc5632a7ce5da8.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1384415422-1369984648-o_jpg.rf.7435a26c4e594b4091fc5632a7ce5da8.txt",
+      "boxes": [
+        "1 0.7140625 0.4828125 0.57109375 0.965625"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "1384415422-1369984648-o_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/1384415422-1369984648-o_jpg.rf.d01df001e2c221da5b843460cc079476.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/1384415422-1369984648-o_jpg.rf.d01df001e2c221da5b843460cc079476.txt",
+      "boxes": [
+        "1 0.7140625 0.4828125 0.57109375 0.965625"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "AC-Type-1200x600_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/AC-Type-1200x600_jpg.rf.b3a88f5bf28e2b9610393fda9d2f7a57.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/AC-Type-1200x600_jpg.rf.b3a88f5bf28e2b9610393fda9d2f7a57.txt",
+      "boxes": [
+        "0 0.82734375 0.728125 0.31171875 0.4765625",
+        "1 0.815625 0.1671875 0.3171875 0.334375",
+        "2 0.503125 0.1390625 0.28046875 0.278125"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "AC-Type-1200x600_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/AC-Type-1200x600_jpg.rf.e2064cb83edb58aeb363174028b56ccf.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/AC-Type-1200x600_jpg.rf.e2064cb83edb58aeb363174028b56ccf.txt",
+      "boxes": [
+        "0 0.82734375 0.728125 0.31171875 0.4765625",
+        "1 0.815625 0.1671875 0.3171875 0.334375",
+        "2 0.503125 0.1390625 0.28046875 0.278125"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "AC-Type-1200x600_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/AC-Type-1200x600_jpg.rf.f704923312bfb74573d61535fa742fee.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/AC-Type-1200x600_jpg.rf.f704923312bfb74573d61535fa742fee.txt",
+      "boxes": [
+        "0 0.82734375 0.728125 0.31171875 0.4765625",
+        "1 0.815625 0.1671875 0.3171875 0.334375",
+        "2 0.503125 0.1390625 0.28046875 0.278125"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "images_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/images_jpg.rf.20fd4289e4bb6b49453faf6414cfa9c3.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/images_jpg.rf.20fd4289e4bb6b49453faf6414cfa9c3.txt",
+      "boxes": [
+        "2 0.559375 0.6015625 0.88125 0.63046875"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "images_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/images_jpg.rf.aeda96a0a0e23c756949eac2d8f22a35.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/images_jpg.rf.aeda96a0a0e23c756949eac2d8f22a35.txt",
+      "boxes": [
+        "2 0.559375 0.6015625 0.88125 0.63046875"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "images_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/images_jpg.rf.d4322eeee4190faaf0937d29ab82a037.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/images_jpg.rf.d4322eeee4190faaf0937d29ab82a037.txt",
+      "boxes": [
+        "2 0.559375 0.6015625 0.88125 0.63046875"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    },
+    {
+      "prefix": "resize-1616582049217_jpg",
+      "split": "train",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/resize-1616582049217_jpg.rf.cd0ed241d6c7d43cd35b1bf6613525e0.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/labels/resize-1616582049217_jpg.rf.cd0ed241d6c7d43cd35b1bf6613525e0.txt",
+      "boxes": [
+        "1 0.515625 0.41015625 0.73671875 0.2046875"
+      ],
+      "reason": "NEAR_DUPLICATE_OF_-1_jpg"
+    },
+    {
+      "prefix": "two-air-conditioning-compressors-are-hung-on-wall-photo_jpg",
+      "split": "valid",
+      "image": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/two-air-conditioning-compressors-are-hung-on-wall-photo_jpg.rf.80085591f66fd99e4f7990cd6927d078.jpg",
+      "label": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/labels/two-air-conditioning-compressors-are-hung-on-wall-photo_jpg.rf.80085591f66fd99e4f7990cd6927d078.txt",
+      "boxes": [
+        "2 0.79453125 0.371875 0.39921875 0.32421875"
+      ],
+      "reason": "VISUAL_REVIEW_BAD_BBOX_OR_UNLABELED_AC"
+    }
+  ]
+}

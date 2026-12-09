@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-06T08:18:12.577662+00:00",
+  "overall": "IN_PROGRESS",
+  "counts": {
+    "COMPLETED": 35,
+    "IN_PROGRESS": 15,
+    "BLOCKED": 5
+  },
+  "usageScope": "RESEARCH_ONLY",
+  "tasks": [
+    {
+      "task": "FT-001",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "pwd, git branch/status/diff, artifact inventory, read-only DB catalog check, serving model hashes, disk/RAM/CPU/GPU checked and persisted without destructive git ops",
+      "output": "Snapshot saved (15.11 GiB free, 0 CUDA GPU, 6 cat/70 target/693 svc DB read-only verified)",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "workspace-snapshot.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-002",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Tracker covers FT-001..FT-055 with concrete Acceptance Criteria; checkpoint JSON created and updated per phase",
+      "output": "Tracker & checkpoint initialized",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "FT-EXECUTION-TRACKER.md",
+          "exists": true
+        },
+        {
+          "path": "checkpoint.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-003",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "All 76 visual concepts audited with Vietnamese/English names, target UUIDs, keywords, sources, licenses, downloaded data, annotation types, readiness, and blockers",
+      "output": "76 concepts updated: 10 READY_FOR_TRIAL_TRAINING, 31 READY_FOR_REVIEW, 16 AMBIGUOUS, 13 NO_DATA, 4 INCOMPLETE, 2 PARTIAL",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "coverage-matrix.json",
+          "exists": true
+        },
+        {
+          "path": "COVERAGE-MATRIX.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-004",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Dataset discovery verified across Roboflow/Open Images/COCO/public sources; downloadability & annotations verified; no unverified snippets treated as approved",
+      "output": "Public source acquisition verified; COCO annotation license is not a blanket image license",
+      "blocker": "Per-image rights findings tracked under FT-011/021/027",
+      "evidencePaths": [
+        {
+          "path": "expansion-evidence/mc-validation-report.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-005",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Household Appliances source metadata, per-class names/counts, license, version, and downloaded files inspected visually & structurally",
+      "output": "3,821 imgs visually audited via contact sheets; cid=5 microwave rejected (mislabelled); cid=1/11/neg noise excluded",
+      "blocker": "Corrupted v1 data.yaml fixed via SDK/visual audit",
+      "evidencePaths": [
+        {
+          "path": "expansion-evidence/household-v1-audit.json",
+          "exists": true
+        },
+        {
+          "path": "expansion-evidence/hh-visual-exclusions.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-006",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "All 76 concepts ranked with explicit readiness statuses (READY_FOR_TRAINING vs READY_FOR_REVIEW) and top 5-10 trainable classes selected",
+      "output": "Selected top 10 FixGo classes",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "class-readiness-ranking.json",
+          "exists": true
+        },
+        {
+          "path": "CLASS-READINESS-RANKING.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-007",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Acquisition plan targets ~500 unique positive/class, ~10% negative, separate OOD, distinguishing unique vs positive vs instances vs groups",
+      "output": "4,216 planned candidates (3,666 pos / 430 neg / 120 OOD)",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "data-acquisition-plan.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-008",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "AIR dataset README/version/class names/augmentation/lineage checked; 7 empty-label AC images quarantined; accepted/rejected/review subsets built",
+      "output": "254 raw -> 7 empty quarantined, 12 visual rejects, 92 clean unique groups",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "expansion-evidence/air-recovery-audit.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-009",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "OUTLET annotation types verified; valid polygons converted to envelope bbox proposals; small/partial/missing instances & lineage audited before accept/reject",
+      "output": "11,204 raw -> 5 bursts collapsed + 15 polygons excluded -> 44 clean non-burst + OI/COCO",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "expansion-evidence/outlet-recovery-audit.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-010",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Sink dataset expanded from OI train / COCO / verified plumbing sources toward ~500 positives with whole-object extent & new holdout",
+      "output": "Historical 687 Sink-positive image acquisition; current all-class approval reopened in FT-015",
+      "blocker": "Acquisition complete; per-image completeness/rights not blanket approved",
+      "evidencePaths": [
+        {
+          "path": "multiclass-audit.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-011",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Priority additional visual classes acquired with verified license, downloaded images/labels, and quality review",
+      "output": "No new image downloads;46 cached native frames reviewed;26 new approvals",
+      "blocker": "Domestic approved counts insufficient; API key unavailable this session and upstream RF rights unverified",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-012",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Every download batch checks disk free space (keep >=6 GiB buffer), archive/extracted sizes, RAM, duplicate downloads, archive safety",
+      "output": "Maintained >=13.2 GiB free disk (target >=6 GiB); safe streaming",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "MULTICLASS-DATASET-AUDIT.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-013",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Every candidate image/label passes decode, dims, coordinates, bbox bounds, polygon/duplicate/conflict checks; errors classified FIXED/EXCLUDED/REVIEW_REQUIRED",
+      "output": "350 new images passed decode/box structure checks;4 LVIS candidates rejected for tiny/out-of-bounds source boxes; sources unchanged",
+      "blocker": "Structural pass does not approve semantic/all-class labels",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-014",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Representative contact sheets per source/class with image ID, source, class, bbox overlay, status inspected for extent/mislabeling/multi-object misses",
+      "output": "350 new frames in44 sheets +63 prior V2 negatives in7 sheets screened; full-image repair evidence persisted",
+      "blocker": "All-class completeness remains FT-015",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-015",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Cross-class annotation completeness controlled for multi-class merges; unlabeled co-occurring target objects annotated or quarantined; limitations logged",
+      "output": "33 all-class approved total;25 new positive refinements/36boxes;121 known cases triaged4approved/114excluded/3reserved",
+      "blocker": "1721 still require review; exclusions do not equal repaired labels",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-016",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "SHA-256, decoded pixel SHA, perceptual hash (dHash/pHash), and source/creator/augmentation lineage grouped; zero cross-split leakage",
+      "output": "25 protected-v3 rows quarantined;10 creator components/140 rows assigned wholly to training in derived V2",
+      "blocker": "Keep aliases conservative; repeat complete leakage gate on final accepted pool",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-017",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Verified Easy/Hard Negatives (~10% of positives) and OOD pool collected with empty labels and checked against all trained classes",
+      "output": "3 full-frame approved negatives;Wii LAN adapter false outlet corrected;confirmed old sink-negative excluded",
+      "blocker": "Remaining negative review/completeness unfinished",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-018",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Per-class quality gate evaluated individually with explicit approval evidence; unapproved classes remain in backlog",
+      "output": "Accepted counts explicitly separated:AC13,outlet13,faucet5,sink5,fridge3;not raw counts",
+      "blocker": "Blender/washer0approved;all class milestones unmet",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-019",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Versioned canonical class mapping with contiguous YOLO IDs, target UUIDs/slugs, active status check, checksummed without DB writes",
+      "output": "Contiguous 0..9 mapping verified 10/10 active in PostgreSQL",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "multiclass-class-mapping.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-020",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Reproducible ~70/15/15 group-disjoint split with fixed seed; fresh locked test holdout disjoint from old Sink v1 test",
+      "output": "Derived grouped split resolves10 conflicts with41 changed assignments;0eligible cross-split groups",
+      "blocker": "Final accepted-pool train/val/test coverage and independent V4 incomplete",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-021",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Complete YOLO dataset exported (images/labels train/val/test, data.yaml, manifest, mapping, ontology, attribution, license, checksums, audit) & validated",
+      "output": "136 OI grants restored by exact cached per-image CSV join;versioned rights exported",
+      "blocker": "13legacy LVIS rights still quarantined;RF upstream ownership unverified",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-efficient-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-efficient-acceptance-summary.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-022",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Actual per-class audit table and totals (unique, positive, negative, instances, splits, OOD, rejected, review, leakage) verified from exported manifest",
+      "output": "3,932 imgs / 6,778 instances / 0 leakage",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "MULTICLASS-DATASET-AUDIT.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-023",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Sink v1 failure analyzed from results.csv/args.yaml/eval/scales distinguishing VERIFIED vs HYPOTHESIS vs NOT VERIFIED",
+      "output": "Verified batch=2 + warmup_bias_lr=0.1 cls_loss spike + small boxes",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "sink-failure-analysis.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-024",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Controlled validation-only diagnostic experiments (e.g. lr/optimizer/warmup/overfit sanity check) run with evidence justifying main training config",
+      "output": "Validation-only640/960 controlled probe executed: recall unchanged, small recall improves with more FP/latency; no training",
+      "blocker": "Not a v2-trained architecture comparison; data gate precedes retraining",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-025",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Compute rechecked (CPU/RAM/GPU/CUDA/XPU/PyTorch/Ultralytics/Disk/Network) for main multi-class training",
+      "output": "Torch 2.14.1+cu130 CPU, Ultralytics 8.4.188, 13.3 GiB free",
+      "blocker": "Local CUDA/XPU GPU absent",
+      "evidencePaths": [
+        {
+          "path": "compute-verification.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-026",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Complete end-to-end GPU training notebook prepared (if local GPU absent) with checksums, train/val, checkpoints/resume, test/OOD eval, export, zero secrets",
+      "output": "7 code cells parsed; archive/mapping/paths/export executed; true-resume control tested with mocks; validation only",
+      "blocker": "Prepared notebook scope complete; actual GPU/Drive runtime not executed",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/notebook-validation.txt",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/gpu-kit.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-027",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Approved-only cloud dataset bundle built with data.yaml, manifest, mapping, attribution, license, checksums, training config, integrity verified",
+      "output": "Original ZIP/kit/notebook immutable; next research training contract is BLOCKED_DATASET_NOT_READY",
+      "blocker": "New v2 ZIP not built, no Colab request",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-028",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "YOLOv8n Detection architecture/task/source/checksum/license/runtime compatibility verified",
+      "output": "detect task, nc=80->10 cls_remap, runtime .venv compatible",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "yolov8n-compatibility.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-029",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Justified transfer-learning main config (imgsz 640, epochs<=100, patience 20-30, fixed seed, train-only aug, checkpoint/resume) finalized",
+      "output": "Strategy A Stage2 warm start; max45 epochs/patience18/AdamW lr .0003; new optimizer",
+      "blocker": "No quality guarantee; GPU not executed",
+      "evidencePaths": [
+        {
+          "path": "mc-gpu-finetune-config.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/validation-data-audit.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-030",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Pre-training verification PASS on dataset, mapping, split audit, model task, device, config, resources",
+      "output": "Original pins plus imported GPU best and sealed-v3 version verified; v2 research data gate false",
+      "blocker": "Accepted class coverage, all-class labels, negative correctness and split review unresolved",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-031",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Actual multi-class training executed (local or GPU) with saved best.pt/last.pt/args.yaml/results.csv/results.png/logs/manifests",
+      "output": "Executed 2-stage CPU 640px training: Stage 1 (4ep freeze=10, 38m26s) + Stage 2 (4ep freeze=0, 53m40s); best.pt/last.pt/results.csv/args.yaml SHA-verified",
+      "blocker": "Local CPU capacity limits 60ep convergence (GPU Colab bundle ready)",
+      "evidencePaths": [
+        {
+          "path": "fixgo-mc10-stage1-v1-result.json",
+          "exists": true
+        },
+        {
+          "path": "fixgo-mc10-stage2-v1-result.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-032",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Validation-only threshold/IoU selection performed and model SHA + thresholds + config locked prior to independent test evaluation",
+      "output": "Compared Stage1 (`mAP50=0.6330`), Stage2 (`0.6699`), GPU `best.pt`/`last.pt` (`b85ebbd8...`, `0.6712`, `mAP50-95=0.4705`, `macroF1=0.6865`) on untouched 581 val imgs; locked `best.pt` + `thr=0.35` + `nmsIou=0.60` prior to holdout eval",
+      "blocker": "Model below acceptance; re-selection only valid prior to final holdout",
+      "evidencePaths": [
+        {
+          "path": "../../.detector-data/gpu-selection/selection-lock-post-holdout.json",
+          "exists": false
+        },
+        {
+          "path": "fixgo-mc10-stage2-v1-val-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-033",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Independent locked test set evaluated with P/R/F1/mAP50/mAP50-95, per-class metrics, TP/FP/FN, confusion/PR/F1 curves, latency, size",
+      "output": "Locked `529`-img fresh v3 (`461` pos/`769` inst + `68` OOD) evaluated ONCE on GPU `best.pt` (`b85ebbd8...`): `P=68.06%`, `R=56.09%`, `mAP50=58.97%`, `mAP50-95=35.47%` (`AC 36.1%`, `faucet 28.9%`, `sink 36.3%`, `outlet 42.3%`, `toilet 79.2%`), `40.4-45.3 ms` (ONE-SHOT LEDGER SEALED)",
+      "blocker": "Both v1 historical test and v3 holdout disclosed & sealed",
+      "evidencePaths": [
+        {
+          "path": "../../.detector-data/gpu-final/gpu-mc10-stage2-v1-eval/evaluation/evaluation-report.json",
+          "exists": false
+        },
+        {
+          "path": "mc10-stage2-test-v1/evaluation-report.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-034",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Dedicated OOD & hard-negative evaluation measuring FP image rate, global/class rejection, false acceptance, multi/partial/small scenes",
+      "output": "Measured GPU 45ep `best.pt` on `68` 100% visually-verified fresh OOD images (without GT caveats): `oodFalsePositiveImageRate=0.2206` (`15/68`), `oodUnknownRejectionRate=0.7794`, `meanLatencyMs=45.33 ms`",
+      "blocker": "Measured complete; exceeds `<=0.05` acceptance gate (enforced under FT-036)",
+      "evidencePaths": [
+        {
+          "path": "../../.detector-data/gpu-final/gpu-mc10-stage2-v1-eval/evaluation/evaluation-report.json",
+          "exists": false
+        },
+        {
+          "path": "codex-evidence/fresh-curated-holdout-v3.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-035",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Fair comparison vs CLIP ViT-B/32 baseline on shared evaluation subset (target availability, top-1/top-3, mapping correctness, rejection, latency)",
+      "output": "Actual common56-Validation-image CLIP/YOLO/crop-hybrid business comparison; same definitions/universe; mapping/service snapshot metrics; unmeasured human/live metrics null",
+      "blocker": "Provisional annotations,54 positives/2 negatives, restricted10-target universe; no release claim",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/validation-business-hybrid.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/validation-resolution-probe.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-036",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Acceptance gates checked per class and aggregate (P>=.85, R>=.80, mAP50>=.85, mAP50-95>=.60, OOD FPR<=.05); no gate lowering or auto-prod promote",
+      "output": "GPU 45ep `fixgo-verified-selection-b85ebbd82a0c` rejected fail-closed (`mAP50=0.5897`, `mAP50-95=0.3547`, `OOD FPR=0.2206`, `acceptancePassed=false`); gates unchanged",
+      "blocker": "Quality below criteria; criteria unapproved; V2 AC & rights incomplete",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/gpu-mc10-release-assessment.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/fail-closed.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-037",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "If acceptance fails, validation-only error analysis table (FP/FN/confusion/box/domain/small/completeness/imbalance) produced",
+      "output": "Quantified 45ep plateau (`train/box_loss 1.036->0.573` vs `val 1.185->1.082`), small `<0.02` recall deficit (`outlet 16.7%`, `sink 40.4%`, `faucet 54.4%`, overall small `143/349`), source mismatch (`outlet COCO 16.3%` vs `OI 77.8%`), V1 AC shortage",
+      "blocker": "None",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/gpu-val-quality-analysis.json",
+          "exists": true
+        },
+        {
+          "path": "stage2-val-errors.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-038",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Controlled improvement experiments executed with per-experiment IDs and validation measurements",
+      "output": "Stage 2 (freeze=0, lr0=0.0006, 4ep) improved val P 63.5->72.8%, mAP50 61.3->65.4%, mAP50-95 39.7->44.2%",
+      "blocker": "Local CPU budget reached after 8 total epochs",
+      "evidencePaths": [
+        {
+          "path": "fixgo-mc10-stage2-v1-result.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-039",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Improved dataset/model version retrained, validated, locked, and evaluated on fresh holdout if prior test influenced changes",
+      "output": "Research recovery350 new valid images,1946-row isolated preview,24 v4 reserved candidates; no new training or v3 re-evaluation",
+      "blocker": "V2 data not ready, v4 not qualified/locked; failed GPU-v1 remains experimental",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-040",
+      "status": "BLOCKED",
+      "acceptanceCriteria": "Passing candidate best.pt, task, class names/count, SHA-256, dataset/ontology versions, mapping, metrics, runtime compatibility verified",
+      "output": "GPU `best.pt` (`b85ebbd8...`) SHA/task/classes verified cleanly, but fail-closed `acceptancePassed=false` blocks candidate promotion",
+      "blocker": "Blocked on FT-039 passing GPU model on V2 data",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/gpu-mc10-release-assessment.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-041",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Model registry updated with version, artifact, SHA, classes, supported/unsupported targets, eval, thresholds, releaseStatus, rollback ref",
+      "output": "Registered `fixgo-verified-selection-b85ebbd82a0c` in `registry-experimental` (`EXPERIMENTAL`, `activated=false`) alongside Stage 2 experimental; `CANDIDATE` blocked",
+      "blocker": "Blocked on FT-040 passing metrics",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/gpu-mc10-release-assessment.json",
+          "exists": true
+        },
+        {
+          "path": "mc10-model-manifest.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-042",
+      "status": "BLOCKED",
+      "acceptanceCriteria": "Development activation verified (feature flag, load, health, live inference, mapping, latency, fallback, rollback) without prod/CLIP overwrite",
+      "output": "Verified runtime validator refuses EXPERIMENTAL; OBJECT_DETECTOR_ENABLED=false; CLIP+cls unchanged",
+      "blocker": "Blocked on qualifying CANDIDATE",
+      "evidencePaths": [
+        {
+          "path": "mc10-release-assessment.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-043",
+      "status": "BLOCKED",
+      "acceptanceCriteria": "Live backend/AI API tested with real candidate (upload, bbox, modelVersion, mapping, UUID, confidence, multi-object, unknown, invalid, timeout, fallback)",
+      "output": "Live CLIP upload verified previously; live YOLO detector upload awaits qualifying candidate",
+      "blocker": "Blocked on FT-042",
+      "evidencePaths": []
+    },
+    {
+      "task": "FT-044",
+      "status": "BLOCKED",
+      "acceptanceCriteria": "DB target/category/active services/prices mapping verified read-only preserving object-first flow without order creation or auto-selection",
+      "output": "10/10 active target/category mappings; 119 active linked services with DB prices; read-only transaction",
+      "blocker": "Live qualified-candidate upload-to-service verification awaits FT-043",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/catalog-readonly.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/target-services-readonly.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-045",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Existing Customer App diagnosis/scan/bbox/multi-object/confirmation/service/manual/error UI flows verified",
+      "output": "Automated UI suites and web export pass; camera/gallery/device/candidate acceptance NOT RUN",
+      "blocker": "No qualified candidate or attached Android device",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/customer.txt",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/web.txt",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-046",
+      "status": "BLOCKED",
+      "acceptanceCriteria": "End-to-end real candidate flow verified across AI service + Backend + Customer App web/test client distinguishing YOLO vs CLIP",
+      "output": "Queued for Codex after FT-042..FT-045",
+      "blocker": "Blocked on FT-042",
+      "evidencePaths": []
+    },
+    {
+      "task": "FT-047",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Accurate user acceptance guide with startup commands, flags, supported classes/targets, fallback cases, and independent acceptance checklist",
+      "output": "Guide includes new photos, camera/picker/boxes/multi-target/DB services/unknown/manual/network/booking/rollback checklist",
+      "blocker": "Final supported-model instructions and actual user acceptance await qualifying candidate",
+      "evidencePaths": [
+        {
+          "path": "../13-customer-app-acceptance.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-048",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Automated data pipeline unit/regression tests executed (discovery, download, validation, mapping, polygon, dedup, leakage, split, negatives, guards, resume)",
+      "output": "97 detection/data/research-usage/business/group/quota/lock tests PASS; native recovery and cached reruns executed",
+      "blocker": "Actual future v2 training/export integration pending eligible dataset",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-recovery-regression.txt",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-049",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "AI Service automated tests executed (load, checksum, task, names, mapping, multi-det, invalid, unsupported, unavailable, timeout, fallback, flag, rollback)",
+      "output": "14 AI tests rerun PASS; serving CLIP and failed-detector guards unchanged",
+      "blocker": "Qualified candidate runtime acceptance still blocked",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-ai-regression.txt",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-050",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Backend diagnosis/mapping/service automated tests executed without touching business DB data",
+      "output": "9 suites/66 tests PASS; no business DB writes",
+      "blocker": "None for automated scope",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/backend.txt",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-051",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Customer App tests, typecheck, lint, web export executed and logged with exact counts/exit codes",
+      "output": "45 suites/214 tests PASS; tsc exit0; standalone correctness lint exit0; Expo web export exit0; mock-only onClear repair",
+      "blocker": "Automated scope complete; device acceptance tracked separately",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/checks.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/customer.txt",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/customer-lint-final.txt",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-052",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Existing docs under docs/ai-object-detection-implementation/ updated to reflect actual executed work and results",
+      "output": "Current research scope, acquisition/quality/business diagnostics and uncompleted gates synced into existing docs",
+      "blocker": "Documentation sync only; overall goal IN_PROGRESS",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-053",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Evidence index updated with exact paths, commands, outputs, metrics, tests, artifacts, checksums, zero secrets",
+      "output": "Current scripts/source-access/license/pool/experiment/test/integrity evidence indexed with reproducible commands",
+      "blocker": "Future qualified v2 GPU/final-v4/device evidence absent",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-054",
+      "status": "COMPLETED",
+      "acceptanceCriteria": "Requirement-by-requirement self-audit of FT-001..FT-053 verifying outputs, evidence, tests, blockers",
+      "output": "All55 statuses/evidence reconciled;FT-016/017/020 reopened;35 COMPLETED/15 IN_PROGRESS/5 BLOCKED",
+      "blocker": "Final DoD remains FT-055; no blanket data approval",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "task": "FT-055",
+      "status": "IN_PROGRESS",
+      "acceptanceCriteria": "Final Definition of Done evaluated honestly as COMPLETED, IN_PROGRESS, or BLOCKED",
+      "output": "Data acquisition and diagnostics executed, research rights scope recorded; failed detector disabled",
+      "blocker": "Complete qualified research data, independent v4, controlled GPU training and Customer acceptance required",
+      "evidencePaths": [
+        {
+          "path": "codex-evidence/v2-research-quality-audit.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/v2-new-acquisition-summary.json",
+          "exists": true
+        },
+        {
+          "path": "codex-evidence/research-usage-policy.json",
+          "exists": true
+        }
+      ]
+    }
+  ],
+  "currentQualityAudit": "v2-efficient-quality-audit.json"
+}

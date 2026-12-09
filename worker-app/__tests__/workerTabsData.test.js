@@ -69,3 +69,25 @@ it("updates show actual order status and a retry after network failure", async (
   fireEvent.press(ui.getByText("Hoàn thành"));
   expect(mockPush).toHaveBeenCalledWith("/(worker)/job/order-123456");
 });
+
+it('jobs filters an exact day on the server and displays the service group', async () => {
+  apiClient.get.mockResolvedValue(result([{ ...order, createdAt: '2026-12-04T03:00:00Z', category: { name: 'Điện dân dụng' } }]));
+  const ui = render(<Jobs />);
+  await waitFor(() => expect(ui.getByText('Nhóm dịch vụ: Điện dân dụng')).toBeTruthy());
+  jest.useFakeTimers({ now: new Date(2026, 11, 4, 12) });
+  fireEvent.press(ui.getByLabelText('Chọn ngày công việc'));
+  fireEvent.press(ui.getByLabelText('Chọn ngày 4/12/2026'));
+  jest.useRealTimers();
+  const from = new Date(2026, 11, 4).toISOString();
+  const to = new Date(2026, 11, 5).toISOString();
+  await waitFor(() => expect(apiClient.get).toHaveBeenCalledWith('/orders', { params: { page: 1, limit: 20, fromDate: from, toDate: to } }));
+});
+
+it('closes the calendar without changing the date filter', async () => {
+  const ui = render(<Jobs />);
+  await waitFor(() => expect(ui.getByText('Sửa điện')).toBeTruthy());
+  fireEvent.press(ui.getByLabelText('Chọn ngày công việc'));
+  fireEvent.press(ui.getByText('Đóng'));
+  expect(ui.getByText('Chọn ngày trên lịch', { exact: false })).toBeTruthy();
+  expect(ui.queryByLabelText('Ngày cần lọc')).toBeNull();
+});

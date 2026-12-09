@@ -1,0 +1,25 @@
+{
+  "pythonNew": {
+    "pass": 31,
+    "evidence": "python-tests-final.txt"
+  },
+  "pythonPriorSelected": {
+    "pass": 15,
+    "evidence": "previous15-tests.txt"
+  },
+  "backend": {
+    "pass": 66,
+    "suites": 9
+  },
+  "customer": {
+    "pass": 55,
+    "suites": 11
+  },
+  "backendBuild": "PASS",
+  "customerTypecheck": "PASS",
+  "customerWebExport": "PASS",
+  "newBackendFilesLint": "PASS",
+  "lintIncludingLegacyResolver": "FAIL_FORMATTING",
+  "physicalDeviceE2E": "NOT_RUN",
+  "independentModelEvaluation": "NOT_RUN"
+}

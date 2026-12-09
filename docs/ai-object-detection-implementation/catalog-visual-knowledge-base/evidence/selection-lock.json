@@ -1,0 +1,364 @@
+{
+  "schema": "fixgo.clip-expansion.selection.v1",
+  "scope": "RESEARCH_ONLY",
+  "lockedAt": "2026-12-07T09:39:23.068410+00:00",
+  "testInferencePerformedAtLock": false,
+  "manifestSha256": "f81fa78f8cd27af5689e78452d008990fb60d5b502f6696df79ebf802560df88",
+  "ontologySha256": "4eb1000ce8cdd5d15813cf0ef38278c19e6c72839b7d7756d02b38f0a4cb0c5e",
+  "indexVersion": "58fb1496efb7be129cf8085a58694e50cede0f99b353dbc5460c7d95de61c78c",
+  "targetIds": [
+    "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+    "059da690-c6be-46a8-83d5-d96e250cbe4f",
+    "07174301-9fd2-4a3e-b3da-2b43303663e6",
+    "1746c918-2fb7-41ac-a111-5c3e807616bf",
+    "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+    "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+    "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+    "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+    "2f246a0e-3617-4083-83da-2713460741cb",
+    "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+    "31a46f93-b19d-46e0-89ec-de97705944e4",
+    "32acffd8-6255-49b1-8035-eb34a5dff180",
+    "349b1f3b-5664-4ba4-a3c4-567c16c58ca0",
+    "34f7d2f7-e63f-4081-b968-2b8275cab527",
+    "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+    "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+    "3d946ff9-d116-4d07-9f38-c175669f74ed",
+    "42c03e7a-0da1-446a-ae1e-db7783716016",
+    "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+    "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+    "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+    "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+    "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+    "4f2dd034-f575-49b6-a913-cea3a620b618",
+    "520cae18-9d24-4109-850f-1752f26f05ee",
+    "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+    "56725529-2a0c-4bdf-a437-4f18d98b5939",
+    "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+    "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+    "5ef7b978-d4dc-4287-b119-19926b473bac",
+    "65f531cd-165d-4feb-b69f-922398fde6db",
+    "667cd41a-d6ab-42fa-808c-08898ba947dc",
+    "72afafec-8d91-4ed9-b153-238d314ddfdf",
+    "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+    "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+    "812864e5-2682-4d13-bbd4-5c22aba656cd",
+    "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+    "863b2a1d-05f2-4792-beaa-4073e6197141",
+    "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+    "8e1a07e4-134d-4214-8841-ad2969a584fa",
+    "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+    "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+    "93797cd8-e539-456e-a38f-f76316e84107",
+    "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+    "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+    "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+    "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+    "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+    "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+    "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+    "b45c19d2-93d2-43ac-8330-87d223d941b4",
+    "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+    "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+    "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+    "ca1e389e-6302-4a19-a086-5c815a836473",
+    "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+    "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+    "d9924692-19d1-4185-9e35-b381953c42a3",
+    "e6e9a725-4058-4af4-83b7-a35fc91af354",
+    "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+    "ec503642-d273-4742-bf35-e8b3d509e7e5",
+    "ee850727-ccde-4173-8b16-41e7be8065ca",
+    "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+    "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+    "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+    "fbcd5b31-5530-43ba-b35b-a32d25479477"
+  ],
+  "promptCalibrations": {
+    "baseline": {
+      "rawTop1": 0.7142857142857143,
+      "rawTop3": 0.8928571428571429,
+      "macroRawTop1": 0.7666666666666666
+    },
+    "english": {
+      "rawTop1": 0.7857142857142857,
+      "rawTop3": 0.9642857142857143,
+      "macroRawTop1": 0.7266666666666667
+    },
+    "vietnamese": {
+      "rawTop1": 0.17857142857142858,
+      "rawTop3": 0.2857142857142857,
+      "macroRawTop1": 0.21000000000000002
+    },
+    "attributes": {
+      "rawTop1": 0.8214285714285714,
+      "rawTop3": 0.8928571428571429,
+      "macroRawTop1": 0.8266666666666665
+    },
+    "subtype": {
+      "rawTop1": 0.8214285714285714,
+      "rawTop3": 0.8928571428571429,
+      "macroRawTop1": 0.8266666666666665
+    },
+    "context": {
+      "rawTop1": 0.7857142857142857,
+      "rawTop3": 0.9642857142857143,
+      "macroRawTop1": 0.8066666666666666
+    },
+    "ensemble_name_subtype": {
+      "rawTop1": 0.8571428571428571,
+      "rawTop3": 0.9285714285714286,
+      "macroRawTop1": 0.8466666666666667
+    },
+    "ensemble_visual": {
+      "rawTop1": 0.7857142857142857,
+      "rawTop3": 0.9285714285714286,
+      "macroRawTop1": 0.8066666666666666
+    },
+    "ensemble_home": {
+      "rawTop1": 0.7857142857142857,
+      "rawTop3": 0.9642857142857143,
+      "macroRawTop1": 0.8066666666666666
+    }
+  },
+  "selectedEnsemble": "ensemble_name_subtype",
+  "fusionScaleFit": {
+    "textMean": 0.205862358212471,
+    "textStd": 0.03232467547059059,
+    "imageMean": 0.6343883275985718,
+    "imageStd": 0.09846688061952591,
+    "fitSplit": "calibration_only",
+    "missingImageReferenceZ": 0
+  },
+  "fusionAlphaCalibrations": {
+    "0": {
+      "rawTop1": 0.9285714285714286,
+      "rawTop3": 1.0,
+      "macroRawTop1": 0.85
+    },
+    "0.25": {
+      "rawTop1": 0.9642857142857143,
+      "rawTop3": 1.0,
+      "macroRawTop1": 0.95
+    },
+    "0.5": {
+      "rawTop1": 1.0,
+      "rawTop3": 1.0,
+      "macroRawTop1": 1.0
+    },
+    "0.75": {
+      "rawTop1": 0.9642857142857143,
+      "rawTop3": 1.0,
+      "macroRawTop1": 0.95
+    },
+    "1": {
+      "rawTop1": 0.8571428571428571,
+      "rawTop3": 0.9285714285714286,
+      "macroRawTop1": 0.8466666666666667
+    }
+  },
+  "fusionAlpha": 0.5,
+  "policies": {
+    "A_baseline": {
+      "threshold": 0.2,
+      "margin": 0.01,
+      "source": "existing cosine/margin/negative-prompt selection policy; fixed"
+    },
+    "B_prompt_ensemble": {
+      "threshold": 0.2799999999999999,
+      "margin": 0.01,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 0.8571428571428571,
+        "rawTop3": 0.9285714285714286,
+        "top1": 0.7142857142857143,
+        "top3": 0.75,
+        "correctTargetAvailability": 0.75,
+        "autoSelectionPrecision": 0.9090909090909091,
+        "autoSelectedImages": 22,
+        "positiveCoverage": 0.75,
+        "unknownRejection": 0.9767441860465116,
+        "oodFpr": 0.023255813953488372,
+        "falseSuggestionPrimaryImageRate": 0.15492957746478872,
+        "falseAutoSelectionRate": 0.09090909090909091,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": true,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    },
+    "C_nearest": {
+      "threshold": 0.8399999999999997,
+      "margin": 0.03,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 0.8928571428571429,
+        "rawTop3": 0.9642857142857143,
+        "top1": 0.5,
+        "top3": 0.5,
+        "correctTargetAvailability": 0.5,
+        "autoSelectionPrecision": 0.9333333333333333,
+        "autoSelectedImages": 15,
+        "positiveCoverage": 0.5,
+        "unknownRejection": 0.9767441860465116,
+        "oodFpr": 0.023255813953488372,
+        "falseSuggestionPrimaryImageRate": 0.014084507042253521,
+        "falseAutoSelectionRate": 0.06666666666666667,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": true,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    },
+    "C_class_prototype": {
+      "threshold": 0.8199999999999997,
+      "margin": 0.02,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 0.8571428571428571,
+        "rawTop3": 1.0,
+        "top1": 0.6428571428571429,
+        "top3": 0.6428571428571429,
+        "correctTargetAvailability": 0.6428571428571429,
+        "autoSelectionPrecision": 0.9473684210526315,
+        "autoSelectedImages": 19,
+        "positiveCoverage": 0.6428571428571429,
+        "unknownRejection": 0.9767441860465116,
+        "oodFpr": 0.023255813953488372,
+        "falseSuggestionPrimaryImageRate": 0.07042253521126761,
+        "falseAutoSelectionRate": 0.05263157894736842,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": true,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    },
+    "C_topk_aggregation": {
+      "threshold": 0.7599999999999997,
+      "margin": 0.03,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 0.9285714285714286,
+        "rawTop3": 0.9642857142857143,
+        "top1": 0.7142857142857143,
+        "top3": 0.75,
+        "correctTargetAvailability": 0.75,
+        "autoSelectionPrecision": 0.9523809523809523,
+        "autoSelectedImages": 21,
+        "positiveCoverage": 0.75,
+        "unknownRejection": 1.0,
+        "oodFpr": 0.0,
+        "falseSuggestionPrimaryImageRate": 0.056338028169014086,
+        "falseAutoSelectionRate": 0.047619047619047616,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": true,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    },
+    "D_subtype_prototype": {
+      "threshold": 0.7799999999999997,
+      "margin": 0.05,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 0.9285714285714286,
+        "rawTop3": 1.0,
+        "top1": 0.5,
+        "top3": 0.5,
+        "correctTargetAvailability": 0.5,
+        "autoSelectionPrecision": 1.0,
+        "autoSelectedImages": 14,
+        "positiveCoverage": 0.5,
+        "unknownRejection": 1.0,
+        "oodFpr": 0.0,
+        "falseSuggestionPrimaryImageRate": 0.04225352112676056,
+        "falseAutoSelectionRate": 0.0,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": true,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    },
+    "E_text_image_fusion": {
+      "threshold": 2.0,
+      "margin": 0.2,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 1.0,
+        "rawTop3": 1.0,
+        "top1": 0.8571428571428571,
+        "top3": 0.8571428571428571,
+        "correctTargetAvailability": 0.8571428571428571,
+        "autoSelectionPrecision": 0.96,
+        "autoSelectedImages": 25,
+        "positiveCoverage": 0.8571428571428571,
+        "unknownRejection": 0.9767441860465116,
+        "oodFpr": 0.023255813953488372,
+        "falseSuggestionPrimaryImageRate": 0.11267605633802817,
+        "falseAutoSelectionRate": 0.04,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": true,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    },
+    "A_calibrated": {
+      "threshold": 0.25999999999999995,
+      "margin": 0.02,
+      "calibrationMetrics": {
+        "positiveImages": 28,
+        "oodImages": 43,
+        "rawTop1": 0.7142857142857143,
+        "rawTop3": 0.8928571428571429,
+        "top1": 0.5,
+        "top3": 0.5,
+        "correctTargetAvailability": 0.5,
+        "autoSelectionPrecision": 0.875,
+        "autoSelectedImages": 16,
+        "positiveCoverage": 0.5,
+        "unknownRejection": 0.9534883720930233,
+        "oodFpr": 0.046511627906976744,
+        "falseSuggestionPrimaryImageRate": 0.11267605633802817,
+        "falseAutoSelectionRate": 0.125,
+        "fullFrameExhaustiveFalseSuggestionRate": null,
+        "mappingCorrectness": 1.0,
+        "latencyMeanMs": 0.0,
+        "latencyP95Ms": 0.0
+      },
+      "researchCalibrationFeasible": false,
+      "objective": "coverage >= .50, precision >= .90, OOD FPR <= .10 if feasible; otherwise coverage-first utility correct-2*wrong; no release approval"
+    }
+  },
+  "runnerHashes": {
+    "acquire_batch.py": "5f88209d53a1f5e3048a07b0d0cb8fcc1562f39252fcf23a4319392504b8572b",
+    "review_library.py": "e69584be3286cdd2ad2ce269feb6613f0fd03ebf23d1ab22a9ef6f97c92e7a75",
+    "common.py": "780816837cf5b37787fc00210545a694046cb7c802fd04e6e06957236d68fcbe",
+    "supplement_data.py": "a06a4406ed7c711ea79b6fc11591b44f657a609b97d7a1cce5bcfa486e307720",
+    "compare_clip.py": "58c0298aefd4b70e912ebfba7cabdb869ab9cfed952235e777d8147f4249082d",
+    "reference_index.py": "2ff218ac682c2752f14a3b89e0aa39ff3efaecc8bd4d3bbef19a82bde765c79e",
+    "build_ontology.py": "2ea7e2b442402cfa7b6416c6a9f537267edce2469c4a505f14981b1c0cd1f94c",
+    "encoder.py": "7aec59fd69b7e8dc4f530ca47f6efb664cbffb429eff907a30b662c7d4792d5e"
+  },
+  "yoloHybrid": {
+    "status": "NOT_APPLICABLE",
+    "reason": "15 prioritized targets have zero overlap with the 10 trained YOLO target UUIDs; no justified YOLO branch for this positive set"
+  }
+}

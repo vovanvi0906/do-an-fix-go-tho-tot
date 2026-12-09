@@ -1,0 +1,50 @@
+{
+  "className": "potted_plant",
+  "query": "potted plant",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Potted-plant",
+      "url": "https://universe.roboflow.com/pottedplant-pjt5s/potted-plant-agstw",
+      "type": "object-detection",
+      "classes": [
+        "Potted-plants"
+      ],
+      "classCount": 1,
+      "images": 133,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Potted Plant",
+      "url": "https://universe.roboflow.com/ugoproject/potted-plant-zizkv",
+      "type": "object-detection",
+      "classes": [
+        "potted-plant"
+      ],
+      "classCount": 1,
+      "images": 187,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "Potted Plant",
+      "url": "https://universe.roboflow.com/pejuang-solo/potted-plant-isysk",
+      "type": "object-detection",
+      "classes": [
+        "Plant",
+        "PottedPlant",
+        "r"
+      ],
+      "classCount": 3,
+      "images": 440,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

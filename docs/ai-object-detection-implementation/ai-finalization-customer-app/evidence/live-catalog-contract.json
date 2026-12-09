@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "kind": "REAL_READONLY_DB_AND_REPLAY_OF_ACTUAL_HTTP_AI_OUTPUT",
+  "backendHTTP": false,
+  "imageURLIsContractPlaceholder": true,
+  "aiInferenceReplay": true,
+  "readOnly": [
+    {
+      "transaction_read_only": "on"
+    }
+  ],
+  "catalogCounts": {
+    "categories": 6,
+    "targets": 70
+  },
+  "targetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+  "serviceId": "74b5cabb-802c-411b-834e-ea7a8405e6b6",
+  "priceFromDB": 120000,
+  "serviceCount": 10,
+  "customerConfirmationSimulated": true,
+  "realDeviceVerified": false
+}

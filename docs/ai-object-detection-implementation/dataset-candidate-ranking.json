@@ -1,0 +1,588 @@
+[
+  {
+    "className": "air_conditioner",
+    "candidates": [
+      {
+        "sourceKey": "air",
+        "url": "https://universe.roboflow.com/sut-nzvsb/air-conditioner-q7pxp/dataset/1",
+        "metadataRank": 5,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 254,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "air_fryer",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "air_purifier",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "automatic_gate",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "blender",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "ceiling_fan",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "chandelier",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "circuit_breaker",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "coffee_machine",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "dehumidifier",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "dishwasher",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "display_refrigerator",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "doorbell",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "electric_cooktop",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "electric_kettle",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "electric_meter",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "electric_pressure_cooker",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "electrical_panel",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "electrical_wire",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "emergency_light",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "ev_charger",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "evaporative_cooler",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "exit_sign",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "faucet",
+    "candidates": [
+      {
+        "sourceKey": "plumbing",
+        "url": "https://universe.roboflow.com/plumbing-msfqf/plumbing-2rlki",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 4697,
+        "validClassImageCount": null
+      },
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "float_valve",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "floor_drain",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "flower_bed",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "food_mixer",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "freezer",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "gas_stove",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "hedge",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "inverter",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "iron",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "irrigation_sprinkler",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "juicer",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "junction_box",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "lawn",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "light_bulb",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "light_switch",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "lightning_rod",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "manhole",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "microwave",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "outdoor_light",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "oven",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "potted_plant",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "power_adapter",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "power_outlet",
+    "candidates": [
+      {
+        "sourceKey": "outlet",
+        "url": "https://universe.roboflow.com/outletv2/outlet-4xvv4",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 4668,
+        "validClassImageCount": null
+      },
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "range_hood",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "refrigerator",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "relay",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "rice_cooker",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "robot_vacuum",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "roller_shutter",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "sensor",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "septic_tank",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "shower_head",
+    "candidates": [
+      {
+        "sourceKey": "plumbing",
+        "url": "https://universe.roboflow.com/plumbing-msfqf/plumbing-2rlki",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 4697,
+        "validClassImageCount": null
+      },
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "sink",
+    "candidates": [
+      {
+        "sourceKey": "plumbing",
+        "url": "https://universe.roboflow.com/plumbing-msfqf/plumbing-2rlki",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 4697,
+        "validClassImageCount": null
+      },
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "solar_panel",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "standing_fan",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "toilet",
+    "candidates": [
+      {
+        "sourceKey": "plumbing",
+        "url": "https://universe.roboflow.com/plumbing-msfqf/plumbing-2rlki",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 4697,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "toilet_cistern",
+    "candidates": [
+      {
+        "sourceKey": "plumbing",
+        "url": "https://universe.roboflow.com/plumbing-msfqf/plumbing-2rlki",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 4697,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "tree",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "tumble_dryer",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "ups",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "vacuum_cleaner",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "vegetable_garden",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "ventilation_fan",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "voltage_stabilizer",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "wall_fan",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "washing_machine",
+    "candidates": [
+      {
+        "sourceKey": "indoor",
+        "url": "https://universe.roboflow.com/cse498r-je3ip/indoor-object-detection-hgdil",
+        "metadataRank": 4,
+        "relevance": "PARTIAL_REQUIRES_CLASS_REVIEW",
+        "approvedForTraining": false,
+        "reportedProjectImages": 6589,
+        "validClassImageCount": null
+      }
+    ],
+    "status": "CANDIDATES_NEED_REVIEW"
+  },
+  {
+    "className": "water_dispenser",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "water_filter",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "water_heater",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "water_pipe",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "water_pump",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "className": "water_tank",
+    "candidates": [],
+    "status": "NO_VERIFIED_CANDIDATE"
+  }
+]

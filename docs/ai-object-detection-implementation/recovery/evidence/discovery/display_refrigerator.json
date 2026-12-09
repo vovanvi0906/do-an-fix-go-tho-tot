@@ -1,0 +1,68 @@
+{
+  "className": "display_refrigerator",
+  "query": "display refrigerator",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Refrigerator",
+      "url": "https://universe.roboflow.com/duo/refrigerator-ib7go",
+      "type": "object-detection",
+      "classes": [
+        "backpack",
+        "bed",
+        "bottle",
+        "bowl",
+        "cell phone",
+        "chair",
+        "cup",
+        "diningtable",
+        "fork",
+        "handbag",
+        "knife",
+        "person",
+        "refrigerator",
+        "sink",
+        "sofa",
+        "spoon",
+        "umbrella",
+        "wine glass"
+      ],
+      "classCount": 18,
+      "images": 115,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Refrigerator",
+      "url": "https://universe.roboflow.com/al-estiqlal-secondary-girls-school/refrigerator-bxskc",
+      "type": "object-detection",
+      "classes": [
+        "door",
+        "no_door"
+      ],
+      "classCount": 2,
+      "images": 980,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "refrigerator",
+      "url": "https://universe.roboflow.com/arailab/refrigerator-8dh7v",
+      "type": "object-detection",
+      "classes": [
+        "refrigerator",
+        "lever_handle",
+        "swing-door"
+      ],
+      "classCount": 3,
+      "images": 38,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

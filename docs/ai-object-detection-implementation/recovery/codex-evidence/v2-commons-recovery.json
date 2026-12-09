@@ -1,0 +1,12 @@
+{
+  "status": "SOURCE_429_STOPPED_NO_IMAGE_REQUESTS",
+  "records": [],
+  "failures": [
+    {
+      "category": "Air conditioners by type",
+      "error": "HTTPError",
+      "httpStatus": 429
+    }
+  ],
+  "modelInferencePerformed": false
+}

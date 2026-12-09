@@ -1,5 +1,4 @@
 from typing import Dict, List, Optional, Tuple, Any
-from category_helper import match_category_by_keywords
 
 CATEGORY_MIN_CONFIDENCE = 0.48
 CATEGORY_MIN_MARGIN = 0.10
@@ -34,14 +33,6 @@ def fuse_category_scores(
             all_keys = set(clip_probs) | set(yolo_probs)
             scores = {k: w_clip * clip_probs.get(k, 0.0) + w_yolo * yolo_probs.get(k, 0.0) for k in all_keys}
             source = "ensemble"
-
-    if description and scores:
-        matched = match_category_by_keywords(description)
-        if matched:
-            k = matched.replace("-", "_")
-            if k in scores:
-                scores[k] = scores[k] * 1.8
-                source = f"{source}+text"
 
     total = sum(scores.values()) or 1.0
     normalized = {k: round(v / total, 4) for k, v in scores.items()}

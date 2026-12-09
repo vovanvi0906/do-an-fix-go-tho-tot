@@ -28,6 +28,11 @@ export class CreateOrderDto {
   @IsString({ message: 'serviceId phải là chuỗi UUID' })
   serviceId;
 
+  @ApiPropertyOptional({ type: String, description: 'Đối tượng đã xác nhận' })
+  @IsOptional()
+  @IsString()
+  targetId;
+
   @ApiProperty({
     type: Number,
     description: 'Vĩ độ điểm đón/thực hiện dịch vụ (Latitude GPS)',

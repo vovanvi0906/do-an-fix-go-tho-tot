@@ -1,0 +1,7 @@
+{
+  "status": "DOWNLOADED",
+  "archiveSha256": "87c258e23327626242577aa261f8d8f7da60a562fb2471e5b8e4405561da9b20",
+  "files": 511,
+  "downloadedImageCount": 254,
+  "note": "Archive contains three byte-identical data.yaml members; safe extractor deduplicates identical metadata, rejects conflicting members. Initial partial extraction preserved in quarantine."
+}

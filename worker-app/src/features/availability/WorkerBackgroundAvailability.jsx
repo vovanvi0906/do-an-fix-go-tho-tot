@@ -1,3 +1,4 @@
+import { availabilityChange } from './availabilityChange';
 import { useEffect, useRef } from 'react';
 import { AppState } from 'react-native';
 import * as Notifications from 'expo-notifications';
@@ -16,10 +17,12 @@ export function WorkerBackgroundAvailability({ userId }) {
     seenOrders.current = new Set();
     const restore = async () => {
       if (!userId || AppState.currentState !== 'active') return;
+      if (availabilityChange.pending) return;
+      const version = availabilityChange.version;
       const request = ++generation;
       try {
         const response = await apiClient.get('/workers/me');
-        if (!active || request !== generation) return;
+        if (!active || request !== generation || availabilityChange.pending || version !== availabilityChange.version) return;
         if ((response?.data || response)?.isOnline) await startBackgroundAvailability(userId);
         else await stopBackgroundAvailability();
       } catch { /* Offline connectivity must not reset availability. */ }

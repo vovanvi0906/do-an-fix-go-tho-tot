@@ -26,11 +26,11 @@ it('enrollment requires consent, reports no queued request', async () => {
   mockParams = { mode: 'enrollment' };
   apiClient.post.mockResolvedValue({ ...blocked, accepted: false });
   const ui = render(<FaceScreen />);
-  await waitFor(() => expect(ui.getByText('Kiểm tra điều kiện đăng ký')).toBeEnabled());
-  expect(ui.getByRole('checkbox')).toHaveAccessibilityState({checked:true});
-  fireEvent.press(ui.getByRole('checkbox'));
+  await waitFor(() => expect(ui.getByRole('checkbox')).toHaveAccessibilityState({checked:false}));
   expect(ui.getByText('Kiểm tra điều kiện đăng ký')).toBeDisabled();
+  expect(apiClient.post).not.toHaveBeenCalled();
   fireEvent.press(ui.getByRole('checkbox'));
+  expect(ui.getByText('Kiểm tra điều kiện đăng ký')).toBeEnabled();
   fireEvent.press(ui.getByText('Kiểm tra điều kiện đăng ký'));
   await waitFor(() => expect(ui.getByText(/Chưa thể đăng ký/)).toBeTruthy());
   expect(ui.queryByText('Xác thực thành công')).toBeNull();
@@ -38,7 +38,7 @@ it('enrollment requires consent, reports no queued request', async () => {
 it('order context stays distinct and returning cancels state', async () => {
   mockParams = { orderId: 'synthetic-order' };
   const ui = render(<FaceScreen />);
-  await waitFor(() => expect(ui.getByText('Xác thực trước công việc')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('Xác thực trước khi làm')).toBeTruthy());
   fireEvent.press(ui.getByLabelText('Quay lại và hủy xác thực'));
   expect(mockBack).toHaveBeenCalled();
   expect(apiClient.post).not.toHaveBeenCalled();
@@ -47,7 +47,7 @@ it('hides first-time enrollment action when account is already enrolled', async 
   mockParams = { orderId: 'synthetic-order' };
   apiClient.get.mockResolvedValue({ enrollmentStatus: 'ENROLLED', canEnroll: false, canVerifyDaily: true, canVerifyOrder: true, canRequestReset: true });
   const ui = render(<FaceScreen />);
-  await waitFor(() => expect(ui.getByText('Xác thực trước công việc')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('Xác thực trước khi làm')).toBeTruthy());
   expect(ui.queryByText('Đăng ký lần đầu')).toBeNull();
   expect(ui.getByText('Cần cấp lại đăng ký?')).toBeTruthy();
 });

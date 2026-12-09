@@ -1,0 +1,52 @@
+{
+  "className": "exit_sign",
+  "query": "exit sign",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Exit-Sign",
+      "url": "https://universe.roboflow.com/internshippoc/exit-sign-niflv",
+      "type": "object-detection",
+      "classes": [
+        "exit",
+        "lit_exit_sign",
+        "unlit_exit_sign"
+      ],
+      "classCount": 3,
+      "images": 57,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Exit sign",
+      "url": "https://universe.roboflow.com/myspace-4eulx/exit-sign-b2j3t",
+      "type": "object-detection",
+      "classes": [
+        "exit"
+      ],
+      "classCount": 1,
+      "images": 120,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "exit sign finde",
+      "url": "https://universe.roboflow.com/qw-tb1hx/exit-sign-finde",
+      "type": "object-detection",
+      "classes": [
+        "exit",
+        "left exit",
+        "right exit"
+      ],
+      "classCount": 3,
+      "images": 153,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

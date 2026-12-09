@@ -5,6 +5,7 @@
  */
 
 import { useState, useEffect, useCallback, useMemo } from 'react';
+import { diagnoseImage } from '../services/orderApi';
 import type {
   HomeDataState,
   UserProfileDTO,
@@ -444,20 +445,8 @@ export function useHomeData(): UseHomeDataReturn {
     async (_imageFile?: File | string): Promise<AiDiagnosisResultDTO> => {
       setIsDiagnosing(true);
       try {
-        // Giả lập xử lý model YOLO / Gemini AI vision
-        await new Promise((resolve) => setTimeout(resolve, 1400));
-
-        const result: AiDiagnosisResultDTO = {
-          issueCategory: 'Điện lạnh - Rò rỉ nước cục lạnh',
-          confidence: 0.94,
-          description:
-            'Phát hiện ống thoát nước máy lạnh bị tắc hoặc máng nước đóng cặn gây trào nước cục bộ.',
-          recommendedServices: ['Vệ sinh máy lạnh treo tường', 'Thông tắc đường ống xả'],
-          estimatedCostMin: 180000,
-          estimatedCostMax: 250000,
-          urgencyLevel: 'MEDIUM',
-        };
-
+        if (!_imageFile) throw new Error('Vui lòng chọn ảnh đối tượng.');
+        const result = await diagnoseImage(_imageFile);
         setAiDiagnosisResult(result);
         setIsDiagnosing(false);
         return result;

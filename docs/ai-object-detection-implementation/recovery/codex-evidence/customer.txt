@@ -1,0 +1,53 @@
+PASS __tests__/aiScanUi.test.js
+PASS __tests__/registerCustomer.test.js
+PASS src/components/diagnosis/ServiceRecommendationSection.test.jsx
+PASS __tests__/catalogRealtimeSync.test.js
+PASS __tests__/customerProfile.test.js
+PASS __tests__/bookingForm.test.jsx
+PASS __tests__/objectRecognitionFlow.test.jsx
+PASS src/components/diagnosis/DiagnosisChoices.test.jsx
+PASS __tests__/socialRegistration.test.js
+PASS __tests__/orderDetailSync.test.js
+PASS __tests__/orderFeedback.test.js
+PASS __tests__/customerLogin.test.js
+PASS __tests__/orderAcceptance.test.js
+PASS __tests__/directPayment.test.js
+PASS __tests__/orderReview.test.js
+PASS __tests__/customerFeedback.test.js
+PASS __tests__/customerSettings.test.js
+PASS src/components/diagnosis/DiagnosisChoicesTargetFlow.test.jsx
+PASS __tests__/customerTheme.test.js
+PASS __tests__/orderDetailActions.test.js
+PASS src/components/diagnosis/SymptomQuestionSection.test.jsx
+PASS src/components/diagnosis/VisualServiceSuggestions.test.jsx
+PASS __tests__/homeLoadPerformance.test.js
+PASS src/components/diagnosis/VisualAnalysisSummary.test.jsx
+PASS src/components/diagnosis/TargetCandidateSection.test.jsx
+PASS __tests__/arrivalTimePicker.test.jsx
+PASS __tests__/catalogPresentation.test.js
+PASS __tests__/bookingCatalog.test.js
+PASS __tests__/workerMapRealtime.test.js
+PASS __tests__/matchingRadarTheme.test.jsx
+PASS __tests__/registerWorker.test.js
+PASS __tests__/loginWorker.test.js
+PASS src/components/diagnosis/DetectionPreview.test.jsx
+PASS __tests__/bookingBackgroundMatching.test.js
+PASS __tests__/registrationProof.test.js
+PASS src/services/api/aiService.test.js
+PASS __tests__/connection.test.js
+PASS __tests__/tokenRefresh.test.js
+PASS __tests__/apiClient.test.js
+PASS __tests__/socketConnection.test.js
+PASS __tests__/auth.test.js
+PASS __tests__/routingService.test.js
+PASS __tests__/bookingLocation.test.js
+PASS __tests__/orderStorageIsolation.test.js
+PASS __tests__/roleGuard.test.js
+
+Test Suites: 45 passed, 45 total
+Tests:       214 passed, 214 total
+Snapshots:   0 total
+Time:        19.122 s
+Jest did not exit one second after the test run has completed.
+
+'This usually means that there are asynchronous operations that weren't stopped in your tests. Consider running Jest with `--detectOpenHandles` to troubleshoot this issue.

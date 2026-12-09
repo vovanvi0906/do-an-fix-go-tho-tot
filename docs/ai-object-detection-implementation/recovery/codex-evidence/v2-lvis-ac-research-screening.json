@@ -1,0 +1,660 @@
+{
+  "status": "ALL_81_THUMBNAILS_SCREENED_NOT_BLANKET_ANNOTATION_APPROVAL",
+  "screenedImages": 81,
+  "smallAreaBelowOnePercent": 79,
+  "records": [
+    {
+      "id": "coco-521052",
+      "index": 0,
+      "maxAcAreaFraction": 0.0007347968749999989,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-192716",
+      "index": 1,
+      "maxAcAreaFraction": 0.000497715371621625,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-220732",
+      "index": 2,
+      "maxAcAreaFraction": 0.00030364941406249996,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-8899",
+      "index": 3,
+      "maxAcAreaFraction": 0.002209764030612243,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-385796",
+      "index": 4,
+      "maxAcAreaFraction": 0.00022586570945945766,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-217241",
+      "index": 5,
+      "maxAcAreaFraction": 0.0010487101141686188,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-525779",
+      "index": 6,
+      "maxAcAreaFraction": 0.0016503421399297435,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-210684",
+      "index": 7,
+      "maxAcAreaFraction": 0.00030333593749999843,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-411104",
+      "index": 8,
+      "maxAcAreaFraction": 0.001017500000000001,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-000.jpg"
+    },
+    {
+      "id": "coco-19647",
+      "index": 9,
+      "maxAcAreaFraction": 0.00036855797313084017,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-91536",
+      "index": 10,
+      "maxAcAreaFraction": 0.0005120345052083354,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-360447",
+      "index": 11,
+      "maxAcAreaFraction": 0.0011873476562500001,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-309993",
+      "index": 12,
+      "maxAcAreaFraction": 0.0008686366366366365,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-449546",
+      "index": 13,
+      "maxAcAreaFraction": 0.0016278906250000043,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-547760",
+      "index": 14,
+      "maxAcAreaFraction": 0.0018234635416666681,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-220187",
+      "index": 15,
+      "maxAcAreaFraction": 0.001306916015624998,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-287235",
+      "index": 16,
+      "maxAcAreaFraction": 0.0010493050130208354,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-327919",
+      "index": 17,
+      "maxAcAreaFraction": 0.0007990484964622661,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-009.jpg"
+    },
+    {
+      "id": "coco-93476",
+      "index": 18,
+      "maxAcAreaFraction": 0.0028572708333333315,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-299970",
+      "index": 19,
+      "maxAcAreaFraction": 0.0004890820312500011,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-70192",
+      "index": 20,
+      "maxAcAreaFraction": 0.008107721750585488,
+      "domainReviewStatus": "INDOOR_MULTICLASS_LABEL_COMPLETENESS_REPAIR_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-503232",
+      "index": 21,
+      "maxAcAreaFraction": 0.0005498388671875002,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-311510",
+      "index": 22,
+      "maxAcAreaFraction": 0.001432448275862067,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-143560",
+      "index": 23,
+      "maxAcAreaFraction": 0.0021430557139598587,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-534036",
+      "index": 24,
+      "maxAcAreaFraction": 0.0009428895246478906,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-368559",
+      "index": 25,
+      "maxAcAreaFraction": 0.00043544580419580545,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-557422",
+      "index": 26,
+      "maxAcAreaFraction": 0.0011468613537117891,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-018.jpg"
+    },
+    {
+      "id": "coco-208311",
+      "index": 27,
+      "maxAcAreaFraction": 0.0007723887587822032,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-203667",
+      "index": 28,
+      "maxAcAreaFraction": 0.00011758496093750056,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-249883",
+      "index": 29,
+      "maxAcAreaFraction": 0.0014892351781542054,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-225916",
+      "index": 30,
+      "maxAcAreaFraction": 0.0020566780598958332,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-323930",
+      "index": 31,
+      "maxAcAreaFraction": 0.000407770666666667,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-151807",
+      "index": 32,
+      "maxAcAreaFraction": 0.0016476690573770517,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-365709",
+      "index": 33,
+      "maxAcAreaFraction": 0.0016586696428571386,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-313718",
+      "index": 34,
+      "maxAcAreaFraction": 0.0007554559999999978,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-359149",
+      "index": 35,
+      "maxAcAreaFraction": 0.0006285530598958343,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-027.jpg"
+    },
+    {
+      "id": "coco-558976",
+      "index": 36,
+      "maxAcAreaFraction": 0.002964449648711936,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-68204",
+      "index": 37,
+      "maxAcAreaFraction": 0.0022100976562499965,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-26025",
+      "index": 38,
+      "maxAcAreaFraction": 0.0012104410807291673,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-437911",
+      "index": 39,
+      "maxAcAreaFraction": 0.0021658333333333356,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-92402",
+      "index": 40,
+      "maxAcAreaFraction": 0.0011993413348946125,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-325668",
+      "index": 41,
+      "maxAcAreaFraction": 0.0011216591042154586,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-54448",
+      "index": 42,
+      "maxAcAreaFraction": 0.0005659763198757742,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-1216",
+      "index": 43,
+      "maxAcAreaFraction": 0.00013358010057471347,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-119225",
+      "index": 44,
+      "maxAcAreaFraction": 0.0005180093676815,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-036.jpg"
+    },
+    {
+      "id": "coco-70829",
+      "index": 45,
+      "maxAcAreaFraction": 6.897196261682231e-05,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-394739",
+      "index": 46,
+      "maxAcAreaFraction": 0.0028970110677083278,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-300284",
+      "index": 47,
+      "maxAcAreaFraction": 0.0023947662760416643,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-466949",
+      "index": 48,
+      "maxAcAreaFraction": 0.002009643382352943,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-205563",
+      "index": 49,
+      "maxAcAreaFraction": 0.010477901577102811,
+      "domainReviewStatus": "INDOOR_WINDOW_AC_FULL_IMAGE_REVIEW_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-128553",
+      "index": 50,
+      "maxAcAreaFraction": 0.0029392011718750053,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-230844",
+      "index": 51,
+      "maxAcAreaFraction": 0.0028247460937500047,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-265645",
+      "index": 52,
+      "maxAcAreaFraction": 0.001464892174586779,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-168779",
+      "index": 53,
+      "maxAcAreaFraction": 0.0009240566451990651,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-045.jpg"
+    },
+    {
+      "id": "coco-317283",
+      "index": 54,
+      "maxAcAreaFraction": 0.0029937981770833304,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-395204",
+      "index": 55,
+      "maxAcAreaFraction": 0.00028108108108108084,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-140922",
+      "index": 56,
+      "maxAcAreaFraction": 0.0003725168325526932,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-389677",
+      "index": 57,
+      "maxAcAreaFraction": 0.0028274453125000055,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-375200",
+      "index": 58,
+      "maxAcAreaFraction": 0.0013013018181818182,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-27540",
+      "index": 59,
+      "maxAcAreaFraction": 0.0011269658203125004,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-546301",
+      "index": 60,
+      "maxAcAreaFraction": 0.001115660807291663,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-337472",
+      "index": 61,
+      "maxAcAreaFraction": 0.00019368272058823622,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-290718",
+      "index": 62,
+      "maxAcAreaFraction": 0.0010661575704225333,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-054.jpg"
+    },
+    {
+      "id": "coco-305538",
+      "index": 63,
+      "maxAcAreaFraction": 0.002567858498831777,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-554743",
+      "index": 64,
+      "maxAcAreaFraction": 0.014746399721448474,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-76571",
+      "index": 65,
+      "maxAcAreaFraction": 0.0014868749999999993,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-564643",
+      "index": 66,
+      "maxAcAreaFraction": 0.0011396024386682267,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-71155",
+      "index": 67,
+      "maxAcAreaFraction": 0.000402141979522184,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-551823",
+      "index": 68,
+      "maxAcAreaFraction": 0.0007157753906249969,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-12416",
+      "index": 69,
+      "maxAcAreaFraction": 0.0006271302083333333,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-470710",
+      "index": 70,
+      "maxAcAreaFraction": 0.0022036347336065595,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-347728",
+      "index": 71,
+      "maxAcAreaFraction": 0.0010554136029411782,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-063.jpg"
+    },
+    {
+      "id": "coco-194574",
+      "index": 72,
+      "maxAcAreaFraction": 0.0009318107476635524,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-236080",
+      "index": 73,
+      "maxAcAreaFraction": 0.0010378458100558626,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-267834",
+      "index": 74,
+      "maxAcAreaFraction": 0.0011648899739583316,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-353559",
+      "index": 75,
+      "maxAcAreaFraction": 0.0003401201171874993,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-322659",
+      "index": 76,
+      "maxAcAreaFraction": 0.0010711070963541672,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-4245",
+      "index": 77,
+      "maxAcAreaFraction": 0.0005908105468749987,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-68595",
+      "index": 78,
+      "maxAcAreaFraction": 0.002035675199999999,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-352828",
+      "index": 79,
+      "maxAcAreaFraction": 0.0003354672942546581,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    },
+    {
+      "id": "coco-214450",
+      "index": 80,
+      "maxAcAreaFraction": 0.00039191406250000164,
+      "domainReviewStatus": "SMALL_OR_DISTANT_AC_FULL_QA_REQUIRED",
+      "modelUsage": "RESEARCH_ONLY",
+      "evidence": ".detector-data/v2-recovery-20261206/lvis-ac-research-nine/nc-ac-072.jpg"
+    }
+  ],
+  "modelInferencePerformed": false,
+  "limitations": [
+    "Tiny street-scene AC images do not replace close/medium indoor domain coverage",
+    "License/attribution matches do not prove annotation completeness or split independence"
+  ]
+}

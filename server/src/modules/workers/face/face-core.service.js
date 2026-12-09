@@ -240,6 +240,7 @@ export class FaceCoreService {
           });
       }
       return {
+        serverTime: (await this.now(tx)).toISOString(),
         enrollmentStatus: template
           ? 'ENROLLED'
           : state?.withdrawnAt

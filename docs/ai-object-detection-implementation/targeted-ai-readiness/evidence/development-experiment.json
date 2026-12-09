@@ -1,0 +1,2966 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "split": "previous calibration reused as DEVELOPMENT_ONLY; NOT independent",
+  "motivation": "Center crop may omit off-center identity: hypothesis, not proven test failure cause",
+  "model": "existing local CLIP ViT-B/32",
+  "nativeCacheParity": true,
+  "policy": {
+    "threshold": 0.28,
+    "margin": 0.01,
+    "calibrationMetrics": {
+      "positiveImages": 84,
+      "oodImages": 47,
+      "rawTop1": 0.6428571428571429,
+      "rawTop3": 0.7976190476190477,
+      "top1": 0.4523809523809524,
+      "top3": 0.4880952380952381,
+      "correctTargetAvailability": 0.4880952380952381,
+      "autoSelectionPrecision": 0.8837209302325582,
+      "autoSelectedImages": 43,
+      "positiveCoverage": 0.5,
+      "unknownRejection": 0.9787234042553191,
+      "oodFpr": 0.02127659574468085,
+      "falseSuggestionPrimaryImageRate": 0.22137404580152673,
+      "falseAutoSelectionRate": 0.11627906976744186,
+      "fullFrameExhaustiveFalseSuggestionRate": null,
+      "mappingCorrectness": 1.0,
+      "latencyMeanMs": 0.0,
+      "latencyP95Ms": 0.0,
+      "acceptedTop3Precision": 0.9534883720930233,
+      "falseSuggestionCandidateRate": 0.5591397849462365,
+      "macroRawTop1": 0.6037037037037037,
+      "macroAcceptedTop1": 0.42314814814814816,
+      "microRawTop1": 0.6428571428571429,
+      "evaluatedTargets": 36
+    }
+  },
+  "native": {
+    "positiveImages": 84,
+    "oodImages": 47,
+    "correctAcceptedTop1": 38,
+    "wrongAcceptedTop1": 5,
+    "precision": 0.8837209302325582,
+    "coverage": 0.5,
+    "oodFpr": 0.02127659574468085,
+    "utilityCorrectMinus2Wrong": 28,
+    "p95CpuMs": 60.946044002776034,
+    "predictions": [
+      {
+        "id": "commons-177387566",
+        "negative": false,
+        "expectedTargetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "candidates": []
+      },
+      {
+        "id": "commons-107700023",
+        "negative": false,
+        "expectedTargetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "candidates": [
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df"
+        ]
+      },
+      {
+        "id": "commons-76192301",
+        "negative": false,
+        "expectedTargetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "candidates": []
+      },
+      {
+        "id": "commons-158423472",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939"
+        ]
+      },
+      {
+        "id": "commons-151857963",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": []
+      },
+      {
+        "id": "commons-142040226",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c"
+        ]
+      },
+      {
+        "id": "commons-19829636",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4"
+        ]
+      },
+      {
+        "id": "commons-167663582",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939"
+        ]
+      },
+      {
+        "id": "commons-26284113",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": []
+      },
+      {
+        "id": "commons-133085970",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-72948874",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-197593239",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-13779812",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-151401126",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-99733318",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-120117726",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": []
+      },
+      {
+        "id": "commons-61064537",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-370613",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-151275598",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-146484973",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "ca1e389e-6302-4a19-a086-5c815a836473"
+        ]
+      },
+      {
+        "id": "commons-150277572",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c"
+        ]
+      },
+      {
+        "id": "commons-144939464",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+        ]
+      },
+      {
+        "id": "commons-83384501",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": []
+      },
+      {
+        "id": "commons-126127727",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c"
+        ]
+      },
+      {
+        "id": "commons-150277571",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+          "ca1e389e-6302-4a19-a086-5c815a836473"
+        ]
+      },
+      {
+        "id": "commons-60829655",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": []
+      },
+      {
+        "id": "commons-180479826",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": []
+      },
+      {
+        "id": "commons-193246933",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": [
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed"
+        ]
+      },
+      {
+        "id": "commons-9738227",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": [
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183"
+        ]
+      },
+      {
+        "id": "commons-82102294",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": [
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183"
+        ]
+      },
+      {
+        "id": "commons-105119695",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": []
+      },
+      {
+        "id": "commons-51332795",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": [
+          "f27226de-570a-4c1e-84b5-dc419fe9c32e"
+        ]
+      },
+      {
+        "id": "commons-4249841",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": []
+      },
+      {
+        "id": "commons-159813379",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": []
+      },
+      {
+        "id": "commons-51332862",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": [
+          "f27226de-570a-4c1e-84b5-dc419fe9c32e"
+        ]
+      },
+      {
+        "id": "commons-115783917",
+        "negative": false,
+        "expectedTargetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "candidates": [
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "812864e5-2682-4d13-bbd4-5c22aba656cd"
+        ]
+      },
+      {
+        "id": "commons-203286911",
+        "negative": false,
+        "expectedTargetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "candidates": []
+      },
+      {
+        "id": "commons-115784033",
+        "negative": false,
+        "expectedTargetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "candidates": []
+      },
+      {
+        "id": "commons-109541708",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": [
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ]
+      },
+      {
+        "id": "commons-51677226",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-12522468",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": [
+          "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed"
+        ]
+      },
+      {
+        "id": "commons-139257557",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-31560542",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-187261823",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-66281172",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "65f531cd-165d-4feb-b69f-922398fde6db",
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9"
+        ]
+      },
+      {
+        "id": "commons-114062975",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-64413613",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": []
+      },
+      {
+        "id": "commons-102080039",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": []
+      },
+      {
+        "id": "commons-64413571",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": []
+      },
+      {
+        "id": "commons-166987801",
+        "negative": false,
+        "expectedTargetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "candidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+        ]
+      },
+      {
+        "id": "commons-29022665",
+        "negative": false,
+        "expectedTargetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "candidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "521d7ce8-9e72-492e-b0cd-4eb88508f58d"
+        ]
+      },
+      {
+        "id": "commons-91457818",
+        "negative": false,
+        "expectedTargetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "candidates": [
+          "65f531cd-165d-4feb-b69f-922398fde6db",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-33165092",
+        "negative": false,
+        "expectedTargetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "candidates": []
+      },
+      {
+        "id": "commons-65880503",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": [
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8"
+        ]
+      },
+      {
+        "id": "commons-105446938",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": []
+      },
+      {
+        "id": "commons-46350372",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": []
+      },
+      {
+        "id": "commons-17845850",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": [
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8"
+        ]
+      },
+      {
+        "id": "commons-121101375",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": []
+      },
+      {
+        "id": "commons-180399314",
+        "negative": false,
+        "expectedTargetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "candidates": []
+      },
+      {
+        "id": "commons-203508807",
+        "negative": false,
+        "expectedTargetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "candidates": []
+      },
+      {
+        "id": "commons-12558736",
+        "negative": false,
+        "expectedTargetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+        "candidates": []
+      },
+      {
+        "id": "commons-147077326",
+        "negative": false,
+        "expectedTargetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "candidates": [
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ]
+      },
+      {
+        "id": "commons-47937081",
+        "negative": false,
+        "expectedTargetId": "2f246a0e-3617-4083-83da-2713460741cb",
+        "candidates": [
+          "2f246a0e-3617-4083-83da-2713460741cb"
+        ]
+      },
+      {
+        "id": "commons-3214779",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "candidates": [
+          "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+          "484e7b6f-469e-4b22-acd8-bae2b7ea60a1"
+        ]
+      },
+      {
+        "id": "commons-66729174",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "candidates": []
+      },
+      {
+        "id": "commons-170818491",
+        "negative": false,
+        "expectedTargetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "candidates": []
+      },
+      {
+        "id": "commons-11360238",
+        "negative": false,
+        "expectedTargetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "candidates": [
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+        ]
+      },
+      {
+        "id": "commons-83366889",
+        "negative": false,
+        "expectedTargetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+        "candidates": [
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "34f7d2f7-e63f-4081-b968-2b8275cab527",
+          "ec503642-d273-4742-bf35-e8b3d509e7e5"
+        ]
+      },
+      {
+        "id": "commons-126600839",
+        "negative": false,
+        "expectedTargetId": "93797cd8-e539-456e-a38f-f76316e84107",
+        "candidates": []
+      },
+      {
+        "id": "commons-18627503",
+        "negative": false,
+        "expectedTargetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+        "candidates": []
+      },
+      {
+        "id": "commons-121108834",
+        "negative": false,
+        "expectedTargetId": "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "candidates": [
+          "42c03e7a-0da1-446a-ae1e-db7783716016"
+        ]
+      },
+      {
+        "id": "commons-102254576",
+        "negative": false,
+        "expectedTargetId": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "candidates": []
+      },
+      {
+        "id": "commons-118241600",
+        "negative": false,
+        "expectedTargetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+        "candidates": []
+      },
+      {
+        "id": "commons-74497150",
+        "negative": false,
+        "expectedTargetId": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+        "candidates": []
+      },
+      {
+        "id": "commons-41549647",
+        "negative": false,
+        "expectedTargetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "candidates": []
+      },
+      {
+        "id": "commons-133081238",
+        "negative": false,
+        "expectedTargetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "candidates": [
+          "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "32acffd8-6255-49b1-8035-eb34a5dff180"
+        ]
+      },
+      {
+        "id": "commons-94663600",
+        "negative": false,
+        "expectedTargetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "candidates": [
+          "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ]
+      },
+      {
+        "id": "commons-81377926",
+        "negative": false,
+        "expectedTargetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "candidates": []
+      },
+      {
+        "id": "commons-87141564",
+        "negative": false,
+        "expectedTargetId": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+        "candidates": [
+          "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+          "349b1f3b-5664-4ba4-a3c4-567c16c58ca0"
+        ]
+      },
+      {
+        "id": "commons-101113300",
+        "negative": false,
+        "expectedTargetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "candidates": [
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ]
+      },
+      {
+        "id": "commons-204321684",
+        "negative": false,
+        "expectedTargetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "candidates": [
+          "5ef7b978-d4dc-4287-b119-19926b473bac"
+        ]
+      },
+      {
+        "id": "commons-180401199",
+        "negative": false,
+        "expectedTargetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "candidates": []
+      },
+      {
+        "id": "commons-191392",
+        "negative": false,
+        "expectedTargetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "candidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+          "199c79fa-7e5d-424f-bb45-f2fd9242024f"
+        ]
+      },
+      {
+        "id": "commons-180455933",
+        "negative": false,
+        "expectedTargetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "candidates": []
+      },
+      {
+        "id": "commons-217417",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-34837111",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-9437797",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-194951068",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-17306",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-73901661",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-92931027",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-141358973",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-85681695",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-76847340",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-38934152",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-155742443",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-130472939",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-169423333",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-130472528",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-61378011",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-83092378",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-24483704",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-77740868",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-73224385",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-73039499",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-137717127",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": [
+          "34f7d2f7-e63f-4081-b968-2b8275cab527"
+        ]
+      },
+      {
+        "id": "commons-3359701",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-120610285",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-75802182",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-226a2d99502cbd32",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-7b224d05ba0a79b3",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-c8524ad27fddebe7",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-7ce00e00cc53b85d",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-d958bcedf6ed3ce3",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-6ebe87d8f8f77d72",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-84398d5fd7125422",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-c2cc5d1db78b2331",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-3abb138054950f0c",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-f832819c27315a8c",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-79b2ba9e4ce73db0",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-48dfa3049039bdc3",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-34fb027d7093fa48",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-843b65da2d2f213e",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-1dd6acc2ebadd238",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-2c33909628f50ed1",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-5ba6c3d6b98cb93f",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-27702544b54f3a98",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-1b78346f65ea59cc",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-b0acd4e1ca08e425",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-cc0e4ea56887b0ea",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-277edba85d37f97e",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      }
+    ]
+  },
+  "letterbox": {
+    "positiveImages": 84,
+    "oodImages": 47,
+    "correctAcceptedTop1": 34,
+    "wrongAcceptedTop1": 10,
+    "precision": 0.7727272727272727,
+    "coverage": 0.5238095238095238,
+    "oodFpr": 0.0,
+    "utilityCorrectMinus2Wrong": 14,
+    "p95CpuMs": 61.05862649999949,
+    "predictions": [
+      {
+        "id": "commons-177387566",
+        "negative": false,
+        "expectedTargetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "candidates": [
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ]
+      },
+      {
+        "id": "commons-107700023",
+        "negative": false,
+        "expectedTargetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "candidates": []
+      },
+      {
+        "id": "commons-76192301",
+        "negative": false,
+        "expectedTargetId": "863b2a1d-05f2-4792-beaa-4073e6197141",
+        "candidates": [
+          "47c02e77-5604-49ae-8ca7-a38f619acd0d"
+        ]
+      },
+      {
+        "id": "commons-158423472",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "2f246a0e-3617-4083-83da-2713460741cb"
+        ]
+      },
+      {
+        "id": "commons-151857963",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": []
+      },
+      {
+        "id": "commons-142040226",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939"
+        ]
+      },
+      {
+        "id": "commons-19829636",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4"
+        ]
+      },
+      {
+        "id": "commons-167663582",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": []
+      },
+      {
+        "id": "commons-26284113",
+        "negative": false,
+        "expectedTargetId": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+        "candidates": [
+          "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c"
+        ]
+      },
+      {
+        "id": "commons-133085970",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": [
+          "e6e9a725-4058-4af4-83b7-a35fc91af354"
+        ]
+      },
+      {
+        "id": "commons-72948874",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-197593239",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-13779812",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-151401126",
+        "negative": false,
+        "expectedTargetId": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+        "candidates": []
+      },
+      {
+        "id": "commons-99733318",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": []
+      },
+      {
+        "id": "commons-120117726",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-61064537",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-370613",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-151275598",
+        "negative": false,
+        "expectedTargetId": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+        "candidates": [
+          "fbcd5b31-5530-43ba-b35b-a32d25479477"
+        ]
+      },
+      {
+        "id": "commons-146484973",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c"
+        ]
+      },
+      {
+        "id": "commons-150277572",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "ca1e389e-6302-4a19-a086-5c815a836473"
+        ]
+      },
+      {
+        "id": "commons-144939464",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02"
+        ]
+      },
+      {
+        "id": "commons-83384501",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": []
+      },
+      {
+        "id": "commons-126127727",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": []
+      },
+      {
+        "id": "commons-150277571",
+        "negative": false,
+        "expectedTargetId": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+        "candidates": [
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+          "ca1e389e-6302-4a19-a086-5c815a836473"
+        ]
+      },
+      {
+        "id": "commons-60829655",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": []
+      },
+      {
+        "id": "commons-180479826",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": []
+      },
+      {
+        "id": "commons-193246933",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": [
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+          "3d946ff9-d116-4d07-9f38-c175669f74ed"
+        ]
+      },
+      {
+        "id": "commons-9738227",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": [
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183"
+        ]
+      },
+      {
+        "id": "commons-82102294",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": [
+          "8ea8b042-3418-4ec9-8cd7-5c71b899a183"
+        ]
+      },
+      {
+        "id": "commons-105119695",
+        "negative": false,
+        "expectedTargetId": "8ea8b042-3418-4ec9-8cd7-5c71b899a183",
+        "candidates": []
+      },
+      {
+        "id": "commons-51332795",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": [
+          "f27226de-570a-4c1e-84b5-dc419fe9c32e"
+        ]
+      },
+      {
+        "id": "commons-4249841",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": []
+      },
+      {
+        "id": "commons-159813379",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": []
+      },
+      {
+        "id": "commons-51332862",
+        "negative": false,
+        "expectedTargetId": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+        "candidates": [
+          "f27226de-570a-4c1e-84b5-dc419fe9c32e"
+        ]
+      },
+      {
+        "id": "commons-115783917",
+        "negative": false,
+        "expectedTargetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "candidates": [
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "812864e5-2682-4d13-bbd4-5c22aba656cd"
+        ]
+      },
+      {
+        "id": "commons-203286911",
+        "negative": false,
+        "expectedTargetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "candidates": []
+      },
+      {
+        "id": "commons-115784033",
+        "negative": false,
+        "expectedTargetId": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+        "candidates": []
+      },
+      {
+        "id": "commons-109541708",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": [
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-51677226",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-12522468",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-139257557",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-31560542",
+        "negative": false,
+        "expectedTargetId": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+        "candidates": []
+      },
+      {
+        "id": "commons-187261823",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-66281172",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "65f531cd-165d-4feb-b69f-922398fde6db"
+        ]
+      },
+      {
+        "id": "commons-114062975",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-64413613",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": []
+      },
+      {
+        "id": "commons-102080039",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": [
+          "93797cd8-e539-456e-a38f-f76316e84107"
+        ]
+      },
+      {
+        "id": "commons-64413571",
+        "negative": false,
+        "expectedTargetId": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+        "candidates": []
+      },
+      {
+        "id": "commons-166987801",
+        "negative": false,
+        "expectedTargetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "candidates": []
+      },
+      {
+        "id": "commons-29022665",
+        "negative": false,
+        "expectedTargetId": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+        "candidates": [
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ]
+      },
+      {
+        "id": "commons-91457818",
+        "negative": false,
+        "expectedTargetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "candidates": [
+          "65f531cd-165d-4feb-b69f-922398fde6db",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "812864e5-2682-4d13-bbd4-5c22aba656cd"
+        ]
+      },
+      {
+        "id": "commons-33165092",
+        "negative": false,
+        "expectedTargetId": "65f531cd-165d-4feb-b69f-922398fde6db",
+        "candidates": []
+      },
+      {
+        "id": "commons-65880503",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": [
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8"
+        ]
+      },
+      {
+        "id": "commons-105446938",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": [
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606"
+        ]
+      },
+      {
+        "id": "commons-46350372",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": []
+      },
+      {
+        "id": "commons-17845850",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": [
+          "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa"
+        ]
+      },
+      {
+        "id": "commons-121101375",
+        "negative": false,
+        "expectedTargetId": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+        "candidates": []
+      },
+      {
+        "id": "commons-180399314",
+        "negative": false,
+        "expectedTargetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "candidates": [
+          "667cd41a-d6ab-42fa-808c-08898ba947dc"
+        ]
+      },
+      {
+        "id": "commons-203508807",
+        "negative": false,
+        "expectedTargetId": "2e1b524a-80c8-409d-aa30-e4c8ca71bfbd",
+        "candidates": []
+      },
+      {
+        "id": "commons-12558736",
+        "negative": false,
+        "expectedTargetId": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+        "candidates": []
+      },
+      {
+        "id": "commons-147077326",
+        "negative": false,
+        "expectedTargetId": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+        "candidates": [
+          "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "42c03e7a-0da1-446a-ae1e-db7783716016"
+        ]
+      },
+      {
+        "id": "commons-47937081",
+        "negative": false,
+        "expectedTargetId": "2f246a0e-3617-4083-83da-2713460741cb",
+        "candidates": [
+          "2f246a0e-3617-4083-83da-2713460741cb"
+        ]
+      },
+      {
+        "id": "commons-3214779",
+        "negative": false,
+        "expectedTargetId": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+        "candidates": []
+      },
+      {
+        "id": "commons-66729174",
+        "negative": false,
+        "expectedTargetId": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+        "candidates": []
+      },
+      {
+        "id": "commons-170818491",
+        "negative": false,
+        "expectedTargetId": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+        "candidates": [
+          "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "ca1e389e-6302-4a19-a086-5c815a836473"
+        ]
+      },
+      {
+        "id": "commons-11360238",
+        "negative": false,
+        "expectedTargetId": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+        "candidates": [
+          "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "9b5276c6-9692-46be-a8ad-f3e1afdac569"
+        ]
+      },
+      {
+        "id": "commons-83366889",
+        "negative": false,
+        "expectedTargetId": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+        "candidates": []
+      },
+      {
+        "id": "commons-126600839",
+        "negative": false,
+        "expectedTargetId": "93797cd8-e539-456e-a38f-f76316e84107",
+        "candidates": []
+      },
+      {
+        "id": "commons-18627503",
+        "negative": false,
+        "expectedTargetId": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+        "candidates": []
+      },
+      {
+        "id": "commons-121108834",
+        "negative": false,
+        "expectedTargetId": "42c03e7a-0da1-446a-ae1e-db7783716016",
+        "candidates": [
+          "42c03e7a-0da1-446a-ae1e-db7783716016",
+          "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "863b2a1d-05f2-4792-beaa-4073e6197141"
+        ]
+      },
+      {
+        "id": "commons-102254576",
+        "negative": false,
+        "expectedTargetId": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+        "candidates": [
+          "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "f37e014f-c25d-4bcf-a5de-af804d32bd40"
+        ]
+      },
+      {
+        "id": "commons-118241600",
+        "negative": false,
+        "expectedTargetId": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+        "candidates": [
+          "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420"
+        ]
+      },
+      {
+        "id": "commons-74497150",
+        "negative": false,
+        "expectedTargetId": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+        "candidates": []
+      },
+      {
+        "id": "commons-41549647",
+        "negative": false,
+        "expectedTargetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "candidates": []
+      },
+      {
+        "id": "commons-133081238",
+        "negative": false,
+        "expectedTargetId": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+        "candidates": [
+          "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "32acffd8-6255-49b1-8035-eb34a5dff180"
+        ]
+      },
+      {
+        "id": "commons-94663600",
+        "negative": false,
+        "expectedTargetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "candidates": [
+          "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7"
+        ]
+      },
+      {
+        "id": "commons-81377926",
+        "negative": false,
+        "expectedTargetId": "07174301-9fd2-4a3e-b3da-2b43303663e6",
+        "candidates": []
+      },
+      {
+        "id": "commons-87141564",
+        "negative": false,
+        "expectedTargetId": "cf864eb2-ba2a-4dd8-8b8f-d13602981783",
+        "candidates": []
+      },
+      {
+        "id": "commons-101113300",
+        "negative": false,
+        "expectedTargetId": "5ef7b978-d4dc-4287-b119-19926b473bac",
+        "candidates": []
+      },
+      {
+        "id": "commons-204321684",
+        "negative": false,
+        "expectedTargetId": "4f2dd034-f575-49b6-a913-cea3a620b618",
+        "candidates": []
+      },
+      {
+        "id": "commons-180401199",
+        "negative": false,
+        "expectedTargetId": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+        "candidates": [
+          "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "42c03e7a-0da1-446a-ae1e-db7783716016",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a"
+        ]
+      },
+      {
+        "id": "commons-191392",
+        "negative": false,
+        "expectedTargetId": "ca1e389e-6302-4a19-a086-5c815a836473",
+        "candidates": [
+          "ca1e389e-6302-4a19-a086-5c815a836473",
+          "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+          "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6"
+        ]
+      },
+      {
+        "id": "commons-180455933",
+        "negative": false,
+        "expectedTargetId": "520cae18-9d24-4109-850f-1752f26f05ee",
+        "candidates": [
+          "07174301-9fd2-4a3e-b3da-2b43303663e6",
+          "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "4f2dd034-f575-49b6-a913-cea3a620b618"
+        ]
+      },
+      {
+        "id": "commons-217417",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-34837111",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-9437797",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-194951068",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-17306",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-73901661",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-92931027",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-141358973",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-85681695",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-76847340",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-38934152",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-155742443",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-130472939",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-169423333",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-130472528",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-61378011",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-83092378",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-24483704",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-77740868",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-73224385",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-73039499",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-137717127",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-3359701",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-120610285",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "commons-75802182",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-226a2d99502cbd32",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-7b224d05ba0a79b3",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-c8524ad27fddebe7",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-7ce00e00cc53b85d",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-d958bcedf6ed3ce3",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-6ebe87d8f8f77d72",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-84398d5fd7125422",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-c2cc5d1db78b2331",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-3abb138054950f0c",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-f832819c27315a8c",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-79b2ba9e4ce73db0",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-48dfa3049039bdc3",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-34fb027d7093fa48",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-843b65da2d2f213e",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-1dd6acc2ebadd238",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-2c33909628f50ed1",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-5ba6c3d6b98cb93f",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-27702544b54f3a98",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-1b78346f65ea59cc",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-b0acd4e1ca08e425",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-cc0e4ea56887b0ea",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      },
+      {
+        "id": "oi-ood-277edba85d37f97e",
+        "negative": true,
+        "expectedTargetId": null,
+        "candidates": []
+      }
+    ]
+  },
+  "qualityDiagnostics": [
+    {
+      "id": "commons-177387566",
+      "width": 960,
+      "height": 540,
+      "brightnessMean": 111.58152391975308,
+      "contrastStd": 60.571302467044674,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-107700023",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 141.39100266666668,
+      "contrastStd": 84.6809731142795,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-76192301",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 115.13926649305556,
+      "contrastStd": 36.147859554721805,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-158423472",
+      "width": 960,
+      "height": 1344,
+      "brightnessMean": 169.12644701760914,
+      "contrastStd": 46.16063308663593,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-151857963",
+      "width": 960,
+      "height": 1034,
+      "brightnessMean": 136.25921482108316,
+      "contrastStd": 60.317477343051486,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-142040226",
+      "width": 960,
+      "height": 922,
+      "brightnessMean": 159.1089705350687,
+      "contrastStd": 37.63534690964887,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-19829636",
+      "width": 960,
+      "height": 778,
+      "brightnessMean": 165.02159918594688,
+      "contrastStd": 54.05732817565616,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-167663582",
+      "width": 960,
+      "height": 1707,
+      "brightnessMean": 84.80846209236478,
+      "contrastStd": 77.12329504394232,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-26284113",
+      "width": 809,
+      "height": 392,
+      "brightnessMean": 129.74014908806538,
+      "contrastStd": 46.8301625858283,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-133085970",
+      "width": 960,
+      "height": 1440,
+      "brightnessMean": 68.56201244212963,
+      "contrastStd": 65.21788693505908,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-72948874",
+      "width": 960,
+      "height": 1707,
+      "brightnessMean": 131.5529278949424,
+      "contrastStd": 58.64955353581287,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-197593239",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 90.65880859375,
+      "contrastStd": 72.12328376523459,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-13779812",
+      "width": 500,
+      "height": 393,
+      "brightnessMean": 117.71845801526717,
+      "contrastStd": 58.21519485690897,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-151401126",
+      "width": 960,
+      "height": 590,
+      "brightnessMean": 148.8773693502825,
+      "contrastStd": 45.8936415949137,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-99733318",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 124.01162109375,
+      "contrastStd": 67.49671082149865,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-120117726",
+      "width": 960,
+      "height": 1683,
+      "brightnessMean": 196.50025685779363,
+      "contrastStd": 57.73485313201085,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-61064537",
+      "width": 960,
+      "height": 827,
+      "brightnessMean": 106.1375856509472,
+      "contrastStd": 57.31984824717016,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-370613",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 92.4087353515625,
+      "contrastStd": 51.260070045948126,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-151275598",
+      "width": 960,
+      "height": 1284,
+      "brightnessMean": 67.44809027777778,
+      "contrastStd": 72.91161109812944,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-146484973",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 141.544560546875,
+      "contrastStd": 74.38870521070635,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-150277572",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 93.68349446614583,
+      "contrastStd": 24.46749045613377,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-144939464",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 105.87956868489583,
+      "contrastStd": 71.15865897837328,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-83384501",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 149.44583821614583,
+      "contrastStd": 88.39430174408352,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-126127727",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 120.1813134765625,
+      "contrastStd": 28.141718956041395,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-150277571",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 125.75716145833333,
+      "contrastStd": 18.70329103165813,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-60829655",
+      "width": 960,
+      "height": 1440,
+      "brightnessMean": 120.47234085648148,
+      "contrastStd": 69.71256049783216,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-180479826",
+      "width": 500,
+      "height": 750,
+      "brightnessMean": 157.12253066666668,
+      "contrastStd": 62.23619741679592,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-193246933",
+      "width": 960,
+      "height": 960,
+      "brightnessMean": 133.56232204861112,
+      "contrastStd": 72.32812570112647,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-9738227",
+      "width": 960,
+      "height": 1629,
+      "brightnessMean": 108.50482146511152,
+      "contrastStd": 58.83201399933866,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-82102294",
+      "width": 960,
+      "height": 1383,
+      "brightnessMean": 89.59884686068932,
+      "contrastStd": 60.37618062562858,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-105119695",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 131.28470540364583,
+      "contrastStd": 69.36419472296141,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-51332795",
+      "width": 960,
+      "height": 596,
+      "brightnessMean": 56.78113464765101,
+      "contrastStd": 61.1069721286224,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-4249841",
+      "width": 960,
+      "height": 1580,
+      "brightnessMean": 123.75559467299578,
+      "contrastStd": 66.54160010685689,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-159813379",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 107.22482494212963,
+      "contrastStd": 69.0607579534441,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-51332862",
+      "width": 960,
+      "height": 676,
+      "brightnessMean": 93.0534301035503,
+      "contrastStd": 78.2279684493607,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-115783917",
+      "width": 960,
+      "height": 960,
+      "brightnessMean": 85.97146484375,
+      "contrastStd": 66.73514383209192,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-203286911",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 89.05533854166667,
+      "contrastStd": 59.932125569480796,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-115784033",
+      "width": 960,
+      "height": 960,
+      "brightnessMean": 92.35113823784722,
+      "contrastStd": 64.47586834847866,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-109541708",
+      "width": 960,
+      "height": 1094,
+      "brightnessMean": 116.01424912400975,
+      "contrastStd": 52.001460009901926,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-51677226",
+      "width": 960,
+      "height": 1440,
+      "brightnessMean": 162.47459129050927,
+      "contrastStd": 71.23125832496015,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-12522468",
+      "width": 500,
+      "height": 247,
+      "brightnessMean": 103.75005668016195,
+      "contrastStd": 58.84110991981693,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-139257557",
+      "width": 500,
+      "height": 1645,
+      "brightnessMean": 149.84548085106383,
+      "contrastStd": 50.22845933810857,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-31560542",
+      "width": 960,
+      "height": 1710,
+      "brightnessMean": 69.02853070175439,
+      "contrastStd": 69.96072783474096,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-187261823",
+      "width": 960,
+      "height": 1440,
+      "brightnessMean": 81.20887514467593,
+      "contrastStd": 54.186047043821894,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-66281172",
+      "width": 500,
+      "height": 788,
+      "brightnessMean": 117.60508883248731,
+      "contrastStd": 63.22441748636022,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-114062975",
+      "width": 500,
+      "height": 667,
+      "brightnessMean": 133.942143928036,
+      "contrastStd": 65.39065218595562,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-64413613",
+      "width": 500,
+      "height": 1174,
+      "brightnessMean": 123.11733390119251,
+      "contrastStd": 62.61749895064475,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-102080039",
+      "width": 500,
+      "height": 281,
+      "brightnessMean": 61.59982206405694,
+      "contrastStd": 58.31445356539201,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-64413571",
+      "width": 960,
+      "height": 955,
+      "brightnessMean": 100.00840968586387,
+      "contrastStd": 47.87903386558635,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-166987801",
+      "width": 500,
+      "height": 407,
+      "brightnessMean": 145.269542997543,
+      "contrastStd": 66.67296830678706,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-29022665",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 110.84489066666667,
+      "contrastStd": 66.23870030750942,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-91457818",
+      "width": 960,
+      "height": 1707,
+      "brightnessMean": 140.90203329427845,
+      "contrastStd": 48.32409846796239,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-33165092",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 115.5011646412037,
+      "contrastStd": 56.4935924272251,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-65880503",
+      "width": 500,
+      "height": 667,
+      "brightnessMean": 104.07316341829086,
+      "contrastStd": 56.05097344940112,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-105446938",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 137.56413866666668,
+      "contrastStd": 37.38472198948974,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-46350372",
+      "width": 229,
+      "height": 276,
+      "brightnessMean": 115.87583064363015,
+      "contrastStd": 54.364432707015794,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-17845850",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 110.85434163411459,
+      "contrastStd": 64.91939958639,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-121101375",
+      "width": 960,
+      "height": 2132,
+      "brightnessMean": 151.0545848968105,
+      "contrastStd": 46.653093172184256,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-180399314",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 127.44496907552083,
+      "contrastStd": 68.18920435147294,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-203508807",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 106.62417154947917,
+      "contrastStd": 61.990198407601504,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-12558736",
+      "width": 456,
+      "height": 800,
+      "brightnessMean": 144.78473684210527,
+      "contrastStd": 96.5079622972781,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-147077326",
+      "width": 960,
+      "height": 633,
+      "brightnessMean": 92.28237888362295,
+      "contrastStd": 44.85207888060782,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-47937081",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 106.04904541015625,
+      "contrastStd": 79.76121989948331,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-3214779",
+      "width": 960,
+      "height": 1445,
+      "brightnessMean": 91.52487384659746,
+      "contrastStd": 85.05360481393713,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-66729174",
+      "width": 960,
+      "height": 960,
+      "brightnessMean": 146.50335177951388,
+      "contrastStd": 80.11411420710577,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-170818491",
+      "width": 960,
+      "height": 1282,
+      "brightnessMean": 162.86685029901196,
+      "contrastStd": 42.57724287375487,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-11360238",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 134.7608912037037,
+      "contrastStd": 48.50204576410132,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-83366889",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 126.87679036458333,
+      "contrastStd": 37.79693905513812,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-126600839",
+      "width": 960,
+      "height": 1280,
+      "brightnessMean": 104.34634928385417,
+      "contrastStd": 78.85111308876772,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-18627503",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 134.8238208912037,
+      "contrastStd": 54.01588769822001,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-121108834",
+      "width": 960,
+      "height": 541,
+      "brightnessMean": 106.53141366296981,
+      "contrastStd": 74.46999500038095,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-102254576",
+      "width": 960,
+      "height": 625,
+      "brightnessMean": 93.53566833333333,
+      "contrastStd": 78.56691846935323,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-118241600",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 69.05656901041667,
+      "contrastStd": 39.52619569729963,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-74497150",
+      "width": 960,
+      "height": 540,
+      "brightnessMean": 143.2400925925926,
+      "contrastStd": 50.83047925950221,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-41549647",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 86.68209147135417,
+      "contrastStd": 63.18181083944388,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-133081238",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 98.4014794921875,
+      "contrastStd": 66.20415156910919,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-94663600",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 111.84947916666667,
+      "contrastStd": 50.60231401582847,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-81377926",
+      "width": 960,
+      "height": 1278,
+      "brightnessMean": 113.82852683229004,
+      "contrastStd": 31.755949250768555,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-87141564",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 118.55554976851852,
+      "contrastStd": 62.88986178351121,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-101113300",
+      "width": 960,
+      "height": 1404,
+      "brightnessMean": 107.42923640788224,
+      "contrastStd": 65.43052125860034,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-204321684",
+      "width": 960,
+      "height": 734,
+      "brightnessMean": 111.6161557674841,
+      "contrastStd": 56.24682871374684,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-180401199",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 144.93571451822916,
+      "contrastStd": 70.63781520803013,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-191392",
+      "width": 453,
+      "height": 275,
+      "brightnessMean": 174.09858318282159,
+      "contrastStd": 82.64675844287692,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-180455933",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 147.70478190104166,
+      "contrastStd": 30.794899013609736,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-217417",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 147.33232421875,
+      "contrastStd": 58.11323699355286,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-34837111",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 148.782177734375,
+      "contrastStd": 47.80282052154208,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-9437797",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 168.6297509765625,
+      "contrastStd": 71.3056096307597,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-194951068",
+      "width": 960,
+      "height": 708,
+      "brightnessMean": 162.94702654190206,
+      "contrastStd": 72.91285865450594,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-17306",
+      "width": 500,
+      "height": 465,
+      "brightnessMean": 176.03701505376344,
+      "contrastStd": 97.22572192624409,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-73901661",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 175.36394694010417,
+      "contrastStd": 51.50253570044208,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-92931027",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 123.31007957175926,
+      "contrastStd": 65.21407678575213,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-141358973",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 134.50858666666667,
+      "contrastStd": 79.41652486900415,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-85681695",
+      "width": 960,
+      "height": 541,
+      "brightnessMean": 25.46449668823167,
+      "contrastStd": 47.755839600486404,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-76847340",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 95.62424189814814,
+      "contrastStd": 88.4527928850134,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-38934152",
+      "width": 960,
+      "height": 634,
+      "brightnessMean": 220.2381982781283,
+      "contrastStd": 63.50642734886428,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-155742443",
+      "width": 500,
+      "height": 304,
+      "brightnessMean": 70.3158355263158,
+      "contrastStd": 41.258321703171866,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-130472939",
+      "width": 960,
+      "height": 720,
+      "brightnessMean": 148.32114438657408,
+      "contrastStd": 26.287772838937563,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-169423333",
+      "width": 960,
+      "height": 640,
+      "brightnessMean": 103.30101888020833,
+      "contrastStd": 77.71527845167421,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-130472528",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 73.17201066666667,
+      "contrastStd": 39.38236372198288,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-61378011",
+      "width": 960,
+      "height": 764,
+      "brightnessMean": 98.16028986692845,
+      "contrastStd": 56.93825707685099,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-83092378",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 128.45614933333334,
+      "contrastStd": 70.2550475324421,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-24483704",
+      "width": 960,
+      "height": 1440,
+      "brightnessMean": 167.54777054398147,
+      "contrastStd": 81.15998668347132,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-77740868",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 143.16288533333332,
+      "contrastStd": 60.01131228111511,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-73224385",
+      "width": 500,
+      "height": 333,
+      "brightnessMean": 122.02576576576577,
+      "contrastStd": 65.14835430659815,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-73039499",
+      "width": 500,
+      "height": 333,
+      "brightnessMean": 113.53941141141141,
+      "contrastStd": 65.7794891397417,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-137717127",
+      "width": 960,
+      "height": 768,
+      "brightnessMean": 137.29012586805555,
+      "contrastStd": 59.25905376543116,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-3359701",
+      "width": 960,
+      "height": 1252,
+      "brightnessMean": 119.60714107428115,
+      "contrastStd": 68.90865560954447,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-120610285",
+      "width": 500,
+      "height": 358,
+      "brightnessMean": 82.18220670391061,
+      "contrastStd": 40.13306751270852,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "commons-75802182",
+      "width": 500,
+      "height": 375,
+      "brightnessMean": 116.81796266666667,
+      "contrastStd": 55.504125045585035,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-226a2d99502cbd32",
+      "width": 1024,
+      "height": 694,
+      "brightnessMean": 120.125654325018,
+      "contrastStd": 51.13455961680057,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-7b224d05ba0a79b3",
+      "width": 942,
+      "height": 1024,
+      "brightnessMean": 131.30114305500265,
+      "contrastStd": 48.5534442649937,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-c8524ad27fddebe7",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 113.33845901489258,
+      "contrastStd": 66.20291973094338,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-7ce00e00cc53b85d",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 105.83249409993489,
+      "contrastStd": 49.182741484978195,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-d958bcedf6ed3ce3",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 128.4861628214518,
+      "contrastStd": 61.73488761927901,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-6ebe87d8f8f77d72",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 101.57179641723633,
+      "contrastStd": 19.25481629198384,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-84398d5fd7125422",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 104.27927780151367,
+      "contrastStd": 69.2434601742985,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-c2cc5d1db78b2331",
+      "width": 1024,
+      "height": 640,
+      "brightnessMean": 203.82828521728516,
+      "contrastStd": 83.67292487630722,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-3abb138054950f0c",
+      "width": 768,
+      "height": 1024,
+      "brightnessMean": 109.35884475708008,
+      "contrastStd": 55.68824847479547,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-f832819c27315a8c",
+      "width": 1024,
+      "height": 614,
+      "brightnessMean": 88.31563486105456,
+      "contrastStd": 28.97767506559607,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-79b2ba9e4ce73db0",
+      "width": 1024,
+      "height": 683,
+      "brightnessMean": 107.20511244051977,
+      "contrastStd": 67.44385675167786,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-48dfa3049039bdc3",
+      "width": 1024,
+      "height": 708,
+      "brightnessMean": 110.50385797360522,
+      "contrastStd": 73.77779812305198,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-34fb027d7093fa48",
+      "width": 1024,
+      "height": 681,
+      "brightnessMean": 91.8515782741373,
+      "contrastStd": 63.35308838425808,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-843b65da2d2f213e",
+      "width": 1024,
+      "height": 681,
+      "brightnessMean": 118.7651173595815,
+      "contrastStd": 79.55118121257378,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-1dd6acc2ebadd238",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 126.15085220336914,
+      "contrastStd": 39.792219579275475,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-2c33909628f50ed1",
+      "width": 1024,
+      "height": 867,
+      "brightnessMean": 155.2138863357843,
+      "contrastStd": 61.0780594993525,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-5ba6c3d6b98cb93f",
+      "width": 768,
+      "height": 1024,
+      "brightnessMean": 118.2808100382487,
+      "contrastStd": 60.453281749486536,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-27702544b54f3a98",
+      "width": 1024,
+      "height": 683,
+      "brightnessMean": 125.65237806551977,
+      "contrastStd": 84.56232990817752,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-1b78346f65ea59cc",
+      "width": 684,
+      "height": 1024,
+      "brightnessMean": 101.24816537600512,
+      "contrastStd": 50.419446885429146,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-b0acd4e1ca08e425",
+      "width": 768,
+      "height": 1024,
+      "brightnessMean": 96.5513292948405,
+      "contrastStd": 53.49824185902542,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-cc0e4ea56887b0ea",
+      "width": 1024,
+      "height": 768,
+      "brightnessMean": 126.88080469767253,
+      "contrastStd": 77.06205662964362,
+      "adjudicatedQualityLabel": null
+    },
+    {
+      "id": "oi-ood-277edba85d37f97e",
+      "width": 1024,
+      "height": 681,
+      "brightnessMean": 131.24011391795153,
+      "contrastStd": 73.83507172617705,
+      "adjudicatedQualityLabel": null
+    }
+  ],
+  "qualityGateChange": false,
+  "qualityReason": "No adjudicated quality labels: no blur/light cutoff invented",
+  "selectedFraming": "native_center_crop",
+  "testPixelsOpened": 0,
+  "testFeaturesOpened": 0,
+  "freshIndependentEvaluation": "BLOCKED_NO_FRESH_REVIEWED_POOL",
+  "productionClaim": false
+}

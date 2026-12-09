@@ -1,0 +1,89 @@
+{
+  "rawTop1": {
+    "successes": 7,
+    "n": 9,
+    "estimate": 0.7777777777777778,
+    "lower95": 0.45258896910699736,
+    "upper95": 0.9367748928821513,
+    "method": "Wilson"
+  },
+  "rawTop3": {
+    "successes": 9,
+    "n": 9,
+    "estimate": 1.0,
+    "lower95": 0.7008549515804674,
+    "upper95": 1,
+    "method": "Wilson"
+  },
+  "acceptedTop1Precision": {
+    "successes": 5,
+    "n": 5,
+    "estimate": 1.0,
+    "lower95": 0.5655175352168389,
+    "upper95": 1,
+    "method": "Wilson"
+  },
+  "acceptedTop3Precision": {
+    "successes": 5,
+    "n": 5,
+    "estimate": 1.0,
+    "lower95": 0.5655175352168389,
+    "upper95": 1,
+    "method": "Wilson"
+  },
+  "acceptedTop1Availability": {
+    "successes": 5,
+    "n": 9,
+    "estimate": 0.5555555555555556,
+    "lower95": 0.266651293495499,
+    "upper95": 0.8112214789023309,
+    "method": "Wilson"
+  },
+  "acceptedTop3Availability": {
+    "successes": 5,
+    "n": 9,
+    "estimate": 0.5555555555555556,
+    "lower95": 0.266651293495499,
+    "upper95": 0.8112214789023309,
+    "method": "Wilson"
+  },
+  "coverage": {
+    "successes": 5,
+    "n": 9,
+    "estimate": 0.5555555555555556,
+    "lower95": 0.266651293495499,
+    "upper95": 0.8112214789023309,
+    "method": "Wilson"
+  },
+  "oodFpr": {
+    "successes": 0,
+    "n": 104,
+    "estimate": 0.0,
+    "lower95": 0,
+    "upper95": 0.035621354372450016,
+    "method": "Wilson"
+  },
+  "unknownRejection": {
+    "successes": 104,
+    "n": 104,
+    "estimate": 1.0,
+    "lower95": 0.9643786456275499,
+    "upper95": 0.9999999999999999,
+    "method": "Wilson"
+  },
+  "falseSuggestionPrimaryImageRate": {
+    "successes": 0,
+    "n": 113,
+    "estimate": 0.0,
+    "lower95": 0,
+    "upper95": 0.032877532165950234,
+    "method": "Wilson"
+  },
+  "macroRawTop1": {
+    "estimate": 0.8333333333333334,
+    "lower95": 0.6666666666666666,
+    "upper95": 1.0,
+    "targets": 6,
+    "method": "2000 target-cluster bootstrap, fixed seed; descriptive, sparse strata"
+  }
+}

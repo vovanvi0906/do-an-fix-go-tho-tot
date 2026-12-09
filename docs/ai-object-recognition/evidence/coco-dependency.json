@@ -1,0 +1,6 @@
+{
+  "function": "analyze_before_after_opencv",
+  "argument": "yolo_model",
+  "argumentReads": [],
+  "decision": "remove unused main loader, preserve artifact and comparison body"
+}

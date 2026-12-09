@@ -1,0 +1,53 @@
+{
+  "className": "microwave",
+  "query": "microwave",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Microwave",
+      "url": "https://universe.roboflow.com/muhammadfikriproject/microwave-eqsou",
+      "type": "object-detection",
+      "classes": [
+        "microwave",
+        "Microwave"
+      ],
+      "classCount": 2,
+      "images": 2216,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "microwave",
+      "url": "https://universe.roboflow.com/tinyyolo-pzznf/microwave-fwmmb",
+      "type": "object-detection",
+      "classes": [
+        "person",
+        "hotplateOff",
+        "hotplateOn",
+        "microwaveOff",
+        "microwaveOn"
+      ],
+      "classCount": 5,
+      "images": 3792,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "microwave",
+      "url": "https://universe.roboflow.com/zuzu-n5nm2/microwave-3997o",
+      "type": "object-detection",
+      "classes": [
+        "Food"
+      ],
+      "classCount": 1,
+      "images": 36,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

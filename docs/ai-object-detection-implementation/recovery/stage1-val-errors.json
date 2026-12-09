@@ -1,0 +1,141 @@
+{
+  "conf": 0.25,
+  "aggregate": {
+    "precision": 0.6428,
+    "recall": 0.6185,
+    "mAP50": 0.6323,
+    "mAP5095": 0.4017
+  },
+  "perClass": {
+    "air_conditioner": {
+      "precision": 0.6319,
+      "recall": 0.6281,
+      "mAP50": 0.6158,
+      "mAP5095": 0.3411
+    },
+    "blender": {
+      "precision": 0.6368,
+      "recall": 0.5955,
+      "mAP50": 0.6252,
+      "mAP5095": 0.373
+    },
+    "ceiling_fan": {
+      "precision": 0.8711,
+      "recall": 0.901,
+      "mAP50": 0.8983,
+      "mAP5095": 0.5503
+    },
+    "faucet": {
+      "precision": 0.4639,
+      "recall": 0.5476,
+      "mAP50": 0.5119,
+      "mAP5095": 0.2965
+    },
+    "microwave": {
+      "precision": 0.523,
+      "recall": 0.6716,
+      "mAP50": 0.6468,
+      "mAP5095": 0.422
+    },
+    "power_outlet": {
+      "precision": 0.4213,
+      "recall": 0.3475,
+      "mAP50": 0.3363,
+      "mAP5095": 0.2109
+    },
+    "refrigerator": {
+      "precision": 0.851,
+      "recall": 0.4556,
+      "mAP50": 0.6146,
+      "mAP5095": 0.4346
+    },
+    "sink": {
+      "precision": 0.6447,
+      "recall": 0.5195,
+      "mAP50": 0.5756,
+      "mAP5095": 0.3374
+    },
+    "toilet": {
+      "precision": 0.5938,
+      "recall": 0.8152,
+      "mAP50": 0.7124,
+      "mAP5095": 0.5313
+    },
+    "washing_machine": {
+      "precision": 0.791,
+      "recall": 0.703,
+      "mAP50": 0.7856,
+      "mAP5095": 0.52
+    }
+  },
+  "byScale": {
+    "large(>=0.1)": {
+      "gt": 355,
+      "hit": 259
+    },
+    "small(<0.02)": {
+      "gt": 349,
+      "hit": 157
+    },
+    "medium(<0.1)": {
+      "gt": 304,
+      "hit": 203
+    }
+  },
+  "bySource": {
+    "openimages-v7-test": {
+      "imgs": 30,
+      "fpNeg": 0,
+      "gtBoxes": 34,
+      "hitBoxes": 29
+    },
+    "openimages-v7-train": {
+      "imgs": 167,
+      "fpNeg": 0,
+      "gtBoxes": 203,
+      "hitBoxes": 159
+    },
+    "openimages-v7-validation": {
+      "imgs": 12,
+      "fpNeg": 0,
+      "gtBoxes": 16,
+      "hitBoxes": 13
+    },
+    "openimages-v7-validation-neg": {
+      "imgs": 4,
+      "fpNeg": 2,
+      "gtBoxes": 0,
+      "hitBoxes": 0
+    },
+    "roboflow-household-v1": {
+      "imgs": 21,
+      "fpNeg": 0,
+      "gtBoxes": 21,
+      "hitBoxes": 20
+    },
+    "coco-lvis-2017": {
+      "imgs": 312,
+      "fpNeg": 7,
+      "gtBoxes": 709,
+      "hitBoxes": 383
+    },
+    "roboflow-air-v1": {
+      "imgs": 17,
+      "fpNeg": 0,
+      "gtBoxes": 17,
+      "hitBoxes": 10
+    },
+    "roboflow-household-v1-neg": {
+      "imgs": 10,
+      "fpNeg": 4,
+      "gtBoxes": 0,
+      "hitBoxes": 0
+    },
+    "roboflow-outlet-v1": {
+      "imgs": 8,
+      "fpNeg": 0,
+      "gtBoxes": 8,
+      "hitBoxes": 5
+    }
+  }
+}

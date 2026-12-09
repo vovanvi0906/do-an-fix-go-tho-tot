@@ -1,0 +1,55 @@
+{
+  "className": "floor_drain",
+  "query": "floor drain",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "drain",
+      "url": "https://universe.roboflow.com/traffic-5rfst/drain-hujlw",
+      "type": "object-detection",
+      "classes": [
+        "empty",
+        "0",
+        "1",
+        "2",
+        "drain",
+        "full",
+        "half"
+      ],
+      "classCount": 7,
+      "images": 315,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "Drain",
+      "url": "https://universe.roboflow.com/siyin/drain-i51mi",
+      "type": "object-detection",
+      "classes": [
+        "drain"
+      ],
+      "classCount": 1,
+      "images": 70,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "drain",
+      "url": "https://universe.roboflow.com/school-prp2a/drain-siyxu",
+      "type": "object-detection",
+      "classes": [
+        "airpod",
+        "moblie-phone"
+      ],
+      "classCount": 2,
+      "images": 326,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    }
+  ]
+}

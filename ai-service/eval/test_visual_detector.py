@@ -39,15 +39,17 @@ class VisualDetectorTests(unittest.TestCase):
     def test_detector_failure_degrades_without_fault_labels(self):
         bad=types.SimpleNamespace(predict=lambda _:(_ for _ in ()).throw(RuntimeError()))
         self.assertEqual(analyze_visual(None,bad,True)['status'],'unavailable')
-    def test_actual_v2_endpoint_can_use_detector_without_clip_or_yolo_classifier(self):
+    def test_old_visual_flag_cannot_reactivate_detector_in_scan(self):
         router=importlib.import_module('recommendation.router')
-        clip=types.SimpleNamespace(is_ready=lambda:False,get_target_embeddings=lambda:None)
-        request=types.SimpleNamespace(headers={},state=types.SimpleNamespace(),app=types.SimpleNamespace(state=types.SimpleNamespace(visual_service_detector=detector(),yolo_cls_model=None)))
-        response=types.SimpleNamespace(headers={})
-        async def extract(*args):return b'fixture',None,''
-        with patch.dict(sys.modules,{'clip_classifier':clip}),patch.dict(os.environ,{'VISUAL_SERVICE_DETECTOR_ENABLED':'true'}),patch.object(router,'extract_request_data',extract),patch.object(router,'decode_image_to_cv2',lambda _:object()),patch.object(router,'get_catalog_state',lambda:{'targets':{}}):
-            result=asyncio.run(router.diagnose_v2(request,response,None,None,None))
-        self.assertEqual(result.suggestedCategoryId,'sua-dien');self.assertEqual(result.engine,'model')
-        self.assertEqual(result.visualAnalysis.detections[1].code,'burn_mark')
+        from unittest.mock import Mock
+        model=Mock()
+        clip=types.SimpleNamespace(predict_clip_full=lambda _:None)
+        async def body():return {'imageUrl':'https://res.cloudinary.com/demo/a.jpg'}
+        request=types.SimpleNamespace(headers={},json=body,app=types.SimpleNamespace(state=types.SimpleNamespace(visual_service_detector=model,yolo_cls_model=None)))
+        with patch.dict(sys.modules,{'clip_classifier':clip}),patch.dict(os.environ,{'VISUAL_SERVICE_DETECTOR_ENABLED':'true'}),patch.object(router,'decode_scan_image',lambda *_:object()):
+            result=asyncio.run(router.diagnose_v2(request,types.SimpleNamespace(headers={}),None,None,None))
+        model.predict.assert_not_called()
+        self.assertEqual(result.recognitionStatus,'MODEL_UNAVAILABLE')
+        self.assertNotIn('visualAnalysis',result.model_dump())
 
 if __name__=='__main__':unittest.main()

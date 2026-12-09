@@ -34,14 +34,14 @@ class RecommendationPipelineTests(unittest.TestCase):
         self.assertIsNone(cat)
         self.assertIsNone(conf)
 
-    def test_multimodal_description_boosts_matching_category(self):
+    def test_description_does_not_change_visual_category_scores(self):
         clip = {"sua_dien": 0.40, "thiet_bi": 0.60}
         yolo = {"sua_dien": 0.42, "thiet_bi": 0.58}
         cat, conf, candidates, source = evaluate_categories(clip, yolo, description="chập điện công tắc")
-        self.assertEqual(cat, "sua-dien")
-        self.assertIn("text", source)
+        self.assertEqual(cat, "thiet-bi")
+        self.assertNotIn("text", source)
 
-    def test_target_matcher_restricts_to_category_and_ranks(self):
+    def test_target_matcher_ranks_visual_objects_globally(self):
         targets = {
             "cong-tac-dien": {"id": "t1", "name": "Công tắc điện", "category": "sua-dien"},
             "o-cam-dien": {"id": "t2", "name": "Ổ cắm điện", "category": "sua-dien"},
@@ -67,7 +67,7 @@ class RecommendationPipelineTests(unittest.TestCase):
         self.assertEqual(len(res), 2)
         self.assertEqual(res[0]["targetId"], "t1")
         self.assertEqual(res[0]["targetCategory"], "sua-dien")
-        self.assertGreater(res[0]["confidence"], res[1]["confidence"])
+        self.assertGreater(res[0]["similarity"], res[1]["similarity"])
 
     def test_target_matcher_negative_below_similarity_threshold(self):
         targets = {
@@ -89,7 +89,7 @@ class RecommendationPipelineTests(unittest.TestCase):
         )
         self.assertEqual(len(res), 0)
 
-    def test_target_matcher_negative_target_not_in_category(self):
+    def test_target_matcher_does_not_hard_filter_category(self):
         targets = {
             "voi-nuoc": {"id": "t3", "name": "Vòi nước", "category": "sua-nuoc"},
         }
@@ -105,7 +105,7 @@ class RecommendationPipelineTests(unittest.TestCase):
             targets_dict=targets,
             target_embeddings=target_embs,
         )
-        self.assertEqual(len(res), 0)
+        self.assertEqual(res[0]["targetId"], "t3")
 
     def test_catalog_manager_sync_and_state(self):
         res = sync_catalog()

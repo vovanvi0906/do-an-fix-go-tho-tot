@@ -1,0 +1,60 @@
+{
+  "className": "gas_stove",
+  "query": "gas stove",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": " gas stove",
+      "url": "https://universe.roboflow.com/gas-stove-vyfzw/gas-stove-w2ysw",
+      "type": "object-detection",
+      "classes": [
+        "Damaged_Gas Stove",
+        "Fire_Gas Stove",
+        "Gas Stove"
+      ],
+      "classCount": 3,
+      "images": 486,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "gas stove",
+      "url": "https://universe.roboflow.com/1221-rdyxw/gas-stove-pm1cb",
+      "type": "object-detection",
+      "classes": [
+        "butane",
+        "gas stove",
+        "ball valve",
+        "bu-burner",
+        "c-burner",
+        "fuse cock",
+        "lpg cylinder",
+        "regulator"
+      ],
+      "classCount": 8,
+      "images": 94,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "gas stove",
+      "url": "https://universe.roboflow.com/project-1iwh1/gas-stove-wyjhf",
+      "type": "object-detection",
+      "classes": [
+        "gas stove",
+        "fuse cock",
+        "gas-stove",
+        "gasstove"
+      ],
+      "classCount": 4,
+      "images": 546,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

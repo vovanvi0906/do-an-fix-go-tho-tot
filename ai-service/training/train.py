@@ -25,6 +25,14 @@ RUNS_DIR = BASE_DIR / "runs"
 
 
 def train_model(epochs: int = 15, imgsz: int = 224, batch: int = 16, lr0: float = 0.01):
+    # This historical entrypoint must not train on leaked data or overwrite live weights.
+    sys.path.insert(0, str(BASE_DIR / "eval"))
+    from audit_dataset import audit_dataset
+    audit = audit_dataset(DATASET_DIR)
+    if not audit.get("valid"):
+        raise RuntimeError("TRAINING_BLOCKED_DATA: dataset has missing splits or cross-split duplicates")
+    if (WEIGHTS_DIR / "yolov8n-cls-fixgo.pt").exists():
+        raise RuntimeError("DEPLOYED_WEIGHTS_PROTECTED: prepare a separately reviewed trial output before training")
     print("=" * 70)
     print(" FIXGO PRO - YOLOV8 CLASSIFICATION TRAINING PIPELINE")
     print(f" Dataset: {DATASET_DIR}")

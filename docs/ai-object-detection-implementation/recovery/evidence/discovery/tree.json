@@ -1,0 +1,48 @@
+{
+  "className": "tree",
+  "query": "tree",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Tree",
+      "url": "https://universe.roboflow.com/12345678-i0yth/tree-relit",
+      "type": "object-detection",
+      "classes": [
+        "tree"
+      ],
+      "classCount": 1,
+      "images": 405,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 6
+    },
+    {
+      "name": "tree",
+      "url": "https://universe.roboflow.com/winnie-ckniw/tree-elxlt",
+      "type": "object-detection",
+      "classes": [
+        "tree"
+      ],
+      "classCount": 1,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "Tree",
+      "url": "https://universe.roboflow.com/practicas-preprofesionales/tree-kgbi3",
+      "type": "object-detection",
+      "classes": [
+        "Tree"
+      ],
+      "classCount": 1,
+      "images": 200,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

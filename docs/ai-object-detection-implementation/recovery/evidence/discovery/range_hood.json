@@ -1,0 +1,56 @@
+{
+  "className": "range_hood",
+  "query": "range hood",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Range",
+      "url": "https://universe.roboflow.com/project-imwkt/range-msqw1",
+      "type": "object-detection",
+      "classes": [
+        "Range 100Hz",
+        "Range 100kHz",
+        "Range 10Hz",
+        "Range 10kHz",
+        "Range 1Hz",
+        "Range 1MHz",
+        "Range 1kHz"
+      ],
+      "classCount": 7,
+      "images": 210,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "range",
+      "url": "https://universe.roboflow.com/liusir/range-dddmd",
+      "type": "object-detection",
+      "classes": [
+        "target",
+        "self",
+        "target-self"
+      ],
+      "classCount": 3,
+      "images": 25,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Hood",
+      "url": "https://universe.roboflow.com/national-central-university-h5f0i/hood-5qfkc",
+      "type": "object-detection",
+      "classes": [
+        "hood"
+      ],
+      "classCount": 1,
+      "images": 157,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

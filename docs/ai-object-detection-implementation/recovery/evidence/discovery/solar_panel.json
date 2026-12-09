@@ -1,0 +1,51 @@
+{
+  "className": "solar_panel",
+  "query": "solar panel",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Solar panel",
+      "url": "https://universe.roboflow.com/solar-lmgbx/solar-panel-wpmjk",
+      "type": "object-detection",
+      "classes": [
+        "solar-panel"
+      ],
+      "classCount": 1,
+      "images": 32,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "panel solar",
+      "url": "https://universe.roboflow.com/susan-ifblr/panel-solar-bw945",
+      "type": "object-detection",
+      "classes": [
+        "panel",
+        "bird_drop",
+        "cracked",
+        "dusty"
+      ],
+      "classCount": 4,
+      "images": 6493,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "solar panel",
+      "url": "https://universe.roboflow.com/merve-svkec/solar-panel-qfmfa",
+      "type": "object-detection",
+      "classes": [
+        "dusty_panel"
+      ],
+      "classCount": 1,
+      "images": 101,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    }
+  ]
+}

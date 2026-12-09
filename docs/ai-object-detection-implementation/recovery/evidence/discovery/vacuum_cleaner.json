@@ -1,0 +1,66 @@
+{
+  "className": "vacuum_cleaner",
+  "query": "vacuum cleaner",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "vacuum cleaner",
+      "url": "https://universe.roboflow.com/0-cchkl/vacuum-cleaner",
+      "type": "object-detection",
+      "classes": [
+        "fan",
+        "clean",
+        "cyclone",
+        "durable",
+        "new",
+        "nozzle",
+        "outstanding",
+        "perfect",
+        "powerful",
+        "pro",
+        "slim",
+        "stand-alone",
+        "stylish",
+        "vacuum-cleaner"
+      ],
+      "classCount": 14,
+      "images": 65,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Vacuum cleaner",
+      "url": "https://universe.roboflow.com/s-workspace-raiel/vacuum-cleaner-wmk25",
+      "type": "object-detection",
+      "classes": [
+        "Vacuum-cleaner"
+      ],
+      "classCount": 1,
+      "images": 42,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "vacuum cleaner ",
+      "url": "https://universe.roboflow.com/vacum/vacuum-cleaner-i7hy3",
+      "type": "object-detection",
+      "classes": [
+        "resistor",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "classCount": 6,
+      "images": 5153,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": 1
+    }
+  ]
+}

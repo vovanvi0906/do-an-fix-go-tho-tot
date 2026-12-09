@@ -1,0 +1,202 @@
+{
+  "schema": "fixgo.object-detector.v1",
+  "task": "detect",
+  "modelId": "fixgo-object-detector",
+  "modelVersion": "fixgo-mc10-stage2-v1-experimental",
+  "architecture": "YOLOv8n",
+  "artifactPath": "best.pt",
+  "sha256": "c5b8428985c80ff237e2c8ea6140884d6c55a0f17dbb1b2304fc10792434372f",
+  "artifactProvenance": "LOCAL_TRAINED",
+  "license": "AGPL-3.0",
+  "datasetVersion": "dff27d1b65b3903119ae5b310173287ba231a8f75f98878033e29e377b518445",
+  "ontologyVersion": "5330d72fb0e5623d2734c1dee7cb60eb37c522354dbad2211fe2001eafee3900",
+  "classes": [
+    {
+      "classId": 0,
+      "name": "air_conditioner",
+      "targets": [
+        {
+          "id": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "slug": "may-lanh-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 1,
+      "name": "blender",
+      "targets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 2,
+      "name": "ceiling_fan",
+      "targets": [
+        {
+          "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "slug": "quat-tran-quat-treo-tuong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 3,
+      "name": "faucet",
+      "targets": [
+        {
+          "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+          "slug": "voi-nuoc-voi-sen",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 4,
+      "name": "microwave",
+      "targets": [
+        {
+          "id": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "slug": "lo-vi-song",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 5,
+      "name": "power_outlet",
+      "targets": [
+        {
+          "id": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "slug": "o-cam-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 6,
+      "name": "refrigerator",
+      "targets": [
+        {
+          "id": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+          "slug": "tu-lanh-tu-lanh-side-by-side",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 7,
+      "name": "sink",
+      "targets": [
+        {
+          "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+          "slug": "lavabo-chau-rua-bon-rua",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 8,
+      "name": "toilet",
+      "targets": [
+        {
+          "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+          "slug": "bon-cau-ket-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    },
+    {
+      "classId": 9,
+      "name": "washing_machine",
+      "targets": [
+        {
+          "id": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+          "slug": "may-giat-may-giat-say",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "mappingReviewed": true,
+      "threshold": null
+    }
+  ],
+  "imageSize": 640,
+  "trainingConfiguration": {
+    "schema": "fixgo.detector.train_config.v1",
+    "model": "yolov8n.pt",
+    "pretrainedPath": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/experiments/fixgo-mc10-stage1-v1/weights/best.pt",
+    "pretrainedSha256": "ae1aa576ce18d805326c18fa9bfd94a257411e9dc860f85845c965a1c98d5120",
+    "pretrainedSourceVerified": true,
+    "selectionSplit": "val",
+    "independentTestLocked": true,
+    "experimentRoot": ".detector-data/experiments",
+    "imageSize": 640,
+    "batch": 16,
+    "epochs": 4,
+    "stage1Epochs": 15,
+    "stage2Epochs": 45,
+    "patience": 20,
+    "seed": 42,
+    "device": "cpu",
+    "cpuThreads": 8,
+    "optimizer": "AdamW",
+    "lr0": 0.0006,
+    "stage2Lr0": 0.0005,
+    "warmup_epochs": 0.5,
+    "warmup_bias_lr": 0.0006,
+    "freeze": 0,
+    "mosaic": 0.0,
+    "workers": 4,
+    "amp": false
+  },
+  "pretrainedSource": "/home/vanvi/Work/do-an-fix-go-tho-tot/.detector-data/experiments/fixgo-mc10-stage1-v1/weights/best.pt",
+  "releaseStatus": "EXPERIMENTAL",
+  "evaluation": {
+    "path": "independent-evaluation.json",
+    "sha256": "2ab7fa5e3a2d5eaaa547874f1d9a344f959cdcd1d01ae45c3ba02af767523261"
+  },
+  "metrics": {
+    "precision": 0.6697,
+    "recall": 0.5995,
+    "f1": 0.6241,
+    "mAP50": 0.6492,
+    "mAP50_95": 0.428
+  },
+  "supportedTargets": [],
+  "unsupportedTargets": null,
+  "configuredTargetIds": [
+    "3d946ff9-d116-4d07-9f38-c175669f74ed",
+    "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+    "4f2dd034-f575-49b6-a913-cea3a620b618",
+    "520cae18-9d24-4109-850f-1752f26f05ee",
+    "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+    "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+    "812864e5-2682-4d13-bbd4-5c22aba656cd",
+    "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+    "ca1e389e-6302-4a19-a086-5c815a836473",
+    "eaa18ae1-41b8-4588-bcdb-96192e5a2da8"
+  ],
+  "rollback": "OBJECT_DETECTOR_ENABLED=false"
+}

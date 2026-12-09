@@ -1,0 +1,2148 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 18,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "200875961": {
+        "pageid": 200875961,
+        "ns": 6,
+        "title": "File:10 2023 ICEd charging station CRI 6866.jpg",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1728561,
+            "width": 1800,
+            "height": 1200,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/10_2023_ICEd_charging_station_CRI_6866.jpg/960px-10_2023_ICEd_charging_station_CRI_6866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/10_2023_ICEd_charging_station_CRI_6866.jpg/1280px-10_2023_ICEd_charging_station_CRI_6866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/10_2023_ICEd_charging_station_CRI_6866.jpg/960px-10_2023_ICEd_charging_station_CRI_6866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/10_2023_ICEd_charging_station_CRI_6866.jpg/1280px-10_2023_ICEd_charging_station_CRI_6866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/10_2023_ICEd_charging_station_CRI_6866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:10_2023_ICEd_charging_station_CRI_6866.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/200875961",
+            "sha1": "688b06740a354162203aa1b8ad5847f39e549366",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-10-03 04:32:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "10 2023 ICEd charging station CRI 6866",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Electric vehicle charging stations in Costa Rica|Files with coordinates missing SDC location of creation|Electric vehicle AC charging stations|Schneider Electric EVlink Smart WallBox",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "9.921750",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-84.019675",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Two internal combustion engine (ICE) vehicles blocking (ICEing) a charging station, SanJosé, Costa Rica",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-10-22 12:33:28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mariordo\" title=\"User:Mariordo\">Mariordo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "167625289": {
+        "pageid": 167625289,
+        "ns": 6,
+        "title": "File:22kW DC electric vehicle charger at Balladonia Roadhouse, Western Australia.jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3484108,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg/960px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg/1280px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg/960px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg/1280px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse,_Western_Australia.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/167625289",
+            "sha1": "fd02745d85553981871ef323294832259f58bd02",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-14 08:10:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "22kW DC electric vehicle charger at Balladonia Roadhouse, Western Australia",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files with coordinates missing SDC location of creation|October 2023 in Western Australia|Balladonia Roadhouse|Electric vehicle charging stations in Western Australia|Delta DC Wallbox",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-32.351958",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "123.617103",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "22kW DC electric vehicle charger at Balladonia Roadhouse, Western Australia",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-10-25 10:25:01",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Chuq\" title=\"User:Chuq\">Chuq</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "167708208": {
+        "pageid": 167708208,
+        "ns": 6,
+        "title": "File:22kW DC electric vehicle charger at Balladonia Roadhouse, Western Australia 02.jpg",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7101984,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg/960px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg/1280px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg/960px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg/1280px-22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse%2C_Western_Australia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:22kW_DC_electric_vehicle_charger_at_Balladonia_Roadhouse,_Western_Australia_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/167708208",
+            "sha1": "d048eeba4140436ec2fe75bd236fca4ef9cad2dd",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-15 08:47:05",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "22kW DC electric vehicle charger at Balladonia Roadhouse, Western Australia 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|November 2023 in Western Australia|Files with coordinates missing SDC location of creation|Balladonia Roadhouse|Electric vehicle charging stations in Western Australia|Delta DC Wallbox",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-32.351917",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "123.617103",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "22kW DC electric vehicle charger at Balladonia Roadhouse, Western Australia",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-11-07 08:52:09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Chuq\" title=\"User:Chuq\">Chuq</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "167621635": {
+        "pageid": 167621635,
+        "ns": 6,
+        "title": "File:22kW DC electric vehicle charger at Madura Pass Oasis, Western Australia.jpg",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5760642,
+            "width": 3024,
+            "height": 4032,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg/960px-22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg/1280px-22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg/960px-22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg/1280px-22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:22kW_DC_electric_vehicle_charger_at_Madura_Pass_Oasis,_Western_Australia.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/167621635",
+            "sha1": "a98df094e6175efd1ce4eec5e594e1b748a4975a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-14 06:49:37",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "22kW DC electric vehicle charger at Madura Pass Oasis, Western Australia",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files with coordinates missing SDC location of creation|October 2023 in Western Australia|Madura Roadhouse|Electric vehicle charging stations in Western Australia|Delta DC Wallbox",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-31.899667",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "127.020547",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "22kW DC electric vehicle charger at Madura Pass Oasis, Western Australia",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-10-24 09:52:23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Chuq\" title=\"User:Chuq\">Chuq</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "115919665": {
+        "pageid": 115919665,
+        "ns": 6,
+        "title": "File:BMW i3 home charging L2 CRI 07 2021 9745.jpg",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2347088,
+            "width": 2400,
+            "height": 1600,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg/960px-BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 427,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg/1280px-BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg/960px-BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 427,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg/1280px-BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/115919665",
+            "sha1": "422c0c79ea3476987852c8f034e32e7d8dfb0403",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-03-09 04:53:23",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW i3 home charging L2 CRI 07 2021 9745",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Electric vehicle charging stations in Costa Rica|Files with coordinates missing SDC location of creation|Electrically-powered automobiles in Costa Rica|BMW automobiles in Costa Rica|Type 1 connectors attached to cars|Electric vehicle charging systems|BMW i3 (2017–2022)|AC Wallboxes with Type 1 connectors|Electric vehicle charging stations with fixed charging cables|BMW I01 at electric vehicle charging stations",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "9.918203",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-83.998558",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW i3 charging at a residential 220-240V (L2) wallbox. Tres Ríos, Costa Rica",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-07-03 11:41:41",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mariordo\" title=\"User:Mariordo\">Mariordo (Mario Roberto Durán Ortiz)</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "115919669": {
+        "pageid": 115919669,
+        "ns": 6,
+        "title": "File:BMW i3 home charging L2 CRI 07 2021 9749.jpg",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2350650,
+            "width": 1800,
+            "height": 2400,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg/960px-BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg/1280px-BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg/960px-BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg/1280px-BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:BMW_i3_home_charging_L2_CRI_07_2021_9749.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/115919669",
+            "sha1": "b0d8cdbf8c185cf94e7f1f6c6f3f939bad526333",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-03-09 04:53:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW i3 home charging L2 CRI 07 2021 9749",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Electric vehicle charging stations in Costa Rica|Files with coordinates missing SDC location of creation|Type 1 connectors attached to cars|Electric vehicle charging systems|AC Wallboxes with Type 1 connectors|BMW I01 at electric vehicle charging stations",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "9.918225",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-83.998589",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW i3 charging at a residential 220-240V (L2) wallbox. Tres Ríos, Costa Rica",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-07-03 11:41:53",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mariordo\" title=\"User:Mariordo\">Mariordo (Mario Roberto Durán Ortiz)</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "165602704": {
+        "pageid": 165602704,
+        "ns": 6,
+        "title": "File:E-bike charging station1.jpg",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2802541,
+            "width": 2364,
+            "height": 2811,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/E-bike_charging_station1.jpg/960px-E-bike_charging_station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 761,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/E-bike_charging_station1.jpg/1280px-E-bike_charging_station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/E-bike_charging_station1.jpg/960px-E-bike_charging_station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 761,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/E-bike_charging_station1.jpg/1280px-E-bike_charging_station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/E-bike_charging_station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:E-bike_charging_station1.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/165602704",
+            "sha1": "a0b94167dee21e8a0572f417a477e34ac32875f0",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-19 15:10:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "E-bike charging station1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|E-bike charging stations|Self-published work|Bosch e-bike equipment|Electric vehicle DC + AC charging stations|DC Wallboxes|Electric vehicle charging stations with fixed charging cables",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "E-Bike Wallbox Charging Statation Spelsberg BCS Pure",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-05-19",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sn0\" title=\"User:Sn0\">Sn0</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "165602703": {
+        "pageid": 165602703,
+        "ns": 6,
+        "title": "File:E-bike charging station2.jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2968291,
+            "width": 2900,
+            "height": 2900,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/E-bike_charging_station2.jpg/960px-E-bike_charging_station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/E-bike_charging_station2.jpg/1280px-E-bike_charging_station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/E-bike_charging_station2.jpg/960px-E-bike_charging_station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/E-bike_charging_station2.jpg/1280px-E-bike_charging_station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/E-bike_charging_station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:E-bike_charging_station2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/165602703",
+            "sha1": "ee115d0ec9ce0da0f40feb11646c35f1c5130a1a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-19 15:10:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "E-bike charging station2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|E-bike charging stations|Self-published work|Bosch e-bike equipment|Electric vehicle DC + AC charging stations|DC Wallboxes|Electric vehicle charging stations with fixed charging cables",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "E-Bike Wallbox Charging Statation Spelsberg BCS Pure",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-05-19",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sn0\" title=\"User:Sn0\">Sn0</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "168493931": {
+        "pageid": 168493931,
+        "ns": 6,
+        "title": "File:EHT electric vehicle charging station in Sheffield, Tasmania.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3284103,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg/960px-EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg/1280px-EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg/960px-EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 480,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg/1280px-EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/EHT_electric_vehicle_charging_station_in_Sheffield%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:EHT_electric_vehicle_charging_station_in_Sheffield,_Tasmania.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/168493931",
+            "sha1": "bca1276480e4f3df09cdfe34505848b63d7b601d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-25 12:34:06",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "EHT electric vehicle charging station in Sheffield, Tasmania",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CHAdeMO connectors|Sheffield, Tasmania|Self-published work|Files with coordinates missing SDC location of creation|July 2024 in Tasmania|Electric vehicle charging stations by Delta Electronics|Electric vehicle charging stations in Tasmania|Electric vehicle charging stations by JetCharge|Charging stations with CCS type 2 and CHAdeMO|ABB Terra DC Wallbox",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-41.382839",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "146.324783",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Electric Highway Tasmania electric vehicle charging station in Sheffield, Tasmania",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-07-21 11:39:54",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Chuq\" title=\"User:Chuq\">Chuq</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "170818491": {
+        "pageid": 170818491,
+        "ns": 6,
+        "title": "File:Easee Wallbox, Walluf (20250725-LRM 20250725 173937).jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3669679,
+            "width": 3056,
+            "height": 4080,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg/960px-Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 854,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg/1280px-Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg/960px-Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 854,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg/1280px-Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Easee_Wallbox%2C_Walluf_%2820250725-LRM_20250725_173937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Easee_Wallbox,_Walluf_(20250725-LRM_20250725_173937).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/170818491",
+            "sha1": "12c8bdc289b801b1d5464ebfbf918e730e7aa8fd",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-07-27 20:48:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Easee Wallbox, Walluf (20250725-LRM 20250725 173937)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Walluf|License migration redundant|Self-published work|CC-BY-SA-2.0+|Electric vehicle charging stations in Hesse|Uploaded with LrMediaWiki|Files with coordinates missing SDC location of creation (50° N, 8° E)|Pictures by MB-one to review|Economy of Stavanger|AC Wallboxes with Type 2 connectors|Rheingau-Taunus-Kreis photographs taken on 2025-07-25|Taken with Xiaomi 12 (main camera)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.044445",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "8.158967",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Electric vehicle charging station <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Easee_Wallbox,_Walluf_(20250725-LRM_20250725_173937).jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-07-25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:MB-one\" title=\"User:MB-one\">Matti Blume</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "169806218": {
+        "pageid": 169806218,
+        "ns": 6,
+        "title": "File:Electric vehicle charging station , Wiesbaden (LRM 20250711 184950).jpg",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4786283,
+            "width": 2669,
+            "height": 3563,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg/960px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 854,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg/1280px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg/960px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 854,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg/1280px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_184950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_station_,_Wiesbaden_(LRM_20250711_184950).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/169806218",
+            "sha1": "77e0f699d45f516faafc5e4dbf518ab2d3310728",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-07-12 20:07:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Electric vehicle charging station , Wiesbaden (LRM 20250711 184950)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Mainz-Kastel|License migration redundant|Self-published work|Unassessed QI candidates|CC-BY-SA-2.0+|Uploaded with LrMediaWiki|User MB-one supported by Wikimedia Deutschland/Lightroom|Quality image candidates by User:MB-one - ready to submit|Compleo eBox|Wiesbaden photographs taken on 2025-07-11|Electric vehicle AC charging stations in Wiesbaden|Taken with Xiaomi 12 (main camera)|Electric vehicle charging stations with fixed charging cables",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.028004",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "8.283153",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Compleo eBox Professional AC wallbox at a Sixt automobile rental point in Mainz-Kastel <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Electric_vehicle_charging_station_,_Wiesbaden_(LRM_20250711_184950).jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-07-11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:MB-one\" title=\"User:MB-one\">Matti Blume</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "169765504": {
+        "pageid": 169765504,
+        "ns": 6,
+        "title": "File:Electric vehicle charging station , Wiesbaden (LRM 20250711 185218).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11159505,
+            "width": 3056,
+            "height": 4080,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg/960px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 854,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg/1280px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg/960px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 854,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg/1280px-Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Electric_vehicle_charging_station_%2C_Wiesbaden_%28LRM_20250711_185218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_station_,_Wiesbaden_(LRM_20250711_185218).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/169765504",
+            "sha1": "ac9341f4769a5d5c663b363e9868b3c234ae6809",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-07-12 09:44:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Electric vehicle charging station , Wiesbaden (LRM 20250711 185218)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Mainz-Kastel|License migration redundant|Self-published work|CC-BY-SA-2.0+|Uploaded with LrMediaWiki|Electric vehicle AC charging stations|Wiesbaden photographs taken on 2025-07-11|ABL eMH|Electric vehicle AC charging stations in Wiesbaden|Taken with Xiaomi 12 (main camera)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.029026",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "8.280203",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "ABL eMH wallbox as public vehicle charging station in Wiesbaden <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Electric_vehicle_charging_station_,_Wiesbaden_(LRM_20250711_185218).jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-07-11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:MB-one\" title=\"User:MB-one\">Matti Blume</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "199656552": {
+        "pageid": 199656552,
+        "ns": 6,
+        "title": "File:IAA Transportation 2026, Hanover (20260914-P1086924).jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2967376,
+            "width": 2333,
+            "height": 3110,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg/960px-IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg/1280px-IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg/960px-IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg/1280px-IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/IAA_Transportation_2026%2C_Hanover_%2820260914-P1086924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:IAA_Transportation_2026,_Hanover_(20260914-P1086924).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/199656552",
+            "sha1": "3c2aeddae5aa25aeebf2b418ced85679f5e5d42e",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-09-17 07:21:59",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "IAA Transportation 2026, Hanover (20260914-P1086924)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Self-published work|GNU Free Documentation License with different SDC copyright license|CC-BY-SA-2.0+|User MB-one supported by Wikimedia Deutschland/Lightroom|Creative Commons Attribution-Share Alike 2.0 with different SDC copyright license|Creative Commons Attribution-Share Alike 2.5 with different SDC copyright license|Creative Commons Attribution-Share Alike 3.0 with different SDC copyright license|Taken with Panasonic Lumix DC-G91 and Panasonic Leica DG Vario-Elmarit 12-60mm F2.8-4.0|AC Wallboxes with Type 2 connectors|ABB Terra AC|Electric vehicle charging stations with fixed charging cables|Uploaded with LrMediaWiki2|IAA Transportation 2026 (supported by WMDE)|Toyota at IAA Transportation 2026|Electric vehicle charging stations at IAA Transportation 2026",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "52.318975",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "9.800908",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "ABB Terra AC Wallbox with fixed Mode 3 charging cable",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-09-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:MB-one\" title=\"User:MB-one\">Matti Blume</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "168845012": {
+        "pageid": 168845012,
+        "ns": 6,
+        "title": "File:KEBA P30 c-series wall-mounted charging station at Straßganger Straße 380 b+e in Graz, Styria, Austria-wallbox PNr°1163.jpg",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14004918,
+            "width": 3769,
+            "height": 6183,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg/960px-KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 1050,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg/1280px-KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg/960px-KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 1050,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg/1280px-KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz,_Styria,_Austria-wallbox_PNr%C2%B01163.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/168845012",
+            "sha1": "9ca9c286bf16b1c7cd726f9a5eb706f615a2387d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-29 17:05:23",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "KEBA P30 c-series wall-mounted charging station at Straßganger Straße 380 b+e in Graz, Styria, Austria-wallbox PNr°1163",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS R5|Created with RawTherapee|Straßganger Straße, Graz|Files taken by D-Kuru|Wall mounted objects in Styria|Files with coordinates missing SDC location of creation|Electric vehicle charging stations in Styria|Austria photographs taken on 2025-03-05|March 2025 in Graz|March 2025 in road transport in Austria|Taken with Tamron SP 24-70mm F/2.8 Di VC USD G2|SMATRICS electric vehicle charging stations|2025 in road transport in Graz|KEBA KeContact P30",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "47.039125",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "15.392128",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A P30 c-series (KC-P30-ES240022-L0R-GE) wall-mounted electric vehicle <a href=\"https://en.wikipedia.org/wiki/Charging_station\" class=\"extiw\" title=\"en:Charging station\">charging station</a> by <a href=\"https://en.wikipedia.org/wiki/KEBA\" class=\"extiw\" title=\"en:KEBA\">KEBA</a> at Straßganger Straße 380 b+e in <a href=\"https://en.wikipedia.org/wiki/Graz\" class=\"extiw\" title=\"en:Graz\">Graz</a>, <a href=\"https://en.wikipedia.org/wiki/Styria\" class=\"extiw\" title=\"en:Styria\">Styria</a>, <a href=\"https://en.wikipedia.org/wiki/Austria\" class=\"extiw\" title=\"en:Austria\">Austria</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 5 March 2025",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">D-Kuru</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table align=\"center\" style=\"margin:0; margin-top:1px; width:100%; border:2px solid #A9A9F5; padding: 1em 1em 1em 1em; background-color:#F2F2F2\">\n\n<tbody><tr>\n<td><div class=\"center\"><big><u><b>I, D-Kuru the author of this image, release it under the following licence:</b></u></big></div>\n</td></tr>\n<tr>\n<td><div class=\"center\"><div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div></div>\n</td></tr>\n<tr>\n<td>\n</td></tr>\n<tr>\n<td><br><hr>\n</td></tr>\n<tr>\n<td><big><u><b>Attribution, disclaimer and additional Information:</b></u></big>\n<p>\t\t<u><b>Attribution:</b></u> <br>\nAttribute me as \"D-Kuru from Wikimedia Commons\" or \"D-Kuru/Wikimedia Commons\". Second suggestion is preferred. You can find an example of how the image could be used in the „Disclaimer“ section. You can also visit the help page <i><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Commons:Reusing content outside Wikimedia</a></i> for further information.\n</p>\n</td></tr>\n<tr>\n<td><u><b>Used camera &amp; lens:</b></u>\n\t\t<div style=\"clear:both;\"></div>\n\t\t<figure class=\"mw-halign-left\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/60px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"60\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/120px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"200\" data-file-height=\"200\"></span><figcaption></figcaption></figure><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/60px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"60\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/120px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"200\" data-file-height=\"200\"></span><figcaption></figcaption></figure>This image was taken using a Canon EOS R5.<div align=\"right\">This image was taken using a Tamron SP 24-70mm F/2.8 Di VC USD G2 lens.</div>\n\t\t<div style=\"clear:both;\"></div>\n</td></tr>\n<tr>\n<td>\n<figure typeof=\"mw:File/Thumb\"><span><img resource=\"/wiki/File:KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz,_Styria,_Austria-wallbox_PNr%C2%B01163.jpg\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg/250px-KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"180\" height=\"295\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg/500px-KEBA_P30_c-series_wall-mounted_charging_station_at_Stra%C3%9Fganger_Stra%C3%9Fe_380_b%2Be_in_Graz%2C_Styria%2C_Austria-wallbox_PNr%C2%B01163.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"3769\" data-file-height=\"6183\"></span><figcaption><b>Author:</b> <a class=\"external text\" data-mw-original-href=\"http://commons.wikimedia.org/wiki/User:D-Kuru\" href=\"https://commons.wikimedia.org/wiki/User:D-Kuru\">D-Kuru/Wikimedia Commons</a><br><b>Licence:</b> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC-BY-SA-4.0</a></figcaption></figure>\n<p><br>\t\t\n\t\t<u><b>Disclaimer:</b></u> <br>\nEven I'm the only copyright holder of this two-dimensional work I can't exclude that third parties or local and/or international law may can restrict the reuse of this image. Possible restrctions could be due to personality rights, copyright (e.g. on buildings) and/or law such as the \"<a href=\"//commons.wikimedia.org/wiki/Commons:Freedom_of_panorama\" title=\"Commons:Freedom of panorama\">Freedom of panorama</a>\".\n</p><p><u><b>Hyperlinks, other licences and additional information:</b></u> <br>\nEven hyperlinks to <a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">my user page on Wikimedia Commons</a> and this page are not required, they are requested. Also not required is a notification if you use this image anywhere but it nice to hear from you.<br>\nIf you want to use my image under different licenceconditions you can cantact me on <a href=\"//commons.wikimedia.org/wiki/User_talk:D-Kuru\" title=\"User talk:D-Kuru\">my talkpage</a> or you can send me a <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/D-Kuru\" title=\"Special:EmailUser/D-Kuru\">mail</a>.<br>\nI upload all my files in the highest possible resolution and/or bitrate so I can't offer higher resoluted images and/or better quality for my video and/or audio files. However, if you want to have an image from a different angle you can contact me and I can see if I can help you.\n</p><p>Keep in mind that this text <u>does not</u> affect the other usage conditions of the licence (could be „Share Alike“, „make clear to others the license terms of this work“, etc.) in any way! On the right side you can see an example of how the image could be used correctly according to the licenceconditions.\n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "185528323": {
+        "pageid": 185528323,
+        "ns": 6,
+        "title": "File:Portable EV Charger Wallbox Unit with Red CEE Plug White Background EV WALL BOX EVWALLBOX.png",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 102065,
+            "width": 600,
+            "height": 600,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Portable_EV_Charger_Wallbox_Unit_with_Red_CEE_Plug_White_Background_EV_WALL_BOX_EVWALLBOX.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 640,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Portable_EV_Charger_Wallbox_Unit_with_Red_CEE_Plug_White_Background_EV_WALL_BOX_EVWALLBOX.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 640
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Portable_EV_Charger_Wallbox_Unit_with_Red_CEE_Plug_White_Background_EV_WALL_BOX_EVWALLBOX.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Portable_EV_Charger_Wallbox_Unit_with_Red_CEE_Plug_White_Background_EV_WALL_BOX_EVWALLBOX.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/185528323",
+            "sha1": "e52626c942695c83ee95d80788f9001b09ae5104",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-05 09:11:21",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Portable EV Charger Wallbox Unit with Red CEE Plug White Background EV WALL BOX EVWALLBOX",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Electric vehicle charging systems",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A portable electric vehicle charging station with a type 2 socket and a red industrial CEE plug. High-resolution 3D render suitable for EV infrastructure and technology articles.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-11-17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "go-e charger",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "go-e",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "89482525": {
+        "pageid": 89482525,
+        "ns": 6,
+        "title": "File:SMATRICS charging station at 217 in Gerlos, Tyrol, Austria-wallbox & stand PNr°0688.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5374813,
+            "width": 1806,
+            "height": 2750,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg/960px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 975,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg/1280px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg/960px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 975,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg/1280px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:SMATRICS_charging_station_at_217_in_Gerlos,_Tyrol,_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89482525",
+            "sha1": "4e9cc373ff71b2f9f5fe0d713917de9f65a484e1",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-25 18:54:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SMATRICS charging station at 217 in Gerlos, Tyrol, Austria-wallbox & stand PNr°0688",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 40D|Created with RawTherapee|Taken with Canon EF-S 60mm F2.8 Macro USM|Files taken by D-Kuru|On OSM|Files with coordinates missing SDC location of creation|Austria photographs taken on 2020-04-06|Electric vehicle charging stations in Tyrol (state)|SMATRICS electric vehicle charging stations|KEBA KeContact P30",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "47.226601",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "12.042110",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A <a href=\"https://en.wikipedia.org/wiki/Charging_station\" class=\"extiw\" title=\"en:Charging station\">charging station</a> by SMATRICS at number 217 in <a href=\"https://en.wikipedia.org/wiki/Gerlos\" class=\"extiw\" title=\"en:Gerlos\">Gerlos</a>, <a href=\"https://en.wikipedia.org/wiki/Tyrol_(state)\" class=\"extiw\" title=\"en:Tyrol (state)\">Tyrol</a>, <a href=\"https://en.wikipedia.org/wiki/Austria\" class=\"extiw\" title=\"en:Austria\">Austria</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 6 April 2020",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">D-Kuru</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table align=\"center\" style=\"margin:0; margin-top:1px; width:100%; border:2px solid #A9A9F5; padding: 1em 1em 1em 1em; background-color:#F2F2F2\">\n\n<tbody><tr>\n<td><div class=\"center\"><big><u><b>I, D-Kuru the author of this image, release it under the following licence:</b></u></big></div>\n</td></tr>\n<tr>\n<td><div class=\"center\"><div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div></div>\n</td></tr>\n<tr>\n<td>\n</td></tr>\n<tr>\n<td><br><hr>\n</td></tr>\n<tr>\n<td><big><u><b>Attribution, disclaimer and additional Information:</b></u></big>\n<p>\t\t<u><b>Attribution:</b></u> <br>\nAttribute me as \"D-Kuru from Wikimedia Commons\" or \"D-Kuru/Wikimedia Commons\". Second suggestion is preferred. You can find an example of how the image could be used in the „Disclaimer“ section. You can also visit the help page <i><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Commons:Reusing content outside Wikimedia</a></i> for further information.\n</p>\n</td></tr>\n<tr>\n<td><u><b>Used camera &amp; lens:</b></u>\n\t\t<div style=\"clear:both;\"></div>\n\t\t<figure class=\"mw-halign-left\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/60px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"60\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/120px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"200\" data-file-height=\"200\"></span><figcaption></figcaption></figure><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/60px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"60\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/120px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"200\" data-file-height=\"200\"></span><figcaption></figcaption></figure>This image was taken using a Canon EOS 40D.<div align=\"right\">This image was taken using a Canon EF-S 60mm F2.8 Macro USM lens.</div>\n\t\t<div style=\"clear:both;\"></div>\n</td></tr>\n<tr>\n<td>\n<figure typeof=\"mw:File/Thumb\"><span><img resource=\"/wiki/File:SMATRICS_charging_station_at_217_in_Gerlos,_Tyrol,_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg/250px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"180\" height=\"274\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg/500px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_%26_stand_PNr%C2%B00688.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1806\" data-file-height=\"2750\"></span><figcaption><b>Author:</b> <a class=\"external text\" data-mw-original-href=\"http://commons.wikimedia.org/wiki/User:D-Kuru\" href=\"https://commons.wikimedia.org/wiki/User:D-Kuru\">D-Kuru/Wikimedia Commons</a><br><b>Licence:</b> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC-BY-SA-4.0</a></figcaption></figure>\n<p><br>\t\t\n\t\t<u><b>Disclaimer:</b></u> <br>\nEven I'm the only copyright holder of this two-dimensional work I can't exclude that third parties or local and/or international law may can restrict the reuse of this image. Possible restrctions could be due to personality rights, copyright (e.g. on buildings) and/or law such as the \"<a href=\"//commons.wikimedia.org/wiki/Commons:Freedom_of_panorama\" title=\"Commons:Freedom of panorama\">Freedom of panorama</a>\".\n</p><p><u><b>Hyperlinks, other licences and additional information:</b></u> <br>\nEven hyperlinks to <a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">my user page on Wikimedia Commons</a> and this page are not required, they are requested. Also not required is a notification if you use this image anywhere but it nice to hear from you.<br>\nIf you want to use my image under different licenceconditions you can cantact me on <a href=\"//commons.wikimedia.org/wiki/User_talk:D-Kuru\" title=\"User talk:D-Kuru\">my talkpage</a> or you can send me a <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/D-Kuru\" title=\"Special:EmailUser/D-Kuru\">mail</a>.<br>\nI upload all my files in the highest possible resolution and/or bitrate so I can't offer higher resoluted images and/or better quality for my video and/or audio files. However, if you want to have an image from a different angle you can contact me and I can see if I can help you.\n</p><p>Keep in mind that this text <u>does not</u> affect the other usage conditions of the licence (could be „Share Alike“, „make clear to others the license terms of this work“, etc.) in any way! On the right side you can see an example of how the image could be used correctly according to the licenceconditions.\n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "89482528": {
+        "pageid": 89482528,
+        "ns": 6,
+        "title": "File:SMATRICS charging station at 217 in Gerlos, Tyrol, Austria-wallbox PNr°0689.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6953109,
+            "width": 2212,
+            "height": 3480,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg/960px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 1007,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg/1280px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg/960px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 1007,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg/1280px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:SMATRICS_charging_station_at_217_in_Gerlos,_Tyrol,_Austria-wallbox_PNr%C2%B00689.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89482528",
+            "sha1": "5eb72dcd92ab7e5020cf71818fdf5a217b7a5776",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-25 18:54:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SMATRICS charging station at 217 in Gerlos, Tyrol, Austria-wallbox PNr°0689",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 40D|Created with RawTherapee|Taken with Canon EF-S 60mm F2.8 Macro USM|Files taken by D-Kuru|On OSM|Files with coordinates missing SDC location of creation|Austria photographs taken on 2020-04-06|Electric vehicle charging stations in Tyrol (state)|SMATRICS electric vehicle charging stations|KEBA KeContact P30",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "47.226601",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "12.042110",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A <a href=\"https://en.wikipedia.org/wiki/Charging_station\" class=\"extiw\" title=\"en:Charging station\">charging station</a> by SMATRICS at number 217 in <a href=\"https://en.wikipedia.org/wiki/Gerlos\" class=\"extiw\" title=\"en:Gerlos\">Gerlos</a>, <a href=\"https://en.wikipedia.org/wiki/Tyrol_(state)\" class=\"extiw\" title=\"en:Tyrol (state)\">Tyrol</a>, <a href=\"https://en.wikipedia.org/wiki/Austria\" class=\"extiw\" title=\"en:Austria\">Austria</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 6 April 2020",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">D-Kuru</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table align=\"center\" style=\"margin:0; margin-top:1px; width:100%; border:2px solid #A9A9F5; padding: 1em 1em 1em 1em; background-color:#F2F2F2\">\n\n<tbody><tr>\n<td><div class=\"center\"><big><u><b>I, D-Kuru the author of this image, release it under the following licence:</b></u></big></div>\n</td></tr>\n<tr>\n<td><div class=\"center\"><div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div></div>\n</td></tr>\n<tr>\n<td>\n</td></tr>\n<tr>\n<td><br><hr>\n</td></tr>\n<tr>\n<td><big><u><b>Attribution, disclaimer and additional Information:</b></u></big>\n<p>\t\t<u><b>Attribution:</b></u> <br>\nAttribute me as \"D-Kuru from Wikimedia Commons\" or \"D-Kuru/Wikimedia Commons\". Second suggestion is preferred. You can find an example of how the image could be used in the „Disclaimer“ section. You can also visit the help page <i><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">Commons:Reusing content outside Wikimedia</a></i> for further information.\n</p>\n</td></tr>\n<tr>\n<td><u><b>Used camera &amp; lens:</b></u>\n\t\t<div style=\"clear:both;\"></div>\n\t\t<figure class=\"mw-halign-left\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/60px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"60\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/120px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"200\" data-file-height=\"200\"></span><figcaption></figcaption></figure><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/60px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"60\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tba.PNG/120px-Tba.PNG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"200\" data-file-height=\"200\"></span><figcaption></figcaption></figure>This image was taken using a Canon EOS 40D.<div align=\"right\">This image was taken using a Canon EF-S 60mm F2.8 Macro USM lens.</div>\n\t\t<div style=\"clear:both;\"></div>\n</td></tr>\n<tr>\n<td>\n<figure typeof=\"mw:File/Thumb\"><span><img resource=\"/wiki/File:SMATRICS_charging_station_at_217_in_Gerlos,_Tyrol,_Austria-wallbox_PNr%C2%B00689.jpg\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg/250px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"180\" height=\"283\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg/500px-SMATRICS_charging_station_at_217_in_Gerlos%2C_Tyrol%2C_Austria-wallbox_PNr%C2%B00689.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2212\" data-file-height=\"3480\"></span><figcaption><b>Author:</b> <a class=\"external text\" data-mw-original-href=\"http://commons.wikimedia.org/wiki/User:D-Kuru\" href=\"https://commons.wikimedia.org/wiki/User:D-Kuru\">D-Kuru/Wikimedia Commons</a><br><b>Licence:</b> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC-BY-SA-4.0</a></figcaption></figure>\n<p><br>\t\t\n\t\t<u><b>Disclaimer:</b></u> <br>\nEven I'm the only copyright holder of this two-dimensional work I can't exclude that third parties or local and/or international law may can restrict the reuse of this image. Possible restrctions could be due to personality rights, copyright (e.g. on buildings) and/or law such as the \"<a href=\"//commons.wikimedia.org/wiki/Commons:Freedom_of_panorama\" title=\"Commons:Freedom of panorama\">Freedom of panorama</a>\".\n</p><p><u><b>Hyperlinks, other licences and additional information:</b></u> <br>\nEven hyperlinks to <a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">my user page on Wikimedia Commons</a> and this page are not required, they are requested. Also not required is a notification if you use this image anywhere but it nice to hear from you.<br>\nIf you want to use my image under different licenceconditions you can cantact me on <a href=\"//commons.wikimedia.org/wiki/User_talk:D-Kuru\" title=\"User talk:D-Kuru\">my talkpage</a> or you can send me a <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/D-Kuru\" title=\"Special:EmailUser/D-Kuru\">mail</a>.<br>\nI upload all my files in the highest possible resolution and/or bitrate so I can't offer higher resoluted images and/or better quality for my video and/or audio files. However, if you want to have an image from a different angle you can contact me and I can see if I can help you.\n</p><p>Keep in mind that this text <u>does not</u> affect the other usage conditions of the licence (could be „Share Alike“, „make clear to others the license terms of this work“, etc.) in any way! On the right side you can see an example of how the image could be used correctly according to the licenceconditions.\n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "156974366": {
+        "pageid": 156974366,
+        "ns": 6,
+        "title": "File:Wallbox EV charging station at the Parking lot of SM J Mall (2024-12-21).jpg",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2813339,
+            "width": 3072,
+            "height": 4080,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg/960px-Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 850,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg/1280px-Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg/960px-Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 850,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg/1280px-Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_%282024-12-21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Wallbox_EV_charging_station_at_the_Parking_lot_of_SM_J_Mall_(2024-12-21).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/156974366",
+            "sha1": "4258424f435a4a494cc5015730b688a0549ff7c9",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-12-21 15:42:50",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wallbox EV charging station at the Parking lot of SM J Mall (2024-12-21)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Electric vehicle charging stations in the Philippines|Philippines photographs taken on 2024-12-21|SM J Mall|Photographs by Thewideawake1 taken with Realme Narzo 50A Prime|Photographs of Mandaue by Thewideawake1|December 2024 photographs by Thewideawake1|AC Wallboxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Wallbox EV charging station at the Parking lot of SM J Mall located in Mandaue City.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-12-21 12:45:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:PaulGorduiz106\" class=\"mw-redirect\" title=\"User:PaulGorduiz106\">Wide Awake!</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

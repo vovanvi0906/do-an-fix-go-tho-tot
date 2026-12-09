@@ -4,11 +4,12 @@ import { useAppTheme } from '../../../theme';
 import { FACE_BLOCKERS } from '../utils/faceStatus';
 
 // Enrolled ≠ verified: a template exists, but each job still needs its own scan on site.
-export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw }) {
+export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw, onRefresh }) {
   const { colors: C } = useAppTheme();
   const s = React.useMemo(() => createStyles(C), [C]);
   const blockers = status?.blockers || [];
-  const usable = !status?.consentRequired && blockers.length === 0;
+  const pending = status?.enrollmentStatus === 'PENDING_IDENTITY_REVIEW';
+  const usable = !pending && !status?.consentRequired && blockers.length === 0;
   const confirmWithdraw = () => Alert.alert(
     'Thu hồi và xóa khuôn mặt?',
     'Mẫu mã hóa sẽ bị xóa, phiên và bằng chứng xác thực bị vô hiệu hóa, và bạn sẽ được chuyển sang tạm nghỉ. Đăng ký lại cần đồng ý và quét mẫu mới.',
@@ -16,10 +17,12 @@ export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw }
   );
   return (
     <View nativeID="face-enrolled-card" style={s.card}>
-      <Text style={[s.badge, !usable && s.badgeWarn]}>{usable ? '✓ ĐÃ ĐĂNG KÝ' : 'CẦN KIỂM TRA'}</Text>
-      <Text accessibilityRole="header" style={s.title}>Đã đăng ký khuôn mặt</Text>
+      <Text style={[s.badge, !usable && s.badgeWarn]}>{pending ? 'CHỜ ĐỐI CHIẾU DANH TÍNH' : usable ? '✓ ĐÃ ĐĂNG KÝ' : 'CẦN KIỂM TRA'}</Text>
+      <Text accessibilityRole="header" style={s.title}>{pending ? 'Mẫu đang chờ xác nhận' : 'Đã đăng ký khuôn mặt'}</Text>
       <Text style={s.message}>
-        {usable
+        {pending
+          ? status.reviewWindowExpired ? 'Lượt đăng ký đã hết thời gian đối chiếu. Thu hồi và xóa mẫu, sau đó đăng ký lại khi Admin có thể giám sát.' : 'Admin cần đối chiếu người đăng ký với giấy tờ trong lượt đăng ký có giám sát. Mẫu này chưa được dùng để xác thực theo đơn.'
+          : usable
           ? 'Mẫu khuôn mặt đã sẵn sàng. Mỗi công việc vẫn cần xác thực riêng khi bạn đã đến nơi.'
           : 'Mẫu đã lưu nhưng hiện chưa dùng được để xác thực:'}
       </Text>
@@ -28,6 +31,9 @@ export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw }
           {FACE_BLOCKERS[code] || 'Điều kiện xác thực chưa sẵn sàng.'}
         </Text>
       ))}
+      {pending ? <TouchableOpacity accessibilityRole="button" disabled={busy} onPress={onRefresh} style={s.primary}>
+        <Text style={s.primaryText}>Kiểm tra kết quả đối chiếu</Text>
+      </TouchableOpacity> : null}
       <TouchableOpacity accessibilityRole="button" onPress={onBack} style={s.primary}>
         <Text style={s.primaryText}>{backLabel}</Text>
       </TouchableOpacity>

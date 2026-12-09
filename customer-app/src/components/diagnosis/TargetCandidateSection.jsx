@@ -35,7 +35,7 @@ export default function TargetCandidateSection({ result, onSelectTarget, busy })
               <Text style={{ color: confirmed ? colors.primary : colors.textSub, fontWeight: '700', fontSize: 13 }}>{confirmed ? 'Đổi thiết bị' : 'Không đúng thiết bị'}</Text>
             </Pressable>
           </View>
-          {confirmed && <Text accessibilityLiveRegion="polite" style={[s.nextStep, { color: colors.textSub }]}>Tiếp theo: chọn triệu chứng bên dưới để tìm dịch vụ.</Text>}
+          {confirmed && <Text accessibilityLiveRegion="polite" style={[s.nextStep, { color: colors.textSub }]}>Tiếp theo: chọn một dịch vụ hiện có bên dưới.</Text>}
         </View>
       )}
 

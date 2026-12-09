@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://storage.googleapis.com/openimages/2018_04/test/test-images-with-rotation.csv",
+    "file": ".detector-data/openimages/test-images-with-rotation.csv"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv",
+    "file": ".detector-data/openimages/validation-images-with-rotation.csv"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/v5/test-annotations-bbox.csv",
+    "file": ".detector-data/openimages/test-annotations-bbox.csv"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-bbox.csv",
+    "file": ".detector-data/openimages/validation-annotations-bbox.csv"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-human-imagelabels-boxable.csv",
+    "file": ".detector-data/openimages/validation-annotations-human-imagelabels-boxable.csv"
+  },
+  {
+    "url": "https://storage.googleapis.com/openimages/v7/oidv7-class-descriptions-boxable.csv",
+    "file": ".detector-data/openimages/oidv7-class-descriptions-boxable.csv"
+  }
+]

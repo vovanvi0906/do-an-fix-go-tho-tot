@@ -1,3 +1,4 @@
+import '../src/utils/disableDebugLogs';
 import 'react-native-get-random-values';
 import React, { useEffect, useMemo } from 'react';
 import { Stack, usePathname } from 'expo-router';

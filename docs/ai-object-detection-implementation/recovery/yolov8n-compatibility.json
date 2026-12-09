@@ -1,0 +1,15 @@
+{
+  "weights": "ai-service/weights/yolov8n.pt",
+  "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "task": "detect",
+  "sourceNc": 80,
+  "license": "AGPL-3.0 (Ultralytics pretrained baseline)",
+  "architecture": "YOLOv8n Detection",
+  "cocoDirectOverlap": [
+    "microwave",
+    "refrigerator",
+    "sink",
+    "toilet"
+  ],
+  "runtimeVenvCompatible": true
+}

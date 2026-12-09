@@ -1,0 +1,110 @@
+[
+  {
+    "excluded": "commons-194869985",
+    "kept": "commons-194870000",
+    "excludedRole": "reference",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-35059587",
+    "kept": "commons-35059588",
+    "excludedRole": "reference",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-35060099",
+    "kept": "commons-35059588",
+    "excludedRole": "reference",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-88914930",
+    "kept": "commons-88914906",
+    "excludedRole": "reference",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-88914919",
+    "kept": "commons-88914906",
+    "excludedRole": "reference",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-63841613",
+    "kept": "commons-63841611",
+    "excludedRole": "reference",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-109541703",
+    "kept": "commons-109541708",
+    "excludedRole": "calibration",
+    "keptRole": "calibration"
+  },
+  {
+    "excluded": "commons-109541690",
+    "kept": "commons-109541708",
+    "excludedRole": "calibration",
+    "keptRole": "calibration"
+  },
+  {
+    "excluded": "commons-130472895",
+    "kept": "commons-130472939",
+    "excludedRole": "calibration",
+    "keptRole": "calibration"
+  },
+  {
+    "excluded": "commons-143132576",
+    "kept": "commons-76192301",
+    "excludedRole": "test",
+    "keptRole": "calibration"
+  },
+  {
+    "excluded": "commons-128576862",
+    "kept": "commons-126268574",
+    "excludedRole": "test",
+    "keptRole": "reference"
+  },
+  {
+    "excluded": "commons-184111506",
+    "kept": "commons-184111476",
+    "excludedRole": "test",
+    "keptRole": "test"
+  },
+  {
+    "excluded": "commons-59150367",
+    "kept": "commons-59150178",
+    "excludedRole": "test",
+    "keptRole": "test"
+  },
+  {
+    "excluded": "commons-59150278",
+    "kept": "commons-59150178",
+    "excludedRole": "test",
+    "keptRole": "test"
+  },
+  {
+    "excluded": "commons-29059154",
+    "kept": "commons-29059149",
+    "excludedRole": "test",
+    "keptRole": "test"
+  },
+  {
+    "excluded": "commons-29059158",
+    "kept": "commons-29059149",
+    "excludedRole": "test",
+    "keptRole": "test"
+  },
+  {
+    "excluded": "commons-184675330",
+    "kept": "commons-180764434",
+    "excludedRole": "test",
+    "keptRole": "test"
+  },
+  {
+    "excluded": "commons-196677937",
+    "kept": "commons-199859450",
+    "excludedRole": "test",
+    "keptRole": "test"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "className": "outdoor_light",
+  "query": "outdoor light",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "outdoor",
+      "url": "https://universe.roboflow.com/new-workspace-jrfdf/outdoor-hadxa",
+      "type": "object-detection",
+      "classes": [],
+      "classCount": 0,
+      "images": 93,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "Outdoor",
+      "url": "https://universe.roboflow.com/visionaire-workspace/outdoor-hgju7",
+      "type": "object-detection",
+      "classes": [
+        "bicycle",
+        "green",
+        "red",
+        "yellow",
+        "Barricade",
+        "Bus",
+        "Car",
+        "Ejeep",
+        "Human",
+        "Jeepney",
+        "Motorcycle",
+        "Taxi",
+        "Tricycle",
+        "Truck",
+        "Van",
+        "green_pedestrian_light",
+        "pedestrian_lane",
+        "red_pedestrian_light",
+        "tactile_paving"
+      ],
+      "classCount": 19,
+      "images": 6059,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    },
+    {
+      "name": "OUTDOOR ",
+      "url": "https://universe.roboflow.com/outdoor-od-fqdik/outdoor-109rx",
+      "type": "object-detection",
+      "classes": [
+        "person",
+        "road",
+        "street light",
+        "building ",
+        "foot path",
+        "plants",
+        "trees"
+      ],
+      "classCount": 7,
+      "images": 1000,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

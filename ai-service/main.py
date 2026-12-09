@@ -1,6 +1,7 @@
+# sizefile-exception: Entrypoint FastAPI hợp nhất lifespan, Before/After và các router AI (Mục 7 sizefile.md).
 """
 FixGo Pro - AI Computer Vision Microservice
-Tích hợp mô hình Deep Learning thật (YOLOv8n, OpenCV YuNet, OpenCV SFace, SSIM)
+Tích hợp mô hình Deep Learning thật (CLIP ViT-B/32, YOLOv8n-cls FixGo, OpenCV YuNet, OpenCV SFace, SSIM)
 Quản lý nạp mô hình một lần bằng FastAPI lifespan vào app.state
 Hỗ trợ chuyển đổi linh hoạt: engine: "model" | "heuristic" (Fallback)
 """
@@ -23,7 +24,7 @@ if hasattr(sys.stdout, "reconfigure"):
         pass
 
 import requests
-from fastapi import FastAPI, UploadFile, File, Form, Body, HTTPException, Request, Depends
+from fastapi import Response, FastAPI, UploadFile, File, Form, Body, HTTPException, Request, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -58,8 +59,6 @@ try:
         load_clip,
         predict_clip,
         predict_clip_full,
-        predict_target_from_feat,
-        predict_sub_service_from_feat,
         reload_targets,
         is_ready as is_clip_ready,
     )
@@ -68,20 +67,9 @@ except Exception as e:
     HAS_CLIP = False
     logger.warning(f"CLIP Zero-Shot không khả dụng ({e}): {e}")
 
-from category_helper import (
-    CATEGORIES,
-    CATEGORY_KEYWORDS,
-    normalize_category_key,
-    match_category_by_keywords,
-    extract_category_from_path,
-)
-from target_helper import match_target_by_keywords
-from target_catalog import TARGET_PROMPTS
-from service_catalog import get_services_by_category, format_vnd
 
-CLASSIFIER_MODE = os.environ.get("CLASSIFIER_MODE", "clip").lower()
-CLIP_MIN_CONF = float(os.environ.get("CLIP_MIN_CONF", "0.50"))
-CLIP_MIN_MARGIN = float(os.environ.get("CLIP_MIN_MARGIN", "0.15"))
+
+CLASSIFIER_MODE = "object_first"
 
 
 # ==========================================
@@ -197,33 +185,17 @@ async def lifespan(app: FastAPI):
 
     app.state.models_status = {
         "yolo_cls": False,
-        "yolo_detect": False,
-        "visual_service": False,
         "face_detector": False,
         "face_recognizer": False,
         "opencv_cv": HAS_OPENCV,
     }
-    from recommendation.visual_detector import load_visual_detector
-    app.state.visual_service_detector = load_visual_detector()
-    app.state.models_status["visual_service"] = app.state.visual_service_detector is not None
-    from recommendation.observable_candidate import load_candidate
-    app.state.observable_candidate = load_candidate()
-    app.state.models_status['observable_candidate'] = app.state.observable_candidate is not None
-    from recommendation.multiservice_observer import load_observer
-    app.state.multiservice_observer = load_observer()
-    app.state.models_status['multiservice_observer'] = app.state.multiservice_observer is not None
     app.state.yolo_cls_model = None
     app.state.yolo_model = None
     app.state.face_detector = None
     app.state.face_recognizer = None
 
-    # 1. Nạp mô hình Phân loại sự cố YOLOv8n-cls (5 Classes: sua_dien, sua_nuoc, dien_lanh, thiet_bi, other_unclear)
+    # FixGo category classifier: 6 trained classes; independent of object recognition.
     cls_weights = WEIGHTS_DIR / "yolov8n-cls-fixgo.pt"
-    if not cls_weights.exists():
-        cls_weights = WEIGHTS_DIR / "best.pt"
-    if not cls_weights.exists():
-        cls_weights = Path("yolov8n-cls.pt")
-
     if HAS_YOLO:
         try:
             if cls_weights.exists():
@@ -233,16 +205,6 @@ async def lifespan(app: FastAPI):
                 logger.info("✅ [Lifespan] YOLOv8n-cls Incident Classifier đã sẵn sàng trong app.state.yolo_cls_model")
         except Exception as e:
             logger.warning(f"⚠️ [Lifespan] Không thể nạp YOLOv8n-cls: {e}")
-
-    # 2. Nạp mô hình Object Detection YOLOv8n (Bổ trợ nếu có)
-    yolo_path = WEIGHTS_DIR / "yolov8n.pt"
-    if HAS_YOLO and yolo_path.exists():
-        try:
-            app.state.yolo_model = YOLO(str(yolo_path))
-            app.state.models_status["yolo_detect"] = True
-            logger.info("✅ [Lifespan] YOLOv8n Object Detector đã nạp")
-        except Exception as e:
-            logger.warning(f"⚠️ [Lifespan] Không thể nạp YOLOv8n detect: {e}")
 
     # Face-only loader: pinned local artifacts; no model download or Customer changes.
     from face_models import load_face_models
@@ -270,14 +232,17 @@ async def lifespan(app: FastAPI):
         except Exception as e:
             logger.warning(f"⚠️ [Lifespan] Không thể nạp CLIP: {e}")
 
+    from recommendation.detector.runtime import load_runtime
+    app.state.object_detector, app.state.object_detector_status = load_runtime()
+
     loaded_count = sum(1 for v in app.state.models_status.values() if v)
     logger.info(f"🎉 [Lifespan] Hoàn tất nạp mô hình. Trạng thái: {app.state.models_status} ({loaded_count}/{len(app.state.models_status)} engine sẵn sàng)")
 
     yield
 
+    if app.state.object_detector is not None:
+        app.state.object_detector.close()
     logger.info("🛑 [Lifespan] Giải phóng tài nguyên AI Microservice...")
-    app.state.visual_service_detector = None
-    app.state.observable_candidate = None
     app.state.yolo_cls_model = None
     app.state.yolo_model = None
     app.state.face_detector = None
@@ -290,7 +255,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="FixGo Pro - AI Computer Vision Service",
     version="2.0.0",
-    description="Microservice AI xử lý ảnh và thị giác máy tính: Chẩn đoán sự cố (YOLOv8n), So sánh Before/After (OpenCV SSIM & Color Hist), Xác thực khuôn mặt thợ (OpenCV YuNet + SFace).",
+    description="Microservice AI xử lý ảnh và thị giác máy tính: Nhận diện đối tượng (CLIP ViT-B/32 + YOLOv8n-cls FixGo), So sánh Before/After (OpenCV SSIM & Color Hist), Xác thực khuôn mặt thợ (OpenCV YuNet + SFace).",
     lifespan=lifespan,
 )
 
@@ -303,6 +268,7 @@ app.add_middleware(
 )
 
 # AI Recommendation V2 Router (Prefix: /ai/v2)
+from recommendation.schemas import DiagnosisV2Response
 from recommendation import recommendation_router
 app.include_router(recommendation_router)
 
@@ -313,44 +279,6 @@ app.include_router(recommendation_router)
 class CompareBeforeAfterRequest(BaseModel):
     beforeImageUrl: Optional[str] = None
     afterImageUrl: Optional[str] = None
-
-
-class BoundingBox(BaseModel):
-    label: str
-    confidence: float
-    box: List[float] = Field(description="[x1, y1, x2, y2]")
-
-
-class PriceRange(BaseModel):
-    min: int = Field(description="Giá tối thiểu (VNĐ)")
-    max: int = Field(description="Giá tối đa (VNĐ)")
-    unit: str = Field(description="Đơn vị tính (lần, cái, bộ, mét...)")
-    formatted: str = Field(description="Chuỗi định dạng hiển thị giá (VD: 100.000đ - 220.000đ / cái)")
-
-
-class DiagnoseResponse(BaseModel):
-    suggestedCategoryId: Optional[str] = None
-    suggestedCategoryName: Optional[str] = None
-    confidence: Optional[float] = None
-    detectedLabels: List[str]
-    notes: Optional[str] = None
-    engine: str = Field(default="heuristic", description="'model' | 'heuristic'")
-    boxes: Optional[List[BoundingBox]] = None
-    all_probs: Optional[Dict[str, float]] = Field(default=None, description="Xác suất phân loại của tất cả các lớp (YOLO)")
-    clip_probs: Optional[Dict[str, float]] = Field(default=None, description="Xác suất 5 nhóm sự cố từ mô hình CLIP Zero-Shot")
-    clip_label: Optional[str] = Field(default=None, description="Nhãn dự đoán cao nhất từ CLIP")
-    clip_confidence: Optional[float] = Field(default=None, description="Độ tin cậy của nhãn CLIP cao nhất")
-    decision_source: Optional[str] = Field(default=None, description="'clip' | 'yolo' | 'ensemble' | 'heuristic'")
-    # Gợi ý Đối tượng / Thiết bị (Target) & Dịch vụ chi tiết (Sub-service)
-    suggestedTargetId: Optional[str] = Field(default=None, description="Slug đối tượng/thiết bị được đề xuất")
-    suggestedTargetName: Optional[str] = Field(default=None, description="Tên đối tượng/thiết bị được đề xuất")
-    suggestedServiceId: Optional[str] = Field(default=None, description="Slug dịch vụ chi tiết được đề xuất")
-    suggestedServiceName: Optional[str] = Field(default=None, description="Tên dịch vụ chi tiết được đề xuất")
-    suggestedService: Optional[str] = Field(default=None, description="Tên dịch vụ đề xuất (alias của suggestedServiceName)")
-    suggestedServiceConfidence: Optional[float] = Field(default=None, description="Độ tin cậy của dịch vụ chi tiết")
-    unit: Optional[str] = Field(default=None, description="Đơn vị tính của dịch vụ đề xuất")
-    estimatedPriceRange: Optional[PriceRange] = Field(default=None, description="Khoảng giá ước tính")
-    allServiceProbs: Optional[Dict[str, float]] = Field(default=None, description="Xác suất các dịch vụ con thuộc danh mục")
 
 
 class CompareBeforeAfterResponse(BaseModel):
@@ -367,227 +295,15 @@ class CompareBeforeAfterResponse(BaseModel):
     histScore: Optional[float] = None
 
 
-# Mapping các lớp nhận diện của YOLO (COCO Dataset & đồ gia dụng) sang Danh mục FixGo
-COCO_TO_CATEGORY = {
-    # Điện gia dụng
-    "tv": ("cat-dien-lanh", "Điện lạnh & Điện tử", ["television", "electronic_circuit"]),
-    "laptop": ("cat-dien-lanh", "Điện tử gia dụng", ["laptop", "electronic_device"]),
-    "refrigerator": ("cat-dien-lanh", "Điện lạnh", ["refrigerator", "cooling_system"]),
-    "microwave": ("cat-dien-lanh", "Thiết bị điện gia dụng", ["microwave_oven", "electrical_circuit"]),
-    "oven": ("cat-dien-lanh", "Thiết bị điện gia dụng", ["electric_oven", "heating_coil"]),
-    "toaster": ("cat-dien-lanh", "Thiết bị điện gia dụng", ["toaster", "heating_element"]),
-    "clock": ("cat-dien", "Sửa điện gia dụng", ["wall_clock", "electric_wiring"]),
-    # Điện / Dây điện / Ổ cắm
-    "power_outlet": ("cat-dien", "Sửa điện", ["power_outlet", "circuit_breaker"]),
-    "wire": ("cat-dien", "Sửa điện", ["electrical_wiring", "breaker"]),
-    # Nước / Vòi / Đường ống / Bồn cầu / Bồn rửa
-    "sink": ("cat-nuoc", "Sửa nước", ["sink", "drainage_pipe", "faucet"]),
-    "toilet": ("cat-nuoc", "Sửa nước", ["toilet_bowl", "water_supply_pipe"]),
-    "faucet": ("cat-nuoc", "Sửa nước", ["water_faucet", "pipe_leakage"]),
-    "bottle": ("cat-nuoc", "Sửa nước", ["water_container", "pipeline"]),
-    # Cây cảnh / Làm vườn (COCO Dataset)
-    "potted plant": ("lam-vuon", "Làm vườn", ["potted_plant", "garden_lawn", "pruning_tree"]),
-    "plant": ("lam-vuon", "Làm vườn", ["garden_plant", "lawn_grass"]),
-}
-
-
-# ==========================================
-# ENDPOINT 1: POST /ai/diagnose
-# ==========================================
-@app.post("/ai/diagnose", response_model=DiagnoseResponse)
-@app.post("/api/v1/ai/diagnose", response_model=DiagnoseResponse)
-async def diagnose(
-    request: Request,
-    file: Optional[UploadFile] = File(None),
-    imageUrl: Optional[str] = Form(None),
-    description: Optional[str] = Form(None),
-):
-    """
-    POST /ai/diagnose
-    Upload ảnh sự cố (multipart file, URL hoặc base64) kèm mô tả
-    -> Chạy mô hình YOLOv8n Deep Learning để phát hiện vật thể, hư hại
-    -> Tự động fallback Heuristic text matching khi ảnh mờ hoặc không có model.
-    """
-    image_bytes = await file.read() if file else None
-    if not file:
-        try:
-            body = await request.json()
-            imageUrl = body.get("imageUrl") or imageUrl
-        except Exception:
-            pass
-
-    # Chỉ phân loại từ pixel ảnh. Tên file và URL không phải bằng chứng sự cố.
-    cv_img = decode_image_to_cv2(image_bytes or imageUrl)
-    if cv_img is None:
-        return DiagnoseResponse(confidence=None, detectedLabels=[], engine="unavailable",
-                                notes="Không đọc được ảnh. Vui lòng chụp lại hoặc chọn dịch vụ.")
-
-    clip_result = predict_clip_full(cv_img) if HAS_CLIP and is_clip_ready() else None
-    clip_probs = clip_result["category_probs"] if clip_result else None
-    yolo_probs = None
-    model = getattr(request.app.state, "yolo_cls_model", None)
-    if model is not None:
-        try:
-            predictions = model.predict(source=cv_img, verbose=False)
-            if predictions and predictions[0].probs is not None:
-                prediction = predictions[0]
-                yolo_probs = {prediction.names[i].replace("-", "_"): float(value)
-                              for i, value in enumerate(prediction.probs.data.tolist())}
-        except Exception as exc:
-            logger.warning("Diagnosis model error: %s", exc)
-
-    # Multimodal: Khai thác văn bản mô tả của người dùng
-    matched_desc_cat = match_category_by_keywords(description) if description else None
-    matched_desc_target = match_target_by_keywords(description) if description else None
-
-    if clip_probs and yolo_probs:
-        clip_top = max(clip_probs, key=clip_probs.get)
-        clip_conf = clip_probs[clip_top]
-        yolo_top = max(yolo_probs, key=yolo_probs.get)
-        yolo_conf = yolo_probs[yolo_top]
-
-        # 1. Logic giải quyết mâu thuẫn / hòa giải thông minh giữa YOLO và CLIP:
-        # A. Cả hai cùng đồng thuận danh mục (clip_top == yolo_top != other_unclear):
-        # Đây là sự đồng thuận vững chắc nhất -> Ensemble
-        if clip_top == yolo_top and clip_top != "other_unclear":
-            yolo_valid = {k: v for k, v in yolo_probs.items() if k != "other_unclear"}
-            yolo_sum = sum(yolo_valid.values()) or 1.0
-            norm_yolo = {k: v / yolo_sum for k, v in yolo_valid.items()}
-
-            w_clip = clip_conf ** 2
-            w_yolo = yolo_conf ** 2
-            total_w = (w_clip + w_yolo) or 1.0
-            norm_w_clip = w_clip / total_w
-            norm_w_yolo = w_yolo / total_w
-
-            keys = set(clip_probs) | set(norm_yolo)
-            scores = {key: norm_w_yolo * norm_yolo.get(key, 0) + norm_w_clip * clip_probs.get(key, 0) for key in keys}
-            source = "ensemble"
-        # B. YOLO không nhận diện được (other_unclear) HOẶC YOLO cực kỳ phân vân (conf < 0.40):
-        # Nếu CLIP nhận diện được một danh mục rõ ràng (conf >= 0.50):
-        elif (yolo_top == "other_unclear" or yolo_conf < 0.40) and clip_top != "other_unclear" and clip_conf >= 0.50:
-            scores = clip_probs
-            source = "clip (yolo unclear override)" if yolo_top == "other_unclear" else "clip (yolo low confidence override)"
-        # C. CLIP không nhận diện được hoặc cực kỳ phân vân (conf < 0.40):
-        elif (clip_top == "other_unclear" or clip_conf < 0.40) and yolo_top != "other_unclear" and yolo_conf >= 0.50:
-            scores = yolo_probs
-            source = "yolo (clip unclear override)" if clip_top == "other_unclear" else "yolo (clip low confidence override)"
-        # D. Xung đột ý kiến (clip_top != yolo_top): Bên nào tự tin vượt trội hơn thì thắng
-        elif clip_top != "other_unclear" and clip_conf >= 0.60 and (clip_conf - yolo_conf >= 0.18):
-            scores = clip_probs
-            source = "clip"
-        elif yolo_top != "other_unclear" and yolo_conf >= 0.65 and (yolo_conf - clip_conf >= 0.18):
-            scores = yolo_probs
-            source = "yolo"
-        else:
-            # E. Cả hai cùng phân vân ở các nhãn khác nhau: Ensemble có trọng số mềm theo độ tự tin
-            yolo_valid = {k: v for k, v in yolo_probs.items() if k != "other_unclear"}
-            yolo_sum = sum(yolo_valid.values()) or 1.0
-            norm_yolo = {k: v / yolo_sum for k, v in yolo_valid.items()}
-
-            w_clip = clip_conf ** 2
-            w_yolo = yolo_conf ** 2
-            total_w = (w_clip + w_yolo) or 1.0
-            norm_w_clip = w_clip / total_w
-            norm_w_yolo = w_yolo / total_w
-
-            keys = set(clip_probs) | set(norm_yolo)
-            scores = {key: norm_w_yolo * norm_yolo.get(key, 0) + norm_w_clip * clip_probs.get(key, 0) for key in keys}
-            source = "ensemble"
-    elif clip_probs:
-        scores, source = clip_probs, "clip"
-    elif yolo_probs:
-        scores, source = yolo_probs, "yolo"
-    else:
-        return DiagnoseResponse(confidence=None, detectedLabels=[], engine="unavailable",
-                                notes="Mô hình chưa khả dụng. Vui lòng chọn dịch vụ.")
-
-    # 2. Khai thác ô Mô tả chung (Multimodal text boosting)
-    if matched_desc_cat:
-        desc_cat_key = matched_desc_cat.replace("-", "_")
-        if desc_cat_key in scores:
-            scores[desc_cat_key] = min(1.0, scores[desc_cat_key] + 0.35)
-            source = f"{source} + text"
-
-    ranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)
-    label, score = ranked[0]
-    margin = score - ranked[1][1] if len(ranked) > 1 else score
-
-    # Ngưỡng vận hành linh hoạt theo mức độ tự tin và biên độ chênh lệch
-    minimum = 0.48 if ("clip" in source or "text" in source or margin >= 0.15) else 0.55
-    min_margin = 0.10 if ("clip" in source or "text" in source) else CLIP_MIN_MARGIN
-    accepted = label != "other_unclear" and score >= minimum and margin >= min_margin
-    names = {"sua_dien": "Sửa điện", "sua_nuoc": "Sửa nước", "dien_lanh": "Điện lạnh",
-             "thiet_bi": "Thiết bị gia dụng", "lam_vuon": "Làm vườn", "giup_viec": "Giúp việc"}
-    accepted = accepted and label in names
-
-    target_info = None
-    sub_svc = None
-    if accepted and clip_result:
-        img_feat = clip_result.get("img_feat")
-        if img_feat is not None:
-            # Luôn trích xuất đối tượng và dịch vụ chuyên biệt cho đúng category label được chấp nhận
-            target_info = predict_target_from_feat(img_feat, label)
-            sub_svc = predict_sub_service_from_feat(img_feat, label)
-        else:
-            target_info = clip_result.get("target")
-            sub_svc = clip_result.get("sub_service")
-
-    # Nếu trong mô tả khách nói rõ tên thiết bị (ví dụ: "vỡ ống nước", "thay ổ cắm"):
-    if matched_desc_target and TARGET_PROMPTS.get(matched_desc_target):
-        desc_meta = TARGET_PROMPTS[matched_desc_target]
-        target_info = {
-            "targetId": matched_desc_target,
-            "targetName": desc_meta.get("name", matched_desc_target),
-            "targetCategory": desc_meta.get("category"),
-            "confidence": 0.95,
-        }
-
-    if accepted and not sub_svc:
-        cat_key = label.replace("_", "-")
-        svcs = get_services_by_category(cat_key)
-        if svcs:
-            first_s = svcs[0]
-            unit_str = first_s.get("unit", "lần")
-            sub_svc = {
-                "serviceId": first_s["slug"],
-                "serviceName": first_s["name"],
-                "targetId": target_info.get("targetId") if target_info else first_s.get("target_slug"),
-                "targetName": target_info.get("targetName") if target_info else first_s.get("target_name"),
-                "confidence": round(score * 0.92, 4),
-                "priceRange": {
-                    "min": first_s["min_price"],
-                    "max": first_s["max_price"],
-                    "unit": unit_str,
-                    "formatted": f"{format_vnd(first_s['min_price'])} - {format_vnd(first_s['max_price'])} / {unit_str}",
-                },
-            }
-
-    target_id = (target_info.get("targetId") if target_info else None) or (sub_svc.get("targetId") if sub_svc else None)
-    target_name = (target_info.get("targetName") if target_info else None) or (sub_svc.get("targetName") if sub_svc else None)
-
-    return DiagnoseResponse(
-        suggestedCategoryId=label.replace("_", "-") if accepted else None,
-        suggestedCategoryName=names.get(label) if accepted else None,
-        suggestedTargetId=target_id if accepted else None,
-        suggestedTargetName=target_name if accepted else None,
-        suggestedServiceId=sub_svc.get("serviceId") if sub_svc else None,
-        suggestedServiceName=sub_svc.get("serviceName") if sub_svc else None,
-        suggestedService=sub_svc.get("serviceName") if sub_svc else None,
-        suggestedServiceConfidence=sub_svc.get("confidence") if sub_svc else None,
-        unit=sub_svc.get("priceRange", {}).get("unit") if sub_svc else None,
-        estimatedPriceRange=sub_svc.get("priceRange") if sub_svc else None,
-        allServiceProbs=sub_svc.get("allServiceProbs") if sub_svc else None,
-        confidence=round(score, 4),
-        detectedLabels=[label] if accepted else [],
-        clip_label=max(clip_probs, key=clip_probs.get) if clip_probs else None,
-        clip_confidence=round(max(clip_probs.values()), 4) if clip_probs else None,
-        notes="Chẩn đoán sự cố và đề xuất đối tượng, dịch vụ thành công." if accepted else "Ảnh chưa đủ rõ để phân loại.",
-        engine="model",
-        decision_source=source,
-        all_probs=yolo_probs,
-        clip_probs=clip_probs,
-    )
+@app.post("/ai/diagnose", response_model=DiagnosisV2Response)
+@app.post("/api/v1/ai/diagnose", response_model=DiagnosisV2Response)
+async def diagnose(request: Request, response: Response,
+                   file: Optional[UploadFile] = File(None),
+                   imageUrl: Optional[str] = Form(None),
+                   description: Optional[str] = Form(None)):
+    # Compatibility routes cannot reactivate legacy service/fault inference.
+    from recommendation.router import diagnose_v2
+    return await diagnose_v2(request, response, file, imageUrl, description)
 
 
 def analyze_before_after_opencv(
@@ -843,20 +559,9 @@ app.include_router(face_router)
 # ==========================================
 @app.post("/ai/sync-targets")
 @app.post("/api/v1/ai/sync-targets")
-async def sync_targets():
-    """Đồng bộ động danh sách Đối tượng kèm aiPrompts từ Backend/Database vào CLIP RAM."""
-    if not HAS_CLIP or not is_clip_ready():
-        return {"success": False, "message": "CLIP chưa sẵn sàng"}
-    try:
-        count = reload_targets()
-        return {
-            "success": True,
-            "count": count,
-            "message": f"Đã đồng bộ {count} đối tượng từ Database vào bộ nhớ AI thành công",
-        }
-    except Exception as exc:
-        logger.error(f"Lỗi đồng bộ targets: {exc}")
-        return {"success": False, "error": str(exc)}
+async def sync_targets(request: Request):
+    from recommendation.router import sync_catalog_endpoint
+    return await sync_catalog_endpoint(request)
 
 
 # ==========================================
@@ -869,23 +574,15 @@ async def health_check(request: Request):
     Kiểm tra trạng thái Microservice, các model đã nạp vào RAM và engine hiện tại
     """
     models_status = getattr(request.app.state, "models_status", {
-        "yolo": False,
+        "yolo_cls": False,
+        "clip": False,
         "face_detector": False,
         "face_recognizer": False,
         "opencv_cv": HAS_OPENCV,
     })
 
-    has_any_model = any(models_status.get(k) for k in ["yolo_cls", "yolo_detect", "visual_service", "clip", "face_detector", "face_recognizer"])
+    has_any_model = any(models_status.get(k) for k in ["yolo_cls", "clip", "face_detector", "face_recognizer"])
 
-    observer = getattr(request.app.state, "multiservice_observer", None)
-    observer_status = {
-        "enabled": os.environ.get("MULTISERVICE_OBSERVER_ENABLED", "true") == "true",
-        "loaded": observer is not None,
-        "modelVersion": observer.release["modelVersion"] if observer else None,
-        "releaseSha256": observer.release_sha if observer else None,
-        "enabledSigns": sorted(code for code, meta in observer.release["classes"].items()
-                               if meta.get("enabled", True)) if observer else [],
-    }
     available_weights = []
     if WEIGHTS_DIR.exists():
         available_weights = [f.name for f in WEIGHTS_DIR.glob("*") if f.is_file()]
@@ -896,10 +593,12 @@ async def health_check(request: Request):
         "version": "2.0.0",
         "clip": bool(models_status.get("clip", False)),
         "classifier_mode": CLASSIFIER_MODE,
+        "objectDetector": {"status": getattr(request.app.state, "object_detector_status", "DISABLED"),
+                           "modelVersion": getattr(getattr(request.app.state, "object_detector", None), "manifest", {}).get("modelVersion")},
         "engine": "model" if has_any_model else "heuristic",
         "models_loaded": models_status,
         "weights_available": available_weights,
-        "observableModel": observer_status,
+        "recommendationModels": {"objectRecognition": "openai/clip-vit-base-patch32", "categoryClassification": "yolov8n-cls-fixgo.pt"},
     }
 
 

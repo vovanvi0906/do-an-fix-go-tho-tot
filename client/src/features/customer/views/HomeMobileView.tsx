@@ -197,8 +197,7 @@ export default function HomeMobileView({ onOrderCreated, setActiveTab: setParent
         onClose={() => setIsAiModalOpen(false)}
         onDiagnose={triggerAiDiagnosis}
         onProceedBooking={(cat, svc) => {
-          showToast(`Đã nhận diện: ${cat} - Tạo lịch thợ: ${svc}`);
-          onOrderCreated?.();
+          showToast(`Đã chọn: ${cat} — ${svc}. Tiếp tục đặt dịch vụ trong ứng dụng khách.`);
         }}
       />
     </div>

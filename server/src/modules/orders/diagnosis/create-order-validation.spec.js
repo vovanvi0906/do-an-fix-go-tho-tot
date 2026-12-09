@@ -45,4 +45,20 @@ describe('Order catalog validation', () => {
     await expect(service.createOrder('user-1', { lat: 10, lng: 106 })).rejects.toThrow();
     expect(service.prisma.$transaction).not.toHaveBeenCalled();
   });
+  it('rejects a forged targetId even when the service itself is active', async () => {
+    service.prisma.service.findFirst.mockResolvedValue({...catalogService,targetId:'t1',target:{id:'t1',categoryId:category.id,isActive:true}});
+    await expect(service.createOrder('user-1',{...input,targetId:'different'})).rejects.toThrow();
+    expect(service.prisma.$transaction).not.toHaveBeenCalled();
+  });
+  it('rejects a service whose target has become inactive', async () => {
+    service.prisma.service.findFirst.mockResolvedValue({...catalogService,targetId:'t1',target:{id:'t1',categoryId:category.id,isActive:false}});
+    await expect(service.createOrder('user-1',input)).rejects.toThrow();
+    expect(service.prisma.$transaction).not.toHaveBeenCalled();
+  });
+  it('rejects inconsistent database category-target relations', async () => {
+    service.prisma.service.findFirst.mockResolvedValue({...catalogService,targetId:'t1',target:{id:'t1',categoryId:'different',isActive:true}});
+    await expect(service.createOrder('user-1',input)).rejects.toThrow();
+    expect(service.prisma.$transaction).not.toHaveBeenCalled();
+  });
+
 });

@@ -1,0 +1,2050 @@
+{
+  "schema": "fixgo.detector.ontology.v1",
+  "catalogVersion": "25e75aa9ecfbb8a494a58c5e940688cd546b054178a71afb658bc374cec673d9",
+  "classes": [
+    {
+      "classId": 0,
+      "name": "air_conditioner",
+      "englishName": "air conditioner",
+      "vietnameseName": "Máy lạnh",
+      "aliases": [
+        "Máy lạnh",
+        "Điều hòa"
+      ],
+      "searchKeywords": [
+        "air conditioner object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "3d946ff9-d116-4d07-9f38-c175669f74ed",
+          "slug": "may-lanh-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        },
+        {
+          "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "slug": "may-lam-mat-quat-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 1,
+      "name": "air_fryer",
+      "englishName": "air fryer",
+      "vietnameseName": "Nồi chiên không dầu",
+      "aliases": [
+        "Nồi chiên không dầu"
+      ],
+      "searchKeywords": [
+        "air fryer object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "slug": "lo-nuong-noi-chien-khong-dau",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 2,
+      "name": "air_purifier",
+      "englishName": "air purifier",
+      "vietnameseName": "Máy lọc không khí",
+      "aliases": [
+        "Máy lọc không khí"
+      ],
+      "searchKeywords": [
+        "air purifier object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "slug": "may-loc-khong-khi-may-hut-am",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 3,
+      "name": "automatic_gate",
+      "englishName": "automatic gate",
+      "vietnameseName": "Cổng tự động",
+      "aliases": [
+        "Cổng tự động"
+      ],
+      "searchKeywords": [
+        "automatic gate object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "slug": "dien-cua-cuon-cong-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 4,
+      "name": "blender",
+      "englishName": "blender",
+      "vietnameseName": "Máy xay",
+      "aliases": [
+        "Máy xay"
+      ],
+      "searchKeywords": [
+        "blender object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 5,
+      "name": "ceiling_fan",
+      "englishName": "ceiling fan",
+      "vietnameseName": "Quạt trần",
+      "aliases": [
+        "Quạt trần"
+      ],
+      "searchKeywords": [
+        "ceiling fan object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "slug": "quat-tran-quat-treo-tuong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 6,
+      "name": "chandelier",
+      "englishName": "chandelier",
+      "vietnameseName": "Đèn chùm",
+      "aliases": [
+        "Đèn chùm",
+        "Đèn trang trí"
+      ],
+      "searchKeywords": [
+        "chandelier object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "667cd41a-d6ab-42fa-808c-08898ba947dc",
+          "slug": "den-trang-tri-den-chum",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 7,
+      "name": "circuit_breaker",
+      "englishName": "circuit breaker",
+      "vietnameseName": "Aptomat",
+      "aliases": [
+        "Aptomat",
+        "CB",
+        "MCB",
+        "Thiết bị chống rò",
+        "Chống giật"
+      ],
+      "searchKeywords": [
+        "circuit breaker object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "484e7b6f-469e-4b22-acd8-bae2b7ea60a1",
+          "slug": "aptomat-cb-mcb",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "9a3f2d63-e61b-4d6c-8ff0-15e179c15d02",
+          "slug": "thiet-bi-chong-ro-chong-giat",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 8,
+      "name": "coffee_machine",
+      "englishName": "coffee machine",
+      "vietnameseName": "Máy pha cà phê",
+      "aliases": [
+        "Máy pha cà phê"
+      ],
+      "searchKeywords": [
+        "coffee machine object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "slug": "may-pha-ca-phe-am-sieu-toc",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 9,
+      "name": "dehumidifier",
+      "englishName": "dehumidifier",
+      "vietnameseName": "Máy hút ẩm",
+      "aliases": [
+        "Máy hút ẩm"
+      ],
+      "searchKeywords": [
+        "dehumidifier object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "31a46f93-b19d-46e0-89ec-de97705944e4",
+          "slug": "may-loc-khong-khi-may-hut-am",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 10,
+      "name": "dishwasher",
+      "englishName": "dishwasher",
+      "vietnameseName": "Máy rửa chén",
+      "aliases": [
+        "Máy rửa chén",
+        "Máy rửa bát"
+      ],
+      "searchKeywords": [
+        "dishwasher object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "44c6d84b-0c8c-44f0-855b-36aff9d8222a",
+          "slug": "may-rua-chen-may-rua-bat",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 11,
+      "name": "display_refrigerator",
+      "englishName": "display refrigerator",
+      "vietnameseName": "Tủ mát",
+      "aliases": [
+        "Tủ mát"
+      ],
+      "searchKeywords": [
+        "display refrigerator object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "slug": "tu-dong-tu-mat",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 12,
+      "name": "doorbell",
+      "englishName": "doorbell",
+      "vietnameseName": "Chuông cửa",
+      "aliases": [
+        "Chuông cửa",
+        "Nút nhấn"
+      ],
+      "searchKeywords": [
+        "doorbell object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "b5e21dc2-ed41-4aaa-9f0f-8f5f5aaf025c",
+          "slug": "chuong-cua-nut-nhan",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 13,
+      "name": "electric_cooktop",
+      "englishName": "electric cooktop",
+      "vietnameseName": "Bếp từ",
+      "aliases": [
+        "Bếp từ",
+        "Bếp hồng ngoại"
+      ],
+      "searchKeywords": [
+        "electric cooktop object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "79d5736c-c8e1-4514-a9ce-e01899beffa9",
+          "slug": "bep-tu-bep-hong-ngoai",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 14,
+      "name": "electric_kettle",
+      "englishName": "electric kettle",
+      "vietnameseName": "Ấm siêu tốc",
+      "aliases": [
+        "Ấm siêu tốc"
+      ],
+      "searchKeywords": [
+        "electric kettle object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "f37e014f-c25d-4bcf-a5de-af804d32bd40",
+          "slug": "may-pha-ca-phe-am-sieu-toc",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 15,
+      "name": "electric_meter",
+      "englishName": "electric meter",
+      "vietnameseName": "Công tơ điện",
+      "aliases": [
+        "Công tơ điện",
+        "Thiết bị đo điện"
+      ],
+      "searchKeywords": [
+        "electric meter object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "93797cd8-e539-456e-a38f-f76316e84107",
+          "slug": "thiet-bi-do-dien-cong-to-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 16,
+      "name": "electric_pressure_cooker",
+      "englishName": "electric pressure cooker",
+      "vietnameseName": "Nồi áp suất điện",
+      "aliases": [
+        "Nồi áp suất điện"
+      ],
+      "searchKeywords": [
+        "electric pressure cooker object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+          "slug": "noi-com-dien-noi-ap-suat-dien",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 17,
+      "name": "electrical_panel",
+      "englishName": "electrical panel",
+      "vietnameseName": "Tủ điện",
+      "aliases": [
+        "Tủ điện",
+        "Bảng điện"
+      ],
+      "searchKeywords": [
+        "electrical panel object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "470acb27-41b1-4d36-9ee3-84b9bbc857de",
+          "slug": "tu-dien-bang-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 18,
+      "name": "electrical_wire",
+      "englishName": "electrical wire",
+      "vietnameseName": "Dây điện",
+      "aliases": [
+        "Dây điện",
+        "Cáp điện"
+      ],
+      "searchKeywords": [
+        "electrical wire object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "36d41107-3c4a-4a4e-9aa1-22cba07aed57",
+          "slug": "day-dien-cap-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 19,
+      "name": "emergency_light",
+      "englishName": "emergency light",
+      "vietnameseName": "Đèn sự cố",
+      "aliases": [
+        "Đèn sự cố"
+      ],
+      "searchKeywords": [
+        "emergency light object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "slug": "den-su-co-den-thoat-hiem",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 20,
+      "name": "ev_charger",
+      "englishName": "ev charger",
+      "vietnameseName": "Bộ sạc xe điện",
+      "aliases": [
+        "Bộ sạc xe điện"
+      ],
+      "searchKeywords": [
+        "ev charger object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+          "slug": "bo-sac-xe-dien-o-cam-sac",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 21,
+      "name": "evaporative_cooler",
+      "englishName": "evaporative cooler",
+      "vietnameseName": "Máy làm mát",
+      "aliases": [
+        "Máy làm mát",
+        "Quạt điều hòa"
+      ],
+      "searchKeywords": [
+        "evaporative cooler object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "8e1a07e4-134d-4214-8841-ad2969a584fa",
+          "slug": "may-lam-mat-quat-dieu-hoa",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 22,
+      "name": "exit_sign",
+      "englishName": "exit sign",
+      "vietnameseName": "Đèn thoát hiểm",
+      "aliases": [
+        "Đèn thoát hiểm"
+      ],
+      "searchKeywords": [
+        "exit sign object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "8e1b308f-a8cd-4de8-9a30-6db52cfdb32c",
+          "slug": "den-su-co-den-thoat-hiem",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 23,
+      "name": "faucet",
+      "englishName": "faucet",
+      "vietnameseName": "Vòi nước",
+      "aliases": [
+        "Vòi nước"
+      ],
+      "searchKeywords": [
+        "faucet object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+          "slug": "voi-nuoc-voi-sen",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 24,
+      "name": "float_valve",
+      "englishName": "float valve",
+      "vietnameseName": "Phao nước",
+      "aliases": [
+        "Phao nước"
+      ],
+      "searchKeywords": [
+        "float valve object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "slug": "bon-nuoc-may-bom-phao-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 25,
+      "name": "floor_drain",
+      "englishName": "floor drain",
+      "vietnameseName": "Phễu thoát sàn",
+      "aliases": [
+        "Phễu thoát sàn"
+      ],
+      "searchKeywords": [
+        "floor drain object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "3a9061ae-55b0-4130-b48c-7b6f1c281247",
+          "slug": "pheu-thoat-san-khu-vuc-phong-tam",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 26,
+      "name": "flower_bed",
+      "englishName": "flower bed",
+      "vietnameseName": "Bồn hoa",
+      "aliases": [
+        "Bồn hoa"
+      ],
+      "searchKeywords": [
+        "flower bed object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 27,
+      "name": "food_mixer",
+      "englishName": "food mixer",
+      "vietnameseName": "Máy đánh trứng",
+      "aliases": [
+        "Máy đánh trứng"
+      ],
+      "searchKeywords": [
+        "food mixer object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 28,
+      "name": "freezer",
+      "englishName": "freezer",
+      "vietnameseName": "Tủ đông",
+      "aliases": [
+        "Tủ đông"
+      ],
+      "searchKeywords": [
+        "freezer object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "slug": "dien-cua-cuon-cong-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "slug": "cam-bien-thiet-bi-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "5e8f3e42-a1e4-47e3-8e76-8c774d04d5ea",
+          "slug": "tu-dong-tu-mat",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 29,
+      "name": "gas_stove",
+      "englishName": "gas stove",
+      "vietnameseName": "Bếp gas",
+      "aliases": [
+        "Bếp gas"
+      ],
+      "searchKeywords": [
+        "gas stove object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "863b2a1d-05f2-4792-beaa-4073e6197141",
+          "slug": "bep-gas-bep-gas-am",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 30,
+      "name": "hedge",
+      "englishName": "hedge",
+      "vietnameseName": "Hàng rào cây",
+      "aliases": [
+        "Hàng rào cây"
+      ],
+      "searchKeywords": [
+        "hedge object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 31,
+      "name": "inverter",
+      "englishName": "inverter",
+      "vietnameseName": "Inverter",
+      "aliases": [
+        "Inverter"
+      ],
+      "searchKeywords": [
+        "inverter object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "slug": "dien-mat-troi-inverter",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 32,
+      "name": "iron",
+      "englishName": "iron",
+      "vietnameseName": "Bàn ủi",
+      "aliases": [
+        "Bàn ủi",
+        "Bàn là"
+      ],
+      "searchKeywords": [
+        "iron object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "a265bdb4-3c9f-4d0a-bcba-1f0722c8b420",
+          "slug": "ban-ui-ban-la-hoi-nuoc",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 33,
+      "name": "irrigation_sprinkler",
+      "englishName": "irrigation sprinkler",
+      "vietnameseName": "Hệ thống tưới",
+      "aliases": [
+        "Hệ thống tưới"
+      ],
+      "searchKeywords": [
+        "irrigation sprinkler object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "cc0ab115-0758-4fd3-a4ad-b10a68cd0cdb",
+          "slug": "he-thong-tuoi-san-vuon-tong-the",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 34,
+      "name": "juicer",
+      "englishName": "juicer",
+      "vietnameseName": "Máy ép",
+      "aliases": [
+        "Máy ép"
+      ],
+      "searchKeywords": [
+        "juicer object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "812864e5-2682-4d13-bbd4-5c22aba656cd",
+          "slug": "may-xay-may-ep-may-danh-trung",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 35,
+      "name": "junction_box",
+      "englishName": "junction box",
+      "vietnameseName": "Hộp nối điện",
+      "aliases": [
+        "Hộp nối điện",
+        "Hộp kỹ thuật"
+      ],
+      "searchKeywords": [
+        "junction box object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "56d03ad1-b3a0-469a-bf79-ec9e83d23e08",
+          "slug": "hop-noi-dien-hop-ky-thuat",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 36,
+      "name": "lawn",
+      "englishName": "lawn",
+      "vietnameseName": "Thảm cỏ",
+      "aliases": [
+        "Thảm cỏ",
+        "Bãi cỏ"
+      ],
+      "searchKeywords": [
+        "lawn object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "32acffd8-6255-49b1-8035-eb34a5dff180",
+          "slug": "tham-co-bai-co",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 37,
+      "name": "light_bulb",
+      "englishName": "light bulb",
+      "vietnameseName": "Bóng đèn",
+      "aliases": [
+        "Bóng đèn",
+        "Đèn LED"
+      ],
+      "searchKeywords": [
+        "light bulb object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "b45c19d2-93d2-43ac-8330-87d223d941b4",
+          "slug": "bong-den-den-led",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 38,
+      "name": "light_switch",
+      "englishName": "light switch",
+      "vietnameseName": "Công tắc",
+      "aliases": [
+        "Công tắc"
+      ],
+      "searchKeywords": [
+        "light switch object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+          "slug": "cong-tac-thong-minh-relay",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "f2b5a73e-b1e3-45c2-97c1-a09015ad18b6",
+          "slug": "cong-tac-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 39,
+      "name": "lightning_rod",
+      "englishName": "lightning rod",
+      "vietnameseName": "Chống sét",
+      "aliases": [
+        "Chống sét"
+      ],
+      "searchKeywords": [
+        "lightning rod object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "aa15b0ce-a9e6-4faf-9c87-1d5102d339f5",
+          "slug": "tiep-dia-chong-set",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 40,
+      "name": "manhole",
+      "englishName": "manhole",
+      "vietnameseName": "Hố ga",
+      "aliases": [
+        "Hố ga",
+        "Cống thoát"
+      ],
+      "searchKeywords": [
+        "manhole object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+          "slug": "be-tu-hoai-ho-ga-cong-thoat",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 41,
+      "name": "microwave",
+      "englishName": "microwave",
+      "vietnameseName": "Lò vi sóng",
+      "aliases": [
+        "Lò vi sóng"
+      ],
+      "searchKeywords": [
+        "microwave object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "c3e13154-aeb8-4c3f-a6d3-6fa4f20566df",
+          "slug": "lo-vi-song",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 42,
+      "name": "outdoor_light",
+      "englishName": "outdoor light",
+      "vietnameseName": "Đèn ngoài trời",
+      "aliases": [
+        "Đèn ngoài trời"
+      ],
+      "searchKeywords": [
+        "outdoor light object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "2f246a0e-3617-4083-83da-2713460741cb",
+          "slug": "den-ngoai-troi-san-vuon",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 43,
+      "name": "oven",
+      "englishName": "oven",
+      "vietnameseName": "Lò nướng",
+      "aliases": [
+        "Lò nướng"
+      ],
+      "searchKeywords": [
+        "oven object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "a289a9b0-6cb9-4d94-b3a3-3ff6dd55e1f7",
+          "slug": "lo-nuong-noi-chien-khong-dau",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 44,
+      "name": "potted_plant",
+      "englishName": "potted plant",
+      "vietnameseName": "Cây cảnh",
+      "aliases": [
+        "Cây cảnh",
+        "Chậu cây"
+      ],
+      "searchKeywords": [
+        "potted plant object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "fbcd5b31-5530-43ba-b35b-a32d25479477",
+          "slug": "cay-canh-chau-cay",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 45,
+      "name": "power_adapter",
+      "englishName": "power adapter",
+      "vietnameseName": "Adapter",
+      "aliases": [
+        "Adapter",
+        "Bộ nguồn"
+      ],
+      "searchKeywords": [
+        "power adapter object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "199c79fa-7e5d-424f-bb45-f2fd9242024f",
+          "slug": "nguon-dien-adapter-bo-nguon",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 46,
+      "name": "power_outlet",
+      "englishName": "power outlet",
+      "vietnameseName": "Ổ cắm",
+      "aliases": [
+        "Ổ cắm"
+      ],
+      "searchKeywords": [
+        "power outlet object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "215bc4ef-6d9d-49ec-841f-4a9fb91868f5",
+          "slug": "o-cam-thong-minh-hen-gio",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "34f7d2f7-e63f-4081-b968-2b8275cab527",
+          "slug": "bo-sac-xe-dien-o-cam-sac",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        },
+        {
+          "id": "ca1e389e-6302-4a19-a086-5c815a836473",
+          "slug": "o-cam-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 47,
+      "name": "range_hood",
+      "englishName": "range hood",
+      "vietnameseName": "Máy hút mùi",
+      "aliases": [
+        "Máy hút mùi"
+      ],
+      "searchKeywords": [
+        "range hood object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "42c03e7a-0da1-446a-ae1e-db7783716016",
+          "slug": "may-hut-mui",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 48,
+      "name": "refrigerator",
+      "englishName": "refrigerator",
+      "vietnameseName": "Tủ lạnh",
+      "aliases": [
+        "Tủ lạnh"
+      ],
+      "searchKeywords": [
+        "refrigerator object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "521d7ce8-9e72-492e-b0cd-4eb88508f58d",
+          "slug": "tu-lanh-tu-lanh-side-by-side",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 49,
+      "name": "relay",
+      "englishName": "relay",
+      "vietnameseName": "Relay",
+      "aliases": [
+        "Relay"
+      ],
+      "searchKeywords": [
+        "relay object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "1c1b61c3-be55-4d27-8a32-46410e2a2017",
+          "slug": "cong-tac-thong-minh-relay",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 50,
+      "name": "rice_cooker",
+      "englishName": "rice cooker",
+      "vietnameseName": "Nồi cơm điện",
+      "aliases": [
+        "Nồi cơm điện"
+      ],
+      "searchKeywords": [
+        "rice cooker object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "65f531cd-165d-4feb-b69f-922398fde6db",
+          "slug": "noi-com-dien-noi-ap-suat-dien",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 51,
+      "name": "robot_vacuum",
+      "englishName": "robot vacuum",
+      "vietnameseName": "Robot hút bụi",
+      "aliases": [
+        "Robot hút bụi"
+      ],
+      "searchKeywords": [
+        "robot vacuum object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "slug": "may-hut-bui-robot-hut-bui",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 52,
+      "name": "roller_shutter",
+      "englishName": "roller shutter",
+      "vietnameseName": "Cửa cuốn",
+      "aliases": [
+        "Cửa cuốn"
+      ],
+      "searchKeywords": [
+        "roller shutter object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "2fe406ed-6aae-4f00-b90f-b262e69645e5",
+          "slug": "dien-cua-cuon-cong-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 53,
+      "name": "sensor",
+      "englishName": "sensor",
+      "vietnameseName": "Cảm biến",
+      "aliases": [
+        "Cảm biến"
+      ],
+      "searchKeywords": [
+        "sensor object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "56725529-2a0c-4bdf-a437-4f18d98b5939",
+          "slug": "cam-bien-thiet-bi-tu-dong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 54,
+      "name": "septic_tank",
+      "englishName": "septic tank",
+      "vietnameseName": "Bể tự hoại",
+      "aliases": [
+        "Bể tự hoại"
+      ],
+      "searchKeywords": [
+        "septic tank object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "d9924692-19d1-4185-9e35-b381953c42a3",
+          "slug": "be-tu-hoai-ho-ga-cong-thoat",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 55,
+      "name": "shower_head",
+      "englishName": "shower head",
+      "vietnameseName": "Vòi sen",
+      "aliases": [
+        "Vòi sen"
+      ],
+      "searchKeywords": [
+        "shower head object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "520cae18-9d24-4109-850f-1752f26f05ee",
+          "slug": "voi-nuoc-voi-sen",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 56,
+      "name": "sink",
+      "englishName": "sink",
+      "vietnameseName": "Lavabo",
+      "aliases": [
+        "Lavabo",
+        "Chậu rửa",
+        "Bồn rửa"
+      ],
+      "searchKeywords": [
+        "sink object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "4f2dd034-f575-49b6-a913-cea3a620b618",
+          "slug": "lavabo-chau-rua-bon-rua",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 57,
+      "name": "solar_panel",
+      "englishName": "solar panel",
+      "vietnameseName": "Điện mặt trời",
+      "aliases": [
+        "Điện mặt trời"
+      ],
+      "searchKeywords": [
+        "solar panel object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "72afafec-8d91-4ed9-b153-238d314ddfdf",
+          "slug": "dien-mat-troi-inverter",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 58,
+      "name": "standing_fan",
+      "englishName": "standing fan",
+      "vietnameseName": "Quạt điện",
+      "aliases": [
+        "Quạt điện",
+        "Quạt đứng",
+        "Quạt bàn"
+      ],
+      "searchKeywords": [
+        "standing fan object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "a9f91e3c-16d5-484d-92bf-68c526ac9606",
+          "slug": "quat-dien-quat-dung-quat-ban",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 59,
+      "name": "toilet",
+      "englishName": "toilet",
+      "vietnameseName": "Bồn cầu",
+      "aliases": [
+        "Bồn cầu"
+      ],
+      "searchKeywords": [
+        "toilet object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+          "slug": "bon-cau-ket-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 60,
+      "name": "toilet_cistern",
+      "englishName": "toilet cistern",
+      "vietnameseName": "Két nước",
+      "aliases": [
+        "Két nước"
+      ],
+      "searchKeywords": [
+        "toilet cistern object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "78e95d0e-4ea5-43d1-b0fe-9b3d9be8b3c3",
+          "slug": "bon-cau-ket-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 61,
+      "name": "tree",
+      "englishName": "tree",
+      "vietnameseName": "Cây bóng mát",
+      "aliases": [
+        "Cây bóng mát",
+        "Cây lớn"
+      ],
+      "searchKeywords": [
+        "tree object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "e6e9a725-4058-4af4-83b7-a35fc91af354",
+          "slug": "cay-bong-mat-cay-lon",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 62,
+      "name": "tumble_dryer",
+      "englishName": "tumble dryer",
+      "vietnameseName": "Máy sấy quần áo",
+      "aliases": [
+        "Máy sấy quần áo"
+      ],
+      "searchKeywords": [
+        "tumble dryer object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "1746c918-2fb7-41ac-a111-5c3e807616bf",
+          "slug": "may-say-quan-ao",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 63,
+      "name": "ups",
+      "englishName": "ups",
+      "vietnameseName": "UPS",
+      "aliases": [
+        "UPS",
+        "Bộ lưu điện"
+      ],
+      "searchKeywords": [
+        "ups object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "slug": "on-ap-ups-bo-luu-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 64,
+      "name": "vacuum_cleaner",
+      "englishName": "vacuum cleaner",
+      "vietnameseName": "Máy hút bụi",
+      "aliases": [
+        "Máy hút bụi"
+      ],
+      "searchKeywords": [
+        "vacuum cleaner object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "ac770808-e06b-4f11-8c0d-ea2c5ca4ab55",
+          "slug": "may-hut-bui-robot-hut-bui",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 65,
+      "name": "vegetable_garden",
+      "englishName": "vegetable garden",
+      "vietnameseName": "Vườn rau",
+      "aliases": [
+        "Vườn rau"
+      ],
+      "searchKeywords": [
+        "vegetable garden object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "059da690-c6be-46a8-83d5-d96e250cbe4f",
+          "slug": "hang-rao-cay-bon-hoa-vuon-rau",
+          "categoryId": "ef9682ad-e5dc-494e-a22f-45df72b68f9e"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 66,
+      "name": "ventilation_fan",
+      "englishName": "ventilation fan",
+      "vietnameseName": "Quạt thông gió",
+      "aliases": [
+        "Quạt thông gió",
+        "Quạt hút"
+      ],
+      "searchKeywords": [
+        "ventilation fan object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "9b5276c6-9692-46be-a8ad-f3e1afdac569",
+          "slug": "quat-thong-gio-quat-hut",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 67,
+      "name": "voltage_stabilizer",
+      "englishName": "voltage stabilizer",
+      "vietnameseName": "Ổn áp",
+      "aliases": [
+        "Ổn áp"
+      ],
+      "searchKeywords": [
+        "voltage stabilizer object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "ec503642-d273-4742-bf35-e8b3d509e7e5",
+          "slug": "on-ap-ups-bo-luu-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 68,
+      "name": "wall_fan",
+      "englishName": "wall fan",
+      "vietnameseName": "Quạt treo tường",
+      "aliases": [
+        "Quạt treo tường"
+      ],
+      "searchKeywords": [
+        "wall fan object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "492a7d40-96f6-4b1a-8146-34956f8a95f8",
+          "slug": "quat-tran-quat-treo-tuong",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 69,
+      "name": "washing_machine",
+      "englishName": "washing machine",
+      "vietnameseName": "Máy giặt",
+      "aliases": [
+        "Máy giặt"
+      ],
+      "searchKeywords": [
+        "washing machine object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "eaa18ae1-41b8-4588-bcdb-96192e5a2da8",
+          "slug": "may-giat-may-giat-say",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 70,
+      "name": "water_dispenser",
+      "englishName": "water dispenser",
+      "vietnameseName": "Máy nước uống nóng lạnh",
+      "aliases": [
+        "Máy nước uống nóng lạnh"
+      ],
+      "searchKeywords": [
+        "water dispenser object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "043e30bc-6493-4f96-82b6-e6a2f26e4bf2",
+          "slug": "may-nuoc-uong-nong-lanh",
+          "categoryId": "8ba77998-c7aa-4b53-875f-b14b8fba78f7"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 71,
+      "name": "water_filter",
+      "englishName": "water filter",
+      "vietnameseName": "Máy lọc nước",
+      "aliases": [
+        "Máy lọc nước"
+      ],
+      "searchKeywords": [
+        "water filter object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "82430f58-a332-4d4f-aa99-5c27f888a0e7",
+          "slug": "may-loc-nuoc-ro-nano",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 72,
+      "name": "water_heater",
+      "englishName": "water heater",
+      "vietnameseName": "Bình nóng lạnh",
+      "aliases": [
+        "Bình nóng lạnh"
+      ],
+      "searchKeywords": [
+        "water heater object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "8c5b11b7-adfe-4c5d-a3b6-fd7afbf53636",
+          "slug": "binh-nong-lanh-dien",
+          "categoryId": "0666ad90-ac9d-4d34-b04a-8925e7d1605d"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 73,
+      "name": "water_pipe",
+      "englishName": "water pipe",
+      "vietnameseName": "Đường ống",
+      "aliases": [
+        "Đường ống"
+      ],
+      "searchKeywords": [
+        "water pipe object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "f27226de-570a-4c1e-84b5-dc419fe9c32e",
+          "slug": "duong-ong-cap-thoat-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 74,
+      "name": "water_pump",
+      "englishName": "water pump",
+      "vietnameseName": "Máy bơm",
+      "aliases": [
+        "Máy bơm"
+      ],
+      "searchKeywords": [
+        "water pump object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "slug": "bon-nuoc-may-bom-phao-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        },
+        {
+          "id": "bc70283c-4093-4574-aa3f-f5ef1fcdb353",
+          "slug": "may-bom-nuoc-phan-dien",
+          "categoryId": "4d397d29-ec22-4eae-88ea-8e411e04bdb3"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    },
+    {
+      "classId": 75,
+      "name": "water_tank",
+      "englishName": "water tank",
+      "vietnameseName": "Bồn nước",
+      "aliases": [
+        "Bồn nước"
+      ],
+      "searchKeywords": [
+        "water tank object detection dataset"
+      ],
+      "inclusionCriteria": "Visible complete object with identifiable physical extent",
+      "exclusionCriteria": "Do not label hidden internals, tasks, faults or inferred function",
+      "annotationGuidelines": "Tight xyxy extent; include every visible instance; review occlusion",
+      "relatedTargets": [
+        {
+          "id": "47c02e77-5604-49ae-8ca7-a38f619acd0d",
+          "slug": "bon-nuoc-may-bom-phao-nuoc",
+          "categoryId": "2a367f64-e8b2-4b94-8227-f5058c842af8"
+        }
+      ],
+      "detectionEligibility": "PROPOSED_REQUIRES_REVIEW",
+      "datasetReadiness": "BLOCKED_NO_VERIFIED_DATA",
+      "mappingReviewed": false,
+      "unsupportedReason": "Ontology candidate; no independent evaluation"
+    }
+  ],
+  "version": "641b8273db58bed69fa7c0c460fd221364411647ac710e8107be799229bed1e3"
+}

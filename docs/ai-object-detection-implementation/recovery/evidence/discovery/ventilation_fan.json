@@ -1,0 +1,65 @@
+{
+  "className": "ventilation_fan",
+  "query": "ventilation fan",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "fan",
+      "url": "https://universe.roboflow.com/qq-kwjnk/fan-4tzbx",
+      "type": "object-detection",
+      "classes": [
+        "fan"
+      ],
+      "classCount": 1,
+      "images": 26,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    },
+    {
+      "name": "fan",
+      "url": "https://universe.roboflow.com/projectvg/fan-s0kl4",
+      "type": "object-detection",
+      "classes": [
+        "data_fan - v1 2023-01-17 8:10pm",
+        "kipas angin model - v2 2023-08-26 9:26am"
+      ],
+      "classCount": 2,
+      "images": 1263,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 2
+    },
+    {
+      "name": "fan",
+      "url": "https://universe.roboflow.com/detection-3h20r/fan-moh3b",
+      "type": "object-detection",
+      "classes": [
+        "cardboard",
+        "fan",
+        "pipe",
+        "0",
+        "10",
+        "11",
+        "12",
+        "13",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "nulll",
+        "tv"
+      ],
+      "classCount": 17,
+      "images": 985,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 3
+    }
+  ]
+}

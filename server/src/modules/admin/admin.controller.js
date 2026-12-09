@@ -1,3 +1,4 @@
+// sizefile-exception: Legacy monolithic AdminController exceeds line limit; change adds one catalog sync endpoint.
 import {
   Controller,
   Get,
@@ -248,6 +249,12 @@ export class AdminController {
   @Bind(Query('categoryId'))
   async getServiceTargets(categoryId) {
     return this.adminService.getServiceTargets(categoryId);
+  }
+
+  @Post('services/targets/sync-ai')
+  @ApiOperation({ summary: 'Đồng bộ lại catalog đối tượng sang AI Service' })
+  async syncAiCatalog() {
+    return this.adminService.notifyAiServiceSync();
   }
 
   @Post('services/targets')

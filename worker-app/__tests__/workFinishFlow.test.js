@@ -30,3 +30,17 @@ it('canceling finish returns to the running job without sending acceptance', () 
   expect(ui.getByText('00:20:00')).toBeTruthy();
   expect(finish).not.toHaveBeenCalled();
 });
+
+it('shows completed status and hides payment wait message once customer accepts', () => {
+  const completed = {
+    id: 'job-2',
+    status: 'COMPLETED',
+    startedAt: '2026-12-02T07:00:00Z',
+    statusHistory: [{ status: 'AWAITING_ACCEPTANCE', createdAt: '2026-12-02T07:18:52Z' }],
+    images: [],
+  };
+  const ui = render(<WorkTimerSection order={completed} now={Date.parse('2026-12-02T07:25:00Z')} onFinish={jest.fn()} />);
+  expect(ui.getByText('ĐÃ HOÀN TẤT')).toBeTruthy();
+  expect(ui.getByText('Khách đã nghiệm thu và đơn hàng đã hoàn tất.')).toBeTruthy();
+  expect(ui.queryByText(/CHỜ THANH TOÁN/)).toBeNull();
+});

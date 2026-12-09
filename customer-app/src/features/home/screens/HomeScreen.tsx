@@ -213,15 +213,16 @@ export default function HomeScreen() {
       params: {
         categoryId: diagnosis.suggestedCategoryId,
         categoryName: diagnosis.categoryName,
-        targetId: diagnosis.suggestedTargetId || '',
+        targetId: diagnosis.target?.id || diagnosis.suggestedTargetId || '',
+        targetName: diagnosis.target?.name || diagnosis.suggestedTargetName || '',
         serviceId: diagnosis.suggestedServiceId || '',
         serviceName: diagnosis.suggestedServiceName || diagnosis.categoryName,
-        price: String(diagnosis.estimatedPrice.min),
+        price: diagnosis.estimatedPrice?.min != null ? String(diagnosis.estimatedPrice.min) : '',
         imageUrl: diagnosis.imageUrl || '',
         confidence: diagnosis.confidence == null ? '' : String(diagnosis.confidence),
-        note: diagnosis.suggestedServiceName
+        note: diagnosis.issueDescription || (diagnosis.suggestedServiceName
           ? `[Dịch vụ đề xuất: ${diagnosis.suggestedServiceName}] ${diagnosis.notes}`
-          : diagnosis.notes,
+          : diagnosis.notes),
         address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
       },
     });

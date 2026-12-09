@@ -1,0 +1,49 @@
+{
+  "className": "electrical_wire",
+  "query": "insulated cable wire",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "WIRE",
+      "url": "https://universe.roboflow.com/waire/wire-mfkfe",
+      "type": "object-detection",
+      "classes": [
+        "break",
+        "loose"
+      ],
+      "classCount": 2,
+      "images": 1413,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 9
+    },
+    {
+      "name": "insulated-glove",
+      "url": "https://universe.roboflow.com/project-ezw8u/insulated-glove",
+      "type": "object-detection",
+      "classes": [
+        "insulated-glove"
+      ],
+      "classCount": 1,
+      "images": 54,
+      "description": null,
+      "license": "Public Domain",
+      "latestVersion": 1
+    },
+    {
+      "name": "Insulated shoes",
+      "url": "https://universe.roboflow.com/max-n0nbr/insulated-shoes",
+      "type": "object-detection",
+      "classes": [
+        "Insulated-shoes"
+      ],
+      "classCount": 1,
+      "images": 103,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

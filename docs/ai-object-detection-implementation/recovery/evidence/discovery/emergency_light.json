@@ -1,0 +1,52 @@
+{
+  "className": "emergency_light",
+  "query": "emergency light",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "light",
+      "url": "https://universe.roboflow.com/goals/light-kuqv0",
+      "type": "object-detection",
+      "classes": [
+        "vehicle light turned off",
+        "vehicle light turned on"
+      ],
+      "classCount": 2,
+      "images": 620,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    },
+    {
+      "name": "Emergency Exit",
+      "url": "https://universe.roboflow.com/syed-shabib-hadi-rizvi/emergency-exit-kgc5u",
+      "type": "object-detection",
+      "classes": [
+        "Door",
+        "Emergency-Exit"
+      ],
+      "classCount": 2,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "emergency",
+      "url": "https://universe.roboflow.com/unhappy/emergency-c1pma",
+      "type": "object-detection",
+      "classes": [
+        "Ambulance",
+        "fire truck",
+        "police"
+      ],
+      "classCount": 3,
+      "images": 1294,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 1
+    }
+  ]
+}

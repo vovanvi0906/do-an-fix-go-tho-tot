@@ -1,0 +1,31 @@
+
+> backend@0.0.1 test
+> jest --runInBand src/modules/orders/diagnosis
+
+PASS src/modules/orders/diagnosis/catalog-sync-validation.spec.js
+PASS src/modules/orders/diagnosis/create-order-validation.spec.js
+PASS src/modules/orders/diagnosis/diagnosis-upload.spec.js
+  ● Console
+
+    console.log
+      {"type":"diagnosis_upload","stage":"image_validation","durationMs":0.5635110000000623,"status":400,"code":"IMAGE_INVALID","upstreamStatus":null}
+
+      at log (modules/orders/diagnosis/diagnosis-upload.interceptor.js:87:15)
+
+    console.log
+      {"type":"diagnosis_upload","stage":"storage_upload","durationMs":0.28537299999993593,"status":200,"code":"UPLOADED","upstreamStatus":null}
+
+      at log (modules/orders/diagnosis/diagnosis-upload.interceptor.js:87:15)
+
+PASS src/modules/orders/diagnosis/recommendation-debug.spec.js
+PASS src/modules/orders/diagnosis/diagnosis-resolver.spec.js
+PASS src/modules/orders/diagnosis/detector-result.spec.js
+PASS src/modules/orders/diagnosis/observable-evidence.spec.js
+PASS src/modules/orders/diagnosis/visual-service-resolver.spec.js
+PASS src/modules/orders/diagnosis/diagnosis-target-service.spec.js
+
+Test Suites: 9 passed, 9 total
+Tests:       66 passed, 66 total
+Snapshots:   0 total
+Time:        1.783 s, estimated 2 s
+Ran all test suites matching /src\/modules\/orders\/diagnosis/i.

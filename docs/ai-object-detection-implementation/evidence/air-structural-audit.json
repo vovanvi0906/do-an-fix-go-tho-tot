@@ -1,0 +1,40 @@
+{
+  "status": "STRUCTURAL_AUDIT_ONLY_NOT_TRAINING_APPROVAL",
+  "files": 247,
+  "groups": 97,
+  "uniquePixels": 243,
+  "duplicates": 4,
+  "conflicts": 0,
+  "invalidOrReview": [
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.2f219491fecd2c854cb1541cde0091a2.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    },
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.5afbba44cec39cc24ecafef57e55b82e.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    },
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/670px-Change-an-Air-Conditioner-Filter-Step-2-e1406888724680_jpg.rf.b8243fdf88469af58263847eca5c9e27.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    },
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.d7a764c3d7c43c54c2afba9f3ccdefbb.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    },
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.ecf24f4737bcc20787a30ea97f4da10a.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    },
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/train/images/72577068_jpg.rf.fa74374a1c2d9b7b18817851440c46ef.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    },
+    {
+      "path": ".detector-data/raw/4fd4908e4bae119bfdaa99c218476e742ae4ef01aed95b47e2a35e89b4f073d4/valid/images/retro-old-air-conditioner-air-conditioning-cooling-C74RE3_jpg.rf.a32779cf5c06dbfcd8c93310174ecbfd.jpg",
+      "reason": "NEGATIVE_COMPLETENESS_REQUIRES_REVIEW"
+    }
+  ],
+  "instanceCount": 260,
+  "annotationReview": "contact sheet pending; no full human review asserted"
+}

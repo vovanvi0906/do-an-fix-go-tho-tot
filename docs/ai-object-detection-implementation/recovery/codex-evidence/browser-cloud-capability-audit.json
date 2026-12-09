@@ -1,0 +1,23 @@
+{
+  "browserMcpAvailable": false,
+  "browserAutomationTools": [],
+  "nodePlaywrightAtRepositoryRoot": false,
+  "pythonPlaywrightInDetectorVenv": false,
+  "browserExecutable": "Cached Chromium via Playwright was available; own probe browser is now closed",
+  "userBrowserProcessRunning": null,
+  "debugPortObserved": "Historical initial isolated-browser capability survey only; personal browser not inspected",
+  "cloudGpuToolAvailable": false,
+  "remoteBrowserPlugin": "TinyFish available, not installed/connected at discovery; suggested, no access confirmed",
+  "authenticationAccessed": false,
+  "credentialsOrCookiesRead": false,
+  "action": "Continue independent data/quality/rights/intake work; no additional browser/runtime/training",
+  "pluginSkill": "/home/vanvi/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management/SKILL.md",
+  "playwrightAvailable": true,
+  "playwrightSource": "client/node_modules/playwright 1.65.1",
+  "chromiumCacheAvailable": true,
+  "visibleIsolatedBrowserProbed": true,
+  "officialColabCli": "0.8.1 installed in isolated /tmp/fixgo-colab-cli-venv; help inspected; no auth/runtime allocation performed",
+  "browserProbeStatus": "Task-owned empty browser closed; personal browser not accessed",
+  "userRuntimeStatus": "User reports T4 connected in personal browser and dataset upload 87%; preserve user runtime and do not create or train another",
+  "personalBrowserProfileUsed": false
+}

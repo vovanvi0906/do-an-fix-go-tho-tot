@@ -1,0 +1,49 @@
+{
+  "className": "ups",
+  "query": "uninterruptible power supply",
+  "filter": "object-detection",
+  "httpStatus": 200,
+  "status": "RESULTS",
+  "candidates": [
+    {
+      "name": "Power Supply",
+      "url": "https://universe.roboflow.com/adamson-university-w02nl/power-supply",
+      "type": "object-detection",
+      "classes": [
+        "DC"
+      ],
+      "classCount": 1,
+      "images": 50,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    },
+    {
+      "name": "Power Supply",
+      "url": "https://universe.roboflow.com/mario-myhoa/power-supply-ajp3i",
+      "type": "object-detection",
+      "classes": [
+        "0",
+        "Power-Supply"
+      ],
+      "classCount": 2,
+      "images": 5624,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": 4
+    },
+    {
+      "name": "Power Supply dataset",
+      "url": "https://universe.roboflow.com/xla-e62si/power-supply-dataset",
+      "type": "object-detection",
+      "classes": [
+        "Nguon"
+      ],
+      "classCount": 1,
+      "images": 475,
+      "description": null,
+      "license": "CC BY 4.0",
+      "latestVersion": null
+    }
+  ]
+}

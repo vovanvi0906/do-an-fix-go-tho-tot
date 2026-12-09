@@ -1,0 +1,144 @@
+ M .gitignore
+ M ai-service/clip_classifier.py
+ M ai-service/eval/test_diagnose_contract.py
+ M ai-service/eval/test_live_inference.py
+ M ai-service/eval/test_multiservice_observer.py
+ M ai-service/eval/test_recommendation_debug.py
+ M ai-service/eval/test_recommendation_pipeline.py
+ M ai-service/eval/test_s03_routes.py
+ M ai-service/eval/test_target_matcher.py
+ M ai-service/eval/test_visual_detector.py
+ M ai-service/main.py
+ M ai-service/recommendation/catalog_manager.py
+ M ai-service/recommendation/category_classifier.py
+ M ai-service/recommendation/router.py
+ M ai-service/recommendation/schemas.py
+ M ai-service/recommendation/target_matcher.py
+ M ai-service/target_catalog.py
+ D ai-service/target_helper.py
+ M ai-service/training/train.py
+ M client/src/features/customer/components/AiDiagnosticCard.jsx
+ M client/src/features/customer/components/mobile-home/AiScanModal.tsx
+ M client/src/features/customer/hooks/useHomeData.ts
+ D client/src/features/customer/services/mockOrderApi.js
+ M client/src/features/customer/services/orderApi.js
+ M client/src/features/customer/types/home.types.ts
+ M client/src/features/customer/views/AiDiagnosisView.jsx
+ M client/src/features/customer/views/HomeMobileView.tsx
+ M client/src/features/services/pages/CategoryManagementPage.tsx
+ M client/src/features/services/services/adminServices.service.js
+ M client/src/pages/ai01-review/AiManagementPage.jsx
+ M client/vitest.config.js
+ M customer-app/__tests__/roleGuard.test.js
+ M customer-app/app/(user)/order/[id].jsx
+ M customer-app/src/components/diagnosis/DiagnosisChoices.jsx
+ M customer-app/src/components/diagnosis/DiagnosisChoices.test.jsx
+ M customer-app/src/components/diagnosis/DiagnosisChoicesTargetFlow.test.jsx
+ M customer-app/src/components/diagnosis/ServiceRecommendationSection.jsx
+ M customer-app/src/components/diagnosis/ServiceRecommendationSection.test.jsx
+ D customer-app/src/components/diagnosis/SymptomQuestionSection.jsx
+ M customer-app/src/components/diagnosis/SymptomQuestionSection.test.jsx
+ M customer-app/src/components/diagnosis/TargetCandidateSection.jsx
+ D customer-app/src/components/diagnosis/VisualAnalysisSummary.jsx
+ M customer-app/src/components/diagnosis/VisualAnalysisSummary.test.jsx
+ M customer-app/src/components/diagnosis/VisualServiceSuggestions.test.jsx
+ M customer-app/src/features/booking/hooks/useBooking.js
+ M customer-app/src/features/booking/services/bookingService.js
+ M customer-app/src/features/home/components/AiBanner.tsx
+ M customer-app/src/features/home/components/ai-scan/AiScanHeader.tsx
+ M customer-app/src/features/home/components/ai-scan/AiScanIdleStep.tsx
+ M customer-app/src/features/home/components/ai-scan/AiScanResultStep.tsx
+ M customer-app/src/features/home/hooks/useAiScanFlow.ts
+ M customer-app/src/features/home/screens/HomeScreen.tsx
+ M customer-app/src/screens/order/DiagnoseScreen.jsx
+ M customer-app/src/services/api/ai.types.ts
+ M customer-app/src/services/api/aiService.test.js
+ M customer-app/src/services/api/aiService.ts
+ M scripts/start-usb-ai.cjs
+ M server/src/infrastructure/external/ai/fastapi-ai.client.js
+ M server/src/modules/admin/admin.controller.js
+ M server/src/modules/admin/admin.service.js
+ M server/src/modules/ai01-review/ai01-review.service.js
+ M server/src/modules/orders/diagnosis/catalog-sync-validation.spec.js
+ M server/src/modules/orders/diagnosis/create-order-validation.spec.js
+ M server/src/modules/orders/diagnosis/crop-focus-image.js
+ D server/src/modules/orders/diagnosis/diagnosis-constants.js
+ M server/src/modules/orders/diagnosis/diagnosis-input-validator.js
+ D server/src/modules/orders/diagnosis/diagnosis-payload-builder.js
+ M server/src/modules/orders/diagnosis/diagnosis-resolver.js
+ M server/src/modules/orders/diagnosis/diagnosis-resolver.spec.js
+ M server/src/modules/orders/diagnosis/diagnosis-target-service.spec.js
+ D server/src/modules/orders/diagnosis/observable-evidence.js
+ M server/src/modules/orders/diagnosis/observable-evidence.spec.js
+ M server/src/modules/orders/diagnosis/recommendation-debug.js
+ M server/src/modules/orders/diagnosis/recommendation-debug.spec.js
+ D server/src/modules/orders/diagnosis/service-ranker.js
+ D server/src/modules/orders/diagnosis/symptom-taxonomy.js
+ D server/src/modules/orders/diagnosis/visual-service-resolver.js
+ M server/src/modules/orders/diagnosis/visual-service-resolver.spec.js
+ M server/src/modules/orders/dto/create-order.dto.js
+ M server/src/modules/orders/dto/diagnose-order.dto.js
+ M server/src/modules/orders/orders.controller.js
+ M server/src/modules/orders/orders.service.js
+ M server/src/modules/services/services.service.js
+ M server/src/modules/workers/face/face-core.service.js
+ M worker-app/__tests__/apiClient.test.js
+ M worker-app/__tests__/faceCoreFlow.test.js
+ M worker-app/__tests__/faceScreen.test.js
+ M worker-app/__tests__/workerActiveOrder.test.js
+ M worker-app/app/(worker)/(tabs)/index.jsx
+ M worker-app/src/features/face-verification/hooks/useFaceVerification.js
+ M worker-app/src/features/face-verification/services/proof.js
+ M worker-app/src/services/api/apiClient.js
+?? --help
+?? ai-service/eval/test_colab_resume.py
+?? ai-service/eval/test_detection_data.py
+?? ai-service/eval/test_detection_download.py
+?? ai-service/eval/test_detection_metrics.py
+?? ai-service/eval/test_detection_recovery.py
+?? ai-service/eval/test_detector_runtime.py
+?? ai-service/eval/test_fresh_disclosure.py
+?? ai-service/eval/test_gpu_intake.py
+?? ai-service/eval/test_holdout_quality.py
+?? ai-service/eval/test_multiclass_pipeline.py
+?? ai-service/eval/test_object_recognition.py
+?? ai-service/eval/test_research_usage.py
+?? ai-service/eval/test_v2_acceptance.py
+?? ai-service/eval/test_v2_business_quality.py
+?? ai-service/eval/test_v2_continuation.py
+?? ai-service/eval/verify_colab_handover.py
+?? ai-service/recommendation/default-prompt-revisions.json
+?? ai-service/recommendation/detector/
+?? ai-service/recommendation/object_prompts.py
+?? ai-service/recommendation/scan_images.py
+?? ai-service/training/detection/
+?? catalog-snapshot.json
+?? client/src/pages/ai01-review/components/ObjectRecognitionPanel.jsx
+?? client/src/pages/ai01-review/components/ObjectRecognitionPanel.test.jsx
+?? customer-app/__tests__/objectRecognitionFlow.test.jsx
+?? customer-app/__tests__/orderReview.test.js
+?? customer-app/src/components/diagnosis/DetectionPreview.jsx
+?? customer-app/src/components/diagnosis/DetectionPreview.test.jsx
+?? customer-app/src/features/orders/components/OrderReviewCard.jsx
+?? docs/ai-object-detection-implementation/
+?? docs/ai-object-recognition/
+?? docs/ai-training-discovery/
+?? docs/audit/
+?? scripts/audit-object-category-data.py
+?? scripts/benchmark-object-http.py
+?? scripts/benchmark-object-recognition.py
+?? scripts/measure-object-runtime.py
+?? scripts/prepare-object-prompts.py
+?? scripts/summarize-object-benchmarks.py
+?? server/scripts/snapshot-detector-catalog.cjs
+?? server/src/modules/orders/diagnosis/detector-result.js
+?? server/src/modules/orders/diagnosis/detector-result.spec.js
+?? server/src/modules/orders/diagnosis/service-pricing.js
+?? server/src/modules/orders/worker-offers.js
+?? server/src/modules/orders/worker-offers.spec.js
+?? server/src/modules/services/catalog-read.js
+?? server/src/modules/services/catalog-validation.js
+?? worker-app/__tests__/serverClock.test.js
+?? worker-app/__tests__/workerOfferRecovery.test.js
+?? worker-app/src/features/orders/hooks/useWorkerOfferRecovery.js
+?? worker-app/src/utils/serverClock.js
