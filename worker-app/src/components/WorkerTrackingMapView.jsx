@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../theme/tokens';
 /**
  * @file WorkerTrackingMapView.jsx
  * @description Component hien thi ban do Leaflet truc tiep tren WebView cho khach hang.
@@ -51,13 +52,13 @@ export default function WorkerTrackingMapView({
 const styles = StyleSheet.create({
   container: {
     height: 220,
-    borderRadius: 16,
+    borderRadius: radius.card,
     overflow: 'hidden',
     position: 'relative',
     backgroundColor: '#E2E8F0',
     borderWidth: 1,
     borderColor: '#CBD5E1',
-    marginVertical: 12,
+    marginVertical: spacing.md,
   },
   map: { flex: 1 },
   floatingEtaBadge: {
@@ -66,18 +67,18 @@ const styles = StyleSheet.create({
     left: 12,
     right: 12,
     backgroundColor: 'rgba(255, 255, 255, 0.95)',
-    borderRadius: 12,
-    paddingVertical: 8,
-    paddingHorizontal: 12,
+    borderRadius: radius.control,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.md,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: spacing.sm,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
     shadowRadius: 4,
     elevation: 3,
   },
-  etaText: { fontSize: 12.5, fontWeight: '700', color: '#0F172A' },
+  etaText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0F172A' },
 });
 

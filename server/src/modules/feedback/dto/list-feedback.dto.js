@@ -21,6 +21,16 @@ export class ListFeedbackDto {
   @IsString()
   search;
 
+  @Transform(emptyToUndefined)
+  @IsOptional()
+  @IsString()
+  dateFrom;
+
+  @Transform(emptyToUndefined)
+  @IsOptional()
+  @IsString()
+  dateTo;
+
   @Type(() => Number)
   @IsOptional()
   @IsInt()

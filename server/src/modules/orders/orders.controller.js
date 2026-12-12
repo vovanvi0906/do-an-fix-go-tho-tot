@@ -201,12 +201,12 @@ export class OrdersController {
   }
 
   /**
-   * 5. PATCH /orders/:id/cancel: Khách huỷ đơn, kiểm tra rule phí huỷ theo status hiện tại
+   * 5. PATCH /orders/:id/cancel: Khách hoặc thợ được gán hủy đơn, kiểm tra phí theo trạng thái hiện tại
    */
   @Patch(':id/cancel')
   @ApiOperation({
     summary:
-      'Hủy đơn hàng (Trước MATCHED: Miễn phí; Từ MATCHED trở đi: Áp phí hủy 20%)',
+      'Khách hàng hoặc thợ hủy đơn (Trước MATCHED: miễn phí; sau khi nhận: phí hủy 20%; chỉ các trạng thái cho phép hủy)',
   })
   @ApiParam({ name: 'id', description: 'Order UUID' })
   @ApiBody({ type: CancelOrderDto })
@@ -225,6 +225,7 @@ export class OrdersController {
       req.user.userId,
       req.user.role,
       cancelDto?.reason || 'Hủy theo yêu cầu',
+      cancelDto?.expectedCancellationFee,
     );
   }
 

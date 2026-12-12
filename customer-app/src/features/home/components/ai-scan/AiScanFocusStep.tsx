@@ -1,6 +1,8 @@
+import { componentSize, radius, spacing, typography } from '../../../../theme/tokens';
 import React from 'react';
 import { Image, Pressable, StyleSheet, Text, View } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import AiScanButton from '../AiScanButton';
 import { Ionicons } from '@expo/vector-icons';
 import type { FocusBox } from '../../../../services/api/aiService';
 import { useAppTheme } from '../../../../theme';
@@ -23,6 +25,7 @@ const HANDLE_SIZE = 40;
 export function AiScanFocusStep({ imageUri, onConfirmFocus, onRetake }: AiScanFocusStepProps) {
   const { colors } = useAppTheme();
   const f = useFocusFrame();
+  const insets = useSafeAreaInsets();
   const { width: cw, height: ch } = f.container;
   const { left, top, width: fw, height: fh } = f.focusPx;
   const rightW = Math.max(0, cw - left - fw);
@@ -37,14 +40,24 @@ export function AiScanFocusStep({ imageUri, onConfirmFocus, onRetake }: AiScanFo
   ];
 
   return (
-    <View nativeID="modal-ai-focus-body" style={s.body}>
+    <View nativeID="modal-ai-focus-body" style={[s.body, { paddingBottom: Math.max(insets.bottom, spacing.lg) }]}>
+      <View style={s.introRow}>
+        <View style={{ flex: 1, gap: 3 }}>
+          <Text style={[s.eyebrow, { color: colors.brand }]}>02 / CĂN CHỈNH ẢNH</Text>
+          <Text accessibilityRole="header" style={[s.title, { color: colors.text }]}>Giữ trọn thiết bị trong khung</Text>
+        </View>
+        <Pressable nativeID="btn-focus-retake" accessibilityRole="button" onPress={onRetake} style={[s.retakeBtn, { backgroundColor: colors.brandTint, borderColor: colors.border }]}>
+          <Ionicons name="camera-reverse-outline" size={18} color={colors.brand} />
+          <Text style={[s.retakeText, { color: colors.brand }]}>Chọn lại</Text>
+        </Pressable>
+      </View>
       <View style={[s.canvas, { borderColor: colors.border }]} onLayout={f.onLayoutContainer}>
         {imageUri ? (
           <Image
             accessibilityLabel="Ảnh cần chọn vùng focus"
             source={{ uri: imageUri }}
             resizeMode="contain"
-            style={StyleSheet.absoluteFill}
+            style={{ ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' }}
             onLoad={(e) => f.onImageLoad(e.nativeEvent.source?.width || 0, e.nativeEvent.source?.height || 0)}
           />
         ) : null}
@@ -63,7 +76,7 @@ export function AiScanFocusStep({ imageUri, onConfirmFocus, onRetake }: AiScanFo
           <View style={[s.bracket, s.bTR]} />
           <View style={[s.bracket, s.bBL]} />
           <View style={[s.bracket, s.bBR]} />
-          <View style={s.centerDot} />
+          <View pointerEvents="none" style={s.centerDot}><View style={s.centerCore} /></View>
         </View>
 
         {corners.map((c) => (
@@ -81,7 +94,7 @@ export function AiScanFocusStep({ imageUri, onConfirmFocus, onRetake }: AiScanFo
 
         <View pointerEvents="none" style={s.hudBadge}>
           <Ionicons name="move-outline" size={13} color="#38BDF8" />
-          <Text style={s.hudText}>Kéo khung để di chuyển • Kéo 4 góc để đổi cỡ</Text>
+          <Text style={s.hudText}>Kéo để di chuyển · Kéo góc để đổi cỡ</Text>
         </View>
       </View>
 
@@ -89,33 +102,31 @@ export function AiScanFocusStep({ imageUri, onConfirmFocus, onRetake }: AiScanFo
         {PRESETS.map((p) => {
           const active = f.activePreset === p.key;
           return (
-            <Pressable key={p.key} accessibilityRole="button" onPress={() => f.applyPreset(p.key)} style={[s.presetChip, { backgroundColor: active ? colors.primaryLight : colors.surfaceMuted, borderColor: active ? colors.primary : colors.border }]}>
+            <Pressable key={p.key} accessibilityRole="button" accessibilityState={{ selected: active }} onPress={() => f.applyPreset(p.key)} style={[s.presetChip, { backgroundColor: active ? colors.primaryLight : colors.surfaceMuted, borderColor: active ? colors.primary : colors.border }]}>
+              <Ionicons name={p.key === 'close' ? 'expand-outline' : p.key === 'full' ? 'image-outline' : 'scan-outline'} size={16} color={active ? colors.brand : colors.textMuted} />
               <Text style={[s.presetText, { color: active ? colors.primary : colors.textSub }]}>{p.label}</Text>
             </Pressable>
           );
         })}
       </View>
 
-      <View style={s.footerRow}>
-        <Pressable nativeID="btn-focus-retake" accessibilityRole="button" onPress={onRetake} style={[s.retakeBtn, { backgroundColor: colors.surfaceMuted, borderColor: colors.border }]}>
-          <Ionicons name="camera-reverse-outline" size={17} color={colors.textDark} />
-          <Text style={[s.retakeText, { color: colors.textDark }]}>Chọn lại</Text>
-        </Pressable>
-        <Pressable nativeID="btn-scan-focused-region" accessible accessibilityRole="button" accessibilityLabel="Cắt ảnh và quét vùng đã chọn" onPress={() => onConfirmFocus(f.box, f.imgSize)} style={({ pressed }) => [s.scanWrap, pressed && { opacity: 0.88 }]}>
-          <LinearGradient colors={['#0EA5E9', '#0284C7']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.scanBtn}>
-            <Ionicons name="crop" size={18} color="#FFFFFF" />
-            <Text style={s.scanText}>Cắt ảnh & Quét AI</Text>
-          </LinearGradient>
-        </Pressable>
+      <Text style={[s.hint, { color: colors.textMuted }]}>Chọn vùng ảnh rõ một thiết bị để nhận gợi ý phù hợp hơn.</Text>
+      <View>
+        <AiScanButton active label="Cắt ảnh & Quét AI" iconName="scan-outline" nativeID="btn-scan-focused-region"
+          accessibilityLabel="Cắt ảnh và quét vùng đã chọn" onPress={() => onConfirmFocus(f.box, f.imgSize)} />
       </View>
     </View>
   );
 }
 
 const s = StyleSheet.create({
-  body: { flex: 1, paddingHorizontal: 14, paddingTop: 12, paddingBottom: 16, gap: 10 },
-  canvas: { flex: 1, minHeight: 340, borderRadius: 18, overflow: 'hidden', backgroundColor: '#050B14', borderWidth: 1, position: 'relative' },
-  mask: { position: 'absolute', backgroundColor: 'rgba(3,7,18,0.82)' },
+  body: { flex: 1, paddingHorizontal: spacing.md, paddingTop: spacing.md, paddingBottom: spacing.lg, gap: spacing.sm },
+  introRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingBottom: spacing.xs },
+  eyebrow: { fontSize: 9, fontWeight: '700', letterSpacing: 1.5 },
+  title: { fontSize: 16, lineHeight: 23, fontWeight: '700' },
+  hint: { ...typography.caption, textAlign: 'center', paddingBottom: spacing.xs },
+  canvas: { flex: 1, minHeight: 160, borderRadius: 20, overflow: 'hidden', backgroundColor: '#050B14', borderWidth: 1, position: 'relative' },
+  mask: { position: 'absolute', backgroundColor: 'rgba(3,7,18,0.7)' },
   focusBox: { position: 'absolute', borderWidth: 1.5, borderColor: 'rgba(56,189,248,0.9)', justifyContent: 'center', alignItems: 'center' },
   gridV: { position: 'absolute', top: 0, bottom: 0, width: 1, backgroundColor: 'rgba(255,255,255,0.22)' },
   gridH: { position: 'absolute', left: 0, right: 0, height: 1, backgroundColor: 'rgba(255,255,255,0.22)' },
@@ -124,19 +135,16 @@ const s = StyleSheet.create({
   bTR: { top: -1, right: -1, borderTopWidth: 3.5, borderRightWidth: 3.5 },
   bBL: { bottom: -1, left: -1, borderBottomWidth: 3.5, borderLeftWidth: 3.5 },
   bBR: { bottom: -1, right: -1, borderBottomWidth: 3.5, borderRightWidth: 3.5 },
-  centerDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: 'rgba(56,189,248,0.85)', borderWidth: 1, borderColor: '#FFFFFF' },
+  centerDot: { width: 28, height: 28, borderRadius: 14, borderWidth: 1, borderColor: 'rgba(165,243,252,0.7)', alignItems: 'center', justifyContent: 'center' },
+  centerCore: { width: 4, height: 4, borderRadius: 2, backgroundColor: '#CFFAFE' },
   cornerTouch: { position: 'absolute', width: HANDLE_SIZE, height: HANDLE_SIZE, alignItems: 'center', justifyContent: 'center', zIndex: 20 },
-  cornerKnob: { width: 18, height: 18, borderRadius: 9, backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: '#38BDF8', shadowColor: '#000', shadowOpacity: 0.3, shadowRadius: 3, elevation: 4 },
-  cornerKnobPrimary: { width: 26, height: 26, borderRadius: 13, backgroundColor: '#38BDF8', borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center' },
-  hudBadge: { position: 'absolute', top: 10, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 11, paddingVertical: 5, borderRadius: 999, backgroundColor: 'rgba(5,11,20,0.78)', borderWidth: 1, borderColor: 'rgba(56,189,248,0.35)' },
-  hudText: { fontSize: 11, fontWeight: '600', color: '#E0F2FE' },
-  presetRow: { flexDirection: 'row', gap: 8 },
-  presetChip: { flex: 1, paddingVertical: 9, borderRadius: 12, borderWidth: 1, alignItems: 'center' },
-  presetText: { fontSize: 12.5, fontWeight: '700' },
-  footerRow: { flexDirection: 'row', gap: 10 },
-  retakeBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingHorizontal: 14, minHeight: 48, borderRadius: 14, borderWidth: 1 },
-  retakeText: { fontSize: 13.5, fontWeight: '700' },
-  scanWrap: { flex: 1, borderRadius: 14, overflow: 'hidden' },
-  scanBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, borderRadius: 14 },
-  scanText: { fontSize: 14.5, fontWeight: '700', color: '#FFFFFF' },
+  cornerKnob: { width: 18, height: 18, borderRadius: radius.control, backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: '#38BDF8', shadowColor: '#000', shadowOpacity: 0.3, shadowRadius: 3, elevation: 4 },
+  cornerKnobPrimary: { width: 26, height: 26, borderRadius: radius.control, backgroundColor: '#38BDF8', borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center' },
+  hudBadge: { position: 'absolute', top: 10, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: spacing.xs, paddingHorizontal: spacing.md, paddingVertical: spacing.xs, borderRadius: radius.pill, backgroundColor: 'rgba(5,11,20,0.78)', borderWidth: 1, borderColor: 'rgba(56,189,248,0.35)' },
+  hudText: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#E0F2FE' },
+  presetRow: { flexDirection: 'row', gap: spacing.sm },
+  presetChip: { flex: 1, minHeight: 48, gap: 6, flexDirection: 'row', justifyContent: 'center', paddingVertical: spacing.sm, borderRadius: radius.control, borderWidth: 1, alignItems: 'center' },
+  presetText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  retakeBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.xs, paddingHorizontal: spacing.md, minHeight: componentSize.touch, borderRadius: radius.control, borderWidth: 1 },
+  retakeText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

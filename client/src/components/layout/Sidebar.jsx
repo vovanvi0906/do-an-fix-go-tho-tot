@@ -1,168 +1,128 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
-import {
-  Sparkles,
-  X,
-  LogOut,
-} from 'lucide-react';
-import { adminMenuConfig, aiMenuConfig } from '../../routers/menuConfig';
+import { Sparkles, X, LogOut, ChevronDown, ChevronRight, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
+import { adminMenuGroups } from '../../routers/menuConfig';
 import { useAuth } from '../../store/authStore';
+import { useSidebarBadges } from '../../hooks/useSidebarBadges';
+import { useAdminNotifications } from '../../features/admin-notifications/AdminNotificationsProvider';
 
-/**
- * Enterprise SaaS Sidebar Navigation (Linear / Vercel Style)
- * - Tương thích hoàn hảo cả Light Theme và Dark Theme (khắc phục lỗi sidebar bị đen ở nền sáng)
- * - Nền thích ứng: bg-white dark:bg-[#0b0f19]
- * - Viền siêu mỏng chuẩn Linear: border-r border-slate-200/80 dark:border-slate-800/70
- * - Active state tinh tế: Blue pill + vertical accent indicator
- * - Chuẩn 8pt Grid System (py-4 px-3 space-y-1.5)
- */
+const readPref = (key, fallback) => {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch {
+    return fallback;
+  }
+};
+
 export default function Sidebar({ isSidebarOpen, setIsSidebarOpen }) {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
-  const location = useLocation();
+  const { pathname } = useLocation();
+  const { badges } = useSidebarBadges();
+  const { bySection, seen } = useAdminNotifications();
 
-  const handleLogout = () => {
-    logout();
-    navigate('/login');
+  const [collapsed, setCollapsed] = useState(() => readPref('fixgo_sidebar_collapsed', false));
+  const [openGroups, setOpenGroups] = useState(() =>
+    readPref('fixgo_sidebar_groups', { overview: true, 'users-partners': true, services: true, operations: true, finance: true, system: true })
+  );
+
+  const toggleCollapsed = () => {
+    const next = !collapsed;
+    setCollapsed(next);
+    try { localStorage.setItem('fixgo_sidebar_collapsed', JSON.stringify(next)); } catch {}
   };
 
-  const handleMouseMove = (e) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    e.currentTarget.style.setProperty('--mouse-x', `${x}px`);
-    e.currentTarget.style.setProperty('--mouse-y', `${y}px`);
+  const toggleGroup = (id) => {
+    const next = { ...openGroups, [id]: !openGroups[id] };
+    setOpenGroups(next);
+    try { localStorage.setItem('fixgo_sidebar_groups', JSON.stringify(next)); } catch {}
   };
 
   return (
     <>
-      {/* Mobile Backdrop */}
       {isSidebarOpen && (
-        <div
-          onClick={() => setIsSidebarOpen(false)}
-          className="fixed inset-0 bg-black/60 backdrop-blur-xs z-40 lg:hidden transition-opacity animate-in fade-in duration-200"
-        />
+        <div onClick={() => setIsSidebarOpen(false)} className="fixed inset-0 bg-black/60 backdrop-blur-xs z-40 lg:hidden" />
       )}
-
-      {/* Main Sidebar Aside */}
-      <aside
-        className={`fixed inset-y-0 left-0 z-50 w-[260px] h-full bg-white dark:bg-[#0b0f19] border-r border-slate-200/80 dark:border-slate-800/70 flex flex-col shrink-0 shadow-xl lg:shadow-none transition-all duration-300 ease-in-out lg:relative lg:translate-x-0 select-none ${
-          isSidebarOpen ? 'translate-x-0' : '-translate-x-full'
-        }`}
-      >
-        {/* ========================================= */}
-        {/* 1. HEADER SIDEBAR: LOGO & BRAND */}
-        {/* ========================================= */}
-        <div className="h-16 px-5 flex items-center justify-between border-b border-slate-200/80 dark:border-slate-800/60 shrink-0">
-          <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-blue-500 flex items-center justify-center text-white shadow-sm shadow-blue-500/20 shrink-0">
-              <Sparkles className="w-5 h-5" />
+      <aside className={`fixed inset-y-0 left-0 z-50 h-full bg-white dark:bg-[#0b0f19] border-r border-slate-200/80 dark:border-slate-800/70 flex flex-col shrink-0 transition-all duration-200 lg:relative lg:translate-x-0 select-none ${collapsed ? 'lg:w-[74px] w-[260px]' : 'w-[264px]'} ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full'}`}>
+        <div className="h-14 px-3.5 flex items-center justify-between border-b border-slate-200/80 dark:border-slate-800/60 shrink-0">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white shrink-0">
+              <Sparkles className="w-4 h-4" />
             </div>
-            <div>
-              <div className="flex items-center gap-1.5">
-                <span className="text-base font-extrabold text-slate-900 dark:text-white tracking-tight leading-none">
-                  FixGo
-                </span>
-                <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-blue-500/10 text-blue-600 dark:bg-blue-500/15 dark:text-blue-400 border border-blue-500/25">
-                  PRO
-                </span>
+            {!collapsed && (
+              <div className="min-w-0">
+                <div className="flex items-center gap-1.5">
+                  <span className="text-sm font-extrabold text-slate-900 dark:text-white tracking-tight">FixGo</span>
+                  <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">MANAGER</span>
+                </div>
+                <span className="text-[10px] text-slate-400 block truncate">Quản Trị Hệ Thống</span>
               </div>
-              <span className="text-[10.5px] font-medium text-slate-500 dark:text-slate-400 block mt-0.5">
-                Hệ Thống Dịch Vụ
-              </span>
-            </div>
+            )}
           </div>
-
-          {/* Close button for Mobile/Tablet */}
-          <button
-            type="button"
-            onClick={() => setIsSidebarOpen(false)}
-            className="lg:hidden p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-            title="Đóng Menu"
-          >
-            <X className="w-5 h-5" />
+          <button type="button" onClick={toggleCollapsed} title={collapsed ? 'Mở rộng sidebar' : 'Thu gọn sidebar'} className="hidden lg:inline-flex p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+            {collapsed ? <PanelLeftOpen className="w-4 h-4" /> : <PanelLeftClose className="w-4 h-4" />}
+          </button>
+          <button type="button" onClick={() => setIsSidebarOpen(false)} title="Đóng Menu" className="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+            <X className="w-4 h-4" />
           </button>
         </div>
 
-        {/* ========================================= */}
-        {/* 2. MENU NAVIGATION (8PT GRID SYSTEM) */}
-        {/* ========================================= */}
-        <div className="flex-1 overflow-y-auto py-4 px-3 space-y-1.5 no-scrollbar">
-          {/* Group Label */}
-          <div className="text-[10px] uppercase tracking-wider text-slate-400 dark:text-slate-500 font-bold px-3 mb-2">
-            Menu Chức Năng
-          </div>
-
-          {[...adminMenuConfig, ...aiMenuConfig].map((item) => {
-            const Icon = item.icon;
-            const isActive =
-              item.path === '/admin/dashboard'
-                ? location.pathname === '/admin/dashboard'
-                : location.pathname.startsWith(item.path);
-
+        <nav aria-label="Menu quản trị" className="flex-1 overflow-y-auto py-3 px-2.5 space-y-3 no-scrollbar">
+          {adminMenuGroups.map((group) => {
+            const expanded = collapsed || openGroups[group.id] !== false;
             return (
-              <React.Fragment key={item.id}>
-
-              <NavLink
-                key={item.id}
-                to={item.path}
-                onMouseMove={handleMouseMove}
-                onClick={() => setIsSidebarOpen(false)}
-                className={`relative flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs transition-all duration-200 ease-in-out group spotlight-item ${
-                  isActive
-                    ? 'bg-blue-50/90 dark:bg-slate-800/90 text-blue-700 dark:text-white font-bold shadow-2xs border border-blue-200/50 dark:border-transparent'
-                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100/80 dark:hover:bg-slate-800/40 font-medium'
-                }`}
-              >
-                {/* Active Indicator Bar (Vertical accent pill on active state) */}
-                {isActive ? (
-                  <span className="w-1 h-5 bg-blue-600 dark:bg-blue-500 rounded-full shrink-0 shadow-xs shadow-blue-500/50" />
-                ) : (
-                  <span className="w-1 h-5 opacity-0 shrink-0" />
+              <div key={group.id} className="space-y-1">
+                {!collapsed && (
+                  <button type="button" onClick={() => toggleGroup(group.id)} className="w-full flex items-center justify-between px-2.5 py-1 text-[10px] font-bold tracking-wider uppercase text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 cursor-pointer">
+                    <span className="flex items-center gap-2">{group.title}{!expanded && group.items.some(item => bySection[item.id] > 0) && <span aria-label="Có thay đổi chưa xem" className="w-1.5 h-1.5 bg-rose-500 rounded-full" />}</span>
+                    {expanded ? <ChevronDown className="w-3 h-3" /> : <ChevronRight className="w-3 h-3" />}
+                  </button>
                 )}
-
-                {/* Menu Item Icon */}
-                <Icon
-                  className={`w-4 h-4 shrink-0 transition-colors duration-200 ${
-                    isActive
-                      ? 'text-blue-600 dark:text-blue-400'
-                      : 'text-slate-400 dark:text-slate-500 group-hover:text-slate-700 dark:group-hover:text-slate-300'
-                  }`}
-                />
-
-                {/* Title */}
-                <span className="flex-1 tracking-tight whitespace-normal">{item.title}</span>
-              </NavLink>
-              </React.Fragment>
+                {expanded && group.items.map((item) => {
+                  const Icon = item.icon;
+                  const active = item.path === '/admin/dashboard' ? pathname === '/admin/dashboard' : pathname.startsWith(item.path);
+                  const count = item.badgeKey ? Number(badges[item.badgeKey] || 0) : 0;
+                  const unread = Number(bySection[item.id] || 0);
+                  return (
+                    <NavLink
+                      key={item.id}
+                      to={item.path}
+                      title={unread > 0 ? `${item.title}: ${unread} thay đổi chưa xem` : collapsed ? item.title : undefined}
+                      onClick={() => { setIsSidebarOpen(false); if (unread) void seen(item.id); }}
+                      className={`relative flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs transition-colors ${active ? 'bg-blue-50 dark:bg-slate-800/90 text-blue-700 dark:text-white font-bold border border-blue-200/60 dark:border-slate-700/60' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100/80 dark:hover:bg-slate-800/40 font-medium'} ${collapsed ? 'justify-center' : ''}`}
+                    >
+                      <Icon className={`w-4 h-4 shrink-0 ${active ? 'text-blue-600 dark:text-blue-400' : 'text-slate-400 dark:text-slate-500'}`} />
+                      {!collapsed && <span className="flex-1 truncate">{item.title}</span>}
+                      {!collapsed && unread > 0 && <span role="status" aria-label={`${item.title} có thay đổi chưa xem`} className="w-2 h-2 rounded-full bg-rose-500 shrink-0 ring-2 ring-rose-500/15" />}
+                      {!collapsed && count > 0 && (
+                        <span title={`${count} mục chờ xử lý`} className="px-1.5 py-0.5 min-w-[20px] text-center rounded-full text-[10px] font-bold bg-rose-500/15 text-rose-600 dark:text-rose-400 font-mono">
+                          {count > 99 ? '99+' : count}
+                        </span>
+                      )}
+                      {collapsed && (count > 0 || unread > 0) && <span role="status" aria-label={`${item.title} có cập nhật`} className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-rose-500" />}
+                    </NavLink>
+                  );
+                })}
+              </div>
             );
           })}
-        </div>
+        </nav>
 
-        {/* ========================================= */}
-        {/* 3. USER PROFILE MINI FOOTER */}
-        {/* ========================================= */}
-        <div className="p-3 border-t border-slate-200/80 dark:border-slate-800/60 bg-slate-50/50 dark:bg-[#090d16] shrink-0">
-          <div className="p-2 rounded-xl bg-white dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between shadow-2xs">
-            <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-600 to-indigo-600 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">
-                {user?.fullName ? user.fullName.charAt(0).toUpperCase() : 'A'}
+        <div className="p-2.5 border-t border-slate-200/80 dark:border-slate-800/60 bg-slate-50/50 dark:bg-[#090d16] shrink-0">
+          <div className={`p-2 rounded-xl bg-white dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 flex items-center ${collapsed ? 'justify-center' : 'justify-between gap-2'}`}>
+            {!collapsed && (
+              <div className="flex items-center gap-2 min-w-0">
+                <div className="w-7 h-7 rounded-lg bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0">
+                  {(user?.fullName || user?.name || 'A').charAt(0).toUpperCase()}
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs font-bold text-slate-900 dark:text-white truncate">{user?.fullName || user?.name || 'Quản trị viên'}</p>
+                  <p className="text-[10px] text-slate-500 truncate">{user?.email || 'admin@fixgo.vn'}</p>
+                </div>
               </div>
-              <div className="min-w-0">
-                <p className="text-xs font-bold text-slate-900 dark:text-white truncate">
-                  {user?.fullName || 'Quản trị viên'}
-                </p>
-                <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
-                  {user?.email || 'admin@fixgo.vn'}
-                </p>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              onClick={handleLogout}
-              className="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors cursor-pointer"
-              title="Đăng xuất khỏi hệ thống"
-            >
+            )}
+            <button type="button" onClick={() => { logout(); navigate('/login'); }} title="Đăng xuất" className="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 cursor-pointer shrink-0">
               <LogOut className="w-4 h-4" />
             </button>
           </div>

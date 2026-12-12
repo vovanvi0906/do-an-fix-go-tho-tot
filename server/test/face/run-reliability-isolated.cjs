@@ -45,6 +45,12 @@ try {
   sql(readFileSync(join(root, 'prisma/migrations/20261206000000_supervised_face_enrollment/migration.sql'), 'utf8'));
   sql('DROP TABLE biometric_enrollment_evidence;'); // Recreate through the actual additive migration.
   sql(readFileSync(join(root, 'prisma/migrations/20261209000000_remote_face_review/migration.sql'), 'utf8'));
+  sql('DROP TABLE worker_notifications; ALTER TABLE worker_profiles DROP COLUMN "approvalRejectionReason";');
+  sql(`INSERT INTO users(id,role,status,"updatedAt") VALUES('inbox-backfill-user','WORKER','ACTIVE',now());
+    INSERT INTO worker_profiles(id,"userId","approvalStatus","updatedAt") VALUES('inbox-backfill-worker','inbox-backfill-user','APPROVED',now());`);
+  sql(readFileSync(join(root, 'prisma/migrations/20261209010000_worker_notifications/migration.sql'), 'utf8'));
+  sql(readFileSync(join(root, 'prisma/migrations/20261209020000_worker_payment_notifications/migration.sql'), 'utf8'));
+  if (!sql(`SELECT type FROM worker_notifications WHERE "workerId"='inbox-backfill-worker';`).includes('PROFILE_STATUS_SYNC')) throw new Error('INBOX_BACKFILL_MISSING');
   run(process.execPath, ['node_modules/prisma/build/index.js', 'migrate', 'diff', '--from-url', url, '--to-schema-datamodel', 'prisma/schema.prisma', '--script', '--exit-code'], { env });
   const triggers = sql("SELECT tgname FROM pg_trigger WHERE NOT tgisinternal AND tgname LIKE 'biometric_%';");
   for (const name of ['biometric_template_immutable', 'biometric_review_authority', 'biometric_template_authority', 'biometric_session_immutable', 'biometric_proof_guard', 'biometric_state_monotonic', 'biometric_session_authority', 'biometric_supervised_proof']) {

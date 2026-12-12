@@ -22,14 +22,14 @@ export default function FeedbackStatsBar({ stats, active, onSelect }) {
             className={`text-left p-3 rounded-xl border transition-all cursor-pointer ${
               selected
                 ? 'border-blue-500/60 bg-blue-50/80 dark:bg-blue-500/10'
-                : 'border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827]'
+                : "border-border dark:border-border bg-surface dark:bg-[#111827]"
             }`}
           >
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">{item.label}</span>
-              <Icon className="w-4 h-4 text-slate-400" />
+              <span className="text-caption font-medium text-text-secondary dark:text-text-secondary">{item.label}</span>
+              <Icon className="w-4 h-4 text-text-muted" />
             </div>
-            <div className="mt-1 text-2xl font-bold text-slate-900 dark:text-white tabular-nums">
+            <div className="mt-1 text-2xl font-bold text-text dark:text-white tabular-nums">
               {stats?.[item.statKey] ?? 0}
             </div>
           </button>

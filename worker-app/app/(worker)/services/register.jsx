@@ -1,3 +1,4 @@
+import { spacing, typography } from '../../../src/theme/tokens';
 import React, { useCallback, useState } from 'react';
 import { View, Text } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -32,8 +33,8 @@ export default function ServiceRegistrationScreen() {
   }, [r.reload]);
   const chips = [{ key: null, label: 'Tất cả' }, ...r.categories.map((c) => ({ key: c.id, label: c.name }))];
   const footer = r.canRequest ? (
-    <View style={{ gap: 8 }}>
-      <Text nativeID="service-selected-summary" style={{ fontSize: 13, color: C.muted, textAlign: 'center' }}>
+    <View style={{ gap: spacing.sm }}>
+      <Text nativeID="service-selected-summary" style={{ fontSize: typography.caption.fontSize, color: C.muted, textAlign: 'center' }}>
         {r.selected.length ? `Đã chọn ${r.selected.length} dịch vụ` : 'Chọn ít nhất 1 dịch vụ để gửi đăng ký'}
       </Text>
       <WorkerUI.Button disabled={!r.selected.length || r.submitting} onPress={r.submit}>
@@ -51,8 +52,8 @@ export default function ServiceRegistrationScreen() {
         <>
           <ServiceSearchInput value={r.query} onChange={r.setQuery} />
           <ChipBar items={chips} value={r.categoryId} onChange={r.setCategoryId} idPrefix="service-category" />
-          <Text style={{ fontSize: 13, color: C.muted }}>Dịch vụ mới cần quản trị viên duyệt trước khi bạn nhận việc. Dịch vụ đang hoạt động hoặc chờ duyệt không thể chọn lại.</Text>
-          {r.submitError ? <Text accessibilityRole="alert" style={{ fontSize: 14, color: C.error }}>{r.submitError}</Text> : null}
+          <Text style={{ fontSize: typography.caption.fontSize, color: C.muted }}>Dịch vụ mới cần quản trị viên duyệt trước khi bạn nhận việc. Dịch vụ đang hoạt động hoặc chờ duyệt không thể chọn lại.</Text>
+          {r.submitError ? <Text accessibilityRole="alert" style={{ fontSize: typography.caption.fontSize, color: C.error }}>{r.submitError}</Text> : null}
           {r.visible.length ? (
             <ServiceSelector services={r.visible} selected={r.selected} onToggle={r.toggle} disabled={r.submitting}
               idPrefix="register-service" expandAll={Boolean(r.query.trim())} />

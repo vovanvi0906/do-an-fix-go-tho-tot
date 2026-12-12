@@ -40,7 +40,18 @@ it('shows completed status and hides payment wait message once customer accepts'
     images: [],
   };
   const ui = render(<WorkTimerSection order={completed} now={Date.parse('2026-12-02T07:25:00Z')} onFinish={jest.fn()} />);
-  expect(ui.getByText('ĐÃ HOÀN TẤT')).toBeTruthy();
+  expect(ui.getByText('Hoàn thành')).toBeTruthy();
   expect(ui.getByText('Khách đã nghiệm thu và đơn hàng đã hoàn tất.')).toBeTruthy();
-  expect(ui.queryByText(/CHỜ THANH TOÁN/)).toBeNull();
+  expect(ui.queryByText('Chờ thanh toán')).toBeNull();
+});
+
+it.each(['COMPLETED', 'PAID'])('lets workers return home after %s', status => {
+  const home = jest.fn();
+  const ui = render(<WorkTimerSection order={{ ...order, status }} now={Date.now()} onGoHome={home} />);
+  fireEvent.press(ui.getByText('Về trang chủ'));
+  expect(home).toHaveBeenCalledTimes(1);
+});
+it.each(['IN_PROGRESS', 'AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT'])('hides the completion home action during %s', status => {
+  const ui = render(<WorkTimerSection order={{ ...order, status }} now={Date.now()} onGoHome={jest.fn()} />);
+  expect(ui.queryByText('Về trang chủ')).toBeNull();
 });

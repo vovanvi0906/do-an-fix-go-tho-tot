@@ -1,3 +1,6 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
+import { EVIDENCE_JPEG_QUALITY } from '../evidencePhotoSettings';
+import { cropEvidencePhoto } from '../cropEvidencePhoto';
 import { EvidenceCameraModal } from './EvidenceCameraModal';
 import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef, useState } from 'react';
@@ -23,6 +26,7 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
   const [reviewing, setReviewing] = useState(false);
   const [visible, setVisible] = useState(false), [ready, setReady] = useState(false);
   const [uri, setUri] = useState(captureDraft.uri), [busy, setBusy] = useState(false);
+  const [busyLabel, setBusyLabel] = useState('');
   const [error, setError] = useState(captureDraft.error || '');
   useEffect(() => {
     alive.current = true;
@@ -42,29 +46,42 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
     const attempt = generation.current;
     lock.current = true; setBusy(true); setError(''); captureDraft.error = '';
     try {
-      const photo = await camera.current.takePictureAsync({ quality: .85, skipProcessing: false });
+      const photo = await camera.current.takePictureAsync({ quality: EVIDENCE_JPEG_QUALITY, skipProcessing: false });
       if (!alive.current || attempt !== generation.current || !allowed.current) {
         await deleteCaptureFile(photo?.uri); return;
       }
       if (!photo?.uri) throw new Error('CAMERA_CAPTURE_EMPTY');
       const previous = captureDraft.uri;
-      captureDraft.uri = photo.uri; captureDraft.url = null;
+      captureDraft.uri = photo.uri; captureDraft.url = null; captureDraft.focusPrepared = false;
       setUri(photo.uri); setReviewing(true); setReady(false);
       void deleteCaptureFile(previous);
     } catch (_) {
       if (alive.current && attempt === generation.current) {
         captureDraft.error = 'Chưa chụp được ảnh BEFORE. Vui lòng thử lại.'; setError(captureDraft.error);
       }
-    } finally { lock.current = false; if (alive.current) setBusy(false); }
+    } finally { lock.current = false; if (alive.current) { setBusy(false); setBusyLabel(''); } }
   };
-  const save = async () => {
+  const save = async (selection = null) => {
     if (lock.current || !allowed.current || !captureDraft.uri) return;
     const attempt = generation.current;
     lock.current = true; setBusy(true); setError(''); captureDraft.error = '';
     const controller = new AbortController(); request.current = controller;
     const isCurrent = () => alive.current && attempt === generation.current && !controller.signal.aborted;
     try {
+      if (selection?.box && !captureDraft.focusPrepared) {
+        const previous = captureDraft.uri;
+        setBusyLabel('Đang căn chỉnh ảnh…');
+        const croppedUri = await cropEvidencePhoto(previous, selection);
+        if (!isCurrent() || !allowed.current) {
+          if (croppedUri !== previous) await deleteCaptureFile(croppedUri);
+          return;
+        }
+        captureDraft.uri = croppedUri; captureDraft.url = null; captureDraft.focusPrepared = true;
+        setUri(croppedUri);
+        if (croppedUri !== previous) void deleteCaptureFile(previous);
+      }
       if (!captureDraft.url) {
+        setBusyLabel('Đang tải ảnh lên…');
         const response = await orderService.uploadBeforeMedia(orderId, captureDraft.uri, controller.signal);
         if (!isCurrent()) return;
         const media = response.data || response;
@@ -72,6 +89,7 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
         captureDraft.url = media.url;
       }
       if (!isCurrent() || !allowed.current) return;
+      setBusyLabel('Đang lưu ảnh…');
       const response = await orderService.uploadImage(orderId, { type: 'BEFORE', url: captureDraft.url }, controller.signal);
       if (!isCurrent()) return;
       if (!response.success || response.image?.orderId !== orderId || response.image.type !== 'BEFORE' ||
@@ -90,7 +108,7 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
         if ([400, 401, 403, 409].includes(error.status || error.response?.status))
           onRejected?.(captureDraft.error);
       }
-    } finally { lock.current = false; if (alive.current) setBusy(false); }
+    } finally { lock.current = false; if (alive.current) { setBusy(false); setBusyLabel(''); } }
   };
   return <View style={styles.panel} nativeID="worker-before-panel">
     <Text style={styles.instruction}>{uri ? 'Kiểm tra ảnh hiện trạng trước khi bắt đầu công việc.' : 'Chụp rõ vị trí hư hỏng, đủ ánh sáng và thấy toàn bộ khu vực cần sửa.'}</Text>
@@ -105,18 +123,18 @@ export function BeforePhotoCapture({ orderId, enabled, onSaved, draft, onRejecte
       </TouchableOpacity></> : null}
     {error && !visible ? <Text accessibilityRole="alert" style={{ color: C.ink }}>{error}</Text> : null}
     <EvidenceCameraModal visible={visible && enabled} title="Ảnh trước khi làm" uri={uri} reviewing={reviewing}
-      busy={busy} ready={ready} permission={permission} askPermission={askPermission} cameraRef={camera}
+      busy={busy} busyLabel={busyLabel} ready={ready} permission={permission} askPermission={askPermission} cameraRef={camera}
       onReady={() => setReady(true)} onError={() => { setReady(false); setError('Không mở được máy ảnh. Vui lòng thử lại.'); }} error={error}
       onClose={() => setVisible(false)} onCapture={take} onRetake={() => { setReviewing(false); setReady(false); setError(''); }}
-      onConfirm={save} confirmLabel="Dùng ảnh này" />
+      onConfirm={save} focusPrepared={!!captureDraft.focusPrepared} confirmLabel="Dùng ảnh này" />
   </View>;
 }
 const createStyles = (C) => StyleSheet.create({
-  panel: { gap: 12, paddingVertical: 8 },
-  instruction: { color: C.muted, fontSize: 13, lineHeight: 20 },
-  captureButton: { minHeight: 60, padding: 16, gap: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: C.primary, borderRadius: 14 },
+  panel: { gap: spacing.md, paddingVertical: spacing.sm },
+  instruction: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  captureButton: { minHeight: 60, padding: spacing.lg, gap: spacing.sm, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', backgroundColor: C.primary, borderRadius: radius.control },
   retakeButton: { backgroundColor: C.infoBg },
-  buttonText: { flexShrink: 1, color: C.onPrimary, fontSize: 16, fontWeight: '800', textAlign: 'center' },
+  buttonText: { flexShrink: 1, color: C.onPrimary, fontSize: typography.body.fontSize, fontWeight: '700', textAlign: 'center' },
   disabled: { opacity: 0.5 },
-  preview: { width: '100%', height: 180, borderRadius: 12 },
+  preview: { width: '100%', height: 180, borderRadius: radius.control },
 });

@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useCallback, useState } from "react";
 import { View, Text, TouchableOpacity, Modal } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
@@ -49,28 +51,28 @@ export default function WorkerProfileScreen() {
     >
       <Heading title="Tài khoản" />
 
-      <Card nativeID="worker-profile-identity" style={{ gap: 14 }}>
-        <View style={{ flexDirection: "row", gap: 14, alignItems: "center" }}>
+      <Card nativeID="worker-profile-identity" style={{ gap: spacing.md }}>
+        <View style={{ flexDirection: "row", gap: spacing.md, alignItems: "center" }}>
           <View
             style={{
               width: 60,
               height: 60,
-              borderRadius: 18,
+              borderRadius: radius.card,
               backgroundColor: C.mint,
               alignItems: "center",
               justifyContent: "center",
             }}
           >
-            <Text style={{ fontSize: 24, fontWeight: "700", color: C.green }}>
+            <Text style={{ fontSize: typography.title.fontSize, fontWeight: "700", color: C.green }}>
               {name.trim().slice(0, 1)}
             </Text>
           </View>
-          <View style={{ flex: 1, gap: 4 }}>
+          <View style={{ flex: 1, gap: spacing.xs }}>
             <Text
               nativeID="worker-profile-name"
               accessibilityRole="header"
               numberOfLines={1}
-              style={[u.section, { fontSize: 19 }]}
+              style={[u.section, { fontSize: typography.section.fontSize }]}
             >
               {name}
             </Text>
@@ -83,8 +85,8 @@ export default function WorkerProfileScreen() {
             accessibilityLabel="Sửa thông tin tài khoản"
             onPress={() => router.push("/(worker)/profile/edit")}
             style={{
-              padding: 10,
-              borderRadius: 12,
+              padding: spacing.sm,
+              borderRadius: radius.control,
               backgroundColor: C.mint,
             }}
           >
@@ -100,11 +102,11 @@ export default function WorkerProfileScreen() {
         <View
           style={{
             height: 54,
-            borderRadius: 10,
+            borderRadius: radius.control,
             backgroundColor: C.bg,
             borderWidth: 1,
             borderColor: C.line,
-            paddingHorizontal: 12,
+            paddingHorizontal: spacing.md,
             justifyContent: "center",
           }}
         >
@@ -118,7 +120,7 @@ export default function WorkerProfileScreen() {
             flexDirection: "row",
             borderTopWidth: 1,
             borderTopColor: C.line,
-            paddingTop: 12,
+            paddingTop: spacing.md,
           }}
         >
           <View style={{ flex: 1, alignItems: "center" }}>
@@ -143,7 +145,7 @@ export default function WorkerProfileScreen() {
       </Card>
 
       <Section title="Dịch vụ" />
-      <Card style={{ paddingVertical: 4 }}>
+      <Card style={{ paddingVertical: spacing.xs }}>
         <Row
           icon={Wrench}
           title="Dịch vụ của tôi"
@@ -157,7 +159,7 @@ export default function WorkerProfileScreen() {
       </Card>
 
       <Section title="Bảo mật và xác thực" />
-      <Card style={{ paddingVertical: 4 }}>
+      <Card style={{ paddingVertical: spacing.xs }}>
         <Row
           icon={ScanFace}
           title="Xác thực khuôn mặt"
@@ -172,10 +174,10 @@ export default function WorkerProfileScreen() {
       </Card>
 
       <Section title="Quản lý tài chính" />
-      <Card style={{ paddingVertical: 4 }}><Row icon={Landmark} title="Tài khoản ngân hàng" subtitle="Thêm, cập nhật và theo dõi xác minh" onPress={() => router.push('/(worker)/bank-account')} /></Card>
+      <Card style={{ paddingVertical: spacing.xs }}><Row icon={Landmark} title="Tài khoản ngân hàng" subtitle="Thêm, cập nhật và theo dõi xác minh" onPress={() => router.push('/(worker)/bank-account')} /></Card>
 
       <Section title="Cài đặt và hỗ trợ" />
-      <Card style={{ paddingVertical: 4 }}>
+      <Card style={{ paddingVertical: spacing.xs }}>
         <Row
           icon={Settings}
           title="Cài đặt"
@@ -197,25 +199,25 @@ export default function WorkerProfileScreen() {
         />
       </Card>
       <Modal visible={logoutModal} transparent animationType="fade">
-        <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.55)", justifyContent: "center", padding: 24 }}>
-          <View style={{ backgroundColor: C.paper, borderRadius: 20, padding: 24, alignItems: "center", gap: 12, borderWidth: 1, borderColor: C.line }}>
+        <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.55)", justifyContent: "center", padding: spacing.section }}>
+          <View style={{ backgroundColor: C.paper, borderRadius: radius.card, padding: spacing.section, alignItems: "center", gap: spacing.md, borderWidth: 1, borderColor: C.line }}>
             <View style={{ width: 52, height: 52, borderRadius: 26, backgroundColor: "#FEE2E2", alignItems: "center", justifyContent: "center" }}>
               <LogOut size={24} color="#DC2626" />
             </View>
-            <Text style={{ fontSize: 18, fontWeight: "700", color: C.ink }}>Đăng xuất tài khoản?</Text>
+            <Text style={{ fontSize: typography.section.fontSize, fontWeight: "700", color: C.ink }}>Đăng xuất tài khoản?</Text>
             <Text style={[u.body, { textAlign: "center" }]}>Bạn có thể đăng nhập lại bất cứ lúc nào.</Text>
-            <View style={{ flexDirection: "row", gap: 10, width: "100%", marginTop: 6 }}>
+            <View style={{ flexDirection: "row", gap: spacing.sm, width: "100%", marginTop: spacing.xs }}>
               <TouchableOpacity
                 onPress={() => setLogoutModal(false)}
-                style={{ flex: 1, paddingVertical: 13, borderRadius: 12, borderWidth: 1, borderColor: C.line, alignItems: "center" }}
+                style={{ flex: 1, paddingVertical: spacing.md, borderRadius: radius.control, borderWidth: 1, borderColor: C.line, alignItems: "center" }}
               >
-                <Text style={{ fontSize: 14, fontWeight: "600", color: C.ink }}>Ở lại</Text>
+                <Text style={{ fontSize: typography.caption.fontSize, fontWeight: "600", color: C.ink }}>Ở lại</Text>
               </TouchableOpacity>
               <TouchableOpacity
                 onPress={() => { setLogoutModal(false); logout(); }}
-                style={{ flex: 1, paddingVertical: 13, borderRadius: 12, backgroundColor: "#DC2626", alignItems: "center" }}
+                style={{ flex: 1, paddingVertical: spacing.md, borderRadius: radius.control, backgroundColor: "#DC2626", alignItems: "center" }}
               >
-                <Text style={{ fontSize: 14, fontWeight: "700", color: "#FFFFFF" }}>Đăng xuất</Text>
+                <Text style={{ fontSize: typography.caption.fontSize, fontWeight: "700", color: "#FFFFFF" }}>Đăng xuất</Text>
               </TouchableOpacity>
             </View>
           </View>

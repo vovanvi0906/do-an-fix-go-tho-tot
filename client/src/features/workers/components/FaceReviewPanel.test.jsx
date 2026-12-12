@@ -72,3 +72,13 @@ it('fails closed when remote evidence cannot be loaded', async () => {
   expect(screen.getByRole('checkbox').disabled).toBe(true);
   expect(screen.getByRole('button', { name: 'Xác nhận mẫu tin cậy' }).disabled).toBe(true);
 });
+it('preserves the review draft on metadata reconciliation when the candidate is unchanged', async () => {
+  const ui = render(<FaceReviewPanel workerId="w1" />);
+  const note = await screen.findByLabelText('Ghi chú đối chiếu');
+  fireEvent.change(note, { target: { value: 'Đang đối chiếu' } });
+  fireEvent.click(screen.getByRole('checkbox'));
+  ui.rerender(<FaceReviewPanel workerId="w1" syncRevision={1} />);
+  await waitFor(() => expect(faceReviewService.pending).toHaveBeenCalledTimes(2));
+  expect(screen.getByLabelText('Ghi chú đối chiếu').value).toBe('Đang đối chiếu');
+  expect(screen.getByRole('checkbox').checked).toBe(true);
+});

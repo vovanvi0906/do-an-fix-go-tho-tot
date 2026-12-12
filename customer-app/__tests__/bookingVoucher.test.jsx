@@ -1,0 +1,40 @@
+import React from 'react';
+import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
+import BookingVoucher from '../src/features/booking/components/BookingVoucher';
+import { voucherService } from '../src/services/api/voucherService';
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
+jest.mock('../src/services/api/voucherService', () => ({ voucherService: { preview: jest.fn() } }));
+const quote = { code: 'FIXGO30', discountAmount: 50000, payableAmount: 150000 };
+beforeEach(() => jest.clearAllMocks());
+it('previews a code for the chosen service, shows the server total and supports removing it', async () => {
+  voucherService.preview.mockResolvedValue(quote);
+  const changed = jest.fn();
+  const ui = render(<BookingVoucher serviceId="service" basePrice={200000} onCodeChange={changed} />);
+  fireEvent.changeText(ui.getByLabelText('Mã voucher'), 'fixgo30');
+  fireEvent.press(ui.getByText('Áp dụng'));
+  await waitFor(() => expect(ui.getByText('Tạm thanh toán: 150.000 đ')).toBeTruthy());
+  expect(voucherService.preview).toHaveBeenCalledWith('FIXGO30', 'service');
+  expect(changed).toHaveBeenLastCalledWith('FIXGO30');
+  fireEvent.press(ui.getByLabelText('Bỏ áp dụng voucher'));
+  expect(changed).toHaveBeenLastCalledWith('');
+  expect(ui.queryByText('Tạm thanh toán: 150.000 đ')).toBeNull();
+});
+it('shows expired/ineligible errors and never applies the code', async () => {
+  voucherService.preview.mockRejectedValue(new Error('Mã ưu đãi đã hết hạn.'));
+  const changed = jest.fn();
+  const ui = render(<BookingVoucher serviceId="service" initialCode="EXPIRED" onCodeChange={changed} />);
+  fireEvent.press(ui.getByText('Áp dụng'));
+  await waitFor(() => expect(ui.getByText('Mã ưu đãi đã hết hạn.')).toBeTruthy());
+  expect(changed).toHaveBeenLastCalledWith('');
+});
+it('ignores a late preview when the service or price changes', async () => {
+  let finish;
+  voucherService.preview.mockImplementation(() => new Promise(resolve => { finish = resolve; }));
+  const changed = jest.fn();
+  const ui = render(<BookingVoucher serviceId="old" initialCode="FIXGO30" basePrice={200000} onCodeChange={changed} />);
+  fireEvent.press(ui.getByText('Áp dụng'));
+  ui.rerender(<BookingVoucher serviceId="new" initialCode="FIXGO30" basePrice={250000} onCodeChange={changed} />);
+  await act(async () => finish(quote));
+  expect(changed).toHaveBeenLastCalledWith('');
+  expect(ui.queryByText('Tạm thanh toán: 150.000 đ')).toBeNull();
+});

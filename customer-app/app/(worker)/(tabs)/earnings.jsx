@@ -1,3 +1,4 @@
+import { spacing, typography } from '../../../src/theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
@@ -16,17 +17,17 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: '#F8FAFC',
-    padding: 20,
+    padding: spacing.xl,
   },
   title: {
-    fontSize: 20,
+    fontSize: typography.section.fontSize,
     fontWeight: '700',
     color: '#0F172A',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
     textAlign: 'center',
   },

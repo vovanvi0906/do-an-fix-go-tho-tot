@@ -10,6 +10,11 @@ import {
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 
 export class CreateOrderDto {
+  @ApiPropertyOptional({ type: String, description: 'Mã voucher, kiểm tra và tính giảm phía máy chủ' })
+  @IsOptional()
+  @IsString()
+  voucherCode;
+
   @ApiPropertyOptional({
     type: String,
     description: 'ID danh mục ngành nghề (Category UUID)',

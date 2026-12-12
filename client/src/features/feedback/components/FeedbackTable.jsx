@@ -8,12 +8,12 @@ const td = 'px-3 py-2.5 text-xs text-slate-700 dark:text-slate-300 whitespace-no
 
 export default function FeedbackTable({ rows, loading, selectedId, onSelect }) {
   return (
-    <div className="flex-1 min-h-0 overflow-auto rounded-xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#0f172a]">
+    <div className="flex-1 min-h-0 overflow-auto rounded-control border border-border dark:border-border bg-surface dark:bg-surface">
       <table className="w-full text-left" id="admin-feedback-table">
-        <thead className="sticky top-0 bg-slate-50 dark:bg-[#111827] z-10">
+        <thead className="sticky top-0 bg-canvas dark:bg-[#111827] z-10">
           <tr>
             {COLUMNS.map((col) => (
-              <th key={col} className="px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+              <th key={col} className="px-3 py-2 text-caption font-semibold uppercase tracking-wide text-text-secondary">
                 {col}
               </th>
             ))}
@@ -35,15 +35,15 @@ export default function FeedbackTable({ rows, loading, selectedId, onSelect }) {
                   className={`cursor-pointer transition-colors ${
                     selectedId === item.id
                       ? 'bg-blue-50/80 dark:bg-blue-500/10'
-                      : 'hover:bg-slate-50 dark:hover:bg-slate-800/40'
+                      : "hover:bg-canvas dark:hover:bg-surface"
                   }`}
                 >
                   <td className={`${td} font-mono font-semibold`}>{item.feedbackCode}</td>
                   <td className={td}>
-                    <div className="font-medium text-slate-900 dark:text-white">
+                    <div className="font-medium text-text dark:text-white">
                       {item.sender?.fullName || 'Khách hàng FixGo'}
                     </div>
-                    <div className="text-[11px] text-slate-500">{item.sender?.phone || item.sender?.email || '—'}</div>
+                    <div className="text-caption text-text-secondary">{item.sender?.phone || item.sender?.email || '—'}</div>
                   </td>
                   <td className={td}>{FEEDBACK_CATEGORY_LABELS[item.category] || item.category}</td>
                   <td className={`${td} max-w-[260px] truncate`} title={item.title}>{item.title}</td>

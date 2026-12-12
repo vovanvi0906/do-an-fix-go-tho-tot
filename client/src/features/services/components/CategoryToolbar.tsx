@@ -26,35 +26,35 @@ export default function CategoryToolbar({
   onClearSearch,
 }: CategoryToolbarProps) {
   return (
-    <div className="flex flex-col sm:flex-row items-center justify-between gap-3 p-3 rounded-2xl bg-white dark:bg-[#0b0f19]/70 border border-slate-200/90 dark:border-slate-800/90">
+    <div className="flex flex-col sm:flex-row items-center justify-between gap-3 p-3 rounded-card bg-surface dark:bg-[#0b0f19]/70 border border-border dark:border-border">
       <form onSubmit={onSearchSubmit} className="relative w-full sm:w-80">
-        <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+        <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-text-muted" />
         <input
           type="text"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           placeholder="Tìm theo tên danh mục, slug, mô tả..."
-          className="w-full pl-9 pr-8 py-2 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors"
+          className="w-full pl-9 pr-8 py-2 rounded-control bg-canvas dark:bg-surface border border-border dark:border-border text-caption text-text dark:text-white placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors"
         />
         {searchTerm && (
           <button
             type="button"
             onClick={onClearSearch}
-            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
+            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-secondary dark:hover:text-text cursor-pointer"
           >
             <X className="w-3.5 h-3.5" />
           </button>
         )}
       </form>
 
-      <div className="flex items-center gap-1.5 p-1 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 self-stretch sm:self-auto">
+      <div className="flex items-center gap-1.5 p-1 rounded-control bg-disabled-bg dark:bg-surface border border-border dark:border-border self-stretch sm:self-auto">
         <button
           type="button"
           onClick={() => setStatusFilter('all')}
           className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
             statusFilter === 'all'
-              ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-2xs'
-              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+              ? "bg-surface dark:bg-surface text-text dark:text-white shadow-2xs"
+              : "text-text-secondary dark:text-text-secondary hover:text-text dark:hover:text-white"
           }`}
         >
           Tất cả ({totalCount})
@@ -64,8 +64,8 @@ export default function CategoryToolbar({
           onClick={() => setStatusFilter('active')}
           className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
             statusFilter === 'active'
-              ? 'bg-white dark:bg-slate-800 text-emerald-600 dark:text-emerald-400 shadow-2xs'
-              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+              ? "bg-surface dark:bg-surface text-success dark:text-emerald-400 shadow-2xs"
+              : "text-text-secondary dark:text-text-secondary hover:text-text dark:hover:text-white"
           }`}
         >
           Đang hoạt động ({activeCount})
@@ -75,8 +75,8 @@ export default function CategoryToolbar({
           onClick={() => setStatusFilter('inactive')}
           className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
             statusFilter === 'inactive'
-              ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-2xs'
-              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+              ? "bg-surface dark:bg-surface text-text dark:text-white shadow-2xs"
+              : "text-text-secondary dark:text-text-secondary hover:text-text dark:hover:text-white"
           }`}
         >
           Tạm ngưng ({inactiveCount})

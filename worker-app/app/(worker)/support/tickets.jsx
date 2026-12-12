@@ -1,3 +1,4 @@
+import { spacing } from '../../../src/theme/tokens';
 import React, { useState } from 'react';
 import { View, ActivityIndicator } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -27,7 +28,7 @@ export default function MySupportTicketsScreen() {
         <WorkerUI.Empty icon={Inbox} title="Chưa có yêu cầu" description={EMPTY_BY_FILTER[status]}
           action="Gửi yêu cầu hỗ trợ" onPress={() => router.push('/(worker)/support/new')} />
       ) : (
-        <View nativeID="support-ticket-list" style={{ gap: 12 }}>
+        <View nativeID="support-ticket-list" style={{ gap: spacing.md }}>
           {list.items.map((t) => <TicketCard key={t.id} ticket={t} onPress={() => router.push(`/(worker)/support/${t.id}`)} />)}
           <InlineError message={list.moreError} onRetry={list.loadMore} />
           {list.loadingMore ? <ActivityIndicator color={C.green} /> : list.hasMore ? (

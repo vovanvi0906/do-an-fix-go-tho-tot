@@ -1,0 +1,1412 @@
+[
+  {
+    "file": "client/public/images/fixgo-logo.png",
+    "kind": "new",
+    "sha256": "dfb39df81eaf321cb713c97b4da4741d266700c51f635bc05087039e7998378b"
+  },
+  {
+    "file": "client/src/features/analytics/components/CategoryDistributionCard.jsx",
+    "kind": "modified",
+    "sha256": "cac4f74ac876f38286b3ed46a4e6311367cc2f68d99af6441ee3d12f7d39444a"
+  },
+  {
+    "file": "client/src/features/analytics/components/TopWorkersCard.jsx",
+    "kind": "modified",
+    "sha256": "c11b16102cb944710bd3ed64497910e167645ed9e404646f24a692c58d43f93c"
+  },
+  {
+    "file": "client/src/features/auth/components/BrandingPanel.jsx",
+    "kind": "modified",
+    "sha256": "db161df72011f9ce0def81a73637e3a3addf9fe9b970fa7aed3c4258083ed846"
+  },
+  {
+    "file": "client/src/features/auth/components/LoginForm.jsx",
+    "kind": "modified",
+    "sha256": "9dcc5c1a784f36b201812390ce9a031ddee2ec37bc1dc526ef299a55f44cced1"
+  },
+  {
+    "file": "client/src/features/auth/components/LoginView.jsx",
+    "kind": "new",
+    "sha256": "445314f9880e6c75916b77ffc44d6784c14c4ac7ff9ad2ac2b7a56843b9a3e8e"
+  },
+  {
+    "file": "client/src/features/auth/pages/LoginPage.jsx",
+    "kind": "modified",
+    "sha256": "c9528559d0db6ccea077d0623562a4d073eff9a7cbd7a68a38a1e34ed5b5cac1"
+  },
+  {
+    "file": "client/src/features/auth/pages/LoginPage.test.jsx",
+    "kind": "new",
+    "sha256": "11627d02b34148005a2063a86a5cac06acf252aa5d5d7027feb86be798e9db6f"
+  },
+  {
+    "file": "client/src/features/dashboard/components/DashboardStates.jsx",
+    "kind": "modified",
+    "sha256": "e8abcf452cea7e5a2efe1899d95c934f7f55a61f7f9a6a66dcd37d579d369593"
+  },
+  {
+    "file": "client/src/features/dashboard/components/ServiceDistributionChart.jsx",
+    "kind": "modified",
+    "sha256": "edc1dcc4ec3d572e31dee5ebe828fc96cc595e5d3d31e72a57ae4aaf79c8db87"
+  },
+  {
+    "file": "client/src/features/feedback/components/FeedbackStatsBar.jsx",
+    "kind": "modified",
+    "sha256": "d34616d5a2eedc50859abc5160d54afd70a3a8ffb4a03e09244bf43758e85688"
+  },
+  {
+    "file": "client/src/features/feedback/components/FeedbackTable.jsx",
+    "kind": "modified",
+    "sha256": "a71228b3f9858f875b21f5883125c57aee8d3768c497e7229411c0282a9372fa"
+  },
+  {
+    "file": "client/src/features/orders/components/CancelOrderModal.jsx",
+    "kind": "modified",
+    "sha256": "8cdec1e8b75745be9d556debe10f8770b20eb2abce7cea2a26a58f538201d943"
+  },
+  {
+    "file": "client/src/features/payments/WalletDialog.jsx",
+    "kind": "modified",
+    "sha256": "406c95ceb8ed27964e105d6209daddc6103dbdcbccaf2d1d3a29d33967f4af15"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryColumn.tsx",
+    "kind": "modified",
+    "sha256": "38a40ffe37aa4dd322891f25e87f86bd0db9c76aa3bb52a5bbddc77712958657"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryFilterPills.tsx",
+    "kind": "modified",
+    "sha256": "039e448385caf9edb26244117c5a6c9a43461a17f08406a5fada5409aa2808a9"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryPageHeader.tsx",
+    "kind": "modified",
+    "sha256": "72311a4403d5232651cf3eae6f71357e7487fb1b557d6f0d805bbd4098325e04"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryServiceCard.tsx",
+    "kind": "modified",
+    "sha256": "a487f6aac1a404ded6ff0ca45d568d39364b90c6d3014865a7d1bf4464f750c4"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryStatsCards.tsx",
+    "kind": "modified",
+    "sha256": "95848549d64e457ac38b40a6c3860286f6fd80c5370571aac2f0ab686c853e21"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryTable.tsx",
+    "kind": "modified",
+    "sha256": "2e537d02489db413ed4e736e7415226f7b491938a7816bd87b77f33a6ba208b8"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryToast.tsx",
+    "kind": "modified",
+    "sha256": "6889a8c482aa0849dd1e931c7a7f5a4a3dd34cd15014bdb72f114e91287668b4"
+  },
+  {
+    "file": "client/src/features/services/components/CategoryToolbar.tsx",
+    "kind": "modified",
+    "sha256": "4b2db5850e2420d033b224fd6649f791e6a9291be01efd38bc04c251b9e5f945"
+  },
+  {
+    "file": "client/src/features/services/components/DeleteCategoryModal.jsx",
+    "kind": "modified",
+    "sha256": "618a3a632ffd02d7ac6954e6e610acdd51fa8267b7d466d72a6b52baf0affcc1"
+  },
+  {
+    "file": "client/src/features/services/components/DeleteServiceModal.jsx",
+    "kind": "modified",
+    "sha256": "56ced3380c6df83df5e1139e648c23651428655668ff0b7e16b5b019299e8fee"
+  },
+  {
+    "file": "client/src/features/services/components/HierarchyBreadcrumb.tsx",
+    "kind": "modified",
+    "sha256": "51b270e0cd1ca866686aa4ac990823bfc8d781faaedcc3476fa6ff6fcc013419"
+  },
+  {
+    "file": "client/src/features/services/components/HierarchyDetailFooter.tsx",
+    "kind": "modified",
+    "sha256": "273dffe8eeeee35e5a52496201cc2cc81225e67d6d5d9910f5bf064abd15f1c2"
+  },
+  {
+    "file": "client/src/features/services/components/HierarchyHeader.tsx",
+    "kind": "modified",
+    "sha256": "670efb88936b92b2847fd71e833da01bc57fbef2357593da1fe7719459a0fd6b"
+  },
+  {
+    "file": "client/src/features/services/components/ServiceColumn.tsx",
+    "kind": "modified",
+    "sha256": "f31397b64a7f37cf71a16076999de6a3d221b7c0778295a9cd527efd6d7c8a54"
+  },
+  {
+    "file": "client/src/features/services/components/ServiceDetailModal.jsx",
+    "kind": "modified",
+    "sha256": "ca79d2c4d3667b3f38816dc322990334fd9b78c5178b03295508176ce2d36314"
+  },
+  {
+    "file": "client/src/features/services/components/TargetColumn.tsx",
+    "kind": "modified",
+    "sha256": "039b686283423b531ecf96e65640bff5d800eaedc5b49cbcc4af7c72a78ce9fb"
+  },
+  {
+    "file": "client/src/features/services/components/TargetFilterPills.tsx",
+    "kind": "modified",
+    "sha256": "7f754e74785b2582508c5bf1d768beb9faf0daf23034f23415a3ef9abfb79686"
+  },
+  {
+    "file": "client/src/features/support/components/SupportFilters.jsx",
+    "kind": "modified",
+    "sha256": "b9ab677ef4e806b2df9e7f09c5f64ca28f9c7da4eb8ebd9ad57b13d20e946706"
+  },
+  {
+    "file": "client/src/features/support/components/SupportPagination.jsx",
+    "kind": "modified",
+    "sha256": "f526220bac3098cb587ede73a9234308d1e6ed7330f469dc477ec8e9dde56334"
+  },
+  {
+    "file": "client/src/features/support/components/SupportStatsCards.jsx",
+    "kind": "modified",
+    "sha256": "3412d5301dd2c6063fb00aba809243d2bf2007ed9112b5e5ee69f5051135952d"
+  },
+  {
+    "file": "client/src/features/support/components/SupportTicketTable.jsx",
+    "kind": "modified",
+    "sha256": "5966465e81478d9da82134792b8e9071aeff080f88b75bdb0a59da7cffc4b07e"
+  },
+  {
+    "file": "client/src/features/support/components/TicketActions.jsx",
+    "kind": "modified",
+    "sha256": "7628045c281e9f6d4cbcda35e75392fd2ef95d44637b3ee29c985529c8fa97f7"
+  },
+  {
+    "file": "client/src/features/support/components/TicketConversation.jsx",
+    "kind": "modified",
+    "sha256": "5ef91f7f43ffc884ad832a1b573e3f526b412db7cda9910d803d5ceede4377b9"
+  },
+  {
+    "file": "client/src/features/support/components/TicketDetailPanel.jsx",
+    "kind": "modified",
+    "sha256": "3c00e991a599a009dc170ff29765ff84e8a81b28ab10602d405bcc704eff8b6c"
+  },
+  {
+    "file": "client/src/features/support/components/TicketHistory.jsx",
+    "kind": "modified",
+    "sha256": "f3259acf392e304152e64377cbc070ca17f21cb26f6ffd00d7841b60eea8b0d7"
+  },
+  {
+    "file": "client/src/features/support/components/TicketInfoSection.jsx",
+    "kind": "modified",
+    "sha256": "dcae0a1d034f4370fdf2e040e71b9f4175579e765df2db7eba25f9a94f6c4d58"
+  },
+  {
+    "file": "client/src/features/support/pages/SupportManagementPage.jsx",
+    "kind": "modified",
+    "sha256": "a0eb6424312003fba5841110a68145d7a66be0181af979ad2d3b56511e21b487"
+  },
+  {
+    "file": "client/src/features/symptoms/components/MappingEditor.jsx",
+    "kind": "modified",
+    "sha256": "2754933f5f0d952531b6530aa2f582044078e58ae6a53abc6d0b40abcf44d4e9"
+  },
+  {
+    "file": "client/src/features/symptoms/components/SymptomForm.jsx",
+    "kind": "modified",
+    "sha256": "7f69a5a6f02d6c9c48b79c9add41bb48dbf3bc6f1e41d1d391d3a05ed05102c6"
+  },
+  {
+    "file": "client/src/features/symptoms/pages/SymptomManagementPage.jsx",
+    "kind": "modified",
+    "sha256": "26a55910701034ab5f3907f06295f733d8d95d974f57389882da9914c741f401"
+  },
+  {
+    "file": "client/src/features/users/components/DeleteConfirmModal.jsx",
+    "kind": "modified",
+    "sha256": "bcbca96b6245ff25e21e9f0bbaee94b1fbd26d45f4f397ebddeb06eb370de366"
+  },
+  {
+    "file": "client/src/features/worker-services/components/RejectReasonDialog.jsx",
+    "kind": "modified",
+    "sha256": "6b73609086926eb649b6c88324b02a889ffbc7cada3cf43d73c41492bb0f2831"
+  },
+  {
+    "file": "client/src/features/worker-services/components/RequestTable.jsx",
+    "kind": "modified",
+    "sha256": "7d10dc15e47d42ede557555d534f66c0ff3c79077dd7bf45d6dd141464fb15ba"
+  },
+  {
+    "file": "client/src/features/worker-services/components/RequestToolbar.jsx",
+    "kind": "modified",
+    "sha256": "6f3bd2ebd7a292e3feb078b2c4de12bfdeb5d240665c9fa392710205c2e5b503"
+  },
+  {
+    "file": "client/src/features/worker-services/components/WorkerServicesPanel.jsx",
+    "kind": "modified",
+    "sha256": "0a1b98b1d6d9a2a2e6c019aafa0607b176dcf0879cc26f84263e0fb099beceba"
+  },
+  {
+    "file": "client/src/features/worker-services/pages/WorkerServiceRequestsPage.jsx",
+    "kind": "modified",
+    "sha256": "ba735b70866ed71a995216257c017ae1fb71c5c9e6f4f9d4205cd22a9410414c"
+  },
+  {
+    "file": "client/src/features/workers/components/ConfirmActionModal.jsx",
+    "kind": "modified",
+    "sha256": "47766f04a20a32471d31aa853980031a88cf8b444018cb291736fa3966a4844c"
+  },
+  {
+    "file": "client/src/features/workers/components/RejectWorkerModal.jsx",
+    "kind": "modified",
+    "sha256": "d1313ec758a65f8be03091216f1caac7350f36d8260b1b1d1171523bd03c7411"
+  },
+  {
+    "file": "client/src/features/workers/components/WorkerStatsPanel.jsx",
+    "kind": "modified",
+    "sha256": "cecfa7c17556503de702704c58e3830ac4149b30e6c02033fc042cf90162b5de"
+  },
+  {
+    "file": "client/src/utils/formatCurrency.js",
+    "kind": "modified",
+    "sha256": "3684fa8bb91c79a188d1b430a7a48358f9f954337706845511af513f1ed5abbe"
+  },
+  {
+    "file": "client/src/utils/formatCurrency.test.js",
+    "kind": "new",
+    "sha256": "7c7c64f633a1ed8f02475ad9840f82f61497f90e4180a19826c8d289b00ffcdd"
+  },
+  {
+    "file": "client/vitest.ui.config.js",
+    "kind": "new",
+    "sha256": "5004e5b3b2bd0d0fd9876adb957d8de01d701f288d17f6377cc340bd4c1b59b1"
+  },
+  {
+    "file": "customer-app/__tests__/aiScanUi.test.js",
+    "kind": "modified",
+    "sha256": "38f05ea0b859334937d72b20cf378a0f3a20d2cf3df619fdb247b25aa5fb31c6"
+  },
+  {
+    "file": "customer-app/__tests__/customerLogin.test.js",
+    "kind": "modified",
+    "sha256": "7c6da489019b857b2b0d41703d98fa860eff932dcd451b00d73a22c990b50223"
+  },
+  {
+    "file": "customer-app/__tests__/orderDetailActions.test.js",
+    "kind": "modified",
+    "sha256": "f779ff5958b99d5250e8babb91407ba75c156e84886db65e0d15c1361dd09e3a"
+  },
+  {
+    "file": "customer-app/app/(auth)/forgot-password.jsx",
+    "kind": "modified",
+    "sha256": "0b278b6b12b4de39b69cc7cdc2558000f0246ca46ece424f82b1b0465ff9fdf5"
+  },
+  {
+    "file": "customer-app/app/(auth)/login-worker.jsx",
+    "kind": "modified",
+    "sha256": "7ec36e81c8594896207a109e75d688dcee2028171e47493d9ce843c2b647f50c"
+  },
+  {
+    "file": "customer-app/app/(auth)/register-customer.jsx",
+    "kind": "modified",
+    "sha256": "857a411f462ace7e6e79066dd59093106d046e689c76a6aa7c1dfcb8f0a9314e"
+  },
+  {
+    "file": "customer-app/app/(auth)/register-worker.jsx",
+    "kind": "modified",
+    "sha256": "cb8c0bbcca8486d240d6d22db8a656b05225960c4fde7b4cfd4364f966ffd9bc"
+  },
+  {
+    "file": "customer-app/app/(user)/(tabs)/notifications.jsx",
+    "kind": "modified",
+    "sha256": "77268446ee42c5d7dfc9c79a9973b68034ceec68f5c18c8669ae33d72b5cbd29"
+  },
+  {
+    "file": "customer-app/app/(user)/(tabs)/orders.jsx",
+    "kind": "modified",
+    "sha256": "20a82d24c15c90633d848c3de18adaee61d8c3d57f09f45c46804d652355ae09"
+  },
+  {
+    "file": "customer-app/app/(user)/(tabs)/profile.jsx",
+    "kind": "modified",
+    "sha256": "c25e6b541ca9cd1295b8c38e9e1e8569490255658c527a43ea38e9dc20d96821"
+  },
+  {
+    "file": "customer-app/app/(user)/booking/address.jsx",
+    "kind": "modified",
+    "sha256": "5f1e603c90e296b78606d795f89b7aabb26236013cd482520fc6878e450b6582"
+  },
+  {
+    "file": "customer-app/app/(user)/booking/confirm.jsx",
+    "kind": "modified",
+    "sha256": "3e2433add72a9cd528217d575b58a75af1c3df2bca2561415eabb515ab0d6452"
+  },
+  {
+    "file": "customer-app/app/(user)/booking/create-booking.jsx",
+    "kind": "modified",
+    "sha256": "08dc9ce588388e7bfc2bcce8e20644108df72aff939250356edcefe70e2e239b"
+  },
+  {
+    "file": "customer-app/app/(user)/booking/select-service.jsx",
+    "kind": "modified",
+    "sha256": "8c1f8c5cec1ec51c3c3a0b7b6ebadacae3f50ee1158da231044e99be9395a7f4"
+  },
+  {
+    "file": "customer-app/app/(user)/order/[id].jsx",
+    "kind": "modified",
+    "sha256": "6b380af2eb85ab144706a42e1e96c96c9f3d83d6de8f149b3d8aa2cba1c65bed"
+  },
+  {
+    "file": "customer-app/app/(user)/profile/edit-field.jsx",
+    "kind": "modified",
+    "sha256": "99a251c18f124a6d5f94a9d9d7cedca9fdb9ec91c012e4ac36bb22868bfbc8b6"
+  },
+  {
+    "file": "customer-app/app/(user)/profile/edit.jsx",
+    "kind": "modified",
+    "sha256": "75a62b2c00831bbaf542e6d27049129fa0576e48fe9c846c0095b468bdf529a8"
+  },
+  {
+    "file": "customer-app/app/(user)/profile/vouchers.jsx",
+    "kind": "modified",
+    "sha256": "03f07b2eb7dfbfd1707230858283d6c5a5f528cfe035cb4264da4decc0c40dd2"
+  },
+  {
+    "file": "customer-app/app/(user)/profile/wallet.jsx",
+    "kind": "modified",
+    "sha256": "bd37bbc1dff9ec04e5b51e24cd112d34b198d7c14f30bc1645758cfb4eefc971"
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/earnings.jsx",
+    "kind": "modified",
+    "sha256": "3fea82b15a01124c6b44cef71f6d2652cf65041ee6ce64d28129d369fc34f078"
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/index.jsx",
+    "kind": "modified",
+    "sha256": "c8a8337cb010499f3b956311961e16da6515bc0da2adefa9402911e614900951"
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/jobs.jsx",
+    "kind": "modified",
+    "sha256": "8d640e719724eb03df30c2d413080b7944e3f30ec17957fda9fe4cd2ddb6935c"
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/notifications.jsx",
+    "kind": "modified",
+    "sha256": "6b17042f2f566bb60be82c3971eb172a7ce9768ca447ff2fecb5f9dd54aaecaa"
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/profile.jsx",
+    "kind": "modified",
+    "sha256": "7bdf13213256c9fbe643655e143793327ff5ac391a33f5e228a4b8846164a90d"
+  },
+  {
+    "file": "customer-app/app/(worker)/job/[id].jsx",
+    "kind": "modified",
+    "sha256": "3dd0eef283ec866dfae707f00a48050d9cd46e2bec6b898ad1ae1317c5f76816"
+  },
+  {
+    "file": "customer-app/app/(worker)/verification/face.jsx",
+    "kind": "modified",
+    "sha256": "6ee12f7b211911a67f71efb702d69a8dc85032dc679f19e3bb1a3d95b8453178"
+  },
+  {
+    "file": "customer-app/app/common/help.jsx",
+    "kind": "modified",
+    "sha256": "ab8cbd78d492efcf6797390417eef8e48b8eba09ea2f17fb197c276923516764"
+  },
+  {
+    "file": "customer-app/app/common/settings.jsx",
+    "kind": "modified",
+    "sha256": "fe335db5bd1a276b098abd95d86129e768adbe7167fb426e1a74c28261eb69f9"
+  },
+  {
+    "file": "customer-app/app/index.jsx",
+    "kind": "modified",
+    "sha256": "1f7fb5d0e6612c37c9d1d103ed268afacf25942456d4a72f11f09f6c0d3e3ccb"
+  },
+  {
+    "file": "customer-app/app/index.styles.js",
+    "kind": "existing stylesheet helper moved out of Expo routes",
+    "sha256": null
+  },
+  {
+    "file": "customer-app/src/components/WorkerTrackingMapView.jsx",
+    "kind": "modified",
+    "sha256": "ffd2d90947d4a500fdc53090fcc8c6f77a325716c896f7f4975f536588b05160"
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/DetectionPreview.jsx",
+    "kind": "modified",
+    "sha256": "826c3576d8d2a88c932df7694d2a09e2ad1d019e618bcd9eddabf32cf8268e6c"
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/DiagnosisChoices.jsx",
+    "kind": "modified",
+    "sha256": "e35658558a1884fe9afd9954258a8d80eabff33e83da15cb808a6c6511ff6922"
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/ServiceRecommendationSection.jsx",
+    "kind": "modified",
+    "sha256": "5b203de163639a12b97007b5e30648e8e635c7c8f47e0945db72b2463a233d9d"
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/TargetCandidateSection.jsx",
+    "kind": "modified",
+    "sha256": "744b0dfac14c57dfd4d58f7ba7e8fdb09fcd3844e8fd1d3acf1cfe630599af72"
+  },
+  {
+    "file": "customer-app/src/components/feedback/FeedbackState.d.ts",
+    "kind": "new",
+    "sha256": "0a073638ee104e264460d1ab56c5ca7ef7754359976ff61653c60fd092598be9"
+  },
+  {
+    "file": "customer-app/src/components/feedback/Skeleton.d.ts",
+    "kind": "new",
+    "sha256": "b76cd4d19a6565541420ce8975d5577e131fc6d2bfe9ff48104472de856671e6"
+  },
+  {
+    "file": "customer-app/src/components/ui/Button.d.ts",
+    "kind": "new",
+    "sha256": "6cc4b3cad9a6a5137adf62ef74f8c5ba4f7f48b9fd1270e349a1e641114b9e5f"
+  },
+  {
+    "file": "customer-app/src/features/auth/components/CustomerLoginForm.jsx",
+    "kind": "new",
+    "sha256": "fd6625ed4b540eb29e9af08076fe65b88586360804748589f0f2d5933de2d584"
+  },
+  {
+    "file": "customer-app/src/features/auth/components/RoleSelectionSheet.jsx",
+    "kind": "modified",
+    "sha256": "f74fa425d68fef3a6f21693373fcd15b077dea7897438b4b08449c98f432c617"
+  },
+  {
+    "file": "customer-app/src/features/auth/components/StepIndicator.jsx",
+    "kind": "modified",
+    "sha256": "73ef7dc4fb4b6c5c4dac5c9ed1fa815f465514c4e700f308ab501bbcb1c1001c"
+  },
+  {
+    "file": "customer-app/src/features/auth/components/customerLogin.styles.js",
+    "kind": "new",
+    "sha256": "3d0680adf3f8e4e959f088a9d034f8b5ea7795d3ba9edc2f7b372a682ca335bd"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/ArrivalTimePicker.jsx",
+    "kind": "modified",
+    "sha256": "01c2f5e2075d732551f4192849cd1a102e735311721ef4258be836d00899b844"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingActions.styles.js",
+    "kind": "new",
+    "sha256": "f68681af11a0f0a372faf422d3dd6f0825cccf51b0a2f85089b0d13d690cf2e3"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingContact.styles.js",
+    "kind": "new",
+    "sha256": "328f535fc31ef56fe9aeab3012e693b8ac2fa546471fd9f2055e04fa17a8c828"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingFields.styles.js",
+    "kind": "new",
+    "sha256": "e2c99e661ce2d5fbc24901e282c9ab85618226e35d77aa08ab02ba2f53fc91f0"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingForm.styles.js",
+    "kind": "modified",
+    "sha256": "cedfde7555de94ca9ba97e2b90c903d7c0f2e298b647633d62ce81db8b766701"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingHeader.styles.js",
+    "kind": "new",
+    "sha256": "606b31518855d1ab05daa730b8d6128a75b6a2599768ef5f08b01748060dbbfd"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingNotes.styles.js",
+    "kind": "new",
+    "sha256": "bda1d925e3529d59ed7ded519b88d7ed70f2850dd5cee2c38141d34383a17a06"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingPhotos.styles.js",
+    "kind": "new",
+    "sha256": "1c8a4a5533f41ab365f546cdae39379d833152aa056c09d1369daf1459804a6c"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingSchedule.styles.js",
+    "kind": "new",
+    "sha256": "7b3de6a32152efd5806e13a40b0d80ea0a72ec5d183796bd821c145994cf67c2"
+  },
+  {
+    "file": "customer-app/src/features/booking/components/bookingSheet.styles.js",
+    "kind": "new",
+    "sha256": "9c5c6920c5622e121e474f4c353fd949ae6fcd7057a1cd59b9856c9884e516a5"
+  },
+  {
+    "file": "customer-app/src/features/face-verification/components/BiometricOvalFrame.jsx",
+    "kind": "modified",
+    "sha256": "2883cdf31c2ece63940d514d435c745680b1a60cf9d8f40b0c87c2520fa3d22a"
+  },
+  {
+    "file": "customer-app/src/features/face-verification/components/VerificationResultModal.jsx",
+    "kind": "modified",
+    "sha256": "553d7425c98042ae8c05b97cf4d66f5b034c27b6cede9a998eba5c8cdf87c324"
+  },
+  {
+    "file": "customer-app/src/features/feedback/components/FeedbackFormCard.jsx",
+    "kind": "modified",
+    "sha256": "481e89c2ca4d866dd1ce66914d62241c5e7d1ac3c851a0987570d219a8e9c59e"
+  },
+  {
+    "file": "customer-app/src/features/feedback/components/FeedbackHistoryCard.jsx",
+    "kind": "modified",
+    "sha256": "5109bd4135f574e2670daef6b11e3c454bbb44591a472d3350547e23ecfa994a"
+  },
+  {
+    "file": "customer-app/src/features/feedback/components/HotlineCard.jsx",
+    "kind": "modified",
+    "sha256": "988184611407f56c82f3f357eb81846926200632ae54b44cc8bb807c85a693f3"
+  },
+  {
+    "file": "customer-app/src/features/home/components/AiBanner.styles.ts",
+    "kind": "modified",
+    "sha256": "730f77145dc731c6ca2ed6290ce8385246f724e12586ac76e12b6325bdde80ac"
+  },
+  {
+    "file": "customer-app/src/features/home/components/AiBanner.tsx",
+    "kind": "modified",
+    "sha256": "e370d18902eb8b82d0a1c380836c5a3fec0398428a79d4d0bd77c8a6ef6fe4d9"
+  },
+  {
+    "file": "customer-app/src/features/home/components/CategoryGrid.tsx",
+    "kind": "modified",
+    "sha256": "e3077500fd12744397d723654fd85b7d879c0ecff56a609cd6024f24587983b1"
+  },
+  {
+    "file": "customer-app/src/features/home/components/HomeHeader.tsx",
+    "kind": "modified",
+    "sha256": "a98983e3783e87d1bd6695d572cd92184b7f4f44b820ca180f8abd6adbb3ee19"
+  },
+  {
+    "file": "customer-app/src/features/home/components/PopularServicesCarousel.tsx",
+    "kind": "modified",
+    "sha256": "45ff5209a2d3333e60678140c583b129d6c58179f787ef3005cea34094f434b1"
+  },
+  {
+    "file": "customer-app/src/features/home/components/VoucherTickets.tsx",
+    "kind": "modified",
+    "sha256": "85dbed74d338cd086256c015eb27f39bd5f0cbe0cdf536b4e07e463fcd27bda1"
+  },
+  {
+    "file": "customer-app/src/features/home/components/WorkerFullMapModal.tsx",
+    "kind": "modified",
+    "sha256": "6695d8be9ed3cbfa53b036ec36d03740b7555ff18818bd40f37b153c2ed4aff9"
+  },
+  {
+    "file": "customer-app/src/features/home/components/WorkerMapSection.tsx",
+    "kind": "modified",
+    "sha256": "7fb62f186508920886d610f1b5a0a05dc0cb4e51a29c4a3a803e74030e9e0406"
+  },
+  {
+    "file": "customer-app/src/features/home/components/WorkerServicesModal.tsx",
+    "kind": "modified",
+    "sha256": "bc6884a73367a7eb61f50c5c2bf7055c0b3127cded038fb8a03009390d5333d1"
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanFocusStep.tsx",
+    "kind": "modified",
+    "sha256": "b81b9106c8d428651d476671f5cb9ebf8eeae54e9ff4b2673239ada8759edc04"
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanHeader.tsx",
+    "kind": "modified",
+    "sha256": "6d46460ad41323c31ce81a8e0af8e64d7e32e6dcd91a05c521a8dba3ff95dd77"
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanIdleStep.tsx",
+    "kind": "modified",
+    "sha256": "9c56e1d9b43bf097e253f08aeb9939e9a3c5255068baf3f94195d812ed97b50a"
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanScanningStep.tsx",
+    "kind": "modified",
+    "sha256": "e334f8593350fcd9d938264e8d1f3f27a2564e70a513569e5dcc768af9d10ab1"
+  },
+  {
+    "file": "customer-app/src/features/home/screens/HomeScreen.tsx",
+    "kind": "modified",
+    "sha256": "a7bbd4ebe648b5d8e8dd536db8524e46b37efc5b75fc694a592581231ca9e434"
+  },
+  {
+    "file": "customer-app/src/features/orders/components/DirectPaymentCard.jsx",
+    "kind": "modified",
+    "sha256": "0ca4ca0d5724eb663da51e1c33252333e1f85171cab5dab4df3a180f97fa59f4"
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderAcceptanceCard.jsx",
+    "kind": "modified",
+    "sha256": "3c65913dd93d5fd85253f696a9e123e10fd5e27a83eb81c054c6a5c0f425d7a0"
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderFeedbackCard.jsx",
+    "kind": "modified",
+    "sha256": "ef666201644a204c822e7b894d5d80d15615bd0df020cb16bb117062befa3ca1"
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderReviewCard.jsx",
+    "kind": "modified",
+    "sha256": "15e5bc830625c0c1adc85f91d823f386ea2e5a976e6e8292f0e9cb4de17aacab"
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderStatusBadge.jsx",
+    "kind": "new",
+    "sha256": "0f8b1f881b72a9d39a56c3b89960c3977fc51526af357eb04134cc80808243b0"
+  },
+  {
+    "file": "customer-app/src/features/profile/components/LogoutConfirmModal.jsx",
+    "kind": "modified",
+    "sha256": "ffee88c121281fc6c69b56fc550fe58366c20014337bc53c01d5bd7fb6892723"
+  },
+  {
+    "file": "customer-app/src/features/profile/components/ProfileHeaderHero.jsx",
+    "kind": "modified",
+    "sha256": "3a578896aee8ac93a7df387a1d907ec8873eb5bb53c6e69fba55c8abbcfab0b0"
+  },
+  {
+    "file": "customer-app/src/features/profile/components/ProfileMenuSection.jsx",
+    "kind": "modified",
+    "sha256": "b73183abca5808f4da110830b5d6f9b0d408e4d0fadbb738debd5464450cbd74"
+  },
+  {
+    "file": "customer-app/src/features/profile/components/ProfileStatsStrip.jsx",
+    "kind": "modified",
+    "sha256": "718e9f22baeaa636dc913b6e1789177e86e3417fccaf0ef360e4de249826b0a7"
+  },
+  {
+    "file": "customer-app/src/features/services/components/PriceListAccordion.tsx",
+    "kind": "modified",
+    "sha256": "cfb04cbaadab281a96e71af4a425440666aaec7ce6c66455b6a5689e7cd16a9c"
+  },
+  {
+    "file": "customer-app/src/features/services/screens/PriceEstimateScreen.tsx",
+    "kind": "modified",
+    "sha256": "e54ddfdef97bdaf38dda83d4a5b94e1e96a11d3cdf53b605c870b4be9d566b6c"
+  },
+  {
+    "file": "customer-app/src/features/settings/components/SettingsHeader.jsx",
+    "kind": "modified",
+    "sha256": "0017d52a252ff5d2f076ef484e457442b7f71a11c09e92240b7dc2a601fef2f0"
+  },
+  {
+    "file": "customer-app/src/features/settings/components/SettingsRow.jsx",
+    "kind": "modified",
+    "sha256": "e0c5330a082362f3009ce0f86e202adc02a8de4358d51fae53f034099b5e9f6e"
+  },
+  {
+    "file": "customer-app/src/features/settings/components/SettingsSectionCard.jsx",
+    "kind": "modified",
+    "sha256": "43fd1e2a78b2d29abd7e9b2573056b8ea2f373c88002a84e02472272222f1437"
+  },
+  {
+    "file": "customer-app/src/theme/tokens.d.ts",
+    "kind": "new",
+    "sha256": "8aabba3eaedb22b32d15d3b63b9c2acf2e02fbe31f3b9941267a9045753da93b"
+  },
+  {
+    "file": "customer-app/src/utils/formatCurrency.js",
+    "kind": "new",
+    "sha256": "9ff7371a7c3a6f36934dd58f759e25d611fbd00b9fe361f4013f30b623df7670"
+  },
+  {
+    "file": "docs/ui-ux-standardization/00-executive-summary.md",
+    "kind": "new",
+    "sha256": "698bafcab2c21a34410568b8d7f46eba430b91c2a9ac52b887b8c5ad1fc2752c"
+  },
+  {
+    "file": "docs/ui-ux-standardization/03-design-token-implementation.md",
+    "kind": "new",
+    "sha256": "0291c2dec88a8d99df21c107acce6ad2732734565e564762c62dd44056e5ba7d"
+  },
+  {
+    "file": "docs/ui-ux-standardization/04-shared-component-inventory.md",
+    "kind": "new",
+    "sha256": "6bd49f4c1613b24ff3e894181a9489c5dc8d45b01e9f080f9f9367c446b6d819"
+  },
+  {
+    "file": "docs/ui-ux-standardization/05-customer-app-progress.md",
+    "kind": "new",
+    "sha256": "9761053cf0f6e1fb953155913a03fc106424dd39c8e2c72f100b0a1416f56f6a"
+  },
+  {
+    "file": "docs/ui-ux-standardization/06-worker-app-progress.md",
+    "kind": "new",
+    "sha256": "c1b015125847df5b0add8ed3ca9badd5dbb13a3c86de520134f8ad07151328db"
+  },
+  {
+    "file": "docs/ui-ux-standardization/07-admin-web-progress.md",
+    "kind": "new",
+    "sha256": "f5f0cac405fef46d13a78ebb226cc8e23e036018fa1a7cd8c9fc83912fd9c61e"
+  },
+  {
+    "file": "docs/ui-ux-standardization/08-cross-platform-consistency.md",
+    "kind": "new",
+    "sha256": "eb75e62c979f43aa9f27e03db26d28ec47f7906cc07282567da0a8701fb6a91a"
+  },
+  {
+    "file": "docs/ui-ux-standardization/09-accessibility-responsive.md",
+    "kind": "new",
+    "sha256": "192029502d313f519cc8fa5ef8f06c2a0f1fe16c566f67c184730cbf1246c2da"
+  },
+  {
+    "file": "docs/ui-ux-standardization/10-test-report.md",
+    "kind": "new",
+    "sha256": "d07441c9cb498e3eb25a8ae6726b653ee1b4f7f51597ecc0dd9ed618da412012"
+  },
+  {
+    "file": "docs/ui-ux-standardization/11-remaining-issues.md",
+    "kind": "new",
+    "sha256": "52bee140cd313b653ec39cae5952e2eab84f06c55d69bf6119000135433b07c4"
+  },
+  {
+    "file": "docs/ui-ux-standardization/12-final-report.md",
+    "kind": "new",
+    "sha256": "975b6d953f650c582534867a2452fe11135bb8024cfe58c42abc4975495ddb9f"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-after-1280-zoom200.png",
+    "kind": "new",
+    "sha256": "dc4f32822ce0a06e7b5a8c7c88847919ad7bf06301d1e2f8cd201e0fecf0e968"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-after-1280.png",
+    "kind": "new",
+    "sha256": "eceb213c5c746dc645a239e63e18af68565a081177e5383be469a1392491a557"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-after-1440.png",
+    "kind": "new",
+    "sha256": "2d25a8b5380ddd3369726b74f19edbf5a8a71c89ab8f29d12a000f18ac17f01c"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-after-1920.png",
+    "kind": "new",
+    "sha256": "ed17bb6acfe4d350e1cd4aefdf8b13f7451dd8dcd859b14efcd475c720528b55"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-after-390.png",
+    "kind": "new",
+    "sha256": "f6c4d51bb8981840998c42723211b2ebeefa95ab50559baa955882c25fc813d8"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-after-768.png",
+    "kind": "new",
+    "sha256": "1c5598155d921f6350b960d222e754f4b7501e78d3012deff510f4b81ef4d634"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-before-1440.png",
+    "kind": "new",
+    "sha256": "f810b335a4b1624880d13b087e020740ddba3cb7365d2f47ef0abbde74c142b4"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-browser-check.json",
+    "kind": "new",
+    "sha256": "b5c0afa256e9e12ac6bc08be19174a6bf888c327510eea79447b8255f1826e0a"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-error-1280-zoom200.png",
+    "kind": "new",
+    "sha256": "960a41a13520c53bed51ab4f495552dc254410872a9289115ebcd49337534fad"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-error-1280.png",
+    "kind": "new",
+    "sha256": "460ccd4ac1744c9cbc8e48d80c7f72a382c96ffb07a488b7e1251ba00b7bf0e8"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-error-1440.png",
+    "kind": "new",
+    "sha256": "39cab4b6a5e7a61de14f78aaa5e660e8853802ab0d851c16efe74aee882682b9"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-error-1920.png",
+    "kind": "new",
+    "sha256": "446be7840e7aaf05f54061f2d341d00bd61f91e5a0fd84c2735d7225977e0511"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-error-390.png",
+    "kind": "new",
+    "sha256": "ddd1ed5de9d3dab7ce2999918dd236ded665713d8c2a398d9de78abf99703c7a"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/admin-login-error-768.png",
+    "kind": "new",
+    "sha256": "f22247b3e5adff632ac973de368b241f9a16e34e09fb3259f6ea5ae50bab7ffa"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/change-manifest-20261210.json",
+    "kind": "new",
+    "sha256": null
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/customer-web-login-after-320.png",
+    "kind": "new",
+    "sha256": "ec9f3c035d3e3d44a2f52e17a857b81ab2f6a91a21baeeb1e8c561fe7b3ee831"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/customer-web-login-after-390.png",
+    "kind": "new",
+    "sha256": "08c6a0546b4999ec483f49c7854318be54f6ffbba9284459350a579b206ccaed"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/customer-web-login-after-768.png",
+    "kind": "new",
+    "sha256": "b70c19dc00fb594f868f9ca9066cb82d7c3e888070f344b927d4990077702135"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/customer-web-login-before-390.png",
+    "kind": "new",
+    "sha256": "8b2e5dd1eaeb934cfa64c73557cdd9a2a102b00a033dd241ab192559b289185f"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/design-contract-check.json",
+    "kind": "new",
+    "sha256": "549b06e4d6c92aa936cecb5012bcff62983be19269c73a6710fd96528c644482"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/inter-vietnamese-glyphs.json",
+    "kind": "new",
+    "sha256": "55ef872d724d8ec2119b442f57a3d55d00851a753da42cb9705b0cc02e417d09"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/mobile-web-entry-check.json",
+    "kind": "new",
+    "sha256": "28cb5ef406996babb42c90395d9768dc7334b0d69596e00b13955ea677274dee"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/mobile-web-login-check.json",
+    "kind": "new",
+    "sha256": "4fd26c8caa99f99f2c99b85dcb8011b23dc0e2a75a85342d2f0a7fe82365a4cd"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/protected-integrity-20261210.json",
+    "kind": "new",
+    "sha256": "a15ec3f160c05ed0cb0095c3b605f9e5ec415d1200c8b3faf8b2cfd4518e4223"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/route-audit-20261210.md",
+    "kind": "new",
+    "sha256": "b07060179acb8720d84b56fd8fe312955bfc867a92c8c5a6f5dbb557061e7709"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/route-token-migration-20261210.json",
+    "kind": "new",
+    "sha256": "a41dee0b2d9d9eabd8b370478e8b30a8f0f622163456f86f2b34e561b321dd05"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/source-audit-20261210.json",
+    "kind": "new",
+    "sha256": "3f80dc2968eef89bf1063e3e442ccb4cbe45abe9a15456d1b7f862697615b202"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/test-command-summaries.txt",
+    "kind": "new",
+    "sha256": "0c68fed03cd8aaae795809c9926b446177ef413c1e7bc32d2582c14f19d72080"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/test-results-20261210.json",
+    "kind": "new",
+    "sha256": "3195d914240e1c4a0b68c9617eee05177426a3021d8f06659cecff648d771fb0"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/token-migration-20261210.json",
+    "kind": "new",
+    "sha256": "733338498670da7d1b3bc94174db28f363725d8dcd12efdd397628410248c2a1"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/web-token-migration-20261210.json",
+    "kind": "new",
+    "sha256": "a98e547cc04f97d9e0321822765c0e89a83d9789b177af9fae257472b41bd7c2"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/worker-web-login-after-320.png",
+    "kind": "new",
+    "sha256": "c090387ca8e74fa499ccd5b4e55c2a73e4cae1c9c605f6cbaebae3ff22d1947b"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/worker-web-login-after-390.png",
+    "kind": "new",
+    "sha256": "dbe0274fb48a09d4d893f5bbb97f9fb80441a9afac9aa25f8157f93fab56ed21"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/worker-web-login-after-768.png",
+    "kind": "new",
+    "sha256": "173f1a434fe26adcf7730bd1f59dfbcb14a77fd3dca5ad5278d59c5da5255e75"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/worker-web-login-before-390.png",
+    "kind": "new",
+    "sha256": "31f73fd08efa7c454898a53e70a6e8adabdb812101daeaa42faf80a6a0d7baae"
+  },
+  {
+    "file": "docs/ui-ux-standardization/evidence/workspace-baseline-20261210.json",
+    "kind": "new",
+    "sha256": "3ecda17d99adc423ad28dbcf0718673e31d589aef5fd544157b058c0a8e1bbd3"
+  },
+  {
+    "file": "scripts/ui-ux/audit-workspace.cjs",
+    "kind": "new",
+    "sha256": "5651b226f9e3e5005f2eb25866978d9ca6a157f821d8e8cfed4eda47249d1d32"
+  },
+  {
+    "file": "scripts/ui-ux/verify-admin-login.cjs",
+    "kind": "new",
+    "sha256": "a5a4682404b684775c11de388593b9b2d7d116efd4504a7a3937bf15f1e513f8"
+  },
+  {
+    "file": "scripts/ui-ux/verify-design-contract.cjs",
+    "kind": "new",
+    "sha256": "25773beb86e01f43319317527fba8f09fe0cbf0a5bc8b3060c75235c2785aca1"
+  },
+  {
+    "file": "scripts/ui-ux/verify-mobile-web.cjs",
+    "kind": "new",
+    "sha256": "6defff0482a72be325b7879c4ae8c4b02ff62c689017df12e85e976d5d5bb463"
+  },
+  {
+    "file": "worker-app/__tests__/orderFsm.test.js",
+    "kind": "modified",
+    "sha256": "bc5ffe41f3f5586bc0437ccaed424aee99fd2ea65e25de2ac1248c5df712884b"
+  },
+  {
+    "file": "worker-app/__tests__/workFinishFlow.test.js",
+    "kind": "modified",
+    "sha256": "9ffaa70e074aba621f711b4fffcbfb75ae3f4c8f563c71a96ce7691f6acd1b42"
+  },
+  {
+    "file": "worker-app/app/(auth)/forgot-password.jsx",
+    "kind": "modified",
+    "sha256": "915b4697f70df006cdc3b14bb2010bff350f60ff72167bb41dfc2326152e7a87"
+  },
+  {
+    "file": "worker-app/app/(auth)/login-worker.jsx",
+    "kind": "modified",
+    "sha256": "d07860b1851d1660d70b6ca938b37a6f98850f8aa614b49bf187622ca50d43b6"
+  },
+  {
+    "file": "worker-app/app/(auth)/register-worker.jsx",
+    "kind": "modified",
+    "sha256": "f847c1a3a0e5e072d28e7737ed15a73f5ea6f490cdc6968a5a5e51b65e1c97ce"
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/earnings.jsx",
+    "kind": "modified",
+    "sha256": "2575e8ffaa7491a41b16545bc8324781bec6181bf72b961a2dac874e924d8e37"
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/index.jsx",
+    "kind": "modified",
+    "sha256": "b7cd3394aeed74df40cd6a5a6ff1d0d9fa88ad21deb5fdd816dc5da6cfa2f0c7"
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/jobs.jsx",
+    "kind": "modified",
+    "sha256": "00ca5dc9c68d7e43eb086b0793e58544eb50982671842d8da84db9eead5a8ae1"
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/profile.jsx",
+    "kind": "modified",
+    "sha256": "4f071951ad76433da9b5c63d55fcd588dc856a3d7e07b5b7a501636f3ee692bd"
+  },
+  {
+    "file": "worker-app/app/(worker)/job/[id].jsx",
+    "kind": "modified",
+    "sha256": "23f9cc7b34e97c6225e0cbd698bb2322a81aebb59a321f1d462873792d31fd97"
+  },
+  {
+    "file": "worker-app/app/(worker)/profile/edit.jsx",
+    "kind": "modified",
+    "sha256": "e88a14b30fa1b3ae8b83893913e682e3dbb4f77e5ec03113b0a3d0f252e337ec"
+  },
+  {
+    "file": "worker-app/app/(worker)/services/index.jsx",
+    "kind": "modified",
+    "sha256": "c392b851d00c0b1c870403dc7af6a786c8f113a565c6bc233139a75d48896ea9"
+  },
+  {
+    "file": "worker-app/app/(worker)/services/register.jsx",
+    "kind": "modified",
+    "sha256": "6607b2987a499917bc1486034b0c54dfc81bf15624b80be14c6b08715c2fcf7b"
+  },
+  {
+    "file": "worker-app/app/(worker)/support/[id].jsx",
+    "kind": "modified",
+    "sha256": "932218bc015d353ff29f2be3bf6ee4ae2db11d74ca6e15bddf5d07d6f08c50b6"
+  },
+  {
+    "file": "worker-app/app/(worker)/support/index.jsx",
+    "kind": "modified",
+    "sha256": "544de783aa4c4e9e664692768793f530cccce8e500fdccf621a4f03f173ca110"
+  },
+  {
+    "file": "worker-app/app/(worker)/support/tickets.jsx",
+    "kind": "modified",
+    "sha256": "3b9a72094e57bc2f2b9e30689d4b43c3ef7b6e53c5319f4fd6c4d05ab8610c49"
+  },
+  {
+    "file": "worker-app/app/common/help.jsx",
+    "kind": "modified",
+    "sha256": "144c30aba794dc6ca2e0cb4ba9708ce91c6043588b2a34c189958108961d2844"
+  },
+  {
+    "file": "worker-app/app/common/settings.jsx",
+    "kind": "modified",
+    "sha256": "338bbd745f3fc0dda0e2f85fbab94dc7969e8e02f4524fdac60acb22e90aafd9"
+  },
+  {
+    "file": "worker-app/src/components/WorkerTrackingMapView.jsx",
+    "kind": "modified",
+    "sha256": "8eb68ee23e18468532f8aadf5fe1a00572d5952b9a5123916142eec592692548"
+  },
+  {
+    "file": "worker-app/src/components/diagnosis/DiagnosisChoices.jsx",
+    "kind": "modified",
+    "sha256": "74ed709a1cf5e9725d9ad151d3b1cba018dba44cef97bf19be53f8c1a46874b4"
+  },
+  {
+    "file": "worker-app/src/components/feedback/FeedbackState.d.ts",
+    "kind": "new",
+    "sha256": "0a073638ee104e264460d1ab56c5ca7ef7754359976ff61653c60fd092598be9"
+  },
+  {
+    "file": "worker-app/src/components/feedback/Skeleton.d.ts",
+    "kind": "new",
+    "sha256": "b76cd4d19a6565541420ce8975d5577e131fc6d2bfe9ff48104472de856671e6"
+  },
+  {
+    "file": "worker-app/src/components/ui/Button.d.ts",
+    "kind": "new",
+    "sha256": "6cc4b3cad9a6a5137adf62ef74f8c5ba4f7f48b9fd1270e349a1e641114b9e5f"
+  },
+  {
+    "file": "worker-app/src/components/ui/SearchField.jsx",
+    "kind": "new",
+    "sha256": "b299910b372d96c8626fde4d22b9657ae043a6e2ba0d83bb6b6da2c6c3721be9"
+  },
+  {
+    "file": "worker-app/src/features/auth/components/StepIndicator.jsx",
+    "kind": "modified",
+    "sha256": "620397221891680ddb128809ae0b39fc8a5848d42ae095d51a91caa716854136"
+  },
+  {
+    "file": "worker-app/src/features/auth/components/WorkerApprovalForm.jsx",
+    "kind": "modified",
+    "sha256": "7b2926078473aba379bf081600271c00185ebf9dc883b1997d4c679a83372390"
+  },
+  {
+    "file": "worker-app/src/features/auth/components/workerLogin.styles.js",
+    "kind": "new",
+    "sha256": "32c0e874e1341f62b3fdea1cbe383b14be369afe3082f19933abef50de5b2888"
+  },
+  {
+    "file": "worker-app/src/features/bank-account/BankAccountParts.jsx",
+    "kind": "modified",
+    "sha256": "94744d320f3c5349d59f4a3364b278908399181c20c12f29cfd25fcae7b09d30"
+  },
+  {
+    "file": "worker-app/src/features/bank-account/BankAccountScreen.jsx",
+    "kind": "modified",
+    "sha256": "9e7c1c9a7ea02390d0a7bbc1a676a42954fb4600dfeece9085797e73e7be894c"
+  },
+  {
+    "file": "worker-app/src/features/bank-account/BankNotifications.jsx",
+    "kind": "modified",
+    "sha256": "c2722e31a80502dc9ea160bf796fbe79df74bf4352cff8c8b85c340d68f25158"
+  },
+  {
+    "file": "worker-app/src/features/face-research/ResearchScreen.jsx",
+    "kind": "modified",
+    "sha256": "25430e854afe6d3e6560153501d3d263401e8765eb63c40c629afd6cdad5bfbd"
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/BiometricOvalFrame.jsx",
+    "kind": "modified",
+    "sha256": "ffc8908ba980c83c389b9a7e9b33448a41f0b42b2de34ba0bdbae924c010cede"
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/FaceEnrolledCard.jsx",
+    "kind": "modified",
+    "sha256": "c8526e1b0c070148003e9d4363d5b39e9b64472a55a7205763c0132e9b24a5d5"
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/FaceIdentityCard.jsx",
+    "kind": "modified",
+    "sha256": "4f42607add5e9cbc3a505c3bc36b2dbcfddf100504cf817fe4d1245bd3de2aad"
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/FaceLoginPrompt.jsx",
+    "kind": "modified",
+    "sha256": "69c1ce2c76d9a74035cae335a70ac677d9d90128b097918f630e276eda2680b8"
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/VerificationResultModal.jsx",
+    "kind": "modified",
+    "sha256": "68d309ed93a9cfb559d09fdcd244bdc9d23e942ad7dd740506ff8e9d5d6b8ac3"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ChipBar.jsx",
+    "kind": "modified",
+    "sha256": "53592900ab65587492589b9c36b37f24bdbbf39f211acb9253cd26774cf1d949"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/RegisteredServiceItem.jsx",
+    "kind": "modified",
+    "sha256": "e99bdf706417a034013e2845de4dd81c631bcf1f57c0978a1bfe519c5cce04ed"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceCheckboxItem.jsx",
+    "kind": "modified",
+    "sha256": "1bf9b67adcd4cb1b00a4aaed6d94b1acb0fa9fcef6660a90f0618538360e92b7"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceNotifications.jsx",
+    "kind": "modified",
+    "sha256": "1b7043bb1b128bcd29f944cbe34adc0c0a9e5be0eacc6fa4f6a8bb6fb66257e3"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceObjectSection.jsx",
+    "kind": "modified",
+    "sha256": "c299ea2177db0475ade4f5ee79844a3cde966e8fcc24d1919fcebe5d1ed33d65"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceOverview.jsx",
+    "kind": "modified",
+    "sha256": "827575cabf936a56c6e360332a71c07b6d77be0db4a8f2de019f676fe81ff564"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceRegistrationSuccessModal.jsx",
+    "kind": "modified",
+    "sha256": "5ef081d9ff35047eca8140ba948fb9da36617fcf8a0f50b4a00a9029c7fe19e2"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceReviewNotificationModal.jsx",
+    "kind": "modified",
+    "sha256": "95fdd880f6ce311dcf22f62677e24fec384442194ae214b0f91348b91a7f5568"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceScreen.jsx",
+    "kind": "modified",
+    "sha256": "c6f1503542a4f12663065500ae99dd145baa6dbf92584ed6389b8a131683e2f1"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceSearchInput.jsx",
+    "kind": "modified",
+    "sha256": "557271e07d25dd02df496d5cb8e99045cc1cfa2c6c3435669d5f815316b28633"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceSelector.jsx",
+    "kind": "modified",
+    "sha256": "48981758864ce6b0898aef7908d03de23af4a988e9300578af913deb0bacf19b"
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceStatusBadge.jsx",
+    "kind": "modified",
+    "sha256": "ebf915e664d3f643b43dadec2300b9a12d18bbd464f8ffaa4ea8b9033433c401"
+  },
+  {
+    "file": "worker-app/src/features/orders/components/AfterPhotoCapture.jsx",
+    "kind": "modified",
+    "sha256": "28b1e51d2e2ada5362b7caf8d0e1b6701d660d0d1ddb381cc197d616efe43a15"
+  },
+  {
+    "file": "worker-app/src/features/orders/components/ArrivedStepSection.jsx",
+    "kind": "modified",
+    "sha256": "bdc3e864d46dbb3059397cf0ba44894c1954dd55324719fb6ddf15f03fe5b614"
+  },
+  {
+    "file": "worker-app/src/features/orders/components/BeforePhotoCapture.jsx",
+    "kind": "modified",
+    "sha256": "132b500ad99c374135cedc74d806eed80776b1c82dbd5e1b47281fcf163bfbb0"
+  },
+  {
+    "file": "worker-app/src/features/orders/components/EvidenceCameraModal.jsx",
+    "kind": "modified",
+    "sha256": "c7303d2123afc419929bab22e38cbb9e88aaa7f753a326c36a3c4b7079492324"
+  },
+  {
+    "file": "worker-app/src/features/orders/components/WorkTimerSection.jsx",
+    "kind": "modified",
+    "sha256": "f48c25af8b0595005c2f2ddf4b9c2c146db3b8887cdc3d64351b23bc11906db1"
+  },
+  {
+    "file": "worker-app/src/features/services/components/PriceListAccordion.tsx",
+    "kind": "modified",
+    "sha256": "535b4713288893b704a3faac933f32f1ed38d900de5dbe5aac89f64a63f91d4f"
+  },
+  {
+    "file": "worker-app/src/features/services/screens/PriceEstimateScreen.tsx",
+    "kind": "modified",
+    "sha256": "74501aa75e08a1eccafc93cb82c852f577d0e97255526fdb68be435aee21198f"
+  },
+  {
+    "file": "worker-app/src/features/support/components/AttachmentGallery.jsx",
+    "kind": "modified",
+    "sha256": "66cd048472060eb38ed7a36f898b02f199c7c573f60a9fd86264739d1a2fd1ac"
+  },
+  {
+    "file": "worker-app/src/features/support/components/AttachmentPicker.jsx",
+    "kind": "modified",
+    "sha256": "656fda2cf8f78632c3461118108753970fc61c40f5f944c35ebeec0af07b77a9"
+  },
+  {
+    "file": "worker-app/src/features/support/components/CategorySelector.jsx",
+    "kind": "modified",
+    "sha256": "c1cd23d8b9f012d8831fcb6dfcb18ea57b6026b93d0814d565e77e686ae1ee91"
+  },
+  {
+    "file": "worker-app/src/features/support/components/EmergencyNotice.jsx",
+    "kind": "modified",
+    "sha256": "7ee88e773611bc9c247716195c3d592615872bc8810bc44c6ef52523ee2d44d5"
+  },
+  {
+    "file": "worker-app/src/features/support/components/FaqItem.jsx",
+    "kind": "modified",
+    "sha256": "f48f866150b9a634b4f7de5fc13f92ede0393bb5b0ab6ec8e516f661a9f4d7db"
+  },
+  {
+    "file": "worker-app/src/features/support/components/FaqList.jsx",
+    "kind": "modified",
+    "sha256": "0b7fa6fc1778c144293cbf4f8b2edb9fb570d7f513449fdbdec64231c31e1762"
+  },
+  {
+    "file": "worker-app/src/features/support/components/FormField.jsx",
+    "kind": "modified",
+    "sha256": "6927fb572d36b45255c6ed98deccb933d7cfddfeba073951e19b636e90b3f4d8"
+  },
+  {
+    "file": "worker-app/src/features/support/components/MessageList.jsx",
+    "kind": "modified",
+    "sha256": "10bf6298b47d44340db30e349658b53cf6d38710a54c03d646dac4ed6b813a43"
+  },
+  {
+    "file": "worker-app/src/features/support/components/RelatedOrderSelector.jsx",
+    "kind": "modified",
+    "sha256": "044ee7388254c4e66f5c61421d373736c014cf33f6ea364c222d6821fc2a1b46"
+  },
+  {
+    "file": "worker-app/src/features/support/components/ReplyInput.jsx",
+    "kind": "modified",
+    "sha256": "5d768009a9189f1906128fe78ed436ba9cab49715adafe8a791618b445727f95"
+  },
+  {
+    "file": "worker-app/src/features/support/components/ResolutionCard.jsx",
+    "kind": "modified",
+    "sha256": "56da48058bce5f69911085fdf3f6e62b685253a68e44286c62f7274a4c7d2025"
+  },
+  {
+    "file": "worker-app/src/features/support/components/StatusBadge.jsx",
+    "kind": "modified",
+    "sha256": "5c7793b4ba4067f8debb483fd0b1231473e5854d718a4fb622341eee0a734c02"
+  },
+  {
+    "file": "worker-app/src/features/support/components/StatusFilterBar.jsx",
+    "kind": "modified",
+    "sha256": "b8e87472e5754c52e293acb961e94feca79374bcac1d8aaf345badbf8fcbabbe"
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportActionCard.jsx",
+    "kind": "modified",
+    "sha256": "d7ae0d72870de7a939a7781b7ef01959ee42f6eac457cee2955c0aaf78c73513"
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportScreen.jsx",
+    "kind": "modified",
+    "sha256": "53ae186946302a1b4ac30e415ac659753b093714a9be63ea58f3b16b0a2ad1ca"
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportSearchInput.jsx",
+    "kind": "modified",
+    "sha256": "01931e0bddfdbcdfe94cbc97f1d87c3715d9e6d32745ceedd51cfe8899fca7c3"
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportTopicGrid.jsx",
+    "kind": "modified",
+    "sha256": "6790f4f0fb02610ebb7b5df183981d0feb6944ec575e1bf383a3bce7764c9c8e"
+  },
+  {
+    "file": "worker-app/src/features/support/components/TechnicalNotice.jsx",
+    "kind": "modified",
+    "sha256": "8f73b9c16c203528bbe781e6953fd8c55bc4b7bed9eb92d279d26d2dd0230391"
+  },
+  {
+    "file": "worker-app/src/features/support/components/TicketCard.jsx",
+    "kind": "modified",
+    "sha256": "6c33a756fb8675f4bd1d9f1a700e73c6246563cfd7ec5ea316bea6ce00b1f4c0"
+  },
+  {
+    "file": "worker-app/src/features/support/components/TicketSummaryCard.jsx",
+    "kind": "modified",
+    "sha256": "3226a5d7f095029fa9fa0f022c82a918714db52b140ff209d1f1ea4f962beb81"
+  },
+  {
+    "file": "worker-app/src/features/support/components/UploadProgress.jsx",
+    "kind": "modified",
+    "sha256": "f218b9049a28e5531b2a9c54e86f8cc91f0669cfa1bc509ef5d656465704a28b"
+  },
+  {
+    "file": "worker-app/src/features/support/hooks/useSupportTheme.js",
+    "kind": "modified",
+    "sha256": "bf10e295150f0e1c8fc4697afa58851d90d159ade71791aa4e141f162f7919e9"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletActionForm.jsx",
+    "kind": "modified",
+    "sha256": "6eba444aa8053271b4106d6e26a689609be4e42f5ec2487041f0eb509c2a5c92"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletActionPresets.jsx",
+    "kind": "modified",
+    "sha256": "9f1a3d1f238b3087089d69229918e07ae1cfe111c17216fe68c91fab4fc240d9"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletBalanceCard.jsx",
+    "kind": "modified",
+    "sha256": "f5b77bff3eb6469c6402f652e55b61a20adf62e2af69617c18e151212b259cc0"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletHistorySection.jsx",
+    "kind": "modified",
+    "sha256": "02af56a852f47633654d505a0f23b6ce5df76f531336cf334c19cea98fa1d512"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletLiveBanner.jsx",
+    "kind": "modified",
+    "sha256": "e67326e78ddd383333e530eb04430c330cdd8cb60c90bf21f382441c10f9ca5b"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletPendingQrBox.jsx",
+    "kind": "modified",
+    "sha256": "42b7765293381452c8495d0ccced67222af67fe1caae1dca6131ad836c5c5cb6"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletRequestDetailCard.jsx",
+    "kind": "modified",
+    "sha256": "88a045fa3891b6bd51e6d438723840f2be46db3fae7835463e78964646c1d8f9"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletStatusBanner.jsx",
+    "kind": "modified",
+    "sha256": "10f692b48ef7206330d167e200997f0378cd0bb53cbfa2d54fe9cb94c3fda042"
+  },
+  {
+    "file": "worker-app/src/features/wallet/WorkerWalletScreen.jsx",
+    "kind": "modified",
+    "sha256": "38b8f6f439efa11d94cf7a1a23f501a9a489a86ee185e3161157f93707424176"
+  },
+  {
+    "file": "worker-app/src/features/workbench/JobDatePicker.jsx",
+    "kind": "modified",
+    "sha256": "6f3d080ba5db429f3c543f6f1599907df9313848b1737f9a27d7c190afb7a667"
+  },
+  {
+    "file": "worker-app/src/theme/tokens.d.ts",
+    "kind": "new",
+    "sha256": "8aabba3eaedb22b32d15d3b63b9c2acf2e02fbe31f3b9941267a9045753da93b"
+  }
+]

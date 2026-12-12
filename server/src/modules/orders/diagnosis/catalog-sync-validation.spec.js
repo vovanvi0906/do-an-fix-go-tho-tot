@@ -9,6 +9,7 @@ describe('Catalog Sync and Server-side Commercial Invariants', () => {
     ordersService = Object.create(OrdersService.prototype);
     adminService = Object.create(AdminService.prototype);
     tx = {
+      systemSetting: { findFirst: jest.fn().mockResolvedValue(null) },
       order: { create: jest.fn().mockImplementation(async ({ data }) => ({ id: 'order-99', ...data })) },
       orderStatusHistory: { create: jest.fn() },
       orderImage: { create: jest.fn() },

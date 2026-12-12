@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef, useState } from "react";
 import { View, Text, Modal, TouchableOpacity, StyleSheet } from "react-native";
@@ -117,27 +118,27 @@ const createStyles = (C) => StyleSheet.create({
     flex: 1,
     backgroundColor: "#020810CC",
     justifyContent: "center",
-    padding: 24,
+    padding: spacing.section,
   },
   card: {
     backgroundColor: C.paper,
     borderColor: C.line,
     borderWidth: 1,
-    borderRadius: 24,
-    padding: 25,
-    gap: 17,
+    borderRadius: radius.card,
+    padding: spacing.section,
+    gap: spacing.lg,
   },
-  eyebrow: { color: C.green, fontSize: 11, letterSpacing: 2 },
-  title: { color: C.ink, fontSize: 23, fontWeight: "700" },
-  message: { color: C.muted, fontSize: 14, lineHeight: 22 },
-  note: { color: C.muted, fontSize: 12, lineHeight: 20 },
+  eyebrow: { color: C.green, fontSize: typography.caption.fontSize, letterSpacing: 2 },
+  title: { color: C.ink, fontSize: typography.title.fontSize, fontWeight: "700" },
+  message: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.body.lineHeight },
+  note: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
   primary: {
     backgroundColor: C.primary,
-    borderRadius: 12,
-    padding: 15,
+    borderRadius: radius.control,
+    padding: spacing.lg,
     alignItems: "center",
   },
   primaryText: { color: C.onPrimary, fontWeight: "700" },
-  secondary: { padding: 10, alignItems: "center" },
-  secondaryText: { color: C.muted, fontSize: 13 },
+  secondary: { padding: spacing.sm, alignItems: "center" },
+  secondaryText: { color: C.muted, fontSize: typography.caption.fontSize },
 });

@@ -1,11 +1,14 @@
-import React, { useEffect, useRef } from 'react';
-import { View, Text, Image, Animated, Easing, Platform, Dimensions, StyleSheet } from 'react-native';
+import React from 'react';
+import { View, Text, Image, ScrollView, Animated, useWindowDimensions, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useAppTheme } from '../../../../theme';
+import { useButtonMotion } from '../../../../components/ui/useButtonMotion';
 import type { FocusBox } from '../../../../services/api/aiService';
 import { computeCroppedFrameStyle } from '../../hooks/focusFrameMath';
 import { SCAN_MESSAGES } from '../../hooks/useAiScanFlow';
+import { spacing, typography } from '../../../../theme/tokens';
 
 interface AiScanScanningStepProps {
   imageUri: string | null;
@@ -14,85 +17,87 @@ interface AiScanScanningStepProps {
   statusTextIndex: number;
 }
 
-const isNative = Platform.OS !== 'web';
-const FRAME_SIZE = Math.min(Dimensions.get('window').width - 72, 276);
-
 export function AiScanScanningStep({ imageUri, focusBox, focusImgSize, statusTextIndex }: AiScanScanningStepProps) {
-  const { colors } = useAppTheme();
-  const laserAnim = useRef(new Animated.Value(0)).current;
-  const cropped = computeCroppedFrameStyle(focusBox, focusImgSize, FRAME_SIZE);
-
-  useEffect(() => {
-    laserAnim.setValue(0);
-    const loop = Animated.loop(
-      Animated.sequence([
-        Animated.timing(laserAnim, { toValue: 1, duration: 1100, easing: Easing.inOut(Easing.ease), useNativeDriver: isNative }),
-        Animated.timing(laserAnim, { toValue: 0, duration: 1100, easing: Easing.inOut(Easing.ease), useNativeDriver: isNative }),
-      ])
-    );
-    loop.start();
-    return () => loop.stop();
-  }, [laserAnim]);
-
-  const laserTranslateY = laserAnim.interpolate({ inputRange: [0, 1], outputRange: [0, cropped.frameH - 30] });
-
-  return (
-    <View nativeID="modal-ai-scanning-body" style={s.body}>
-      <View nativeID="modal-ai-image-scan-container" style={[s.scanFrame, { width: cropped.frameW, height: cropped.frameH, borderColor: colors.primary }]}>
-        {imageUri ? <Image source={{ uri: imageUri }} style={[s.image, cropped.imageStyle]} resizeMode="cover" /> : null}
-        <View style={s.scrim} />
-        <View style={[s.corner, s.cTL]} />
-        <View style={[s.corner, s.cTR]} />
-        <View style={[s.corner, s.cBL]} />
-        <View style={[s.corner, s.cBR]} />
-
-        <View style={s.liveBadge}>
-          <View style={s.liveDot} />
-          <Text style={s.liveBadgeText}>AI VISION ĐANG QUÉT</Text>
+  const { colors: C } = useAppTheme();
+  const { width } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const frameSize = Math.max(150, Math.min(width - 96, 276));
+  const cropped = computeCroppedFrameStyle(focusBox, focusImgSize, frameSize);
+  const motion = useButtonMotion({ blocked: false, active: true, shimmer: true, width: cropped.frameW });
+  return <ScrollView nativeID="modal-ai-scanning-body" style={s.scroll} showsVerticalScrollIndicator={false}
+    contentContainerStyle={[s.body, { paddingBottom: Math.max(insets.bottom, spacing.section) }]}>
+    <View style={s.copy}>
+      <Text style={[s.eyebrow, { color: C.brand }]}>03 / AI VISION</Text>
+      <Text accessibilityRole="header" style={[s.title, { color: C.text }]}>Đang tìm gợi ý cho bạn</Text>
+      <Text style={[s.subtitle, { color: C.textSecondary }]}>AI đang phân tích thiết bị trong vùng ảnh bạn đã chọn.</Text>
+    </View>
+    <View style={s.scanner}>
+      <LinearGradient colors={['#091625', '#12364D', '#091625']} style={StyleSheet.absoluteFill} />
+      <View nativeID="modal-ai-image-scan-container" style={[s.frame, { width: cropped.frameW, height: cropped.frameH }]}>
+        {imageUri ? <Image accessibilityLabel="Ảnh thiết bị đang phân tích" source={{ uri: imageUri }} style={[s.image, cropped.imageStyle]} resizeMode="cover" /> : null}
+        <LinearGradient colors={['rgba(2,12,27,0.18)', 'transparent', 'rgba(2,12,27,0.45)']} style={StyleSheet.absoluteFill} />
+        <View pointerEvents="none" style={s.grid}>
+          {[1, 2, 3].map(index => <React.Fragment key={index}>
+            <View style={[s.gridV, { left: `${index * 25}%` }]} /><View style={[s.gridH, { top: `${index * 25}%` }]} />
+          </React.Fragment>)}
         </View>
-
-        <Animated.View style={[s.laserBeam, { width: cropped.frameW, transform: [{ translateY: laserTranslateY }] }]}>
-          <LinearGradient colors={['rgba(56,189,248,0.02)', 'rgba(56,189,248,0.8)', 'rgba(56,189,248,0.04)']} style={StyleSheet.absoluteFill} />
-          <View style={s.laserLine} />
+        <Animated.View pointerEvents="none" style={[s.beam, { transform: [{ translateY: motion.breath.interpolate({ inputRange: [0, 1], outputRange: [0, cropped.frameH - 32] }) }] }]}>
+          <LinearGradient colors={['transparent', 'rgba(34,211,238,0.38)']} style={{ flex: 1 }} />
+          <LinearGradient colors={['transparent', '#67E8F9', '#ECFEFF', '#67E8F9', 'transparent']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.laser} />
         </Animated.View>
-      </View>
-
-      <View nativeID="modal-ai-scan-status-box" style={[s.statusCard, { backgroundColor: colors.surfaceMuted, borderColor: colors.border }]}>
-        <View style={[s.statusIcon, { backgroundColor: colors.primaryLight }]}>
-          <Ionicons name="sparkles" size={15} color={colors.primary} />
-        </View>
-        <View style={{ flex: 1 }}>
-          <Text style={[s.statusText, { color: colors.textDark }]}>{SCAN_MESSAGES[statusTextIndex]}</Text>
-          <Text style={[s.statusHint, { color: colors.textSub }]}>Bước {statusTextIndex + 1}/{SCAN_MESSAGES.length} • Vui lòng giữ nguyên màn hình</Text>
-        </View>
+        <View style={[s.corner, s.tl]} /><View style={[s.corner, s.tr]} />
+        <View style={[s.corner, s.bl]} /><View style={[s.corner, s.br]} />
+        <View style={s.frameBadge}><View style={s.dot} /><Text style={s.frameLabel}>VÙNG ẢNH ĐÃ CHỌN</Text></View>
       </View>
     </View>
-  );
+    <View nativeID="modal-ai-scan-status-box" style={[s.status, { backgroundColor: C.brandTint, borderColor: C.brand + '55' }]}>
+      <View style={s.statusRow}>
+        <Animated.View style={{ transform: [{ rotate: motion.sweep.interpolate({ inputRange: [0, 1], outputRange: ['0deg', '360deg'] }) }] }}>
+          <Ionicons name="scan-outline" size={24} color={C.brand} />
+        </Animated.View>
+        <Text accessibilityLiveRegion="polite" style={[typography.label, s.statusText, { color: C.text }]}>{SCAN_MESSAGES[statusTextIndex] || 'Đang phân tích ảnh…'}</Text>
+      </View>
+      <View style={[s.track, { backgroundColor: C.border }]} accessibilityRole="progressbar" accessibilityLabel="Đang phân tích ảnh" accessibilityValue={{ text: 'Đang chờ kết quả' }}>
+        <Animated.View style={[s.segment, { backgroundColor: C.brand,
+          transform: [{ translateX: motion.breath.interpolate({ inputRange: [0, 1], outputRange: [-25, 130] }) }],
+        }]} />
+      </View>
+      <Text style={[typography.caption, { color: C.textSecondary }]}>Bạn sẽ xác nhận thiết bị và chọn dịch vụ sau khi có kết quả.</Text>
+    </View>
+    <View style={s.notice}><Ionicons name="shield-checkmark-outline" size={16} color={C.textMuted} />
+      <Text style={[s.noticeText, { color: C.textMuted }]}>Kết quả AI là gợi ý, không thay thế kiểm tra trực tiếp của thợ.</Text>
+    </View>
+  </ScrollView>;
 }
 
 const s = StyleSheet.create({
-  body: { padding: 22, alignItems: 'center', gap: 16 },
-  scanFrame: {
-    borderRadius: 22, overflow: 'hidden', backgroundColor: '#081224', borderWidth: 1.5,
-    shadowColor: '#38BDF8', shadowOffset: { width: 0, height: 8 }, shadowOpacity: 0.35, shadowRadius: 14, elevation: 8,
-  },
-  image: { width: '100%', height: '100%', opacity: 0.9 },
-  scrim: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(8,18,36,0.22)' },
-  corner: { position: 'absolute', width: 22, height: 22, borderColor: '#38BDF8' },
-  cTL: { top: 12, left: 12, borderTopWidth: 3, borderLeftWidth: 3, borderTopLeftRadius: 6 },
-  cTR: { top: 12, right: 12, borderTopWidth: 3, borderRightWidth: 3, borderTopRightRadius: 6 },
-  cBL: { bottom: 12, left: 12, borderBottomWidth: 3, borderLeftWidth: 3, borderBottomLeftRadius: 6 },
-  cBR: { bottom: 12, right: 12, borderBottomWidth: 3, borderRightWidth: 3, borderBottomRightRadius: 6 },
-  liveBadge: {
-    position: 'absolute', top: 14, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6,
-    paddingHorizontal: 10, paddingVertical: 5, borderRadius: 999, backgroundColor: 'rgba(8,18,36,0.78)', borderWidth: 1, borderColor: 'rgba(56,189,248,0.4)',
-  },
-  liveDot: { width: 6, height: 6, borderRadius: 3, backgroundColor: '#38BDF8' },
-  liveBadgeText: { fontSize: 10, fontWeight: '800', color: '#E0F2FE', letterSpacing: 0.5 },
-  laserBeam: { position: 'absolute', left: 0, height: 30 },
-  laserLine: { position: 'absolute', top: '50%', left: 0, right: 0, height: 2, backgroundColor: '#FFFFFF' },
-  statusCard: { width: '100%', flexDirection: 'row', alignItems: 'center', gap: 10, padding: 12, borderRadius: 16, borderWidth: 1 },
-  statusIcon: { width: 32, height: 32, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
-  statusText: { fontSize: 13, fontWeight: '700' },
-  statusHint: { fontSize: 11, marginTop: 1 },
+  scroll: { flexShrink: 1 },
+  body: { padding: spacing.lg, alignItems: 'center', gap: spacing.xl },
+  copy: { alignItems: 'center', gap: spacing.sm },
+  eyebrow: { fontSize: 10, letterSpacing: 1.8, fontWeight: '700' },
+  title: { fontSize: 23, lineHeight: 31, fontWeight: '700', textAlign: 'center', letterSpacing: -0.5 },
+  subtitle: { ...typography.caption, textAlign: 'center' },
+  scanner: { width: '100%', alignItems: 'center', padding: spacing.lg, borderRadius: 22, borderWidth: 1, borderColor: '#214660', overflow: 'hidden' },
+  frame: { borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: '#67E8F9' },
+  image: { width: '100%', height: '100%' },
+  grid: { ...StyleSheet.absoluteFillObject },
+  gridV: { position: 'absolute', top: 0, bottom: 0, width: 0.5, backgroundColor: 'rgba(165,243,252,0.22)' },
+  gridH: { position: 'absolute', left: 0, right: 0, height: 0.5, backgroundColor: 'rgba(165,243,252,0.22)' },
+  beam: { position: 'absolute', left: 0, right: 0, top: 0, height: 32 },
+  laser: { height: 2, shadowColor: '#22D3EE', shadowOpacity: 1, shadowRadius: 8, shadowOffset: { width: 0, height: 0 } },
+  corner: { position: 'absolute', width: 20, height: 20, borderColor: '#A5F3FC' },
+  tl: { top: 0, left: 0, borderTopWidth: 3, borderLeftWidth: 3 },
+  tr: { top: 0, right: 0, borderTopWidth: 3, borderRightWidth: 3 },
+  bl: { bottom: 0, left: 0, borderBottomWidth: 3, borderLeftWidth: 3 },
+  br: { bottom: 0, right: 0, borderBottomWidth: 3, borderRightWidth: 3 },
+  frameBadge: { position: 'absolute', bottom: 10, left: 10, flexDirection: 'row', gap: 6, alignItems: 'center', padding: 6, backgroundColor: 'rgba(4,19,34,0.85)', borderRadius: 6 },
+  dot: { width: 5, height: 5, borderRadius: 3, backgroundColor: '#67E8F9' },
+  frameLabel: { color: '#CFFAFE', fontSize: 8, fontWeight: '700', letterSpacing: 1 },
+  status: { width: '100%', padding: spacing.lg, gap: spacing.md, borderRadius: 18, borderWidth: 1 },
+  statusRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  statusText: { flex: 1 },
+  track: { height: 3, borderRadius: 2, overflow: 'hidden' },
+  segment: { width: '35%', height: 3, borderRadius: 2 },
+  notice: { flexDirection: 'row', gap: spacing.sm },
+  noticeText: { ...typography.caption, flex: 1 },
 });

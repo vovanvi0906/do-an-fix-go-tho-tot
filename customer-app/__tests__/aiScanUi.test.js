@@ -1,7 +1,7 @@
 import React from 'react';
 import { Animated, ScrollView } from 'react-native';
 import { AiScanResultStep } from '../src/features/home/components/ai-scan/AiScanResultStep';
-import { fireEvent, render, waitFor } from '@testing-library/react-native';
+import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
 import * as ImagePicker from 'expo-image-picker';
 
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
@@ -40,13 +40,16 @@ import AiScanModal from '../src/features/home/components/AiScanModal';
 describe('Redesigned AI Scan Banner & Modal', () => {
   beforeEach(() => jest.clearAllMocks());
 
-  it('renders redesigned AiBanner and handles scan button press', () => {
+  it('renders redesigned AiBanner and handles scan button press', async () => {
     const onScanPress = jest.fn();
     const ui = render(<AiBanner onScanPress={onScanPress} />);
 
-    expect(ui.getByText('FIXGO AI VISION')).toBeTruthy();
-    expect(ui.getByText('Chụp ảnh để AI đề xuất dịch vụ')).toBeTruthy();
-    expect(ui.getByText('Bắt đầu quét')).toBeTruthy();
+    expect(ui.getByText('Kết quả gợi ý không thay thế việc kiểm tra trực tiếp của thợ.')).toBeTruthy();
+    expect(ui.getByText('Tìm dịch vụ bằng ảnh')).toBeTruthy();
+    expect(ui.getByText('Chụp hoặc chọn ảnh')).toBeTruthy();
+    expect(ui.getByLabelText('Ảnh minh họa máy lạnh trong khung quét AI')).toBeTruthy();
+    // Flush the OS reduced-motion preference read before interacting.
+    await waitFor(() => expect(ui.getByTestId('ai-scan-beam', { includeHiddenElements: true })).toBeTruthy());
 
     fireEvent.press(ui.getByLabelText('Bắt đầu quét ảnh để AI đề xuất dịch vụ'));
     expect(onScanPress).toHaveBeenCalledTimes(1);
@@ -56,9 +59,10 @@ describe('Redesigned AI Scan Banner & Modal', () => {
     const onClose = jest.fn();
     const onConfirmBooking = jest.fn();
     const ui = render(<AiScanModal visible onClose={onClose} onConfirmBooking={onConfirmBooking} />);
+    await act(async () => {});
 
     expect(ui.getByText('AI Đề Xuất Dịch Vụ')).toBeTruthy();
-    expect(ui.getByText('Mở máy ảnh (Camera)')).toBeTruthy();
+    expect(ui.getByText('Mở máy ảnh')).toBeTruthy();
 
     fireEvent.press(ui.getByText('Chọn từ thư viện ảnh'));
 

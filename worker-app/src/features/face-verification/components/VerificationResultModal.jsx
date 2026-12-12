@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import { useAppTheme } from '../../../theme';
 import React from 'react';
 import { View, Text, StyleSheet, Modal, TouchableOpacity } from 'react-native';
@@ -53,13 +54,13 @@ const createStyles = (C) => StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.5)',
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 24,
+    padding: spacing.section,
   },
   card: {
     width: '100%',
     backgroundColor: C.paper,
-    borderRadius: 20,
-    padding: 24,
+    borderRadius: radius.card,
+    padding: spacing.section,
     alignItems: 'center',
     elevation: 8,
   },
@@ -69,26 +70,26 @@ const createStyles = (C) => StyleSheet.create({
     borderRadius: 40,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   successBg: { backgroundColor: C.mint },
   failBg: { backgroundColor: C.errorBg },
-  title: { fontSize: 18, fontWeight: '700', color: C.ink, marginBottom: 8 },
-  scoreText: { fontSize: 15, color: C.muted, marginBottom: 6 },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700', color: C.ink, marginBottom: spacing.sm },
+  scoreText: { fontSize: typography.body.fontSize, color: C.muted, marginBottom: spacing.xs },
   boldScore: { fontWeight: '700', color: C.info },
-  message: { fontSize: 13, color: C.muted, textAlign: 'center', marginBottom: 20 },
+  message: { fontSize: typography.caption.fontSize, color: C.muted, textAlign: 'center', marginBottom: spacing.xl },
   btnRow: { width: '100%' },
   btnPrimary: {
     backgroundColor: C.primary,
-    paddingVertical: 14,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
   },
   btnRetry: {
     backgroundColor: C.primary,
-    paddingVertical: 14,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
   },
-  btnPrimaryText: { color: C.onPrimary, fontSize: 15, fontWeight: '700' },
+  btnPrimaryText: { color: C.onPrimary, fontSize: typography.body.fontSize, fontWeight: '700' },
 });

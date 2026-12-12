@@ -1,3 +1,4 @@
+import { spacing } from '../../../src/theme/tokens';
 import React from 'react';
 import { ActivityIndicator } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -27,7 +28,7 @@ export default function SupportTicketDetailScreen() {
   return (
     <SupportScreen title="Chi tiết yêu cầu" nativeID="support-ticket-detail-screen" footer={footer}
       refreshing={d.refreshing} onRefresh={d.reload}>
-      {d.loading ? <ActivityIndicator color={C.green} style={{ marginTop: 40 }} /> : !t ? (
+      {d.loading ? <ActivityIndicator color={C.green} style={{ marginTop: spacing.xxxl }} /> : !t ? (
         <WorkerUI.Empty icon={CloudOff} title="Không thể tải yêu cầu" description={d.error || 'Yêu cầu không tồn tại.'} action="Thử lại" onPress={d.reload} />
       ) : (
         <>

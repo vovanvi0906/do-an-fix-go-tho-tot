@@ -1,4 +1,6 @@
 import React from 'react';
+jest.mock('../src/services/api/voucherService', () => ({ voucherService: { list: jest.fn(async () => []) }, toVoucherTicket: value => value }));
+jest.mock('../src/features/services/hooks/useCatalogRealtime', () => ({ useCatalogRealtime: jest.fn() }));
 import { Text, TouchableOpacity, View } from 'react-native';
 import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
 

@@ -1,0 +1,1002 @@
+[
+  {
+    "status": " M",
+    "file": "client/src/components/feedback/EmptyState.jsx",
+    "sha256": "0093a3252fa834a77e51eef3931393ef40a06e793eea4a92580a52298432aa7a"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/feedback/ErrorState.jsx",
+    "sha256": "f193569009e37ac75b87fafdb12a71953d88357fbc6aaadd16ba66b866ab4b33"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/feedback/Loading.jsx",
+    "sha256": "6c30d98190f662893be2f4f9eb5701246fa53a940ccda4b842c0013552771f7c"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/layout/Breadcrumb.jsx",
+    "sha256": "1601cf927f41b6661d5625c2c9b1d49b5f2c6a0d908785198df0d0738d085cec"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/layout/Sidebar.jsx",
+    "sha256": "a362d82850e39da3ea6e3432473491fecd7066c4722920e35bd37d4245eda57e"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/table/DataTable.jsx",
+    "sha256": "8e42ca0aae518af92df8812374268b397f6ff82ea07db33b86697dbcab6ba403"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/table/TableEmpty.jsx",
+    "sha256": "d8d745d89c08758a069dbbdbc1e06c84eba0162dafa779f7759514c5c7162360"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/ui/Badge.jsx",
+    "sha256": "d1da202ae98ef4db15f48766803d235b7d066b965b92913da50c2bb651e0eae1"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/ui/Button.jsx",
+    "sha256": "dd9b4a0122a0fbd5483f535dbffc14d6dde0c6d024c1ec7a6749a1b4c2fa853a"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/ui/Dropdown.jsx",
+    "sha256": "5164e923b5fe488244ac5dbf3d0111b45d0d88002d0baabaced183af83750939"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/ui/Input.jsx",
+    "sha256": "9d720cb33852e580ef7434edc95a5d23a20c913bf77c99cfccc0b04cf6486aa7"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/ui/Modal.jsx",
+    "sha256": "503c4f1c5f8ec00f8b9a906d6f216c3bad2eadffd26ca99f1f7c6538f81108d7"
+  },
+  {
+    "status": " M",
+    "file": "client/src/components/ui/Pagination.jsx",
+    "sha256": "a42f8e52c29f2052688698930679d51ade794fe3d094a89c7e5719dfe041e825"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/analytics/components/RevenueChart.jsx",
+    "sha256": "46a45a584796682a514f97977e4e1cd18146105b9ac8997bde54287e440d8330"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/analytics/pages/AnalyticsPage.jsx",
+    "sha256": "26f495e3bb5199a2f1188fcd9143e8d83419fa7621f8b396e57cae8b059f0114"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/analytics/services/analytics.service.js",
+    "sha256": "2cb6fe9ea2dbce29bdae062db5e35e23e89b8a47d161cc1c5f4fb068e991180b"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/dashboard/pages/DashboardPage.jsx",
+    "sha256": "71b3c57d2c18e8d52cccfd3de9502205fd5e3436f8c1c9239705c67ac436ea69"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/feedback/components/FeedbackDetailPanel.jsx",
+    "sha256": "6bede8cbd3b5e0c003df827d99723ffabbb7d97a2c2d562fd07f4e1fe5972f30"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/feedback/hooks/useAdminFeedback.js",
+    "sha256": "187a1e7aff0cdd53e25c831e69967b56eb867cc249b5fbcd8ae6e1669a4ce1e0"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/feedback/pages/FeedbackManagementPage.jsx",
+    "sha256": "32edbc4542ccfd3c42e7232c3620d682bde661cae4f78279d4128d722620545c"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/orders/components/OrderDetailModal.jsx",
+    "sha256": "d71374b0ac971c9362a317fe561fa2629095fa399f5b976c4ce51fd97251ef14"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/orders/pages/OrdersManagementPage.jsx",
+    "sha256": "742924ec012a5da4982c9c56353fdba5fd2165cd8ed63b31aafd7df9585615f3"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/orders/services/adminOrders.service.js",
+    "sha256": "ac383230b6dc7aa9fd53fd8e2f4be56fb82f01c66e345d057f694d193426b4bb"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/payments/PaymentsWalletPage.jsx",
+    "sha256": "f66d8c57eeb20cd2c15a205728775c2e62845bea4a6c98e4ba856f4ac8d55c6b"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/services/pages/CategoryManagementPage.tsx",
+    "sha256": "bb9f431ce08a73fd113dbca6f233515be1d7384324ec0837a7206ae351c4e06a"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/settings/pages/SystemSettingsPage.jsx",
+    "sha256": "72dc5d90a40d00951b64e2e8aba6a986e8a7a0b5389afdaa9571407dfd5b3d14"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/settings/services/adminSettings.service.js",
+    "sha256": "b4ff95c6cb52bc36dc7c0845008b5fc5e0c79fbd211bd766f8d68430600145e3"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/users/pages/UserDetailPage.jsx",
+    "sha256": "bcfd2b55271100a9c81ab3e9c391391b315bce4d7df7ff68fcb1b23d2e18b011"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/users/pages/UsersPage.jsx",
+    "sha256": "be1a9cc92dcb784f33544a8ab7bf90c24bd63d51cab958cdf204413f61b1ef78"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/components/FaceReviewPanel.jsx",
+    "sha256": "d5981562cc7fca2ce311edaa50f738e4c52cc8dce108432b7d7aa7a1f72466dd"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/components/FaceReviewPanel.test.jsx",
+    "sha256": "be7ad7cd80050a46956b2353d26d7671abdbd2ec6bff4c58d0e66d1e5b412ca3"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/components/WorkerDetailModal.jsx",
+    "sha256": "1950beef0079d06925e236cd96c96321f4f3058d11ee4ccc232f3f69296adaf0"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/pages/FaceReviewsPage.jsx",
+    "sha256": "d0b40ac93f7d39d2e884c34f13a4334cea45ab13c07b1edf341bd6c6d83beba2"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/pages/FaceReviewsPage.test.jsx",
+    "sha256": "e1e8be6369608c9121f10d0ce7f9f35eb2834ddaa4475937030ca58a8a978edf"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/services/faceReviewService.js",
+    "sha256": "e085c19310e2c888d80364229fa1bd091d00261a6662021f94bcb2739fd19c9b"
+  },
+  {
+    "status": " M",
+    "file": "client/src/features/workers/services/workersAdminService.js",
+    "sha256": "c73de4333242fd2951e8d0c6a9cdd01b17fcae4b22c0ecefbe3d7c6923617ff7"
+  },
+  {
+    "status": " M",
+    "file": "client/src/layouts/AdminLayout.jsx",
+    "sha256": "a5beab0665623416f5cb5427ae8f4746baef191892150f0eedc0b9af2ef5a89b"
+  },
+  {
+    "status": " M",
+    "file": "client/src/pages/ai01-review/AiManagementPage.jsx",
+    "sha256": "e3886530725024d18079801cd4809cb785f2ebdb0a1be7a09a95652279cd4bc0"
+  },
+  {
+    "status": " M",
+    "file": "client/src/routers/menuConfig.js",
+    "sha256": "8f0375c03c071401052546ec47d33248af0c298fe5ea61cfba301dee7df07ad5"
+  },
+  {
+    "status": " M",
+    "file": "client/src/routers/routes.jsx",
+    "sha256": "f387b76b8976b781f12914d923169443638f110510b81268f6c24abc7cc77207"
+  },
+  {
+    "status": " M",
+    "file": "client/vitest.config.js",
+    "sha256": "9498c9d2dd677da6df7b37e4b137f7b3d7dab0bcf4f6cd63b727eb3e1ddde1c6"
+  },
+  {
+    "status": " M",
+    "file": "docs/faceid-improvement/REMOTE-IDENTITY-REVIEW.md",
+    "sha256": "133e6b6df639deeb47e8de1aadc2387583bf9e9cccb0c4b917588e0df9b239d0"
+  },
+  {
+    "status": " M",
+    "file": "server/prisma/schema.prisma",
+    "sha256": "78e36d9ec3dbae380a925dab1d5dc1357e21698b2eed373813a789d506d0adf6"
+  },
+  {
+    "status": " M",
+    "file": "server/src/app.module.js",
+    "sha256": "78f61708f4519875e9832d51ed7f4437af7ddff487aaeca9114fce05de673db4"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/admin/admin.controller.js",
+    "sha256": "b9c6c0edf5bf8533ce99a76d82501eac84d74d1d034da2828ed739bbc7c4ecdd"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/admin/admin.module.js",
+    "sha256": "a309cf3ad39e3b90ad0652e183c84f07728475e6471cc1e480063122971dd9ed"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/admin/admin.service.js",
+    "sha256": "69b3a7cf232282782ee411d9cb8c979da69b7967306ce1ab308a4aefe099571e"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/feedback/dto/list-feedback.dto.js",
+    "sha256": "0382ad8e05288112acda64d9af08a5cc50bd1129ecc66153fea1ea3e24a6372b"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/feedback/feedback.service.js",
+    "sha256": "c1ef491ccd8e6811f0bb05d5768f6c7a18e9286bdf0b7a3ed5d9c64524044f55"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/orders/orders.gateway.js",
+    "sha256": "ab34487dd47bf0ea6a181d15f387b2c0748255f18f4ee33dab83bbd248ea95c8"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/workers/face/face-core.module.js",
+    "sha256": "13eb8e35518399bcc0342586f0a3f08dc5f381de5abde16a1ea4acf3598eff6a"
+  },
+  {
+    "status": " M",
+    "file": "server/src/modules/workers/face/supervised-face-core.service.js",
+    "sha256": "ba47259dfdd1b102b4092098024ab49342046c38e483e90662af300fc5718727"
+  },
+  {
+    "status": " M",
+    "file": "server/test/face/run-reliability-isolated.cjs",
+    "sha256": "b3d7e01ec3e7883c9cd95b6e22bd82510b2b632a508252fcfc122660aa9168f3"
+  },
+  {
+    "status": " M",
+    "file": "server/test/face/supervised.integration.js",
+    "sha256": "49d6f3ad3f31cc963ed5c38d868fcefefc518aee0cc52c2f2de51e577e9f342f"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/__tests__/faceSupervisedFlow.test.js",
+    "sha256": "75939ae0b4002be12ae33e70d133ed575943845763da45803dcd2e9a85cf5162"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/__tests__/workerTabsData.test.js",
+    "sha256": "a5bc448f4228a6b7d0e3736afe6ec4f2397d20bd8f8a33af4b263071c3872775"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/app/(worker)/(tabs)/_layout.jsx",
+    "sha256": "02f4e1501b11a07779d5586595da6639cc799a0caac8786ad89f9b7bc4d12e2f"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/app/(worker)/(tabs)/notifications.jsx",
+    "sha256": "74776bc77ce2245ada1b8f709ee80f448557350b2a340bfa0c8312d58b06e757"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/app/(worker)/_layout.jsx",
+    "sha256": "4a94c18406a4582912641a6a8077ab553146a2b3c119d27655bf0c5756efef7b"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/app/(worker)/verification/face.jsx",
+    "sha256": "38553ff3403526bc75c78fcd5cae1426c08698886cb4ea35acf7d7472fb07203"
+  },
+  {
+    "status": " M",
+    "file": "worker-app/src/features/face-verification/hooks/useFaceVerification.js",
+    "sha256": "32419723d7cf4728c3133680943037563c6fe05cfa45316ef48ff0db4f1bfe8e"
+  },
+  {
+    "status": "??",
+    "file": ".agents/skills/vibe-ui/DESIGN-SYSTEM.md",
+    "sha256": "58c87ea71fcf499402444072f3a5a342eeb4e67e90e53a62ca1b75c9deb8438b"
+  },
+  {
+    "status": "??",
+    "file": ".agents/skills/vibe-ui/INDEX-UI-ADMIN-WEB.md",
+    "sha256": "4ae8e52c366bb6cae4b4ac8b4ffa1d393dd4ad747cf2b7be0b7e80f63b82bff9"
+  },
+  {
+    "status": "??",
+    "file": ".agents/skills/vibe-ui/INDEX-UI-CUSTOMER-APP.md",
+    "sha256": "3ffceb29ccf0d730d86f3497e06275cfd5467c796414575c529b067d10fa1dd1"
+  },
+  {
+    "status": "??",
+    "file": ".agents/skills/vibe-ui/INDEX-UI-WORKER-APP.md",
+    "sha256": "8a30f321f7d844993ce99f064430c86a1adac94e7b7cada7e83c8c040e995965"
+  },
+  {
+    "status": "??",
+    "file": "client/src/components/feedback/ConfirmDialog.jsx",
+    "sha256": "22a18d8e9ad576e42a917d6dec514dc535d96245a8cc5b93b68a1d2eebe4cdfd"
+  },
+  {
+    "status": "??",
+    "file": "client/src/components/feedback/ToastBanner.jsx",
+    "sha256": "56b2972084cecf6538e1a8ca087328bbb2c5a4f7efc3076eeb9577ae07cc40b4"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/analytics/components/AnalyticsKpis.jsx",
+    "sha256": "2033322b05c4b361e68978fe491625dfc4a7b972123395312edab8ad8c956fda"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/analytics/hooks/useAnalytics.js",
+    "sha256": "3a51a4caad6054310318ba0bbda7e2c47108c7294c31ca8df131a5a163362776"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/analytics/pages/AnalyticsPage.test.jsx",
+    "sha256": "7d51254b43b3232dbb53e74ebe5c32b1014ffc48ebec5f815b15abdf271a4fef"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/components/CommissionCharts.jsx",
+    "sha256": "5db0ee4d662c030fc47c445b93734d445c7f4b867e2bce76b41773d9f4958401"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/components/CommissionDetailModal.jsx",
+    "sha256": "ecc2039cde0c1fc1ebcb084f7056ae97d936b1a5076e19cb2c4de3601091af03"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/components/CommissionFilters.jsx",
+    "sha256": "b1b725226f41344913840b5d002ab632aca7eae55b98bb080154d8566f13afeb"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/components/CommissionKpis.jsx",
+    "sha256": "a73ef8e7f9875d54e3d21b168120f31056c9ba5838fdacea0e675eb59e47cfd4"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/components/CommissionPolicyBanner.jsx",
+    "sha256": "1a0d49c4eb77754092c69648f1d629ac17993f8ccd0d4d8e271d503c81e6f5ba"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/components/CommissionTable.jsx",
+    "sha256": "42d622c7e2fae09d5d14660d30835596446f912a924dc17886c73f3b180945be"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/hooks/useCommissions.js",
+    "sha256": "4f5fd74e2419c1dda3bb67e5e8f165445e61375ef2712f50569e729303a69341"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/pages/CommissionsPage.jsx",
+    "sha256": "ee56fa4962ea74dce3bbe82794287a437d8dbfecfc96484849a42a3168e28d63"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/pages/CommissionsPage.test.jsx",
+    "sha256": "7498b3acac09e3cd11000b2a39e087475b2e71b26bfa721e8b24147f8708194e"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/commissions/services/adminCommissions.service.js",
+    "sha256": "f61cdd2859d8fdee948045cd22afb9572dda6b4be3539747122a62567f492e7b"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/dashboard/components/DashboardKpiGrid.jsx",
+    "sha256": "0af0561a55abe8a022d128a29ea2378f2e97915948cdc80537dca79e9870307b"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/dashboard/components/PendingQueuesCard.jsx",
+    "sha256": "3184a93b00e6870922167cba14f0cb8712c2d8659b5ff7b45d398e32fad06a92"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/dashboard/pages/DashboardPage.test.jsx",
+    "sha256": "b3cf5549c4508287bf066f78a482d80f244e0ded4fcad433e95c0d2ed06d2bf5"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/DisputeDetailModal.jsx",
+    "sha256": "3889e90f03f6dc8038bd6b3381a0852901ddd037f942aa34bd28f717516fcb33"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/DisputeFilters.jsx",
+    "sha256": "95a37abcafa5a706541fbdb70f001880e7865699f5d91a9dd03ded983480484a"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/DisputeKpis.jsx",
+    "sha256": "b2fc4d3c95851af49443c4cb705b137b6f2d7009c8309676a9b9a994703fa97e"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/DisputeOrderEvidence.jsx",
+    "sha256": "a45ccdf05ee256382f72b70cbf8091fec3fef1d4360b123ca2a70ed360f95744"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/DisputeTable.jsx",
+    "sha256": "7ddb1436fd49106963c08a8d1ac2d66049b4d59114a8efba348d15c8e2a7f075"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/DisputeWorkflowActions.jsx",
+    "sha256": "15b97c5480477ad9e67121a3535b5de97cee4318cc9bea376dd956fd37f3ac58"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/components/UnlinkedDisputeOrders.jsx",
+    "sha256": "f4b9dde8373fadb789f5e3256ceb040960cea24fc05a7b3056f856bd9ac305e2"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/constants/disputeConstants.js",
+    "sha256": "366e71a96fea7f9a110ff3cee88c9dd398ac5fcf011621f765386604f9e8ad5a"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/hooks/useDisputes.js",
+    "sha256": "6a798c6ef7beabdc5a2109ee43c7859defb1c86cc9a85d3a34cb5fdbf851950c"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/pages/DisputesPage.jsx",
+    "sha256": "0d688f088c9a74cffa6843f3f4ea2c8c394a14eab8dc0f8f0c6631923098ab8b"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/pages/DisputesPage.test.jsx",
+    "sha256": "a2af3f2d7f3654c6f72ed7b81ccf9e471c6c76424deaf91f7eb9323ef9b3c411"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/disputes/services/adminDisputes.service.js",
+    "sha256": "75863d05937a3af466d9445d9a92218d3e321c214f0416ad804bce0937e8c095"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/feedback/components/FeedbackCategoryChips.jsx",
+    "sha256": "7074e646b76c85c23fb052a5a026219aac88e38c1888b98297d1acaf18f85314"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/feedback/pages/FeedbackManagementPage.test.jsx",
+    "sha256": "802d258ca6e1a2ca3314cc06559193ec56d6e0749715ea3992bb17f5b5363847"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/orders/components/OrderFinanceEvidenceCard.jsx",
+    "sha256": "f68231f6001f3b13229c7aeca1d55f04ad0cb85a0a2383fbe7723a940315b12c"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/orders/components/OrdersFiltersBar.jsx",
+    "sha256": "d088d4d1170d3e1c07c151f08bff351bf0d171813495b64864bbadb67330c5ae"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/orders/constants/orderFsm.js",
+    "sha256": "bee36d57c391095478432d48c9f34a26e251f8bf400cd49debfb266e0e682454"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/orders/hooks/useOrdersManagement.js",
+    "sha256": "63ebbf9faf30e3589cd61430efb99f02cf8aa8cf28c86dfc8b74f31dde24f72d"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/orders/pages/OrdersManagementPage.test.jsx",
+    "sha256": "670f9f9d37c52ecb2405ff2dc0701a71c0954a8022dfdc18209f4c5105e66b03"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/payments/components/FinanceOverviewTab.jsx",
+    "sha256": "0c9da3344d0ad75f42b04194942c6516ec28511bb6bf70c4e4d2e4f0203da86a"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/payments/components/GlobalLedgerTab.jsx",
+    "sha256": "2ead6ae19653aa5748de70267bbc9d646cc2bf442a6c1096c00f56c70988ab9c"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/payments/components/OrderPaymentsTab.jsx",
+    "sha256": "be055e277bddbef3a8f4088640a8d2ff3852950de3e6a8300c32749eb93b0537"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/payments/components/ReconciliationTab.jsx",
+    "sha256": "6515b5e93301a15ad36957ec7db85e567d4b8e5577870b2cb4330d73f8deff40"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/payments/financeService.js",
+    "sha256": "c2106febfcf3bdfc3d15b67b9737a5c73cc8a1b2937f11539c7266fd683413cf"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/settings/components/SettingsTabsContent.jsx",
+    "sha256": "d9f4f32b29387830c7c7f9d944e0604eae74862c1e5a73f2a0e81d232d25e07d"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/settings/pages/SystemSettingsPage.test.jsx",
+    "sha256": "27c4f4b3d5e48db71a5dec94bc37f6f6b9a4d3119bccd132c88d3d7e6f3fd92f"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/workers/components/FaceReviewDetail.jsx",
+    "sha256": "8a166120f43e8654160e6c32cc22e3dd99a29d33e088ac2dc61b8acb716eddec"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/workers/components/FaceReviewHistory.jsx",
+    "sha256": "fdde47c794ac8e68dc924d7855c3c83b0b3e8ae2d874bb706be0495666825136"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/workers/components/FaceStatusBadge.jsx",
+    "sha256": "836b2a30a59f548115d9dae3efb880b7a37e6514f0335f87e1e34ba7c12021b1"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/workers/components/WorkerFinanceSummaryCard.jsx",
+    "sha256": "17411bf979236293ce112c35d2c6d23cb89e26489e31035c049d7d4e58355caa"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/workers/hooks/useFaceReviewRealtime.js",
+    "sha256": "7ce83ad3ea501632c2e16a179e825c1a4432574c22e4d6859f966f7708b47251"
+  },
+  {
+    "status": "??",
+    "file": "client/src/features/workers/hooks/useFaceReviewRealtime.test.jsx",
+    "sha256": "abeaf7dfdeebbb017a7ff62af219f22be451484cfb6a9143988f978d0872d521"
+  },
+  {
+    "status": "??",
+    "file": "client/src/hooks/useSidebarBadges.js",
+    "sha256": "3c8eeb5283552b8b16071400837d557398fd216eff804aaae1d27f2f787d333c"
+  },
+  {
+    "status": "??",
+    "file": "client/src/pages/ai01-review/components/AiSystemOverview.jsx",
+    "sha256": "a95736c1ef6af09607e171137b901445d200279a39b69272356851b754ba9f2f"
+  },
+  {
+    "status": "??",
+    "file": "client/src/pages/ai01-review/components/AiSystemOverview.test.jsx",
+    "sha256": "039325e307779464f0e23dde50922967fc64786251e7e9608603d8e06fadf2db"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/ADMIN-CURRENT-STATE.md",
+    "sha256": "41427a60344ea4ac8d7585785a9140c312000c64be87ad27ef833a6bf021b26e"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/API-CONTRACT-MATRIX.md",
+    "sha256": "c7b31d1187c7144d9f35af619283610ad1da13087fd31df0b7ff4673d079888c"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/DATABASE-DEPENDENCIES.md",
+    "sha256": "03293274af5fbb5af4481e25b13fde9a3b0430198c139db546f6e6f1330129d9"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/EVIDENCE-INDEX.md",
+    "sha256": "c03c951c7b00be47c24d488c9fc354a19a63914455ba046a35020008cceec3ad"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/EXECUTION-TRACKER.md",
+    "sha256": "5b2722756b0b957543795ca5c2bc67e288ae25f0335390289c7001c53e1ad7f2"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/FINAL-IMPLEMENTATION-REPORT.md",
+    "sha256": "8427bc85d73eb6ad3c6ad9181c12557691e49edc62aada7f07f9dea1c83ab457"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/HANDOVER.md",
+    "sha256": "52417cfc19c201517f2d19600cfa88d9eeec681a544da54622ebc78804d040db"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/MASTER-CHECKLIST.md",
+    "sha256": "12114987b35ff4d87b12799b702c97e8679094aed4da4f42ae4412e140ab5dda"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/MODULE-COVERAGE-MATRIX.md",
+    "sha256": "385de90e938871d754481c04b90c656ea0df1f1dc49c375fc677f35b970955b5"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/README.md",
+    "sha256": "778a8486d316ff9b5c0201fa13621d869586c8ce2580122b08e867cbbd47d5bc"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/SECURITY-AUDIT.md",
+    "sha256": "ead9d871229fa87446dd6678c69dfc173596df49299198916e9d92232954d370"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/TEST-REPORT.md",
+    "sha256": "43e7a284bc90131278f37aaf78a0fbe55357efcf591a1ba6bc7810f3be6bc33e"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/UI-UX-REVIEW.md",
+    "sha256": "ede85d80c2c04cc2ada1250262118b1d48a89e9d0a82d7efd4f94838d89282be"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/USER-ACCEPTANCE-TEST-GUIDE.md",
+    "sha256": "2991c170623a122e65c84082735e1cb24cd63f1d57910e843a0317c58a40e0e2"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/checkpoint.json",
+    "sha256": "cad7439bb53e07b12e73ea456b34351acf786df2fc42475e31134629fa7eeb2a"
+  },
+  {
+    "status": "??",
+    "file": "docs/admin-web-completion/proposed-admin-audit-dispute.sql",
+    "sha256": "d0ea1294236132cd627a87f4cb367fbe39f0605ce357b03a3fcec99add506e7d"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/00-README.md",
+    "sha256": "0de3670f8a4bebedca57abfe52a877f20e7fd183f228b27a134d718e2d3f664b"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/01-EXECUTIVE-SUMMARY.md",
+    "sha256": "e9d81cb0372f8589baaeaf4c11113b790e128f54a6f3350586b852f57ee217ed"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/02-CURRENT-PAYMENT-ARCHITECTURE.md",
+    "sha256": "b025065e1e7c8369964799ddbc9f745b47e38ce75e3a405e2ee68fb533b929f1"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/03-CUSTOMER-PAYMENT-FLOW.md",
+    "sha256": "c0f2243d76df7c27a30ca90bf7457f42c225878753eaeba2f4ca1ecde405df59"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/04-ORDER-AND-PAYMENT-FSM.md",
+    "sha256": "6c6f7a51bc74063bfe29e7115c831d5d83ba820db34d92a6342bc21c17b5687f"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/05-PAYMENT-METHODS-AUDIT.md",
+    "sha256": "d1c094f7acf6459c3de01193b835ad6fc6616498547859d690ef6e2972e19296"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/06-CURRENT-MONEY-FLOW.md",
+    "sha256": "c6d01bad7213e422c5c680863250c34688507fdc2b0b8a467920cbed008e6a7c"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/07-WORKER-WALLET-AUDIT.md",
+    "sha256": "f24d9e611265e48f3c6b3c35d001cee956e980b39cbb5506b17a754df602ff8a"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/08-COMMISSION-AND-PLATFORM-REVENUE.md",
+    "sha256": "caf3569c34163105d65ac776cbd26c2ca98c01d97cd8f68abfd70e87a6b50c1e"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/09-WITHDRAWAL-AND-PAYOUT.md",
+    "sha256": "eab06130ec22b10dad81a1166d930a68b320c98ca04e70e0fc712e6b57e4c7ad"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/10-DATABASE-FINANCIAL-AUDIT.md",
+    "sha256": "2735ffd9f04963de2fb4de7026f24d03d0e08c55e104beb999cbecbb294b33d6"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/11-ADMIN-FINANCIAL-OPERATIONS.md",
+    "sha256": "8b486144781821dedf7c3bbbed123bd480d5c75584098e90302dc52da314963a"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/12-FINANCIAL-SECURITY-AUDIT.md",
+    "sha256": "93c468ed76378c707ec84da6e2b369dc82a4d759222d01b6e143624495207a8d"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/13-REFUND-CANCELLATION-DISPUTE.md",
+    "sha256": "feb7743a929ea2f902fb32da64c714bddd2f48dda6afe8463744ffbf4c44b660"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/14-FINANCIAL-SCENARIOS.md",
+    "sha256": "947fa2a500f42243773cc0f1cd6cfd0cbc935f80dfc11e324e77645e3d8cd8d3"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/15-UI-UX-REVIEW.md",
+    "sha256": "0308105b56ca095e084b71b26815d0dfbbfadf09bfec0f07c9ef137352a5fcb5"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/16-GAP-ANALYSIS.md",
+    "sha256": "399f4778ca3ca7e18515ff21b11e20c88c91709c43fbc2068a64a7c8e36bbca4"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/17-PROPOSED-ARCHITECTURE.md",
+    "sha256": "fb5fdc7f8fc8664a35afb9b49270a38aeeb38bf84133fac084d0d709878f3873"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/18-IMPLEMENTATION-ROADMAP.md",
+    "sha256": "9bb6d8a7aaa0c1da79c742028b593fcf1af202e102b73a9902ceb7d27ddbbc5f"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/19-TASK-CHECKLIST.md",
+    "sha256": "a559b5398104e809489ab298e3830a34f9f8eb897f9cfc225d300c2ceae578af"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/20-EVIDENCE-INDEX.md",
+    "sha256": "465238e1d57df744c4135920b7740719f71fe946f25a77b41254e7da3d2fc04c"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/HANDOVER.md",
+    "sha256": "fca164e4b353c079271e0fd7e62949506ba4a2f8405549bc3b6efd368ad3b8eb"
+  },
+  {
+    "status": "??",
+    "file": "docs/payment-wallet-audit/checkpoint.json",
+    "sha256": "1f82f9716b53b7240f9fed920ad9aa3a788c4c5012f7eafddb3b7935c4e42e3f"
+  },
+  {
+    "status": "??",
+    "file": "docs/worker-notifications/README.md",
+    "sha256": "2ed3972c2069c2d22b2107f9bbf9c427b247d9ba19828c45013b42fe1ff512bb"
+  },
+  {
+    "status": "??",
+    "file": "server/prisma/migrations/20261209010000_worker_notifications/migration.sql",
+    "sha256": "a4716c903c2bfa725225cce7545df231856b63b6e0d1aa2d60d16a939e68972c"
+  },
+  {
+    "status": "??",
+    "file": "server/prisma/migrations/20261209020000_worker_payment_notifications/migration.sql",
+    "sha256": "a4a8f7c779fca83d3a86feadb740a8e02a62540d376ad14816361c4c326e13a3"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-ai-monitor.controller.js",
+    "sha256": "93d4f388a9a10995a546203672ab0c238de6b53a5b7fc037340a88f0b319f982"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-ai-monitor.helpers.js",
+    "sha256": "42348321655763ace108046158d0b815964ac00786a30bde315d7d39e3971906"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-ai-monitor.service.js",
+    "sha256": "cbda23a3fcf0f32de13aa2693fc16900098dee6fa8d2e6f527ca1e483f547529"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-analytics.helpers.js",
+    "sha256": "fa96a753fb90dcf3d366d526b01e3537ddad3c1da736661e589f2fbc09c067a4"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-analytics.service.js",
+    "sha256": "f7cd4776e0a626c229e83dc95a95ef547551d021acec8c6175c8a2bc41f00d89"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-commissions.helpers.js",
+    "sha256": "2463b15fcae02e8d64082e5d9f664d912e9046a39eda0ad1b8255610d47cb7e0"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-commissions.service.js",
+    "sha256": "bc0280334685afc034850c07a9bc84a1f182b47e0f1626e8adbd83b7620bdc51"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-dashboard.helpers.js",
+    "sha256": "79cd81628a12ed3fd51cffe36a35dafd159f129eb8e9a4f3d61736b71bf503bd"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-dashboard.service.js",
+    "sha256": "6b7b527cd4d1c0acc1976ef28499465ef673867d76fbec1e25826922f7392af0"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-directory.controller.js",
+    "sha256": "d09e3a52e955b17de0e95d6aba137c628b8ab703de90a35f5d07baad526a8b82"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-directory.helpers.js",
+    "sha256": "11be1352b2b06d75b794f4301ea73965c549c4fc7ce592f52e44b0802426097c"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-directory.service.js",
+    "sha256": "e783179b7a989e74ba4ba2d2a6cd97b0838f0b6f0d1256e3df1c9f25db900339"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-disputes-workflow.service.js",
+    "sha256": "45fa8207a668ab02d21ab58b3e85a68dc28914f3d4231f5c0202270086ce213b"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-disputes.controller.js",
+    "sha256": "bb4145b68e9e23c515664b44edd1445ad93e18f3dddf6e2de9606742cd3a64ab"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-disputes.helpers.js",
+    "sha256": "ff70288f09c8ef4bffcedd8539863faa34f8d698477930a53e1160f79f179f92"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-disputes.service.js",
+    "sha256": "9564fd5d9a1b1f55bf9f8fe462d44e708962e75113f3d5733fd25aeb9b41bf0b"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-finance-reconcile.service.js",
+    "sha256": "26051eccd789838beac8df979a5389a21f855e323c4d1471bcef375f81c1ac32"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-finance.controller.js",
+    "sha256": "4d7693acd79da1b7b6ecc62cd2adbd17b37b048b292d7500e18ec7563eca99b4"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-finance.helpers.js",
+    "sha256": "a6ec472b7f16ac672b59ead667f074847368334e21b2bd3143e6e129ce2e068a"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-finance.service.js",
+    "sha256": "7bebd301fde2d5a76648b874413e30618a6688c7bd6e165b18809d20e2a48b67"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-operations.module.js",
+    "sha256": "7e4ba60a14a64576b2f8b0614d34fc105c85ebb9ba3001d4aee05e36e3fd7d74"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-operations.spec.js",
+    "sha256": "3cc14707ae21c542daf7465161ea2a756b4c1eb7f532e4fab33d16d55b7622b3"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-sidebar.controller.js",
+    "sha256": "950faf677018129bc4d397faa7836d584cd25f5b6c8c2da0cfe469b5f92fffb6"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/admin-operations/admin-sidebar.service.js",
+    "sha256": "43d35cda980fa2085b474bf64eb7aac78b33f3e38ec75b6ef082b0f09c64ca1a"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/worker-notifications/worker-notification-dispatcher.service.js",
+    "sha256": "0d0bfbe5e32a01f80df9fc41929edd8550413dc0b8b5e857b3e39c4f944de5e4"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/worker-notifications/worker-notifications.controller.js",
+    "sha256": "0d12f21f43b77af471f04344df6a2913b816955414e875af7376e14db15418d0"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/worker-notifications/worker-notifications.dto.js",
+    "sha256": "b101c4c010ca9d8fb5d6e5ac59020544d7434619ee7d6567a073b1979ddd4d2e"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/worker-notifications/worker-notifications.module.js",
+    "sha256": "d49fe92afc6561c13d562e3e44ca27b09a1a93eb4dd2a78c56d38b4807662ff7"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/worker-notifications/worker-notifications.service.js",
+    "sha256": "ddb24d6332a7061ba8a5eeea6fb1ced8ee26b9a0b09efa6df35d40c828f1f6b1"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/worker-notifications/worker-offer-notifications.js",
+    "sha256": "b67b0ac1a18e645f74b15b102b651205759ae985de7ac3f2a372ad08b16f3371"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/workers/dto/face-management.dto.js",
+    "sha256": "8afae329304239dd8d8e00651795467b485da7fce19d073c5dd4b39d8c7d70c4"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/workers/face/face-review-management.controller.js",
+    "sha256": "007f3f0aecc1830342c8fd7c9d92efa0ca2d1cc79610eb4431a915de0bf1497a"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/workers/face/face-review-management.service.js",
+    "sha256": "83eddb543cc7d8687243c958d38ebc10a10671664be8c1135eb7b12647f21889"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/workers/face/face-review.gateway.js",
+    "sha256": "46878827e5a5e39054a98f247fa88bde554e4f89af75760d842e01a0ef4b8fa2"
+  },
+  {
+    "status": "??",
+    "file": "server/src/modules/workers/face/face-review.gateway.spec.js",
+    "sha256": "d969d338037ebca5ef406c8c3dd1bd8248c644af395c489dd4aa5b8ea4a72713"
+  },
+  {
+    "status": "??",
+    "file": "worker-app/__tests__/workerNotifications.test.jsx",
+    "sha256": "ca850c0840053472aa8cd78474c6a4dc0d9a105e9f1da63e0361e3f598180d4f"
+  },
+  {
+    "status": "??",
+    "file": "worker-app/src/features/notifications/WorkerNotificationBanner.jsx",
+    "sha256": "61e076adef3390796221bb5f777545a793219d218be443d0ceb8fe3bb5aba790"
+  },
+  {
+    "status": "??",
+    "file": "worker-app/src/features/notifications/WorkerNotificationsContext.jsx",
+    "sha256": "277404ce6185f1e551c14da148c7011956a71890b863f20176d954a7d5a3423c"
+  },
+  {
+    "status": "??",
+    "file": "worker-app/src/features/notifications/notificationService.js",
+    "sha256": "471f26ba1de39336ee87632e1c85da3a85c9b29d3a7d402203c6ebc5c87929f5"
+  },
+  {
+    "status": "??",
+    "file": "worker-app/src/features/notifications/useNotificationInbox.js",
+    "sha256": "8c4743cc372bb5515772ca6527acfa1b35231a1e09022f064401a0f953b27f94"
+  }
+]

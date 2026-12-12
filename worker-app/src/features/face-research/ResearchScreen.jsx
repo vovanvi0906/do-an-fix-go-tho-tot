@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../theme/tokens';
 import React,{useMemo,useState} from 'react';
 import {ScrollView,Text,TextInput,TouchableOpacity,Image,StyleSheet} from 'react-native';
 import {useRouter} from 'expo-router';
@@ -30,4 +31,4 @@ export default function FaceResearch(){
     {button('erase','Xóa phiên, số đo và ảnh cache nghiên cứu',flow.erase,!flow.caps||flow.busy)}
   </ScrollView>;
 }
-const styles=StyleSheet.create({container:{padding:24,paddingTop:48,gap:12},title:{fontSize:22,fontWeight:'700'},input:{borderWidth:1,borderColor:'#94a3b8',padding:12,borderRadius:8},button:{padding:14,backgroundColor:'#e2e8f0',borderRadius:8}});
+const styles=StyleSheet.create({container:{padding:spacing.section,paddingTop:spacing.touch,gap:spacing.md},title:{fontSize:typography.title.fontSize,fontWeight:'700'},input:{borderWidth:1,borderColor:'#94a3b8',padding:spacing.md,borderRadius:radius.compact},button:{padding:spacing.md,backgroundColor:'#e2e8f0',borderRadius:radius.compact}});

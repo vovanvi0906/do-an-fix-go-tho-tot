@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -32,16 +33,16 @@ export function HotlineCard({ onCall }) {
 
 const styles = StyleSheet.create({
   card: {
-    flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14,
-    borderRadius: 20, borderWidth: 1, marginBottom: 16,
+    flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md,
+    borderRadius: radius.card, borderWidth: 1, marginBottom: spacing.lg,
   },
-  iconCircle: { width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
-  info: { flex: 1, gap: 2 },
-  title: { fontSize: 15.5, fontWeight: '700' },
-  subtitle: { fontSize: 12.5, lineHeight: 17 },
+  iconCircle: { width: 46, height: 46, borderRadius: radius.control, alignItems: 'center', justifyContent: 'center' },
+  info: { flex: 1, gap: spacing.none },
+  title: { fontSize: typography.body.fontSize, fontWeight: '700' },
+  subtitle: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
   callBtn: {
-    flexDirection: 'row', alignItems: 'center', gap: 5,
-    paddingHorizontal: 12, paddingVertical: 9, borderRadius: 12,
+    flexDirection: 'row', alignItems: 'center', gap: spacing.xs,
+    paddingHorizontal: spacing.md, paddingVertical: spacing.sm, borderRadius: radius.control,
   },
-  callText: { fontSize: 13, fontWeight: '700', color: '#FFFFFF' },
+  callText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#FFFFFF' },
 });

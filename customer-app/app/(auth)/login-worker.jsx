@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../src/theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, SafeAreaView } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -43,7 +44,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    paddingHorizontal: 24,
+    paddingHorizontal: spacing.section,
   },
   iconCircle: {
     width: 96,
@@ -52,40 +53,40 @@ const styles = StyleSheet.create({
     backgroundColor: '#EFF6FF',
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 24,
+    marginBottom: spacing.section,
   },
   title: {
-    fontSize: 22,
+    fontSize: typography.title.fontSize,
     fontWeight: 'bold',
     color: '#0F172A',
-    marginBottom: 12,
+    marginBottom: spacing.md,
     textAlign: 'center',
   },
   description: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     color: '#64748B',
     textAlign: 'center',
-    lineHeight: 22,
-    marginBottom: 32,
+    lineHeight: typography.body.lineHeight,
+    marginBottom: spacing.xxl,
   },
   primaryBtn: {
     width: '100%',
     height: 50,
     backgroundColor: '#0084FF',
-    borderRadius: 12,
+    borderRadius: radius.control,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 12,
+    marginBottom: spacing.md,
   },
-  primaryBtnText: { color: '#FFFFFF', fontSize: 16, fontWeight: 'bold' },
+  primaryBtnText: { color: '#FFFFFF', fontSize: typography.body.fontSize, fontWeight: 'bold' },
   secondaryBtn: {
     width: '100%',
     height: 50,
-    borderRadius: 12,
+    borderRadius: radius.control,
     borderWidth: 1,
     borderColor: '#E2E8F0',
     justifyContent: 'center',
     alignItems: 'center',
   },
-  secondaryBtnText: { color: '#0F172A', fontSize: 15, fontWeight: '600' },
+  secondaryBtnText: { color: '#0F172A', fontSize: typography.body.fontSize, fontWeight: '600' },
 });

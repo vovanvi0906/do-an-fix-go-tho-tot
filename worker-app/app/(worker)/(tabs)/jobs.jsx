@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import { JobDatePicker } from '../../../src/features/workbench/JobDatePicker';
 import { DATE_FILTERS, jobDateRange, jobDay } from '../../../src/features/workbench/jobDates';
 import React, { useCallback, useMemo, useState } from "react";
@@ -74,15 +76,15 @@ export default function WorkerJobsScreen() {
                 setPage(1);
               }}
               style={{
-                paddingHorizontal: 16,
-                paddingVertical: 10,
-                borderRadius: 12,
+                paddingHorizontal: spacing.lg,
+                paddingVertical: spacing.sm,
+                borderRadius: radius.control,
                 backgroundColor: selected ? C.navy : C.paper,
                 borderWidth: 1,
                 borderColor: selected ? C.navy : C.line,
               }}
             >
-              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? C.onHero : C.muted }}>
+              <Text style={{ fontSize: typography.caption.fontSize, fontWeight: "600", color: selected ? C.onHero : C.muted }}>
                 {item.label}
               </Text>
             </TouchableOpacity>
@@ -94,7 +96,7 @@ export default function WorkerJobsScreen() {
         {DATE_FILTERS.map(item => (
           <TouchableOpacity key={item.key} accessibilityRole="button" accessibilityState={{ selected: dateFilter === item.key }}
             onPress={() => { setDateFilter(item.key); setPage(1); }}
-            style={{ padding: 10, borderRadius: 12, backgroundColor: dateFilter === item.key ? C.mint : C.paper, borderWidth: 1, borderColor: C.line }}>
+            style={{ padding: spacing.sm, borderRadius: radius.control, backgroundColor: dateFilter === item.key ? C.mint : C.paper, borderWidth: 1, borderColor: C.line }}>
             <Text style={{ color: C.ink }}>{item.label}</Text>
           </TouchableOpacity>
         ))}
@@ -108,7 +110,7 @@ export default function WorkerJobsScreen() {
       <Text style={u.body}>Theo ngày tạo · Mới nhất trước</Text>
 
       {profile && profile.isOnline === false ? (
-        <Card style={{ backgroundColor: C.mint, borderWidth: 0, gap: 8 }}>
+        <Card style={{ backgroundColor: C.mint, borderWidth: 0, gap: spacing.sm }}>
           <Text style={u.rowTitle}>Bạn đang tắt nhận đơn</Text>
           <Text style={u.body}>Bật nhận đơn tại Trang chủ để nhận công việc mới.</Text>
           <Button secondary onPress={() => router.navigate("/(worker)/(tabs)")}>
@@ -127,8 +129,8 @@ export default function WorkerJobsScreen() {
           {visibleOrders.map((order, index) => {
             const meta = getOrderFsmMeta(order.status);
             return (
-              <View key={order.id} style={{ gap: 4 }}>
-                {(index === 0 || jobDay(visibleOrders[index - 1]) !== jobDay(order)) && <Text style={[u.eyebrow, { marginBottom: 8 }]}>Ngày {jobDay(order)}</Text>}
+              <View key={order.id} style={{ gap: spacing.xs }}>
+                {(index === 0 || jobDay(visibleOrders[index - 1]) !== jobDay(order)) && <Text style={[u.eyebrow, { marginBottom: spacing.sm }]}>Ngày {jobDay(order)}</Text>}
                 <OrderRow
                   order={order}
                   showJobDetails
@@ -138,13 +140,13 @@ export default function WorkerJobsScreen() {
                   onPress={() => router.push(`/(worker)/job/${order.id}`)}
                   style={{
                     alignSelf: "flex-end",
-                    paddingHorizontal: 12,
-                    paddingVertical: 6,
-                    borderRadius: 10,
+                    paddingHorizontal: spacing.md,
+                    paddingVertical: spacing.xs,
+                    borderRadius: radius.control,
                     backgroundColor: meta.bg,
                   }}
                 >
-                  <Text style={{ fontSize: 12, fontWeight: "700", color: meta.color }}>
+                  <Text style={{ fontSize: typography.caption.fontSize, fontWeight: "700", color: meta.color }}>
                     {meta.label} · {meta.actionLabel} →
                   </Text>
                 </TouchableOpacity>
@@ -157,13 +159,13 @@ export default function WorkerJobsScreen() {
       )}
 
       {data?.pagination?.totalPages > 1 ? (
-        <View style={[u.heading, { justifyContent: "center", gap: 22 }]}>
+        <View style={[u.heading, { justifyContent: "center", gap: spacing.xl }]}>
           <TouchableOpacity
             accessibilityRole="button"
             accessibilityLabel="Trang trước"
             disabled={page === 1}
             onPress={() => setPage((p) => p - 1)}
-            style={{ padding: 12, opacity: page === 1 ? 0.3 : 1 }}
+            style={{ padding: spacing.md, opacity: page === 1 ? 0.3 : 1 }}
           >
             <ArrowLeft color={C.green} size={20} />
           </TouchableOpacity>
@@ -175,7 +177,7 @@ export default function WorkerJobsScreen() {
             accessibilityLabel="Trang sau"
             disabled={page >= data.pagination.totalPages}
             onPress={() => setPage((p) => p + 1)}
-            style={{ padding: 12, opacity: page >= data.pagination.totalPages ? 0.3 : 1 }}
+            style={{ padding: spacing.md, opacity: page >= data.pagination.totalPages ? 0.3 : 1 }}
           >
             <ArrowRight color={C.green} size={20} />
           </TouchableOpacity>

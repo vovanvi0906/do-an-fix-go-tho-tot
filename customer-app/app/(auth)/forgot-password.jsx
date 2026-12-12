@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../src/theme/tokens';
 import React, { useState, useRef, useEffect } from 'react';
 import {
   View,
@@ -579,9 +581,9 @@ const styles = StyleSheet.create({
   },
   scrollContent: {
     flexGrow: 1,
-    paddingHorizontal: 24,
-    paddingTop: 36,
-    paddingBottom: 40,
+    paddingHorizontal: spacing.section,
+    paddingTop: spacing.xxl,
+    paddingBottom: spacing.xxxl,
     justifyContent: 'center',
   },
   card: {
@@ -597,23 +599,23 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     alignSelf: 'center',
-    marginBottom: 20,
+    marginBottom: spacing.xl,
   },
   headerTitle: {
-    fontSize: 24,
+    fontSize: typography.title.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
     textAlign: 'center',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   headerSubtitle: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
     textAlign: 'center',
-    lineHeight: 21,
-    marginBottom: 28,
+    lineHeight: typography.caption.lineHeight,
+    marginBottom: spacing.section,
   },
   phoneHighlight: {
     fontFamily: 'Inter_600SemiBold',
@@ -624,12 +626,12 @@ const styles = StyleSheet.create({
   phoneInputRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   flagBox: {
     width: 38,
     height: 52,
-    marginRight: 10,
+    marginRight: spacing.sm,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -646,22 +648,22 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: COLORS.bgGray,
-    borderRadius: 12,
+    borderRadius: radius.control,
     borderWidth: 1.5,
     borderColor: COLORS.borderGray,
     height: 52,
-    paddingHorizontal: 14,
+    paddingHorizontal: spacing.md,
   },
   prefixText: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     color: COLORS.textDark,
-    marginRight: 10,
+    marginRight: spacing.sm,
   },
   phoneInput: {
     flex: 1,
     height: '100%',
-    fontSize: 16,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textDark,
   },
@@ -671,12 +673,12 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: COLORS.bgGray,
-    borderRadius: 12,
+    borderRadius: radius.control,
     borderWidth: 1.5,
     borderColor: COLORS.borderGray,
     height: 52,
-    paddingHorizontal: 14,
-    marginBottom: 14,
+    paddingHorizontal: spacing.md,
+    marginBottom: spacing.md,
   },
   inputWrapperFocused: {
     borderColor: COLORS.borderFocus,
@@ -685,29 +687,29 @@ const styles = StyleSheet.create({
   textInput: {
     flex: 1,
     height: '100%',
-    fontSize: 15.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textDark,
   },
   eyeBtn: {
-    padding: 8,
+    padding: spacing.sm,
   },
 
   // OTP Row
   otpRow: {
     flexDirection: 'row',
     justifyContent: 'center',
-    gap: 8,
-    marginBottom: 16,
+    gap: spacing.sm,
+    marginBottom: spacing.lg,
   },
   otpBox: {
     width: 46,
     height: 54,
     borderWidth: 1.5,
     borderColor: COLORS.borderGray,
-    borderRadius: 10,
+    borderRadius: radius.control,
     backgroundColor: COLORS.bgGray,
-    fontSize: 22,
+    fontSize: typography.title.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
@@ -728,10 +730,10 @@ const styles = StyleSheet.create({
   // Resend OTP
   resendRow: {
     alignItems: 'center',
-    marginBottom: 20,
+    marginBottom: spacing.xl,
   },
   countdownText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
   },
@@ -742,29 +744,29 @@ const styles = StyleSheet.create({
   resendBtn: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    paddingVertical: 6,
-    paddingHorizontal: 12,
+    gap: spacing.xs,
+    paddingVertical: spacing.xs,
+    paddingHorizontal: spacing.md,
   },
   resendBtnText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     color: COLORS.primary,
   },
 
   // Checklist
   checklist: {
-    marginBottom: 14,
-    paddingLeft: 4,
-    gap: 6,
+    marginBottom: spacing.md,
+    paddingLeft: spacing.xs,
+    gap: spacing.xs,
   },
   checkItem: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
+    gap: spacing.xs,
   },
   checkText: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.red,
   },
@@ -774,12 +776,12 @@ const styles = StyleSheet.create({
   matchStatusRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    marginBottom: 14,
-    paddingLeft: 4,
+    gap: spacing.xs,
+    marginBottom: spacing.md,
+    paddingLeft: spacing.xs,
   },
   matchStatusText: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
   },
 
@@ -787,10 +789,10 @@ const styles = StyleSheet.create({
   primaryBtn: {
     backgroundColor: COLORS.primary,
     height: 52,
-    borderRadius: 12,
+    borderRadius: radius.control,
     justifyContent: 'center',
     alignItems: 'center',
-    marginTop: 8,
+    marginTop: spacing.sm,
     shadowColor: COLORS.primary,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.25,
@@ -803,7 +805,7 @@ const styles = StyleSheet.create({
     elevation: 0,
   },
   primaryBtnText: {
-    fontSize: 16,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.white,
@@ -811,25 +813,25 @@ const styles = StyleSheet.create({
 
   // Footer / Back
   errorText: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.red,
     textAlign: 'center',
-    marginBottom: 12,
+    marginBottom: spacing.md,
   },
   footerRow: {
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    marginTop: 24,
+    marginTop: spacing.section,
   },
   footerText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
   },
   footerLink: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.primary,
@@ -838,12 +840,12 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 6,
-    marginTop: 20,
-    paddingVertical: 8,
+    gap: spacing.xs,
+    marginTop: spacing.xl,
+    paddingVertical: spacing.sm,
   },
   backBtnText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textSub,
   },

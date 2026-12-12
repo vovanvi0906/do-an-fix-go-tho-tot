@@ -5,12 +5,11 @@ export const faceReviewService = {
   async images(id, requestId, signal) {
     return unwrap(await apiClient.get(`${root(id)}/review-request/${encodeURIComponent(requestId)}/images`, { signal }));
   },
-  async workers({ search = '', page = 1 } = {}, signal) {
-    // Use real records only; review screens must surface API failures.
-    const response = await apiClient.get('/admin/workers', {
-      params: { approvalStatus: 'APPROVED', search, page, limit: 10 }, signal,
-    });
-    return response.data;
+  async list({ search = '', page = 1, status = 'ALL' } = {}, signal) {
+    return unwrap(await apiClient.get('/admin/face-reviews', { params: { search, page, status, limit: 10 }, signal }));
+  },
+  async detail(workerId, signal) {
+    return unwrap(await apiClient.get(`/admin/face-reviews/${encodeURIComponent(workerId)}`, { signal }));
   },
   async pending(id, signal) {
     return unwrap(

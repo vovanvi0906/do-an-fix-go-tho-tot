@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, Switch, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -47,19 +48,19 @@ export function SettingsRow({
 
   if (type === 'switch') return <View nativeID={nativeID}>{content}</View>;
   return (
-    <TouchableOpacity nativeID={nativeID} activeOpacity={0.7} onPress={onPress} disabled={disabled}>
+    <TouchableOpacity accessibilityRole="button" accessibilityLabel={title} accessibilityState={{ disabled: !!disabled }} nativeID={nativeID} activeOpacity={0.7} onPress={onPress} disabled={disabled}>
       {content}
     </TouchableOpacity>
   );
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', alignItems: 'center', paddingVertical: 13, gap: 12 },
-  iconBox: { width: 40, height: 40, borderRadius: 12, justifyContent: 'center', alignItems: 'center' },
-  textBlock: { flex: 1, gap: 2 },
-  title: { fontSize: 15, fontWeight: '600' },
-  subtitle: { fontSize: 12.5, lineHeight: 17 },
-  rightCluster: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  badge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999 },
-  badgeText: { fontSize: 11, fontWeight: '600' },
+  row: { flexDirection: 'row', alignItems: 'center', paddingVertical: spacing.md, gap: spacing.md },
+  iconBox: { width: 40, height: 40, borderRadius: radius.control, justifyContent: 'center', alignItems: 'center' },
+  textBlock: { flex: 1, gap: spacing.none },
+  title: { fontSize: typography.body.fontSize, fontWeight: '600' },
+  subtitle: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  rightCluster: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  badge: { paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
+  badgeText: { fontSize: typography.caption.fontSize, fontWeight: '600' },
 });

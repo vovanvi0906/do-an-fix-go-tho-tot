@@ -1,3 +1,4 @@
+import { typography } from '../../../src/theme/tokens';
 import React, { useMemo, useState } from 'react';
 import { Text, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -30,13 +31,13 @@ export default function HelpCenterScreen() {
 
   return (
     <SupportScreen title="Trung tâm hỗ trợ" nativeID="help-center-screen">
-      <Text accessibilityRole="header" style={{ fontSize: 23, fontWeight: '800', color: C.ink }}>Chúng tôi có thể giúp gì?</Text>
+      <Text accessibilityRole="header" style={{ fontSize: typography.title.fontSize, fontWeight: '700', color: C.ink }}>Chúng tôi có thể giúp gì?</Text>
       <SupportSearchInput value={query} onChange={setQuery} />
       <SectionTitle>Chủ đề hỗ trợ</SectionTitle>
       <SupportTopicGrid selected={topic} onSelect={setTopic} />
       <SectionTitle right={browsing ? (
         <TouchableOpacity nativeID="btn-faq-toggle-all" accessibilityRole="button" onPress={() => setShowAll((v) => !v)} hitSlop={8}>
-          <Text style={{ fontSize: 13, fontWeight: '700', color: C.green }}>{showAll ? 'Thu gọn' : 'Xem tất cả'}</Text>
+          <Text style={{ fontSize: typography.caption.fontSize, fontWeight: '700', color: C.green }}>{showAll ? 'Thu gọn' : 'Xem tất cả'}</Text>
         </TouchableOpacity>
       ) : null}>{title}</SectionTitle>
       <FaqList items={items} query={query.trim()} onAction={openAction} onTicket={openTicket} />

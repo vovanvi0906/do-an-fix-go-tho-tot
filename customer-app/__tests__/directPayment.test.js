@@ -29,6 +29,12 @@ it.each([
     expect(orderService.payOrder).toHaveBeenCalledWith(order.id, method);
   },
 );
+it('shows a platform-funded reduction and allows confirming a fully covered order without collecting cash', async () => {
+  const ui = render(<DirectPaymentCard order={{ ...order, estimatedPrice: 100000, finalPrice: null, voucherDiscount: 100000, voucherCode: 'FREE' }} onUpdated={jest.fn()} />);
+  expect(ui.getByText('0 đ')).toBeTruthy();
+  expect(ui.getByText('Xác nhận hoàn tất bằng voucher')).toBeTruthy();
+  expect(ui.queryByText('Trả tiền mặt cho thợ')).toBeNull();
+});
 it("does not submit offline or for a completed order", () => {
   const ui = render(
     <DirectPaymentCard order={order} disabled onUpdated={jest.fn()} />,

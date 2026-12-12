@@ -43,8 +43,8 @@ export const orderService = {
   /**
    * 5. Hủy đơn hàng (PATCH /orders/:id/cancel)
    */
-  async cancelOrder(orderId, reason = 'Khách hủy đơn') {
-    return apiClient.patch(`/orders/${orderId}/cancel`, { reason });
+  async cancelOrder(orderId, reason = 'Hủy theo yêu cầu', expectedCancellationFee) {
+    return apiClient.patch(`/orders/${encodeURIComponent(orderId)}/cancel`, { reason, ...(expectedCancellationFee == null ? {} : { expectedCancellationFee }) });
   },
 
   /**

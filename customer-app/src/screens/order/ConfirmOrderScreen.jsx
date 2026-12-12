@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   View,
   Text,
@@ -12,6 +12,7 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import { useMutation } from '@tanstack/react-query';
 import { orderService } from '../../services/api/orderService';
+import { voucherService } from '../../services/api/voucherService';
 import { useOrderStore } from '../../store/useOrderStore';
 
 const SAMPLE_ADDRESSES = [
@@ -56,14 +57,20 @@ export default function ConfirmOrderScreen({ navigation, onBack, onNext }) {
   const [voucherCode, setVoucherCode] = useState('');
   const [voucherError, setVoucherError] = useState('');
   const [activeAddressTab, setActiveAddressTab] = useState('addr_1');
+  const voucherGeneration = useRef(0);
+  useEffect(() => {
+    voucherGeneration.current += 1;
+    applyVoucher(null);
+    return () => { voucherGeneration.current += 1; };
+  }, [selectedService?.id, applyVoucher]);
 
   // Tính toán bảng giá theo dịch vụ chi tiết (nếu có) hoặc danh mục
   const baseServicePrice = Number(
-    selectedService?.price ||
-    selectedService?.priceRange?.min ||
-    diagnoseResult?.estimatedPriceRange?.min ||
-    selectedCategory?.basePrice ||
-    diagnoseResult?.estimatedPriceMin ||
+    appliedVoucher?.originalAmount ?? selectedService?.basePrice ?? selectedService?.price ??
+    selectedService?.priceRange?.min ??
+    diagnoseResult?.estimatedPriceRange?.min ??
+    selectedCategory?.basePrice ??
+    diagnoseResult?.estimatedPriceMin ??
     150000
   );
   const discountAmount = appliedVoucher?.discountAmount || 0;
@@ -89,24 +96,22 @@ export default function ConfirmOrderScreen({ navigation, onBack, onNext }) {
     },
   });
 
-  const handleApplyVoucher = () => {
+  const handleApplyVoucher = async () => {
     const code = voucherCode.trim().toUpperCase();
     if (!code) {
       setVoucherError('Vui lòng nhập mã ưu đãi');
       return;
     }
 
-    if (code === 'FIXGO20' || code === 'GIAM20') {
-      applyVoucher({ code, discountAmount: 20000, title: 'Giảm 20.000đ cho đơn đầu tiên' });
+    const request = ++voucherGeneration.current;
+    try {
+      if (!selectedService?.id) throw new Error('Vui lòng chọn dịch vụ trước khi áp dụng mã.');
+      const quote = await voucherService.preview(code, selectedService.id);
+      if (request !== voucherGeneration.current) return;
+      applyVoucher(quote);
       setVoucherError('');
       setVoucherCode('');
-    } else if (code === 'VIP50') {
-      applyVoucher({ code, discountAmount: 50000, title: 'Voucher Khách Hàng VIP - 50.000đ' });
-      setVoucherError('');
-      setVoucherCode('');
-    } else {
-      setVoucherError('Mã ưu đãi không tồn tại hoặc đã hết hạn.');
-    }
+    } catch (error) { if (request === voucherGeneration.current) { applyVoucher(null); setVoucherError(error.message); } }
   };
 
   const handleConfirmBooking = () => {
@@ -118,6 +123,7 @@ export default function ConfirmOrderScreen({ navigation, onBack, onNext }) {
       lng: selectedAddress.lng,
       note: orderNote || (selectedService ? `[${selectedService.name}] ${diagnoseResult?.issueDescription || ''}` : diagnoseResult?.issueDescription) || 'Cần thợ kiểm tra xử lý',
       estimatedPrice: finalPrice,
+      voucherCode: appliedVoucher?.code,
       scheduledAt: selectedTime === 'now' ? null : new Date().toISOString(),
       aiSuggestedCategoryId: diagnoseResult?.suggestedCategoryId,
       aiConfidence: diagnoseResult?.confidence,

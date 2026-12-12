@@ -20,13 +20,13 @@ export default function TicketActions({ ticket, assignees, busy, onStatus, onAss
             {a.label}
           </button>
         ))}
-        {!actions.length && <span className="text-xs text-slate-500">Yêu cầu đã đóng, không còn thao tác trạng thái.</span>}
+        {!actions.length && <span className="text-caption text-text-secondary">Yêu cầu đã đóng, không còn thao tác trạng thái.</span>}
       </div>
       {pending && (
         <div className="space-y-2">
-          <label htmlFor="support-action-note" className="text-xs font-semibold text-slate-600 dark:text-slate-300">{pending.note} *</label>
+          <label htmlFor="support-action-note" className="text-caption font-semibold text-text-secondary dark:text-text">{pending.note} *</label>
           <textarea id="support-action-note" value={note} maxLength={NOTE_MAX} onChange={(e) => setNote(e.target.value)} rows={3}
-            className="w-full p-2 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#0f172a] text-slate-800 dark:text-slate-100" />
+            className="w-full p-2 text-caption rounded-lg border border-border dark:border-border bg-surface dark:bg-surface text-text dark:text-text" />
           <div className="flex gap-2">
             <button type="button" className={btn(true)} disabled={!note.trim() || Boolean(busy)} onClick={confirm}>Xác nhận</button>
             <button type="button" className={btn(false)} onClick={() => setPending(null)}>Hủy</button>
@@ -34,16 +34,16 @@ export default function TicketActions({ ticket, assignees, busy, onStatus, onAss
         </div>
       )}
       {ticket.status !== 'CLOSED' && (
-        <label className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
+        <label className="flex items-center gap-2 text-caption text-text-secondary dark:text-text">
           Người phụ trách
           <select aria-label="Phân công" value={ticket.assignedAdmin?.id || ''} disabled={Boolean(busy)} onChange={(e) => onAssign(e.target.value)}
-            className="px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#0f172a]">
+            className="px-2 py-1 rounded-lg border border-border dark:border-border bg-surface dark:bg-surface">
             <option value="">Chưa phân công</option>
             {assignees.map((a) => <option key={a.id} value={a.id}>{a.name || a.email || a.id.slice(0, 8)}</option>)}
           </select>
         </label>
       )}
-      <p className="text-[11px] text-slate-400">Thao tác hỗ trợ không thay đổi trạng thái đơn hàng, thanh toán hay FaceID.</p>
+      <p className="text-caption text-text-muted">Thao tác hỗ trợ không thay đổi trạng thái đơn hàng, thanh toán hay FaceID.</p>
     </section>
   );
 }

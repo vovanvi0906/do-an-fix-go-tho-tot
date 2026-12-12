@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useCallback, useMemo, useState } from 'react';
 import {
   ActivityIndicator,
@@ -111,7 +113,7 @@ export default function CustomerNotificationsScreen() {
       </ScrollView>
 
       {loading ? (
-        <ActivityIndicator size="small" color={colors.primary} style={{ marginTop: 40 }} />
+        <ActivityIndicator size="small" color={colors.primary} style={{ marginTop: spacing.xxxl }} />
       ) : (
         <ScrollView
           contentContainerStyle={styles.listContent}
@@ -140,7 +142,7 @@ export default function CustomerNotificationsScreen() {
                         <View style={[styles.iconBox, { backgroundColor: colors.primaryLight }]}>
                           <Ionicons name={isPay ? 'card-outline' : 'clipboard-outline'} size={20} color={colors.primary} />
                         </View>
-                        <View style={{ flex: 1, gap: 2 }}>
+                        <View style={{ flex: 1, gap: spacing.none }}>
                           <Text style={[styles.itemTitle, { color: colors.textDark }]} numberOfLines={1}>{STATUS_TITLE[st] || 'Cập nhật đơn hàng'}</Text>
                           <Text style={[styles.itemSub, { color: colors.textSub }]} numberOfLines={1}>
                             {o.service?.name || o.category?.name || 'Dịch vụ tại nhà'} · #{String(o.id).slice(-6).toUpperCase()}
@@ -165,24 +167,24 @@ export default function CustomerNotificationsScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#F5F7FA' },
-  header: { paddingHorizontal: 16, paddingVertical: 12 },
-  title: { fontSize: 22, fontWeight: '700', color: '#182637' },
-  filterRow: { paddingHorizontal: 16, gap: 8, alignItems: 'center' },
-  chip: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 12, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#E2E8F0' },
+  header: { paddingHorizontal: spacing.lg, paddingVertical: spacing.md },
+  title: { fontSize: typography.title.fontSize, fontWeight: '700', color: '#182637' },
+  filterRow: { paddingHorizontal: spacing.lg, gap: spacing.sm, alignItems: 'center' },
+  chip: { paddingHorizontal: spacing.md, paddingVertical: spacing.sm, borderRadius: radius.control, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#E2E8F0' },
   chipActive: { backgroundColor: '#1677B8', borderColor: '#1677B8' },
-  chipText: { fontSize: 13, fontWeight: '600', color: '#64748B' },
+  chipText: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#64748B' },
   chipTextActive: { color: '#FFFFFF' },
-  listContent: { padding: 16, gap: 16, paddingBottom: 32 },
-  section: { gap: 8 },
-  sectionTitle: { fontSize: 13, fontWeight: '700', color: '#64748B', textTransform: 'uppercase' },
-  card: { backgroundColor: '#FFFFFF', borderRadius: 14, borderWidth: 1, borderColor: '#E2E8F0', overflow: 'hidden' },
-  itemRow: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14 },
+  listContent: { padding: spacing.lg, gap: spacing.lg, paddingBottom: spacing.xxl },
+  section: { gap: spacing.sm },
+  sectionTitle: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#64748B', textTransform: 'uppercase' },
+  card: { backgroundColor: '#FFFFFF', borderRadius: radius.control, borderWidth: 1, borderColor: '#E2E8F0', overflow: 'hidden' },
+  itemRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md },
   itemDivider: { borderBottomWidth: 1, borderBottomColor: '#E2E8F0' },
-  iconBox: { width: 40, height: 40, borderRadius: 12, backgroundColor: '#E5F1FB', alignItems: 'center', justifyContent: 'center' },
-  itemTitle: { fontSize: 15, fontWeight: '600', color: '#182637' },
-  itemSub: { fontSize: 13, color: '#64748B' },
-  itemTime: { fontSize: 11, color: '#94A3B8', marginTop: 2 },
-  emptyBox: { alignItems: 'center', paddingVertical: 48, gap: 8 },
-  emptyTitle: { fontSize: 16, fontWeight: '700', color: '#182637' },
-  emptyDesc: { fontSize: 13, color: '#64748B', textAlign: 'center', paddingHorizontal: 24 },
+  iconBox: { width: 40, height: 40, borderRadius: radius.control, backgroundColor: '#E5F1FB', alignItems: 'center', justifyContent: 'center' },
+  itemTitle: { fontSize: typography.body.fontSize, fontWeight: '600', color: '#182637' },
+  itemSub: { fontSize: typography.caption.fontSize, color: '#64748B' },
+  itemTime: { fontSize: typography.caption.fontSize, color: '#94A3B8', marginTop: spacing.none },
+  emptyBox: { alignItems: 'center', paddingVertical: spacing.touch, gap: spacing.sm },
+  emptyTitle: { fontSize: typography.body.fontSize, fontWeight: '700', color: '#182637' },
+  emptyDesc: { fontSize: typography.caption.fontSize, color: '#64748B', textAlign: 'center', paddingHorizontal: spacing.section },
 });

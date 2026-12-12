@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../theme/tokens';
 /**
  * @file WorkerMapSection.tsx
  * @description Khối "Thợ trực tuyến quanh bạn" sử dụng Bản đồ tương tác RealLeafletMap.
@@ -232,7 +234,7 @@ export default function WorkerMapSection({
       {/* Thông báo nhắc nhở nếu chưa bật GPS */}
       {permissionDenied && (
         <View style={styles.permNoticeBanner}>
-          <Ionicons name="location-outline" size={13} color="#D97706" style={{ marginRight: 5 }} />
+          <Ionicons name="location-outline" size={13} color="#D97706" style={{ marginRight: spacing.xs }} />
           <Text style={styles.permNoticeText}>
             Bạn chưa cấp quyền GPS. Ứng dụng đang hiển thị khu vực mặc định: {userDistrict}.
           </Text>
@@ -241,7 +243,7 @@ export default function WorkerMapSection({
 
       {/* Minh bạch tiêu chí hiển thị */}
       <View style={styles.criteriaBar}>
-        <Ionicons name="funnel-outline" size={11} color="#64748B" style={{ marginRight: 4 }} />
+        <Ionicons name="funnel-outline" size={11} color="#64748B" style={{ marginRight: spacing.xs }} />
         <Text style={styles.criteriaText}>
           Sắp xếp theo: <Text style={styles.criteriaHighlight}>Khoảng cách GPS thực tế & Đánh giá cao</Text>
         </Text>
@@ -289,7 +291,7 @@ export default function WorkerMapSection({
         {/* Badge thông báo nếu không có thợ trực tuyến trong bán kính */}
         {workers.length === 0 && !loadingWorkers && (
           <View style={[styles.noWorkersMapBanner, { backgroundColor: colors.surface, borderColor: colors.border }]} pointerEvents="none">
-            <Ionicons name="radio-outline" size={13} color={colors.textSub} style={{ marginRight: 5 }} />
+            <Ionicons name="radio-outline" size={13} color={colors.textSub} style={{ marginRight: spacing.xs }} />
             <Text style={[styles.noWorkersMapBannerText, { color: colors.textSub }]}>
               Chưa có thợ trực tuyến trong bán kính 15km
             </Text>
@@ -299,9 +301,9 @@ export default function WorkerMapSection({
         {/* Nút CTA "Xem bản đồ chi tiết khu vực" (pointerEvents="none" để touch xuyên thấu) */}
         <View style={styles.bottomPillContainer} pointerEvents="none">
           <View style={[styles.mapDetailsPill, { backgroundColor: colors.surface, borderColor: colors.border }]}>
-            <Ionicons name="location-sharp" size={14} color={colors.primary} style={{ marginRight: 6 }} />
+            <Ionicons name="location-sharp" size={14} color={colors.primary} style={{ marginRight: spacing.xs }} />
             <Text style={[styles.mapDetailsText, { color: colors.textDark }]}>Xem bản đồ chi tiết khu vực</Text>
-            <Ionicons name="chevron-forward" size={13} color={colors.primary} style={{ marginLeft: 3 }} />
+            <Ionicons name="chevron-forward" size={13} color={colors.primary} style={{ marginLeft: spacing.xs }} />
           </View>
         </View>
       </Pressable>
@@ -373,7 +375,7 @@ export default function WorkerMapSection({
                 {/* Thước đo uy tín thực tế: Rating + Số đơn hoàn thành + Khoảng cách GPS */}
                 <View style={styles.credibilityRow}>
                   <View style={styles.ratingBadgePill}>
-                    <Ionicons name="star" size={11} color="#F59E0B" style={{ marginRight: 2 }} />
+                    <Ionicons name="star" size={11} color="#F59E0B" style={{ marginRight: spacing.none }} />
                     <Text style={[styles.ratingNumText, { color: colors.textDark }]}>
                       {worker.totalReviews > 0 ? worker.rating.toFixed(1) : 'Mới'}
                     </Text>
@@ -458,41 +460,41 @@ export default function WorkerMapSection({
 
 const styles = StyleSheet.create({
   container: {
-    gap: 8,
+    gap: spacing.sm,
   },
   headerRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 2,
+    paddingHorizontal: spacing.none,
   },
   headerTitleGroup: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: spacing.sm,
   },
   title: {
-    fontSize: 15,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
   },
   liveBadge: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#DCFCE7',
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 12,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
   },
   liveDot: {
     width: 6,
     height: 6,
     borderRadius: 3,
     backgroundColor: '#22C55E',
-    marginRight: 4,
+    marginRight: spacing.xs,
   },
   liveText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#15803D',
   },
@@ -500,9 +502,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#F1F5F9',
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 12,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
     borderWidth: 1,
     borderColor: '#E2E8F0',
   },
@@ -511,10 +513,10 @@ const styles = StyleSheet.create({
     height: 6,
     borderRadius: 3,
     backgroundColor: '#94A3B8',
-    marginRight: 4,
+    marginRight: spacing.xs,
   },
   emptyBadgeText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#64748B',
   },
@@ -522,14 +524,14 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#FEF3C7',
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 10,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
     borderWidth: 1,
     borderColor: '#FDE68A',
   },
   permNoticeText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: '#92400E',
     fontWeight: '600',
     flex: 1,
@@ -537,12 +539,12 @@ const styles = StyleSheet.create({
   expandBtn: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 3,
+    gap: spacing.xs,
     minHeight: 36,
     justifyContent: 'center',
   },
   expandText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
@@ -551,11 +553,11 @@ const styles = StyleSheet.create({
   criteriaBar: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 2,
-    marginBottom: 4,
+    paddingHorizontal: spacing.none,
+    marginBottom: spacing.xs,
   },
   criteriaText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
   },
   criteriaHighlight: {
@@ -566,7 +568,7 @@ const styles = StyleSheet.create({
   // Map Card (Height 180px)
   mapCard: {
     height: 180,
-    borderRadius: 20,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#E2E8F0',
     overflow: 'hidden',
@@ -585,14 +587,14 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(255, 255, 255, 0.92)',
-    paddingHorizontal: 8,
-    paddingVertical: 4,
-    borderRadius: 12,
-    gap: 6,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
+    gap: spacing.xs,
     zIndex: 15,
   },
   mapLoadingText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#0284C7',
   },
@@ -604,7 +606,7 @@ const styles = StyleSheet.create({
     bottom: 48,
     width: 36,
     height: 36,
-    borderRadius: 18,
+    borderRadius: radius.card,
     backgroundColor: '#FFFFFF',
     alignItems: 'center',
     justifyContent: 'center',
@@ -626,15 +628,15 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(255, 255, 255, 0.94)',
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 12,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
     borderWidth: 1,
     borderColor: '#E2E8F0',
     zIndex: 8,
   },
   noWorkersMapBannerText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#64748B',
   },
@@ -650,9 +652,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(255, 255, 255, 0.96)',
-    paddingHorizontal: 16,
-    paddingVertical: 8,
-    borderRadius: 22,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.sm,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#CBD5E1',
     shadowColor: '#000',
@@ -663,7 +665,7 @@ const styles = StyleSheet.create({
     minHeight: 38,
   },
   mapDetailsText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#1E293B',
   },
@@ -671,16 +673,16 @@ const styles = StyleSheet.create({
   // Peeking Card List (Horizontal Scroll)
   workersScrollContent: {
     gap: CARD_GAP,
-    paddingRight: 20,
-    paddingVertical: 4,
+    paddingRight: spacing.xl,
+    paddingVertical: spacing.xs,
   },
   workerDetailCard: {
     width: CARD_WIDTH,
     backgroundColor: '#FFFFFF',
-    borderRadius: 16,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#E2E8F0',
-    padding: 12,
+    padding: spacing.md,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.05,
@@ -699,16 +701,16 @@ const styles = StyleSheet.create({
   cardHeaderRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   avatarWrap: {
     position: 'relative',
-    marginRight: 10,
+    marginRight: spacing.sm,
   },
   cardAvatar: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.card,
     backgroundColor: '#F1F5F9',
   },
   cardOnlineDot: {
@@ -726,38 +728,38 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   cardWorkerName: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0F172A',
-    marginBottom: 2,
+    marginBottom: spacing.none,
   },
   cardSpecialtyText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
   },
   credibilityRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   ratingBadgePill: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   ratingNumText: {
-    fontSize: 11,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#334155',
-    marginLeft: 2,
+    marginLeft: spacing.none,
   },
   completedJobsText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
-    marginLeft: 3,
+    marginLeft: spacing.xs,
   },
   distanceBadgeText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
@@ -766,15 +768,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     backgroundColor: '#F0F9FF',
-    borderRadius: 10,
-    paddingHorizontal: 8,
-    paddingVertical: 6,
+    borderRadius: radius.control,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
   },
   quickCallPillActive: {
     backgroundColor: '#0284C7',
   },
   quickCallText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
@@ -786,19 +788,19 @@ const styles = StyleSheet.create({
   emptyStateCard: {
     minHeight: 100,
     backgroundColor: '#F8FAFC',
-    borderRadius: 16,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#E2E8F0',
-    paddingHorizontal: 16,
-    paddingVertical: 14,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: spacing.md,
   },
   emptyIconCircle: {
     width: 44,
     height: 44,
-    borderRadius: 22,
+    borderRadius: radius.card,
     backgroundColor: '#F1F5F9',
     alignItems: 'center',
     justifyContent: 'center',
@@ -809,16 +811,16 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   emptyTitle: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#334155',
-    marginBottom: 4,
-    lineHeight: 18,
+    marginBottom: spacing.xs,
+    lineHeight: typography.caption.lineHeight,
   },
   emptySubtitle: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
-    lineHeight: 16,
+    lineHeight: typography.caption.lineHeight,
   },
   pressedEffect: {
     opacity: 0.85,

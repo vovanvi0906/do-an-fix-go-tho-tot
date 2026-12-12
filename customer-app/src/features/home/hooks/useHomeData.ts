@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import type { CategoryItem, HomeDataState, ServiceItem, UserProfile, VoucherItem } from '../types/home.types';
-import { MOCK_USER, MOCK_VOUCHERS } from '../data/homeFallbackData';
+import { MOCK_USER } from '../data/homeFallbackData';
 import { fetchHomeSnapshot } from '../services/homeDataLoader';
 import { useCatalogRealtime } from '../../services/hooks/useCatalogRealtime';
 
@@ -18,7 +18,6 @@ export interface UseHomeDataReturn {
   setSearchQuery: (q: string) => void;
   setSelectedDistrict: (district: string) => void;
   setSelectedCategoryId: (catId: string | null) => void;
-  claimVoucher: (voucherId: string) => void;
   refetch: (force?: boolean) => Promise<void>;
 }
 
@@ -29,7 +28,7 @@ export function useHomeData(): UseHomeDataReturn {
   const [user, setUser] = useState<UserProfile>(MOCK_USER);
   const [categories, setCategories] = useState<CategoryItem[]>([]);
   const [popularServices, setPopularServices] = useState<ServiceItem[]>([]);
-  const [vouchers, setVouchers] = useState<VoucherItem[]>(MOCK_VOUCHERS);
+  const [vouchers, setVouchers] = useState<VoucherItem[]>([]);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedDistrict, setSelectedDistrict] = useState<string>('Q. Bình Thạnh, TP.HCM');
   const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
@@ -53,6 +52,7 @@ export function useHomeData(): UseHomeDataReturn {
         setUser(snapshot.user);
         setCategories(snapshot.categories);
         setPopularServices(snapshot.popularServices);
+        setVouchers(snapshot.vouchers || []);
         hasLoadedOnceRef.current = true;
         lastFetchedAtRef.current = Date.now();
       } catch (err: unknown) {
@@ -83,10 +83,6 @@ export function useHomeData(): UseHomeDataReturn {
     });
   }, [popularServices, searchQuery, selectedCategoryId, categories]);
 
-  const claimVoucher = useCallback((voucherId: string) => {
-    setVouchers((prev) => prev.map((v) => (v.id === voucherId ? { ...v, isClaimed: true } : v)));
-  }, []);
-
   const data: HomeDataState = useMemo(
     () => ({ user, categories, nearbyWorkers: [], popularServices, vouchers, unreadNotificationsCount: 1 }),
     [user, categories, popularServices, vouchers]
@@ -94,7 +90,7 @@ export function useHomeData(): UseHomeDataReturn {
 
   return {
     data, isLoading, isError, errorMessage, searchQuery, selectedDistrict, selectedCategoryId,
-    filteredPopularServices, setSearchQuery, setSelectedDistrict, setSelectedCategoryId, claimVoucher,
+    filteredPopularServices, setSearchQuery, setSelectedDistrict, setSelectedCategoryId,
     refetch: fetchData,
   };
 }

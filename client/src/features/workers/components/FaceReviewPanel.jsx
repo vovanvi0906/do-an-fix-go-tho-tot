@@ -5,7 +5,9 @@ import Skeleton from '../../../components/ui/Skeleton';
 const fieldClass = 'mt-1 block w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 disabled:opacity-50';
 const buttonClass = 'rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-semibold transition-colors disabled:opacity-40 disabled:cursor-not-allowed';
 
-export default function FaceReviewPanel({ workerId, onReviewed }) {
+const fingerprint = request => JSON.stringify(request ? [request.id, request.templateId, request.templateVersion, request.evidenceDigest, request.canApprove, request.evidenceAvailable, request.expiresAt] : null);
+
+export default function FaceReviewPanel({ workerId, onReviewed, externalRevision = 0, syncRevision = 0 }) {
   const [request, setRequest] = useState(null), [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false), [error, setError] = useState('');
   const [reference, setReference] = useState(''), [reason, setReason] = useState('');
@@ -13,6 +15,8 @@ export default function FaceReviewPanel({ workerId, onReviewed }) {
   const [revision, setRevision] = useState(0);
   const [images, setImages] = useState(null), [imagesLoaded, setImagesLoaded] = useState({}), [zoom, setZoom] = useState(null);
   const generation = useRef(0);
+  const latest = useRef(null);
+  latest.current = { request, loading, busy };
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
     const timer = setInterval(() => setNow(Date.now()), 1000);
@@ -45,7 +49,17 @@ export default function FaceReviewPanel({ workerId, onReviewed }) {
       .catch(e => { if (attempt === generation.current && !controller.signal.aborted) setError(e.response?.data?.message || 'Không tải được mẫu chờ đối chiếu.'); })
       .finally(() => { if (attempt === generation.current) setLoading(false); });
     return () => { ++generation.current; controller.abort(); };
-  }, [workerId, revision]);
+  }, [workerId, revision, externalRevision]);
+  useEffect(() => {
+    // Reconnect/periodic reconciliation preserves the draft when the same candidate is still valid.
+    if (latest.current.loading || latest.current.busy) return;
+    const controller = new AbortController(), attempt = generation.current;
+    faceReviewService.pending(workerId, controller.signal).then(result => {
+      if (!controller.signal.aborted && attempt === generation.current &&
+          fingerprint(result.request) !== fingerprint(latest.current.request)) setRevision(value => value + 1);
+    }).catch(() => { /* Keep the last view; writes still check authority and binding on the server. */ });
+    return () => controller.abort();
+  }, [workerId, syncRevision]);
   useEffect(() => {
     if (request && secondsLeft === 0) { setImages(null); setImagesLoaded({}); setWitnessed(false); setZoom(null); }
   }, [request, secondsLeft]);
@@ -102,6 +116,7 @@ export default function FaceReviewPanel({ workerId, onReviewed }) {
         {!remote && <><label className="block">Mã biên bản đối chiếu<input className={fieldClass} disabled={busy || !canApprove} aria-label="Mã hồ sơ giám sát" aria-describedby="face-reference-help" placeholder="Nhập mã biên bản đã lập" required pattern="[a-zA-Z0-9:_-]{1,110}" maxLength={110} value={reference} onChange={e => setReference(e.target.value)} /></label>
         <p id="face-reference-help" className="text-xs text-slate-500">Mã dùng để tra lại biên bản của lượt giám sát. Dùng chữ không dấu, số, dấu : _ hoặc -. Không nhập số CCCD.</p></>}
         <label className="block">Ghi chú đối chiếu<input className={fieldClass} disabled={busy} aria-label="Ghi chú đối chiếu" placeholder="Ghi kết quả đối chiếu hoặc lý do từ chối" required maxLength={160} value={reason} onChange={e => setReason(e.target.value)} /></label>
+        {remote && <div className="flex flex-wrap gap-2">{['Chân dung khớp, giấy tờ rõ và đầy đủ', 'Chân dung không khớp giấy tờ', 'Ảnh giấy tờ mờ hoặc lóa', 'Ảnh giấy tờ bị mất góc'].map(note => <button key={note} type="button" disabled={busy} onClick={() => setReason(note)} className="rounded-full border border-slate-200 dark:border-slate-700 px-2.5 py-1.5 text-[11px] text-slate-500 hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-300">{note}</button>)}</div>}
       </div>
       <div className="border-t border-slate-200 dark:border-slate-800 pt-4 space-y-3">
         <h4 className="font-semibold">3. Hoàn tất xét duyệt</h4>

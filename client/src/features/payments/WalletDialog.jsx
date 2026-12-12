@@ -45,7 +45,7 @@ export default function WalletDialog({
   }, []);
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/65 p-4 backdrop-blur-sm sm:p-8"
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/65 p-4  sm:p-8"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget && !busy) onClose();
       }}
@@ -55,18 +55,18 @@ export default function WalletDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby={id}
-        className="my-auto w-full max-w-xl rounded-3xl border border-slate-200 bg-white shadow-2xl dark:border-slate-700 dark:bg-[#111c2e]"
+        className="my-auto w-full max-w-xl rounded-card border border-border bg-surface shadow-sm dark:border-border dark:bg-[#111c2e]"
       >
-        <div className="flex items-start justify-between gap-4 border-b border-slate-100 px-6 py-5 dark:border-slate-700/70">
+        <div className="flex items-start justify-between gap-4 border-b border-border px-6 py-5 dark:border-border">
           <div>
             <h2
               id={id}
-              className="text-lg font-bold text-slate-900 dark:text-white"
+              className="text-lg font-bold text-text dark:text-white"
             >
               {title}
             </h2>
             {subtitle ? (
-              <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400">
+              <p className="mt-1 text-body leading-6 text-text-secondary dark:text-text-secondary">
                 {subtitle}
               </p>
             ) : null}
@@ -76,12 +76,12 @@ export default function WalletDialog({
             aria-label="Đóng"
             disabled={busy}
             onClick={onClose}
-            className="rounded-lg p-2 text-slate-400 transition hover:bg-slate-100 hover:text-slate-900 disabled:opacity-40 dark:hover:bg-slate-800 dark:hover:text-white"
+            className="rounded-lg p-2 text-text-muted transition hover:bg-disabled-bg hover:text-text disabled:opacity-40 dark:hover:bg-surface dark:hover:text-white"
           >
             <X size={19} />
           </button>
         </div>
-        <div className="p-6 text-slate-900 dark:text-slate-100">{children}</div>
+        <div className="p-6 text-text dark:text-text">{children}</div>
       </div>
     </div>
   );

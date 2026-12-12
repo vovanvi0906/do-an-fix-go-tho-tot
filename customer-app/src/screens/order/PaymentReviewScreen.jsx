@@ -26,7 +26,6 @@ export default function PaymentReviewScreen({ navigation, onComplete }) {
   const currentOrder = useOrderStore((state) => state.currentOrder);
   const matchedWorker = useOrderStore((state) => state.matchedWorker);
   const selectedCategory = useOrderStore((state) => state.selectedCategory);
-  const appliedVoucher = useOrderStore((state) => state.appliedVoucher);
   const paymentMethod = useOrderStore((state) => state.paymentMethod);
   const paymentSuccess = useOrderStore((state) => state.paymentSuccess);
   const reviewSubmitted = useOrderStore((state) => state.reviewSubmitted);
@@ -46,7 +45,7 @@ export default function PaymentReviewScreen({ navigation, onComplete }) {
 
   // Tính toán số tiền
   const basePrice = currentOrder?.finalPrice || currentOrder?.estimatedPrice || 250000;
-  const discountAmount = appliedVoucher ? (appliedVoucher.type === 'PERCENT' ? (basePrice * appliedVoucher.value) / 100 : appliedVoucher.value) : 0;
+  const discountAmount = Math.min(Number(basePrice), Number(currentOrder?.voucherDiscount || 0));
   const finalTotal = Math.max(0, basePrice - discountAmount);
 
   // 1. Mutation Thanh toán đơn hàng
@@ -214,10 +213,10 @@ export default function PaymentReviewScreen({ navigation, onComplete }) {
                 <Text style={styles.feeValue}>{basePrice.toLocaleString('vi-VN')} đ</Text>
               </View>
 
-              {appliedVoucher && (
+              {discountAmount > 0 && (
                 <View style={styles.feeRow}>
                   <Text style={styles.voucherLabel}>
-                    Voucher ưu đãi ({appliedVoucher.code})
+                    Voucher ưu đãi ({currentOrder.voucherCode})
                   </Text>
                   <Text style={styles.voucherDiscount}>
                     -{discountAmount.toLocaleString('vi-VN')} đ

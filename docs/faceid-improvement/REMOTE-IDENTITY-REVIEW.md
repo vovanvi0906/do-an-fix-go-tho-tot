@@ -33,3 +33,23 @@ Mẫu cũ đang chờ mà thiếu ảnh không thể được duyệt từ xa: t
 - `node server/test/face/run-reliability-isolated.cjs`: PostgreSQL/PostGIS container mới, schema và trigger thật, gateway AI giả lập. Bao gồm multipart HTTP, quyền admin, no-store, binding, retry, concurrent approval, rollback, withdrawal, purge, và Order Proof. Không đo độ chính xác nhận diện hoặc PAD.
 - Backend: Jest và Babel build. Admin: Vitest và Vite build. App thợ: các test FaceID, gồm chụp giấy tờ trước selfie, gửi cùng phiên, và chặn upload nếu bỏ chọn đồng ý.
 - Chưa thay thế kiểm thử camera trên thiết bị thật hoặc đánh giá PAD/giấy tờ thực tế.
+
+## Realtime admin
+
+Trang duyệt dùng namespace Socket.IO `/face-reviews`, chỉ ACTIVE ADMIN với access JWT được kết nối; socket bị ngắt khi JWT hết hạn. Sự kiện `face-review:changed` chỉ gồm workerId/action/eventId/at, không chứa ảnh, thông tin giấy tờ hoặc vector. SUBMITTED/APPROVED/REJECTED/WITHDRAWN/EXPIRED được phát sau commit; rollback không phát thông báo duyệt thành công. Redis chuyển invalidation giữa các backend, mỗi instance phát ngay cho admin đang nối vào nó.
+
+Trang tự cập nhật danh sách; sự kiện của thợ đang mở sẽ hủy lượt xem cũ, xóa ảnh cũ và tải đúng candidate mới. Sự kiện của thợ khác không xóa ghi chú đang nhập. Sau reconnect, khi quay lại tab hoặc mỗi 60 giây, trang đối soát metadata để bù sự kiện bị lỡ; nếu candidate không đổi thì giữ ghi chú/checkbox và không tải lại ảnh. Access token mới được dùng khi socket kết nối lại. Badge Trực tiếp phản ánh kết nối kênh FaceID.
+
+Kiểm thử tích hợp dùng hai socket admin thật và một worker bị từ chối trên Nest server/container PostgreSQL tách biệt; không phát sự kiện thử vào DB đang sử dụng.
+
+## Quản lý sau xét duyệt
+
+Trang `/admin/face-reviews` quản lý vòng đời hồ sơ thay vì chỉ kiểm tra có mẫu chờ hay không. Sáu trạng thái hiện tại: PENDING (chờ duyệt), VERIFIED (đã xác thực), REJECTED (từ chối), WITHDRAWN (đã thu hồi), NEEDS_ACTION (cần đăng ký lại do thiếu ảnh/hết hạn/đồng ý không còn hợp lệ), NOT_ENROLLED (chưa đăng ký). Duyệt xong vẫn mở được kết quả, phiên bản mẫu, người duyệt, thời gian, ghi chú và lịch sử gửi/duyệt/từ chối/thu hồi. Khi lọc hàng chờ, hồ sơ vừa duyệt rời danh sách nhưng phần chi tiết đã chọn tiếp tục hiển thị kết quả.
+
+API metadata mới:
+- `GET /api/admin/face-reviews?status=ALL&search=...&page=1&limit=10`: tổng số theo trạng thái trên toàn bộ đối tác, danh sách lọc và phân trang phía server. Hàng chờ ưu tiên deadline gần nhất. Tìm kiếm chỉ thu hẹp kết quả danh sách, không làm thay đổi thống kê toàn cục.
+- `GET /api/admin/face-reviews/:workerId`: trạng thái hiện tại, tối đa 100 hoạt động nghiệp vụ và 50 phiên bản gần nhất, kèm người thực hiện và ghi chú có thật.
+
+Hai API chỉ ACTIVE ADMIN được đọc, dùng projection metadata rõ ràng và không trả ciphertext, ảnh, vector hay số giấy tờ. Trạng thái VERIFIED được suy ra từ template/review/epoch/consent hợp lệ, độc lập với việc ảnh đối chiếu đã xóa. Hồ sơ từ chối mới lưu lý do nhập vào audit; các bản cũ vốn không lưu lý do không được dựng nội dung giả. Realtime và đối soát định kỳ vẫn cập nhật cả hàng chờ lẫn kết quả đã xử lý. Không có phê duyệt hàng loạt hay tự duyệt hồ sơ.
+
+Không thêm schema/migration cho màn quản lý này; dùng các review, template và audit đã có. Triển khai bộ lọc hiện tại tổng hợp metadata của đối tác trong một snapshot DB trước khi phân trang; với tập đối tác rất lớn cần chuyển phần tổng hợp sang truy vấn DB chuyên dụng, không tăng số request ảnh hoặc API theo từng thợ.

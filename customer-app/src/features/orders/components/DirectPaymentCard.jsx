@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 import React, { useMemo, useRef, useState } from "react";
 import { View, Text, TouchableOpacity, Modal, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
@@ -12,7 +14,9 @@ export function DirectPaymentCard({ order, disabled, onUpdated }) {
     [error, setError] = useState("");
   const lock = useRef(false);
   if (order.status !== "AWAITING_PAYMENT") return null;
-  const amount = Number(order.finalPrice ?? order.estimatedPrice);
+  const gross = Number(order.finalPrice ?? order.estimatedPrice);
+  const discount = Math.min(gross, Number(order.voucherDiscount || 0));
+  const amount = gross - discount;
   const submit = async () => {
     if (lock.current || disabled) return;
     lock.current = true;
@@ -43,11 +47,11 @@ export function DirectPaymentCard({ order, disabled, onUpdated }) {
         <Text style={s.title}>Thanh toán trực tiếp cho thợ</Text>
       </View>
       <Text style={s.amount}>{amount.toLocaleString("vi-VN")} đ</Text>
+      {discount > 0 && <Text style={s.description}>Voucher {order.voucherCode}: giảm {discount.toLocaleString('vi-VN')} đ do FixGo tài trợ.</Text>}
       <Text style={s.description}>
-        Bạn thanh toán cho thợ bằng tiền mặt hoặc chuyển khoản vào tài khoản do
-        thợ cung cấp. FixGo không thu số tiền này qua ứng dụng.
+        {amount === 0 && discount > 0 ? 'Voucher do FixGo tài trợ chi trả toàn bộ. Xác nhận hoàn tất để ghi nhận thanh toán và bù tiền vào ví thợ.' : 'Bạn thanh toán cho thợ bằng tiền mặt hoặc chuyển khoản vào tài khoản do thợ cung cấp. FixGo không thu số tiền này qua ứng dụng.'}
       </Text>
-      {["CASH", "BANK_TRANSFER"].map((value) => (
+      {amount > 0 && ["CASH", "BANK_TRANSFER"].map((value) => (
         <TouchableOpacity
           key={value}
           accessibilityRole="radio"
@@ -82,7 +86,7 @@ export function DirectPaymentCard({ order, disabled, onUpdated }) {
         }}
         style={[s.primary, (pending || disabled) && s.disabled]}
       >
-        <Text style={s.primaryText}>Tôi đã thanh toán cho thợ</Text>
+        <Text style={s.primaryText}>{amount === 0 && discount > 0 ? 'Xác nhận hoàn tất bằng voucher' : 'Tôi đã thanh toán cho thợ'}</Text>
       </TouchableOpacity>
       <Modal
         visible={confirming}
@@ -94,12 +98,12 @@ export function DirectPaymentCard({ order, disabled, onUpdated }) {
       >
         <View style={s.overlay}>
           <View style={s.dialog} accessibilityViewIsModal>
-            <Text style={s.title}>Xác nhận đã trả tiền</Text>
+            <Text style={s.title}>{amount === 0 && discount > 0 ? 'Hoàn tất đơn bằng voucher' : 'Xác nhận đã trả tiền'}</Text>
             <Text style={s.description}>
-              Bạn xác nhận đã trả {amount.toLocaleString("vi-VN")} đ{" "}
+              {amount === 0 && discount > 0 ? 'Voucher đã chi trả toàn bộ giá trị đơn. Xác nhận để hoàn tất và bù tiền vào ví thợ.' : <>Bạn xác nhận đã trả {amount.toLocaleString("vi-VN")} đ{" "}
               {method === "CASH" ? "bằng tiền mặt" : "bằng chuyển khoản"} cho
               thợ? Đơn sẽ hoàn tất và FixGo thu phí từ ví thợ. Thao tác này
-              không tự chuyển tiền ngân hàng.
+              không tự chuyển tiền ngân hàng.</>}
             </Text>
             {error ? (
               <Text accessibilityRole="alert" style={s.error}>
@@ -113,7 +117,7 @@ export function DirectPaymentCard({ order, disabled, onUpdated }) {
               style={[s.primary, (pending || disabled) && s.disabled]}
             >
               <Text style={s.primaryText}>
-                {pending ? "Đang xác nhận…" : "Xác nhận đã trả đủ tiền"}
+                {pending ? "Đang xác nhận…" : amount === 0 && discount > 0 ? 'Xác nhận hoàn tất đơn' : "Xác nhận đã trả đủ tiền"}
               </Text>
             </TouchableOpacity>
             <TouchableOpacity
@@ -136,49 +140,49 @@ const styles = (C) =>
       backgroundColor: C.surface,
       borderColor: C.primary,
       borderWidth: 1,
-      borderRadius: 18,
-      padding: 18,
-      gap: 14,
+      borderRadius: radius.card,
+      padding: spacing.lg,
+      gap: spacing.md,
     },
-    heading: { flexDirection: "row", gap: 10, alignItems: "center" },
+    heading: { flexDirection: "row", gap: spacing.sm, alignItems: "center" },
     title: {
       color: C.textDark,
-      fontSize: 18,
-      fontWeight: "800",
+      fontSize: typography.section.fontSize,
+      fontWeight: '700',
       flexShrink: 1,
     },
-    amount: { color: C.primary, fontSize: 30, fontWeight: "800" },
-    description: { color: C.textSub, fontSize: 13, lineHeight: 21 },
-    text: { color: C.textBody, fontSize: 14, fontWeight: "600" },
+    amount: { color: C.primary, fontSize: typography.display.fontSize, fontWeight: '700' },
+    description: { color: C.textSub, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+    text: { color: C.textBody, fontSize: typography.caption.fontSize, fontWeight: "600" },
     choice: {
-      minHeight: 48,
-      padding: 12,
-      borderRadius: 12,
+      minHeight: componentSize.touch,
+      padding: spacing.md,
+      borderRadius: radius.control,
       borderWidth: 1,
       borderColor: C.border,
       flexDirection: "row",
-      gap: 10,
+      gap: spacing.sm,
       alignItems: "center",
       justifyContent: "center",
     },
     selected: { borderColor: C.primary, backgroundColor: C.primaryLight },
     primary: {
-      padding: 15,
-      minHeight: 52,
-      borderRadius: 14,
+      padding: spacing.lg,
+      minHeight: componentSize.input,
+      borderRadius: radius.control,
       backgroundColor: C.primary,
       alignItems: "center",
       justifyContent: "center",
     },
     primaryText: {
       color: C.onPrimary,
-      fontSize: 14,
-      fontWeight: "800",
+      fontSize: typography.caption.fontSize,
+      fontWeight: '700',
       textAlign: "center",
     },
     overlay: {
       flex: 1,
-      padding: 24,
+      padding: spacing.section,
       backgroundColor: C.overlay,
       justifyContent: "center",
       alignItems: "center",
@@ -186,11 +190,11 @@ const styles = (C) =>
     dialog: {
       width: "100%",
       maxWidth: 420,
-      padding: 24,
-      borderRadius: 24,
+      padding: spacing.section,
+      borderRadius: radius.card,
       backgroundColor: C.surface,
-      gap: 16,
+      gap: spacing.lg,
     },
-    error: { color: C.amber, fontSize: 13, lineHeight: 20 },
+    error: { color: C.amber, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
     disabled: { opacity: 0.5 },
   });

@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 // sizefile-exception: Legacy HomeScreen exceeds line limit; changes scoped strictly to basePrice zero-handling.
 /**
  * @file HomeScreen.tsx
@@ -25,7 +26,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { useRouter } from 'expo-router';
-import { useFocusEffect } from '@react-navigation/native';
+import { useFocusEffect, useIsFocused } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 
 import { useHomeData } from '../hooks/useHomeData';
@@ -34,6 +35,7 @@ import EmptyState from '../components/EmptyState';
 import ErrorState from '../components/ErrorState';
 import HomeHeader from '../components/HomeHeader';
 import AiBanner from '../components/AiBanner';
+import HomeReveal from '../components/HomeReveal';
 import AiScanModal from '../components/AiScanModal';
 import WorkerMapSection from '../components/WorkerMapSection';
 import WorkerServicesModal from '../components/WorkerServicesModal';
@@ -51,6 +53,7 @@ import { useAppTheme } from '../../../theme';
  * Component `HomeScreen`
  */
 export default function HomeScreen() {
+  const isFocused = useIsFocused();
   const insets = useSafeAreaInsets();
   const { colors } = useAppTheme();
   const router = useRouter();
@@ -73,17 +76,23 @@ export default function HomeScreen() {
     setSearchQuery,
     setSelectedDistrict,
     setSelectedCategoryId,
-    claimVoucher,
     refetch,
   } = useHomeData();
 
   const [refreshing, setRefreshing] = useState(false);
+  const closeCategory = useCallback(() => {
+    setIsCategoryModalOpen(false);
+    setSelectedCategoryForModal(null);
+    setSelectedCategoryId(null);
+  }, [setSelectedCategoryId]);
 
   // Tự động làm mới ngầm khi Focus màn hình (không bật skeleton che nội dung cũ)
   useFocusEffect(
     useCallback(() => {
+      closeCategory();
       refetch(false).catch((err) => console.warn('⚠️ [HomeScreen] Lỗi refetch khi focus:', err));
-    }, [refetch])
+      return closeCategory;
+    }, [refetch, closeCategory])
   );
 
   // Kéo để làm mới (Pull-to-Refresh)
@@ -146,7 +155,6 @@ export default function HomeScreen() {
   };
 
   const handleCategorySelect = (catId: string) => {
-    setSelectedCategoryId(catId);
     const cat = data.categories.find((c) => c.id === catId);
     if (cat) {
       // Khi chọn "Dịch vụ khác" -> Chuyển thẳng đến màn đặt dịch vụ, khách tự nhập tiêu đề
@@ -174,13 +182,14 @@ export default function HomeScreen() {
         return;
       }
 
+      setSelectedCategoryId(catId);
       setSelectedCategoryForModal(cat);
       setIsCategoryModalOpen(true);
     }
   };
 
   const handleSelectSubService = (subService: SubServiceItem) => {
-    setIsCategoryModalOpen(false);
+    closeCategory();
     if (!checkPhoneBeforeAction()) return;
     console.log('⚡ [HomeScreen] Chọn dịch vụ con:', subService);
     const isCustom = subService.categorySlug === 'dich-vu-khac' || subService.id === 'custom-sub';
@@ -229,8 +238,8 @@ export default function HomeScreen() {
   };
 
   const handleClaimVoucher = (voucherId: string) => {
-    claimVoucher(voucherId);
-    Alert.alert('Thành công', 'Đã lưu mã giảm giá vào ví voucher của bạn!');
+    const voucher = data.vouchers.find(item => item.id === voucherId);
+    if (voucher) router.push({ pathname: '/(user)/services', params: { voucherCode: voucher.code } });
   };
 
   // 1. Loading State (Shimmer Skeleton - chỉ hiện ở lần tải đầu tiên)
@@ -315,27 +324,33 @@ export default function HomeScreen() {
 
           {/* ── 2. Micro Trust Line (1 dòng tinh tế, chữ xám nhẹ #64748B) ── */}
           <View nativeID="home-micro-trust-row" style={styles.microTrustRow}>
-            <Ionicons name="shield-checkmark" size={13} color={colors.emerald} style={{ marginRight: 4 }} />
+            <Ionicons name="shield-checkmark" size={13} color={colors.emerald} style={{ marginRight: spacing.xs }} />
             <Text style={[styles.microTrustText, { color: colors.textSub }]}>
               100% thợ xác thực CCCD • Bảo hành dịch vụ 30 ngày
             </Text>
           </View>
 
           {/* ── 3. AI Banner: Primary Hero CTA duy nhất của màn hình ──── */}
-          <AiBanner onScanPress={handleScanPress} />
+          <HomeReveal active={isFocused}>
+            <AiBanner onScanPress={handleScanPress} active={isFocused && !isAiScanModalOpen} />
+          </HomeReveal>
 
           {/* ── 4. Danh mục dịch vụ: Above-the-Fold (Nhìn thấy ngay) ───── */}
+          <HomeReveal active={isFocused} delay={90}>
           <CategoryGrid
             categories={data.categories}
             selectedCategoryId={selectedCategoryId}
             onSelectCategory={handleCategorySelect}
           />
+          </HomeReveal>
 
           {/* ── 5. Thợ trực tuyến quanh bạn (Radar Map & PostGIS Integration) ── */}
+          <HomeReveal active={isFocused} delay={180}>
           <WorkerMapSection
             userDistrict={selectedDistrict}
             onSelectWorker={handleSelectWorker}
           />
+          </HomeReveal>
           <WorkerServicesModal
             visible={!!selectedWorkerForModal}
             worker={selectedWorkerForModal}
@@ -357,11 +372,12 @@ export default function HomeScreen() {
           />
 
           {/* ── 6. Dịch vụ phổ biến (Horizontal Snap Scroll) ──────────── */}
+          <HomeReveal active={isFocused} delay={270}>
           {filteredPopularServices.length > 0 ? (
             <PopularServicesCarousel
               services={filteredPopularServices}
               onBookService={handleBookService}
-              onViewAll={() => Alert.alert('Dịch vụ', 'Xem tất cả hơn 40 danh mục dịch vụ')}
+              onViewAll={() => router.push('/(user)/services')}
             />
           ) : (
             <EmptyState
@@ -374,13 +390,16 @@ export default function HomeScreen() {
               }}
             />
           )}
+          </HomeReveal>
 
           {/* ── 7. Ưu đãi cho bạn (Voucher Tickets ở cuối) ───────────── */}
+          <HomeReveal active={isFocused} delay={360}>
           <VoucherTickets
             vouchers={data.vouchers}
             onClaimVoucher={handleClaimVoucher}
-            onOpenWallet={() => Alert.alert('Ví Voucher', 'Mở danh sách mã giảm giá của bạn')}
+            onOpenWallet={() => router.push('/(user)/profile/vouchers')}
           />
+          </HomeReveal>
         </View>
       </ScrollView>
 
@@ -395,7 +414,7 @@ export default function HomeScreen() {
       <CategoryDetailModal
         visible={isCategoryModalOpen}
         category={selectedCategoryForModal}
-        onClose={() => setIsCategoryModalOpen(false)}
+        onClose={closeCategory}
         onSelectSubService={handleSelectSubService}
       />
     </View>
@@ -418,9 +437,9 @@ const styles = StyleSheet.create({
     paddingBottom: 130, // Khoảng đệm cuộn an toàn rộng rãi tránh Bottom Tab Bar che khuất nội dung cuối
   },
   bodyWrapper: {
-    paddingHorizontal: 16,
-    paddingTop: 12,
-    gap: 16,
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.md,
+    gap: spacing.lg,
   },
 
   // Micro Trust Line
@@ -428,10 +447,10 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 2,
+    paddingVertical: spacing.none,
   },
   microTrustText: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontWeight: '500',
     color: '#64748B',
     letterSpacing: 0.1,
@@ -445,21 +464,21 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFBEB',
     borderWidth: 1,
     borderColor: '#FDE68A',
-    borderRadius: 14,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    gap: 8,
+    borderRadius: radius.control,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    gap: spacing.sm,
   },
   phoneWarningLeft: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
+    gap: spacing.sm,
     flex: 1,
   },
   phoneWarningIconBox: {
     width: 34,
     height: 34,
-    borderRadius: 17,
+    borderRadius: radius.card,
     backgroundColor: '#FEF3C7',
     justifyContent: 'center',
     alignItems: 'center',
@@ -468,26 +487,26 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   phoneWarningTitle: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#92400E',
   },
   phoneWarningSubtitle: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     color: '#B45309',
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   phoneWarningBtn: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 3,
+    gap: spacing.xs,
     backgroundColor: '#D97706',
-    paddingHorizontal: 10,
-    paddingVertical: 7,
-    borderRadius: 8,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.sm,
+    borderRadius: radius.compact,
   },
   phoneWarningBtnText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#FFFFFF',
   },

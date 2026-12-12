@@ -1,3 +1,6 @@
+import { createStyles } from '../../src/features/auth/components/workerLogin.styles';
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+
 import { useAppTheme } from '../../src/theme';
 import React, { useState, useEffect, useRef } from 'react';
 import {
@@ -5,13 +8,11 @@ import {
   Text,
   TextInput,
   TouchableOpacity,
-  StyleSheet,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { LinearGradient } from 'expo-linear-gradient';
 import { useRouter, Link } from 'expo-router';
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
@@ -36,7 +37,7 @@ export default function WorkerLoginScreen() {
   } = useAuth();
 
   // ─── Font loading (Inter) ───────────────────────────────────────────────────
-  const [fontsLoaded] = useFonts({
+  const [fontsLoaded, fontError] = useFonts({
     Inter_400Regular,
     Inter_500Medium,
     Inter_600SemiBold,
@@ -148,7 +149,7 @@ export default function WorkerLoginScreen() {
     }
   };
 
-  if (isCheckingSession || !fontsLoaded) {
+  if (isCheckingSession || (!fontsLoaded && !fontError)) {
     return (
       <SafeAreaView style={styles.loadingScreen}>
         <StatusBar style={isDark ? 'light' : 'dark'} />
@@ -208,13 +209,13 @@ export default function WorkerLoginScreen() {
             </View>
 
             <View nativeID="worker-login-header" style={styles.headerSection}>
-              <LinearGradient colors={[C.mint, C.bg]} style={styles.heroIcon}>
+              <View style={[styles.heroIcon, { backgroundColor: C.brandTint }]}>
                 <MaterialCommunityIcons
                   name="toolbox-outline"
                   size={34}
                   color={C.green}
                 />
-              </LinearGradient>
+              </View>
               <Text style={styles.eyebrow}>CHÀO MỪNG BẠN TRỞ LẠI</Text>
               <Text accessibilityRole="header" style={styles.mainTitle}>
                 Đăng nhập Thợ
@@ -379,6 +380,7 @@ export default function WorkerLoginScreen() {
 
               <TouchableOpacity
                 nativeID="btn-submit-worker-login"
+                accessibilityLabel={isLoading ? 'Đang đăng nhập…' : 'Đăng nhập'}
                 accessibilityRole="button"
                 accessibilityState={{ disabled: isLoading, busy: isLoading }}
                 style={[styles.loginBtn, isLoading && styles.loginBtnBusy]}
@@ -425,251 +427,3 @@ export default function WorkerLoginScreen() {
     </SafeAreaView>
   );
 }
-
-const createStyles = (C) =>
-  StyleSheet.create({
-    container: { flex: 1, backgroundColor: C.bg },
-    flex1: { flex: 1 },
-    scrollContent: {
-      flexGrow: 1,
-      paddingHorizontal: 20,
-      paddingTop: 12,
-      paddingBottom: 24,
-    },
-    page: { width: '100%', maxWidth: 460, alignSelf: 'center', flexGrow: 1 },
-    headerNav: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      justifyContent: 'space-between',
-      gap: 8,
-      flexWrap: 'wrap',
-    },
-    brand: { flexDirection: 'row', gap: 10, alignItems: 'center' },
-    brandMark: {
-      width: 42,
-      height: 42,
-      backgroundColor: C.primary,
-      borderRadius: 14,
-      alignItems: 'center',
-      justifyContent: 'center',
-    },
-    brandName: {
-      fontFamily: 'Inter_700Bold',
-      fontSize: 20,
-      color: C.ink,
-      letterSpacing: 1,
-    },
-    brandCaption: {
-      fontFamily: 'Inter_400Regular',
-      fontSize: 10,
-      color: C.muted,
-      marginTop: 2,
-    },
-    badgeContainer: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      gap: 5,
-      borderWidth: 1,
-      borderColor: C.line,
-      backgroundColor: C.paper,
-      borderRadius: 20,
-      paddingHorizontal: 9,
-      paddingVertical: 7,
-    },
-    badgeDot: {
-      width: 5,
-      height: 5,
-      borderRadius: 3,
-      backgroundColor: C.green,
-    },
-    badgeText: {
-      fontFamily: 'Inter_600SemiBold',
-      fontSize: 9,
-      color: C.green,
-      letterSpacing: 0.5,
-    },
-    headerSection: { alignItems: 'center', paddingTop: 26, paddingBottom: 24 },
-    heroIcon: {
-      width: 72,
-      height: 72,
-      borderRadius: 24,
-      alignItems: 'center',
-      justifyContent: 'center',
-      marginBottom: 16,
-      borderWidth: 1,
-      borderColor: C.line,
-    },
-    eyebrow: {
-      fontFamily: 'Inter_600SemiBold',
-      fontSize: 10,
-      letterSpacing: 1.5,
-      color: C.green,
-      marginBottom: 8,
-    },
-    mainTitle: {
-      fontFamily: 'Inter_700Bold',
-      fontSize: 29,
-      letterSpacing: -0.8,
-      color: C.ink,
-      textAlign: 'center',
-      marginBottom: 10,
-    },
-    subTitle: {
-      fontFamily: 'Inter_400Regular',
-      fontSize: 13,
-      lineHeight: 20,
-      color: C.muted,
-      textAlign: 'center',
-    },
-    formContainer: {
-      width: '100%',
-      backgroundColor: C.paper,
-      borderWidth: 1,
-      borderColor: C.line,
-      borderRadius: 24,
-      padding: 20,
-      shadowColor: C.shadow,
-      shadowOpacity: 0.04,
-      shadowRadius: 20,
-      shadowOffset: { width: 0, height: 8 },
-      elevation: 2,
-    },
-    formHeading: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      justifyContent: 'space-between',
-      marginBottom: 22,
-    },
-    formTitle: { fontFamily: 'Inter_600SemiBold', fontSize: 15, color: C.ink },
-    inputLabel: {
-      fontFamily: 'Inter_600SemiBold',
-      fontSize: 12,
-      color: C.ink,
-      marginBottom: 9,
-    },
-    inputWrapper: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      backgroundColor: C.input,
-      borderRadius: 13,
-      paddingLeft: 13,
-      paddingRight: 4,
-      minHeight: 54,
-      marginBottom: 18,
-      borderWidth: 1,
-      borderColor: C.line,
-    },
-    inputWrapperFocused: { borderColor: C.green, backgroundColor: C.paper },
-    inputWrapperError: { borderColor: C.error, backgroundColor: C.errorBg },
-    inputIcon: { marginRight: 10 },
-    textInput: {
-      flex: 1,
-      minWidth: 0,
-      minHeight: 52,
-      paddingVertical: 12,
-      fontFamily: 'Inter_400Regular',
-      fontSize: 13,
-      color: C.ink,
-      ...(Platform.OS === 'web' ? { outlineStyle: 'none' } : {}),
-    },
-    eyeBtn: {
-      minWidth: 44,
-      minHeight: 48,
-      alignItems: 'center',
-      justifyContent: 'center',
-    },
-    forgotRow: { alignItems: 'flex-end', marginTop: -12, marginBottom: 8 },
-    textLinkTarget: {
-      minHeight: 44,
-      justifyContent: 'center',
-      paddingHorizontal: 3,
-    },
-    forgotText: {
-      fontFamily: 'Inter_600SemiBold',
-      fontSize: 12,
-      color: C.green,
-    },
-    loginBtn: {
-      backgroundColor: C.primary,
-      borderRadius: 14,
-      minHeight: 54,
-      flexDirection: 'row',
-      gap: 12,
-      alignItems: 'center',
-      justifyContent: 'center',
-      paddingVertical: 14,
-      paddingHorizontal: 16,
-    },
-    loginBtnBusy: { opacity: 0.65 },
-    loginBtnText: {
-      fontFamily: 'Inter_700Bold',
-      fontSize: 15,
-      color: C.onPrimary,
-    },
-    errorContainer: {
-      flexDirection: 'row',
-      alignItems: 'flex-start',
-      gap: 8,
-      backgroundColor: C.errorBg,
-      borderRadius: 12,
-      padding: 12,
-      marginBottom: 16,
-    },
-    errorText: {
-      flex: 1,
-      fontFamily: 'Inter_500Medium',
-      fontSize: 12,
-      lineHeight: 19,
-      color: C.error,
-    },
-    footerRow: {
-      flexDirection: 'row',
-      flexWrap: 'wrap',
-      alignItems: 'center',
-      justifyContent: 'center',
-      columnGap: 5,
-      paddingTop: 16,
-    },
-    footerText: {
-      fontFamily: 'Inter_400Regular',
-      fontSize: 12,
-      color: C.muted,
-    },
-    footerLink: { fontFamily: 'Inter_700Bold', fontSize: 12, color: C.green },
-    trustNote: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      justifyContent: 'center',
-      gap: 6,
-      paddingTop: 10,
-    },
-    trustText: { fontFamily: 'Inter_400Regular', fontSize: 10, color: C.muted },
-    loadingScreen: {
-      flex: 1,
-      backgroundColor: C.bg,
-      justifyContent: 'center',
-      padding: 28,
-    },
-    loadingContent: {
-      width: '100%',
-      maxWidth: 420,
-      alignSelf: 'center',
-      gap: 20,
-    },
-    skeletonLogo: {
-      width: 72,
-      height: 72,
-      borderRadius: 24,
-      backgroundColor: C.input,
-      alignSelf: 'center',
-    },
-    skeletonTitle: {
-      height: 28,
-      width: '65%',
-      borderRadius: 8,
-      backgroundColor: C.input,
-      alignSelf: 'center',
-      marginBottom: 12,
-    },
-    skeletonField: { height: 56, borderRadius: 14, backgroundColor: C.input },
-  });

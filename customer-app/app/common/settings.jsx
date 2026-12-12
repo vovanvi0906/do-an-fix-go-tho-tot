@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../src/theme/tokens';
 import React from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -110,9 +111,9 @@ export default function CustomerSettingsScreen() {
 
 const styles = StyleSheet.create({
   safeArea: { flex: 1 },
-  scrollContent: { padding: 16, paddingBottom: 32 },
-  themeBlock: { marginBottom: 18 },
-  errorBanner: { flexDirection: 'row', alignItems: 'center', gap: 8, padding: 12, marginBottom: 14, borderRadius: 12 },
-  errorText: { flex: 1, fontSize: 13, fontWeight: '500' },
-  footerVersion: { textAlign: 'center', fontSize: 12, marginTop: 4 },
+  scrollContent: { padding: spacing.lg, paddingBottom: spacing.xxl },
+  themeBlock: { marginBottom: spacing.lg },
+  errorBanner: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, padding: spacing.md, marginBottom: spacing.md, borderRadius: radius.control },
+  errorText: { flex: 1, fontSize: typography.caption.fontSize, fontWeight: '500' },
+  footerVersion: { textAlign: 'center', fontSize: typography.caption.fontSize, marginTop: spacing.xs },
 });

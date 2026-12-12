@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text } from 'react-native';
 import { Siren } from 'lucide-react-native';
@@ -9,9 +10,9 @@ export function EmergencyNotice() {
   const { C } = useSupportTheme();
   return (
     <View nativeID="help-emergency-notice" accessibilityRole="alert"
-      style={{ flexDirection: 'row', gap: 12, padding: 14, borderRadius: 14, backgroundColor: C.errorBg }}>
+      style={{ flexDirection: 'row', gap: spacing.md, padding: spacing.md, borderRadius: radius.control, backgroundColor: C.errorBg }}>
       <Siren size={22} color={C.error} />
-      <Text style={{ flex: 1, fontSize: 13, lineHeight: 19, color: C.ink }}>{EMERGENCY_NOTICE}</Text>
+      <Text style={{ flex: 1, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, color: C.ink }}>{EMERGENCY_NOTICE}</Text>
     </View>
   );
 }

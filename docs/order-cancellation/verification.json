@@ -1,0 +1,32 @@
+{
+  "scope": [
+    "customer-app: /(user)/order/[id]",
+    "worker-app: /(worker)/job/[id]",
+    "GET /orders/:id cancellation policy",
+    "PATCH /orders/:id/cancel expected-fee check"
+  ],
+  "behavior": [
+    "Authorized customer or assigned worker can cancel only in FSM-supported states.",
+    "Server provides cancellation eligibility and fee before confirmation.",
+    "Reason required, duplicate submission blocked, snapshot refreshed on success and error.",
+    "Fee changes are rejected inside the existing order transaction.",
+    "Cancellation records actor/reason/history, releases voucher, and broadcasts existing realtime status.",
+    "Worker stops order location tracking on confirmed cancellation.",
+    "Worker cancellation draft survives a conflict and snapshot reload."
+  ],
+  "policy": "Preserves the existing 20% of estimatedPrice fee after assignment; free before assignment. No new wallet debit or refund behavior.",
+  "verification": {
+    "backendTests": 58,
+    "customerTests": 20,
+    "workerTests": 39,
+    "serverBuild": "PASS: Babel compiled 348 files",
+    "mobileJSXCompilation": "PASS",
+    "whitespace": "PASS",
+    "notes": "Some customer test runs emit React Native TouchableOpacity animation act warnings; all assertions pass."
+  },
+  "notVerified": [
+    "Physical Android/iOS cancellation UI and keyboard behavior.",
+    "Live HTTP/PostgreSQL concurrency and real Socket.IO delivery across two devices; unit/screen tests use mocks.",
+    "No real customer/worker orders were cancelled for validation."
+  ]
+}

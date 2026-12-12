@@ -44,13 +44,13 @@ it('a pending result for a different template version never confirms enrollment'
 it('remote enrollment requires a document and sends it together with the exact face capture and image consent', async () => {
   const append = jest.spyOn(FormData.prototype, 'append');
   apiClient.get.mockResolvedValue({ enrollmentStatus: 'NOT_ENROLLED', canEnroll: true, requiredConsentVersion: 'v1', enrollmentMethod: 'REMOTE_IDENTITY_REVIEW', blockers: [] });
-  ImagePicker.launchCameraAsync.mockResolvedValueOnce({ canceled: false, assets: [{ uri: 'file:///synthetic-document.jpg' }] });
+  ImagePicker.launchCameraAsync.mockResolvedValueOnce({ canceled: false, assets: [{ uri: 'file:///synthetic-document-cropped.jpg' }] });
   const h = renderHook(() => useFaceVerification(undefined, undefined, 'enrollment'));
   await waitFor(() => expect(h.result.current.loadingStatus).toBe(false));
   await act(async () => h.result.current.takeSelfie(true));
   expect(apiClient.post).not.toHaveBeenCalled();
   await act(async () => h.result.current.takeDocument(true));
-  expect(h.result.current.documentUri).toBe('file:///synthetic-document.jpg');
+  expect(h.result.current.documentUri).toBe('file:///synthetic-document-cropped.jpg');
   await act(async () => h.result.current.takeSelfie(true));
   apiClient.get.mockResolvedValue({ enrollmentStatus: 'PENDING_IDENTITY_REVIEW', templateVersion: 1, canEnroll: false });
   await act(async () => h.result.current.verify(true));
@@ -58,7 +58,7 @@ it('remote enrollment requires a document and sends it together with the exact f
   expect(capture).toBeDefined();
   expect(append.mock.calls).toEqual(expect.arrayContaining([
     ['evidenceConsent', 'true'],
-    ['identityDocument', expect.objectContaining({ uri: 'file:///synthetic-document.jpg' })],
+    ['identityDocument', expect.objectContaining({ uri: 'file:///synthetic-document-cropped.jpg' })],
     ['image', expect.objectContaining({ uri: 'file:///synthetic-supervised.jpg' })],
   ]));
   append.mockRestore();

@@ -9,6 +9,9 @@ import { FaceCoreController, FaceReviewController } from './face-core.controller
 import { FaceLabController } from './face-lab.controller';
 import { FaceLabDebugGuard } from './face-lab.guard';
 import { FaceLabInspectorService } from './face-lab-inspector.service';
-@Module({ imports: [PrismaModule, AiModule], controllers: [FaceCoreController, FaceReviewController, FaceLabController],
-  providers: [{ provide: FaceCoreService, useClass: SupervisedFaceCoreService }, FaceEvidenceGateway, FaceReadyGuard, FaceLabDebugGuard, FaceLabInspectorService], exports: [FaceCoreService] })
+import { FaceReviewGateway } from './face-review.gateway';
+import { FaceReviewManagementController } from './face-review-management.controller';
+import { FaceReviewManagementService } from './face-review-management.service';
+@Module({ imports: [PrismaModule, AiModule], controllers: [FaceCoreController, FaceReviewController, FaceLabController, FaceReviewManagementController],
+  providers: [{ provide: FaceCoreService, useClass: SupervisedFaceCoreService }, FaceReviewManagementService, FaceReviewGateway, FaceEvidenceGateway, FaceReadyGuard, FaceLabDebugGuard, FaceLabInspectorService], exports: [FaceCoreService] })
 export class FaceCoreModule {}

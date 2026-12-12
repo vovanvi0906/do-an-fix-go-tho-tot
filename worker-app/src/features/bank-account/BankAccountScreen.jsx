@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../theme/tokens';
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import {
   View,
@@ -245,7 +247,7 @@ function Content() {
     backgroundColor: C.input,
   };
   const otp = challenge ? (
-    <Card style={{ gap: 14 }}>
+    <Card style={{ gap: spacing.md }}>
       <Text style={u.section}>Xác thực thao tác bằng OTP FixGo</Text>
       <Text style={u.body}>
         Mã đã gửi tới {challenge.maskedPhone}.{" "}
@@ -297,16 +299,16 @@ function Content() {
         ) : data ? (
           <>
             {notice ? (
-              <View accessibilityLiveRegion="polite" style={{ flexDirection: "row", alignItems: "center", gap: 10, padding: 14, borderRadius: 14, backgroundColor: C.input, borderWidth: 1, borderColor: C.line }}><CheckCircle2 size={18} color={C.green} /><Text style={{ color: C.green, fontSize: 13, flex: 1 }}>{notice}</Text></View>
+              <View accessibilityLiveRegion="polite" style={{ flexDirection: "row", alignItems: "center", gap: spacing.sm, padding: spacing.md, borderRadius: radius.control, backgroundColor: C.input, borderWidth: 1, borderColor: C.line }}><CheckCircle2 size={18} color={C.green} /><Text style={{ color: C.green, fontSize: typography.caption.fontSize, flex: 1 }}>{notice}</Text></View>
             ) : null}
             {mode === "LIST" ? (
               <>
-                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-                  <View style={{ flex: 1, gap: 4 }}>
-                    <Text style={[u.section, { fontSize: 20 }]}>Tài khoản nhận tiền</Text>
-                    <Text style={[u.body, { fontSize: 13 }]}>{data.accounts.filter(item => item.isActive).length}/{data.maxAccounts} tài khoản đang sử dụng</Text>
+                <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: spacing.md }}>
+                  <View style={{ flex: 1, gap: spacing.xs }}>
+                    <Text style={[u.section, { fontSize: typography.section.fontSize }]}>Tài khoản nhận tiền</Text>
+                    <Text style={[u.body, { fontSize: typography.caption.fontSize }]}>{data.accounts.filter(item => item.isActive).length}/{data.maxAccounts} tài khoản đang sử dụng</Text>
                   </View>
-                  <TouchableOpacity accessibilityRole="button" accessibilityLabel="Tải lại thông tin ngân hàng" disabled={busy} onPress={load} style={{ width: 44, height: 44, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: C.line, borderRadius: 14 }}><RefreshCw size={18} color={C.muted} /></TouchableOpacity>
+                  <TouchableOpacity accessibilityRole="button" accessibilityLabel="Tải lại thông tin ngân hàng" disabled={busy} onPress={load} style={{ width: 44, height: 44, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: C.line, borderRadius: radius.control }}><RefreshCw size={18} color={C.muted} /></TouchableOpacity>
                 </View>
                 {!data.accounts.length ? (
                   <Empty
@@ -317,18 +319,18 @@ function Content() {
                   />
                 ) : (
                   data.accounts.map((account) => (
-                    <View key={account.id} style={{ gap: 10, opacity: account.isActive ? 1 : 0.65 }}>
+                    <View key={account.id} style={{ gap: spacing.sm, opacity: account.isActive ? 1 : 0.65 }}>
                       <AccountVersion
                         title={account.isActive ? (account.isDefault ? "Tài khoản mặc định" : "Tài khoản nhận tiền") : "Đã ngừng sử dụng"}
                         item={account.current || account.latest}
                       >
                         <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
-                          <TouchableOpacity accessibilityRole="button" disabled={busy} onPress={() => run(async active => { const result = await api.getAccount(account.id); if (active()) { setDetail(result); setMode("DETAIL"); } })} style={{ flex: 1, minHeight: 46, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6 }}>
-                            <Text style={{ color: C.ink, fontSize: 13, fontWeight: "600" }}>Xem chi tiết</Text><ChevronRight size={15} color={C.muted} />
+                          <TouchableOpacity accessibilityRole="button" disabled={busy} onPress={() => run(async active => { const result = await api.getAccount(account.id); if (active()) { setDetail(result); setMode("DETAIL"); } })} style={{ flex: 1, minHeight: componentSize.touch, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: spacing.xs }}>
+                            <Text style={{ color: C.ink, fontSize: typography.caption.fontSize, fontWeight: "600" }}>Xem chi tiết</Text><ChevronRight size={15} color={C.muted} />
                           </TouchableOpacity>
                           {account.isActive ? <>
-                            <TouchableOpacity accessibilityRole="button" disabled={busy} onPress={() => startEdit(account)} style={{ flex: 1, minHeight: 46, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6 }}><Pencil size={15} color={C.green} /><Text style={{ color: C.green, fontSize: 13, fontWeight: "600" }}>Chỉnh sửa</Text></TouchableOpacity>
-                            <TouchableOpacity accessibilityRole="button" accessibilityLabel="Ngừng sử dụng" disabled={busy} onPress={() => action(account, "DEACTIVATE")} style={{ width: 46, minHeight: 46, alignItems: "center", justifyContent: "center" }}><Power size={17} color={C.muted} /></TouchableOpacity>
+                            <TouchableOpacity accessibilityRole="button" disabled={busy} onPress={() => startEdit(account)} style={{ flex: 1, minHeight: componentSize.touch, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: spacing.xs }}><Pencil size={15} color={C.green} /><Text style={{ color: C.green, fontSize: typography.caption.fontSize, fontWeight: "600" }}>Chỉnh sửa</Text></TouchableOpacity>
+                            <TouchableOpacity accessibilityRole="button" accessibilityLabel="Ngừng sử dụng" disabled={busy} onPress={() => action(account, "DEACTIVATE")} style={{ width: 46, minHeight: componentSize.touch, alignItems: "center", justifyContent: "center" }}><Power size={17} color={C.muted} /></TouchableOpacity>
                           </> : null}
                         </View>
                         {account.current?.status === "VERIFIED" && account.current.verificationMethod && account.isActive && !account.isDefault ? <Button secondary disabled={busy} onPress={() => action(account, "DEFAULT")}>Đặt làm mặc định</Button> : null}
@@ -344,13 +346,13 @@ function Content() {
                     Thêm tài khoản ngân hàng
                   </Button>
                 ) : null}
-                <Text style={[u.body, { fontSize: 12, textAlign: "center", paddingHorizontal: 16, lineHeight: 19 }]}>Quản lý thông tin nhận tiền từ FixGo. Bạn vẫn có thể nhận và làm đơn khi chưa thêm tài khoản.</Text>
+                <Text style={[u.body, { fontSize: typography.caption.fontSize, textAlign: "center", paddingHorizontal: spacing.lg, lineHeight: typography.caption.lineHeight }]}>Quản lý thông tin nhận tiền từ FixGo. Bạn vẫn có thể nhận và làm đơn khi chưa thêm tài khoản.</Text>
               </>
             ) : mode === "DETAIL" ? (
               <>
                 <Section title="Lịch sử tài khoản" />
                 {detail?.history.map((item) => (
-                  <View key={item.id} style={{ gap: 8 }}>
+                  <View key={item.id} style={{ gap: spacing.sm }}>
                     <AccountVersion
                       title={`Phiên bản ${item.version}`}
                       item={item}
@@ -390,7 +392,7 @@ function Content() {
                     editing ? "Cập nhật tài khoản" : "Thêm tài khoản ngân hàng"
                   }
                 />
-                <Card style={{ gap: 14 }}>
+                <Card style={{ gap: spacing.md }}>
                   <Text style={u.body}>
                     Nhập thông tin tài khoản nhận tiền và xác nhận lưu. Không nhập số thẻ ATM, PIN hoặc mật khẩu ngân hàng.
                   </Text>
@@ -404,7 +406,7 @@ function Content() {
                         disabled={busy}
                       />
                       <Text style={u.rowTitle}>Số tài khoản</Text>
-                      <View style={{ flexDirection: "row", gap: 8 }}>
+                      <View style={{ flexDirection: "row", gap: spacing.sm }}>
                         <TextInput
                           accessibilityLabel="Số tài khoản ngân hàng"
                           secureTextEntry={!revealed}
@@ -425,7 +427,7 @@ function Content() {
                           }
                           onPress={() => setRevealed(!revealed)}
                           style={{
-                            minHeight: 48,
+                            minHeight: componentSize.touch,
                             minWidth: 48,
                             alignItems: "center",
                             justifyContent: "center",
@@ -480,7 +482,7 @@ function Content() {
                       <Text style={u.body}>
                         Kiểm tra lại ngân hàng, số tài khoản và tên chủ tài khoản trước khi lưu.
                       </Text>
-                      <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
+                      <View style={{ flexDirection: "row", alignItems: "center", gap: spacing.md }}>
                         <Switch accessibilityLabel="Xác nhận thông tin tài khoản chính xác" value={detailsConfirmed} disabled={busy} onValueChange={setDetailsConfirmed} />
                         <Text style={[u.body, { flex: 1 }]}>Tôi xác nhận ngân hàng, số tài khoản và tên chủ tài khoản đã nhập là chính xác.</Text>
                       </View>
@@ -522,7 +524,7 @@ function Content() {
             style={{
               flex: 1,
               backgroundColor: C.overlay,
-              padding: 20,
+              padding: spacing.xl,
               justifyContent: "center",
             }}
           >
@@ -530,9 +532,9 @@ function Content() {
               accessibilityViewIsModal
               style={{
                 backgroundColor: C.paper,
-                padding: 20,
-                borderRadius: 16,
-                gap: 16,
+                padding: spacing.xl,
+                borderRadius: radius.card,
+                gap: spacing.lg,
               }}
             >
               <Text accessibilityRole="header" style={u.section}>
@@ -582,9 +584,9 @@ function Content() {
             style={{
               flex: 1,
               backgroundColor: C.overlay,
-              padding: 20,
+              padding: spacing.xl,
               justifyContent: "center",
-              gap: 12,
+              gap: spacing.md,
             }}
           >
             {evidenceUrl ? (

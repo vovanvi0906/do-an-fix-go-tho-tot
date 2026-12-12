@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { ScrollView, Text, TouchableOpacity } from 'react-native';
 import { useWorkerUI } from '../../workbench/WorkerUI';
@@ -12,9 +13,9 @@ export function ChipBar({ items, value, onChange, idPrefix }) {
         return (
           <TouchableOpacity key={String(item.key)} nativeID={`${idPrefix}-${item.key ?? 'all'}`} accessibilityRole="button"
             accessibilityState={{ selected }} onPress={() => onChange(item.key)}
-            style={{ minHeight: 44, justifyContent: 'center', paddingHorizontal: 14, borderRadius: 12, borderWidth: 1,
+            style={{ minHeight: componentSize.touch, justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.control, borderWidth: 1,
               backgroundColor: selected ? C.navy : C.paper, borderColor: selected ? C.navy : C.line }}>
-            <Text style={{ fontSize: 13, fontWeight: '600', color: selected ? '#FFFFFF' : C.muted }}>{item.label}</Text>
+            <Text style={{ fontSize: typography.caption.fontSize, fontWeight: '600', color: selected ? '#FFFFFF' : C.muted }}>{item.label}</Text>
           </TouchableOpacity>
         );
       })}

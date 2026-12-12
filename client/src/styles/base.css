@@ -1,0 +1,46 @@
+html { background: var(--color-canvas); color: var(--color-text); }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.5714;
+  background: var(--color-canvas);
+}
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: 2px;
+}
+:where(input, select, textarea) { scroll-margin-block: 24px; }
+:where(button, a) { touch-action: manipulation; }
+:where(td, th) { font-variant-numeric: tabular-nums; }
+:where(main, [role="dialog"]) { overflow-wrap: anywhere; }
+/* Keep scrolling discoverable on wide tables and long operational screens. */
+:where(.custom-scrollbar, main) { scrollbar-width: thin; scrollbar-color: var(--color-control-border) transparent; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.spotlight-card, .spotlight-item { position: relative; }
+/* Animate only appearance changes; avoid permanent transitions on app content. */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-transition,
+  html.theme-transition * {
+    transition-property: background-color, color, border-color, fill, stroke, box-shadow !important;
+    transition-duration: 240ms !important;
+    transition-timing-function: ease-out !important;
+  }
+  .theme-selector-icon {
+    animation: theme-icon-enter 200ms ease-out both;
+    transform-origin: center;
+  }
+}
+@keyframes theme-icon-enter {
+  from { opacity: 0; transform: rotate(-35deg) scale(0.7); }
+  to { opacity: 1; transform: rotate(0) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

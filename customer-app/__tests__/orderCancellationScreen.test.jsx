@@ -1,0 +1,21 @@
+import React from 'react';
+import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import OrderDetailScreen from '../app/(user)/order/[id]';
+import { orderService } from '../src/services/api/orderService';
+const mockRefetch = jest.fn(async () => {});
+const mockOrder = { id: 'order-1', status: 'MATCHED', service: { name: 'Sửa điện' }, estimatedPrice: 100000, cancellation: { allowed: true, fee: 20000 } };
+jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
+jest.mock('expo-router', () => ({ useLocalSearchParams: () => ({ id: 'order-1' }), useRouter: () => ({ back: jest.fn() }) }));
+jest.mock('../src/features/orders/hooks/useOrderDetailSync', () => ({ useOrderDetailSync: () => ({ order: mockOrder, loading: false, refreshing: false, error: null, isOffline: false, refetch: mockRefetch }) }));
+jest.mock('../src/services/socket/socketService', () => ({ socketService: { on: jest.fn(), off: jest.fn() } }));
+jest.mock('../src/services/api/orderService', () => ({ orderService: { cancelOrder: jest.fn() } }));
+jest.mock('../src/components/WorkerTrackingMapView', () => () => null);
+it('lets the customer cancel an assigned order with the displayed fee and refreshes the server snapshot', async () => {
+  orderService.cancelOrder.mockResolvedValue({ success: true, order: { id: 'order-1', status: 'CANCELLED' } });
+  const ui = render(<OrderDetailScreen />);
+  fireEvent.press(ui.getByText('Hủy đơn hàng'));
+  fireEvent.changeText(ui.getByLabelText('Lý do hủy đơn'), 'Thay đổi lịch');
+  fireEvent.press(ui.getByLabelText('Xác nhận hủy đơn'));
+  await waitFor(() => expect(orderService.cancelOrder).toHaveBeenCalledWith('order-1', 'Thay đổi lịch', 20000));
+  await waitFor(() => expect(mockRefetch).toHaveBeenCalled());
+});

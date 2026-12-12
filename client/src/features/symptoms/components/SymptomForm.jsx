@@ -3,7 +3,7 @@ import { EMPTY_FORM, KINDS, REVIEWS } from '../constants/symptoms';
 export default function SymptomForm({ value, disabled, onSave, onCancel }) {
   const [form, setForm] = useState(value ? { ...EMPTY_FORM, ...value, aliases: value.aliases || [] } : EMPTY_FORM);
   const set = (key, val) => setForm(current => ({ ...current, [key]: val }));
-  return <form className="space-y-3 rounded-xl border border-slate-700 p-4" onSubmit={e => { e.preventDefault(); onSave({ code: form.code, name: form.name, aliases: form.aliases, description: form.description || '', kind: form.kind, reviewStatus: form.reviewStatus, isActive: form.isActive, sortOrder: Number(form.sortOrder) }); }}>
+  return <form className="space-y-3 rounded-control border border-slate-700 p-4" onSubmit={e => { e.preventDefault(); onSave({ code: form.code, name: form.name, aliases: form.aliases, description: form.description || '', kind: form.kind, reviewStatus: form.reviewStatus, isActive: form.isActive, sortOrder: Number(form.sortOrder) }); }}>
     <h2 className="font-semibold">{value ? 'Sửa triệu chứng' : 'Tạo triệu chứng cho thiết bị đã chọn'}</h2>
     <label className="block">Code<input aria-label="Code" required pattern="[a-z][a-z0-9_]{1,79}" maxLength={80} value={form.code} onChange={e => set('code', e.target.value)} className="block w-full rounded border p-2" disabled={disabled} /></label>
     <label className="block">Tên triệu chứng<input aria-label="Tên triệu chứng" required maxLength={200} value={form.name} onChange={e => set('name', e.target.value)} className="block w-full rounded border p-2" disabled={disabled} /></label>

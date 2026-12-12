@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../theme/tokens';
 import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -72,12 +73,12 @@ export default function WorkerWalletScreen() {
 }
 
 const s = StyleSheet.create({
-  header: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  backBtn: { width: 40, height: 40, borderRadius: 12, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
-  titleBox: { flex: 1, gap: 1 },
-  title: { fontSize: 18, fontWeight: '800' },
-  subtitle: { fontSize: 11.5 },
-  livePill: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 999 },
-  dot: { width: 7, height: 7, borderRadius: 999 },
-  liveText: { fontSize: 11.5, fontWeight: '700' },
+  header: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  backBtn: { width: componentSize.touch, height: componentSize.touch, borderRadius: radius.control, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  titleBox: { flex: 1, gap: spacing.none },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700' },
+  subtitle: { fontSize: typography.caption.fontSize },
+  livePill: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
+  dot: { width: 7, height: 7, borderRadius: radius.pill },
+  liveText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

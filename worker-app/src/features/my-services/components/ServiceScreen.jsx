@@ -1,3 +1,4 @@
+import { spacing } from '../../../theme/tokens';
 import React from 'react';
 import { KeyboardAvoidingView, Platform, RefreshControl, ScrollView, View } from 'react-native';
 import { Stack } from 'expo-router';
@@ -16,7 +17,7 @@ export function ServiceScreen({ title, nativeID, children, footer, refreshing, o
         refreshControl={onRefresh ? <RefreshControl refreshing={Boolean(refreshing)} onRefresh={onRefresh} tintColor={C.green} /> : undefined}>
         {children}
       </ScrollView>
-      {footer ? <View style={{ padding: 12, paddingBottom: Math.max(insets.bottom, 12), borderTopWidth: 1, borderTopColor: C.line, backgroundColor: C.paper }}>{footer}</View> : null}
+      {footer ? <View style={{ padding: spacing.md, paddingBottom: Math.max(insets.bottom, 12), borderTopWidth: 1, borderTopColor: C.line, backgroundColor: C.paper }}>{footer}</View> : null}
     </KeyboardAvoidingView>
   );
 }

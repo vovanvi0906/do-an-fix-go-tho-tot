@@ -24,7 +24,7 @@ jest.mock('../src/services/api/orderService', () => ({ orderService: { getOrderB
 jest.mock('../src/services/socket/socketService', () => ({ socketService: {
   joinOrderRoom: jest.fn(), leaveOrderRoom: jest.fn(), on: jest.fn(), off: jest.fn(), emit: jest.fn(),
 } }));
-const statusText = status => ({ MATCHED: 'Đã nhận việc', WORKER_EN_ROUTE: 'Đang di chuyển', ARRIVED: 'Đã đến nơi', IN_PROGRESS: 'Đang thực hiện', AWAITING_ACCEPTANCE: 'Chờ khách nghiệm thu', AWAITING_PAYMENT: 'Chờ thanh toán', COMPLETED: 'Đã hoàn tất' }[status] || status);
+const statusText = status => ({ MATCHED: 'Đã nhận đơn', WORKER_EN_ROUTE: 'Thợ đang di chuyển', ARRIVED: 'Thợ đã đến nơi', IN_PROGRESS: 'Đang thực hiện', AWAITING_ACCEPTANCE: 'Chờ nghiệm thu', AWAITING_PAYMENT: 'Chờ thanh toán', COMPLETED: 'Hoàn thành' }[status] || status);
 const snapshot = status => ({ id: 'order-1', status, estimatedPrice: 100000,
   service: { name: 'Dịch vụ từ server' }, customer: { name: 'Khách từ server' }, addressText: 'Địa chỉ server' });
 beforeEach(() => {

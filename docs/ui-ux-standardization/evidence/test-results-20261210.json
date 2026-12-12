@@ -1,0 +1,97 @@
+{
+  "baseline": {
+    "customer": {
+      "log": "/tmp/fixgo-customer-baseline.log",
+      "summary": [
+        "Test Suites: 48 passed, 48 total",
+        "Tests:       246 passed, 246 total"
+      ],
+      "failedSuites": [],
+      "lateSocketLogging": true,
+      "sha256": "1e48f73ec89cead31d0a7bd3efb49c3e0cf9fc014ae0b5c9303e7099ee809678"
+    },
+    "worker": {
+      "log": "/tmp/fixgo-worker-baseline.log",
+      "summary": [
+        "Test Suites: 4 failed, 48 passed, 52 total",
+        "Tests:       7 failed, 316 passed, 323 total"
+      ],
+      "failedSuites": [
+        "__tests__/registerWorker.test.js",
+        "__tests__/workerTabsData.test.js",
+        "__tests__/workerWallet.test.js",
+        "__tests__/workerWalletRealtimeFlow.test.js"
+      ],
+      "lateSocketLogging": true,
+      "sha256": "2cbd032632f5aae5de45a5da0bdee9b19ea7f0f48bb309a782c6d895d8c62294"
+    },
+    "client": {
+      "log": "/tmp/fixgo-client-baseline.log",
+      "summary": [
+        " Test Files  27 passed (27)",
+        "      Tests  101 passed (101)"
+      ],
+      "failedSuites": [],
+      "lateSocketLogging": false,
+      "sha256": "7fc4426d046f3378424326e453e8a6a6880eb6a143b51423e1a082b1889946ac"
+    }
+  },
+  "final": {
+    "customer": {
+      "log": "/tmp/fixgo-customer-verified.log",
+      "summary": [
+        "Test Suites: 48 passed, 48 total",
+        "Tests:       249 passed, 249 total"
+      ],
+      "failedSuites": [],
+      "lateSocketLogging": true,
+      "sha256": "215aeeab0ccd69737a0c50fffd62b39cc4cd3f4a520d43433ba4afcb15d39085"
+    },
+    "worker": {
+      "log": "/tmp/fixgo-worker-verified.log",
+      "summary": [
+        "Test Suites: 4 failed, 48 passed, 52 total",
+        "Tests:       7 failed, 316 passed, 323 total"
+      ],
+      "failedSuites": [
+        "__tests__/registerWorker.test.js",
+        "__tests__/workerTabsData.test.js",
+        "__tests__/workerWallet.test.js",
+        "__tests__/workerWalletRealtimeFlow.test.js"
+      ],
+      "lateSocketLogging": true,
+      "sha256": "fafe41e52238988196f3c6016395f38fdeca8fce5b25c62c4e3988495f6a8f9f"
+    },
+    "client": {
+      "log": "/tmp/fixgo-client-final.log",
+      "summary": [
+        " Test Files  29 passed (29)",
+        "      Tests  104 passed (104)"
+      ],
+      "failedSuites": [],
+      "lateSocketLogging": false,
+      "sha256": "e949f9a974fa5820fa71027f2ae55f78b55e44349054b2dab22786d3c84a9b5b"
+    }
+  },
+  "exitCodes": {
+    "baselineCustomer": 1,
+    "baselineWorker": 1,
+    "baselineAdmin": 0,
+    "finalCustomer": 1,
+    "finalWorker": 1,
+    "finalAdmin": 0,
+    "customerTypecheck": 0,
+    "workerTypecheck": 2,
+    "adminBuild": 0,
+    "customerWebExport": 0,
+    "workerWebExport": 0,
+    "customerAndroidJSExport": 0,
+    "workerAndroidJSExport": 0
+  },
+  "limits": [
+    "Mocks do not prove native E2E.",
+    "Customer assertions all pass but exit code is 1 because late Socket.IO logging also existed in the baseline.",
+    "Worker pre-existing 7 failing assertions remain.",
+    "ESLint unavailable in package scripts."
+  ]
+}

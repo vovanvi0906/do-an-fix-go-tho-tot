@@ -23,35 +23,35 @@ export default function WorkerServiceRequestsPage() {
   const empty = !list.loading && !list.error && !list.data.length;
   return (
     <div className="h-full flex flex-col gap-3 overflow-hidden" id="svc-requests-page">
-      <div className="flex items-center justify-between gap-2 pb-2 border-b border-slate-200/80 dark:border-slate-800/80 shrink-0">
+      <div className="flex items-center justify-between gap-2 pb-2 border-b border-border dark:border-border shrink-0">
         <div>
-          <h1 className="flex items-center gap-2 text-lg sm:text-xl font-bold text-slate-900 dark:text-white"><BadgeCheck className="w-5 h-5 text-blue-600" /> Duyệt dịch vụ thợ</h1>
-          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Xét duyệt từng dịch vụ đối tác đăng ký thêm sau khi hồ sơ đã được duyệt</p>
+          <h1 className="flex items-center gap-2 text-lg sm:text-xl font-bold text-text dark:text-white"><BadgeCheck className="w-5 h-5 text-brand" /> Duyệt dịch vụ thợ</h1>
+          <p className="text-caption text-text-secondary dark:text-text-secondary mt-0.5">Xét duyệt từng dịch vụ đối tác đăng ký thêm sau khi hồ sơ đã được duyệt</p>
         </div>
         <div className="flex items-center gap-2">
-        <button type="button" onClick={list.reload} disabled={list.loading} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 disabled:opacity-50 cursor-pointer"><RefreshCw className="w-3.5 h-3.5" />Làm mới</button>
+        <button type="button" onClick={list.reload} disabled={list.loading} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-border dark:border-border text-caption font-semibold text-text dark:text-text disabled:opacity-50 cursor-pointer"><RefreshCw className="w-3.5 h-3.5" />Làm mới</button>
         {checked.length > 0 && (
           <button type="button" id="svc-bulk-approve" disabled={Boolean(review.busyId)} onClick={() => review.bulkApprove(checked)}
-            className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white disabled:opacity-50 cursor-pointer">Duyệt {checked.length} yêu cầu</button>
+            className="px-3 py-1.5 rounded-lg text-caption font-semibold bg-emerald-600 text-white disabled:opacity-50 cursor-pointer">Duyệt {checked.length} yêu cầu</button>
         )}
         </div>
       </div>
       {review.notice && (
-        <div role="alert" className={`flex items-center gap-2 p-2.5 rounded-lg text-xs shrink-0 ${review.notice.type === 'error' ? 'bg-rose-500/10 text-rose-600 dark:text-rose-300' : 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'}`}>
+        <div role="alert" className={`flex items-center gap-2 p-2.5 rounded-lg text-xs shrink-0 ${review.notice.type === 'error' ? "bg-rose-500/10 text-danger dark:text-rose-300" : "bg-emerald-500/10 text-success dark:text-emerald-300"}`}>
           {review.notice.type === 'error' ? <AlertCircle className="w-4 h-4" /> : <CheckCircle2 className="w-4 h-4" />}{review.notice.message}
         </div>
       )}
-      {scopedWorkerId && <div className="flex items-center justify-between gap-3 px-3 py-2 rounded-lg bg-blue-50 dark:bg-blue-500/10 text-blue-700 dark:text-blue-300 text-xs">
+      {scopedWorkerId && <div className="flex items-center justify-between gap-3 px-3 py-2 rounded-lg bg-brand-tint dark:bg-blue-500/10 text-brand dark:text-blue-300 text-caption">
         <span>Đang xem yêu cầu của thợ đã chọn</span>
         <button type="button" onClick={() => setParams({})} className="font-semibold underline cursor-pointer">Xem tất cả thợ</button>
       </div>}
       <RequestToolbar filters={list.filters} update={(p) => { setChecked([]); list.update(p); }} search={list.search} setSearch={list.setSearch} stats={list.stats} />
-      {list.error && <div role="alert" className="p-3 rounded-xl bg-rose-500/10 text-rose-600 text-xs shrink-0">{list.error} <button type="button" onClick={list.reload} className="underline cursor-pointer">Thử lại</button></div>}
+      {list.error && <div role="alert" className="p-3 rounded-control bg-rose-500/10 text-danger text-caption shrink-0">{list.error} <button type="button" onClick={list.reload} className="underline cursor-pointer">Thử lại</button></div>}
       <div className="flex-1 min-h-0 flex flex-col lg:flex-row gap-3">
         <div className="flex-1 min-w-0 min-h-0 flex flex-col gap-2">
           {empty ? (
-            <div className="flex-1 flex flex-col items-center justify-center gap-2 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-8">
-              <Inbox className="w-8 h-8 text-slate-400" /><p className="text-sm font-semibold text-slate-700 dark:text-slate-200">Không có yêu cầu phù hợp</p>
+            <div className="flex-1 flex flex-col items-center justify-center gap-2 rounded-control border border-dashed border-border dark:border-border p-8">
+              <Inbox className="w-8 h-8 text-text-muted" /><p className="text-body font-semibold text-text dark:text-text">Không có yêu cầu phù hợp</p>
             </div>
           ) : (
             <RequestTable rows={list.data} loading={list.loading} checked={checked} onCheck={setChecked} busyId={review.busyId}

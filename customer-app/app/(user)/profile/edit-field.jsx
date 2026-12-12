@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useState, useEffect, useRef } from 'react';
 import {
   View,
@@ -672,38 +674,38 @@ const styles = StyleSheet.create({
   headerBar: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
   },
   backBtn: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.card,
     justifyContent: 'center',
     alignItems: 'center',
   },
   scrollContent: {
-    paddingHorizontal: 24,
-    paddingTop: 16,
-    paddingBottom: 24,
+    paddingHorizontal: spacing.section,
+    paddingTop: spacing.lg,
+    paddingBottom: spacing.section,
   },
 
   // ─── Step 1 Styles ─────────────────────────────────────────────────────────
   fieldLabel: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textDark,
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   inputWrapper: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: COLORS.inputBg,
-    borderRadius: 12,
+    borderRadius: radius.control,
     borderWidth: 1.5,
     borderColor: COLORS.borderGray,
     height: 52,
-    paddingHorizontal: 14,
+    paddingHorizontal: spacing.md,
   },
   inputWrapperFocused: {
     borderColor: COLORS.primary,
@@ -712,22 +714,22 @@ const styles = StyleSheet.create({
   textInput: {
     flex: 1,
     height: '100%',
-    fontSize: 15.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textDark,
     ...(Platform.OS === 'web' ? { outlineStyle: 'none' } : {}),
   },
   clearBtn: {
-    padding: 6,
+    padding: spacing.xs,
   },
   phonePrefix: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginRight: 10,
-    gap: 6,
+    marginRight: spacing.sm,
+    gap: spacing.xs,
   },
   prefixText: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.textDark,
@@ -748,17 +750,17 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   helperText: {
-    fontSize: 12.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
-    marginTop: 10,
-    lineHeight: 18,
+    marginTop: spacing.sm,
+    lineHeight: typography.caption.lineHeight,
   },
 
   // ─── Step 2 Styles (OTP) – Đồng bộ 100% Figma SignUp ─────────────────────
   otpStepContainer: {
     alignItems: 'center',
-    paddingTop: 8,
+    paddingTop: spacing.sm,
   },
   iconCircleBox: {
     width: 64,
@@ -767,23 +769,23 @@ const styles = StyleSheet.create({
     backgroundColor: '#EFF6FF',
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 20,
+    marginBottom: spacing.xl,
     alignSelf: 'center',
   },
   headerTitle: {
-    fontSize: 22,
+    fontSize: typography.title.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
-    marginBottom: 8,
+    marginBottom: spacing.sm,
     textAlign: 'center',
   },
   headerSubtitle: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
-    lineHeight: 22,
-    marginBottom: 24,
+    lineHeight: typography.body.lineHeight,
+    marginBottom: spacing.section,
     textAlign: 'center',
   },
   targetHighlight: {
@@ -795,15 +797,15 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     width: '100%',
-    marginVertical: 16,
-    paddingHorizontal: 4,
+    marginVertical: spacing.lg,
+    paddingHorizontal: spacing.xs,
   },
   otpBox: {
     width: 48,
     height: 54,
-    borderRadius: 12,
+    borderRadius: radius.control,
     backgroundColor: '#E5E7EB',
-    fontSize: 22,
+    fontSize: typography.title.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
@@ -811,8 +813,8 @@ const styles = StyleSheet.create({
     borderColor: 'transparent',
     textAlign: 'center',
     textAlignVertical: 'center',
-    paddingHorizontal: 0,
-    paddingVertical: 0,
+    paddingHorizontal: spacing.none,
+    paddingVertical: spacing.none,
     ...(Platform.OS === 'web'
       ? {
           outlineStyle: 'none',
@@ -837,20 +839,20 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 6,
-    marginBottom: 16,
+    gap: spacing.xs,
+    marginBottom: spacing.lg,
   },
   errorOtpText: {
     color: COLORS.red,
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
   },
   resendBtn: {
-    paddingVertical: 10,
-    paddingHorizontal: 22,
-    borderRadius: 8,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.xl,
+    borderRadius: radius.compact,
     alignSelf: 'center',
-    marginBottom: 20,
+    marginBottom: spacing.xl,
   },
   resendBtnDisabled: {
     backgroundColor: '#D1D5DB',
@@ -859,7 +861,7 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.primary,
   },
   resendBtnText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     fontWeight: '500',
   },
@@ -872,21 +874,21 @@ const styles = StyleSheet.create({
 
   // ─── Step 3 Styles (Verify Password - Image 2 Match) ───────────────────────
   passwordTitleText: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textDark,
-    marginBottom: 10,
+    marginBottom: spacing.sm,
   },
   passwordInputBox: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#F3F4F6',
-    borderRadius: 12,
+    borderRadius: radius.control,
     borderWidth: 1.5,
     borderColor: '#E5E7EB',
     height: 52,
-    paddingHorizontal: 14,
-    marginBottom: 12,
+    paddingHorizontal: spacing.md,
+    marginBottom: spacing.md,
   },
   passwordInputBoxFocused: {
     borderColor: COLORS.primary,
@@ -895,26 +897,26 @@ const styles = StyleSheet.create({
   passwordTextInput: {
     flex: 1,
     height: '100%',
-    fontSize: 16,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textDark,
     letterSpacing: 2,
     ...(Platform.OS === 'web' ? { outlineStyle: 'none' } : {}),
   },
   eyeBtn: {
-    padding: 6,
+    padding: spacing.xs,
   },
   passwordSecurityHelper: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
-    lineHeight: 19,
+    lineHeight: typography.caption.lineHeight,
   },
 
   // ─── Bottom Bar & Modern Primary Action Buttons ────────────────────────────
   bottomBar: {
-    paddingHorizontal: 24,
-    paddingVertical: 18,
+    paddingHorizontal: spacing.section,
+    paddingVertical: spacing.lg,
     borderTopWidth: 1,
     borderTopColor: '#F1F5F9',
     backgroundColor: COLORS.white,
@@ -922,7 +924,7 @@ const styles = StyleSheet.create({
   primaryActionBtn: {
     backgroundColor: COLORS.primary,
     height: 52,
-    borderRadius: 12,
+    borderRadius: radius.control,
     justifyContent: 'center',
     alignItems: 'center',
     shadowColor: COLORS.primary,
@@ -938,7 +940,7 @@ const styles = StyleSheet.create({
   },
   primaryActionBtnText: {
     color: COLORS.white,
-    fontSize: 16,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -946,6 +948,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 8,
+    gap: spacing.sm,
   },
 });

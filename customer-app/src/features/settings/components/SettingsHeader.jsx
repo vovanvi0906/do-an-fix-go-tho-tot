@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -29,19 +30,19 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
     borderBottomWidth: 1,
   },
   backBtn: {
     width: 38,
     height: 38,
-    borderRadius: 19,
+    borderRadius: radius.card,
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
   },
-  headerTitle: { fontSize: 17, fontWeight: '700' },
+  headerTitle: { fontSize: typography.body.fontSize, fontWeight: '700' },
   headerRight: { width: 64, alignItems: 'flex-end' },
-  savingText: { fontSize: 12, fontWeight: '600' },
+  savingText: { fontSize: typography.caption.fontSize, fontWeight: '600' },
 });

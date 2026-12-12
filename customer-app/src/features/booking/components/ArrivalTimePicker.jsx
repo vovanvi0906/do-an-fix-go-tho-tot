@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 import React, { useRef, useState } from 'react';
 import { View, Text, Pressable, Modal, FlatList, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -68,7 +69,7 @@ function ArrivalTimeDialog({ visible, value, onConfirm, onClose }) {
           <Text style={[s.previewLabel, { color: colors.textSub }]}>Khung giờ thợ đến (+2 tiếng)</Text>
           <Text accessibilityLiveRegion="polite" style={[s.previewValue, { color: colors.primary }]}>{formatArrivalWindow(start)}</Text>
         </View>
-        <Pressable accessibilityRole="button" onPress={() => onConfirm(start)} style={({ pressed }) => [s.confirm, { backgroundColor: colors.primaryDeep, opacity: pressed ? 0.8 : 1 }]}><Text style={s.confirmText}>Xác nhận giờ đến</Text></Pressable>
+        <Pressable accessibilityRole="button" onPress={() => onConfirm(start)} style={({ pressed }) => [s.confirm, { backgroundColor: colors.primaryDeep, opacity: pressed ? 0.8 : 1 }]}><Text style={[s.confirmText, { color: colors.onBrand }]}>Xác nhận giờ đến</Text></Pressable>
       </View>
     </View>
   </Modal>;
@@ -79,24 +80,24 @@ export default function ArrivalTimePicker(props) {
 }
 
 const s = StyleSheet.create({
-  overlay: { flex: 1, justifyContent: 'center', padding: 20 },
-  card: { borderWidth: 1, borderRadius: 24, padding: 20, gap: 16 },
-  header: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  title: { flex: 1, fontSize: 18, fontWeight: '800' },
-  close: { width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center' },
-  hint: { fontSize: 13, lineHeight: 19 },
-  wheels: { flexDirection: 'row', gap: 16, alignItems: 'center' },
-  wheelColumn: { flex: 1, gap: 8 },
-  wheelLabel: { fontSize: 12, textAlign: 'center', fontWeight: '600' },
+  overlay: { flex: 1, justifyContent: 'center', padding: spacing.xl },
+  card: { borderWidth: 1, borderRadius: radius.card, padding: spacing.xl, gap: spacing.lg },
+  header: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  title: { flex: 1, fontSize: typography.section.fontSize, fontWeight: '700' },
+  close: { width: componentSize.touch, height: componentSize.touch, borderRadius: radius.card, alignItems: 'center', justifyContent: 'center' },
+  hint: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  wheels: { flexDirection: 'row', gap: spacing.lg, alignItems: 'center' },
+  wheelColumn: { flex: 1, gap: spacing.sm },
+  wheelLabel: { fontSize: typography.caption.fontSize, textAlign: 'center', fontWeight: '600' },
   wheelFrame: { height: ROW_HEIGHT * 5, overflow: 'hidden' },
   wheelContent: { paddingVertical: ROW_HEIGHT * 2 },
-  selection: { position: 'absolute', top: ROW_HEIGHT * 2, left: 0, right: 0, height: ROW_HEIGHT, borderWidth: 1, borderRadius: 12 },
+  selection: { position: 'absolute', top: ROW_HEIGHT * 2, left: 0, right: 0, height: ROW_HEIGHT, borderWidth: 1, borderRadius: radius.control },
   wheelItem: { height: ROW_HEIGHT, alignItems: 'center', justifyContent: 'center' },
-  wheelNumber: { fontSize: 26, fontVariant: ['tabular-nums'] },
-  colon: { fontSize: 28, fontWeight: '700', paddingTop: 20 },
-  preview: { padding: 14, borderRadius: 14, gap: 5 },
-  previewLabel: { fontSize: 12 },
-  previewValue: { fontSize: 17, fontWeight: '800' },
-  confirm: { minHeight: 48, alignItems: 'center', justifyContent: 'center', borderRadius: 14 },
-  confirmText: { color: '#FFFFFF', fontSize: 14, fontWeight: '700' },
+  wheelNumber: { fontSize: typography.display.fontSize, fontVariant: ['tabular-nums'] },
+  colon: { fontSize: typography.display.fontSize, fontWeight: '700', paddingTop: spacing.xl },
+  preview: { padding: spacing.md, borderRadius: radius.control, gap: spacing.xs },
+  previewLabel: { fontSize: typography.caption.fontSize },
+  previewValue: { fontSize: typography.body.fontSize, fontWeight: '700' },
+  confirm: { minHeight: componentSize.button, alignItems: 'center', justifyContent: 'center', borderRadius: radius.control },
+  confirmText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

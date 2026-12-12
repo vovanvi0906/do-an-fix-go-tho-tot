@@ -1,4 +1,5 @@
 import React from 'react';
+jest.mock('../src/services/api/voucherService', () => ({ voucherService: { list: jest.fn(async () => []) }, toVoucherTicket: value => value }));
 import { Text, View, AppState } from 'react-native';
 import { act, render, waitFor } from '@testing-library/react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';

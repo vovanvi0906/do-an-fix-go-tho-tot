@@ -1,3 +1,4 @@
+import { radius, spacing } from '../../theme/tokens';
 import React, { useState } from 'react';
 import { View, Text, TextInput, Pressable, ActivityIndicator } from 'react-native';
 import { diagnoseIssueImage } from '../../services/api/aiService';
@@ -20,15 +21,15 @@ export default function DiagnosisChoices({ result, imageUrl, description = '', o
   };
   const button = (id, label, answers) => (
     <Pressable key={id} nativeID={`diagnosis-choice-${id}`} disabled={busy}
-      onPress={() => answer(answers)} style={{ padding: 12, marginVertical: 4, backgroundColor: '#E2E8F0', borderRadius: 8 }}>
+      onPress={() => answer(answers)} style={{ padding: spacing.md, marginVertical: spacing.xs, backgroundColor: '#E2E8F0', borderRadius: radius.compact }}>
       <Text>{label}</Text>
     </Pressable>
   );
   return (
-    <View nativeID="diagnosis-choices-container" style={{ marginVertical: 12 }}>
+    <View nativeID="diagnosis-choices-container" style={{ marginVertical: spacing.md }}>
       <TextInput nativeID="diagnosis-description-input" value={note} onChangeText={setNote}
         placeholder="Mô tả thiết bị và triệu chứng" multiline editable={!busy}
-        style={{ padding: 12, borderWidth: 1, borderColor: '#CBD5E1', borderRadius: 8 }} />
+        style={{ padding: spacing.md, borderWidth: 1, borderColor: '#CBD5E1', borderRadius: radius.compact }} />
       {button('retry', 'Phân tích lại ảnh và mô tả', {})}
       {busy && <ActivityIndicator nativeID="diagnosis-choices-loading" />}
       {!!error && <Text nativeID="diagnosis-choices-error" accessibilityRole="alert">{error}</Text>}

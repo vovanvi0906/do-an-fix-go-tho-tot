@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -36,10 +37,10 @@ export function ProfileStatsStrip({ rewardPoints, hasPhone }) {
 }
 
 const styles = StyleSheet.create({
-  statsStrip: { flexDirection: 'row', alignItems: 'center', marginTop: 14, paddingTop: 12, borderTopWidth: 1 },
-  statItem: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8 },
-  statIcon: { width: 30, height: 30, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
-  statLabel: { fontSize: 11, fontWeight: '500' },
-  statValue: { fontSize: 13, fontWeight: '700' },
-  statDivider: { width: 1, height: 26, marginHorizontal: 10 },
+  statsStrip: { flexDirection: 'row', alignItems: 'center', marginTop: spacing.md, paddingTop: spacing.md, borderTopWidth: 1 },
+  statItem: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  statIcon: { width: 30, height: 30, borderRadius: radius.control, alignItems: 'center', justifyContent: 'center' },
+  statLabel: { fontSize: typography.caption.fontSize, fontWeight: '500' },
+  statValue: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  statDivider: { width: 1, height: 26, marginHorizontal: spacing.sm },
 });

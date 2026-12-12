@@ -1,4 +1,5 @@
 // sizefile-exception: Legacy WebSocket gateway exceeds line limit; edits scoped strictly to emitCatalogUpdated.
+import { persistWorkerOfferNotifications } from '../worker-notifications/worker-offer-notifications';
 import { JwtService } from '@nestjs/jwt';
 import { WsException } from '@nestjs/websockets';
 import {
@@ -67,11 +68,14 @@ export class OrderGateway {
           'order:broadcast:new',
           'order:broadcast:status',
           'order:broadcast:location',
+          'worker:notifications:changed',
         );
         subClient.on('message', (channel, message) => {
           try {
             const payload = JSON.parse(message);
-            if (channel === 'order:broadcast:new') {
+            if (channel === 'worker:notifications:changed') {
+              if (typeof payload.workerId === 'string') this.server?.to(`worker:${payload.workerId}`).emit('worker-notifications:changed', { workerId: payload.workerId, profileChanged: payload.profileChanged === true });
+            } else if (channel === 'order:broadcast:new') {
               this.handleRedisNewOrder(payload);
             } else if (channel === 'order:broadcast:status') {
               this.emitStatusChanged(payload.orderId, payload.status);
@@ -545,6 +549,9 @@ export class OrderGateway {
 
   broadcastNewOrderToWorkers(workers, orderData, { notifyAdmins = true } = {}) {
     if (!workers || workers.length === 0) return;
+    if (orderData?.id && this.prisma?.workerNotification) {
+      void persistWorkerOfferNotifications(this.prisma, workers, orderData).catch(() => this.logger.warn('Could not store new-order inbox offers'));
+    }
     this.logger.log(
       `📡 [Emit order.new] Bắn tín hiệu đơn ${orderData?.id} tới ${workers.length} thợ`,
     );

@@ -1,6 +1,10 @@
-// sizefile-exception: Existing admin financial management page; edits add realtime socket sync.
+// sizefile-exception: Existing admin financial management page; modular tabs extracted into ./components/*.
 import WalletDialog from "./WalletDialog";
 import BankCombobox from "./BankCombobox";
+import FinanceOverviewTab from "./components/FinanceOverviewTab";
+import OrderPaymentsTab from "./components/OrderPaymentsTab";
+import GlobalLedgerTab from "./components/GlobalLedgerTab";
+import ReconciliationTab from "./components/ReconciliationTab";
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import {
   Wallet,
@@ -83,6 +87,7 @@ export default function PaymentsWalletPage() {
     [review, setReview] = useState({
       status: "APPROVED",
       note: "",
+      bankTransferRef: "",
     }),
     [revealed, setRevealed] = useState(null);
   const [adjustment, setAdjustment] = useState({
@@ -218,8 +223,15 @@ export default function PaymentsWalletPage() {
   };
   const submitReview = (event) => {
     event.preventDefault();
+    const payload = {
+      status: review.status,
+      note: review.note,
+      ...(review.bankTransferRef?.trim()
+        ? { bankTransferRef: review.bankTransferRef.trim() }
+        : {}),
+    };
     void mutate(async () => {
-      await walletService.review(selected.id, review);
+      await walletService.review(selected.id, payload);
       setSelected(null);
       setRevealed(null);
       setNotice(
@@ -262,9 +274,14 @@ export default function PaymentsWalletPage() {
   };
   const activeAccounts = data?.accounts.filter((bank) => bank.isActive) || [];
   const selectedCount = data?.pagination.total || 0;
+  const visibleRequests = (data?.requests || []).filter((req) => {
+    if (tab === "deposits") return req.kind === "DEPOSIT";
+    if (tab === "withdrawals") return req.kind === "WITHDRAW";
+    return true;
+  });
   const showReview = (req) => {
     setSelected(req);
-    setReview({ status: "APPROVED", note: "" });
+    setReview({ status: "APPROVED", note: "", bankTransferRef: "" });
     setRevealed(null);
   };
   const copyAccount = async (value) => {
@@ -403,29 +420,39 @@ export default function PaymentsWalletPage() {
           <div className="min-w-0 space-y-5">
             <nav
               aria-label="Chức năng ví"
-              className="flex gap-1 rounded-xl border border-slate-200 bg-slate-50 p-1 dark:border-slate-700/60 dark:bg-slate-900/70"
+              className="flex flex-wrap gap-1 rounded-xl border border-slate-200 bg-slate-50 p-1 dark:border-slate-700/60 dark:bg-slate-900/70"
             >
               {[
-                {
-                  key: "requests",
-                  label: "Đối soát nạp / rút",
-                  icon: ArrowDownLeft,
-                },
+                { key: "overview", label: "Tổng quan", icon: Landmark },
+                { key: "payments", label: "Giao dịch đơn", icon: ArrowUpRight },
+                { key: "requests", label: "Đối soát nạp / rút", icon: ArrowDownLeft },
+                { key: "deposits", label: "Yêu cầu nạp tiền", icon: ArrowDownLeft },
+                { key: "withdrawals", label: "Yêu cầu rút tiền", icon: ArrowUpRight },
                 { key: "wallets", label: "Ví & điều chỉnh", icon: Wallet },
+                { key: "ledger", label: "Sổ giao dịch", icon: Settings2 },
+                { key: "reconciliation", label: "Đối soát ledger", icon: ShieldCheck },
               ].map((item) => (
                 <button
                   type="button"
                   key={item.key}
                   aria-pressed={tab === item.key}
                   onClick={() => setTab(item.key)}
-                  className={`flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-3 text-sm font-semibold transition ${tab === item.key ? "bg-white text-sky-600 shadow-sm dark:bg-slate-700/70 dark:text-sky-300" : "text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"}`}
+                  className={`flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold transition ${tab === item.key ? "bg-white text-sky-600 shadow-sm dark:bg-slate-700/70 dark:text-sky-300" : "text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"}`}
                 >
-                  <item.icon size={17} />
+                  <item.icon size={15} />
                   {item.label}
                 </button>
               ))}
             </nav>
-            {tab === "requests" ? (
+            {tab === "overview" ? (
+              <FinanceOverviewTab walletPolicy={data?.walletPolicy} />
+            ) : tab === "payments" ? (
+              <OrderPaymentsTab />
+            ) : tab === "ledger" ? (
+              <GlobalLedgerTab />
+            ) : tab === "reconciliation" ? (
+              <ReconciliationTab />
+            ) : ["requests", "deposits", "withdrawals"].includes(tab) ? (
               <section className={panel + " !p-0 overflow-hidden"}>
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 p-5 dark:border-slate-700/60">
                   <div>
@@ -460,7 +487,7 @@ export default function PaymentsWalletPage() {
                       />
                     ))}
                   </div>
-                ) : data?.requests.length ? (
+                ) : visibleRequests.length ? (
                   <div className="overflow-x-auto">
                     <table className="w-full min-w-[650px] text-left text-sm">
                       <thead className="bg-slate-50/80 text-[10px] uppercase tracking-wider text-slate-400 dark:bg-slate-950/20">
@@ -479,7 +506,7 @@ export default function PaymentsWalletPage() {
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-slate-100 dark:divide-slate-700/50">
-                        {data.requests.map((req) => (
+                        {visibleRequests.map((req) => (
                           <tr
                             key={req.id}
                             className="transition hover:bg-slate-50/70 dark:hover:bg-slate-800/40"
@@ -1166,6 +1193,20 @@ export default function PaymentsWalletPage() {
                 </option>
                 <option value="REJECTED">Từ chối yêu cầu</option>
               </select>
+            </label>
+            <label className="block space-y-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+              Mã giao dịch ngân hàng (chứng từ sao kê)
+              <input
+                type="text"
+                maxLength={100}
+                disabled={pending}
+                value={review.bankTransferRef || ""}
+                onChange={(event) =>
+                  setReview({ ...review, bankTransferRef: event.target.value })
+                }
+                className={input}
+                placeholder="VD: FT263450019283 (khuyến nghị nhập khi duyệt)"
+              />
             </label>
             <label className="block space-y-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
               Ghi chú / lý do

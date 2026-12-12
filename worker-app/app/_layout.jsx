@@ -40,6 +40,8 @@ function ThemedRootLayout() {
         <Stack
           screenOptions={{
             headerShown: false,
+            statusBarStyle: isDark ? "light" : "dark",
+            statusBarColor: C.bg,
             headerStyle: { backgroundColor: C.paper },
             headerTintColor: C.ink,
             contentStyle: { backgroundColor: C.bg },

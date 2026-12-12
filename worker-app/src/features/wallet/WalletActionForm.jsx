@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../theme/tokens';
 import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { ArrowDownLeft, ArrowUpRight, CheckCircle2, Landmark } from 'lucide-react-native';
@@ -28,7 +29,7 @@ function BankSelectItem({ bank, active, pending, onSelect, C, s }) {
       <View style={[s.bankIcon, { backgroundColor: active ? C.paper : C.input }]}>
         <Landmark size={17} color={active ? C.green : C.muted} />
       </View>
-      <View style={{ flex: 1, gap: 2 }}>
+      <View style={{ flex: 1, gap: spacing.none }}>
         <Text style={s.text}>{bank.bankName} · {bank.holderName}</Text>
         <Text selectable style={s.description}>{bank.accountNumber || `•••• ${bank.lastFour}`}</Text>
       </View>
@@ -45,7 +46,7 @@ export function WalletActionForm({
   const s = React.useMemo(() => createStyles(C), [C]);
 
   return (
-    <Card style={{ gap: 14 }}>
+    <Card style={{ gap: spacing.md }}>
       <KindTabs kind={kind} pending={pending} onChangeKind={onChangeKind} C={C} s={s} />
       <Text style={s.description}>
         {kind === 'DEPOSIT'
@@ -69,13 +70,13 @@ export function WalletActionForm({
 }
 
 const createStyles = (C) => StyleSheet.create({
-  tabs: { flexDirection: 'row', gap: 6, padding: 4, borderRadius: 14, backgroundColor: C.bg, borderWidth: 1, borderColor: C.line },
-  tab: { flex: 1, paddingVertical: 10, borderRadius: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, borderWidth: 1, borderColor: 'transparent' },
+  tabs: { flexDirection: 'row', gap: spacing.xs, padding: spacing.xs, borderRadius: radius.control, backgroundColor: C.bg, borderWidth: 1, borderColor: C.line },
+  tab: { flex: 1, paddingVertical: spacing.sm, borderRadius: radius.control, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.xs, borderWidth: 1, borderColor: 'transparent' },
   selected: { borderColor: C.primary, backgroundColor: C.mint },
-  text: { color: C.ink, fontSize: 13.5, fontWeight: '700', flexShrink: 1 },
-  description: { color: C.muted, fontSize: 12.5, lineHeight: 18 },
-  warning: { color: C.amber, fontSize: 13, lineHeight: 20 },
-  link: { fontSize: 13, fontWeight: '700' },
-  bank: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderRadius: 14, borderWidth: 1, borderColor: C.line, backgroundColor: C.bg },
-  bankIcon: { width: 38, height: 38, borderRadius: 11, alignItems: 'center', justifyContent: 'center' },
+  text: { color: C.ink, fontSize: typography.caption.fontSize, fontWeight: '700', flexShrink: 1 },
+  description: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  warning: { color: C.amber, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  link: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  bank: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md, borderRadius: radius.control, borderWidth: 1, borderColor: C.line, backgroundColor: C.bg },
+  bankIcon: { width: 38, height: 38, borderRadius: radius.control, alignItems: 'center', justifyContent: 'center' },
 });

@@ -16,19 +16,19 @@ function CustomTooltip({ active, payload }) {
   if (active && payload && payload.length) {
     const data = payload[0].payload;
     return (
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-2.5 rounded-xl shadow-md text-xs select-none">
+      <div className="bg-surface dark:bg-surface border border-border dark:border-border p-2.5 rounded-control shadow-md text-caption select-none">
         <div className="flex items-center gap-2 mb-1">
           <span
             className="w-2.5 h-2.5 rounded-full shrink-0"
             style={{ backgroundColor: data.color }}
           />
-          <span className="font-bold text-slate-900 dark:text-white">
+          <span className="font-bold text-text dark:text-white">
             {data.name}
           </span>
         </div>
-        <div className="flex items-center justify-between gap-4 text-slate-500 dark:text-slate-400 font-mono text-[11px]">
-          <span>Số đơn: <b className="text-slate-800 dark:text-slate-200">{data.count} đơn</b></span>
-          <span className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-bold text-blue-600 dark:text-blue-400">
+        <div className="flex items-center justify-between gap-4 text-text-secondary dark:text-text-secondary font-mono text-caption">
+          <span>Số đơn: <b className="text-text dark:text-text">{data.count} đơn</b></span>
+          <span className="px-1.5 py-0.5 rounded bg-disabled-bg dark:bg-surface font-bold text-brand dark:text-blue-400">
             {data.percentage}%
           </span>
         </div>
@@ -95,10 +95,10 @@ export default function ServiceDistributionChart({
 
         {/* Center Metric Label */}
         <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-          <span className="text-xl font-black font-mono tracking-tight text-slate-900 dark:text-white leading-none">
+          <span className="text-xl font-black font-mono tracking-tight text-text dark:text-white leading-none">
             {totalOrders}
           </span>
-          <span className="text-[10px] text-slate-400 dark:text-slate-500 font-medium mt-0.5">
+          <span className="text-caption text-text-muted dark:text-text-secondary font-medium mt-0.5">
             Tổng đơn
           </span>
         </div>
@@ -109,23 +109,23 @@ export default function ServiceDistributionChart({
         {services.map((service, idx) => (
           <div
             key={service.id || idx}
-            className="p-1.5 rounded-lg hover:bg-slate-100/70 dark:hover:bg-slate-800/50 transition-colors duration-150 flex items-center justify-between gap-2"
+            className="p-1.5 rounded-lg hover:bg-slate-100/70 dark:hover:bg-surface transition-colors duration-150 flex items-center justify-between gap-2"
           >
             <div className="flex items-center gap-2 min-w-0">
               <span
                 className="w-2.5 h-2.5 rounded-full shrink-0"
                 style={{ backgroundColor: service.color || '#3b82f6' }}
               />
-              <span className="text-xs font-medium text-slate-700 dark:text-slate-300 truncate">
+              <span className="text-caption font-medium text-text dark:text-text truncate">
                 {service.name}
               </span>
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
-              <span className="text-xs text-slate-400 dark:text-slate-500 font-mono">
+              <span className="text-caption text-text-muted dark:text-text-secondary font-mono">
                 {service.count ?? 0} đơn
               </span>
-              <span className="text-[11px] font-bold font-mono px-1.5 py-0.5 rounded-md text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800">
+              <span className="text-caption font-bold font-mono px-1.5 py-0.5 rounded-md text-text dark:text-text bg-disabled-bg dark:bg-surface">
                 {service.percentage ?? 0}%
               </span>
             </div>

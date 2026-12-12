@@ -1,92 +1,72 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useEffect, useLayoutEffect, useRef } from 'react';
 
 const ThemeContext = createContext(null);
+const key = 'fixgo_theme';
+const valid = value => ['light', 'dark', 'system'].includes(value);
+const savedPreference = () => {
+  try { const saved = localStorage.getItem(key); return valid(saved) ? saved : 'system'; }
+  catch { return 'system'; }
+};
 
-export const ThemeProvider = ({ children }) => {
-  const [theme, setTheme] = useState(() => {
-    // 1. Kiểm tra cấu hình đã lưu thủ công của người dùng
-    const savedTheme = localStorage.getItem('fixgo_theme');
-    if (savedTheme === 'dark' || savedTheme === 'light') {
-      return savedTheme;
-    }
-    // 2. Tự động đồng bộ theme mặc định theo cài đặt hệ điều hành (OS / Laptop)
-    if (typeof window !== 'undefined' && window.matchMedia) {
-      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
-    return 'light';
-  });
+export function ThemeProvider({ children }) {
+  const [theme, updateTheme] = useState(savedPreference);
+  const [systemDark, setSystemDark] = useState(() => window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false);
+  const resolvedTheme = theme === 'system' ? (systemDark ? 'dark' : 'light') : theme;
+  const previousTheme = useRef(resolvedTheme);
 
-  // Lắng nghe sự kiện thay đổi theme hệ điều hành (khi người dùng đổi Sáng/Tối trên Windows/macOS)
   useEffect(() => {
-    if (typeof window === 'undefined' || !window.matchMedia) return;
-
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    
-    const handleMediaChange = (e) => {
-      // Chỉ tự động đổi nếu người dùng chưa bấm chọn thủ công hoặc muốn theo hệ thống
-      const savedTheme = localStorage.getItem('fixgo_theme');
-      if (!savedTheme) {
-        setTheme(e.matches ? 'dark' : 'light');
-      }
-    };
-
-    if (mediaQuery.addEventListener) {
-      mediaQuery.addEventListener('change', handleMediaChange);
-    } else {
-      mediaQuery.addListener(handleMediaChange);
-    }
-
+    const media = window.matchMedia?.('(prefers-color-scheme: dark)');
+    if (!media) return;
+    const change = event => setSystemDark(event.matches);
+    setSystemDark(media.matches);
+    if (media.addEventListener) media.addEventListener('change', change);
+    else media.addListener(change);
     return () => {
-      if (mediaQuery.removeEventListener) {
-        mediaQuery.removeEventListener('change', handleMediaChange);
-      } else {
-        mediaQuery.removeListener(handleMediaChange);
-      }
+      if (media.removeEventListener) media.removeEventListener('change', change);
+      else media.removeListener(change);
     };
   }, []);
 
-  // Cập nhật DOM root element (HTML class="dark" và attribute data-theme)
   useEffect(() => {
+    const sync = event => {
+      if (event.key === key || event.key === null) updateTheme(valid(event.newValue) ? event.newValue : 'system');
+    };
+    window.addEventListener('storage', sync);
+    return () => window.removeEventListener('storage', sync);
+  }, []);
+
+  useLayoutEffect(() => {
     const root = document.documentElement;
-    if (theme === 'dark') {
-      root.classList.add('dark');
-      root.setAttribute('data-theme', 'dark');
-      root.style.colorScheme = 'dark';
-    } else {
-      root.classList.remove('dark');
-      root.setAttribute('data-theme', 'light');
-      root.style.colorScheme = 'light';
+    let timer;
+    const changed = previousTheme.current !== resolvedTheme;
+    previousTheme.current = resolvedTheme;
+    if (changed && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      root.classList.add('theme-transition');
+      timer = window.setTimeout(() => root.classList.remove('theme-transition'), 240);
     }
-  }, [theme]);
+    root.classList.toggle('dark', resolvedTheme === 'dark');
+    root.dataset.theme = resolvedTheme;
+    // Prevent Chromium auto-darkening from recoloring the explicit light palette.
+    root.style.colorScheme = resolvedTheme === 'light' ? 'only light' : 'dark';
+    return () => {
+      window.clearTimeout(timer);
+      root.classList.remove('theme-transition');
+    };
+  }, [resolvedTheme]);
 
-  const toggleTheme = () => {
-    setTheme((prevTheme) => {
-      const nextTheme = prevTheme === 'light' ? 'dark' : 'light';
-      localStorage.setItem('fixgo_theme', nextTheme);
-      return nextTheme;
-    });
+  const setTheme = value => {
+    if (!valid(value)) return;
+    updateTheme(value);
+    try { localStorage.setItem(key, value); } catch { /* Keep the preference for this session. */ }
   };
 
-  const setExplicitTheme = (newTheme) => {
-    setTheme(newTheme);
-    localStorage.setItem('fixgo_theme', newTheme);
-  };
-
-  const isDark = theme === 'dark';
-
-  return (
-    <ThemeContext.Provider value={{ theme, setTheme: setExplicitTheme, toggleTheme, isDark }}>
-      {children}
-    </ThemeContext.Provider>
-  );
-};
+  return <ThemeContext.Provider value={{ theme, resolvedTheme, setTheme, isDark: resolvedTheme === 'dark',
+    toggleTheme: () => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark') }}>{children}</ThemeContext.Provider>;
+}
 
 export const useTheme = () => {
   const context = useContext(ThemeContext);
-  if (!context) {
-    throw new Error('useTheme must be used within a ThemeProvider');
-  }
+  if (!context) throw new Error('useTheme must be used within a ThemeProvider');
   return context;
 };
-
 export default ThemeContext;

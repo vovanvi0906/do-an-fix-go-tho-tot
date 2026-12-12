@@ -1,11 +1,14 @@
 import PaymentsWalletPage from '../features/payments/PaymentsWalletPage';
-import React, { lazy, Suspense } from 'react';
+import VouchersPage from '../features/vouchers/VouchersPage';
+import React from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import LoginPage from '../features/auth/pages/LoginPage';
 import RegisterPage from '../features/auth/pages/RegisterPage';
-import SymptomManagementPage from '../features/symptoms/pages/SymptomManagementPage';
 import DashboardPage from '../features/dashboard/pages/DashboardPage';
+import CommissionsPage from '../features/commissions/pages/CommissionsPage';
+import DisputesPage from '../features/disputes/pages/DisputesPage';
 import UsersPage from '../features/users/pages/UsersPage';
+import UserDetailPage from '../features/users/pages/UserDetailPage';
 import WorkersManagementPage from '../features/workers/pages/WorkersManagementPage';
 import FaceReviewsPage from '../features/workers/pages/FaceReviewsPage';
 import OrdersManagementPage from '../features/orders/pages/OrdersManagementPage';
@@ -22,11 +25,8 @@ import HomePage from '../pages/HomePage';
 import HomeMobileView from '../features/customer/views/HomeMobileView';
 import ProtectedRoute from '../app/router/ProtectedRoute';
 import AdminLayout from '../layouts/AdminLayout';
-import Ai01ReviewPage from '../pages/ai01-review/Ai01ReviewPage';
-import AiManagementPage, {AiManagementLegacyRedirect} from '../pages/ai01-review/AiManagementPage';
 import { useAuth } from '../store/authStore';
 
-const TestAiPage = import.meta.env.DEV ? lazy(() => import('../pages/test-ai/TestAiPage')) : null;
 
 // Điều hướng trang gốc dựa theo vai trò tài khoản đã đăng nhập
 function HomeOrDashboardRedirect() {
@@ -45,7 +45,7 @@ function HomeOrDashboardRedirect() {
 export default function AppRoutes() {
   return (
     <Routes>
-      {TestAiPage && <Route path="/test-ai/*" element={<Suspense fallback={<div className="p-8 text-slate-300">Đang tải AI Studio…</div>}><TestAiPage /></Suspense>} />}
+      <Route path="/test-ai/*" element={<Navigate to="/" replace />} />
       {/* 1. Public Authentication Routes */}
       <Route path="/login" element={<LoginPage />} />
       <Route path="/register" element={<RegisterPage />} />
@@ -61,28 +61,28 @@ export default function AppRoutes() {
       >
         <Route index element={<Navigate to="/admin/dashboard" replace />} />
         <Route path="dashboard" element={<DashboardPage />} />
-        <Route path="ai01" element={<AiManagementPage />} />
-        <Route path="ai01/:section" element={<AiManagementLegacyRedirect />} />
+        <Route path="ai01/*" element={<Navigate to="/admin/dashboard" replace />} />
         <Route path="users" element={<UsersPage />} />
+        <Route path="users/:id" element={<UserDetailPage />} />
         <Route path="bank-accounts" element={<BankAccountsPage />} />
         <Route path="workers" element={<WorkersManagementPage />} />
         <Route path="face-reviews" element={<FaceReviewsPage />} />
         <Route path="worker-services" element={<WorkerServiceRequestsPage />} />
         <Route path="categories" element={<CategoryManagementPage />} />
-        <Route path="symptoms" element={<SymptomManagementPage />} />
+        <Route path="symptoms/*" element={<Navigate to="/admin/services" replace />} />
         <Route path="services" element={<ServiceManagementPage />} />
         <Route path="orders" element={<OrdersManagementPage />} />
         <Route path="payments" element={<PaymentsWalletPage />} />
-        <Route path="commissions" element={<div className="p-4 text-slate-500">Chức năng Hoa hồng & Chiết khấu đang hoàn thiện.</div>} />
-        <Route path="disputes" element={<div className="p-4 text-slate-500">Chức năng Khiếu nại & Tranh chấp đang hoàn thiện.</div>} />
+        <Route path="vouchers" element={<VouchersPage />} />
+        <Route path="commissions" element={<CommissionsPage />} />
+        <Route path="disputes" element={<DisputesPage />} />
         <Route path="support" element={<SupportManagementPage />} />
         <Route path="feedback" element={<FeedbackManagementPage />} />
         <Route path="reports" element={<AnalyticsPage />} />
         <Route path="settings" element={<SystemSettingsPage />} />
       </Route>
 
-      {/* Assigned non-admin reviewers have a separate workspace; API enforces all ACLs. */}
-      <Route path="/ai01/:section" element={<ProtectedRoute><Ai01ReviewPage /></ProtectedRoute>} />
+      <Route path="/ai01/*" element={<Navigate to="/admin/dashboard" replace />} />
       {/* 3. Worker Protected Routes */}
       <Route
         path="/worker/dashboard"

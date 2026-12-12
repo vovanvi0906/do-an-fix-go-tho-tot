@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
@@ -89,7 +90,7 @@ export default function WorkerServicesModal({
           <Text style={styles.sectionTitle}>Chọn dịch vụ thợ thực hiện</Text>
 
           {loading ? (
-            <ActivityIndicator size="small" color="#0284C7" style={{ marginVertical: 24 }} />
+            <ActivityIndicator size="small" color="#0284C7" style={{ marginVertical: spacing.section }} />
           ) : (
             <FlatList
               data={services}
@@ -119,14 +120,14 @@ export default function WorkerServicesModal({
 
 const styles = StyleSheet.create({
   overlay: { flex: 1, backgroundColor: 'rgba(15,23,42,0.45)', justifyContent: 'flex-end' },
-  sheet: { backgroundColor: '#FFFFFF', borderTopLeftRadius: 20, borderTopRightRadius: 20, padding: 18, paddingBottom: 28 },
-  header: { flexDirection: 'row', alignItems: 'center', marginBottom: 14, gap: 10 },
-  name: { fontSize: 17, fontWeight: '700', color: '#0F172A' },
-  meta: { fontSize: 13, color: '#64748B', marginTop: 2 },
-  closeBtn: { padding: 6, borderRadius: 16, backgroundColor: '#F1F5F9' },
-  sectionTitle: { fontSize: 14, fontWeight: '600', color: '#334155', marginBottom: 10 },
-  serviceRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: '#F1F5F9' },
-  serviceName: { fontSize: 14, color: '#0F172A', flex: 1, paddingRight: 10 },
-  servicePrice: { fontSize: 13, fontWeight: '600', color: '#0284C7' },
-  emptyText: { fontSize: 13, color: '#64748B', textAlign: 'center', paddingVertical: 20 },
+  sheet: { backgroundColor: '#FFFFFF', borderTopLeftRadius: 20, borderTopRightRadius: 20, padding: spacing.lg, paddingBottom: spacing.section },
+  header: { flexDirection: 'row', alignItems: 'center', marginBottom: spacing.md, gap: spacing.sm },
+  name: { fontSize: typography.body.fontSize, fontWeight: '700', color: '#0F172A' },
+  meta: { fontSize: typography.caption.fontSize, color: '#64748B', marginTop: spacing.none },
+  closeBtn: { padding: spacing.xs, borderRadius: radius.card, backgroundColor: '#F1F5F9' },
+  sectionTitle: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#334155', marginBottom: spacing.sm },
+  serviceRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: spacing.md, borderBottomWidth: 1, borderBottomColor: '#F1F5F9' },
+  serviceName: { fontSize: typography.caption.fontSize, color: '#0F172A', flex: 1, paddingRight: spacing.sm },
+  servicePrice: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#0284C7' },
+  emptyText: { fontSize: typography.caption.fontSize, color: '#64748B', textAlign: 'center', paddingVertical: spacing.xl },
 });

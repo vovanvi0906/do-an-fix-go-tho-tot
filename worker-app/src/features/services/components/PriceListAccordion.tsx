@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet, Pressable } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -76,20 +77,20 @@ export const PriceListAccordion: React.FC<PriceListAccordionProps> = ({
 export default PriceListAccordion;
 
 const styles = StyleSheet.create({
-  container: { gap: 10, paddingBottom: 24 },
-  targetCard: { backgroundColor: '#FFF', borderRadius: 14, borderWidth: 1, borderColor: '#E2E8F0', overflow: 'hidden' },
-  targetHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: 14, backgroundColor: '#FFF' },
-  headerLeft: { flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1 },
-  iconBox: { width: 32, height: 32, borderRadius: 8, backgroundColor: '#EFF6FF', justifyContent: 'center', alignItems: 'center' },
-  targetTitle: { fontSize: 14, fontWeight: '700', color: '#0F172A' },
-  targetCount: { fontSize: 11, color: '#64748B', marginTop: 2 },
-  serviceList: { borderTopWidth: 1, borderTopColor: '#F1F5F9', backgroundColor: '#F8FAFC', paddingHorizontal: 14, paddingVertical: 6 },
-  serviceRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: '#EEF2F6' },
-  serviceInfo: { flex: 1, paddingRight: 10 },
-  serviceName: { fontSize: 13, fontWeight: '600', color: '#1E293B', marginBottom: 2 },
-  servicePrice: { fontSize: 12, fontWeight: '700', color: '#16A34A' },
-  bookNowBtn: { backgroundColor: '#0084FF', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 14 },
-  bookNowText: { fontSize: 11, fontWeight: '700', color: '#FFF' },
-  emptyText: { textAlign: 'center', color: '#94A3B8', fontSize: 13, paddingVertical: 40 },
+  container: { gap: spacing.sm, paddingBottom: spacing.section },
+  targetCard: { backgroundColor: '#FFF', borderRadius: radius.control, borderWidth: 1, borderColor: '#E2E8F0', overflow: 'hidden' },
+  targetHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: spacing.md, backgroundColor: '#FFF' },
+  headerLeft: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, flex: 1 },
+  iconBox: { width: 32, height: 32, borderRadius: radius.compact, backgroundColor: '#EFF6FF', justifyContent: 'center', alignItems: 'center' },
+  targetTitle: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0F172A' },
+  targetCount: { fontSize: typography.caption.fontSize, color: '#64748B', marginTop: spacing.none },
+  serviceList: { borderTopWidth: 1, borderTopColor: '#F1F5F9', backgroundColor: '#F8FAFC', paddingHorizontal: spacing.md, paddingVertical: spacing.xs },
+  serviceRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: spacing.sm, borderBottomWidth: 1, borderBottomColor: '#EEF2F6' },
+  serviceInfo: { flex: 1, paddingRight: spacing.sm },
+  serviceName: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#1E293B', marginBottom: spacing.none },
+  servicePrice: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#16A34A' },
+  bookNowBtn: { backgroundColor: '#0084FF', paddingHorizontal: spacing.md, paddingVertical: spacing.xs, borderRadius: radius.control },
+  bookNowText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#FFF' },
+  emptyText: { textAlign: 'center', color: '#94A3B8', fontSize: typography.caption.fontSize, paddingVertical: spacing.xxxl },
 });
 

@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../theme/tokens';
 /**
  * @file WorkerFullMapModal.tsx
  * @description Modal Bản đồ toàn màn hình THẬT 100% (Bulletproof Real Map Engine).
@@ -221,7 +223,7 @@ export default function WorkerFullMapModal({
                     name={cat.icon as any}
                     size={13}
                     color={isActive ? '#FFFFFF' : '#475569'}
-                    style={{ marginRight: 5 }}
+                    style={{ marginRight: spacing.xs }}
                   />
                   <Text
                     style={[
@@ -419,7 +421,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.96)',
     borderBottomWidth: 1,
     borderBottomColor: '#E2E8F0',
-    paddingBottom: 10,
+    paddingBottom: spacing.sm,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.08,
@@ -430,13 +432,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    marginBottom: 8,
+    paddingHorizontal: spacing.lg,
+    marginBottom: spacing.sm,
   },
   circleBtn: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.card,
     backgroundColor: '#F1F5F9',
     alignItems: 'center',
     justifyContent: 'center',
@@ -446,35 +448,35 @@ const styles = StyleSheet.create({
   headerTitleWrap: {
     alignItems: 'center',
     flex: 1,
-    marginHorizontal: 8,
+    marginHorizontal: spacing.sm,
   },
   headerTitle: {
-    fontSize: 16,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
   },
   locationTag: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginTop: 2,
-    gap: 3,
+    marginTop: spacing.none,
+    gap: spacing.xs,
   },
   locationTagText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#0284C7',
   },
   filterScrollContent: {
-    paddingHorizontal: 16,
-    gap: 8,
-    paddingVertical: 2,
+    paddingHorizontal: spacing.lg,
+    gap: spacing.sm,
+    paddingVertical: spacing.none,
   },
   filterChip: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 18,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.card,
     backgroundColor: '#F1F5F9',
     borderWidth: 1,
     borderColor: '#E2E8F0',
@@ -484,7 +486,7 @@ const styles = StyleSheet.create({
     borderColor: '#0284C7',
   },
   filterChipText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#475569',
   },
@@ -507,9 +509,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(255, 255, 255, 0.95)',
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 16,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#E2E8F0',
     shadowColor: '#000',
@@ -518,7 +520,7 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
     elevation: 2,
     zIndex: 10,
-    gap: 5,
+    gap: spacing.xs,
   },
   statusDot: {
     width: 8,
@@ -526,7 +528,7 @@ const styles = StyleSheet.create({
     borderRadius: 4,
   },
   statusBadgeText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0F172A',
   },
@@ -548,8 +550,8 @@ const styles = StyleSheet.create({
     shadowRadius: 10,
     elevation: 10,
     zIndex: 25,
-    paddingTop: 10,
-    paddingHorizontal: 16,
+    paddingTop: spacing.sm,
+    paddingHorizontal: spacing.lg,
   },
   dragHandle: {
     width: 36,
@@ -557,10 +559,10 @@ const styles = StyleSheet.create({
     borderRadius: 2,
     backgroundColor: '#CBD5E1',
     alignSelf: 'center',
-    marginBottom: 12,
+    marginBottom: spacing.md,
   },
   drawerContent: {
-    gap: 12,
+    gap: spacing.md,
   },
   workerSummaryRow: {
     flexDirection: 'row',
@@ -568,7 +570,7 @@ const styles = StyleSheet.create({
   },
   drawerAvatarContainer: {
     position: 'relative',
-    marginRight: 12,
+    marginRight: spacing.md,
   },
   drawerAvatar: {
     width: 52,
@@ -593,12 +595,12 @@ const styles = StyleSheet.create({
   nameVerifiedRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    marginBottom: 2,
+    gap: spacing.xs,
+    marginBottom: spacing.none,
   },
   drawerWorkerName: {
-    fontSize: 15,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
     flexShrink: 1,
   },
@@ -606,67 +608,67 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#E0F2FE',
-    paddingHorizontal: 6,
-    paddingVertical: 2,
-    borderRadius: 8,
-    gap: 3,
+    paddingHorizontal: spacing.xs,
+    paddingVertical: spacing.none,
+    borderRadius: radius.compact,
+    gap: spacing.xs,
   },
   verifiedTagText: {
-    fontSize: 9,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
   drawerSpecialty: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   metricsRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
+    gap: spacing.xs,
   },
   metricItem: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 2,
+    gap: spacing.none,
   },
   metricBold: {
-    fontSize: 11,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
   },
   metricSub: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
   },
   metricText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#475569',
   },
   metricDot: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     color: '#CBD5E1',
   },
   trustBanner: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#ECFDF5',
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 10,
-    gap: 6,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
+    gap: spacing.xs,
   },
   trustBannerText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#065F46',
   },
   actionButtonsRow: {
     flexDirection: 'row',
-    gap: 10,
-    marginTop: 2,
+    gap: spacing.sm,
+    marginTop: spacing.none,
   },
   callDirectBtn: {
     flex: 1,
@@ -677,11 +679,11 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#BAE6FD',
     height: 44,
-    borderRadius: 12,
-    gap: 6,
+    borderRadius: radius.control,
+    gap: spacing.xs,
   },
   callDirectBtnText: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
@@ -692,8 +694,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: '#0284C7',
     height: 44,
-    borderRadius: 12,
-    gap: 6,
+    borderRadius: radius.control,
+    gap: spacing.xs,
     shadowColor: '#0284C7',
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.3,
@@ -701,19 +703,19 @@ const styles = StyleSheet.create({
     elevation: 4,
   },
   bookNowBtnText: {
-    fontSize: 13,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#FFFFFF',
   },
   noWorkerBox: {
-    paddingVertical: 20,
+    paddingVertical: spacing.xl,
     alignItems: 'center',
-    gap: 8,
+    gap: spacing.sm,
   },
   noWorkerText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
     textAlign: 'center',
-    lineHeight: 18,
+    lineHeight: typography.caption.lineHeight,
   },
 });

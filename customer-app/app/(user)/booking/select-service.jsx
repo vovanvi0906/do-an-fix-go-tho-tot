@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet, Pressable, ScrollView, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -54,7 +55,7 @@ export default function SelectServiceScreen() {
           {step === 2 && (
             <View style={styles.list}>
               <Text style={styles.sectionHeader}>{selectedCategory?.name} • Chọn thiết bị / khu vực:</Text>
-              {(selectedCategory?.targets || []).map((tgt: any) => (
+              {(selectedCategory?.targets || []).map((tgt) => (
                 <Pressable key={tgt.id} style={styles.rowCard} onPress={() => handleSelectTarget(tgt)}>
                   <View style={styles.rowLeft}>
                     <Ionicons name="cube-outline" size={18} color="#0084FF" />
@@ -69,7 +70,7 @@ export default function SelectServiceScreen() {
           {step === 3 && (
             <View style={styles.list}>
               <Text style={styles.sectionHeader}>{selectedCategory?.name} › {selectedTarget?.name}:</Text>
-              {(selectedTarget?.services || []).map((svc: any) => (
+              {(selectedTarget?.services || []).map((svc) => (
                 <Pressable key={svc.id} style={styles.rowCard} onPress={() => handleSelectService(svc)}>
                   <View style={styles.rowLeft}>
                     <Text style={styles.rowTitle}>{svc.name}</Text>
@@ -88,31 +89,31 @@ export default function SelectServiceScreen() {
 
 const styles = StyleSheet.create({
   safeArea: { flex: 1, backgroundColor: '#F8FAFC' },
-  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 16, paddingVertical: 12, backgroundColor: '#FFF' },
-  backBtn: { padding: 4 },
-  headerTitle: { fontSize: 16, fontWeight: '700', color: '#0F172A' },
+  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: spacing.lg, paddingVertical: spacing.md, backgroundColor: '#FFF' },
+  backBtn: { padding: spacing.xs },
+  headerTitle: { fontSize: typography.body.fontSize, fontWeight: '700', color: '#0F172A' },
   placeholder: { width: 30 },
-  stepBar: { flexDirection: 'row', backgroundColor: '#FFF', paddingHorizontal: 16, paddingBottom: 12, gap: 8 },
-  stepItem: { flex: 1, paddingVertical: 6, alignItems: 'center', borderRadius: 8, backgroundColor: '#F1F5F9' },
+  stepBar: { flexDirection: 'row', backgroundColor: '#FFF', paddingHorizontal: spacing.lg, paddingBottom: spacing.md, gap: spacing.sm },
+  stepItem: { flex: 1, paddingVertical: spacing.xs, alignItems: 'center', borderRadius: radius.compact, backgroundColor: '#F1F5F9' },
   stepItemActive: { backgroundColor: '#0084FF' },
   stepItemDone: { backgroundColor: '#E0F2FE' },
-  stepText: { fontSize: 12, fontWeight: '600', color: '#64748B' },
+  stepText: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#64748B' },
   stepTextActive: { color: '#FFF' },
   content: { flex: 1 },
-  contentContainer: { padding: 16 },
-  grid: { gap: 10 },
-  card: { flexDirection: 'row', alignItems: 'center', padding: 16, backgroundColor: '#FFF', borderRadius: 14, borderWidth: 1, borderColor: '#E2E8F0', gap: 14 },
-  iconBox: { width: 40, height: 40, borderRadius: 10, backgroundColor: '#EFF6FF', justifyContent: 'center', alignItems: 'center' },
-  cardTitle: { fontSize: 15, fontWeight: '700', color: '#0F172A', flex: 1 },
-  cardSub: { fontSize: 12, color: '#64748B' },
-  list: { gap: 10 },
-  sectionHeader: { fontSize: 14, fontWeight: '700', color: '#0084FF', marginBottom: 4 },
-  rowCard: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: 16, backgroundColor: '#FFF', borderRadius: 14, borderWidth: 1, borderColor: '#E2E8F0' },
-  rowLeft: { flex: 1, paddingRight: 10 },
-  rowTitle: { fontSize: 14, fontWeight: '600', color: '#0F172A', marginBottom: 4 },
-  rowMeta: { fontSize: 12, fontWeight: '600', color: '#0084FF' },
-  priceTag: { fontSize: 13, fontWeight: '700', color: '#16A34A' },
-  selectBtn: { backgroundColor: '#EFF6FF', paddingHorizontal: 14, paddingVertical: 6, borderRadius: 12 },
-  selectBtnText: { fontSize: 12, fontWeight: '700', color: '#0084FF' },
-  loader: { marginTop: 40 },
+  contentContainer: { padding: spacing.lg },
+  grid: { gap: spacing.sm },
+  card: { flexDirection: 'row', alignItems: 'center', padding: spacing.lg, backgroundColor: '#FFF', borderRadius: radius.control, borderWidth: 1, borderColor: '#E2E8F0', gap: spacing.md },
+  iconBox: { width: 40, height: 40, borderRadius: radius.control, backgroundColor: '#EFF6FF', justifyContent: 'center', alignItems: 'center' },
+  cardTitle: { fontSize: typography.body.fontSize, fontWeight: '700', color: '#0F172A', flex: 1 },
+  cardSub: { fontSize: typography.caption.fontSize, color: '#64748B' },
+  list: { gap: spacing.sm },
+  sectionHeader: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0084FF', marginBottom: spacing.xs },
+  rowCard: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: spacing.lg, backgroundColor: '#FFF', borderRadius: radius.control, borderWidth: 1, borderColor: '#E2E8F0' },
+  rowLeft: { flex: 1, paddingRight: spacing.sm },
+  rowTitle: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#0F172A', marginBottom: spacing.xs },
+  rowMeta: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#0084FF' },
+  priceTag: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#16A34A' },
+  selectBtn: { backgroundColor: '#EFF6FF', paddingHorizontal: spacing.md, paddingVertical: spacing.xs, borderRadius: radius.control },
+  selectBtnText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0084FF' },
+  loader: { marginTop: spacing.xxxl },
 });

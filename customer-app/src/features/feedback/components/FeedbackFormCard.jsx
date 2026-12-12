@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TextInput, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -83,20 +84,20 @@ export function FeedbackFormCard({
 }
 
 const styles = StyleSheet.create({
-  card: { borderRadius: 20, borderWidth: 1, padding: 16, marginBottom: 16 },
-  cardTitle: { fontSize: 16, fontWeight: '700', marginBottom: 10 },
-  label: { fontSize: 12.5, fontWeight: '600', marginBottom: 6, marginTop: 6 },
-  chipGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 8 },
+  card: { borderRadius: radius.card, borderWidth: 1, padding: spacing.lg, marginBottom: spacing.lg },
+  cardTitle: { fontSize: typography.body.fontSize, fontWeight: '700', marginBottom: spacing.sm },
+  label: { fontSize: typography.caption.fontSize, fontWeight: '600', marginBottom: spacing.xs, marginTop: spacing.xs },
+  chipGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, marginBottom: spacing.sm },
   chip: {
-    flexDirection: 'row', alignItems: 'center', gap: 5,
-    paddingHorizontal: 10, paddingVertical: 7, borderRadius: 12, borderWidth: 1,
+    flexDirection: 'row', alignItems: 'center', gap: spacing.xs,
+    paddingHorizontal: spacing.sm, paddingVertical: spacing.sm, borderRadius: radius.control, borderWidth: 1,
   },
-  chipText: { fontSize: 12.5, fontWeight: '600' },
-  input: { borderWidth: 1, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 10, fontSize: 14, marginBottom: 6 },
+  chipText: { fontSize: typography.caption.fontSize, fontWeight: '600' },
+  input: { borderWidth: 1, borderRadius: radius.control, paddingHorizontal: spacing.md, paddingVertical: spacing.sm, fontSize: typography.caption.fontSize, marginBottom: spacing.xs },
   textarea: { minHeight: 96 },
   submitBtn: {
-    flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8,
-    height: 46, borderRadius: 14, marginTop: 10,
+    flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm,
+    height: 46, borderRadius: radius.control, marginTop: spacing.sm,
   },
-  submitText: { fontSize: 14.5, fontWeight: '700', color: '#FFFFFF' },
+  submitText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#FFFFFF' },
 });

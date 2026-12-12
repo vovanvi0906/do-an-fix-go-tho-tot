@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text } from 'react-native';
 import { Info } from 'lucide-react-native';
@@ -8,9 +9,9 @@ import { useSupportTheme } from '../hooks/useSupportTheme';
 export function TechnicalNotice() {
   const { C } = useSupportTheme();
   return (
-    <View nativeID="support-technical-notice" style={{ flexDirection: 'row', gap: 10, padding: 12, borderRadius: 12, backgroundColor: C.infoBg }}>
+    <View nativeID="support-technical-notice" style={{ flexDirection: 'row', gap: spacing.sm, padding: spacing.md, borderRadius: radius.control, backgroundColor: C.infoBg }}>
       <Info size={18} color={C.info} />
-      <Text style={{ flex: 1, fontSize: 12, lineHeight: 18, color: C.ink }}>
+      <Text style={{ flex: 1, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, color: C.ink }}>
         Báo cáo lỗi sẽ kèm: {TECHNICAL_FIELDS_LABEL} Không gửi mật khẩu, mã đăng nhập, vị trí hay dữ liệu khuôn mặt.
       </Text>
     </View>

@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Alert, Image } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -100,21 +102,21 @@ export default function WorkerJobDetailScreen() {
             onPress={() => router.push({ pathname: '/(worker)/verification/face', params: { orderId: id } })}
             activeOpacity={0.8}
           >
-            <Ionicons name="finger-print" size={18} color="#FFF" style={{ marginRight: 6 }} />
+            <Ionicons name="finger-print" size={18} color="#FFF" style={{ marginRight: spacing.xs }} />
             <Text style={styles.btnText}>CHECK-IN KHUÔN MẶT THỢ (AI FACE)</Text>
           </TouchableOpacity>
         )}
 
         {jobStatus === 'ASSIGNED' && (
           <TouchableOpacity style={styles.btnPrimary} onPress={handleStartMoving} activeOpacity={0.8}>
-            <Ionicons name="navigate" size={18} color="#FFF" style={{ marginRight: 6 }} />
+            <Ionicons name="navigate" size={18} color="#FFF" style={{ marginRight: spacing.xs }} />
             <Text style={styles.btnText}>BẮT ĐẦU DI CHUYỂN ĐẾN KHÁCH</Text>
           </TouchableOpacity>
         )}
 
         {jobStatus === 'WORKER_ARRIVING' && (
           <TouchableOpacity style={styles.btnSuccess} onPress={handleArrived} activeOpacity={0.8}>
-            <Ionicons name="checkmark-circle" size={18} color="#FFF" style={{ marginRight: 6 }} />
+            <Ionicons name="checkmark-circle" size={18} color="#FFF" style={{ marginRight: spacing.xs }} />
             <Text style={styles.btnText}>ĐÃ ĐẾN NƠI - BẮT ĐẦU SỬA</Text>
           </TouchableOpacity>
         )}
@@ -125,7 +127,7 @@ export default function WorkerJobDetailScreen() {
             onPress={() => router.push({ pathname: '/(worker)/verification/face', params: { orderId: id } })}
             activeOpacity={0.8}
           >
-            <Ionicons name="camera" size={18} color="#FFF" style={{ marginRight: 6 }} />
+            <Ionicons name="camera" size={18} color="#FFF" style={{ marginRight: spacing.xs }} />
             <Text style={styles.btnText}>CHỤP ẢNH NGHIỆM THU (AFTER)</Text>
           </TouchableOpacity>
         )}
@@ -136,23 +138,23 @@ export default function WorkerJobDetailScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#F8FAFC' },
-  content: { padding: 16, paddingBottom: 40 },
-  headerBox: { backgroundColor: '#FFF', borderRadius: 16, padding: 16, marginBottom: 12, borderWidth: 1, borderColor: '#E2E8F0' },
-  orderBadge: { fontSize: 12, fontWeight: '700', color: '#0284C7', marginBottom: 4 },
-  title: { fontSize: 18, fontWeight: '700', color: '#0F172A', marginBottom: 6 },
-  price: { fontSize: 17, fontWeight: '800', color: '#16A34A' },
-  aiCard: { backgroundColor: '#F0F9FF', borderRadius: 16, padding: 14, marginBottom: 12, borderWidth: 1, borderColor: '#BAE6FD' },
-  aiBadge: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 8 },
-  aiBadgeText: { fontSize: 12.5, fontWeight: '700', color: '#0284C7' },
-  incidentImg: { width: '100%', height: 160, borderRadius: 10, backgroundColor: '#E2E8F0' },
-  card: { backgroundColor: '#FFF', borderRadius: 16, padding: 16, gap: 12, borderWidth: 1, borderColor: '#E2E8F0', marginBottom: 16 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  label: { fontSize: 13, color: '#64748B', width: 90 },
-  val: { flex: 1, fontSize: 13.5, fontWeight: '600', color: '#1E293B' },
-  actionContainer: { gap: 10 },
-  btnFace: { height: 50, borderRadius: 14, backgroundColor: '#4F46E5', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnPrimary: { height: 50, borderRadius: 14, backgroundColor: '#0284C7', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnSuccess: { height: 50, borderRadius: 14, backgroundColor: '#16A34A', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnCamera: { height: 50, borderRadius: 14, backgroundColor: '#7C3AED', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnText: { color: '#FFF', fontSize: 14, fontWeight: '800' },
+  content: { padding: spacing.lg, paddingBottom: spacing.xxxl },
+  headerBox: { backgroundColor: '#FFF', borderRadius: radius.card, padding: spacing.lg, marginBottom: spacing.md, borderWidth: 1, borderColor: '#E2E8F0' },
+  orderBadge: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0284C7', marginBottom: spacing.xs },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700', color: '#0F172A', marginBottom: spacing.xs },
+  price: { fontSize: typography.body.fontSize, fontWeight: '700', color: '#16A34A' },
+  aiCard: { backgroundColor: '#F0F9FF', borderRadius: radius.card, padding: spacing.md, marginBottom: spacing.md, borderWidth: 1, borderColor: '#BAE6FD' },
+  aiBadge: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, marginBottom: spacing.sm },
+  aiBadgeText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0284C7' },
+  incidentImg: { width: '100%', height: 160, borderRadius: radius.control, backgroundColor: '#E2E8F0' },
+  card: { backgroundColor: '#FFF', borderRadius: radius.card, padding: spacing.lg, gap: spacing.md, borderWidth: 1, borderColor: '#E2E8F0', marginBottom: spacing.lg },
+  row: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  label: { fontSize: typography.caption.fontSize, color: '#64748B', width: 90 },
+  val: { flex: 1, fontSize: typography.caption.fontSize, fontWeight: '600', color: '#1E293B' },
+  actionContainer: { gap: spacing.sm },
+  btnFace: { height: 50, borderRadius: radius.control, backgroundColor: '#4F46E5', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnPrimary: { height: 50, borderRadius: radius.control, backgroundColor: '#0284C7', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnSuccess: { height: 50, borderRadius: radius.control, backgroundColor: '#16A34A', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnCamera: { height: 50, borderRadius: radius.control, backgroundColor: '#7C3AED', flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnText: { color: '#FFF', fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

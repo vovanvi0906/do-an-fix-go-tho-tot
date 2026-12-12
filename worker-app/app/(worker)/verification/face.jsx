@@ -89,7 +89,9 @@ export default function FaceVerificationScreen() {
           {remote && mode === 'enrollment' ? <View style={styles.panel}>
             <Text style={styles.consentText}>1. Chụp mặt giấy tờ có chân dung</Text>
             <Text style={styles.message}>Dùng giấy tờ của chính bạn. Chụp rõ chân dung, họ tên và toàn bộ mặt giấy tờ, tránh lóa sáng.</Text>
+            <Text style={styles.message}>Sau khi chụp, kéo ảnh và dùng hai ngón tay để thu phóng trong khung cắt. Giữ đủ bốn góc giấy tờ rồi bấm xác nhận.</Text>
             {flow.documentUri ? <Image source={{ uri: flow.documentUri }} accessibilityLabel="Ảnh giấy tờ đã chụp" style={{ width: '100%', height: 180, borderRadius: 12 }} resizeMode="contain" /> : null}
+            {flow.documentUri ? <Text style={styles.consentNote}>Kiểm tra ảnh đã cắt: phải thấy rõ chân dung, họ tên và đủ bốn góc. Nếu bị cắt mất thông tin hoặc lóa sáng, hãy chụp lại.</Text> : null}
             <TouchableOpacity accessibilityRole="button" disabled={!consent || flow.isAnalyzing} onPress={() => flow.takeDocument(consent)} style={[styles.secondary, (!consent || flow.isAnalyzing) && { opacity: .5 }]}><Text style={{ color: C.ink }}>{flow.documentUri ? 'Chụp lại giấy tờ' : 'Chụp giấy tờ có chân dung'}</Text></TouchableOpacity>
             <Text style={styles.consentText}>2. Chụp khuôn mặt và gửi cùng giấy tờ</Text>
           </View> : null}

@@ -1,3 +1,4 @@
+import { spacing, typography } from '../../../theme/tokens';
 import { useAppTheme } from '../../../theme';
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
@@ -31,15 +32,15 @@ export const StepIndicator = ({ currentStep, totalSteps = 6 }) => {
 
 const createStyles = (C) => StyleSheet.create({
   container: {
-    paddingHorizontal: 20,
-    paddingVertical: 10,
+    paddingHorizontal: spacing.xl,
+    paddingVertical: spacing.sm,
     backgroundColor: C.paper,
   },
   barContainer: {
     flexDirection: 'row',
     height: 4,
-    gap: 6,
-    marginBottom: 6,
+    gap: spacing.xs,
+    marginBottom: spacing.xs,
   },
   segment: {
     flex: 1,
@@ -53,7 +54,7 @@ const createStyles = (C) => StyleSheet.create({
     backgroundColor: '#E2E8F0',
   },
   stepText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: C.muted,
     textAlign: 'right',

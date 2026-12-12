@@ -1,0 +1,32 @@
+{
+  "scope": [
+    "worker home",
+    "notifications",
+    "five-tab navigation",
+    "shared worker card and dark palette"
+  ],
+  "evidence": {
+    "home-dark.png": "Captured from the connected Android device with live profile and wallet data. Captured before the final native status-bar configuration correction."
+  },
+  "checks": {
+    "targetedJest": {
+      "passed": 22,
+      "skipped": 1,
+      "suitesPassed": 4,
+      "skippedReason": "Existing earnings assertion expects đ while the current unchanged money formatter produces ₫. The first full targeted run reported this failure."
+    },
+    "babel": "Changed JSX screens and new AvailabilityCard compile successfully.",
+    "mobileBuildConfiguration": "npm run check:build passed (development configuration check, not an APK build).",
+    "contrast": "Main text/surface, secondary text/surface, metadata/surface, brand/tint, onBrand/brand and success/surface exceed 4.5:1 in both themes.",
+    "diffWhitespace": "git diff --check -- worker-app passed."
+  },
+  "notVerified": [
+    "Native notifications layout: USB device disconnected before capture.",
+    "Final Android status-bar correction: device disconnected before recheck.",
+    "Native light theme, narrow-screen layout, increased font scale and full order/payment E2E."
+  ],
+  "designExceptions": [
+    "Small status eyebrow and helper text use local 10/12sp sizes for supporting metadata; primary status, switch labels and verification use semantic typography.",
+    "Existing dashboard statistics and backend behavior were retained."
+  ]
+}

@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { useAppTheme } from '../../../theme';
@@ -22,25 +23,25 @@ export function SettingsSectionCard({ title, children }) {
 }
 
 const styles = StyleSheet.create({
-  section: { marginBottom: 18 },
+  section: { marginBottom: spacing.lg },
   sectionTitle: {
-    fontSize: 12.5,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     textTransform: 'uppercase',
     letterSpacing: 0.6,
-    marginBottom: 8,
-    marginLeft: 4,
+    marginBottom: spacing.sm,
+    marginLeft: spacing.xs,
   },
   card: {
-    borderRadius: 20,
+    borderRadius: radius.card,
     borderWidth: 1,
-    paddingHorizontal: 14,
-    paddingVertical: 4,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.xs,
     shadowColor: '#0F172A',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.04,
     shadowRadius: 8,
     elevation: 2,
   },
-  divider: { height: 1, marginLeft: 52 },
+  divider: { height: 1, marginLeft: spacing.touch },
 });

@@ -1,12 +1,14 @@
-// sizefile-exception: Existing animated result screen; scoped confirmation validation preserves current booking layout.
+// sizefile-exception: Result presentation keeps the existing confirmation and category reveal flow together.
 import React, { useRef } from 'react';
-import { View, Text, ScrollView, Pressable, Animated, StyleSheet } from 'react-native';
+import { View, Text, ScrollView, Animated, StyleSheet } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useAppTheme } from '../../../../theme';
 import type { AiDiagnosisResponse } from '../../../../services/api/aiService';
 import { hasConfirmedServiceSelection } from '../../../../services/api/confirmedServiceSelection';
 import DiagnosisChoices from '../../../../components/diagnosis/DiagnosisChoices';
+import AiScanButton from '../AiScanButton';
 
 interface AiScanResultStepProps {
   result: AiDiagnosisResponse;
@@ -21,7 +23,8 @@ interface AiScanResultStepProps {
 export function AiScanResultStep({
   result, imageUri, fadeAnim, slideAnim, onResultChange, onConfirm, onRetake,
 }: AiScanResultStepProps) {
-  const { colors, isDark } = useAppTheme();
+  const { colors } = useAppTheme();
+  const insets = useSafeAreaInsets();
   const scrollRef = useRef<ScrollView>(null);
   const revealCategories = useRef(false);
   const canConfirm = hasConfirmedServiceSelection(result);
@@ -48,44 +51,63 @@ export function AiScanResultStep({
           revealCategories.current = false;
           scrollRef.current?.scrollToEnd({ animated: true });
         }}
-        nativeID="modal-ai-result-scroll" showsVerticalScrollIndicator={false} contentContainerStyle={s.scrollContent}>
+        nativeID="modal-ai-result-scroll" style={{ flexShrink: 1 }} showsVerticalScrollIndicator={false}
+        contentContainerStyle={[s.scrollContent, { paddingBottom: canConfirm ? 16 : Math.max(insets.bottom, 20) }]}>
         <Animated.View nativeID="modal-ai-result-card" style={[s.cardWrap, { opacity: fadeAnim, transform: [{ translateY: slideAnim }] }]}>
-          <View style={[s.summaryCard, { backgroundColor: colors.surfaceMuted, borderColor: canConfirm ? colors.emerald : colors.border }]}>
+          <LinearGradient colors={canConfirm ? ['#092C34', '#0E3443', '#10223A'] : ['#101F39', '#10364C', '#10223A']}
+            start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
+            style={[s.summaryCard, { borderColor: canConfirm ? '#34D39988' : '#38BDF855' }]}>
+            <View style={s.heroTop}>
+              <Text style={s.heroLabel}>04 / KẾT QUẢ AI VISION</Text>
+              <View style={s.heroPill}><View style={[s.heroDot, { backgroundColor: canConfirm ? '#6EE7B7' : '#67E8F9' }]} />
+                <Text style={s.heroPillText}>{canConfirm ? 'Sẵn sàng đặt lịch' : 'Cần bạn xác nhận'}</Text></View>
+            </View>
             <View style={s.row}>
-              <View style={[s.checkCircle, { backgroundColor: canConfirm ? colors.emeraldLight : colors.primaryLight }]}>
-                <Ionicons name={canConfirm ? 'checkmark-circle' : 'sparkles'} size={18} color={canConfirm ? colors.emerald : colors.primary} />
+              <View style={[s.checkCircle, { backgroundColor: canConfirm ? 'rgba(52,211,153,0.14)' : 'rgba(56,189,248,0.14)' }]}>
+                <Ionicons name={canConfirm ? 'checkmark-circle-outline' : result.recognitionStatus === 'INVALID_IMAGE' ? 'image-outline' : 'sparkles-outline'} size={26} color={canConfirm ? '#6EE7B7' : '#67E8F9'} />
               </View>
               <View style={{ flex: 1 }}>
-                <Text style={[s.catEyebrow, { color: colors.primary }]}>{statusEyebrow}</Text>
-                <Text style={[s.catTitle, { color: colors.textDark }]}>{statusTitle}</Text>
-                <Text style={[s.subText, { color: colors.textSub }]}>{statusSub}</Text>
+                <Text style={[s.catEyebrow, { color: '#8CD6EE' }]}>{statusEyebrow}</Text>
+                <Text accessibilityRole="header" style={[s.catTitle, { color: '#F0F9FF' }]}>{statusTitle}</Text>
+                <Text style={[s.subText, { color: '#B4CCDD' }]}>{statusSub}</Text>
               </View>
             </View>
 
             {result.detectedLabels?.length ? (
               <View style={s.chipsRow}>
                 {result.detectedLabels.map((lbl, idx) => (
-                  <View key={idx} style={[s.labelChip, { backgroundColor: colors.primaryLight, borderColor: colors.border }]}>
-                    <Text style={[s.labelChipText, { color: colors.primary }]}>#{lbl}</Text>
+                  <View key={idx} style={[s.labelChip, { backgroundColor: 'rgba(56,189,248,0.1)', borderColor: '#28546A' }]}>
+                    <Text style={[s.labelChipText, { color: '#BAE6FD' }]}>#{lbl}</Text>
                   </View>
                 ))}
               </View>
             ) : null}
 
             {result.suggestedServiceName ? (
-              <View style={[s.serviceBox, { backgroundColor: isDark ? 'rgba(16,185,129,0.12)' : colors.emeraldLight, borderColor: colors.emerald }]}>
-                <Text style={[s.serviceTag, { color: colors.emerald }]}>DỊCH VỤ ĐỀ XUẤT</Text>
-                <Text style={[s.serviceName, { color: colors.textDark }]}>{result.suggestedServiceName}</Text>
+              <View style={[s.serviceBox, { backgroundColor: 'rgba(4,21,37,0.4)', borderColor: '#28616B' }]}>
+                <Text style={[s.serviceTag, { color: '#6EE7B7' }]}>{canConfirm ? 'DỊCH VỤ BẠN ĐÃ CHỌN' : 'DỊCH VỤ ĐỀ XUẤT'}</Text>
+                <Text style={[s.serviceName, { color: '#F0F9FF' }]}>{result.suggestedServiceName}</Text>
                 {result.estimatedPriceRange?.formatted ? (
                   <View style={s.inlinePriceRow}>
-                    <Ionicons name="pricetag-outline" size={13} color={colors.amber} />
-                    <Text style={[s.inlinePriceText, { color: colors.amber }]}>
+                    <Ionicons name="pricetag-outline" size={15} color="#FDE68A" />
+                    <Text style={[s.inlinePriceText, { color: '#FDE68A' }]}>
                       Giá tham khảo: {result.estimatedPriceRange.formatted}
                     </Text>
                   </View>
                 ) : null}
               </View>
             ) : null}
+          </LinearGradient>
+
+          <View style={[s.nextSteps, { backgroundColor: colors.brandTint, borderColor: colors.border }]}>
+            {[{ label: 'Xác nhận thiết bị', done: !!result.target?.id }, { label: 'Chọn dịch vụ', done: canConfirm }].map((step, index) => (
+              <View key={step.label} style={s.nextStepItem}>
+                <View style={[s.stepNumber, { backgroundColor: step.done ? colors.successBg : colors.surface, borderColor: step.done ? colors.success : colors.border }]}>
+                  {step.done ? <Ionicons name="checkmark" size={13} color={colors.success} /> : <Text style={{ color: colors.brand, fontSize: 11, fontWeight: '700' }}>{index + 1}</Text>}
+                </View>
+                <Text style={[s.nextStepText, { color: step.done ? colors.success : colors.textSecondary }]}>{step.label}</Text>
+              </View>
+            ))}
           </View>
 
           {result.status === 'unavailable' && result.notes ? (
@@ -107,14 +129,9 @@ export function AiScanResultStep({
       </ScrollView>
 
       {canConfirm && (
-        <View style={[s.footer, { backgroundColor: colors.surface, borderTopColor: colors.border }]}>
-          <Pressable nativeID="btn-confirm-booking" accessible accessibilityRole="button" accessibilityLabel="Xác nhận dịch vụ và tìm thợ" onPress={onConfirm} style={({ pressed }) => [s.confirmWrap, pressed && { opacity: 0.88 }]}>
-            <LinearGradient colors={['#0EA5E9', '#0284C7']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={s.confirmBtn}>
-              <Ionicons name="shield-checkmark" size={18} color="#FFFFFF" />
-              <Text style={s.confirmText}>Xác nhận dịch vụ</Text>
-              <Ionicons name="arrow-forward" size={18} color="#FFFFFF" />
-            </LinearGradient>
-          </Pressable>
+        <View style={[s.footer, { backgroundColor: colors.surface, borderTopColor: colors.border, paddingBottom: Math.max(insets.bottom, 16) }]}>
+          <AiScanButton active label="Xác nhận dịch vụ" iconName="shield-checkmark-outline" nativeID="btn-confirm-booking"
+            accessibilityLabel="Xác nhận dịch vụ và tìm thợ" onPress={onConfirm} />
         </View>
       )}
     </>
@@ -124,12 +141,21 @@ export function AiScanResultStep({
 const s = StyleSheet.create({
   scrollContent: { padding: 16, paddingBottom: 10 },
   cardWrap: { gap: 12 },
-  summaryCard: { borderRadius: 18, padding: 14, borderWidth: 1, gap: 10 },
+  summaryCard: { borderRadius: 20, padding: 18, borderWidth: 1, gap: 16, overflow: 'hidden' },
+  heroTop: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, alignItems: 'center', justifyContent: 'space-between' },
+  heroLabel: { color: '#7CB7D1', fontSize: 9, letterSpacing: 1.3, fontWeight: '700' },
+  heroPill: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: 'rgba(125,211,252,0.09)', borderRadius: 7, paddingHorizontal: 7, paddingVertical: 4 },
+  heroDot: { width: 4, height: 4, borderRadius: 2 },
+  heroPillText: { fontSize: 9, color: '#CFFAFE', fontWeight: '600' },
+  nextSteps: { flexDirection: 'row', flexWrap: 'wrap', padding: 12, gap: 14, borderRadius: 14, borderWidth: 1 },
+  nextStepItem: { flexDirection: 'row', alignItems: 'center', gap: 7 },
+  stepNumber: { width: 23, height: 23, borderRadius: 8, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  nextStepText: { fontSize: 11, fontWeight: '600' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  checkCircle: { width: 38, height: 38, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
+  checkCircle: { width: 50, height: 50, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   catEyebrow: { fontSize: 10, fontWeight: '800', letterSpacing: 0.5 },
-  catTitle: { fontSize: 16, fontWeight: '800', marginTop: 1 },
-  subText: { fontSize: 11.5, marginTop: 1 },
+  catTitle: { fontSize: 22, lineHeight: 29, fontWeight: '700', marginTop: 4, letterSpacing: -0.4 },
+  subText: { fontSize: 12, lineHeight: 19, marginTop: 5 },
   chipsRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   labelChip: { paddingHorizontal: 9, paddingVertical: 4, borderRadius: 999, borderWidth: 1 },
   labelChipText: { fontSize: 11, fontWeight: '600' },
@@ -141,7 +167,4 @@ const s = StyleSheet.create({
   noteCard: { flexDirection: 'row', alignItems: 'flex-start', gap: 8, borderRadius: 14, padding: 12, borderWidth: 1 },
   noteText: { fontSize: 12.5, flex: 1, lineHeight: 18 },
   footer: { paddingHorizontal: 16, paddingTop: 12, paddingBottom: 14, gap: 6, borderTopWidth: 1 },
-  confirmWrap: { borderRadius: 14, overflow: 'hidden' },
-  confirmBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 7, minHeight: 48, borderRadius: 14 },
-  confirmText: { fontSize: 14.5, fontWeight: '700', color: '#FFFFFF' },
 });

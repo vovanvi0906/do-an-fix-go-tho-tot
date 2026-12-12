@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet, Modal, TouchableOpacity } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -50,13 +51,13 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.5)',
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 24,
+    padding: spacing.section,
   },
   card: {
     width: '100%',
     backgroundColor: '#FFFFFF',
-    borderRadius: 20,
-    padding: 24,
+    borderRadius: radius.card,
+    padding: spacing.section,
     alignItems: 'center',
     elevation: 8,
   },
@@ -66,26 +67,26 @@ const styles = StyleSheet.create({
     borderRadius: 40,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   successBg: { backgroundColor: '#DCFCE7' },
   failBg: { backgroundColor: '#FEE2E2' },
-  title: { fontSize: 18, fontWeight: '700', color: '#0F172A', marginBottom: 8 },
-  scoreText: { fontSize: 15, color: '#475569', marginBottom: 6 },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700', color: '#0F172A', marginBottom: spacing.sm },
+  scoreText: { fontSize: typography.body.fontSize, color: '#475569', marginBottom: spacing.xs },
   boldScore: { fontWeight: '700', color: '#2563EB' },
-  message: { fontSize: 13, color: '#64748B', textAlign: 'center', marginBottom: 20 },
+  message: { fontSize: typography.caption.fontSize, color: '#64748B', textAlign: 'center', marginBottom: spacing.xl },
   btnRow: { width: '100%' },
   btnPrimary: {
     backgroundColor: '#16A34A',
-    paddingVertical: 14,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
   },
   btnRetry: {
     backgroundColor: '#2563EB',
-    paddingVertical: 14,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
   },
-  btnPrimaryText: { color: '#FFFFFF', fontSize: 15, fontWeight: '700' },
+  btnPrimaryText: { color: '#FFFFFF', fontSize: typography.body.fontSize, fontWeight: '700' },
 });

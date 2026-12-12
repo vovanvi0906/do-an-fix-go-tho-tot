@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ActivityIndicator } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -82,33 +83,33 @@ export default function FaceVerificationScreen() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#F8FAFC', paddingHorizontal: 20, paddingTop: 48 },
-  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12 },
+  container: { flex: 1, backgroundColor: '#F8FAFC', paddingHorizontal: spacing.xl, paddingTop: spacing.touch },
+  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: spacing.md },
   backBtn: { width: 40, height: 40, justifyContent: 'center' },
-  title: { fontSize: 18, fontWeight: '700', color: '#0F172A' },
-  subtitle: { fontSize: 13, color: '#64748B', textAlign: 'center', marginBottom: 20 },
-  frameContainer: { alignItems: 'center', justifyContent: 'center', marginVertical: 20 },
-  actionContainer: { marginTop: 'auto', marginBottom: 32 },
-  btnRow: { flexDirection: 'row', gap: 12, marginBottom: 16 },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700', color: '#0F172A' },
+  subtitle: { fontSize: typography.caption.fontSize, color: '#64748B', textAlign: 'center', marginBottom: spacing.xl },
+  frameContainer: { alignItems: 'center', justifyContent: 'center', marginVertical: spacing.xl },
+  actionContainer: { marginTop: 'auto', marginBottom: spacing.xxl },
+  btnRow: { flexDirection: 'row', gap: spacing.md, marginBottom: spacing.lg },
   btnSecondary: {
     flex: 1,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 12,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     borderWidth: 1.5,
     borderColor: '#BFDBFE',
     backgroundColor: '#EFF6FF',
-    gap: 8,
+    gap: spacing.sm,
   },
-  btnSecondaryText: { color: '#2563EB', fontWeight: '600', fontSize: 14 },
+  btnSecondaryText: { color: '#2563EB', fontWeight: '600', fontSize: typography.caption.fontSize },
   btnPrimary: {
     backgroundColor: '#2563EB',
-    paddingVertical: 14,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
   },
   btnDisabled: { backgroundColor: '#94A3B8' },
-  btnPrimaryText: { color: '#FFFFFF', fontSize: 15, fontWeight: '700' },
+  btnPrimaryText: { color: '#FFFFFF', fontSize: typography.body.fontSize, fontWeight: '700' },
 });

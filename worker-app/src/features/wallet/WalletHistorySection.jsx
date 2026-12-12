@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../theme/tokens';
 import React, { useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { ArrowDownLeft, ArrowUpRight } from 'lucide-react-native';
@@ -6,8 +7,8 @@ import { WALLET_KINDS, WALLET_STATUSES } from './wallet.constants';
 
 function RequestRowCard({ req, active, onSelect, C, s }) {
   const isDeposit = req.kind === 'DEPOSIT';
-  const statusColor = req.status === 'APPROVED' ? C.green : req.status === 'PENDING' ? C.amber : req.status === 'REJECTED' ? C.error : C.muted;
-  const statusBg = req.status === 'APPROVED' ? C.mint : req.status === 'PENDING' ? C.warningBg : C.input;
+  const statusColor = req.status === 'APPROVED' ? C.success : req.status === 'PENDING' ? C.amber : req.status === 'REJECTED' ? C.error : C.muted;
+  const statusBg = req.status === 'APPROVED' ? C.successBg : req.status === 'PENDING' ? C.warningBg : C.input;
   return (
     <TouchableOpacity accessibilityRole="button" onPress={() => onSelect(req)} style={[s.itemCard, active && { borderColor: C.primary }]}>
       <View style={[s.dirIcon, { backgroundColor: isDeposit ? C.mint : C.warningBg }]}>
@@ -93,19 +94,19 @@ export function WalletHistorySection({ data, page, activeRequestId, onChangePage
 }
 
 const createStyles = (C) => StyleSheet.create({
-  wrap: { gap: 12 },
-  seg: { flexDirection: 'row', gap: 6, padding: 4, borderRadius: 14, backgroundColor: C.input },
-  segBtn: { flex: 1, paddingVertical: 10, paddingHorizontal: 8, borderRadius: 10, alignItems: 'center', borderWidth: 1, borderColor: 'transparent' },
-  segText: { fontSize: 12.5, fontWeight: '700', textAlign: 'center' },
-  itemCard: { flexDirection: 'row', alignItems: 'flex-start', gap: 12, padding: 14, borderRadius: 16, borderWidth: 1, borderColor: C.line, backgroundColor: C.paper },
-  dirIcon: { width: 36, height: 36, borderRadius: 11, alignItems: 'center', justifyContent: 'center', marginTop: 2 },
-  itemBody: { flex: 1, gap: 4 },
-  rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
-  text: { color: C.ink, fontSize: 13.5, fontWeight: '700', flexShrink: 1 },
-  statusPill: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999 },
-  statusText: { fontSize: 11, fontWeight: '700' },
-  desc: { color: C.muted, fontSize: 12.5, lineHeight: 18 },
-  time: { color: C.muted, fontSize: 11.5 },
-  empty: { color: C.muted, fontSize: 13, textAlign: 'center', paddingVertical: 16 },
-  footnote: { color: C.muted, fontSize: 12, lineHeight: 18, textAlign: 'center', paddingTop: 4 },
+  wrap: { gap: spacing.md },
+  seg: { flexDirection: 'row', gap: spacing.xs, padding: spacing.xs, borderRadius: radius.control, backgroundColor: C.input },
+  segBtn: { flex: 1, paddingVertical: spacing.sm, paddingHorizontal: spacing.sm, borderRadius: radius.control, alignItems: 'center', borderWidth: 1, borderColor: 'transparent' },
+  segText: { fontSize: typography.caption.fontSize, fontWeight: '700', textAlign: 'center' },
+  itemCard: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md, padding: spacing.md, borderRadius: radius.card, borderWidth: 1, borderColor: C.line, backgroundColor: C.paper },
+  dirIcon: { width: 36, height: 36, borderRadius: radius.control, alignItems: 'center', justifyContent: 'center', marginTop: spacing.none },
+  itemBody: { flex: 1, gap: spacing.xs },
+  rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
+  text: { color: C.ink, fontSize: typography.caption.fontSize, fontWeight: '700', flexShrink: 1 },
+  statusPill: { paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
+  statusText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  desc: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  time: { color: C.muted, fontSize: typography.caption.fontSize },
+  empty: { color: C.muted, fontSize: typography.caption.fontSize, textAlign: 'center', paddingVertical: spacing.lg },
+  footnote: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, textAlign: 'center', paddingTop: spacing.xs },
 });

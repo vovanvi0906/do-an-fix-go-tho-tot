@@ -6,13 +6,13 @@ import {
   bankStatusLabels,
 } from "./bankingService";
 
-const panel = "rounded-2xl border border-slate-700 bg-slate-900 p-5 space-y-4";
+const panel = "rounded-2xl border border-border bg-surface p-5 space-y-4";
 const field =
-  "w-full rounded-lg border border-slate-600 bg-slate-950 p-3 text-slate-100 disabled:opacity-50";
+  "w-full rounded-lg border border-control-border bg-canvas p-3 text-text disabled:opacity-50";
 const primary =
   "rounded-lg bg-emerald-400 px-4 py-3 font-semibold text-slate-950 disabled:opacity-40";
 const secondary =
-  "rounded-lg border border-slate-600 px-4 py-3 text-slate-100 disabled:opacity-40";
+  "rounded-lg border border-control-border px-4 py-3 text-text disabled:opacity-40";
 const when = (value) => (value ? new Date(value).toLocaleString("vi-VN") : "—");
 const emptyBank = { code: "", name: "", lengths: "", isActive: true };
 
@@ -109,7 +109,7 @@ function ReviewPanel({ id, onClose, onReviewed }) {
       </div>
       {loading ? (
         <div
-          className="h-40 animate-pulse rounded-lg bg-slate-800"
+          className="h-40 animate-pulse rounded-lg bg-surface-muted"
           aria-label="Đang tải chi tiết"
         />
       ) : null}
@@ -127,31 +127,31 @@ function ReviewPanel({ id, onClose, onReviewed }) {
         <>
           <dl className="grid gap-3 sm:grid-cols-2">
             <div>
-              <dt className="text-slate-400">Họ tên hồ sơ hiện tại</dt>
+              <dt className="text-text-muted">Họ tên hồ sơ hiện tại</dt>
               <dd>{data.workerName}</dd>
             </div>
             <div>
-              <dt className="text-slate-400">Tên chủ tài khoản khai báo</dt>
+              <dt className="text-text-muted">Tên chủ tài khoản khai báo</dt>
               <dd>{data.version.holderName}</dd>
             </div>
             <div>
-              <dt className="text-slate-400">Ngân hàng</dt>
+              <dt className="text-text-muted">Ngân hàng</dt>
               <dd>
                 {data.version.bankName} ({data.version.bankCode})
               </dd>
             </div>
             <div>
-              <dt className="text-slate-400">Số tài khoản</dt>
+              <dt className="text-text-muted">Số tài khoản</dt>
               <dd className="break-all">
                 {fullNumber || data.version.maskedAccountNumber}
               </dd>
             </div>
             <div>
-              <dt className="text-slate-400">Trạng thái</dt>
+              <dt className="text-text-muted">Trạng thái</dt>
               <dd>{bankStatusLabels[data.version.status]}</dd>
             </div>
             <div>
-              <dt className="text-slate-400">Cập nhật</dt>
+              <dt className="text-text-muted">Cập nhật</dt>
               <dd>{when(data.version.updatedAt)}</dd>
             </div>
           </dl>
@@ -163,7 +163,7 @@ function ReviewPanel({ id, onClose, onReviewed }) {
             <Eye className="mr-2 inline h-4 w-4" />
             {fullNumber ? "Ẩn số tài khoản" : "Xem số tài khoản để đối soát"}
           </button>
-          <div className="rounded-lg border border-slate-700 p-4 space-y-3">
+          <div className="rounded-lg border border-border p-4 space-y-3">
             <h3 className="font-semibold">Bằng chứng sở hữu</h3>
             {data.version.evidenceId ? (
               <button
@@ -182,7 +182,7 @@ function ReviewPanel({ id, onClose, onReviewed }) {
                 Mở bằng chứng riêng tư
               </button>
             ) : (
-              <p className="text-amber-300">
+              <p className="text-warning">
                 Thiếu bằng chứng đáng tin cậy: không được duyệt xác minh.
               </p>
             )}
@@ -210,28 +210,28 @@ function ReviewPanel({ id, onClose, onReviewed }) {
                 className={field}
               />
             </label>
-            <p className="text-sm text-slate-400">
+            <p className="text-sm text-text-muted">
               Xác minh thủ công theo bằng chứng, không phải ngân hàng tự xác
               nhận. Không ghi đầy đủ số tài khoản vào ghi chú.
             </p>
           </div>
-          <p className="text-sm text-slate-400">
+          <p className="text-sm text-text-muted">
             Mỗi lần xem số đầy đủ được ghi lịch sử truy cập; tự ẩn sau 60 giây.
             OTP xác nhận thao tác của thợ, không xác minh chủ tài khoản ngân
             hàng.
           </p>
           {data.current ? (
-            <p className="rounded-lg bg-slate-800 p-3 text-sm">
+            <p className="rounded-lg bg-surface-muted p-3 text-sm">
               Tài khoản hiện hành: {data.current.bankName} ·{" "}
               {data.current.maskedAccountNumber} · {data.current.holderName}
             </p>
           ) : (
-            <p className="text-slate-400">
+            <p className="text-text-muted">
               Chưa có tài khoản hiện hành được xác minh.
             </p>
           )}
           {data.version.rejectionReason ? (
-            <p className="text-amber-300">
+            <p className="text-warning">
               Lý do cần bổ sung: {data.version.rejectionReason}
             </p>
           ) : null}
@@ -284,12 +284,12 @@ function ReviewPanel({ id, onClose, onReviewed }) {
               </div>
             </>
           ) : (
-            <p className="text-slate-400">
+            <p className="text-text-muted">
               Phiên bản này đã được xử lý hoặc được thay bằng bản mới.
             </p>
           )}
           <h3 className="font-semibold">Lịch sử phiên bản</h3>
-          <ul className="space-y-2 text-sm text-slate-300">
+          <ul className="space-y-2 text-sm text-text-secondary">
             {data.audits.map((item, index) => (
               <li key={index}>
                 {when(item.createdAt)} ·{" "}
@@ -383,9 +383,9 @@ function Catalog() {
       <section className={panel}>
         <h2 className="text-lg font-semibold">Danh mục ngân hàng</h2>
         {loading ? (
-          <div className="h-32 animate-pulse rounded-lg bg-slate-800" />
+          <div className="h-32 animate-pulse rounded-lg bg-surface-muted" />
         ) : !items.length ? (
-          <p className="text-slate-400">
+          <p className="text-text-muted">
             Chưa cấu hình ngân hàng. Thêm ngân hàng thực tế được FixGo hỗ trợ để
             thợ có thể lựa chọn.
           </p>
@@ -394,13 +394,13 @@ function Catalog() {
             {items.map((item) => (
               <li
                 key={item.id}
-                className="flex items-center justify-between gap-3 border-b border-slate-700 pb-3"
+                className="flex items-center justify-between gap-3 border-b border-border pb-3"
               >
                 <div>
                   <p>
                     {item.name} · {item.code}
                   </p>
-                  <p className="text-sm text-slate-400">
+                  <p className="text-sm text-text-muted">
                     {item.isActive ? "Đang hỗ trợ" : "Ngừng hỗ trợ"} ·{" "}
                     {item.accountLengths.length
                       ? `${item.accountLengths.join(", ")} chữ số`
@@ -473,7 +473,7 @@ function Catalog() {
             className={`${field} mt-2`}
           />
         </label>
-        <p className="text-sm text-slate-400">
+        <p className="text-sm text-text-muted">
           Chỉ nhập quy tắc đã đối chiếu với ngân hàng. Quy tắc định dạng không
           xác minh tài khoản tồn tại hoặc quyền sở hữu.
         </p>
@@ -494,7 +494,7 @@ function Catalog() {
           </p>
         ) : null}
         {notice ? (
-          <p role="status" className="text-emerald-300">
+          <p role="status" className="text-success">
             {notice}
           </p>
         ) : null}
@@ -569,13 +569,13 @@ export default function BankAccountsPage() {
     };
   }, [tab, load]);
   return (
-    <div className="space-y-6 p-4 text-slate-100 sm:p-6">
+    <div className="space-y-6 p-4 text-text sm:p-6">
       <header>
         <h1 className="flex items-center gap-3 text-2xl font-bold">
           <Landmark />
           Tài khoản ngân hàng của thợ
         </h1>
-        <p className="mt-2 text-sm text-slate-400">
+        <p className="mt-2 text-sm text-text-muted">
           Quản lý ngân hàng và xác minh thông tin nhận thu nhập. Chưa thực hiện
           chuyển khoản hoặc rút tiền.
         </p>
@@ -704,18 +704,18 @@ export default function BankAccountsPage() {
           {loading ? (
             <div
               aria-label="Đang tải yêu cầu ngân hàng"
-              className="h-48 animate-pulse rounded-2xl bg-slate-800"
+              className="h-48 animate-pulse rounded-2xl bg-surface-muted"
             />
           ) : !error && data ? (
             <section className={panel}>
               {!data.items.length ? (
-                <p className="text-slate-400">
+                <p className="text-text-muted">
                   Không có phiên bản tài khoản trong trạng thái này.
                 </p>
               ) : (
                 <div className="overflow-x-auto">
                   <table className="w-full text-left">
-                    <thead className="text-sm text-slate-400">
+                    <thead className="text-sm text-text-muted">
                       <tr>
                         {[
                           "Hồ sơ thợ",
@@ -732,16 +732,16 @@ export default function BankAccountsPage() {
                     </thead>
                     <tbody>
                       {data.items.map((item) => (
-                        <tr key={item.id} className="border-t border-slate-700">
+                        <tr key={item.id} className="border-t border-border">
                           <td className="p-3">
                             {item.workerName}
-                            <div className="text-xs text-slate-400">
+                            <div className="text-xs text-text-muted">
                               Phiên bản {item.version}
                             </div>
                           </td>
                           <td className="p-3">
                             {item.bankName} · {item.maskedAccountNumber}
-                            <div className="text-sm text-slate-400">
+                            <div className="text-sm text-text-muted">
                               {item.holderName}
                             </div>
                           </td>

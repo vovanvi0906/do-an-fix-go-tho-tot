@@ -3,6 +3,8 @@ import { PrismaService } from '../../../infrastructure/database/prisma.service';
 import { FaceEvidenceGateway } from './face-evidence.gateway';
 import { FaceCoreService } from './face-core.service';
 import { Prisma } from '@prisma/client';
+import { FaceReviewGateway } from './face-review.gateway';
+import { faceCoreConfig } from './face-core.config';
 import { REMOTE_REVIEW_MS, EVIDENCE_CONSENT_VERSION, imageDigest, validateReviewImage, sealEnrollmentImages, openEnrollmentImages } from './enrollment-evidence-crypto';
 
 export const SUPERVISION_WINDOW_MS = 15 * 60 * 1000;
@@ -12,8 +14,27 @@ const kindOf = template => template.version === 1 ? 'ENROLLMENT' : 'REENROLLMENT
 // Reuses Face Core inference, encryption, epoch, session and one-use proof logic.
 // The runtime DI token is FaceCoreService, bound to this supervised policy layer.
 @Injectable()
-@Dependencies(PrismaService, FaceEvidenceGateway)
+@Dependencies(PrismaService, FaceEvidenceGateway, FaceReviewGateway)
 export class SupervisedFaceCoreService extends FaceCoreService {
+  constructor(prisma, gateway, events = null, options = faceCoreConfig()) {
+    super(prisma, gateway, options); this.events = events;
+  }
+  notifyReview(workerId, action) {
+    try { this.events?.changed(workerId, action); }
+    catch { console.error('Face review update notification failed; clients will resync.'); }
+  }
+  async announceForUser(userId, action) {
+    if (!this.events) return;
+    try {
+      const worker = await this.prisma.workerProfile.findUnique({ where: { userId }, select: { id: true } });
+      if (worker) this.notifyReview(worker.id, action);
+    } catch { console.error('Face review update notification failed; clients will resync.'); }
+  }
+  async withdraw(userId) {
+    const result = await super.withdraw(userId);
+    await this.announceForUser(userId, 'WITHDRAWN');
+    return result;
+  }
   onModuleInit() {
     const purge = () => this.purgeExpiredEvidence().catch(() => console.error('Face review evidence cleanup failed; retrying in one minute.'));
     void purge(); this.evidenceCleanup = setInterval(purge, 60000); this.evidenceCleanup.unref();
@@ -21,9 +42,14 @@ export class SupervisedFaceCoreService extends FaceCoreService {
   onModuleDestroy() { clearInterval(this.evidenceCleanup); }
   async purgeExpiredEvidence() {
     const now = await this.now(this.prisma);
-    return this.prisma.biometricEnrollmentEvidence.updateMany({
+    const expired = await this.prisma.biometricEnrollmentEvidence.findMany({
+      where: { deletedAt: null, expiresAt: { lte: now } }, select: { workerId: true }, distinct: ['workerId'],
+    });
+    const result = await this.prisma.biometricEnrollmentEvidence.updateMany({
       where: { deletedAt: null, expiresAt: { lte: now } }, data: { encrypted: Prisma.DbNull, deletedAt: now },
     });
+    if (result.count) expired.forEach(({ workerId }) => this.notifyReview(workerId, 'EXPIRED'));
+    return result;
   }
   async validateEnrollmentCapture(tx, session, capture) {
     if (session.purpose !== 'ENROLLMENT') {
@@ -100,6 +126,7 @@ export class SupervisedFaceCoreService extends FaceCoreService {
 
   async finish(...args) {
     const result = await super.finish(...args);
+    if (result.enrolled) await this.announceForUser(args[0], 'SUBMITTED');
     return result.enrolled ? { ...result, trusted: false, pendingIdentityReview: true } : result;
   }
 
@@ -161,7 +188,7 @@ export class SupervisedFaceCoreService extends FaceCoreService {
   async review(adminId, workerId, dto) {
     if (dto?.reviewedIdentity !== true || dto.reviewedImages !== true || !dto.requestId || !/^[a-f0-9]{64}$/.test(dto.evidenceDigest || '') ||
         !dto.reason?.trim()) fail('REMOTE_REVIEW_REQUIRED');
-    return this.adminTx(adminId, workerId, async (tx, worker, now) => {
+    const result = await this.adminTx(adminId, workerId, async (tx, worker, now) => {
       if (worker.user.role !== 'WORKER' || worker.user.status !== 'ACTIVE' || worker.approvalStatus !== 'APPROVED')
         fail('APPROVED_ACTIVE_WORKER_REQUIRED');
       const candidate = await this.candidate(tx, worker.id);
@@ -188,6 +215,8 @@ export class SupervisedFaceCoreService extends FaceCoreService {
       await tx.biometricEnrollmentEvidence.update({ where: { sessionId: s.id }, data: { encrypted: Prisma.DbNull, deletedAt: now } });
       return { id: review.id, templateId: t.id, trusted: true };
     });
+    this.notifyReview(workerId, 'APPROVED');
+    return result;
   }
 
   async adminReviewImages(adminId, workerId, requestId) {
@@ -210,12 +239,14 @@ export class SupervisedFaceCoreService extends FaceCoreService {
 
   async rejectReviewRequest(adminId, workerId, dto) {
     if (!dto?.requestId || !dto.reason?.trim()) fail('REJECTION_REASON_REQUIRED');
-    return this.adminTx(adminId, workerId, async (tx, worker, now) => {
+    const result = await this.adminTx(adminId, workerId, async (tx, worker, now) => {
       const candidate = await this.candidate(tx, worker.id);
       if (!candidate || candidate.session.id !== dto.requestId) fail('PENDING_ENROLLMENT_REQUIRED');
       await this.revoke(tx, workerId, adminId, now, false);
-      await this.audit(tx, adminId, workerId, 'INITIAL_IDENTITY_REJECTED', 'CANDIDATE_DELETED', candidate.template.id);
+      await this.audit(tx, adminId, workerId, 'INITIAL_IDENTITY_REJECTED', dto.reason.trim(), candidate.template.id);
       return { rejected: true, candidateDeleted: true };
     });
+    this.notifyReview(workerId, 'REJECTED');
+    return result;
   }
 }

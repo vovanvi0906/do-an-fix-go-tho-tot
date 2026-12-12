@@ -1,3 +1,4 @@
+import { spacing } from '../../theme/tokens';
 import React, { useCallback, useRef, useState } from "react";
 import { View, Text, TouchableOpacity } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
@@ -59,7 +60,7 @@ function UserBankNotifications() {
     }, [load]),
   );
   return (
-    <View style={{ gap: 12 }}>
+    <View style={{ gap: spacing.md }}>
       <Section title="Thông báo ngân hàng" />
       {error ? (
         <Card>
@@ -83,7 +84,7 @@ function UserBankNotifications() {
                   onPress={() => router.push("/(worker)/bank-account")}
                   style={{
                     minHeight: 64,
-                    paddingVertical: 12,
+                    paddingVertical: spacing.md,
                     borderBottomWidth: 1,
                     borderBottomColor: C.line,
                   }}
@@ -100,7 +101,7 @@ function UserBankNotifications() {
             </Card>
           )}
           {data.totalPages > 1 ? (
-            <View style={{ flexDirection: "row", gap: 12 }}>
+            <View style={{ flexDirection: "row", gap: spacing.md }}>
               <Button
                 secondary
                 disabled={page <= 1}

@@ -84,7 +84,14 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       const permission = await ImagePicker.requestCameraPermissionsAsync();
       if (attempt !== generation.current) return;
       if (!permission.granted) { report('Cần quyền camera để chụp giấy tờ.'); return; }
-      const capture = await ImagePicker.launchCameraAsync({ cameraType: ImagePicker.CameraType.back, allowsEditing: false, quality: .8 });
+      // Native editor returns the confirmed crop, so preview and upload use the
+      // same file. Android keeps a landscape ID-card frame with pan/pinch/resize.
+      const capture = await ImagePicker.launchCameraAsync({
+        cameraType: ImagePicker.CameraType.back,
+        allowsEditing: true,
+        aspect: [856, 540],
+        quality: .9,
+      });
       if (attempt !== generation.current) { void deleteCaptureFile(capture.assets?.[0]?.uri); return; }
       if (!capture.canceled && capture.assets?.[0]?.uri) {
         setDocumentUri(capture.assets[0].uri); setImageUri(null);

@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../theme/tokens';
 import React, { useEffect, useRef } from 'react';
 import { Animated, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { AlertTriangle, CheckCircle2, X } from 'lucide-react-native';
@@ -51,13 +52,13 @@ export function WalletLiveBanner({ notice, onDismiss }) {
 }
 
 const s = StyleSheet.create({
-  wrap: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 18, borderWidth: 1 },
-  iconBox: { width: 40, height: 40, borderRadius: 13, alignItems: 'center', justifyContent: 'center' },
-  body: { flex: 1, gap: 3 },
-  titleRow: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
-  title: { fontSize: 14.5, fontWeight: '800' },
-  deltaBadge: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: 999 },
-  deltaText: { fontSize: 11.5, fontWeight: '800' },
-  subtitle: { fontSize: 12.5, lineHeight: 18 },
-  close: { padding: 6 },
+  wrap: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md, borderRadius: radius.card, borderWidth: 1 },
+  iconBox: { width: 40, height: 40, borderRadius: radius.control, alignItems: 'center', justifyContent: 'center' },
+  body: { flex: 1, gap: spacing.xs },
+  titleRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, flexWrap: 'wrap' },
+  title: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  deltaBadge: { paddingHorizontal: spacing.sm, paddingVertical: spacing.none, borderRadius: radius.pill },
+  deltaText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  subtitle: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  close: { padding: spacing.xs },
 });

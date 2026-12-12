@@ -4,8 +4,9 @@ import React from 'react';
 import { render, act, fireEvent } from '@testing-library/react-native';
 import OrderDetailScreen from '../app/(user)/order/[id]';
 let mockOrder;
+const mockReplace = jest.fn();
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
-jest.mock('expo-router', () => ({ useLocalSearchParams: () => ({ id: 'order-1' }), useRouter: () => ({ back: jest.fn() }) }));
+jest.mock('expo-router', () => ({ useLocalSearchParams: () => ({ id: 'order-1' }), useRouter: () => ({ back: jest.fn(), replace: mockReplace }) }));
 jest.mock('../src/features/orders/hooks/useOrderDetailSync', () => ({ useOrderDetailSync: () => ({ order: mockOrder, loading: false, refreshing: false, error: null, isOffline: false, refetch: jest.fn() }) }));
 jest.mock('../src/services/socket/socketService', () => ({ socketService: { on: jest.fn(), off: jest.fn() } }));
 jest.mock('../src/services/api/orderService', () => ({ orderService: {} }));
@@ -51,4 +52,36 @@ it('updates order detail, acceptance and feedback together when app theme change
   expect(ui.UNSAFE_getByProps({ nativeID: 'order-feedback-card' })).toHaveStyle({ backgroundColor: lightColors.surface });
   expect(errors.mock.calls.filter(args => args.some(arg => /same key|unique.*key/i.test(String(arg))))).toHaveLength(0);
   errors.mockRestore();
+});
+
+it('preserves a confirmed zero final price instead of displaying the earlier estimate', () => {
+  mockOrder = { ...mockOrder, status: 'IN_PROGRESS', finalPrice: 0, estimatedPrice: 250000 };
+  const ui = render(<OrderDetailScreen />);
+  expect(ui.getByText(/0\s*₫/)).toBeTruthy();
+  expect(ui.queryByText(/250\.000/)).toBeNull();
+});
+it('labels an unknown server status without suggesting a successful or searchable state', () => {
+  mockOrder = { ...mockOrder, status: 'FUTURE_SERVER_STATUS' };
+  const ui = render(<OrderDetailScreen />);
+  expect(ui.getByText('Chưa xác định')).toBeTruthy();
+  expect(ui.queryByText('Xác nhận nghiệm thu')).toBeNull();
+});
+it('does not invent an approval deadline from the local device clock', () => {
+  mockOrder = { ...mockOrder, status: 'AWAITING_CONFIRM', createdAt: '2020-01-01T00:00:00Z' };
+  const ui = render(<OrderDetailScreen />);
+  expect(ui.getByText('Chờ xác nhận')).toBeTruthy();
+  expect(ui.queryByText(/Còn .* phút/)).toBeNull();
+});
+
+it.each(['COMPLETED', 'PAID'])('returns the customer home for a finished %s order', status => {
+  mockReplace.mockClear();
+  mockOrder = { ...mockOrder, status };
+  const ui = render(<OrderDetailScreen />);
+  fireEvent.press(ui.getByText('Về trang chủ'));
+  expect(mockReplace).toHaveBeenCalledWith('/(user)/(tabs)');
+});
+it.each(['IN_PROGRESS', 'AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT'])('hides the completion home action during %s', status => {
+  mockOrder = { ...mockOrder, status };
+  const ui = render(<OrderDetailScreen />);
+  expect(ui.queryByText('Về trang chủ')).toBeNull();
 });

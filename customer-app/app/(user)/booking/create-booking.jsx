@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 // sizefile-exception: Legacy booking screen exceeds line limit; edits scoped strictly to live price sync.
 /** Booking form with app theme, contact defaults and a two-hour arrival window. */
 
@@ -16,7 +17,7 @@ import {
   Switch,
   Alert,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { Ionicons, FontAwesome } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -28,6 +29,7 @@ import { orderService } from '../../../src/services/api/orderService';
 import MatchingRadarView from '../../../src/features/booking/components/MatchingRadarView';
 import WorkerFoundView from '../../../src/features/booking/components/WorkerFoundView';
 import ArrivalTimePicker from '../../../src/features/booking/components/ArrivalTimePicker';
+import BookingVoucher from '../../../src/features/booking/components/BookingVoucher';
 import { createBookingStyles } from '../../../src/features/booking/components/bookingForm.styles';
 import { formatArrivalWindow, scheduledArrivalDate } from '../../../src/features/booking/utils/arrivalWindow';
 import { useAppTheme } from '../../../src/theme';
@@ -46,6 +48,7 @@ const VietnamFlag = ({ styles }) => (
 
 export default function BookingFlowScreen() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const params = useLocalSearchParams();
   const { user } = useAuth();
   const { colors } = useAppTheme();
@@ -168,6 +171,7 @@ export default function BookingFlowScreen() {
     isSubmitting,
     errorMessage,
     setErrorMessage,
+    setVoucherCode,
     submitOrder,
     cancelMatching,
     resetMatching,
@@ -333,7 +337,7 @@ export default function BookingFlowScreen() {
     const cachedOrder = (await orderStorage.getLocalOrders()).find((order) => order.id === result.orderId);
     await orderStorage.saveOrder({
       ...orderData, ...result, id: result.orderId,
-      status: result.status, price: Number(result.estimatedPrice ?? orderData.price),
+      status: result.status, price: Math.max(0, Number(result.finalPrice ?? result.estimatedPrice ?? orderData.price) - Number(result.voucherDiscount || 0)),
       ...(cachedOrder?.assignedWorker ? cachedOrder : {}),
     });
   };
@@ -434,7 +438,7 @@ export default function BookingFlowScreen() {
         <ScrollView
           nativeID="booking-form-scroll"
           style={styles.formScrollView}
-          contentContainerStyle={styles.scrollContent}
+          contentContainerStyle={[styles.scrollContent, { paddingBottom: insets.bottom + 96 }]}
           showsVerticalScrollIndicator={false}
           keyboardShouldPersistTaps="handled"
         >
@@ -473,7 +477,7 @@ export default function BookingFlowScreen() {
                 setChoosingTarget(value => !value);
               } catch (error) { setErrorMessage(error.message); }
             }}>
-              <Text style={{ color: colors.primary, fontWeight: '600', paddingVertical: 8 }}>Chọn danh mục / đối tượng khác</Text>
+              <Text style={{ color: colors.primary, fontWeight: '600', paddingVertical: spacing.sm }}>Chọn danh mục / đối tượng khác</Text>
             </TouchableOpacity>
           )}
           {choosingTarget && targetChoices.map(target => (
@@ -488,7 +492,7 @@ export default function BookingFlowScreen() {
           ))}
           {!isCustom && selectedService && (
             <TouchableOpacity onPress={() => setChangingService(value => !value)}>
-              <Text style={{ color: colors.primary, fontWeight: '600', paddingVertical: 8 }}>Thay đổi dịch vụ ({selectedService.name})</Text>
+              <Text style={{ color: colors.primary, fontWeight: '600', paddingVertical: spacing.sm }}>Thay đổi dịch vụ ({selectedService.name})</Text>
             </TouchableOpacity>
           )}
           {!isCustom && (!selectedService || changingService) && (
@@ -498,7 +502,7 @@ export default function BookingFlowScreen() {
                 <TouchableOpacity key={service.id} style={styles.inputCard} onPress={() => { setSelectedService(service); setJobTitle(service.name); setChangingService(false); }}>
                   <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
                     <Text style={{ color: colors.textDark, flex: 1 }}>{selectedService?.id === service.id ? '✓ ' : ''}{service.name}</Text>
-                    <Text style={{ color: colors.primary, fontWeight: '600', fontSize: 13 }}>
+                    <Text style={{ color: colors.primary, fontWeight: '600', fontSize: typography.caption.fontSize }}>
                       {service.basePrice != null ? `${Number(service.basePrice).toLocaleString('vi-VN')}đ${service.unit ? ` / ${service.unit}` : ''}` : 'Báo giá'}
                     </Text>
                   </View>
@@ -509,15 +513,15 @@ export default function BookingFlowScreen() {
           )}
           {/* ── Breadcrumb Danh mục > Đối tượng ── */}
           {(selectedService?.category?.name || params.categoryName || params.targetName) && (
-            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: colors.primaryLight, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, marginBottom: 14, gap: 6 }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, flex: 1 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: colors.primaryLight, paddingHorizontal: spacing.md, paddingVertical: spacing.sm, borderRadius: radius.control, marginBottom: spacing.md, gap: spacing.xs }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs, flex: 1 }}>
                 <Ionicons name="layers-outline" size={16} color={colors.primary} />
-                <Text style={{ fontSize: 13, fontWeight: '700', color: colors.primary }}>
+                <Text style={{ fontSize: typography.caption.fontSize, fontWeight: '700', color: colors.primary }}>
                   {selectedService?.category?.name || params.categoryName || ''} › {selectedService?.target?.name || params.targetName || ''}
                 </Text>
               </View>
               {!isCustom && selectedService?.basePrice != null && (
-                <Text style={{ fontSize: 13, fontWeight: '700', color: colors.primary }}>
+                <Text style={{ fontSize: typography.caption.fontSize, fontWeight: '700', color: colors.primary }}>
                   {Number(selectedService.basePrice).toLocaleString('vi-VN')}đ{selectedService.unit ? `/${selectedService.unit}` : ''}
                 </Text>
               )}
@@ -630,6 +634,9 @@ export default function BookingFlowScreen() {
             </View>
           </View>
 
+          {!isCustom && <BookingVoucher serviceId={selectedService?.id || params.serviceId}
+            basePrice={selectedService?.basePrice} initialCode={params.voucherCode} onCodeChange={setVoucherCode} />}
+
           {/* ── 5. Ghi chú ───────────────────────────────────────────── */}
           <View nativeID="booking-field-note" style={styles.fieldGroup}>
             <Text style={styles.fieldLabel}>Hiện trạng & ghi chú (không bắt buộc)</Text>
@@ -736,7 +743,7 @@ export default function BookingFlowScreen() {
 
             {/* Dòng tóm tắt ngày */}
             <View nativeID="booking-schedule-summary-card" style={styles.scheduleDisplayCard}>
-              <Ionicons name="calendar-outline" size={18} color={colors.primary} style={{ marginRight: 8 }} />
+              <Ionicons name="calendar-outline" size={18} color={colors.primary} style={{ marginRight: spacing.sm }} />
               <Text style={styles.scheduleDisplayText}>
                 {upcomingDays[selectedDayIndex].label}
               </Text>
@@ -751,7 +758,7 @@ export default function BookingFlowScreen() {
                 activeOpacity={0.8}
               >
                 <View style={styles.timeDropdownLeft}>
-                  <Ionicons name="time-outline" size={18} color={colors.primary} style={{ marginRight: 8 }} />
+                  <Ionicons name="time-outline" size={18} color={colors.primary} style={{ marginRight: spacing.sm }} />
                   <Text style={styles.timeDropdownLabel}>Thợ đến:</Text>
                   <Text style={styles.timeDropdownValue}>{selectedTimeSlot}</Text>
                 </View>
@@ -805,11 +812,11 @@ export default function BookingFlowScreen() {
           </View>
 
           {/* Đệm đáy để không bị đè bởi nút bấm cố định */}
-          <View style={{ height: 120 }} />
+          <View style={{ height: spacing.lg }} />
         </ScrollView>
 
         {/* ── 9. Nút "Đặt lịch ngay" Tông XANH DƯƠNG (Bottom Sticky) ── */}
-        <View nativeID="booking-bottom-bar" style={styles.bottomBar}>
+        <View nativeID="booking-bottom-bar" style={[styles.bottomBar, { paddingBottom: Math.max(insets.bottom, spacing.lg) }]}>
           <TouchableOpacity
             nativeID="btn-confirm-booking"
             style={[styles.submitOrderBtn, isSubmitting && styles.submitBtnDisabled]}

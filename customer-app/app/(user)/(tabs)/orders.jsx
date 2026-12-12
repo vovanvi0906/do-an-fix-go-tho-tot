@@ -1,3 +1,8 @@
+import { FeedbackState } from '../../../src/components/feedback/FeedbackState';
+import { Skeleton } from '../../../src/components/feedback/Skeleton';
+import { OrderStatusBadge } from '../../../src/features/orders/components/OrderStatusBadge';
+import { formatCurrency } from '../../../src/utils/formatCurrency';
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 // sizefile-exception: Legacy screen exceeds line limit; edits scoped strictly to realtime order sync.
 /**
  * @file orders.jsx
@@ -13,15 +18,7 @@
  */
 
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  ScrollView,
-  RefreshControl,
-  ActivityIndicator,
-} from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, RefreshControl } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
@@ -34,6 +31,7 @@ export default function OrderHistoryScreen() {
   const { colors } = useAppTheme();
   const [activeTab, setActiveTab] = useState('all'); // 'all' | 'active' | 'completed' | 'cancelled'
   const [orders, setOrders] = useState([]);
+  const [loadError, setLoadError] = useState('');
   const [isLoading, setIsLoading] = useState(true);
   const [isRefreshing, setIsRefreshing] = useState(false);
 
@@ -41,8 +39,10 @@ export default function OrderHistoryScreen() {
     try {
       const list = await orderStorage.getAllOrders();
       setOrders(list);
+      setLoadError('');
     } catch (err) {
       console.error('❌ [OrderHistory] Lỗi tải đơn hàng:', err);
+      setLoadError('Chưa tải được lịch sử đơn hàng. Kiểm tra kết nối rồi thử lại.');
     } finally {
       setIsLoading(false);
       setIsRefreshing(false);
@@ -83,55 +83,7 @@ export default function OrderHistoryScreen() {
   };
 
   // Xác định badge trạng thái chuẩn màu sắc & thông tin
-  const getStatusBadge = (item) => {
-    const st = String(item?.status || '').toUpperCase();
 
-    if (st === 'AWAITING_CONFIRM' || st === 'PENDING_ADMIN') {
-      const createdTime = new Date(item.createdAt || item.submittedAt || Date.now()).getTime();
-      const elapsedMins = Math.floor((Date.now() - createdTime) / 60000);
-      const remainingMins = Math.max(0, 20 - elapsedMins);
-
-      if (remainingMins === 0) {
-        return {
-          text: 'Quá hạn 20p',
-          type: 'expired',
-          isExpired: true,
-        };
-      }
-
-      return {
-        text: `Chờ duyệt (${remainingMins}p)`,
-        type: 'pending',
-        isPending: true,
-        remainingMins,
-      };
-    }
-
-    if (st === 'EXPIRED') {
-      return { text: 'Quá 20p', type: 'expired', isExpired: true };
-    }
-
-    if (st === 'REJECTED') {
-      return { text: 'Từ chối', type: 'expired', isExpired: true };
-    }
-
-    if (st === 'MATCHED') return { text: 'Đã tìm được thợ', type: 'success' };
-    if (st === 'WORKER_EN_ROUTE') return { text: 'Thợ đang đến', type: 'success' };
-    if (st === 'ARRIVED') return { text: 'Thợ đã đến', type: 'success' };
-    if (st === 'IN_PROGRESS') return { text: 'Đang thực hiện', type: 'progress' };
-    if (st === 'AWAITING_ACCEPTANCE') return { text: 'Chờ bạn nghiệm thu', type: 'pending' };
-    if (st === 'AWAITING_PAYMENT') return { text: 'Chờ thanh toán', type: 'pending' };
-
-    if (st === 'COMPLETED' || st === 'PAID') {
-      return { text: 'Hoàn thành', type: 'done' };
-    }
-
-    if (st === 'CANCELLED') {
-      return { text: 'Đã hủy', type: 'cancelled' };
-    }
-
-    return { text: 'Đang tìm thợ', type: 'searching' };
-  };
 
   const filteredOrders = useMemo(() => {
     return orders.filter((order) => {
@@ -210,7 +162,7 @@ export default function OrderHistoryScreen() {
         ].map((tab) => (
           <TouchableOpacity
             key={tab.key}
-            style={[styles.tabBtn, activeTab === tab.key && styles.tabBtnActive, { paddingHorizontal: 14, paddingVertical: 8 }]}
+            style={[styles.tabBtn, activeTab === tab.key && styles.tabBtnActive, { paddingHorizontal: spacing.md, paddingVertical: spacing.sm }]}
             onPress={() => setActiveTab(tab.key)}
             activeOpacity={0.8}
           >
@@ -225,9 +177,11 @@ export default function OrderHistoryScreen() {
       {/* ── Danh sách đơn hàng theo phong cách VietinBank ───────────── */}
       {isLoading ? (
         <View nativeID="orders-loading-indicator" style={[styles.centerContainer, { backgroundColor: colors.canvas }]}>
-          <ActivityIndicator size="large" color={colors.primary} />
+          <Skeleton height={80} /><Skeleton height={80} /><Skeleton height={80} />
           <Text style={[styles.loadingText, { color: colors.textSub }]}>Đang tải lịch sử đơn hàng...</Text>
         </View>
+      ) : loadError && !orders.length ? (
+        <FeedbackState nativeID="orders-load-error" error title="Chưa tải được đơn hàng" description={loadError} actionText="Thử lại" onAction={loadOrders} />
       ) : (
         <ScrollView
           nativeID="orders-scroll-container"
@@ -238,11 +192,12 @@ export default function OrderHistoryScreen() {
             <RefreshControl
               refreshing={isRefreshing}
               onRefresh={handleRefresh}
-              colors={['#0284C7']}
-              tintColor="#0284C7"
+              colors={[colors.brand]}
+              tintColor={colors.brand}
             />
           }
         >
+          {loadError ? <FeedbackState nativeID="orders-refresh-error" error title="Chưa cập nhật được đơn hàng" description={loadError} actionText="Thử lại" onAction={loadOrders} /> : null}
           {dateKeys.length > 0 ? (
             dateKeys.map((dateKey) => (
               <View
@@ -259,7 +214,7 @@ export default function OrderHistoryScreen() {
                   style={[styles.groupCardContainer, { backgroundColor: colors.surface, borderColor: colors.border }]}
                 >
                   {groupedOrders[dateKey].map((item, index) => {
-                    const badge = getStatusBadge(item);
+
                     const isLast = index === groupedOrders[dateKey].length - 1;
 
                     return (
@@ -281,16 +236,16 @@ export default function OrderHistoryScreen() {
                             </Text>
 
                             <View style={styles.metaRow}>
-                              <Ionicons name="time-outline" size={13} color={colors.textSub} style={{ marginRight: 4 }} />
+                              <Ionicons name="time-outline" size={13} color={colors.textSub} style={{ marginRight: spacing.xs }} />
                               <Text style={[styles.metaText, { color: colors.textSub }]} numberOfLines={1}>
                                 {item.scheduledAt || 'Cần thợ gấp'}
                               </Text>
                             </View>
 
                             <View style={styles.metaRow}>
-                              <Ionicons name="location-outline" size={13} color={colors.textMuted} style={{ marginRight: 4 }} />
+                              <Ionicons name="location-outline" size={13} color={colors.textMuted} style={{ marginRight: spacing.xs }} />
                               <Text style={[styles.addressText, { color: colors.textMuted }]} numberOfLines={1}>
-                                {item.addressText || '606/20, Hiệp Bình, Hồ Chí Minh'}
+                                {item.addressText || 'Chưa có địa chỉ'}
                               </Text>
                             </View>
                           </View>
@@ -298,37 +253,10 @@ export default function OrderHistoryScreen() {
                           {/* Cột phải: Giá tiền & Status Pill */}
                           <View style={styles.rightColumn}>
                             <Text style={[styles.priceAmount, { color: colors.textDark }]}>
-                              {item.price ? `${Number(item.price).toLocaleString('vi-VN')} đ` : 'Báo giá sau'}
+                              {formatCurrency(item.finalPrice ?? item.estimatedPrice ?? item.price)}
                             </Text>
 
-                            <View
-                              style={[
-                                styles.statusBadgePill,
-                                badge.type === 'pending' && styles.badgeAmber,
-                                badge.type === 'success' && styles.badgeGreen,
-                                badge.type === 'progress' && styles.badgeBlue,
-                                badge.type === 'done' && styles.badgeGreen,
-                                badge.type === 'cancelled' && styles.badgeRed,
-                                badge.type === 'expired' && styles.badgeRed,
-                                badge.type === 'searching' && styles.badgeBlue,
-                              ]}
-                            >
-                              <Text
-                                style={[
-                                  styles.statusBadgeText,
-                                  badge.type === 'pending' && styles.badgeTextAmber,
-                                  badge.type === 'success' && styles.badgeTextGreen,
-                                  badge.type === 'progress' && styles.badgeTextBlue,
-                                  badge.type === 'done' && styles.badgeTextGreen,
-                                  badge.type === 'cancelled' && styles.badgeTextRed,
-                                  badge.type === 'expired' && styles.badgeTextRed,
-                                  badge.type === 'searching' && styles.badgeTextBlue,
-                                ]}
-                                numberOfLines={1}
-                              >
-                                {badge.text}
-                              </Text>
-                            </View>
+                            <OrderStatusBadge nativeID={`order-status-${item.id}`} status={item.status} />
                           </View>
 
                           {/* Mũi tên Chevron VietinBank */}
@@ -384,8 +312,8 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   header: {
-    paddingVertical: 14,
-    paddingHorizontal: 20,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.xl,
     backgroundColor: '#FFFFFF',
     borderBottomWidth: 1,
     borderBottomColor: '#F1F5F9',
@@ -393,7 +321,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   headerTitle: {
-    fontSize: 18,
+    fontSize: typography.section.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: '#0F172A',
@@ -406,13 +334,13 @@ const styles = StyleSheet.create({
   },
   tabBtn: {
     flex: 1,
-    paddingVertical: 13,
+    paddingVertical: spacing.md,
     alignItems: 'center',
     position: 'relative',
   },
   tabBtnActive: {},
   tabText: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: '#64748B',
@@ -435,27 +363,27 @@ const styles = StyleSheet.create({
     backgroundColor: '#F8FAFC',
   },
   scrollContent: {
-    paddingHorizontal: 16,
-    paddingTop: 12,
-    paddingBottom: 40,
-    gap: 16,
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.md,
+    paddingBottom: spacing.xxxl,
+    gap: spacing.lg,
   },
 
   // ─── VietinBank Group Section ───────────────────────────────
   dateGroupSection: {
-    gap: 6,
+    gap: spacing.xs,
   },
   dateGroupHeader: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: '#64748B',
-    paddingHorizontal: 4,
-    marginBottom: 4,
+    paddingHorizontal: spacing.xs,
+    marginBottom: spacing.xs,
   },
   groupCardContainer: {
     backgroundColor: '#FFFFFF',
-    borderRadius: 16,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#E2E8F0',
     overflow: 'hidden',
@@ -468,48 +396,48 @@ const styles = StyleSheet.create({
   orderRowTouch: {
     flexDirection: 'row',
     alignItems: 'center',
-    padding: 16,
+    padding: spacing.lg,
     backgroundColor: '#FFFFFF',
   },
   itemDivider: {
     height: 1,
     backgroundColor: '#F1F5F9',
-    marginHorizontal: 16,
+    marginHorizontal: spacing.lg,
   },
 
   // ─── Cột trái ───────────────────────────────────────────────
   leftColumn: {
     flex: 1,
-    paddingRight: 12,
+    paddingRight: spacing.md,
   },
   orderCodeText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: '#0284C7',
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   serviceTitle: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: '#1E293B',
-    lineHeight: 20,
-    marginBottom: 6,
+    lineHeight: typography.caption.lineHeight,
+    marginBottom: spacing.xs,
   },
   metaRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   metaText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: '#64748B',
     flex: 1,
   },
   addressText: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: '#94A3B8',
     flex: 1,
@@ -519,27 +447,27 @@ const styles = StyleSheet.create({
   rightColumn: {
     alignItems: 'flex-end',
     justifyContent: 'center',
-    marginRight: 6,
+    marginRight: spacing.xs,
     minWidth: 95,
   },
   priceAmount: {
-    fontSize: 14.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: '#0F172A',
-    marginBottom: 6,
+    marginBottom: spacing.xs,
     textAlign: 'right',
   },
   statusBadgePill: {
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 10,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
     borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
   },
   statusBadgeText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -584,18 +512,18 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    gap: 12,
+    gap: spacing.md,
   },
   loadingText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
     fontFamily: 'Inter_500Medium',
   },
   emptyContainer: {
-    paddingVertical: 60,
+    paddingVertical: spacing.spacious,
     alignItems: 'center',
-    gap: 10,
-    paddingHorizontal: 20,
+    gap: spacing.sm,
+    paddingHorizontal: spacing.xl,
   },
   emptyIconBox: {
     width: 76,
@@ -604,30 +532,30 @@ const styles = StyleSheet.create({
     backgroundColor: '#F1F5F9',
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   emptyTitle: {
-    fontSize: 16.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: '#1E293B',
   },
   emptySub: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
     textAlign: 'center',
-    lineHeight: 19,
-    marginBottom: 8,
+    lineHeight: typography.caption.lineHeight,
+    marginBottom: spacing.sm,
   },
   createOrderBtn: {
     backgroundColor: '#0284C7',
-    paddingVertical: 12,
-    paddingHorizontal: 24,
-    borderRadius: 12,
-    marginTop: 4,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.section,
+    borderRadius: radius.control,
+    marginTop: spacing.xs,
   },
   createOrderBtnText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: '#FFFFFF',

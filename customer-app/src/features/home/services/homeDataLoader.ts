@@ -2,6 +2,7 @@ import { tokenStorage } from '../../../services/storage/tokenStorage';
 import { catalogService } from '../../../services/api/catalogService';
 import type { CategoryItem, ServiceItem, UserProfile } from '../types/home.types';
 import { MOCK_CATEGORIES, MOCK_POPULAR_SERVICES, MOCK_USER } from '../data/homeFallbackData';
+import { voucherService, toVoucherTicket } from '../../../services/api/voucherService';
 
 export function mapStoredUser(storedUser: any): UserProfile {
   if (!storedUser) return MOCK_USER;
@@ -51,7 +52,7 @@ export function mapPopularServices(backendServices: any[]): ServiceItem[] {
 }
 
 export async function fetchHomeSnapshot() {
-  const [storedUser, backendCats, backendServices] = await Promise.all([
+  const [storedUser, backendCats, backendServices, vouchers] = await Promise.all([
     tokenStorage.getUser().catch(() => null),
     catalogService.getCategories().catch((err) => {
       console.warn('⚠️ [useHomeData] Không lấy được danh mục từ API:', err);
@@ -61,11 +62,13 @@ export async function fetchHomeSnapshot() {
       console.warn('⚠️ [useHomeData] Không lấy được dịch vụ từ API:', err);
       return [];
     }),
+    voucherService.list().catch(() => []),
   ]);
 
   return {
     user: mapStoredUser(storedUser),
     categories: mapCategories(backendCats),
     popularServices: mapPopularServices(backendServices),
+    vouchers: vouchers.map(toVoucherTicket),
   };
 }

@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useMemo, useState } from 'react';
 import { View, Text, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -35,28 +36,28 @@ export default function MyServicesScreen() {
         <WorkerUI.Empty icon={CloudOff} title="Không thể tải dịch vụ" description={s.error} action="Thử lại" onPress={s.reload} />
       ) : (
         <>
-          <View style={{ gap: 4 }}><Text style={{ color: C.ink, fontSize: 22, fontWeight: '700' }}>Chuyên môn của bạn</Text><Text style={{ color: C.muted, fontSize: 13, lineHeight: 20 }}>Quản lý dịch vụ và lựa chọn công việc bạn muốn nhận.</Text></View>
+          <View style={{ gap: spacing.xs }}><Text style={{ color: C.ink, fontSize: typography.title.fontSize, fontWeight: '700' }}>Chuyên môn của bạn</Text><Text style={{ color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight }}>Quản lý dịch vụ và lựa chọn công việc bạn muốn nhận.</Text></View>
           <ServiceOverview summary={s.data.summary} />
-          <View style={{ backgroundColor: C.paper, borderWidth: 1, borderColor: C.line, borderRadius: 18, padding: 12, gap: 12 }}>
+          <View style={{ backgroundColor: C.paper, borderWidth: 1, borderColor: C.line, borderRadius: radius.card, padding: spacing.md, gap: spacing.md }}>
             <ServiceSearchInput value={query} onChange={setQuery} />
             <ChipBar items={SERVICE_FILTERS} value={s.filter} onChange={s.setFilter} idPrefix="my-services-filter" />
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-              <TouchableOpacity accessibilityRole="button" accessibilityState={{ expanded: showCategories }} onPress={() => setShowCategories(!showCategories)} style={{ flexDirection: 'row', gap: 7, alignItems: 'center', minHeight: 44 }}><SlidersHorizontal size={16} color={category !== 'ALL' ? C.green : C.muted} /><Text style={{ color: C.ink, fontSize: 13, fontWeight: '600' }}>{category === 'ALL' ? 'Nhóm dịch vụ' : categories.find(item => item.key === category)?.label || 'Nhóm dịch vụ'}</Text></TouchableOpacity>
-              {filtered ? <TouchableOpacity accessibilityRole="button" onPress={clearFilters} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 4 }}><X size={14} color={C.green} /><Text style={{ color: C.green, fontSize: 13 }}>Xóa bộ lọc</Text></TouchableOpacity> : null}
+              <TouchableOpacity accessibilityRole="button" accessibilityState={{ expanded: showCategories }} onPress={() => setShowCategories(!showCategories)} style={{ flexDirection: 'row', gap: spacing.sm, alignItems: 'center', minHeight: componentSize.touch }}><SlidersHorizontal size={16} color={category !== 'ALL' ? C.green : C.muted} /><Text style={{ color: C.ink, fontSize: typography.caption.fontSize, fontWeight: '600' }}>{category === 'ALL' ? 'Nhóm dịch vụ' : categories.find(item => item.key === category)?.label || 'Nhóm dịch vụ'}</Text></TouchableOpacity>
+              {filtered ? <TouchableOpacity accessibilityRole="button" onPress={clearFilters} style={{ minHeight: componentSize.touch, flexDirection: 'row', alignItems: 'center', gap: spacing.xs }}><X size={14} color={C.green} /><Text style={{ color: C.green, fontSize: typography.caption.fontSize }}>Xóa bộ lọc</Text></TouchableOpacity> : null}
             </View>
             {showCategories ? <ChipBar items={[{ key: 'ALL', label: 'Tất cả nhóm' }, ...categories]} value={category} onChange={setCategory} idPrefix="my-services-category" /> : null}
           </View>
           {s.data.isOnline && !s.data.summary.ACTIVE ? (
-            <View nativeID="my-services-online-warning" accessibilityRole="alert" style={{ padding: 12, borderRadius: 12, backgroundColor: C.warningBg }}>
-              <Text style={{ fontSize: 13, color: C.ink }}>Bạn đang bật nhận đơn nhưng không có dịch vụ nào đang hoạt động nên sẽ không nhận được đơn mới. Kích hoạt lại một dịch vụ hoặc tắt nhận đơn ở Bàn làm việc.</Text>
+            <View nativeID="my-services-online-warning" accessibilityRole="alert" style={{ padding: spacing.md, borderRadius: radius.control, backgroundColor: C.warningBg }}>
+              <Text style={{ fontSize: typography.caption.fontSize, color: C.ink }}>Bạn đang bật nhận đơn nhưng không có dịch vụ nào đang hoạt động nên sẽ không nhận được đơn mới. Kích hoạt lại một dịch vụ hoặc tắt nhận đơn ở Bàn làm việc.</Text>
             </View>
           ) : null}
           {!canRequest ? (
-            <View style={{ padding: 12, borderRadius: 12, backgroundColor: C.warningBg }}>
-              <Text style={{ fontSize: 13, color: C.ink }}>Hồ sơ đối tác chưa được duyệt. Dịch vụ trong hồ sơ được xét duyệt cùng hồ sơ; bạn có thể đăng ký thêm sau khi hồ sơ được duyệt.</Text>
+            <View style={{ padding: spacing.md, borderRadius: radius.control, backgroundColor: C.warningBg }}>
+              <Text style={{ fontSize: typography.caption.fontSize, color: C.ink }}>Hồ sơ đối tác chưa được duyệt. Dịch vụ trong hồ sơ được xét duyệt cùng hồ sơ; bạn có thể đăng ký thêm sau khi hồ sơ được duyệt.</Text>
             </View>
           ) : null}
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}><Text style={{ color: C.ink, fontSize: 16, fontWeight: '700' }}>Danh sách dịch vụ</Text><Text accessibilityLiveRegion="polite" style={{ color: C.muted, fontSize: 12 }}>{items.length} dịch vụ</Text></View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}><Text style={{ color: C.ink, fontSize: typography.body.fontSize, fontWeight: '700' }}>Danh sách dịch vụ</Text><Text accessibilityLiveRegion="polite" style={{ color: C.muted, fontSize: typography.caption.fontSize }}>{items.length} dịch vụ</Text></View>
           {!items.length ? (
             <WorkerUI.Empty icon={Wrench} title={filtered ? "Không tìm thấy dịch vụ" : "Chưa có dịch vụ"} description={filtered ? "Thử từ khóa khác hoặc xóa bộ lọc để xem thêm dịch vụ." : EMPTY_BY_FILTER[s.filter]}
               action={filtered ? 'Xóa bộ lọc' : canRequest ? 'Đăng ký thêm dịch vụ' : undefined} onPress={filtered ? clearFilters : openRegister} />
@@ -68,12 +69,12 @@ export default function MyServicesScreen() {
                 return acc;
               }, {}),
             ).map(([catName, catItems]) => (
-              <View key={catName} style={{ gap: 8 }}>
-                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 2 }}>
-                  <Text style={{ color: C.ink, fontSize: 14, fontWeight: '700' }}>{catName}</Text>
-                  <Text style={{ color: C.muted, fontSize: 12 }}>{catItems.length} dịch vụ</Text>
+              <View key={catName} style={{ gap: spacing.sm }}>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: spacing.none }}>
+                  <Text style={{ color: C.ink, fontSize: typography.caption.fontSize, fontWeight: '700' }}>{catName}</Text>
+                  <Text style={{ color: C.muted, fontSize: typography.caption.fontSize }}>{catItems.length} dịch vụ</Text>
                 </View>
-                <View style={{ backgroundColor: C.paper, borderRadius: 14, borderWidth: 1, borderColor: C.line, overflow: 'hidden' }}>
+                <View style={{ backgroundColor: C.paper, borderRadius: radius.control, borderWidth: 1, borderColor: C.line, overflow: 'hidden' }}>
                   {catItems.map((item, idx) => (
                     <View key={item.id} style={{ borderBottomWidth: idx < catItems.length - 1 ? 1 : 0, borderBottomColor: C.line }}>
                       <RegisteredServiceItem
