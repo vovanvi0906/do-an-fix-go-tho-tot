@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import {
   View,
@@ -489,7 +491,7 @@ export default function EditCustomerProfileScreen() {
                   style={[
                     styles.badgePill,
                     isEmailVerified ? styles.badgeVerified : styles.badgeUnverified,
-                    { marginLeft: 8 },
+                    { marginLeft: spacing.sm },
                   ]}
                 >
                   <Text
@@ -514,7 +516,7 @@ export default function EditCustomerProfileScreen() {
                     <ActivityIndicator size="small" color="#D97706" />
                   ) : (
                     <>
-                      <Ionicons name="shield-checkmark" size={13} color="#D97706" style={{ marginRight: 4 }} />
+                      <Ionicons name="shield-checkmark" size={13} color="#D97706" style={{ marginRight: spacing.xs }} />
                       <Text style={styles.verifyNowBtnText}>Xác thực ngay</Text>
                     </>
                   )}
@@ -538,7 +540,7 @@ export default function EditCustomerProfileScreen() {
               <TouchableOpacity
                 onPress={() => openActionModal('email')}
                 hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
-                style={{ paddingLeft: 8 }}
+                style={{ paddingLeft: spacing.sm }}
               >
                 <Text style={[styles.changeEmailText, { color: colors.primary }]}>
                   {email ? 'Thay đổi' : 'Thêm email'}
@@ -903,20 +905,20 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingVertical: 14,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
     borderBottomWidth: 1,
     borderBottomColor: '#F1F5F9',
   },
   closeBtn: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.card,
     justifyContent: 'center',
     alignItems: 'center',
   },
   headerTitle: {
-    fontSize: 17.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
@@ -926,20 +928,20 @@ const styles = StyleSheet.create({
     width: 40,
   },
   scrollContent: {
-    paddingHorizontal: 20,
-    paddingTop: 28,
-    paddingBottom: 40,
+    paddingHorizontal: spacing.xl,
+    paddingTop: spacing.section,
+    paddingBottom: spacing.xxxl,
     alignItems: 'center',
   },
 
   // ─── Avatar Section ────────────────────────────────────────────────────────
   avatarSection: {
     alignItems: 'center',
-    marginBottom: 32,
+    marginBottom: spacing.xxl,
   },
   avatarWrapper: {
     position: 'relative',
-    marginBottom: 12,
+    marginBottom: spacing.md,
   },
   avatarCircle: {
     width: 104,
@@ -968,7 +970,7 @@ const styles = StyleSheet.create({
     right: 2,
     width: 32,
     height: 32,
-    borderRadius: 16,
+    borderRadius: radius.card,
     backgroundColor: COLORS.primary,
     justifyContent: 'center',
     alignItems: 'center',
@@ -976,11 +978,11 @@ const styles = StyleSheet.create({
     borderColor: COLORS.white,
   },
   uploadTextBtn: {
-    paddingVertical: 4,
-    paddingHorizontal: 12,
+    paddingVertical: spacing.xs,
+    paddingHorizontal: spacing.md,
   },
   uploadText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.primary,
@@ -991,11 +993,11 @@ const styles = StyleSheet.create({
     width: '100%',
     maxWidth: 440,
     backgroundColor: COLORS.white,
-    borderRadius: 20,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: COLORS.borderGray,
-    paddingVertical: 4,
-    paddingHorizontal: 16,
+    paddingVertical: spacing.xs,
+    paddingHorizontal: spacing.lg,
     shadowColor: '#0F172A',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.04,
@@ -1006,21 +1008,21 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingVertical: 15,
+    paddingVertical: spacing.lg,
   },
   fieldLeft: {
     flex: 1,
-    paddingRight: 8,
+    paddingRight: spacing.sm,
   },
   fieldLabel: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
-    marginBottom: 3,
+    marginBottom: spacing.xs,
     includeFontPadding: false,
   },
   fieldValue: {
-    fontSize: 15.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.textDark,
@@ -1029,12 +1031,12 @@ const styles = StyleSheet.create({
   fieldRightWithBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: spacing.sm,
   },
   badgePill: {
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 12,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
   },
   badgeVerified: {
     backgroundColor: COLORS.greenLight,
@@ -1043,7 +1045,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FEF3C7',
   },
   badgeText: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -1068,13 +1070,13 @@ const styles = StyleSheet.create({
     backgroundColor: '#F1F5F9',
   },
   emailFieldContainer: {
-    paddingVertical: 15,
+    paddingVertical: spacing.lg,
   },
   emailHeaderRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 6,
+    marginBottom: spacing.xs,
   },
   emailHeaderLeft: {
     flexDirection: 'row',
@@ -1085,11 +1087,11 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   changeEmailText: {
     color: COLORS.primary,
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -1097,20 +1099,20 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#FEF3C7',
-    paddingHorizontal: 10,
-    paddingVertical: 4.5,
-    borderRadius: 8,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.compact,
     borderWidth: 1,
     borderColor: '#FCD34D',
   },
   verifyNowBtnText: {
     color: '#D97706',
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
   emailValueFullWidth: {
-    fontSize: 15.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.textDark,
@@ -1123,16 +1125,16 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(15, 23, 42, 0.65)',
     justifyContent: 'center',
     alignItems: 'center',
-    paddingHorizontal: 24,
+    paddingHorizontal: spacing.section,
   },
   modalCard: {
     width: '100%',
     maxWidth: 380,
     backgroundColor: COLORS.white,
-    borderRadius: 24,
-    paddingHorizontal: 22,
-    paddingTop: 28,
-    paddingBottom: 18,
+    borderRadius: radius.card,
+    paddingHorizontal: spacing.xl,
+    paddingTop: spacing.section,
+    paddingBottom: spacing.lg,
     alignItems: 'center',
     shadowColor: '#0F172A',
     shadowOffset: { width: 0, height: 10 },
@@ -1146,48 +1148,48 @@ const styles = StyleSheet.create({
     borderRadius: 34,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   modalTitle: {
-    fontSize: 20,
+    fontSize: typography.section.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
-    marginBottom: 6,
+    marginBottom: spacing.xs,
     textAlign: 'center',
   },
   modalDesc: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: COLORS.textSub,
     textAlign: 'center',
-    lineHeight: 20,
-    marginBottom: 20,
-    paddingHorizontal: 6,
+    lineHeight: typography.caption.lineHeight,
+    marginBottom: spacing.xl,
+    paddingHorizontal: spacing.xs,
   },
   modalInfoBox: {
     width: '100%',
     backgroundColor: '#F8FAFC',
-    borderRadius: 16,
-    paddingHorizontal: 16,
-    paddingVertical: 14,
+    borderRadius: radius.card,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
     borderWidth: 1,
     borderColor: '#E2E8F0',
-    marginBottom: 22,
+    marginBottom: spacing.xl,
   },
   modalInfoHeader: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   modalInfoLabel: {
-    fontSize: 12.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: COLORS.textSub,
   },
   modalInfoValue: {
-    fontSize: 15.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: COLORS.textDark,
@@ -1196,10 +1198,10 @@ const styles = StyleSheet.create({
   modalBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 9,
-    paddingVertical: 4.5,
-    borderRadius: 20,
-    gap: 4,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.card,
+    gap: spacing.xs,
   },
   modalBadgeVerified: {
     backgroundColor: COLORS.greenLight,
@@ -1208,7 +1210,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FEF3C7',
   },
   modalBadgeText: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -1220,7 +1222,7 @@ const styles = StyleSheet.create({
   },
   modalActionGroup: {
     width: '100%',
-    gap: 10,
+    gap: spacing.sm,
   },
   modalPrimaryBtn: {
     flexDirection: 'row',
@@ -1228,8 +1230,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: COLORS.primary,
     height: 50,
-    borderRadius: 12,
-    gap: 8,
+    borderRadius: radius.control,
+    gap: spacing.sm,
     shadowColor: COLORS.primary,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.25,
@@ -1238,7 +1240,7 @@ const styles = StyleSheet.create({
   },
   modalPrimaryBtnText: {
     color: COLORS.white,
-    fontSize: 15.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -1248,25 +1250,25 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: COLORS.primaryLight,
     height: 48,
-    borderRadius: 12,
-    gap: 8,
+    borderRadius: radius.control,
+    gap: spacing.sm,
   },
   modalSecondaryBtnText: {
     color: COLORS.primary,
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
   modalCloseBtn: {
     height: 42,
-    borderRadius: 12,
+    borderRadius: radius.control,
     justifyContent: 'center',
     alignItems: 'center',
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   modalCloseBtnText: {
     color: COLORS.textSub,
-    fontSize: 14.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     fontWeight: '500',
   },
@@ -1280,15 +1282,15 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     width: '100%',
-    marginVertical: 18,
-    paddingHorizontal: 4,
+    marginVertical: spacing.lg,
+    paddingHorizontal: spacing.xs,
   },
   otpBox: {
     width: 44,
     height: 52,
-    borderRadius: 12,
+    borderRadius: radius.control,
     backgroundColor: '#F1F5F9',
-    fontSize: 22,
+    fontSize: typography.title.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: COLORS.textDark,
@@ -1296,8 +1298,8 @@ const styles = StyleSheet.create({
     borderColor: '#E2E8F0',
     textAlign: 'center',
     textAlignVertical: 'center',
-    paddingHorizontal: 0,
-    paddingVertical: 0,
+    paddingHorizontal: spacing.none,
+    paddingVertical: spacing.none,
     ...(Platform.OS === 'web'
       ? {
         outlineStyle: 'none',
@@ -1322,20 +1324,20 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 6,
-    marginBottom: 14,
+    gap: spacing.xs,
+    marginBottom: spacing.md,
   },
   errorOtpText: {
     color: COLORS.red,
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
   },
   resendOtpBtn: {
-    paddingVertical: 8,
-    paddingHorizontal: 16,
-    borderRadius: 8,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.lg,
+    borderRadius: radius.compact,
     alignSelf: 'center',
-    marginBottom: 20,
+    marginBottom: spacing.xl,
   },
   resendOtpBtnDisabled: {
     backgroundColor: '#F1F5F9',
@@ -1344,7 +1346,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#EBF5FF',
   },
   resendOtpText: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
   },
   resendOtpTextDisabled: {

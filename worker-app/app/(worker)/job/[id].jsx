@@ -1,4 +1,7 @@
-// sizefile-exception: Existing worker job detail screen; scoped edit updates completion status message.
+import { CancelOrderAction } from '../../../src/features/orders/components/CancelOrderAction';
+import { getOrderStatusDisplay } from '../../../src/utils/orderStatusDisplay';
+import { componentSize, radius, spacing, typography } from '../../../src/theme/tokens';
+// sizefile-exception: Legacy worker job detail; cancellation is extracted into CancelOrderAction.
 import { WorkTimerSection } from '../../../src/features/orders/components/WorkTimerSection';
 import { useAppTheme } from '../../../src/theme';
 import { deleteCaptureFile } from '../../../src/features/face-verification/utils/captureFiles';
@@ -17,7 +20,7 @@ import { useAuth } from '../../../src/features/auth';
 import { useWorkerLocationTracker } from '../../../src/hooks/useWorkerLocationTracker';
 import { suggestCategoryForOrder } from '../../../src/features/support';
 
-const statusLabel = status => ({ IN_PROGRESS: 'Đang thực hiện', ARRIVED: 'Đã đến nơi', MATCHED: 'Đã nhận việc', ASSIGNED: 'Đã phân công', WORKER_EN_ROUTE: 'Đang di chuyển', SEARCHING_WORKER: 'Đang tìm thợ', AWAITING_ACCEPTANCE: 'Chờ khách nghiệm thu', AWAITING_CONFIRMATION: 'Chờ khách xác nhận', AWAITING_PAYMENT: 'Chờ thanh toán', COMPLETED: 'Đã hoàn tất', CANCELLED: 'Đã hủy', DISPUTED: 'Đang xử lý phản hồi' }[status] || status);
+const statusLabel = status => getOrderStatusDisplay(status).label;
 
 export default function WorkerJobDetailScreen() {
   const { colors: C } = useAppTheme();
@@ -33,6 +36,7 @@ export default function WorkerJobDetailScreen() {
   const scope = `${user?.id}:${id}`;
   const owner = useRef(scope); owner.current = scope;
   const draft = useMemo(() => ({ uri: null, url: null, error: '' }), [scope]);
+  const cancellationDraft = useMemo(() => ({ reason: '', open: false, error: '' }), [scope]);
   const mutationLock = useRef(null);
   useEffect(() => {
     setPending(false); setActionError(''); mutationLock.current = null;
@@ -95,6 +99,16 @@ export default function WorkerJobDetailScreen() {
     }
   };
 
+  const cancelJob = async (reason, fee) => {
+    if (mutationLock.current || loading || loadError || !order) throw new Error('Vui lòng chờ thao tác hiện tại hoàn tất.');
+    const operation = {}; mutationLock.current = operation; setPending(true); setActionError('');
+    try { return await orderService.cancelOrder(id, reason, fee); }
+    finally { if (mutationLock.current === operation) { mutationLock.current = null; setPending(false); } }
+  };
+  useEffect(() => {
+    if (jobStatus === 'CANCELLED') stopTracking();
+  }, [jobStatus, stopTracking]);
+
   const imageUrl = order?.images?.find(image => image.type === 'ISSUE')?.url;
   const confidence = order?.aiConfidence;
   const handleStartMoving = async () => {
@@ -116,9 +130,13 @@ export default function WorkerJobDetailScreen() {
         <Text style={styles.orderBadge}>MÃ ĐƠN #{String(id || '').slice(0, 8).toUpperCase()}</Text>
         <Text style={styles.title}>{order?.service?.name || order?.category?.name || 'Đang tải đơn hàng…'}</Text>
         <Text style={styles.price}>{order ? `${Number(order.finalPrice ?? order.estimatedPrice).toLocaleString('vi-VN')} đ` : '—'}</Text>
+        {Number(order.voucherDiscount || 0) > 0 && <View style={{ gap: 4, marginTop: 8 }}>
+          <Text style={{ color: C.ink }}>Khách thanh toán: {Math.max(0, Number(order.finalPrice ?? order.estimatedPrice) - Number(order.voucherDiscount)).toLocaleString('vi-VN')} đ</Text>
+          <Text style={{ color: C.ink }}>FixGo bù voucher {order.voucherCode}: {Math.min(Number(order.finalPrice ?? order.estimatedPrice), Number(order.voucherDiscount)).toLocaleString('vi-VN')} đ vào ví khi khách xác nhận thanh toán.</Text>
+        </View>}
       </View>
 
-      {['IN_PROGRESS', 'AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION', 'AWAITING_PAYMENT', 'COMPLETED', 'PAID'].includes(jobStatus) ? <WorkTimerSection key={scope} order={order} now={now} pending={pending} reload={reload} onFinish={() => changeStage('AWAITING_ACCEPTANCE')} /> : null}
+      {['IN_PROGRESS', 'AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION', 'AWAITING_PAYMENT', 'COMPLETED', 'PAID'].includes(jobStatus) ? <WorkTimerSection key={scope} order={order} now={now} pending={pending} reload={reload} onFinish={() => changeStage('AWAITING_ACCEPTANCE')} onGoHome={() => router.replace('/(worker)/(tabs)')} /> : null}
 
       {jobStatus === 'ARRIVED' ? (
         <ArrivedStepSection id={id} userId={user?.id} pending={pending} isFaceChecked={isFaceChecked}
@@ -186,22 +204,26 @@ export default function WorkerJobDetailScreen() {
       <View style={styles.actionContainer}>
         {['ASSIGNED', 'MATCHED'].includes(jobStatus) && (
           <TouchableOpacity style={styles.btnPrimary} disabled={pending} onPress={handleStartMoving} activeOpacity={0.8}>
-            <Ionicons name="navigate" size={18} color={C.onPrimary} style={{ marginRight: 6 }} />
+            <Ionicons name="navigate" size={18} color={C.onPrimary} style={{ marginRight: spacing.xs }} />
             <Text style={styles.btnText}>BẮT ĐẦU DI CHUYỂN ĐẾN KHÁCH</Text>
           </TouchableOpacity>
         )}
 
         {['WORKER_ARRIVING', 'WORKER_EN_ROUTE'].includes(jobStatus) && (
           <TouchableOpacity style={styles.btnSuccess} disabled={pending} onPress={handleArrived} activeOpacity={0.8}>
-            <Ionicons name="checkmark-circle" size={18} color={C.onPrimary} style={{ marginRight: 6 }} />
+            <Ionicons name="checkmark-circle" size={18} color={C.onPrimary} style={{ marginRight: spacing.xs }} />
             <Text style={styles.btnText}>ĐÃ ĐẾN NƠI</Text>
           </TouchableOpacity>
         )}
 
 
+        {jobStatus === 'CANCELLED' && order.cancellationReason ? <Text style={{ color: C.ink }}>Lý do hủy: {order.cancellationReason}</Text> : null}
+        <CancelOrderAction key={scope} order={order} disabled={pending} draft={cancellationDraft}
+          onCancel={cancelJob} onRefresh={reload} onCancelled={stopTracking} onError={setActionError} />
+
         <TouchableOpacity nativeID="worker-job-support-button" accessibilityRole="button" disabled={pending}
           onPress={() => router.push({ pathname: '/(worker)/support/new', params: { orderId: id, category: suggestCategoryForOrder(jobStatus), source: 'job-detail' } })}
-          style={{ minHeight: 48, borderRadius: 14, borderWidth: 1, borderColor: C.line, flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 6 }}>
+          style={{ minHeight: componentSize.touch, borderRadius: radius.control, borderWidth: 1, borderColor: C.line, flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: spacing.xs }}>
           <Ionicons name="help-buoy-outline" size={18} color={C.green} />
           <Text style={{ color: C.green, fontWeight: '700' }}>Cần hỗ trợ về đơn này</Text>
         </TouchableOpacity>
@@ -212,23 +234,23 @@ export default function WorkerJobDetailScreen() {
 
 const createStyles = (C) => StyleSheet.create({
   container: { flex: 1, backgroundColor: C.bg },
-  content: { padding: 16, paddingBottom: 40 },
-  headerBox: { backgroundColor: C.paper, borderRadius: 16, padding: 16, marginBottom: 12, borderWidth: 1, borderColor: C.line },
-  orderBadge: { fontSize: 12, fontWeight: '700', color: C.info, marginBottom: 4 },
-  title: { fontSize: 18, fontWeight: '700', color: C.ink, marginBottom: 6 },
-  price: { fontSize: 17, fontWeight: '800', color: C.green },
-  aiCard: { backgroundColor: C.infoBg, borderRadius: 16, padding: 14, marginBottom: 12, borderWidth: 1, borderColor: C.line },
-  aiBadge: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 8 },
-  aiBadgeText: { flex: 1, fontSize: 12.5, fontWeight: '700', color: C.info },
-  incidentImg: { width: '100%', height: 160, borderRadius: 10, backgroundColor: '#E2E8F0' },
-  card: { backgroundColor: C.paper, borderRadius: 16, padding: 16, gap: 12, borderWidth: 1, borderColor: C.line, marginBottom: 16 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  label: { fontSize: 13, color: C.muted, width: 90 },
-  val: { flex: 1, fontSize: 13.5, fontWeight: '600', color: C.ink },
-  actionContainer: { gap: 10 },
-  btnFace: { height: 50, borderRadius: 14, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnPrimary: { height: 50, borderRadius: 14, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnSuccess: { height: 50, borderRadius: 14, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnCamera: { height: 50, borderRadius: 14, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  btnText: { color: C.onPrimary, fontSize: 14, fontWeight: '800' },
+  content: { padding: spacing.lg, paddingBottom: spacing.xxxl },
+  headerBox: { backgroundColor: C.paper, borderRadius: radius.card, padding: spacing.lg, marginBottom: spacing.md, borderWidth: 1, borderColor: C.line },
+  orderBadge: { fontSize: typography.caption.fontSize, fontWeight: '700', color: C.info, marginBottom: spacing.xs },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700', color: C.ink, marginBottom: spacing.xs },
+  price: { fontSize: typography.body.fontSize, fontWeight: '700', color: C.green },
+  aiCard: { backgroundColor: C.infoBg, borderRadius: radius.card, padding: spacing.md, marginBottom: spacing.md, borderWidth: 1, borderColor: C.line },
+  aiBadge: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, marginBottom: spacing.sm },
+  aiBadgeText: { flex: 1, fontSize: typography.caption.fontSize, fontWeight: '700', color: C.info },
+  incidentImg: { width: '100%', height: 160, borderRadius: radius.control, backgroundColor: '#E2E8F0' },
+  card: { backgroundColor: C.paper, borderRadius: radius.card, padding: spacing.lg, gap: spacing.md, borderWidth: 1, borderColor: C.line, marginBottom: spacing.lg },
+  row: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  label: { fontSize: typography.caption.fontSize, color: C.muted, width: 90 },
+  val: { flex: 1, fontSize: typography.caption.fontSize, fontWeight: '600', color: C.ink },
+  actionContainer: { gap: spacing.sm },
+  btnFace: { height: 50, borderRadius: radius.control, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnPrimary: { height: 50, borderRadius: radius.control, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnSuccess: { height: 50, borderRadius: radius.control, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnCamera: { height: 50, borderRadius: radius.control, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  btnText: { color: C.onPrimary, fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

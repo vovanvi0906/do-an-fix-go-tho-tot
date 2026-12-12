@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-09T22:12:47.864Z",
+  "baseURL": "http://127.0.0.1:5175",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "zoom": 100,
+      "viewport": 390,
+      "content": 390,
+      "inputFont": "14px",
+      "labelFont": "14px",
+      "buttonHeight": 44,
+      "inputHeight": 40,
+      "focusOutline": "solid",
+      "errors": [],
+      "status": "COMPLETED"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "zoom": 100,
+      "viewport": 768,
+      "content": 768,
+      "inputFont": "14px",
+      "labelFont": "14px",
+      "buttonHeight": 44,
+      "inputHeight": 40,
+      "focusOutline": "solid",
+      "errors": [],
+      "status": "COMPLETED"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "zoom": 100,
+      "viewport": 1280,
+      "content": 1280,
+      "inputFont": "14px",
+      "labelFont": "14px",
+      "buttonHeight": 44,
+      "inputHeight": 40,
+      "focusOutline": "solid",
+      "errors": [],
+      "status": "COMPLETED"
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "zoom": 100,
+      "viewport": 1440,
+      "content": 1440,
+      "inputFont": "14px",
+      "labelFont": "14px",
+      "buttonHeight": 44,
+      "inputHeight": 40,
+      "focusOutline": "solid",
+      "errors": [],
+      "status": "COMPLETED"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "zoom": 100,
+      "viewport": 1920,
+      "content": 1920,
+      "inputFont": "14px",
+      "labelFont": "14px",
+      "buttonHeight": 44,
+      "inputHeight": 40,
+      "focusOutline": "solid",
+      "errors": [],
+      "status": "COMPLETED"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "zoom": 200,
+      "viewport": 1280,
+      "content": 1280,
+      "inputFont": "14px",
+      "labelFont": "14px",
+      "buttonHeight": 88,
+      "inputHeight": 80,
+      "focusOutline": "solid",
+      "errors": [],
+      "status": "COMPLETED"
+    }
+  ],
+  "limitations": [
+    "CSS zoom approximates 200% zoom; browser UI zoom remains NOT_VERIFIED",
+    "No authentication request submitted",
+    "Protected admin routes and data journeys NOT_VERIFIED"
+  ]
+}

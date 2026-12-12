@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { useAppTheme } from '../../../theme';
@@ -21,7 +22,7 @@ export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw, 
       <Text accessibilityRole="header" style={s.title}>{pending ? 'Mẫu đang chờ xác nhận' : 'Đã đăng ký khuôn mặt'}</Text>
       <Text style={s.message}>
         {pending
-          ? status.reviewWindowExpired ? 'Lượt đăng ký đã hết thời gian đối chiếu. Thu hồi và xóa mẫu, sau đó đăng ký lại khi Admin có thể giám sát.' : 'Admin cần đối chiếu người đăng ký với giấy tờ trong lượt đăng ký có giám sát. Mẫu này chưa được dùng để xác thực theo đơn.'
+          ? status.reviewWindowExpired ? 'Lượt đăng ký đã hết thời gian đối chiếu. Thu hồi và xóa mẫu, sau đó đăng ký lại.' : status.reviewEvidenceMissing ? 'Mẫu này chưa có đủ ảnh để duyệt từ xa. Thu hồi và xóa mẫu, sau đó đăng ký lại kèm ảnh giấy tờ có chân dung.' : 'Admin sẽ đối chiếu ảnh khuôn mặt với ảnh giấy tờ đã gửi. Mẫu này chưa được dùng để xác thực theo đơn cho đến khi được duyệt.'
           : usable
           ? 'Mẫu khuôn mặt đã sẵn sàng. Mỗi công việc vẫn cần xác thực riêng khi bạn đã đến nơi.'
           : 'Mẫu đã lưu nhưng hiện chưa dùng được để xác thực:'}
@@ -46,14 +47,14 @@ export function FaceEnrolledCard({ status, busy, backLabel, onBack, onWithdraw, 
 }
 
 const createStyles = (C) => StyleSheet.create({
-  card: { backgroundColor: C.paper, borderRadius: 16, padding: 24, gap: 14, borderWidth: 1, borderColor: C.line },
-  badge: { alignSelf: 'flex-start', backgroundColor: C.mint, color: C.green, fontSize: 12, fontWeight: '700', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
+  card: { backgroundColor: C.paper, borderRadius: radius.card, padding: spacing.section, gap: spacing.md, borderWidth: 1, borderColor: C.line },
+  badge: { alignSelf: 'flex-start', backgroundColor: C.mint, color: C.green, fontSize: typography.caption.fontSize, fontWeight: '700', paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
   badgeWarn: { backgroundColor: C.warningBg, color: C.amber },
-  title: { fontSize: 22, fontWeight: '700', color: C.ink },
-  message: { fontSize: 14, color: C.muted, lineHeight: 20 },
-  blocker: { fontSize: 12, color: C.amber, lineHeight: 18 },
-  primary: { backgroundColor: C.primary, paddingVertical: 15, borderRadius: 14, alignItems: 'center' },
-  primaryText: { color: C.onPrimary, fontSize: 15, fontWeight: '700' },
-  danger: { backgroundColor: C.errorBg, borderColor: C.line, borderWidth: 1, paddingVertical: 13, borderRadius: 12, alignItems: 'center' },
-  dangerText: { color: C.error, fontSize: 14, fontWeight: '700' },
+  title: { fontSize: typography.title.fontSize, fontWeight: '700', color: C.ink },
+  message: { fontSize: typography.caption.fontSize, color: C.muted, lineHeight: typography.caption.lineHeight },
+  blocker: { fontSize: typography.caption.fontSize, color: C.amber, lineHeight: typography.caption.lineHeight },
+  primary: { backgroundColor: C.primary, paddingVertical: spacing.lg, borderRadius: radius.control, alignItems: 'center' },
+  primaryText: { color: C.onPrimary, fontSize: typography.body.fontSize, fontWeight: '700' },
+  danger: { backgroundColor: C.errorBg, borderColor: C.line, borderWidth: 1, paddingVertical: spacing.md, borderRadius: radius.control, alignItems: 'center' },
+  dangerText: { color: C.error, fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../theme/tokens';
 import React, { useEffect, useState } from 'react';
 import { Image, Share, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { Copy, Share2, XCircle } from 'lucide-react-native';
@@ -60,20 +61,20 @@ export function WalletPendingQrBox({ request, onCancel, cancelling }) {
 }
 
 const s = StyleSheet.create({
-  wrap: { gap: 12 },
-  infoCard: { borderRadius: 14, borderWidth: 1, padding: 12, gap: 6 },
-  bankLine: { fontSize: 14, fontWeight: '700' },
-  muted: { fontSize: 12.5, lineHeight: 18 },
-  codeBox: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginTop: 4, padding: 10, borderRadius: 12, borderWidth: 1 },
-  codeMeta: { flex: 1, gap: 2 },
-  codeLabel: { fontSize: 11, fontWeight: '600' },
-  code: { fontSize: 15, fontWeight: '800', letterSpacing: 0.4 },
-  qrOuter: { alignItems: 'center', gap: 6 },
-  qrWrap: { padding: 8, borderRadius: 16, borderWidth: 1, backgroundColor: '#FFFFFF' },
+  wrap: { gap: spacing.md },
+  infoCard: { borderRadius: radius.control, borderWidth: 1, padding: spacing.md, gap: spacing.xs },
+  bankLine: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  muted: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  codeBox: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm, marginTop: spacing.xs, padding: spacing.sm, borderRadius: radius.control, borderWidth: 1 },
+  codeMeta: { flex: 1, gap: spacing.none },
+  codeLabel: { fontSize: typography.caption.fontSize, fontWeight: '600' },
+  code: { fontSize: typography.body.fontSize, fontWeight: '700', letterSpacing: 0.4 },
+  qrOuter: { alignItems: 'center', gap: spacing.xs },
+  qrWrap: { padding: spacing.sm, borderRadius: radius.card, borderWidth: 1, backgroundColor: '#FFFFFF' },
   qr: { width: 176, height: 176 },
-  qrHint: { fontSize: 11.5 },
-  btnRow: { gap: 8 },
-  actionBtn: { minHeight: 42, borderRadius: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingHorizontal: 12 },
-  cancelBtn: { minHeight: 42, borderRadius: 12, borderWidth: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingHorizontal: 12 },
-  actionText: { fontSize: 13, fontWeight: '700' },
+  qrHint: { fontSize: typography.caption.fontSize },
+  btnRow: { gap: spacing.sm },
+  actionBtn: { minHeight: 42, borderRadius: radius.control, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, paddingHorizontal: spacing.md },
+  cancelBtn: { minHeight: 42, borderRadius: radius.control, borderWidth: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, paddingHorizontal: spacing.md },
+  actionText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

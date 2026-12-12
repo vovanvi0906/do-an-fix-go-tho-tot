@@ -8,7 +8,7 @@ describe('Order catalog validation', () => {
   const input = { serviceId: 'srv-1', lat: 10, lng: 106, estimatedPrice: 1 };
   beforeEach(() => {
     service = Object.create(OrdersService.prototype);
-    tx = { order: { create: jest.fn().mockImplementation(async ({ data }) => ({ id: 'order-1', ...data })) },
+    tx = { systemSetting: { findFirst: jest.fn().mockResolvedValue(null) }, order: { create: jest.fn().mockImplementation(async ({ data }) => ({ id: 'order-1', ...data })) },
       orderStatusHistory: { create: jest.fn() }, orderImage: { create: jest.fn() } };
     service.prisma = {
       user: { findUnique: jest.fn().mockResolvedValue({ id: 'user-1', role: 'CUSTOMER', status: 'ACTIVE' }) },

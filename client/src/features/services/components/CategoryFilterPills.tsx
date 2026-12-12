@@ -43,18 +43,18 @@ export const CategoryFilterPills: React.FC<CategoryFilterPillsProps> = ({
           onClick={() => onSelectCategory('ALL')}
           className={`group flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
             isAllSelected
-              ? 'bg-blue-600 border-blue-600 text-white shadow-sm shadow-blue-600/30 font-bold'
-              : 'bg-white dark:bg-[#0b0f19]/70 border-slate-200/90 dark:border-slate-800/90 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:border-slate-300 dark:hover:border-slate-700'
+              ? "bg-brand border-blue-600 text-white shadow-sm shadow-blue-600/30 font-bold"
+              : "bg-surface dark:bg-[#0b0f19]/70 border-border dark:border-border text-text-secondary dark:text-text-secondary hover:text-text dark:hover:text-white hover:border-border dark:hover:border-border"
           }`}
         >
-          <Layers className={`w-3.5 h-3.5 ${isAllSelected ? 'text-white' : 'text-slate-400 group-hover:text-slate-600 dark:group-hover:text-slate-300'}`} />
+          <Layers className={`w-3.5 h-3.5 ${isAllSelected ? 'text-white' : "text-text-muted group-hover:text-text-secondary dark:group-hover:text-text"}`} />
           <span>Tất cả ngành nghề</span>
           {typeof totalServicesCount === 'number' && (
             <span
               className={`px-1.5 py-0.2 rounded-md text-[10px] font-mono font-bold ${
                 isAllSelected
                   ? 'bg-blue-700/80 text-blue-100'
-                  : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
+                  : "bg-disabled-bg dark:bg-surface text-text-secondary dark:text-text-secondary"
               }`}
             >
               {totalServicesCount}
@@ -75,15 +75,15 @@ export const CategoryFilterPills: React.FC<CategoryFilterPillsProps> = ({
               onClick={() => onSelectCategory(cat.id)}
               className={`group flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
                 isSelected
-                  ? 'bg-blue-600 border-blue-600 text-white shadow-sm shadow-blue-600/30 font-bold'
-                  : 'bg-white dark:bg-[#0b0f19]/70 border-slate-200/90 dark:border-slate-800/90 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:border-slate-300 dark:hover:border-slate-700'
+                  ? "bg-brand border-blue-600 text-white shadow-sm shadow-blue-600/30 font-bold"
+                  : "bg-surface dark:bg-[#0b0f19]/70 border-border dark:border-border text-text-secondary dark:text-text-secondary hover:text-text dark:hover:text-white hover:border-border dark:hover:border-border"
               }`}
             >
               <IconComp
                 className={`w-3.5 h-3.5 ${
                   isSelected
                     ? 'text-white'
-                    : 'text-slate-400 group-hover:text-blue-500 dark:group-hover:text-blue-400'
+                    : "text-text-muted group-hover:text-brand dark:group-hover:text-blue-400"
                 }`}
               />
               <span>{cat.name}</span>
@@ -92,7 +92,7 @@ export const CategoryFilterPills: React.FC<CategoryFilterPillsProps> = ({
                   className={`px-1.5 py-0.2 rounded-md text-[10px] font-mono font-bold ${
                     isSelected
                       ? 'bg-blue-700/80 text-blue-100'
-                      : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
+                      : "bg-disabled-bg dark:bg-surface text-text-secondary dark:text-text-secondary"
                   }`}
                 >
                   {servicesCount}

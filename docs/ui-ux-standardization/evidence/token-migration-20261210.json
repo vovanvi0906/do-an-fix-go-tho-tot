@@ -1,0 +1,457 @@
+[
+  {
+    "file": "customer-app/src/features/auth/components/RoleSelectionSheet.jsx",
+    "replacements": 19,
+    "lines": 125
+  },
+  {
+    "file": "customer-app/src/features/auth/components/StepIndicator.jsx",
+    "replacements": 5,
+    "lines": 63
+  },
+  {
+    "file": "customer-app/src/features/booking/components/ArrivalTimePicker.jsx",
+    "replacements": 26,
+    "lines": 104
+  },
+  {
+    "file": "customer-app/src/features/face-verification/components/BiometricOvalFrame.jsx",
+    "replacements": 3,
+    "lines": 94
+  },
+  {
+    "file": "customer-app/src/features/face-verification/components/VerificationResultModal.jsx",
+    "replacements": 15,
+    "lines": 93
+  },
+  {
+    "file": "customer-app/src/features/feedback/components/FeedbackFormCard.jsx",
+    "replacements": 24,
+    "lines": 104
+  },
+  {
+    "file": "customer-app/src/features/feedback/components/FeedbackHistoryCard.jsx",
+    "replacements": 28,
+    "lines": 81
+  },
+  {
+    "file": "customer-app/src/features/feedback/components/HotlineCard.jsx",
+    "replacements": 14,
+    "lines": 49
+  },
+  {
+    "file": "customer-app/src/features/home/components/WorkerServicesModal.tsx",
+    "replacements": 18,
+    "lines": 134
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanFocusStep.tsx",
+    "replacements": 27,
+    "lines": 144
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanHeader.tsx",
+    "replacements": 17,
+    "lines": 133
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanIdleStep.tsx",
+    "replacements": 45,
+    "lines": 145
+  },
+  {
+    "file": "customer-app/src/features/home/components/ai-scan/AiScanScanningStep.tsx",
+    "replacements": 16,
+    "lines": 100
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderAcceptanceCard.jsx",
+    "replacements": 57,
+    "lines": 114
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderFeedbackCard.jsx",
+    "replacements": 32,
+    "lines": 70
+  },
+  {
+    "file": "customer-app/src/features/orders/components/OrderReviewCard.jsx",
+    "replacements": 12,
+    "lines": 65
+  },
+  {
+    "file": "customer-app/src/features/profile/components/LogoutConfirmModal.jsx",
+    "replacements": 14,
+    "lines": 72
+  },
+  {
+    "file": "customer-app/src/features/profile/components/ProfileHeaderHero.jsx",
+    "replacements": 21,
+    "lines": 124
+  },
+  {
+    "file": "customer-app/src/features/profile/components/ProfileMenuSection.jsx",
+    "replacements": 15,
+    "lines": 89
+  },
+  {
+    "file": "customer-app/src/features/profile/components/ProfileStatsStrip.jsx",
+    "replacements": 7,
+    "lines": 47
+  },
+  {
+    "file": "customer-app/src/features/services/components/PriceListAccordion.tsx",
+    "replacements": 22,
+    "lines": 93
+  },
+  {
+    "file": "customer-app/src/features/services/screens/PriceEstimateScreen.tsx",
+    "replacements": 20,
+    "lines": 120
+  },
+  {
+    "file": "customer-app/src/features/settings/components/SettingsHeader.jsx",
+    "replacements": 5,
+    "lines": 49
+  },
+  {
+    "file": "customer-app/src/features/settings/components/SettingsRow.jsx",
+    "replacements": 12,
+    "lines": 67
+  },
+  {
+    "file": "customer-app/src/features/settings/components/SettingsSectionCard.jsx",
+    "replacements": 8,
+    "lines": 48
+  },
+  {
+    "file": "customer-app/src/components/WorkerTrackingMapView.jsx",
+    "replacements": 7,
+    "lines": 88
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/DetectionPreview.jsx",
+    "replacements": 6,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/DiagnosisChoices.jsx",
+    "replacements": 40,
+    "lines": 74
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/ServiceRecommendationSection.jsx",
+    "replacements": 22,
+    "lines": 62
+  },
+  {
+    "file": "customer-app/src/components/diagnosis/TargetCandidateSection.jsx",
+    "replacements": 38,
+    "lines": 95
+  },
+  {
+    "file": "worker-app/src/features/auth/components/StepIndicator.jsx",
+    "replacements": 5,
+    "lines": 66
+  },
+  {
+    "file": "worker-app/src/features/auth/components/WorkerApprovalForm.jsx",
+    "replacements": 7,
+    "lines": 57
+  },
+  {
+    "file": "worker-app/src/features/bank-account/BankNotifications.jsx",
+    "replacements": 3,
+    "lines": 126
+  },
+  {
+    "file": "worker-app/src/features/face-research/ResearchScreen.jsx",
+    "replacements": 8,
+    "lines": 35
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/BiometricOvalFrame.jsx",
+    "replacements": 3,
+    "lines": 99
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/FaceEnrolledCard.jsx",
+    "replacements": 18,
+    "lines": 61
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/FaceIdentityCard.jsx",
+    "replacements": 23,
+    "lines": 141
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/FaceLoginPrompt.jsx",
+    "replacements": 14,
+    "lines": 145
+  },
+  {
+    "file": "worker-app/src/features/face-verification/components/VerificationResultModal.jsx",
+    "replacements": 15,
+    "lines": 96
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ChipBar.jsx",
+    "replacements": 4,
+    "lines": 25
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/RegisteredServiceItem.jsx",
+    "replacements": 24,
+    "lines": 51
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceCheckboxItem.jsx",
+    "replacements": 6,
+    "lines": 33
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceNotifications.jsx",
+    "replacements": 7,
+    "lines": 51
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceObjectSection.jsx",
+    "replacements": 4,
+    "lines": 25
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceOverview.jsx",
+    "replacements": 7,
+    "lines": 25
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceRegistrationSuccessModal.jsx",
+    "replacements": 33,
+    "lines": 129
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceReviewNotificationModal.jsx",
+    "replacements": 35,
+    "lines": 77
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceScreen.jsx",
+    "replacements": 1,
+    "lines": 24
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceSearchInput.jsx",
+    "replacements": 6,
+    "lines": 18
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceSelector.jsx",
+    "replacements": 6,
+    "lines": 34
+  },
+  {
+    "file": "worker-app/src/features/my-services/components/ServiceStatusBadge.jsx",
+    "replacements": 5,
+    "lines": 24
+  },
+  {
+    "file": "worker-app/src/features/orders/components/AfterPhotoCapture.jsx",
+    "replacements": 10,
+    "lines": 124
+  },
+  {
+    "file": "worker-app/src/features/orders/components/ArrivedStepSection.jsx",
+    "replacements": 37,
+    "lines": 122
+  },
+  {
+    "file": "worker-app/src/features/orders/components/BeforePhotoCapture.jsx",
+    "replacements": 10,
+    "lines": 124
+  },
+  {
+    "file": "worker-app/src/features/orders/components/EvidenceCameraModal.jsx",
+    "replacements": 26,
+    "lines": 64
+  },
+  {
+    "file": "worker-app/src/features/orders/components/WorkTimerSection.jsx",
+    "replacements": 35,
+    "lines": 99
+  },
+  {
+    "file": "worker-app/src/features/services/components/PriceListAccordion.tsx",
+    "replacements": 22,
+    "lines": 97
+  },
+  {
+    "file": "worker-app/src/features/services/screens/PriceEstimateScreen.tsx",
+    "replacements": 20,
+    "lines": 104
+  },
+  {
+    "file": "worker-app/src/features/support/components/AttachmentGallery.jsx",
+    "replacements": 6,
+    "lines": 34
+  },
+  {
+    "file": "worker-app/src/features/support/components/AttachmentPicker.jsx",
+    "replacements": 10,
+    "lines": 47
+  },
+  {
+    "file": "worker-app/src/features/support/components/CategorySelector.jsx",
+    "replacements": 6,
+    "lines": 26
+  },
+  {
+    "file": "worker-app/src/features/support/components/EmergencyNotice.jsx",
+    "replacements": 5,
+    "lines": 19
+  },
+  {
+    "file": "worker-app/src/features/support/components/FaqItem.jsx",
+    "replacements": 14,
+    "lines": 38
+  },
+  {
+    "file": "worker-app/src/features/support/components/FaqList.jsx",
+    "replacements": 4,
+    "lines": 30
+  },
+  {
+    "file": "worker-app/src/features/support/components/FormField.jsx",
+    "replacements": 4,
+    "lines": 25
+  },
+  {
+    "file": "worker-app/src/features/support/components/MessageList.jsx",
+    "replacements": 12,
+    "lines": 45
+  },
+  {
+    "file": "worker-app/src/features/support/components/RelatedOrderSelector.jsx",
+    "replacements": 16,
+    "lines": 55
+  },
+  {
+    "file": "worker-app/src/features/support/components/ReplyInput.jsx",
+    "replacements": 9,
+    "lines": 29
+  },
+  {
+    "file": "worker-app/src/features/support/components/ResolutionCard.jsx",
+    "replacements": 8,
+    "lines": 28
+  },
+  {
+    "file": "worker-app/src/features/support/components/StatusBadge.jsx",
+    "replacements": 5,
+    "lines": 19
+  },
+  {
+    "file": "worker-app/src/features/support/components/StatusFilterBar.jsx",
+    "replacements": 3,
+    "lines": 25
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportActionCard.jsx",
+    "replacements": 1,
+    "lines": 18
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportScreen.jsx",
+    "replacements": 7,
+    "lines": 47
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportSearchInput.jsx",
+    "replacements": 6,
+    "lines": 31
+  },
+  {
+    "file": "worker-app/src/features/support/components/SupportTopicGrid.jsx",
+    "replacements": 5,
+    "lines": 33
+  },
+  {
+    "file": "worker-app/src/features/support/components/TechnicalNotice.jsx",
+    "replacements": 5,
+    "lines": 20
+  },
+  {
+    "file": "worker-app/src/features/support/components/TicketCard.jsx",
+    "replacements": 12,
+    "lines": 39
+  },
+  {
+    "file": "worker-app/src/features/support/components/TicketSummaryCard.jsx",
+    "replacements": 15,
+    "lines": 36
+  },
+  {
+    "file": "worker-app/src/features/support/components/UploadProgress.jsx",
+    "replacements": 2,
+    "lines": 19
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletActionForm.jsx",
+    "replacements": 18,
+    "lines": 83
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletActionPresets.jsx",
+    "replacements": 15,
+    "lines": 82
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletBalanceCard.jsx",
+    "replacements": 35,
+    "lines": 105
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletHistorySection.jsx",
+    "replacements": 28,
+    "lines": 113
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletLiveBanner.jsx",
+    "replacements": 16,
+    "lines": 65
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletPendingQrBox.jsx",
+    "replacements": 27,
+    "lines": 81
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletRequestDetailCard.jsx",
+    "replacements": 24,
+    "lines": 95
+  },
+  {
+    "file": "worker-app/src/features/wallet/WalletStatusBanner.jsx",
+    "replacements": 9,
+    "lines": 48
+  },
+  {
+    "file": "worker-app/src/features/wallet/WorkerWalletScreen.jsx",
+    "replacements": 12,
+    "lines": 85
+  },
+  {
+    "file": "worker-app/src/features/workbench/JobDatePicker.jsx",
+    "replacements": 12,
+    "lines": 59
+  },
+  {
+    "file": "worker-app/src/components/WorkerTrackingMapView.jsx",
+    "replacements": 7,
+    "lines": 85
+  },
+  {
+    "file": "worker-app/src/components/diagnosis/DiagnosisChoices.jsx",
+    "replacements": 6,
+    "lines": 53
+  }
+]

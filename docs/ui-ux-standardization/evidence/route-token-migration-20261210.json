@@ -1,0 +1,257 @@
+[
+  {
+    "file": "customer-app/src/features/home/components/CategoryGrid.tsx",
+    "replacements": 21,
+    "lines": 438
+  },
+  {
+    "file": "customer-app/src/features/home/components/HomeHeader.tsx",
+    "replacements": 62,
+    "lines": 631
+  },
+  {
+    "file": "customer-app/src/features/home/components/PopularServicesCarousel.tsx",
+    "replacements": 47,
+    "lines": 336
+  },
+  {
+    "file": "customer-app/src/features/home/components/VoucherTickets.tsx",
+    "replacements": 37,
+    "lines": 306
+  },
+  {
+    "file": "customer-app/src/features/home/components/WorkerFullMapModal.tsx",
+    "replacements": 64,
+    "lines": 722
+  },
+  {
+    "file": "customer-app/src/features/home/components/WorkerMapSection.tsx",
+    "replacements": 76,
+    "lines": 830
+  },
+  {
+    "file": "customer-app/src/features/home/screens/HomeScreen.tsx",
+    "replacements": 20,
+    "lines": 496
+  },
+  {
+    "file": "customer-app/src/features/orders/components/DirectPaymentCard.jsx",
+    "replacements": 26,
+    "lines": 199
+  },
+  {
+    "file": "customer-app/app/(auth)/forgot-password.jsx",
+    "replacements": 52,
+    "lines": 853
+  },
+  {
+    "file": "customer-app/app/(auth)/login-worker.jsx",
+    "replacements": 12,
+    "lines": 93
+  },
+  {
+    "file": "customer-app/app/(auth)/register-customer.jsx",
+    "replacements": 79,
+    "lines": 1250
+  },
+  {
+    "file": "customer-app/app/(auth)/register-worker.jsx",
+    "replacements": 12,
+    "lines": 98
+  },
+  {
+    "file": "customer-app/app/(user)/(tabs)/notifications.jsx",
+    "replacements": 29,
+    "lines": 191
+  },
+  {
+    "file": "customer-app/app/(user)/(tabs)/orders.jsx",
+    "replacements": 51,
+    "lines": 637
+  },
+  {
+    "file": "customer-app/app/(user)/(tabs)/profile.jsx",
+    "replacements": 5,
+    "lines": 91
+  },
+  {
+    "file": "customer-app/app/(user)/booking/address.jsx",
+    "replacements": 4,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/app/(user)/booking/confirm.jsx",
+    "replacements": 4,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/app/(user)/booking/create-booking.jsx",
+    "replacements": 13,
+    "lines": 875
+  },
+  {
+    "file": "customer-app/app/(user)/booking/select-service.jsx",
+    "replacements": 33,
+    "lines": 120
+  },
+  {
+    "file": "customer-app/app/(user)/order/[id].jsx",
+    "replacements": 115,
+    "lines": 985
+  },
+  {
+    "file": "customer-app/app/(user)/profile/edit-field.jsx",
+    "replacements": 53,
+    "lines": 954
+  },
+  {
+    "file": "customer-app/app/(user)/profile/edit.jsx",
+    "replacements": 86,
+    "lines": 1364
+  },
+  {
+    "file": "customer-app/app/(user)/profile/vouchers.jsx",
+    "replacements": 55,
+    "lines": 622
+  },
+  {
+    "file": "customer-app/app/(user)/profile/wallet.jsx",
+    "replacements": 90,
+    "lines": 1008
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/earnings.jsx",
+    "replacements": 4,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/index.jsx",
+    "replacements": 85,
+    "lines": 629
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/jobs.jsx",
+    "replacements": 4,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/notifications.jsx",
+    "replacements": 4,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/app/(worker)/(tabs)/profile.jsx",
+    "replacements": 4,
+    "lines": 35
+  },
+  {
+    "file": "customer-app/app/(worker)/job/[id].jsx",
+    "replacements": 36,
+    "lines": 161
+  },
+  {
+    "file": "customer-app/app/(worker)/verification/face.jsx",
+    "replacements": 17,
+    "lines": 116
+  },
+  {
+    "file": "customer-app/app/common/help.jsx",
+    "replacements": 9,
+    "lines": 76
+  },
+  {
+    "file": "customer-app/app/common/settings.jsx",
+    "replacements": 10,
+    "lines": 120
+  },
+  {
+    "file": "worker-app/src/features/bank-account/BankAccountParts.jsx",
+    "replacements": 36,
+    "lines": 173
+  },
+  {
+    "file": "worker-app/src/features/bank-account/BankAccountScreen.jsx",
+    "replacements": 32,
+    "lines": 608
+  },
+  {
+    "file": "worker-app/app/(auth)/forgot-password.jsx",
+    "replacements": 52,
+    "lines": 862
+  },
+  {
+    "file": "worker-app/app/(auth)/login-worker.jsx",
+    "replacements": 69,
+    "lines": 678
+  },
+  {
+    "file": "worker-app/app/(auth)/register-worker.jsx",
+    "replacements": 99,
+    "lines": 1621
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/earnings.jsx",
+    "replacements": 33,
+    "lines": 157
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/index.jsx",
+    "replacements": 111,
+    "lines": 991
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/jobs.jsx",
+    "replacements": 16,
+    "lines": 189
+  },
+  {
+    "file": "worker-app/app/(worker)/(tabs)/profile.jsx",
+    "replacements": 28,
+    "lines": 229
+  },
+  {
+    "file": "worker-app/app/(worker)/job/[id].jsx",
+    "replacements": 37,
+    "lines": 236
+  },
+  {
+    "file": "worker-app/app/(worker)/profile/edit.jsx",
+    "replacements": 20,
+    "lines": 148
+  },
+  {
+    "file": "worker-app/app/(worker)/services/index.jsx",
+    "replacements": 26,
+    "lines": 124
+  },
+  {
+    "file": "worker-app/app/(worker)/services/register.jsx",
+    "replacements": 4,
+    "lines": 73
+  },
+  {
+    "file": "worker-app/app/(worker)/support/[id].jsx",
+    "replacements": 1,
+    "lines": 44
+  },
+  {
+    "file": "worker-app/app/(worker)/support/index.jsx",
+    "replacements": 3,
+    "lines": 50
+  },
+  {
+    "file": "worker-app/app/(worker)/support/tickets.jsx",
+    "replacements": 1,
+    "lines": 42
+  },
+  {
+    "file": "worker-app/app/common/help.jsx",
+    "replacements": 4,
+    "lines": 38
+  },
+  {
+    "file": "worker-app/app/common/settings.jsx",
+    "replacements": 21,
+    "lines": 96
+  }
+]

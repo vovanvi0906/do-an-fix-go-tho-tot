@@ -1,7 +1,8 @@
+// sizefile-exception: Legacy chart SVG renderer; hardcoded growth removed in favor of real backend metric.
 import React, { useState } from 'react';
 import { TrendingUp, DollarSign, Calendar, BarChart3, LineChart } from 'lucide-react';
 
-export default function RevenueChart({ points = [], totalRevenue = 0, timeRange = 'month' }) {
+export default function RevenueChart({ points = [], totalRevenue = 0, timeRange = 'month', growthPercent = null }) {
   const [chartType, setChartType] = useState('area'); // 'area' | 'bar'
   const [hoveredIndex, setHoveredIndex] = useState(null);
 
@@ -54,14 +55,16 @@ export default function RevenueChart({ points = [], totalRevenue = 0, timeRange 
         <div>
           <div className="flex items-center gap-2">
             <h3 className="text-sm font-bold text-slate-900 dark:text-white tracking-tight">
-              Biến Động Doanh Thu Toàn Nền Tảng
+              Biến Động Hoa Hồng Nền Tảng
             </h3>
-            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-500 border border-emerald-500/30">
-              {totalRevenue > 0 ? (timeRange === 'year' ? '+28.4%' : '+15.8%') : '0%'}
-            </span>
+            {growthPercent !== null && growthPercent !== undefined && (
+              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-500 border border-emerald-500/30">
+                {growthPercent > 0 ? `+${growthPercent}%` : `${growthPercent}%`}
+              </span>
+            )}
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-            Tổng thu trong kỳ:{' '}
+            Tổng hoa hồng trong kỳ:{' '}
             <strong className="text-emerald-600 dark:text-emerald-400 font-mono">
               {formatCurrency(totalRevenue)}
             </strong>
@@ -165,7 +168,7 @@ export default function RevenueChart({ points = [], totalRevenue = 0, timeRange 
                       cy={cy}
                       r={isHovered ? 6 : 3.5}
                       fill="#10b981"
-                      stroke="#0f172a"
+                      stroke="var(--color-surface)"
                       strokeWidth="2"
                     />
                   </g>
@@ -227,19 +230,19 @@ export default function RevenueChart({ points = [], totalRevenue = 0, timeRange 
         {/* Hovered Point Tooltip */}
         {hoveredIndex !== null && points[hoveredIndex] && (
           <div
-            className="absolute top-2 left-1/2 -translate-x-1/2 p-2.5 rounded-xl bg-slate-900/95 border border-slate-700 text-white shadow-xl backdrop-blur-md pointer-events-none flex items-center gap-3 animate-in fade-in duration-150 z-20 text-xs"
+            className="absolute top-2 left-1/2 -translate-x-1/2 p-2.5 rounded-xl bg-surface border border-border text-text shadow-xl backdrop-blur-md pointer-events-none flex items-center gap-3 animate-in fade-in duration-150 z-20 text-xs"
           >
             <div>
-              <span className="text-[10px] text-slate-400 uppercase tracking-wider block">
+              <span className="text-[10px] text-text-muted uppercase tracking-wider block">
                 {points[hoveredIndex].label}
               </span>
-              <span className="font-mono font-bold text-emerald-400">
+              <span className="font-mono font-bold text-success">
                 {formatCurrency(points[hoveredIndex].revenue)}
               </span>
             </div>
-            <div className="border-l border-slate-700 pl-2">
-              <span className="text-[10px] text-slate-400 block">Số đơn</span>
-              <span className="font-mono font-bold text-blue-400">
+            <div className="border-l border-border pl-2">
+              <span className="text-[10px] text-text-muted block">Số đơn</span>
+              <span className="font-mono font-bold text-info">
                 {points[hoveredIndex].orders} đơn
               </span>
             </div>

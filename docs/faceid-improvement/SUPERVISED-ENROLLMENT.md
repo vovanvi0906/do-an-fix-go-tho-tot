@@ -1,5 +1,7 @@
 # Supervised initial enrollment
 
+**Thiết kế trước đây.** Luồng đăng ký mới đã chuyển sang [duyệt từ xa bằng hai ảnh](REMOTE-IDENTITY-REVIEW.md). Các giới hạn 15 phút/giám sát trực tiếp bên dưới mô tả policy cũ; không dùng làm runbook hiện tại.
+
 Theo lựa chọn người dùng: Admin đối chiếu danh tính ban đầu trước khi mẫu được tin cậy, một lần cho mỗi mẫu/version; không duyệt từng đơn, không Daily gate; giữ ARRIVED One-Scan và worker/order-bound one-use proof.
 
 ```text

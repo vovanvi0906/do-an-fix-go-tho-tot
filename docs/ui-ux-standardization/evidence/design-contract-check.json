@@ -1,0 +1,206 @@
+{
+  "checkedAt": "2026-12-09T22:21:48.703Z",
+  "equalLightTokens": 23,
+  "equalDarkTokens": 23,
+  "statuses": {
+    "PENDING_AI": {
+      "label": "Chờ phân tích ảnh",
+      "tone": "neutral"
+    },
+    "AWAITING_CONFIRM": {
+      "label": "Chờ xác nhận",
+      "tone": "warning"
+    },
+    "CREATED": {
+      "label": "Mới tạo",
+      "tone": "neutral"
+    },
+    "SEARCHING": {
+      "label": "Đang tìm thợ",
+      "tone": "info"
+    },
+    "SEARCHING_WORKER": {
+      "label": "Đang tìm thợ",
+      "tone": "info"
+    },
+    "ASSIGNED": {
+      "label": "Đã nhận đơn",
+      "tone": "info"
+    },
+    "MATCHED": {
+      "label": "Đã nhận đơn",
+      "tone": "info"
+    },
+    "WORKER_ARRIVING": {
+      "label": "Thợ đang di chuyển",
+      "tone": "info"
+    },
+    "WORKER_EN_ROUTE": {
+      "label": "Thợ đang di chuyển",
+      "tone": "info"
+    },
+    "ARRIVED": {
+      "label": "Thợ đã đến nơi",
+      "tone": "info"
+    },
+    "IN_PROGRESS": {
+      "label": "Đang thực hiện",
+      "tone": "info"
+    },
+    "AWAITING_CONFIRMATION": {
+      "label": "Chờ nghiệm thu",
+      "tone": "warning"
+    },
+    "AWAITING_ACCEPTANCE": {
+      "label": "Chờ nghiệm thu",
+      "tone": "warning"
+    },
+    "AWAITING_PAYMENT": {
+      "label": "Chờ thanh toán",
+      "tone": "warning"
+    },
+    "DISPUTED": {
+      "label": "Đang xử lý khiếu nại",
+      "tone": "danger"
+    },
+    "COMPLETED": {
+      "label": "Hoàn thành",
+      "tone": "success"
+    },
+    "PAID": {
+      "label": "Hoàn thành",
+      "tone": "success"
+    },
+    "CANCELLED": {
+      "label": "Đã hủy",
+      "tone": "neutral"
+    }
+  },
+  "pairings": [
+    {
+      "mode": "light",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 17.85,
+      "passesNormalText": true
+    },
+    {
+      "mode": "light",
+      "foreground": "textSecondary",
+      "background": "surface",
+      "ratio": 7.58,
+      "passesNormalText": true
+    },
+    {
+      "mode": "light",
+      "foreground": "textMuted",
+      "background": "canvas",
+      "ratio": 4.55,
+      "passesNormalText": true
+    },
+    {
+      "mode": "light",
+      "foreground": "onBrand",
+      "background": "brand",
+      "ratio": 5.17,
+      "passesNormalText": true
+    },
+    {
+      "mode": "light",
+      "foreground": "success",
+      "background": "successBg",
+      "ratio": 4.79,
+      "passesNormalText": true
+    },
+    {
+      "mode": "light",
+      "foreground": "warning",
+      "background": "warningBg",
+      "ratio": 4.84,
+      "passesNormalText": true
+    },
+    {
+      "mode": "light",
+      "foreground": "danger",
+      "background": "dangerBg",
+      "ratio": 4.41,
+      "passesNormalText": false
+    },
+    {
+      "mode": "light",
+      "foreground": "info",
+      "background": "infoBg",
+      "ratio": 5.57,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 14.9,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "textSecondary",
+      "background": "surface",
+      "ratio": 10.99,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "textMuted",
+      "background": "canvas",
+      "ratio": 6.96,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "onBrand",
+      "background": "brand",
+      "ratio": 9.9,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "success",
+      "background": "successBg",
+      "ratio": 9.52,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "warning",
+      "background": "warningBg",
+      "ratio": 9.49,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "danger",
+      "background": "dangerBg",
+      "ratio": 7.91,
+      "passesNormalText": true
+    },
+    {
+      "mode": "dark",
+      "foreground": "info",
+      "background": "infoBg",
+      "ratio": 8.3,
+      "passesNormalText": true
+    }
+  ],
+  "contrastFailures": [
+    {
+      "mode": "light",
+      "foreground": "danger",
+      "background": "dangerBg",
+      "ratio": 4.41,
+      "passesNormalText": false
+    }
+  ],
+  "limitations": [
+    "Token pairings do not prove contrast of all legacy screens, overlays or image backgrounds.",
+    "Disabled controls and native rendering require separate inspection."
+  ]
+}

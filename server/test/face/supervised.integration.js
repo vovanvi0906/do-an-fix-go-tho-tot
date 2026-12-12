@@ -3,12 +3,18 @@
 import { PrismaClient, Prisma } from '@prisma/client';
 import { randomBytes, randomUUID } from 'crypto';
 import { SupervisedFaceCoreService, SUPERVISION_WINDOW_MS } from '../../src/modules/workers/face/supervised-face-core.service';
+import { REMOTE_REVIEW_MS } from '../../src/modules/workers/face/enrollment-evidence-crypto';
 import { FaceCoreService } from '../../src/modules/workers/face/face-core.service';
 import { faceCoreConfig } from '../../src/modules/workers/face/face-core.config';
 import { OrderWorkflowService } from '../../src/modules/orders/order-workflow.service';
 import { WorkersService } from '../../src/modules/workers/workers.service';
 import { FaceCoreController, FaceReviewController } from '../../src/modules/workers/face/face-core.controller';
 import { FaceReadyGuard } from '../../src/modules/workers/face/face-ready.guard';
+import { FaceReviewManagementService } from '../../src/modules/workers/face/face-review-management.service';
+import { FaceReviewManagementController } from '../../src/modules/workers/face/face-review-management.controller';
+import { WorkerNotificationsService } from '../../src/modules/worker-notifications/worker-notifications.service';
+import { WorkerNotificationsController } from '../../src/modules/worker-notifications/worker-notifications.controller';
+import { WorkerNotificationDispatcher } from '../../src/modules/worker-notifications/worker-notification-dispatcher.service';
 import { FaceCoreModule } from '../../src/modules/workers/face/face-core.module';
 
 const url = process.env.FACE_TEST_DATABASE_URL;
@@ -17,7 +23,8 @@ const parsed = new URL(url);
 if (parsed.hostname !== '127.0.0.1' || parsed.pathname !== '/fixgo_face_test' || !parsed.port)
   throw new Error('Disposable DB required');
 const db = new PrismaClient({ datasources: { db: { url } } });
-const photo = 'data:image/jpeg;base64,c3ludGhldGlj';
+const jpeg = Buffer.from([255,216, ...Buffer.from('synthetic-image-only'),255,217]);
+const photo = `data:image/jpeg;base64,${jpeg.toString('base64')}`;
 const vector = Array(128).fill(.125);
 let core, gateway, options, admin, worker, user, order, customer;
 
@@ -30,11 +37,12 @@ function evidence(input, enrollment = false) {
 async function session(purpose, orderId = order.id) {
   return core.createSession(user.id, { purpose, requestKey: randomUUID(), ...(purpose === 'ORDER' ? { orderId } : {}) });
 }
-async function submit(s, capture = photo) { return core.submit(user.id, s.id, { nonce: s.nonce, photo: capture }); }
+async function submit(s, capture = photo) { return core.submit(user.id, s.id, { nonce: s.nonce, photo: capture, ...(s.purpose === 'ENROLLMENT' ? { identityDocument: photo, evidenceConsent: true } : {}) }); }
 async function candidate() { const s = await session('ENROLLMENT'); await submit(s); return s; }
 async function approvalBody() {
   const { request } = await core.adminReviewRequest(admin.id, worker.id);
-  return { requestId: request.id, kind: request.kind, reviewedIdentity: true,
+  await core.adminReviewImages(admin.id, worker.id, request.id);
+  return { requestId: request.id, kind: request.kind, reviewedIdentity: true, reviewedImages: true,
     evidenceReference: 'synthetic:supervision', evidenceDigest: request.evidenceDigest,
     reason: 'synthetic supervised test only', expiresAt: request.expiresAt.toISOString() };
 }
@@ -62,7 +70,7 @@ beforeEach(async () => {
     keys: { k1: randomBytes(32) }, currentKeyId: 'k1', nonceKey: randomBytes(32), timeoutMs: 1000 };
   gateway = { capabilities: jest.fn(async () => ({ identityModelReady: true, modelVersion: 'synthetic-model', padEvaluated: true, padModelVersion: 'synthetic-pad' })),
     enroll: jest.fn(async input => evidence(input, true)), verify: jest.fn(async input => evidence(input)) };
-  core = new SupervisedFaceCoreService(db, gateway, options);
+  core = new SupervisedFaceCoreService(db, gateway, null, options);
   await core.consent(user.id, options.consentVersion);
 });
 
@@ -130,9 +138,9 @@ test('supervision expires for initial capture, not for every subsequent order', 
 });
 test('stale initial capture requires a new supervised enrollment instead of late approval',async()=>{
   await candidate();const body=await approvalBody();
-  jest.spyOn(core,'now').mockResolvedValue(new Date(Date.now()+SUPERVISION_WINDOW_MS+1000));
+  jest.spyOn(core,'now').mockResolvedValue(new Date(Date.now()+REMOTE_REVIEW_MS+1000));
   expect((await core.adminReviewRequest(admin.id,worker.id)).request.canApprove).toBe(false);
-  await expect(core.review(admin.id,worker.id,body)).rejects.toThrow('SUPERVISION_WINDOW_EXPIRED_OR_REVOKED');
+  await expect(core.review(admin.id,worker.id,body)).rejects.toThrow('REMOTE_REVIEW_EVIDENCE_REQUIRED');
   expect(await db.biometricReview.count()).toBe(0);
 });
 test('approval audit failure rolls back review creation and trust attachment atomically',async()=>{
@@ -252,22 +260,312 @@ test('real Nest HTTP binds initial Admin approval, then issues scoped proof with
   const {JwtAuthGuard}=require('../../src/modules/auth/guards/jwt-auth.guard');
   const {RolesGuard}=require('../../src/modules/auth/guards/roles.guard');
   const {Reflector}=require('@nestjs/core');
-  const module=await Test.createTestingModule({controllers:[FaceCoreController,FaceReviewController],providers:[Reflector,RolesGuard,FaceReadyGuard,{provide:FaceCoreService,useValue:core}]})
+  const module=await Test.createTestingModule({controllers:[FaceCoreController,FaceReviewController,FaceReviewManagementController,WorkerNotificationsController],providers:[Reflector,RolesGuard,FaceReadyGuard,{provide:FaceCoreService,useValue:core},{provide:FaceReviewManagementService,useValue:new FaceReviewManagementService(db,core)},{provide:WorkerNotificationsService,useValue:new WorkerNotificationsService(db)}]})
     .overrideGuard(JwtAuthGuard).useValue({canActivate:async ctx=>{const req=ctx.switchToHttp().getRequest();const actor=await db.user.findUnique({where:{id:req.headers['x-test-user']||''}});if(!actor||actor.status!=='ACTIVE')return false;req.user={userId:actor.id,role:actor.role};return true;}}).compile();
   const app=module.createNestApplication();await app.init();const http=request(app.getHttpServer());
   try {
     const enrollSession=await http.post('/workers/me/face/sessions').set('x-test-user',user.id).send({purpose:'ENROLLMENT',requestKey:randomUUID()});
     expect(enrollSession.status).toBe(201);
-    const capture=await http.post(`/workers/me/face/sessions/${enrollSession.body.data.id}/capture`).set('x-test-user',user.id).field('nonce',enrollSession.body.data.nonce).attach('image',Buffer.from('synthetic supervised gateway seam'),{filename:'synthetic.jpg',contentType:'image/jpeg'});
+    const capture=await http.post(`/workers/me/face/sessions/${enrollSession.body.data.id}/capture`).set('x-test-user',user.id).field('nonce',enrollSession.body.data.nonce).field('evidenceConsent','true').attach('identityDocument',jpeg,{filename:'document.jpg',contentType:'image/jpeg'}).attach('image',jpeg,{filename:'synthetic.jpg',contentType:'image/jpeg'});
     expect(capture.status).toBe(201);expect(capture.body.data).toMatchObject({enrolled:true,pendingIdentityReview:true,trusted:false,verified:false});
     const pending=await http.get('/workers/me/face/capabilities').set('x-test-user',user.id);
     expect(pending.body.data.enrollmentStatus).toBe('PENDING_IDENTITY_REVIEW');
     const body=await approvalBody();
+    const mediaUrl=`/admin/workers/${worker.id}/face/review-request/${body.requestId}/images`;
+    expect((await http.get(mediaUrl).set('x-test-user',user.id)).status).toBe(403);
+    const media=await http.get(mediaUrl).set('x-test-user',admin.id);
+    expect(media.status).toBe(200); expect(media.headers['cache-control']).toContain('no-store');
+    expect(media.body.data).toMatchObject({requestId:body.requestId,identityDocument:photo});
     expect((await http.post(`/admin/workers/${worker.id}/face/identity-reviews`).set('x-test-user',user.id).send(body)).status).toBe(403);
     expect((await http.post(`/admin/workers/${worker.id}/face/identity-reviews`).set('x-test-user',admin.id).send(body)).status).toBe(201);
     const s=await http.post('/workers/me/face/sessions').set('x-test-user',user.id).send({purpose:'ORDER',orderId:order.id,requestKey:randomUUID()});expect(s.status).toBe(201);
     const response=await http.post(`/workers/me/face/sessions/${s.body.data.id}/capture`).set('x-test-user',user.id).field('nonce',s.body.data.nonce).attach('image',Buffer.from('synthetic gateway seam'),{filename:'synthetic.jpg',contentType:'image/jpeg'});
     expect(response.status).toBe(201);expect(response.body.data.verified).toBe(true);
     expect(await db.biometricReview.count()).toBe(1);
+    const managed=await http.get('/admin/face-reviews?status=VERIFIED').set('x-test-user',admin.id);
+    expect(managed.status).toBe(200);expect(managed.body.data.stats.VERIFIED).toBe(1);
+    expect((await http.get('/admin/face-reviews?status=INVALID').set('x-test-user',admin.id)).status).toBe(400);
+    expect((await http.get('/admin/face-reviews?page=0').set('x-test-user',admin.id)).status).toBe(400);
+    expect((await http.get('/admin/face-reviews').set('x-test-user',user.id)).status).toBe(403);
+    const detail=await http.get(`/admin/face-reviews/${worker.id}`).set('x-test-user',admin.id);
+    expect(detail.body.data.worker.status).toBe('VERIFIED');
+    const inbox=await http.get('/workers/me/notifications').set('x-test-user',user.id);
+    expect(inbox.status).toBe(200);expect(inbox.body.data.items.some(n=>n.type==='FACE_INITIAL_IDENTITY_APPROVED')).toBe(true);
+    expect((await http.get('/workers/me/notifications?workerId=other').set('x-test-user',user.id)).status).toBe(400);
+    expect((await http.get('/workers/me/notifications').set('x-test-user',admin.id)).status).toBe(403);
+    expect((await http.patch('/workers/me/notifications/read-all').set('x-test-user',user.id)).body.data.unreadCount).toBe(0);
   } finally {await app.close();}
+});
+
+test('remote review retains exact encrypted images and requires the reviewing admin to view them', async () => {
+  const s = await candidate();
+  const record = await db.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } });
+  expect(record.encrypted.ciphertext).toBeDefined();
+  expect(JSON.stringify(record.encrypted)).not.toContain(photo);
+  const { request } = await core.adminReviewRequest(admin.id, worker.id);
+  expect(request).toMatchObject({ reviewMethod: 'REMOTE_IMAGES', evidenceAvailable: true, canApprove: true });
+  const body = { requestId: request.id, kind: request.kind, reviewedIdentity: true, reviewedImages: true, evidenceDigest: request.evidenceDigest, reason: 'Synthetic comparison', expiresAt: request.expiresAt.toISOString() };
+  await expect(core.review(admin.id, worker.id, body)).rejects.toThrow('REVIEW_IMAGES_NOT_VIEWED');
+  await expect(core.adminReviewImages(user.id, worker.id, s.id)).rejects.toThrow('ACTIVE_ADMIN_REQUIRED');
+  await expect(core.adminReviewImages(admin.id, worker.id, randomUUID())).rejects.toThrow('PENDING_ENROLLMENT_REQUIRED');
+  expect(await core.adminReviewImages(admin.id, worker.id, s.id)).toMatchObject({ requestId: s.id, selfie: photo, identityDocument: photo });
+  await core.review(admin.id, worker.id, body);
+  expect((await db.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } })).encrypted).toBeNull();
+  expect((await db.biometricTemplate.findFirst()).encrypted).not.toBeNull();
+  await expect(core.adminReviewImages(admin.id, worker.id, s.id)).rejects.toThrow('PENDING_ENROLLMENT_REQUIRED');
+});
+
+test('missing explicit image consent or document never reaches inference or stores a template', async () => {
+  const s = await session('ENROLLMENT');
+  await expect(core.submit(user.id, s.id, { nonce: s.nonce, photo })).rejects.toThrow('REMOTE_EVIDENCE_CONSENT_REQUIRED');
+  await expect(core.submit(user.id, s.id, { nonce: s.nonce, photo, evidenceConsent: true })).rejects.toThrow('IDENTITY_DOCUMENT_AND_SELFIE_REQUIRED');
+  expect(gateway.enroll).not.toHaveBeenCalled();
+  expect(await db.biometricEnrollmentEvidence.count()).toBe(0);
+  expect(await db.biometricTemplate.count()).toBe(0);
+});
+
+test('changed document on transport retry is rejected and source images cannot be rebound in SQL', async () => {
+  const s = await candidate();
+  const changed = `data:image/jpeg;base64,${Buffer.from([255,216,...Buffer.from('another-document'),255,217]).toString('base64')}`;
+  await expect(core.submit(user.id, s.id, { nonce: s.nonce, photo, identityDocument: changed, evidenceConsent: true })).rejects.toThrow('REPLAY_PAYLOAD_CHANGED');
+  await expect(db.biometricEnrollmentEvidence.update({ where: { sessionId: s.id }, data: { documentDigest: 'b'.repeat(64) } })).rejects.toThrow('ENROLLMENT_EVIDENCE_IMMUTABLE');
+  await core.withdraw(user.id);
+  expect((await db.biometricEnrollmentEvidence.findUnique({ where: { sessionId: s.id } })).encrypted).toBeNull();
+});
+
+test('expired remote images are unavailable and approval cannot revive them', async () => {
+  await candidate(); const body = await approvalBody();
+  const realNow = core.now.bind(core);
+  core.now = async tx => new Date(+(await realNow(tx)) + 25 * 60 * 60 * 1000);
+  await expect(core.adminReviewImages(admin.id, worker.id, body.requestId)).rejects.toThrow('REMOTE_REVIEW_EVIDENCE_UNAVAILABLE');
+  await expect(core.review(admin.id, worker.id, body)).rejects.toThrow('REMOTE_REVIEW_EVIDENCE_REQUIRED');
+  expect((await db.biometricTemplate.findFirst()).reviewId).toBeNull();
+  await core.purgeExpiredEvidence();
+  expect((await db.biometricEnrollmentEvidence.findFirst()).encrypted).toBeNull();
+});
+
+test('review changes are emitted only after successful mutations, never after rollback', async () => {
+  const changed = jest.fn(); core.events = { changed };
+  await candidate(); expect(changed).toHaveBeenLastCalledWith(worker.id, 'SUBMITTED');
+  const body = await approvalBody(); changed.mockClear();
+  const audit = jest.spyOn(core, 'audit').mockRejectedValue(new Error('synthetic audit rollback'));
+  await expect(core.review(admin.id, worker.id, body)).rejects.toThrow('synthetic audit rollback');
+  expect(changed).not.toHaveBeenCalled(); expect((await db.biometricTemplate.findFirst()).reviewId).toBeNull();
+  audit.mockRestore();
+  await core.review(admin.id, worker.id, body); expect(changed).toHaveBeenLastCalledWith(worker.id, 'APPROVED');
+  await core.withdraw(user.id); expect(changed).toHaveBeenLastCalledWith(worker.id, 'WITHDRAWN');
+});
+
+test('two authenticated admin windows receive real Socket.IO events; worker cannot subscribe', async () => {
+  const { Test } = require('@nestjs/testing');
+  const { JwtService } = require('@nestjs/jwt');
+  const { io } = require('socket.io-client');
+  const { FaceReviewGateway } = require('../../src/modules/workers/face/face-review.gateway');
+  const { PrismaService } = require('../../src/infrastructure/database/prisma.service');
+  const { RedisService } = require('../../src/infrastructure/redis/redis.service');
+  const subscriber = { subscribe: async () => {}, on: () => {}, quit: async () => {} };
+  const module = await Test.createTestingModule({ providers: [FaceReviewGateway,
+    { provide: PrismaService, useValue: db }, { provide: RedisService, useValue: { getClient: () => ({ duplicate: () => subscriber, publish: async () => 1 }) } },
+  ] }).compile();
+  const app = module.createNestApplication(); const clients = [];
+  const once = (socket, event) => new Promise((resolve, reject) => {
+    const timer = setTimeout(() => { socket.off(event, handler); reject(new Error(`Missing ${event}`)); }, 3000);
+    const handler = data => { clearTimeout(timer); resolve(data); };
+    socket.once(event, handler);
+  });
+  try {
+    await app.listen(0, '127.0.0.1'); core.events = module.get(FaceReviewGateway);
+    const url = `http://127.0.0.1:${app.getHttpServer().address().port}/face-reviews`;
+    const jwt = new JwtService({ secret: process.env.JWT_SECRET || 'super-secret' });
+    const connect = id => {
+      const socket = io(url, { auth: { token: jwt.sign({ sub: id }, { expiresIn: '1h' }) }, transports: ['websocket'], reconnection: false, autoConnect: false });
+      clients.push(socket); return socket;
+    };
+    const a = connect(admin.id), b = connect(admin.id), forbidden = connect(user.id);
+    const ready = [once(a, 'connect'), once(b, 'connect'), once(forbidden, 'connect_error')];
+    clients.forEach(socket => socket.connect()); await Promise.all(ready);
+    expect(forbidden.connected).toBe(false);
+    const first = [once(a, 'face-review:changed'), once(b, 'face-review:changed')];
+    await candidate();
+    for (const event of await Promise.all(first)) {
+      expect(event).toMatchObject({ workerId: worker.id, action: 'SUBMITTED' });
+      expect(Object.keys(event).sort()).toEqual(['action', 'at', 'eventId', 'workerId']);
+    }
+    const approved = [once(a, 'face-review:changed'), once(b, 'face-review:changed')];
+    await approve();
+    expect((await Promise.all(approved)).every(event => event.action === 'APPROVED')).toBe(true);
+    expect((await db.biometricTemplate.findFirst()).reviewId).not.toBeNull();
+  } finally { clients.forEach(socket => socket.disconnect()); await app.close(); core.events = null; }
+});
+
+test('management keeps approved identities visible after evidence deletion, with reviewer and decision history', async () => {
+  await trusted();
+  const service = new FaceReviewManagementService(db, core);
+  const list = await service.list(admin.id, { status: 'VERIFIED', page: 1, limit: 10 });
+  expect(list.stats).toMatchObject({ ALL: 1, VERIFIED: 1, PENDING: 0 });
+  expect(list.data[0]).toMatchObject({ id: worker.id, status: 'VERIFIED', templateVersion: 1, reviewedBy: { id: admin.id } });
+  const detail = await service.detail(admin.id, worker.id);
+  expect(detail.worker.status).toBe('VERIFIED');
+  expect(detail.history.map(item => item.action)).toContain('INITIAL_IDENTITY_APPROVED');
+  expect(detail.history.find(item => item.action === 'INITIAL_IDENTITY_APPROVED').reason).toBe('synthetic supervised test only');
+  expect((await db.biometricEnrollmentEvidence.findFirst()).encrypted).toBeNull();
+  expect(JSON.stringify({ list, detail })).not.toMatch(/"(encrypted|ciphertext|captureDigest|documentDigest|evidenceReference|idCardNumber)"/);
+  await expect(service.list(user.id)).rejects.toThrow('ACTIVE_ADMIN_REQUIRED');
+});
+
+test('management distinguishes rejection, withdrawal and new submissions, preserving the rejection reason', async () => {
+  const s = await candidate(), service = new FaceReviewManagementService(db, core);
+  await core.rejectReviewRequest(admin.id, worker.id, { requestId: s.id, reason: 'Synthetic: document glare' });
+  expect((await service.detail(admin.id, worker.id)).worker).toMatchObject({ status: 'REJECTED', reason: 'Synthetic: document glare' });
+  await candidate();
+  expect((await service.detail(admin.id, worker.id)).worker).toMatchObject({ status: 'PENDING', templateVersion: 2 });
+  await approve(); await core.withdraw(user.id);
+  const detail = await service.detail(admin.id, worker.id);
+  expect(detail.worker.status).toBe('WITHDRAWN');
+  expect(detail.history.map(item => item.action)).toEqual(expect.arrayContaining(['INITIAL_IDENTITY_REJECTED', 'INITIAL_IDENTITY_APPROVED', 'WITHDRAW_AND_DELETE']));
+});
+
+test('management filters globally before pagination and keeps total counts independent of search', async () => {
+  await candidate();
+  await db.user.create({ data: { role: 'WORKER', workerProfile: { create: { approvalStatus: 'APPROVED', fullName: 'Another partner' } } } });
+  const service = new FaceReviewManagementService(db, core);
+  const first = await service.list(admin.id, { status: 'ALL', page: 1, limit: 1 });
+  expect(first.data[0].status).toBe('PENDING');
+  expect(first.pagination).toMatchObject({ total: 2, totalPages: 2 });
+  const searched = await service.list(admin.id, { status: 'ALL', search: 'Another', page: 1, limit: 10 });
+  expect(searched.data).toHaveLength(1); expect(searched.data[0].status).toBe('NOT_ENROLLED');
+  expect(searched.stats).toMatchObject({ ALL: 2, PENDING: 1, NOT_ENROLLED: 1 });
+  jest.spyOn(core, 'now').mockResolvedValue(new Date(Date.now() + REMOTE_REVIEW_MS + 1000));
+  const expired = await service.list(admin.id, { status: 'NEEDS_ACTION' });
+  expect(expired.data).toHaveLength(1); expect(expired.stats.PENDING).toBe(0);
+});
+
+test('worker inbox records each order event, deduplicates retries and rolls back with the source transaction', async () => {
+  const service = new WorkerNotificationsService(db);
+  const history = await db.orderStatusHistory.create({ data: { orderId: order.id, status: 'COMPLETED', changedBy: customer.id } });
+  expect((await service.list(user.id)).items.some(item => item.type === 'ORDER_COMPLETED')).toBe(true);
+  await db.$executeRaw`SELECT worker_inbox_order(h) FROM order_status_histories h WHERE id=${history.id}`;
+  expect(await db.workerNotification.count({ where: { eventKey: `order-history:${history.id}` } })).toBe(1);
+  const before = await db.workerNotification.count();
+  await expect(db.$transaction(async tx => {
+    await tx.orderStatusHistory.create({ data: { orderId: order.id, status: 'CANCELLED', note: 'Synthetic cancellation' } });
+    throw new Error('rollback source');
+  })).rejects.toThrow('rollback source');
+  expect(await db.workerNotification.count()).toBe(before);
+});
+
+test('profile approval/rejection and FaceID outcomes reach the worker inbox with actual reasons', async () => {
+  await db.workerProfile.update({ where: { id: worker.id }, data: { approvalStatus: 'PENDING' } });
+  await db.workerProfile.update({ where: { id: worker.id }, data: { approvalStatus: 'REJECTED', approvalRejectionReason: 'Synthetic: missing qualification' } });
+  const rejection = await db.workerNotification.findFirst({ where: { workerId: worker.id, type: 'PROFILE_REJECTED' } });
+  expect(rejection.body).toBe('Synthetic: missing qualification');
+  await db.workerProfile.update({ where: { id: worker.id }, data: { approvalStatus: 'APPROVED', approvalRejectionReason: null } });
+  await db.workerProfile.update({ where: { id: worker.id }, data: { approvalStatus: 'APPROVED' } });
+  expect(await db.workerNotification.count({ where: { type: 'PROFILE_APPROVED' } })).toBe(1);
+  const s = await candidate();
+  await core.rejectReviewRequest(admin.id, worker.id, { requestId: s.id, reason: 'Synthetic: wrong document' });
+  expect((await db.workerNotification.findFirst({ where: { type: 'FACE_INITIAL_IDENTITY_REJECTED' } })).body).toContain('Synthetic: wrong document');
+});
+
+test('worker inbox contains service, masked bank and real wallet events without merging unrelated filters', async () => {
+  const svc = await db.service.create({ data: { categoryId: order.categoryId, name: 'Synthetic plumbing', basePrice: 100000 } });
+  await db.workerServiceAudit.create({ data: { workerId: worker.id, serviceId: svc.id, action: 'APPROVED', actorId: admin.id } });
+  const bank = await db.bank.create({ data: { code: `synthetic-${randomUUID().slice(0,8)}`, name: 'Synthetic bank' } });
+  const account = await db.workerBankAccount.create({ data: { workerId: worker.id } });
+  const version = await db.workerBankAccountVersion.create({ data: { bankAccountId: account.id, version: 1, bankId: bank.id, bankCode: bank.code, bankName: bank.name,
+    encryptedAccountNumber: 'synthetic-encrypted-only', lastFour: '1234', holderName: 'SYNTHETIC WORKER', workerNameAtSubmission: 'Synthetic', clientRequestId: randomUUID(), requestHash: 'a'.repeat(64) } });
+  await db.bankAccountAudit.create({ data: { versionId: version.id, actorId: user.id, action: 'SUBMITTED' } });
+  const wallet = await db.workerWallet.create({ data: { workerId: worker.id, balance: 500000 } });
+  await db.walletTransaction.create({ data: { walletId: wallet.id, type: 'DEPOSIT', amount: 500000, idempotencyKey: 'test-deposit' } });
+  const service = new WorkerNotificationsService(db);
+  const accountInbox = await service.list(user.id, { category: 'ACCOUNT' });
+  expect(accountInbox.items.map(item => item.type)).toEqual(expect.arrayContaining(['SERVICE_APPROVED', 'BANK_SUBMITTED']));
+  expect(accountInbox.items.every(item => item.category === 'ACCOUNT')).toBe(true);
+  expect(accountInbox.items.find(item => item.type === 'BANK_SUBMITTED').body).toContain('1234');
+  expect(JSON.stringify(accountInbox)).not.toContain('synthetic-encrypted-only');
+  const incomeInbox = await service.list(user.id, { category: 'EARNING' });
+  expect(incomeInbox.items).toHaveLength(1); expect(incomeInbox.items[0].body).toContain('+500000');
+});
+
+test('read status persists, read-all is scoped to the owner, and IDs cannot read another worker inbox', async () => {
+  const other = await db.user.create({ data: { role: 'WORKER', workerProfile: { create: { approvalStatus: 'APPROVED' } } }, include: { workerProfile: true } });
+  const message = await db.workerNotification.create({ data: { workerId: other.workerProfile.id, eventKey: 'private', category: 'ACCOUNT', type: 'TEST', title: 'Private message', body: 'Other owner', target: 'PROFILE' } });
+  const service = new WorkerNotificationsService(db);
+  await expect(service.read(user.id, message.id)).rejects.toThrow('NOTIFICATION_NOT_FOUND');
+  await expect(service.list(admin.id)).rejects.toThrow('ACTIVE_WORKER_REQUIRED');
+  const own = (await service.list(user.id)).items[0];
+  const read = await service.read(user.id, own.id); expect(read.readAt).not.toBeNull();
+  expect((await service.read(user.id, own.id)).readAt).toEqual(read.readAt);
+  expect((await service.readAll(user.id)).unreadCount).toBe(0);
+  expect((await service.unread(other.id)).unreadCount).toBe(1);
+  await expect(db.workerNotification.update({ where: { id: message.id }, data: { workerId: worker.id } })).rejects.toThrow('WORKER_NOTIFICATION_IMMUTABLE');
+});
+
+test('durable notification outbox retries failed delivery and clears only after publish succeeds', async () => {
+  const publish = jest.fn().mockRejectedValueOnce(new Error('redis offline'));
+  const dispatcher = new WorkerNotificationDispatcher(db, { getClient: () => ({ publish }) });
+  await dispatcher.dispatch();
+  expect(await db.workerNotification.count({ where: { broadcastAt: null } })).toBeGreaterThan(0);
+  publish.mockResolvedValue(1); await dispatcher.dispatch();
+  expect(await db.workerNotification.count({ where: { broadcastAt: null } })).toBe(0);
+  expect(publish).toHaveBeenCalledWith('worker:notifications:changed', JSON.stringify({ workerId: worker.id, profileChanged: false }));
+});
+
+test('eligible new-order offers persist once per worker and point to live available jobs', async () => {
+  const { persistWorkerOfferNotifications } = require('../../src/modules/worker-notifications/worker-offer-notifications');
+  const offered = await db.order.create({ data: { customerId: customer.id, categoryId: order.categoryId, status: 'SEARCHING_WORKER', addressText: 'Synthetic', lat: 10, lng: 106, estimatedPrice: 100000 } });
+  for (let i = 0; i < 2; i++) await persistWorkerOfferNotifications(db, [{ workerId: worker.id }], { id: offered.id });
+  const offers = await db.workerNotification.findMany({ where: { type: 'NEW_ORDER' } });
+  expect(offers).toHaveLength(1); expect(offers[0].target).toBe('AVAILABLE_JOBS');
+  await db.order.update({ where: { id: offered.id }, data: { status: 'MATCHED', workerId: worker.id } });
+  await persistWorkerOfferNotifications(db, [{ workerId: worker.id }], { id: offered.id });
+  expect(await db.workerNotification.count({ where: { type: 'NEW_ORDER' } })).toBe(1);
+});
+
+test('wallet rejection and support staff replies reach their worker, without copying private attachment data', async () => {
+  const request = await db.workerWalletRequest.create({ data: { workerId: worker.id, kind: 'TOPUP', amount: 100000, clientRequestId: randomUUID(), requestHash: 'a'.repeat(64), transferCode: randomUUID() } });
+  await db.workerWalletRequest.update({ where: { id: request.id }, data: { status: 'REJECTED', reviewedAt: new Date(), reviewNote: 'Synthetic: transfer not found' } });
+  const ticket = await db.supportTicket.create({ data: { ticketCode: `S-${randomUUID().slice(0,8)}`, requesterId: user.id, requesterRole: 'WORKER', category: 'TECHNICAL', subject: 'Synthetic support', description: 'Synthetic test only', clientRequestId: randomUUID() } });
+  await db.supportMessage.create({ data: { ticketId: ticket.id, senderId: admin.id, senderRole: 'ADMIN', body: 'Private staff reply', clientRequestId: randomUUID() } });
+  await db.supportTicketHistory.create({ data: { ticketId: ticket.id, action: 'STATUS_CHANGED', actorId: admin.id, fromStatus: 'OPEN', toStatus: 'IN_PROGRESS' } });
+  const inbox = await new WorkerNotificationsService(db).list(user.id);
+  expect(inbox.items.map(item => item.type)).toEqual(expect.arrayContaining(['WALLET_REQUEST_REJECTED', 'SUPPORT_REPLY', 'SUPPORT_STATUS']));
+  expect(inbox.items.find(item => item.type === 'WALLET_REQUEST_REJECTED').body).toContain('transfer not found');
+  expect(inbox.items.find(item => item.type === 'SUPPORT_REPLY').targetId).toBe(ticket.id);
+  expect(JSON.stringify(inbox)).not.toContain('Private staff reply');
+});
+
+test('notification dispatcher reaches only the authenticated worker room on real sockets', async () => {
+  const { Test } = require('@nestjs/testing'), { JwtService } = require('@nestjs/jwt'), { io } = require('socket.io-client');
+  const { OrderGateway } = require('../../src/modules/orders/orders.gateway');
+  const { PrismaService } = require('../../src/infrastructure/database/prisma.service');
+  const { RedisService } = require('../../src/infrastructure/redis/redis.service');
+  const callbacks = []; const subscriber = { subscribe: () => {}, on: (event, callback) => { if (event === 'message') callbacks.push(callback); } };
+  const redis = { getClient: () => ({ duplicate: () => subscriber, publish: async (channel, message) => { callbacks.forEach(callback => callback(channel, message)); return 1; } }) };
+  const module = await Test.createTestingModule({ providers: [OrderGateway, { provide: PrismaService, useValue: db }, { provide: RedisService, useValue: redis }] }).compile();
+  const app = module.createNestApplication(), clients = [];
+  const other = await db.user.create({ data: { role: 'WORKER', workerProfile: { create: { approvalStatus: 'APPROVED' } } } });
+  const once = (socket, event) => new Promise((resolve, reject) => { const timer = setTimeout(() => reject(new Error(`Missing ${event}`)), 3000); socket.once(event, value => { clearTimeout(timer); resolve(value); }); });
+  try {
+    await app.listen(0, '127.0.0.1');
+    const url = `http://127.0.0.1:${app.getHttpServer().address().port}/orders`, jwt = new JwtService({ secret: process.env.JWT_SECRET || 'super-secret' });
+    const connect = id => { const client = io(url, { auth: { token: jwt.sign({ sub: id }, { expiresIn: '1h' }) }, transports: ['websocket'], reconnection: false, autoConnect: false }); clients.push(client); return client; };
+    const mine = connect(user.id), theirs = connect(other.id);
+    const ready = [once(mine, 'connect'), once(theirs, 'connect')]; clients.forEach(client => client.connect()); await Promise.all(ready);
+    theirs.emit('join_room', { role: 'WORKER', profileId: worker.id, userId: user.id });
+    const receivedOther = jest.fn(); theirs.on('worker-notifications:changed', receivedOther);
+    const received = once(mine, 'worker-notifications:changed'); await new WorkerNotificationDispatcher(db, redis).dispatch();
+    expect(await received).toMatchObject({ workerId: worker.id }); await new Promise(resolve => setTimeout(resolve, 30));
+    expect(receivedOther).not.toHaveBeenCalled();
+  } finally { clients.forEach(client => client.disconnect()); await app.close(); }
+});
+
+test('confirmed payment appears under income and is not duplicated when payment metadata changes', async () => {
+  const payment = await db.payment.create({ data: { orderId: order.id, amount: 200000, method: 'CASH', status: 'PENDING' } });
+  expect(await db.workerNotification.count({ where: { type: 'PAYMENT_CONFIRMED' } })).toBe(0);
+  await db.payment.update({ where: { id: payment.id }, data: { status: 'PAID', paidAt: new Date() } });
+  await db.payment.update({ where: { id: payment.id }, data: { transactionCode: 'synthetic-reference' } });
+  const items = (await new WorkerNotificationsService(db).list(user.id, { category: 'EARNING' })).items;
+  expect(items.filter(item => item.type === 'PAYMENT_CONFIRMED')).toHaveLength(1);
+  expect(items[0]).toMatchObject({ target: 'ORDER', targetId: order.id }); expect(items[0].body).toContain('200000');
 });

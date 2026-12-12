@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 /**
  * @file PopularServicesCarousel.tsx
  * @description Carousel dịch vụ phổ biến vuốt ngang (Horizontal Snap Scroll).
@@ -47,7 +49,7 @@ export default function PopularServicesCarousel({
             nativeID="btn-view-all-services"
             accessible={true}
             accessibilityRole="button"
-            accessibilityLabel="Xem tất cả hơn 40 dịch vụ sửa chữa"
+            accessibilityLabel="Xem tất cả dịch vụ"
             hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
             style={({ pressed }) => [styles.viewAllBtn, pressed && styles.pressedEffect]}
             onPress={onViewAll}
@@ -90,7 +92,7 @@ export default function PopularServicesCarousel({
                 </View>
               )}
               <View style={styles.arrivalChip}>
-                <Ionicons name="flash" size={10} color="#0284C7" style={{ marginRight: 3 }} />
+                <Ionicons name="flash" size={10} color="#0284C7" style={{ marginRight: spacing.xs }} />
                 <Text style={styles.arrivalText}>Thời gian tùy vị trí</Text>
               </View>
             </View>
@@ -147,48 +149,48 @@ export default function PopularServicesCarousel({
 
 const styles = StyleSheet.create({
   container: {
-    gap: 12,
+    gap: spacing.md,
   },
   headerRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 2,
+    paddingHorizontal: spacing.none,
   },
   title: {
-    fontSize: 16,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
   },
   subtitle: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
-    marginTop: 1,
+    marginTop: spacing.none,
   },
   viewAllBtn: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 3,
-    minHeight: 44,
+    gap: spacing.xs,
+    minHeight: componentSize.touch,
     justifyContent: 'center',
   },
   viewAllText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
   scrollContent: {
-    paddingRight: 20,
-    gap: 14,
-    paddingVertical: 2,
+    paddingRight: spacing.xl,
+    gap: spacing.md,
+    paddingVertical: spacing.none,
   },
   serviceCard: {
     width: 220,
     backgroundColor: '#FFFFFF',
-    borderRadius: 18,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: '#E2E8F0',
-    padding: 10,
+    padding: spacing.sm,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.06,
@@ -199,10 +201,10 @@ const styles = StyleSheet.create({
     position: 'relative',
     width: '100%',
     height: 120,
-    borderRadius: 14,
+    borderRadius: radius.control,
     overflow: 'hidden',
     backgroundColor: '#F1F5F9',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   serviceImage: {
     width: '100%',
@@ -213,13 +215,13 @@ const styles = StyleSheet.create({
     top: 6,
     left: 6,
     backgroundColor: 'rgba(15, 23, 42, 0.85)',
-    paddingHorizontal: 7,
-    paddingVertical: 3,
-    borderRadius: 8,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.compact,
   },
   tagText: {
-    fontSize: 9,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#FFFFFF',
   },
   arrivalChip: {
@@ -229,9 +231,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(255, 255, 255, 0.95)',
-    paddingHorizontal: 7,
-    paddingVertical: 3,
-    borderRadius: 8,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.compact,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.1,
@@ -239,7 +241,7 @@ const styles = StyleSheet.create({
     elevation: 2,
   },
   arrivalText: {
-    fontSize: 9.5,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
@@ -250,35 +252,35 @@ const styles = StyleSheet.create({
   ratingRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   ratingText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#334155',
-    marginLeft: 2,
+    marginLeft: spacing.none,
   },
   reviewsText: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
-    marginLeft: 2,
+    marginLeft: spacing.none,
   },
   dotSeparator: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     color: '#CBD5E1',
-    marginHorizontal: 4,
+    marginHorizontal: spacing.xs,
   },
   categoryName: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
     flex: 1,
   },
   serviceName: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0F172A',
-    lineHeight: 18,
-    marginBottom: 10,
+    lineHeight: typography.caption.lineHeight,
+    marginBottom: spacing.sm,
     minHeight: 36,
   },
   priceRow: {
@@ -287,23 +289,23 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     borderTopWidth: 1,
     borderTopColor: '#F1F5F9',
-    paddingTop: 8,
+    paddingTop: spacing.sm,
   },
   priceCol: {
     flex: 1,
   },
   pricePrefix: {
-    fontSize: 9,
+    fontSize: typography.caption.fontSize,
     color: '#64748B',
     fontWeight: '500',
   },
   priceValue: {
-    fontSize: 14,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#0284C7',
   },
   priceUnit: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#64748B',
   },
@@ -311,14 +313,14 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#0284C7',
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-    borderRadius: 14,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: radius.control,
     minHeight: 36,
-    gap: 2,
+    gap: spacing.none,
   },
   bookNowText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#FFFFFF',
   },

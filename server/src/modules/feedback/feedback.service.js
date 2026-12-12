@@ -58,14 +58,25 @@ export class FeedbackService {
         { user: { phone: { contains: dto.search, mode: 'insensitive' } } },
       ];
     }
+    if (dto.dateFrom || dto.dateTo) {
+      where.createdAt = {};
+      if (dto.dateFrom) where.createdAt.gte = new Date(dto.dateFrom);
+      if (dto.dateTo) {
+        const end = new Date(dto.dateTo);
+        end.setHours(23, 59, 59, 999);
+        where.createdAt.lte = end;
+      }
+    }
     const skip = (dto.page - 1) * dto.limit;
-    const [rows, total, grouped] = await this.prisma.$transaction([
+    const [rows, total, grouped, byCat] = await this.prisma.$transaction([
       this.prisma.feedback.findMany({ where, include: FEEDBACK_INCLUDE, orderBy: [{ createdAt: 'desc' }], skip, take: dto.limit }),
       this.prisma.feedback.count({ where }),
       this.prisma.feedback.groupBy({ by: ['status'], _count: { _all: true } }),
+      this.prisma.feedback.groupBy({ by: ['category'], _count: { _all: true } }),
     ]);
-    const stats = { NEW: 0, READ: 0, REPLIED: 0, TOTAL: 0 };
+    const stats = { NEW: 0, READ: 0, REPLIED: 0, TOTAL: 0, byCategory: {} };
     grouped.forEach((g) => { stats[g.status] = g._count._all; stats.TOTAL += g._count._all; });
+    byCat.forEach((c) => { stats.byCategory[c.category] = c._count._all; });
     return {
       success: true,
       data: rows.map(formatFeedback),

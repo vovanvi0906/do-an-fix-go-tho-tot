@@ -1,3 +1,4 @@
+import { spacing, typography } from '../../../src/theme/tokens';
 import React, { useMemo } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
@@ -83,7 +84,7 @@ export default function CustomerProfileScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1 },
-  scrollContent: { paddingBottom: 32 },
-  themeSection: { marginHorizontal: 16, marginBottom: 16 },
-  versionText: { textAlign: 'center', fontSize: 12, marginTop: 4, fontWeight: '500' },
+  scrollContent: { paddingBottom: spacing.xxl },
+  themeSection: { marginHorizontal: spacing.lg, marginBottom: spacing.lg },
+  versionText: { textAlign: 'center', fontSize: typography.caption.fontSize, marginTop: spacing.xs, fontWeight: '500' },
 });

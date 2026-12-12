@@ -1,0 +1,27 @@
+# MASTER CHECKLIST — FIXGO MANAGER ADMIN WEB (COMPLETED)
+
+| Task ID | Module | Mô tả công việc | Priority | Dependency | Acceptance Criteria | Status | Test Evidence |
+|---|---|---|---|---|---|---|---|
+| **ADM-DESIGN** | Design System | UI primitives (`Badge`, `Button`, `Input`, `Dropdown`, `Modal`, `Pagination`, `DataTable`, `EmptyState`, `ErrorState`, `ConfirmDialog`, `ToastBanner`, `Breadcrumb`) | P2 | - | Zero stub `<div>`; dark/light mode | `DONE` | Vite build PASS; Playwright Light/Dark PASS |
+| **ADM-NAV** | Sidebar & Nav | Sidebar 6 nhóm, collapse/expand, ghi nhớ localStorage, Breadcrumb động, badge `/admin/sidebar-badges` | P2 | `ADM-DESIGN` | Collapse/theme OK; real badges | `DONE` | Playwright verified (`sidebarCollapseSupported: true`) |
+| **ADM-COMMISSION** | Hoa hồng & Chiết khấu | Backend `/admin/commissions/*` + `/admin/commissions` KPI, policy banner, charts, table, CSV | P1 | - | Tách GMV vs Commission; CSV OK | `DONE` | `CommissionsPage.test.jsx` + `admin-operations.spec.js` + Playwright PASS |
+| **ADM-DISPUTE** | Khiếu nại & Tranh chấp | Backend `/admin/disputes/*` + `/admin/disputes` 7 KPI, 10 phân loại, workflow + order `DISPUTED` | P1 | - | Zero placeholder; concurrency lock | `DONE` | `DisputesPage.test.jsx` + `admin-operations.spec.js` + Playwright PASS |
+| **ADM-FEEDBACK** | Quản lý góp ý | Phân trang, lọc `dateFrom/To`, chips phân loại, nút Đánh dấu đã đọc, empty state | P1 | `ADM-DESIGN` | Pagination + date filter OK | `DONE` | `FeedbackManagementPage.test.jsx` + `feedback.service.spec.js` + Playwright PASS |
+| **ADM-PAYMENT** | Thanh toán & Ví tiền | 8 tabs (`/admin/payments`), `/admin/finance/*`, hỗ trợ `bankTransferRef`, giữ nguyên đối soát | P1 | `ADM-COMMISSION` | 8 tabs hoạt động; zero regression | `DONE` | `PaymentsWalletPage.test.jsx` + `PaymentsWalletPolicy.test.jsx` + Playwright PASS |
+| **ADM-WALLET** | Đối soát & An toàn Ví | Đối soát chỉ đọc lệch ledger `+500k` không tự sửa DB | P1 | `ADM-PAYMENT` | Read-only confirmed | `DONE` | `admin-operations.spec.js` + Playwright `Đối soát ledger` PASS |
+| **ADM-DASH** | Tổng quan hệ thống | Sửa `User.name`, tách GMV vs Hoa hồng, hàng đợi Admin, period growth thật | P1 | `ADM-COMMISSION` | Không growth giả; real DB metrics | `DONE` | `DashboardPage.test.jsx` + Playwright `/admin/dashboard` PASS |
+| **ADM-ANALYTICS** | Báo cáo & Thống kê | Bỏ `+28.4%`/`+15.8%`/`2.4p`, tách GMV/Hoa hồng/AOV/Hỗ trợ, `dateFrom/To` | P1 | `ADM-COMMISSION` | Zero mock fallback; ErrorState OK | `DONE` | `AnalyticsPage.test.jsx` + Playwright `/admin/reports` PASS |
+| **ADM-ORDER** | Quản lý đơn hàng | Filter PTTT/ngày, hiện giá cuối/phát sinh/Payment/HH/ảnh/timeline & khóa FSM | P2 | `ADM-DESIGN` | FSM constrained UI | `DONE` | `OrdersManagementPage.test.jsx` + Playwright `/admin/orders` PASS |
+| **ADM-USER** | Quản lý người dùng | Cấm xóa user chứng từ tài chính, `/admin/users/:id`, khóa/mở khóa qua `ConfirmDialog` | P2 | `ADM-DESIGN` | `deleteUser` blocked; `/users/:id` live | `DONE` | `admin-operations.spec.js` + Playwright `userDetailOk: true` |
+| **ADM-WORKER** | Đối tác thợ | Gỡ mock fallback, `WorkerFinanceSummaryCard` (thu nhập, HH, ví, tỷ lệ hủy, NH che) | P2 | `ADM-DESIGN` | Zero mock; preserve Face/Service links | `DONE` | `WorkerApprovalNavigation.test.jsx` + `FaceReviewPanel.test.jsx` + Playwright |
+| **ADM-SERVICE-APPROVAL** | Duyệt dịch vụ thợ | Rà soát & kiểm tra test chống duyệt trùng | P3 | `ADM-DESIGN` | Không regression | `DONE` | `WorkerServiceRequestsPage.test.jsx` (5 tests) + Playwright |
+| **ADM-FACEID** | Duyệt FaceID | Bảo toàn nguyên bản code Agent FaceID, kiểm tra render | P3 | - | Không đụng core FaceID | `DONE` | `FaceReviewPanel.test.jsx` + `FaceReviewsPage.test.jsx` + Playwright |
+| **ADM-BANK** | Ngân hàng của thợ | Bảo mật che STK, verify regression | P3 | `ADM-PAYMENT` | 4/4 Vitest PASS | `DONE` | `BankAccountsPage.test.jsx` + Playwright |
+| **ADM-CATALOG** | Danh mục & Đối tượng | Bỏ `window.confirm` -> `ConfirmDialog`, bảo toàn 6/70/693 & UUID AI | P2 | `ADM-DESIGN` | Zero `window.confirm` | `DONE` | Vite build + Playwright `/admin/categories` PASS |
+| **ADM-SERVICE** | Quản lý dịch vụ | Kiểm tra 693 dịch vụ server pagination & render | P3 | `ADM-DESIGN` | Load & filter live DB | `DONE` | Playwright `/admin/services` PASS |
+| **ADM-SYMPTOMS** | Triệu chứng & Dịch vụ | Giữ tương thích metadata mô tả nghiệp vụ | P3 | - | 4/4 Vitest PASS | `DONE` | `SymptomManagementPage.test.jsx` + Playwright |
+| **ADM-SUPPORT** | Quản lý hỗ trợ | Kiểm tra tách bạch ticket thường vs disputes | P3 | `ADM-DISPUTE` | 4/4 Vitest PASS | `DONE` | `SupportManagementPage.test.jsx` + Playwright |
+| **ADM-SETTINGS** | Cài đặt hệ thống | Gỡ mock fallback, thêm `ConfirmDialog`, `updatedAt`, enforcement warning | P2 | `ADM-DESIGN` | Confirm before save; zero mock | `DONE` | `SystemSettingsPage.test.jsx` + Playwright `/admin/settings` |
+| **ADM-AI** | Quản lý AI | `/admin/ai/overview` + `AiSystemOverview` (live health, 4 models, V4 eval, 70 targets) | P2 | - | Giữ nguyên `ObjectRecognitionPanel` tests | `DONE` | `AiSystemOverview.test.jsx` + `ObjectRecognitionPanel.test.jsx` + Playwright |
+| **ADM-SECURITY** | Bảo mật & RBAC | `@Roles('ADMIN')`, che STK/secrets, FSM/user-delete guard, confirm dialogs | P1 | Tất cả | Không 403/500 rò rỉ | `DONE` | `SECURITY-AUDIT.md` + `admin-operations.spec.js` |
+| **ADM-QA** | Testing & Browser QA | Client 27/27 (101 tests), Server 45/45 (398 tests), Build PASS, Playwright 18 routes 0 err | P1 | Tất cả | Verified E2E read-only | `DONE` | `TEST-REPORT.md` |

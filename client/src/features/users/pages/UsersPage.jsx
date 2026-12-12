@@ -1,5 +1,6 @@
+// sizefile-exception: Existing users directory page; detail link navigates to /admin/users/:id.
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../../store/authStore';
 import { userService } from '../services/user.service';
 import { socketService } from '../../../services/socket/socketService';
@@ -10,6 +11,7 @@ import {
   UserPlus,
   Search,
   Filter,
+  Eye,
   Edit3,
   Trash2,
   CheckCircle2,
@@ -596,6 +598,15 @@ export default function UsersPage() {
                               </button>
                             </>
                           )}
+
+                          {/* Detail Link */}
+                          <Link
+                            to={`/admin/users/${item.id}`}
+                            className="p-1.5 rounded-md bg-slate-100 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-blue-950/50 hover:text-blue-600 dark:hover:text-blue-400 text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer"
+                            title="Xem chi tiết, lịch sử & trạng thái"
+                          >
+                            <Eye className="w-3.5 h-3.5" />
+                          </Link>
 
                           {/* Edit Button */}
                           <button

@@ -1,5 +1,7 @@
+import { cancellationPolicy } from './cancellation-policy';
 // sizefile-exception: Existing workflow state machine; edits add wallet sync emission on direct settlement.
 import { assertWalletCanAccept, settleDirectPayment } from '../worker-wallet/wallet.domain';
+import { payableAmount, releaseVoucher } from '../vouchers/voucher.domain';
 import { FaceCoreService } from '../workers/face/face-core.service';
 import { hasTrustedFaceProof } from '../../infrastructure/external/ai/face-result';
 import {
@@ -166,7 +168,7 @@ export class OrderWorkflowService {
           !payment.paidAt ||
           !ledger ||
           Number(payment.amount) !==
-            Number(order.finalPrice ?? order.estimatedPrice) ||
+            payableAmount(order) ||
           (ledger.type === 'COMMISSION' ? -Number(ledger.amount) !== Number(payment.commissionAmount) : Number(ledger.amount) !== Number(payment.workerPayoutAmount))
         )
           throw new BadRequestException('PAYMENT_NOT_SETTLED');
@@ -260,16 +262,13 @@ export class OrderWorkflowService {
       if (target === 'CANCELLED') {
         if (typeof options.reason !== 'string' || !options.reason.trim())
           throw new BadRequestException('CANCELLATION_REASON_REQUIRED');
-        cancellationFee =
-          options.chargeCancellationFee &&
-          ![
-            'PENDING_AI',
-            'AWAITING_CONFIRM',
-            'CREATED',
-            'SEARCHING_WORKER',
-          ].includes(current)
-            ? Math.round(Number(order.estimatedPrice ?? 150000) * 0.2)
-            : 0;
+        cancellationFee = options.chargeCancellationFee ? cancellationPolicy(order).fee : 0;
+        if (options.expectedCancellationFee != null) {
+          if (!Number.isSafeInteger(options.expectedCancellationFee) || options.expectedCancellationFee < 0)
+            throw new BadRequestException('INVALID_CANCELLATION_FEE');
+          if (options.expectedCancellationFee !== cancellationFee)
+            throw new ConflictException('CANCELLATION_FEE_CHANGED: Phí hủy đã thay đổi. Tải lại đơn hàng và xác nhận lại.');
+        }
         data.cancellationReason = options.chargeCancellationFee
           ? `${options.reason} (Phí hủy: ${cancellationFee} đ)`
           : options.reason;
@@ -286,6 +285,7 @@ export class OrderWorkflowService {
       });
       if (updated.count !== 1)
         throw new ConflictException('ORDER_STATE_CONFLICT');
+      if (target === 'CANCELLED') await releaseVoucher(tx, orderId);
       await tx.orderStatusHistory.create({
         data: {
           orderId,

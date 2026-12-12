@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-09T22:17:06.216Z",
+  "results": [
+    {
+      "app": "customer",
+      "width": 320,
+      "height": 640,
+      "viewport": 320,
+      "content": 320,
+      "accountHeight": 52,
+      "submitHeight": 52,
+      "clientValidation": "COMPLETED",
+      "passwordToggle": "COMPLETED",
+      "errors": [],
+      "authRequests": []
+    },
+    {
+      "app": "customer",
+      "width": 390,
+      "height": 844,
+      "viewport": 390,
+      "content": 390,
+      "accountHeight": 52,
+      "submitHeight": 52,
+      "clientValidation": "COMPLETED",
+      "passwordToggle": "COMPLETED",
+      "errors": [],
+      "authRequests": []
+    },
+    {
+      "app": "customer",
+      "width": 768,
+      "height": 1024,
+      "viewport": 768,
+      "content": 768,
+      "accountHeight": 52,
+      "submitHeight": 52,
+      "clientValidation": "COMPLETED",
+      "passwordToggle": "COMPLETED",
+      "errors": [],
+      "authRequests": []
+    },
+    {
+      "app": "worker",
+      "width": 320,
+      "height": 640,
+      "viewport": 320,
+      "content": 320,
+      "accountHeight": 56,
+      "submitHeight": 56,
+      "clientValidation": "COMPLETED",
+      "passwordToggle": "COMPLETED",
+      "errors": [],
+      "authRequests": []
+    },
+    {
+      "app": "worker",
+      "width": 390,
+      "height": 844,
+      "viewport": 390,
+      "content": 390,
+      "accountHeight": 56,
+      "submitHeight": 56,
+      "clientValidation": "COMPLETED",
+      "passwordToggle": "COMPLETED",
+      "errors": [],
+      "authRequests": []
+    },
+    {
+      "app": "worker",
+      "width": 768,
+      "height": 1024,
+      "viewport": 768,
+      "content": 768,
+      "accountHeight": 56,
+      "submitHeight": 56,
+      "clientValidation": "COMPLETED",
+      "passwordToggle": "COMPLETED",
+      "errors": [],
+      "authRequests": []
+    }
+  ],
+  "limitations": [
+    "React Native Web rendering only; Android/iOS, TalkBack/VoiceOver, native keyboard and font scaling NOT_VERIFIED.",
+    "No authentication submitted; protected journeys NOT_VERIFIED."
+  ]
+}

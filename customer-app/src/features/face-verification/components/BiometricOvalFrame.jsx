@@ -1,3 +1,4 @@
+import { radius, spacing } from '../../../theme/tokens';
 import React, { useEffect, useRef } from 'react';
 import { View, Image, StyleSheet, Animated } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -55,14 +56,14 @@ const styles = StyleSheet.create({
   outerGlow: {
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 12,
-    borderRadius: 140,
+    padding: spacing.md,
+    borderRadius: radius.pill,
     backgroundColor: '#EEF2FF',
   },
   frame: {
     width: 240,
     height: 300,
-    borderRadius: 120,
+    borderRadius: radius.pill,
     borderWidth: 3,
     borderColor: '#3B82F6',
     overflow: 'hidden',

@@ -1,0 +1,14 @@
+[
+  {
+    "app": "customer",
+    "url": "http://127.0.0.1:5176/",
+    "text": "FixGo\n\n\n\nQuên mật khẩu?\nĐăng nhập\nhoặc đăng nhập bằng\n\n\nChưa có tài khoản? \nĐăng ký ngay",
+    "errors": []
+  },
+  {
+    "app": "worker",
+    "url": "http://127.0.0.1:5177/",
+    "text": "󱁤\nFIXGO\nCùng thợ làm nên uy tín\nKÊNH ĐỐI TÁC\n󰦭\nCHÀO MỪNG BẠN TRỞ LẠI\nĐăng nhập Thợ\nSẵn sàng cho công việc hôm nay?\nĐăng nhập để nhận đơn và quản lý lịch làm việc.\nTài khoản đối tác\n\nSố điện thoại hoặc Email\n\nMật khẩu\n\n\nQuên mật khẩu?\nĐăng nhập\n\nChưa có tài khoản đối tác?\nĐăng ký ngay\n\nTài khoản riêng cho đối tác thợ FIXGO",
+    "errors": []
+  }
+]

@@ -109,10 +109,14 @@ describe('═══════════════════════�
       });
 
       it('A2: Chuyển đổi ẩn / hiện mật khẩu khi ấn icon mắt', async () => {
-        const { getByPlaceholderText } = await renderWorkerLoginScreen();
+        const { getByPlaceholderText, getByLabelText } = await renderWorkerLoginScreen();
         const pwdInput = getByPlaceholderText('Nhập mật khẩu của bạn');
 
         expect(pwdInput.props.secureTextEntry).toBe(true);
+        fireEvent.press(getByLabelText('Hiện mật khẩu'));
+        expect(getByPlaceholderText('Nhập mật khẩu của bạn').props.secureTextEntry).toBe(false);
+        fireEvent.press(getByLabelText('Ẩn mật khẩu'));
+        expect(getByPlaceholderText('Nhập mật khẩu của bạn').props.secureTextEntry).toBe(true);
       });
     });
 
@@ -263,7 +267,7 @@ describe('═══════════════════════�
           getByPlaceholderText('Nhập mật khẩu của bạn'),
           'Password123!'
         );
-        fireEvent.press(getByText('Đăng nhập'));
+        fireEvent(getByPlaceholderText('Nhập mật khẩu của bạn'), 'submitEditing');
 
         await waitFor(() => {
           expect(authService.login).toHaveBeenCalledWith(

@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 /**
  * @file CategoryGrid.tsx
  * @description Lưới 8 danh mục dịch vụ (4x2) phong cách Soft-Tint Squircle hiện đại.
@@ -333,21 +335,21 @@ export default function CategoryGrid({
 
 const styles = StyleSheet.create({
   container: {
-    gap: 10,
+    gap: spacing.sm,
   },
   headerRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 2,
+    paddingHorizontal: spacing.none,
   },
   title: {
-    fontSize: 16,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
   },
   subtitle: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '500',
     color: '#64748B',
   },
@@ -355,18 +357,18 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     justifyContent: 'flex-start',
-    rowGap: 12,
+    rowGap: spacing.md,
   },
   gridItem: {
     width: '33.33%',
     alignItems: 'center',
-    paddingHorizontal: 2,
+    paddingHorizontal: spacing.none,
   },
   pressableTouch: {
     width: '100%',
     alignItems: 'center',
-    paddingVertical: 2,
-    minHeight: 44,
+    paddingVertical: spacing.none,
+    minHeight: componentSize.touch,
     ...Platform.select({
       web: { cursor: 'pointer' },
       default: {},
@@ -376,7 +378,7 @@ const styles = StyleSheet.create({
     position: 'relative',
     width: 58,
     height: 58,
-    borderRadius: 19,
+    borderRadius: radius.card,
     borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
@@ -391,16 +393,16 @@ const styles = StyleSheet.create({
     top: -4,
     right: -6,
     backgroundColor: '#EF4444',
-    paddingHorizontal: 4,
-    paddingVertical: 1,
+    paddingHorizontal: spacing.xs,
+    paddingVertical: spacing.none,
     borderRadius: 6,
     borderWidth: 1,
     borderColor: '#FFFFFF',
     zIndex: 10,
   },
   hotBadgeText: {
-    fontSize: 7.5,
-    fontWeight: '900',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#FFFFFF',
     letterSpacing: 0.2,
   },
@@ -409,27 +411,27 @@ const styles = StyleSheet.create({
     top: -4,
     left: -4,
     backgroundColor: '#0284C7',
-    paddingHorizontal: 4,
-    paddingVertical: 1,
+    paddingHorizontal: spacing.xs,
+    paddingVertical: spacing.none,
     borderRadius: 6,
     borderWidth: 1,
     borderColor: '#FFFFFF',
     zIndex: 10,
   },
   popularBadgeText: {
-    fontSize: 7.5,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#FFFFFF',
   },
   itemLabel: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#1E293B',
     textAlign: 'center',
-    marginTop: 6,
+    marginTop: spacing.xs,
   },
   itemLabelSelected: {
     color: '#0284C7',
-    fontWeight: '800',
+    fontWeight: '700',
   },
 });

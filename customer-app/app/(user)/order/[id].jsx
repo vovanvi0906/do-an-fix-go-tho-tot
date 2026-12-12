@@ -1,3 +1,8 @@
+import { CancelOrderAction } from '../../../src/features/orders/components/CancelOrderAction';
+import { OrderStatusBadge } from '../../../src/features/orders/components/OrderStatusBadge';
+import { formatCurrency } from '../../../src/utils/formatCurrency';
+// sizefile-exception: Legacy order detail screen; cancellation is extracted into CancelOrderAction.
+import { componentSize, radius, spacing, typography } from '../../../src/theme/tokens';
 import { DirectPaymentCard } from '../../../src/features/orders/components/DirectPaymentCard';
 import { useAppTheme } from '../../../src/theme';
 import { OrderFeedbackCard } from '../../../src/features/orders/components/OrderFeedbackCard';
@@ -19,7 +24,6 @@ import {
   ScrollView,
   RefreshControl,
   ActivityIndicator,
-  Alert,
   Image,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -59,25 +63,6 @@ export default function UserOrderDetailScreen() {
     socketService.on('worker:location_update', handleLocationUpdate);
     return () => socketService.off('worker:location_update', handleLocationUpdate);
   }, [id, tracking]);
-
-  const handleCancelOrder = () => {
-    Alert.alert('Xác nhận hủy đơn', 'Bạn có chắc chắn muốn hủy yêu cầu đặt dịch vụ này?', [
-      { text: 'Không', style: 'cancel' },
-      {
-        text: 'Đồng ý hủy',
-        style: 'destructive',
-        onPress: async () => {
-          if (!order?.id) return;
-          try {
-            await orderService.cancelOrder(order.id, 'Khách hàng chủ động hủy');
-            await refetch();
-          } catch (err) {
-            Alert.alert('Lỗi', err.message || 'Không thể hủy đơn hàng lúc này');
-          }
-        },
-      },
-    ]);
-  };
 
   if (loading && !order) {
     return (
@@ -154,53 +139,16 @@ export default function UserOrderDetailScreen() {
   const isCompleted = status === 'COMPLETED' || status === 'PAID';
   const isDisputed = status === 'DISPUTED';
 
-  const createdTime = new Date(order?.createdAt || order?.submittedAt || Date.now()).getTime();
-  const elapsedMins = Math.floor((Date.now() - createdTime) / 60000);
-  const remainingMins = Math.max(0, 20 - elapsedMins);
 
-  const getStatusText = (st) => {
-    switch (st) {
-      case 'SEARCHING_WORKER':
-      case 'SEARCHING':
-        return 'Đang tìm thợ';
-      case 'AWAITING_CONFIRM':
-      case 'PENDING_ADMIN':
-        return `Chờ duyệt (${remainingMins}p)`;
-      case 'MATCHED':
-      case 'ASSIGNED':
-        return 'Đã xác nhận';
-      case 'WORKER_EN_ROUTE':
-      case 'WORKER_ARRIVING':
-        return 'Thợ đang đến';
-      case 'ARRIVED':
-        return 'Thợ đã đến';
-      case 'IN_PROGRESS':
-        return 'Đang thực hiện';
-      case 'AWAITING_ACCEPTANCE':
-      case 'AWAITING_CONFIRMATION':
-        return 'Chờ nghiệm thu';
-      case 'AWAITING_PAYMENT':
-        return 'Chờ thanh toán';
-      case 'COMPLETED':
-      case 'PAID':
-        return 'Hoàn thành';
-      case 'CANCELLED':
-        return 'Đã hủy';
-      case 'EXPIRED':
-        return 'Quá hạn';
-      case 'REJECTED':
-        return 'Từ chối';
-      case 'DISPUTED':
-        return 'Khiếu nại';
-      default:
-        return st || 'Đang xử lý';
-    }
-  };
 
-  const isAmber = isAwaitingConfirm || isAwaitingAcceptance || isAwaitingPayment;
-  const isGreen = isMatched || isCompleted;
-  const isRed = isCancelled || isDisputed;
-  const isBlue = !isAmber && !isGreen && !isRed;
+
+
+
+
+
+
+
+
 
   return (
     <SafeAreaView nativeID="order-detail-screen-container" style={styles.container} edges={['top']}>
@@ -236,6 +184,18 @@ export default function UserOrderDetailScreen() {
           </View>
         )}
 
+        {isCompleted && <View nativeID="order-completed-home-card" style={styles.card}>
+          <View style={styles.completedHeading}>
+            <Ionicons name="checkmark-circle" size={24} color={C.success} />
+            <Text style={styles.completedTitle}>Đơn hàng đã hoàn tất</Text>
+          </View>
+          <TouchableOpacity nativeID="customer-order-go-home" accessibilityRole="button"
+            onPress={() => router.replace('/(user)/(tabs)')} style={styles.homeButton} activeOpacity={0.7}>
+            <Ionicons name="home-outline" size={20} color={C.onPrimary} />
+            <Text style={styles.homeButtonText}>Về trang chủ</Text>
+          </TouchableOpacity>
+        </View>}
+
         {isAwaitingAcceptance ? <OrderAcceptanceCard key={`acceptance:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} /> : null}
         {isAwaitingPayment ? <><View style={styles.awaitingBanner}><Text style={styles.awaitingTitle}>Đã nghiệm thu · Chờ thanh toán</Text></View><DirectPaymentCard key={`payment:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} /></> : null}
 
@@ -249,7 +209,7 @@ export default function UserOrderDetailScreen() {
               <View style={styles.awaitingTitleRow}>
                 <Text style={styles.awaitingTitle}>Đơn đang chờ duyệt</Text>
                 <View style={styles.countdownBadge}>
-                  <Text style={styles.countdownText}>Còn {remainingMins} phút</Text>
+                  <Text style={styles.countdownText}>Đang xử lý</Text>
                 </View>
               </View>
               <Text style={styles.awaitingSub}>
@@ -268,7 +228,7 @@ export default function UserOrderDetailScreen() {
             <View style={{ flex: 1 }}>
               <Text style={styles.cancelledTitle}>Đơn hàng đã kết thúc</Text>
               <Text style={styles.cancelledSub}>
-                {order?.statusReason || 'Đơn hàng đã được hủy hoặc hết thời gian chờ 20 phút không có thợ phù hợp.'}
+                {order?.statusReason || 'Đơn hàng đã kết thúc. Bạn có thể đặt lại dịch vụ khi cần.'}
               </Text>
             </View>
           </View>
@@ -280,28 +240,7 @@ export default function UserOrderDetailScreen() {
             <Text style={styles.orderCodeBadge}>
               {order?.orderCode || `#${String(order?.id || '').slice(0, 10).toUpperCase()}`}
             </Text>
-            <View
-              nativeID="order-detail-status-pill"
-              style={[
-                styles.statusPill,
-                isAmber && styles.pillAmber,
-                isGreen && styles.pillGreen,
-                isRed && styles.pillRed,
-                isBlue && styles.pillBlue,
-              ]}
-            >
-              <Text
-                style={[
-                  styles.statusPillText,
-                  isAmber && styles.textAmber,
-                  isGreen && styles.textGreen,
-                  isRed && styles.textRed,
-                  isBlue && styles.textBlue,
-                ]}
-              >
-                {getStatusText(status)}
-              </Text>
-            </View>
+            <OrderStatusBadge nativeID={'order-detail-status-pill'} status={status} />
           </View>
 
           <Text style={styles.serviceMainTitle}>
@@ -360,9 +299,7 @@ export default function UserOrderDetailScreen() {
           <View style={styles.priceRow}>
             <Text style={styles.priceLabel}>Dự toán chi phí:</Text>
             <Text style={styles.priceValue}>
-              {order?.finalPrice || order?.estimatedPrice || order?.price
-                ? `${Number(order.finalPrice || order.estimatedPrice || order.price).toLocaleString('vi-VN')} đ`
-                : 'Khảo sát báo giá'}
+              {formatCurrency(Math.max(0, Number(order?.finalPrice ?? order?.estimatedPrice ?? order?.price) - Number(order?.voucherDiscount || 0)))}
             </Text>
           </View>
         </View>
@@ -376,17 +313,17 @@ export default function UserOrderDetailScreen() {
 
             <View nativeID="order-detail-worker-card" style={styles.workerCard}>
               <View style={styles.workerAvatarCircle}>
-                <Text style={styles.workerAvatarText}>👨‍🔧</Text>
+                <Ionicons name="person-outline" size={24} color={C.primary} />
               </View>
-              <View style={{ flex: 1, marginLeft: 14 }}>
+              <View style={{ flex: 1, marginLeft: spacing.md }}>
                 <Text style={styles.workerName}>
                   {order?.worker?.fullName || order?.worker?.user?.name || order?.assignedWorker?.fullName || 'Kỹ thuật viên FixGo'}
                 </Text>
                 <Text style={styles.workerPhone}>
-                  📞 SĐT: {order?.worker?.phone || order?.worker?.user?.phone || order?.assignedWorker?.phone || 'Chưa có số điện thoại'}
+                  SĐT: {order?.worker?.phone || order?.worker?.user?.phone || order?.assignedWorker?.phone || 'Chưa có số điện thoại'}
                 </Text>
                 <Text style={styles.workerRating}>{Number(order.worker?.totalReviews) > 0
-                  ? `⭐ ${Number(order.worker.ratingAvg ?? order.worker.rating ?? 0).toFixed(1)} (${order.worker.totalReviews} đánh giá)`
+                  ? `Đánh giá: ${Number(order.worker.ratingAvg ?? order.worker.rating ?? 0).toFixed(1)} (${order.worker.totalReviews} đánh giá)`
                   : 'Chưa có đánh giá'}</Text>
               </View>
               <TouchableOpacity
@@ -423,7 +360,7 @@ export default function UserOrderDetailScreen() {
               </Text>
               <Text style={styles.stepSub}>
                 {isAwaitingConfirm
-                  ? `Đang rà soát thợ phù hợp (Tối đa còn ${remainingMins} phút)...`
+                  ? 'Đang tìm thợ phù hợp. Trạng thái cập nhật khi có kết quả.'
                   : 'Đã hoàn tất duyệt và phân bổ thợ'}
               </Text>
             </View>
@@ -451,24 +388,19 @@ export default function UserOrderDetailScreen() {
         </View>
 
         {/* ── 5. CÁC NÚT THAO TÁC ───────────────────────────────────── */}
-        {(isAwaitingConfirm || status === 'SEARCHING_WORKER' || status === 'SEARCHING') && (
-          <View nativeID="order-detail-actions-container" style={styles.actionsContainer}>
-            <TouchableOpacity
-              nativeID="btn-cancel-order"
-              style={styles.cancelOrderBtn}
-              onPress={handleCancelOrder}
-              activeOpacity={0.8}
-            >
-              <Text style={styles.cancelOrderBtnText}>Hủy yêu cầu đặt lịch</Text>
-            </TouchableOpacity>
-          </View>
-        )}
+        {status === 'CANCELLED' && order.cancellationReason ? <View style={styles.card}><Text style={{ color: C.textBody }}>Lý do hủy: {order.cancellationReason}</Text></View> : null}
+        <CancelOrderAction key={order.id} order={order} disabled={isOffline || refreshing || !!error}
+          onCancel={(reason, fee) => orderService.cancelOrder(order.id, reason, fee)} onRefresh={refetch} />
       </ScrollView>
     </SafeAreaView>
   );
 }
 
 const createStyles = C => StyleSheet.create({
+  completedHeading: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.md },
+  completedTitle: { flex: 1, color: C.textDark, fontSize: typography.body.fontSize, fontWeight: '700' },
+  homeButton: { minHeight: componentSize.button, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, backgroundColor: C.primary, borderRadius: radius.control, padding: spacing.md },
+  homeButtonText: { color: C.onPrimary, fontSize: typography.label.fontSize, fontWeight: '700' },
   container: {
     flex: 1,
     backgroundColor: C.bg,
@@ -480,8 +412,8 @@ const createStyles = C => StyleSheet.create({
     backgroundColor: C.bg,
   },
   loadingText: {
-    marginTop: 12,
-    fontSize: 14,
+    marginTop: spacing.md,
+    fontSize: typography.caption.fontSize,
     color: C.textSub,
     fontFamily: 'Inter_500Medium',
   },
@@ -489,8 +421,8 @@ const createStyles = C => StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
     backgroundColor: C.surface,
     borderBottomWidth: 1,
     borderBottomColor: C.border,
@@ -498,21 +430,21 @@ const createStyles = C => StyleSheet.create({
   backBtn: {
     width: 40,
     height: 40,
-    borderRadius: 12,
+    borderRadius: radius.control,
     backgroundColor: C.surfaceMuted,
     justifyContent: 'center',
     alignItems: 'center',
   },
   headerTitle: {
-    fontSize: 17.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.textDark,
   },
   scrollContent: {
-    padding: 16,
-    paddingBottom: 40,
-    gap: 14,
+    padding: spacing.lg,
+    paddingBottom: spacing.xxxl,
+    gap: spacing.md,
   },
 
   // Banner trạng thái
@@ -522,49 +454,49 @@ const createStyles = C => StyleSheet.create({
     backgroundColor: C.amberLight,
     borderWidth: 1,
     borderColor: C.amberLight,
-    borderRadius: 16,
-    padding: 14,
-    gap: 12,
+    borderRadius: radius.card,
+    padding: spacing.md,
+    gap: spacing.md,
   },
   bannerIconCircle: {
     width: 42,
     height: 42,
-    borderRadius: 21,
+    borderRadius: radius.card,
     backgroundColor: C.amberLight,
     justifyContent: 'center',
     alignItems: 'center',
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   awaitingTitleRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   awaitingTitle: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.amber,
   },
   countdownBadge: {
     backgroundColor: C.amberLight,
-    paddingHorizontal: 8,
-    paddingVertical: 2,
-    borderRadius: 8,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.none,
+    borderRadius: radius.compact,
     borderWidth: 1,
     borderColor: C.amberLight,
   },
   countdownText: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     color: C.amber,
   },
   awaitingSub: {
-    fontSize: 12.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: C.amber,
-    lineHeight: 18,
+    lineHeight: typography.caption.lineHeight,
   },
   cancelledBanner: {
     flexDirection: 'row',
@@ -572,29 +504,29 @@ const createStyles = C => StyleSheet.create({
     backgroundColor: C.dangerLight,
     borderWidth: 1,
     borderColor: C.dangerBorder,
-    borderRadius: 16,
-    padding: 14,
-    gap: 12,
+    borderRadius: radius.card,
+    padding: spacing.md,
+    gap: spacing.md,
   },
   cancelledTitle: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.danger,
-    marginBottom: 2,
+    marginBottom: spacing.none,
   },
   cancelledSub: {
-    fontSize: 12.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: C.danger,
-    lineHeight: 17,
+    lineHeight: typography.caption.lineHeight,
   },
 
   // Card thông tin đơn hàng
   card: {
     backgroundColor: C.surface,
-    borderRadius: 16,
-    padding: 16,
+    borderRadius: radius.card,
+    padding: spacing.lg,
     borderWidth: 1,
     borderColor: C.border,
     shadowColor: C.textDark,
@@ -607,17 +539,17 @@ const createStyles = C => StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 10,
+    marginBottom: spacing.sm,
   },
   orderCodeBadge: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_700Bold',
     color: C.primary,
   },
   statusPill: {
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: 12,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.control,
     backgroundColor: C.surfaceMuted,
   },
   pillAmber: {
@@ -641,7 +573,7 @@ const createStyles = C => StyleSheet.create({
     borderColor: C.dangerBorder,
   },
   statusPillText: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     color: C.textSub,
   },
@@ -658,35 +590,35 @@ const createStyles = C => StyleSheet.create({
     color: C.danger,
   },
   serviceMainTitle: {
-    fontSize: 17.5,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.textDark,
-    marginBottom: 10,
+    marginBottom: spacing.sm,
   },
   divider: {
     height: 1,
     backgroundColor: C.surfaceMuted,
-    marginVertical: 10,
+    marginVertical: spacing.sm,
   },
   infoRow: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   infoIcon: {
-    marginRight: 8,
-    marginTop: 2,
+    marginRight: spacing.sm,
+    marginTop: spacing.none,
   },
   infoLabel: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: C.textSub,
     width: 80,
   },
   infoValue: {
     flex: 1,
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     color: C.textBody,
   },
@@ -694,15 +626,15 @@ const createStyles = C => StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingTop: 4,
+    paddingTop: spacing.xs,
   },
   priceLabel: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: C.textBody,
   },
   priceValue: {
-    fontSize: 17,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.primary,
@@ -713,41 +645,41 @@ const createStyles = C => StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: C.surface,
-    borderRadius: 16,
-    padding: 16,
+    borderRadius: radius.card,
+    padding: spacing.lg,
     borderWidth: 1,
     borderColor: C.border,
   },
   workerAvatarCircle: {
     width: 48,
     height: 48,
-    borderRadius: 24,
+    borderRadius: radius.card,
     backgroundColor: C.primaryLight,
     justifyContent: 'center',
     alignItems: 'center',
   },
   workerAvatarText: {
-    fontSize: 22,
+    fontSize: typography.title.fontSize,
   },
   workerName: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     color: C.textDark,
   },
   workerPhone: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     color: C.primary,
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   workerRating: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     color: C.textSub,
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   callBtn: {
     width: 38,
     height: 38,
-    borderRadius: 19,
+    borderRadius: radius.card,
     backgroundColor: C.emerald,
     justifyContent: 'center',
     alignItems: 'center',
@@ -756,88 +688,88 @@ const createStyles = C => StyleSheet.create({
   // Timeline
   timelineCard: {
     backgroundColor: C.surface,
-    borderRadius: 16,
-    padding: 18,
+    borderRadius: radius.card,
+    padding: spacing.lg,
     borderWidth: 1,
     borderColor: C.border,
   },
   timelineHeading: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.textDark,
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   timelineItem: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   dotCompleted: {
     width: 12,
     height: 12,
     borderRadius: 6,
     backgroundColor: C.emerald,
-    marginTop: 4,
-    marginRight: 12,
+    marginTop: spacing.xs,
+    marginRight: spacing.md,
   },
   dotPendingActive: {
     width: 12,
     height: 12,
     borderRadius: 6,
     backgroundColor: C.amber,
-    marginTop: 4,
-    marginRight: 12,
+    marginTop: spacing.xs,
+    marginRight: spacing.md,
   },
   dotPending: {
     width: 12,
     height: 12,
     borderRadius: 6,
     backgroundColor: C.border,
-    marginTop: 4,
-    marginRight: 12,
+    marginTop: spacing.xs,
+    marginRight: spacing.md,
   },
   timelineContent: {
     flex: 1,
   },
   stepTitle: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_500Medium',
     color: C.textSub,
   },
   stepTitleAmber: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.amber,
   },
   stepTitleActive: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.emerald,
   },
   stepSub: {
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     color: C.textMuted,
-    marginTop: 2,
+    marginTop: spacing.none,
   },
 
   // Actions
   actionsContainer: {
-    gap: 10,
-    marginTop: 4,
+    gap: spacing.sm,
+    marginTop: spacing.xs,
   },
   demoApproveBtn: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: C.emerald,
-    paddingVertical: 13,
-    borderRadius: 14,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
   },
   demoApproveBtnText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
     color: C.onPrimary,
@@ -848,46 +780,46 @@ const createStyles = C => StyleSheet.create({
     backgroundColor: C.surface,
     borderWidth: 1,
     borderColor: C.dangerBorder,
-    paddingVertical: 12,
-    borderRadius: 14,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
   },
   cancelOrderBtnText: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     color: C.danger,
   },
   aiIncidentCard: {
-    marginTop: 8,
-    marginBottom: 6,
+    marginTop: spacing.sm,
+    marginBottom: spacing.xs,
     backgroundColor: C.primaryLight,
-    borderRadius: 12,
-    padding: 10,
+    borderRadius: radius.control,
+    padding: spacing.sm,
     borderWidth: 1,
     borderColor: C.primaryLight,
   },
   aiIncidentBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    marginBottom: 8,
+    gap: spacing.xs,
+    marginBottom: spacing.sm,
   },
   aiIncidentBadgeText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: C.primary,
   },
   aiIncidentImg: {
     width: '100%',
     height: 140,
-    borderRadius: 8,
+    borderRadius: radius.compact,
     backgroundColor: C.border,
   },
   errorCard: {
     backgroundColor: C.surface,
-    borderRadius: 16,
-    padding: 24,
+    borderRadius: radius.card,
+    padding: spacing.section,
     alignItems: 'center',
-    marginHorizontal: 24,
+    marginHorizontal: spacing.section,
     borderWidth: 1,
     borderColor: C.border,
     width: '88%',
@@ -899,55 +831,55 @@ const createStyles = C => StyleSheet.create({
     backgroundColor: C.primaryLight,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   errorTitle: {
-    fontSize: 17,
+    fontSize: typography.body.fontSize,
     fontFamily: 'Inter_700Bold',
     fontWeight: '700',
     color: C.textDark,
-    marginBottom: 8,
+    marginBottom: spacing.sm,
     textAlign: 'center',
   },
   errorSub: {
-    fontSize: 13.5,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_400Regular',
     color: C.textSub,
     textAlign: 'center',
-    lineHeight: 20,
-    marginBottom: 20,
+    lineHeight: typography.caption.lineHeight,
+    marginBottom: spacing.xl,
   },
   errorBtnRow: {
     flexDirection: 'row',
-    gap: 12,
+    gap: spacing.md,
     width: '100%',
     justifyContent: 'center',
   },
   primaryBtn: {
     flex: 1,
     backgroundColor: C.primary,
-    paddingVertical: 12,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
     justifyContent: 'center',
   },
   primaryBtnText: {
     color: C.onPrimary,
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
   secondaryBtn: {
     flex: 1,
     backgroundColor: C.surfaceMuted,
-    paddingVertical: 12,
-    borderRadius: 12,
+    paddingVertical: spacing.md,
+    borderRadius: radius.control,
     alignItems: 'center',
     justifyContent: 'center',
   },
   secondaryBtnText: {
     color: C.textBody,
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontFamily: 'Inter_600SemiBold',
     fontWeight: '600',
   },
@@ -955,28 +887,28 @@ const createStyles = C => StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: C.amberLight,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-    borderRadius: 10,
-    gap: 8,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: radius.control,
+    gap: spacing.sm,
     borderWidth: 1,
     borderColor: C.amberLight,
   },
   offlineBannerText: {
     flex: 1,
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: C.amber,
     fontFamily: 'Inter_500Medium',
   },
   offlineRetryBtn: {
     backgroundColor: C.amber,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
     borderRadius: 6,
   },
   offlineRetryText: {
     color: C.onPrimary,
-    fontSize: 11.5,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
   },
 });

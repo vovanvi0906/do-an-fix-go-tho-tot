@@ -1,4 +1,7 @@
 import { WorkerWalletModule } from './modules/worker-wallet/worker-wallet.module';
+import { VouchersModule } from './modules/vouchers/vouchers.module';
+import { AdminNotificationsModule } from './modules/admin-notifications/admin-notifications.module';
+import { WorkerNotificationsModule } from './modules/worker-notifications/worker-notifications.module';
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { HealthModule } from './health/health.module';
@@ -7,13 +10,11 @@ import { RedisModule } from './infrastructure/redis/redis.module';
 import { UsersModule } from './modules/users/users.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { CustomersModule } from './modules/customers/customers.module';
-import { SymptomsModule } from './modules/symptoms/symptoms.module';
 import { ServicesModule } from './modules/services/services.module';
 import { AdminModule } from './modules/admin/admin.module';
 import { WorkersModule } from './modules/workers/workers.module';
 import { OrdersModule } from './modules/orders/orders.module';
 import { CustomerHomeModule } from './modules/customer-home/customer-home.module';
-import { Ai01ReviewModule } from './modules/ai01-review/ai01-review.module';
 import { AiModule } from './modules/ai/ai.module';
 import { LogsModule } from './modules/logs/logs.module';
 import { BankAccountsModule } from './modules/bank-accounts/bank-accounts.module';
@@ -31,19 +32,20 @@ import { FeedbackModule } from './modules/feedback/feedback.module';
     AuthModule,
     CustomersModule,
     CustomerHomeModule,
-    SymptomsModule,
     ServicesModule,
     AdminModule,
     WorkersModule,
     OrdersModule,
     AiModule,
-    Ai01ReviewModule,
     LogsModule,
     SupportModule,
     BankAccountsModule,
     WorkerServicesModule,
     FeedbackModule,
     WorkerWalletModule,
+    VouchersModule,
+    AdminNotificationsModule,
+    WorkerNotificationsModule,
   ],
 })
 export class AppModule {}

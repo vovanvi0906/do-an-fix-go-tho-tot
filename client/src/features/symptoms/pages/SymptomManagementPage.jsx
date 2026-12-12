@@ -49,11 +49,11 @@ export default function SymptomManagementPage() {
     finally { locked.current = false; setBusy(false); }
   };
   const showPreview = async () => { const version = ++previewVersion.current; setError(''); setPreview(null); try { const value = await symptomsService.preview(targetId, selected.id); if (version === previewVersion.current) setPreview(value); } catch (err) { if (version === previewVersion.current) setError(message(err)); } };
-  return <main className="space-y-5 p-4 text-slate-900 dark:text-slate-100">
+  return <main className="space-y-5 p-4 text-text dark:text-text">
     <h1 className="text-2xl font-semibold">Danh mục → Đối tượng → Triệu chứng → Dịch vụ</h1>
     <p>Triệu chứng cần được duyệt trước khi hiển thị cho khách. Dấu hiệu quan sát không đồng nghĩa AI đã phát hiện lỗi.</p>
     {!!error && <div role="alert" className="rounded border border-rose-500 p-3">{error}<button className="ml-4 underline" onClick={() => setReload(v => v + 1)}>Thử lại</button></div>}
-    {!!notice && <p role="status" className="text-emerald-600">{notice}</p>}
+    {!!notice && <p role="status" className="text-success">{notice}</p>}
     <div className="flex flex-wrap gap-3">
       <select aria-label="Danh mục" value={categoryId} disabled={busy} onChange={e => { setCategory(e.target.value); setTarget(''); setTargets([]); resetSelection(); }} className="rounded border p-2"><option value="">Chọn danh mục</option>{categories.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
       <select aria-label="Đối tượng" value={targetId} disabled={!categoryId || busy} onChange={e => { setTarget(e.target.value); resetSelection(); }} className="rounded border p-2"><option value="">Chọn đối tượng</option>{targets.map(t => <option key={t.id} value={t.id}>{t.name}{!t.isActive ? ' (inactive)' : ''}</option>)}</select>
@@ -66,9 +66,9 @@ export default function SymptomManagementPage() {
     {loading && <p role="status">Đang tải triệu chứng…</p>}
     {targetId && !loading && !result.items.length && !error && <p>Chưa có triệu chứng phù hợp. Có thể tạo bản nháp mới.</p>}
     <div className="grid gap-5 xl:grid-cols-2"><section className="space-y-3">
-      {result.items.map(item => <article key={item.id} className="rounded-xl border border-slate-700 p-4">
-        <h2 className="font-semibold">{item.name}</h2><p className="text-sm">{item.code} · {REVIEWS[item.reviewStatus]} · {item.isActive ? 'Active' : 'Inactive'}</p>
-        {item.warnings?.map(w => <p key={w} className="text-amber-500">{w}</p>)}
+      {result.items.map(item => <article key={item.id} className="rounded-control border border-slate-700 p-4">
+        <h2 className="font-semibold">{item.name}</h2><p className="text-body">{item.code} · {REVIEWS[item.reviewStatus]} · {item.isActive ? 'Active' : 'Inactive'}</p>
+        {item.warnings?.map(w => <p key={w} className="text-warning">{w}</p>)}
         <div className="mt-3 flex flex-wrap gap-4"><button disabled={busy} onClick={() => { setEditor({ item }); setSelected(item.id); setPreview(null); }}>Sửa</button>
           <button disabled={busy} onClick={() => { setSelected(item.id); setEditor(null); setPreview(null); }}>Quản lý mapping</button>
           <button disabled={busy || !item.isActive} onClick={() => mutate(() => symptomsService.save(item.id, { isActive: false }))}>Vô hiệu hóa</button></div>

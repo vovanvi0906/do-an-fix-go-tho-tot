@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import {
   View,
@@ -84,19 +85,19 @@ export default function PriceEstimateScreen() {
 
 const styles = StyleSheet.create({
   safeArea: { flex: 1, backgroundColor: '#F8FAFC' },
-  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 16, paddingVertical: 12, backgroundColor: '#FFF' },
-  backBtn: { padding: 4 },
-  headerTitle: { fontSize: 16, fontWeight: '700', color: '#0F172A' },
+  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: spacing.lg, paddingVertical: spacing.md, backgroundColor: '#FFF' },
+  backBtn: { padding: spacing.xs },
+  headerTitle: { fontSize: typography.body.fontSize, fontWeight: '700', color: '#0F172A' },
   placeholder: { width: 30 },
-  searchBox: { flexDirection: 'row', alignItems: 'center', marginHorizontal: 16, marginTop: 10, paddingHorizontal: 12, height: 42, backgroundColor: '#FFF', borderRadius: 12, borderWidth: 1, borderColor: '#E2E8F0', gap: 8 },
-  searchInput: { flex: 1, fontSize: 14, color: '#0F172A' },
-  tabsContainer: { backgroundColor: '#F8FAFC', paddingVertical: 10 },
-  tabsScroll: { paddingHorizontal: 16, gap: 8 },
-  tabChip: { paddingHorizontal: 16, paddingVertical: 7, borderRadius: 20, backgroundColor: '#FFF', borderWidth: 1, borderColor: '#E2E8F0' },
+  searchBox: { flexDirection: 'row', alignItems: 'center', marginHorizontal: spacing.lg, marginTop: spacing.sm, paddingHorizontal: spacing.md, height: 42, backgroundColor: '#FFF', borderRadius: radius.control, borderWidth: 1, borderColor: '#E2E8F0', gap: spacing.sm },
+  searchInput: { flex: 1, fontSize: typography.caption.fontSize, color: '#0F172A' },
+  tabsContainer: { backgroundColor: '#F8FAFC', paddingVertical: spacing.sm },
+  tabsScroll: { paddingHorizontal: spacing.lg, gap: spacing.sm },
+  tabChip: { paddingHorizontal: spacing.lg, paddingVertical: spacing.sm, borderRadius: radius.card, backgroundColor: '#FFF', borderWidth: 1, borderColor: '#E2E8F0' },
   tabChipActive: { backgroundColor: '#0084FF', borderColor: '#0084FF' },
-  tabText: { fontSize: 13, fontWeight: '600', color: '#64748B' },
+  tabText: { fontSize: typography.caption.fontSize, fontWeight: '600', color: '#64748B' },
   tabTextActive: { color: '#FFF', fontWeight: '700' },
   content: { flex: 1 },
-  contentContainer: { paddingHorizontal: 16, paddingTop: 6 },
-  loader: { marginTop: 40 },
+  contentContainer: { paddingHorizontal: spacing.lg, paddingTop: spacing.xs },
+  loader: { marginTop: spacing.xxxl },
 });

@@ -1,6 +1,8 @@
+// sizefile-exception: Worker detail modal composes profile, approval link, financial card, and FaceID review.
 import React from 'react';
 import { Link } from 'react-router-dom';
 import FaceReviewPanel from './FaceReviewPanel';
+import WorkerFinanceSummaryCard from './WorkerFinanceSummaryCard';
 import {
   X,
   Briefcase,
@@ -172,6 +174,11 @@ export default function WorkerDetailModal({ isOpen, onClose, worker }) {
           <Wrench className="w-4 h-4" />Duyệt dịch vụ đăng ký của thợ
         </Link>}
 
+        <WorkerFinanceSummaryCard workerId={worker.id} />
+
+        <Link to={`/admin/face-reviews?workerId=${encodeURIComponent(worker.id)}`} onClick={onClose} className="flex items-center justify-center gap-2 rounded-xl border border-emerald-300 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 font-semibold text-sm py-3 px-4">
+          <ShieldCheck className="w-4 h-4" />Mở trang duyệt xác thực FaceID
+        </Link>
         <FaceReviewPanel key={worker.id} workerId={worker.id} />
 
         {/* Footer */}

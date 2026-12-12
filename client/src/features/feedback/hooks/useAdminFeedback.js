@@ -5,7 +5,8 @@ export function useAdminFeedback() {
   const [rows, setRows] = useState([]);
   const [stats, setStats] = useState({ NEW: 0, READ: 0, REPLIED: 0, TOTAL: 0 });
   const [pagination, setPagination] = useState({ page: 1, limit: 20, total: 0, totalPages: 1 });
-  const [filters, setFilters] = useState({ status: 'ALL', category: 'ALL', search: '', page: 1 });
+  const [filters, setFilters] = useState({ status: 'ALL', category: 'ALL', search: '', dateFrom: '', dateTo: '', page: 1 });
+  const [toast, setToast] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [selected, setSelected] = useState(null);
@@ -58,6 +59,7 @@ export function useAdminFeedback() {
       const updated = res?.data || res;
       setSelected(updated);
       setRows((prev) => prev.map((r) => (r.id === updated.id ? updated : r)));
+      setToast({ type: 'success', message: 'Đã gửi phản hồi góp ý tới khách hàng.' });
       void load();
       return true;
     } catch (err) {
@@ -69,9 +71,22 @@ export function useAdminFeedback() {
     }
   }, [selected, load]);
 
+  const markAsRead = useCallback(async (id) => {
+    try {
+      const res = await adminFeedbackService.markRead(id);
+      const updated = res?.data || res;
+      setSelected(updated);
+      setRows((prev) => prev.map((r) => (r.id === updated.id ? updated : r)));
+      setToast({ type: 'success', message: 'Đã đánh dấu góp ý là đã đọc.' });
+      void load();
+    } catch (err) {
+      setError(err?.response?.data?.message || 'Không thể đánh dấu đã đọc.');
+    }
+  }, [load]);
+
   return {
-    rows, stats, pagination, filters, loading, error,
+    rows, stats, pagination, filters, loading, error, toast, setToast,
     selected, setSelected, loadingDetail, replying,
-    load, updateFilters, openFeedback, submitReply,
+    load, updateFilters, openFeedback, markAsRead, submitReply,
   };
 }

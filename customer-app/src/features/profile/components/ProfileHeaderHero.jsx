@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Image, Platform, StatusBar } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -88,8 +89,8 @@ export function ProfileHeaderHero({ user, displayName, avatarUrl, onEditPress, o
 }
 
 const styles = StyleSheet.create({
-  wrapper: { marginBottom: 18 },
-  heroGradient: { paddingHorizontal: 20, paddingBottom: 68, overflow: 'hidden' },
+  wrapper: { marginBottom: spacing.lg },
+  heroGradient: { paddingHorizontal: spacing.xl, paddingBottom: 68, overflow: 'hidden' },
   glowTopRight: {
     position: 'absolute', top: -36, right: -28, width: 140, height: 140,
     borderRadius: 70, backgroundColor: 'rgba(255,255,255,0.12)',
@@ -99,24 +100,24 @@ const styles = StyleSheet.create({
     borderRadius: 60, backgroundColor: 'rgba(255,255,255,0.08)',
   },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  headerTitle: { fontSize: 22, fontWeight: '700', color: '#FFFFFF', letterSpacing: -0.3 },
-  headerSubtitle: { fontSize: 12.5, color: '#E0F2FE', marginTop: 2, fontWeight: '500' },
+  headerTitle: { fontSize: typography.title.fontSize, fontWeight: '700', color: '#FFFFFF', letterSpacing: -0.3 },
+  headerSubtitle: { fontSize: typography.caption.fontSize, color: '#E0F2FE', marginTop: spacing.none, fontWeight: '500' },
   headerSettingsBtn: {
-    width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center',
+    width: 40, height: 40, borderRadius: radius.card, alignItems: 'center', justifyContent: 'center',
     backgroundColor: 'rgba(255,255,255,0.18)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.28)',
   },
   identityCard: {
-    marginHorizontal: 16, marginTop: -46, borderRadius: 22, padding: 16, borderWidth: 1,
+    marginHorizontal: spacing.lg, marginTop: -46, borderRadius: radius.card, padding: spacing.lg, borderWidth: 1,
     shadowColor: '#0F172A', shadowOffset: { width: 0, height: 8 }, shadowOpacity: 0.08, shadowRadius: 16, elevation: 5,
   },
-  identityTopRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  identityTopRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   avatarRing: { width: 62, height: 62, borderRadius: 31, borderWidth: 2, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   avatarImage: { width: '100%', height: '100%' },
-  identityInfo: { flex: 1, gap: 3 },
-  nameRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  displayName: { fontSize: 17.5, fontWeight: '700', flexShrink: 1 },
-  contactText: { fontSize: 13, fontWeight: '500' },
-  statusBadge: { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: 2, paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999 },
-  statusBadgeText: { fontSize: 11.5, fontWeight: '600' },
-  editCircleBtn: { width: 34, height: 34, borderRadius: 17, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  identityInfo: { flex: 1, gap: spacing.xs },
+  nameRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  displayName: { fontSize: typography.body.fontSize, fontWeight: '700', flexShrink: 1 },
+  contactText: { fontSize: typography.caption.fontSize, fontWeight: '500' },
+  statusBadge: { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: spacing.xs, marginTop: spacing.none, paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
+  statusBadgeText: { fontSize: typography.caption.fontSize, fontWeight: '600' },
+  editCircleBtn: { width: 34, height: 34, borderRadius: radius.card, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
 });

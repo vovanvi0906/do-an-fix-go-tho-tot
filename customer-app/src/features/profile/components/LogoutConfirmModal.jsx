@@ -1,3 +1,4 @@
+import { componentSize, elevation, radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Modal, Platform } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -16,7 +17,7 @@ export function LogoutConfirmModal({ visible, onCancel, onConfirm }) {
       >
         <TouchableOpacity
           nativeID="modal-logout-card"
-          style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}
+          accessibilityViewIsModal style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}
           activeOpacity={1}
           onPress={(e) => {
             if (Platform.OS === 'web') e?.stopPropagation?.();
@@ -44,7 +45,7 @@ export function LogoutConfirmModal({ visible, onCancel, onConfirm }) {
               onPress={onConfirm}
               activeOpacity={0.8}
             >
-              <Text style={styles.confirmText}>Đăng xuất</Text>
+              <Text style={[styles.confirmText, { color: colors.onBrand }]}>Đăng xuất</Text>
             </TouchableOpacity>
           </View>
         </TouchableOpacity>
@@ -54,17 +55,17 @@ export function LogoutConfirmModal({ visible, onCancel, onConfirm }) {
 }
 
 const styles = StyleSheet.create({
-  overlay: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24 },
+  overlay: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: spacing.section },
   card: {
-    width: '100%', maxWidth: 360, borderRadius: 24, borderWidth: 1, padding: 24, alignItems: 'center',
-    shadowColor: '#000', shadowOffset: { width: 0, height: 10 }, shadowOpacity: 0.2, shadowRadius: 20, elevation: 10,
+    width: '100%', maxWidth: 360, borderRadius: radius.card, borderWidth: 1, padding: spacing.section, alignItems: 'center',
+    ...elevation.floating,
   },
-  iconCircle: { width: 58, height: 58, borderRadius: 29, justifyContent: 'center', alignItems: 'center', marginBottom: 16 },
-  title: { fontSize: 18, fontWeight: '700', marginBottom: 8, textAlign: 'center' },
-  desc: { fontSize: 14, textAlign: 'center', lineHeight: 20, marginBottom: 24 },
-  actionRow: { flexDirection: 'row', gap: 12, width: '100%' },
-  cancelBtn: { flex: 1, height: 46, borderRadius: 12, justifyContent: 'center', alignItems: 'center' },
-  cancelText: { fontSize: 14.5, fontWeight: '600' },
-  confirmBtn: { flex: 1, height: 46, borderRadius: 12, justifyContent: 'center', alignItems: 'center' },
-  confirmText: { fontSize: 14.5, fontWeight: '600', color: '#FFFFFF' },
+  iconCircle: { width: 58, height: 58, borderRadius: 29, justifyContent: 'center', alignItems: 'center', marginBottom: spacing.lg },
+  title: { fontSize: typography.section.fontSize, fontWeight: '700', marginBottom: spacing.sm, textAlign: 'center' },
+  desc: { fontSize: typography.caption.fontSize, textAlign: 'center', lineHeight: typography.caption.lineHeight, marginBottom: spacing.section },
+  actionRow: { flexDirection: 'row', gap: spacing.md, width: '100%' },
+  cancelBtn: { flex: 1, minHeight: componentSize.button, paddingVertical: spacing.md, borderRadius: radius.control, justifyContent: 'center', alignItems: 'center' },
+  cancelText: { fontSize: typography.caption.fontSize, fontWeight: '600' },
+  confirmBtn: { flex: 1, minHeight: componentSize.button, paddingVertical: spacing.md, borderRadius: radius.control, justifyContent: 'center', alignItems: 'center' },
+  confirmText: { fontSize: typography.caption.fontSize, fontWeight: '600' },
 });

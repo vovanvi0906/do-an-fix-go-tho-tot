@@ -63,7 +63,7 @@ export default function AiScanModal({ visible, onClose, onConfirmBooking }: AiSc
         >
           <AiScanHeader step={modalStep} onClose={handleCloseModal} />
 
-          {modalStep === 'idle' ? (
+          {visible && modalStep === 'idle' ? (
             <AiScanIdleStep onLaunchCamera={handleLaunchCamera} onLaunchLibrary={handleLaunchLibrary} />
           ) : null}
 

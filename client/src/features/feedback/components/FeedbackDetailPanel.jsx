@@ -3,7 +3,7 @@ import { X, Send, CheckCircle2, User, Calendar } from 'lucide-react';
 import { formatVietnameseDateTime } from '../../../utils/formatDate';
 import { FEEDBACK_CATEGORY_LABELS, FEEDBACK_STATUS_META } from '../constants/feedbackConstants';
 
-export default function FeedbackDetailPanel({ item, loading, replying, onClose, onReply }) {
+export default function FeedbackDetailPanel({ item, loading, replying, onClose, onMarkRead, onReply }) {
   const [replyText, setReplyText] = useState('');
 
   useEffect(() => {
@@ -63,6 +63,16 @@ export default function FeedbackDetailPanel({ item, loading, replying, onClose, 
       </div>
 
       <form onSubmit={handleSubmit} className="p-3 border-t border-slate-200/80 dark:border-slate-800/80 space-y-2 bg-slate-50/70 dark:bg-[#111827]">
+        {item?.status === 'NEW' && onMarkRead ? (
+          <button
+            type="button"
+            onClick={() => onMarkRead(item.id)}
+            className="w-full py-1.5 px-3 rounded-lg border border-blue-300 dark:border-blue-700 text-blue-600 dark:text-blue-400 text-xs font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 cursor-pointer"
+          >
+            Đánh dấu đã đọc
+          </button>
+        ) : null}
+
         <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300">
           Phản hồi đến khách hàng
         </label>

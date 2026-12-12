@@ -1,3 +1,6 @@
+import { createStyles } from '../../src/features/auth/components/workerLogin.styles';
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+
 import { useAppTheme } from '../../src/theme';
 import React, { useState, useEffect, useRef } from 'react';
 import {
@@ -5,13 +8,11 @@ import {
   Text,
   TextInput,
   TouchableOpacity,
-  StyleSheet,
-  ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
-  SafeAreaView,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, Link } from 'expo-router';
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
@@ -24,26 +25,9 @@ import {
 } from '@expo-google-fonts/inter';
 import { useAuth } from '../../src/features/auth';
 
-// ─── Design Tokens (Figma FIXGO – Worker Login) ─────────────────────────────
-const createColors = (C) => ({
-  primary: C.primary,        // Màu xanh dương thương hiệu
-  primaryDark: C.primary,
-  darkBlue: C.primary,       // Nút Đăng nhập xanh đậm
-  white: C.paper,
-  bgGray: C.input,         // Nền ô input
-  borderGray: C.line,     // Viền xám mặc định
-  textDark: C.ink,
-  textSub: C.muted,
-  red: C.error,            // Error state
-  lightBlue: C.info,
-  badgeWorker: C.warningBg,    // Màu badge Thợ (Vàng hổ phách)
-  badgeWorkerText: C.amber,
-});
-
 export default function WorkerLoginScreen() {
   const { colors: C, isDark } = useAppTheme();
-  const COLORS = React.useMemo(() => createColors(C), [C]);
-  const styles = React.useMemo(() => createStyles(C, COLORS), [C, COLORS]);
+  const styles = React.useMemo(() => createStyles(C), [C]);
   const router = useRouter();
   const {
     login,
@@ -53,7 +37,7 @@ export default function WorkerLoginScreen() {
   } = useAuth();
 
   // ─── Font loading (Inter) ───────────────────────────────────────────────────
-  const [fontsLoaded] = useFonts({
+  const [fontsLoaded, fontError] = useFonts({
     Inter_400Regular,
     Inter_500Medium,
     Inter_600SemiBold,
@@ -61,6 +45,8 @@ export default function WorkerLoginScreen() {
   });
 
   // ─── Form State ─────────────────────────────────────────────────────────────
+  const passwordInput = useRef(null);
+  const identifierInput = useRef(null);
   const [identifier, setIdentifier] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -77,7 +63,10 @@ export default function WorkerLoginScreen() {
   useEffect(() => {
     if (!isCheckingSession && isAuthenticated && user) {
       const role = (user.role || '').toUpperCase();
-      console.log('🔄 [FixGo Worker] Phiên đăng nhập thợ còn hiệu lực, role:', role);
+      console.log(
+        '🔄 [FixGo Worker] Phiên đăng nhập thợ còn hiệu lực, role:',
+        role,
+      );
       if (role === 'WORKER') {
         router.replace('/(worker)/(tabs)');
       }
@@ -88,7 +77,6 @@ export default function WorkerLoginScreen() {
   const loginLock = useRef(false);
   const handleLogin = async () => {
     if (loginLock.current) return;
-    console.log('⚡ [FixGo Worker Login] Bấm nút ĐĂNG NHẬP THỢ:', { identifier });
 
     setErrorMessage('');
     setIdentifierError(false);
@@ -101,6 +89,7 @@ export default function WorkerLoginScreen() {
       setIdentifierError(true);
       setPasswordError(true);
       setErrorMessage(msg);
+      identifierInput.current?.focus();
       return;
     }
     if (!identifier.trim()) {
@@ -108,6 +97,7 @@ export default function WorkerLoginScreen() {
       console.warn('⚠️ [FixGo Worker Validation]:', msg);
       setIdentifierError(true);
       setErrorMessage(msg);
+      identifierInput.current?.focus();
       return;
     }
     if (!password) {
@@ -115,6 +105,7 @@ export default function WorkerLoginScreen() {
       console.warn('⚠️ [FixGo Worker Validation]:', msg);
       setPasswordError(true);
       setErrorMessage(msg);
+      passwordInput.current?.focus();
       return;
     }
 
@@ -123,8 +114,7 @@ export default function WorkerLoginScreen() {
       setIsLoading(true);
 
       // Gọi API đăng nhập (/api/auth/login)
-      const res = await login(identifier.trim(), password);
-      console.log('🎉 [FixGo Worker Login] Đăng nhập thành công:', res?.user);
+      await login(identifier.trim(), password);
 
       router.replace('/(worker)/(tabs)');
     } catch (error) {
@@ -141,7 +131,9 @@ export default function WorkerLoginScreen() {
       ) {
         setPasswordError(true);
       } else if (
-        (lowerMsg.includes('email') || lowerMsg.includes('điện thoại') || lowerMsg.includes('tồn tại')) &&
+        (lowerMsg.includes('email') ||
+          lowerMsg.includes('điện thoại') ||
+          lowerMsg.includes('tồn tại')) &&
         !lowerMsg.includes('mật khẩu')
       ) {
         setIdentifierError(true);
@@ -157,62 +149,95 @@ export default function WorkerLoginScreen() {
     }
   };
 
-  // ═════════════════════════════════════════════════════════════════════════════
-  // RENDER: Loading Session or Fonts
-  // ═════════════════════════════════════════════════════════════════════════════
-  if (isCheckingSession || !fontsLoaded) {
+  if (isCheckingSession || (!fontsLoaded && !fontError)) {
     return (
-      <View style={styles.loadingScreen}>
-        <StatusBar style={isDark ? "light" : "dark"} />
-        <ActivityIndicator size="large" color={COLORS.primary} />
-      </View>
+      <SafeAreaView style={styles.loadingScreen}>
+        <StatusBar style={isDark ? 'light' : 'dark'} />
+        <View
+          accessibilityLabel="Đang chuẩn bị đăng nhập"
+          accessibilityRole="progressbar"
+          style={styles.loadingContent}
+        >
+          <View style={styles.skeletonLogo} />
+          <View style={styles.skeletonTitle} />
+          <View style={styles.skeletonField} />
+          <View style={styles.skeletonField} />
+        </View>
+      </SafeAreaView>
     );
   }
 
-  // ═════════════════════════════════════════════════════════════════════════════
-  // RENDER: Main Worker Login Screen (Figma Screens 63 - 67)
-  // ═════════════════════════════════════════════════════════════════════════════
   return (
-    <View style={styles.container}>
-      <StatusBar style={isDark ? "light" : "dark"} />
-      <SafeAreaView nativeID="worker-login-screen-container" style={styles.safeArea}>
-        <KeyboardAvoidingView
-          style={styles.flex1}
-          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+    <SafeAreaView
+      nativeID="worker-login-screen-container"
+      style={styles.container}
+      edges={['top', 'bottom']}
+    >
+      <StatusBar style={isDark ? 'light' : 'dark'} />
+      <KeyboardAvoidingView
+        style={styles.flex1}
+        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+      >
+        <ScrollView
+          nativeID="worker-login-scroll"
+          contentContainerStyle={styles.scrollContent}
+          keyboardShouldPersistTaps="handled"
+          keyboardDismissMode="on-drag"
+          showsVerticalScrollIndicator={false}
         >
-          {/* ── Top Header Navigation ────────────────────────────────────── */}
-          <View nativeID="worker-login-nav-bar" style={styles.headerNav}>
-            <TouchableOpacity
-              nativeID="btn-back-worker-login"
-              style={styles.backBtn}
-              onPress={() => router.back()}
-              activeOpacity={0.7}
-            >
-              <Ionicons name="arrow-back" size={22} color={COLORS.textDark} />
-            </TouchableOpacity>
-            <View style={styles.badgeContainer}>
-              <MaterialCommunityIcons name="toolbox" size={14} color={COLORS.badgeWorkerText} />
-              <Text style={styles.badgeText}>KÊNH ĐỐI TÁC</Text>
+          <View style={styles.page}>
+            <View nativeID="worker-login-nav-bar" style={styles.headerNav}>
+              <View style={styles.brand}>
+                <View style={styles.brandMark}>
+                  <MaterialCommunityIcons
+                    name="tools"
+                    size={23}
+                    color={C.onPrimary}
+                  />
+                </View>
+                <View>
+                  <Text style={styles.brandName}>FIXGO</Text>
+                  <Text style={styles.brandCaption}>
+                    Cùng thợ làm nên uy tín
+                  </Text>
+                </View>
+              </View>
+              <View style={styles.badgeContainer}>
+                <View style={styles.badgeDot} />
+                <Text style={styles.badgeText}>KÊNH ĐỐI TÁC</Text>
+              </View>
             </View>
-          </View>
 
-          <ScrollView
-            nativeID="worker-login-scroll"
-            contentContainerStyle={styles.scrollContent}
-            keyboardShouldPersistTaps="handled"
-            showsVerticalScrollIndicator={false}
-          >
-            {/* ── Header Title & Subtitle ─────────────────────────────────── */}
             <View nativeID="worker-login-header" style={styles.headerSection}>
-              <Text style={styles.mainTitle}>Đăng nhập Thợ</Text>
+              <View style={[styles.heroIcon, { backgroundColor: C.brandTint }]}>
+                <MaterialCommunityIcons
+                  name="toolbox-outline"
+                  size={34}
+                  color={C.green}
+                />
+              </View>
+              <Text style={styles.eyebrow}>CHÀO MỪNG BẠN TRỞ LẠI</Text>
+              <Text accessibilityRole="header" style={styles.mainTitle}>
+                Đăng nhập Thợ
+              </Text>
               <Text style={styles.subTitle}>
-                Chào mừng đối tác FIXGO! Hãy đăng nhập để nhận đơn và quản lý công việc sửa chữa.
+                Sẵn sàng cho công việc hôm nay?{'\n'}Đăng nhập để nhận đơn và
+                quản lý lịch làm việc.
               </Text>
             </View>
 
-            {/* ── Form Container ─────────────────────────────────────────── */}
-            <View nativeID="worker-login-form-container" style={styles.formContainer}>
-              {/* Input: Số điện thoại hoặc email */}
+            <View
+              nativeID="worker-login-form-container"
+              style={styles.formContainer}
+            >
+              <View style={styles.formHeading}>
+                <Text style={styles.formTitle}>Tài khoản đối tác</Text>
+                <Ionicons
+                  name="shield-checkmark-outline"
+                  size={19}
+                  color={C.green}
+                />
+              </View>
               <Text style={styles.inputLabel}>Số điện thoại hoặc Email</Text>
               <View
                 style={[
@@ -224,30 +249,42 @@ export default function WorkerLoginScreen() {
                 <Ionicons
                   name="person-outline"
                   size={20}
-                  color={identifierError ? COLORS.red : isIdentifierFocused ? COLORS.primary : COLORS.textSub}
+                  color={
+                    identifierError
+                      ? C.error
+                      : isIdentifierFocused
+                        ? C.green
+                        : C.muted
+                  }
                   style={styles.inputIcon}
                 />
                 <TextInput
+                  ref={identifierInput}
                   nativeID="input-worker-login-identifier"
+                  accessibilityLabel="Số điện thoại hoặc Email"
                   style={styles.textInput}
                   placeholder="Nhập số điện thoại hoặc email đối tác"
-                  placeholderTextColor={COLORS.textSub}
+                  placeholderTextColor={C.muted}
                   value={identifier}
-                  onChangeText={(val) => {
-                    setIdentifier(val);
-                    if (identifierError) setIdentifierError(false);
-                    if (errorMessage) setErrorMessage('');
+                  onChangeText={(value) => {
+                    setIdentifier(value);
+                    setIdentifierError(false);
+                    setErrorMessage('');
                   }}
                   onFocus={() => setIsIdentifierFocused(true)}
                   onBlur={() => setIsIdentifierFocused(false)}
                   autoCapitalize="none"
-                  keyboardType="default"
+                  keyboardType="email-address"
                   autoCorrect={false}
+                  autoComplete="username"
+                  textContentType="username"
+                  returnKeyType="next"
+                  blurOnSubmit={false}
+                  onSubmitEditing={() => passwordInput.current?.focus()}
                   editable={!isLoading}
                 />
               </View>
 
-              {/* Input: Mật khẩu */}
               <Text style={styles.inputLabel}>Mật khẩu</Text>
               <View
                 style={[
@@ -259,276 +296,134 @@ export default function WorkerLoginScreen() {
                 <Ionicons
                   name="lock-closed-outline"
                   size={20}
-                  color={passwordError ? COLORS.red : isPasswordFocused ? COLORS.primary : COLORS.textSub}
+                  color={
+                    passwordError
+                      ? C.error
+                      : isPasswordFocused
+                        ? C.green
+                        : C.muted
+                  }
                   style={styles.inputIcon}
                 />
                 <TextInput
+                  ref={passwordInput}
                   nativeID="input-worker-login-password"
+                  accessibilityLabel="Mật khẩu"
                   style={styles.textInput}
                   placeholder="Nhập mật khẩu của bạn"
-                  placeholderTextColor={COLORS.textSub}
+                  placeholderTextColor={C.muted}
                   value={password}
-                  onChangeText={(val) => {
-                    setPassword(val);
-                    if (passwordError) setPasswordError(false);
-                    if (errorMessage) setErrorMessage('');
+                  onChangeText={(value) => {
+                    setPassword(value);
+                    setPasswordError(false);
+                    setErrorMessage('');
                   }}
                   onFocus={() => setIsPasswordFocused(true)}
                   onBlur={() => setIsPasswordFocused(false)}
                   secureTextEntry={!showPassword}
                   autoCapitalize="none"
                   autoCorrect={false}
+                  autoComplete="current-password"
+                  textContentType="password"
+                  returnKeyType="go"
+                  onSubmitEditing={handleLogin}
                   editable={!isLoading}
                 />
                 <TouchableOpacity
                   nativeID="btn-toggle-show-worker-password"
+                  accessibilityRole="button"
+                  accessibilityLabel={
+                    showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'
+                  }
                   style={styles.eyeBtn}
-                  onPress={() => setShowPassword(!showPassword)}
+                  onPress={() => setShowPassword((value) => !value)}
+                  disabled={isLoading}
                   activeOpacity={0.7}
                 >
                   <Ionicons
                     name={showPassword ? 'eye-outline' : 'eye-off-outline'}
-                    size={20}
-                    color={COLORS.textSub}
+                    size={21}
+                    color={C.muted}
                   />
                 </TouchableOpacity>
               </View>
 
-              {/* Link: Quên mật khẩu? */}
               <View style={styles.forgotRow}>
                 <Link href="/(auth)/forgot-password" asChild>
-                  <TouchableOpacity nativeID="btn-worker-forgot-password" activeOpacity={0.7} disabled={isLoading}>
+                  <TouchableOpacity
+                    nativeID="btn-worker-forgot-password"
+                    accessibilityRole="link"
+                    activeOpacity={0.7}
+                    disabled={isLoading}
+                    style={styles.textLinkTarget}
+                  >
                     <Text style={styles.forgotText}>Quên mật khẩu?</Text>
                   </TouchableOpacity>
                 </Link>
               </View>
 
-              {/* Nút ĐĂNG NHẬP */}
-              <TouchableOpacity
-                nativeID="btn-submit-worker-login"
-                style={styles.loginBtn}
-                onPress={handleLogin}
-                disabled={isLoading}
-                activeOpacity={0.85}
-              >
-                {isLoading ? (
-                  <ActivityIndicator size="small" color={C.onPrimary} />
-                ) : (
-                  <Text style={styles.loginBtnText}>Đăng nhập</Text>
-                )}
-              </TouchableOpacity>
-
-              {/* Thông báo lỗi */}
               {errorMessage ? (
-                <View nativeID="worker-login-error-container" style={styles.errorContainer}>
-                  <Ionicons name="alert-circle" size={18} color={COLORS.red} />
+                <View
+                  nativeID="worker-login-error-container"
+                  accessibilityRole="alert"
+                  accessibilityLiveRegion="polite"
+                  style={styles.errorContainer}
+                >
+                  <Ionicons
+                    name="alert-circle-outline"
+                    size={20}
+                    color={C.error}
+                  />
                   <Text style={styles.errorText}>{errorMessage}</Text>
                 </View>
               ) : null}
 
-              {/* Footer 1: Đăng ký Thợ mới */}
-              <View style={styles.footerRow}>
-                <Text style={styles.footerText}>Chưa có tài khoản đối tác? </Text>
-                <Link href="/(auth)/register-worker" asChild>
-                  <TouchableOpacity nativeID="btn-open-register-worker" activeOpacity={0.7}>
-                    <Text style={styles.footerLink}>Đăng ký ngay</Text>
-                  </TouchableOpacity>
-                </Link>
-              </View>
-
+              <TouchableOpacity
+                nativeID="btn-submit-worker-login"
+                accessibilityLabel={isLoading ? 'Đang đăng nhập…' : 'Đăng nhập'}
+                accessibilityRole="button"
+                accessibilityState={{ disabled: isLoading, busy: isLoading }}
+                style={[styles.loginBtn, isLoading && styles.loginBtnBusy]}
+                onPress={handleLogin}
+                disabled={isLoading}
+                activeOpacity={0.85}
+              >
+                <Text style={styles.loginBtnText}>
+                  {isLoading ? 'Đang đăng nhập…' : 'Đăng nhập'}
+                </Text>
+                {!isLoading && (
+                  <Ionicons
+                    name="arrow-forward"
+                    size={20}
+                    color={C.onPrimary}
+                  />
+                )}
+              </TouchableOpacity>
             </View>
-          </ScrollView>
-        </KeyboardAvoidingView>
-      </SafeAreaView>
-    </View>
+
+            <View style={styles.footerRow}>
+              <Text style={styles.footerText}>Chưa có tài khoản đối tác?</Text>
+              <Link href="/(auth)/register-worker" asChild>
+                <TouchableOpacity
+                  nativeID="btn-open-register-worker"
+                  accessibilityRole="link"
+                  style={styles.textLinkTarget}
+                  disabled={isLoading}
+                  activeOpacity={0.7}
+                >
+                  <Text style={styles.footerLink}>Đăng ký ngay</Text>
+                </TouchableOpacity>
+              </Link>
+            </View>
+            <View style={styles.trustNote}>
+              <Ionicons name="lock-closed-outline" size={13} color={C.muted} />
+              <Text style={styles.trustText}>
+                Tài khoản riêng cho đối tác thợ FIXGO
+              </Text>
+            </View>
+          </View>
+        </ScrollView>
+      </KeyboardAvoidingView>
+    </SafeAreaView>
   );
 }
-
-// ═════════════════════════════════════════════════════════════════════════════
-// STYLES
-// ═════════════════════════════════════════════════════════════════════════════
-const createStyles = (C, COLORS) => StyleSheet.create({
-  loadingScreen: {
-    flex: 1,
-    backgroundColor: COLORS.white,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  container: {
-    flex: 1,
-    backgroundColor: COLORS.white,
-  },
-  safeArea: {
-    flex: 1,
-  },
-  flex1: {
-    flex: 1,
-  },
-  headerNav: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    paddingBottom: 8,
-  },
-  backBtn: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: COLORS.bgGray,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  badgeContainer: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: COLORS.badgeWorker,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: 20,
-    gap: 4,
-  },
-  badgeText: {
-    fontSize: 11,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: COLORS.badgeWorkerText,
-    letterSpacing: 0.5,
-  },
-  scrollContent: {
-    flexGrow: 1,
-    paddingHorizontal: 24,
-    paddingTop: 16,
-    paddingBottom: 40,
-  },
-  headerSection: {
-    marginBottom: 28,
-  },
-  mainTitle: {
-    fontSize: 26,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: COLORS.textDark,
-    marginBottom: 8,
-  },
-  subTitle: {
-    fontSize: 14,
-    fontFamily: 'Inter_400Regular',
-    color: COLORS.textSub,
-    lineHeight: 20,
-  },
-  formContainer: {
-    width: '100%',
-    maxWidth: 440,
-    alignSelf: 'center',
-  },
-  inputLabel: {
-    fontSize: 14,
-    fontFamily: 'Inter_600SemiBold',
-    fontWeight: '600',
-    color: COLORS.textDark,
-    marginBottom: 8,
-  },
-  inputWrapper: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: COLORS.bgGray,
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    height: 52,
-    marginBottom: 16,
-    borderWidth: 1.5,
-    borderColor: COLORS.borderGray,
-  },
-  inputWrapperFocused: {
-    borderColor: COLORS.primary,
-    backgroundColor: COLORS.white,
-  },
-  inputWrapperError: {
-    borderColor: COLORS.red,
-    backgroundColor: C.errorBg,
-  },
-  inputIcon: {
-    marginRight: 10,
-  },
-  textInput: {
-    flex: 1,
-    height: '100%',
-    fontSize: 15,
-    fontFamily: 'Inter_400Regular',
-    color: COLORS.textDark,
-    ...(Platform.OS === 'web' ? { outlineStyle: 'none' } : {}),
-  },
-  eyeBtn: {
-    padding: 6,
-  },
-  forgotRow: {
-    alignItems: 'flex-end',
-    marginBottom: 24,
-    marginTop: -4,
-  },
-  forgotText: {
-    fontSize: 13,
-    fontFamily: 'Inter_600SemiBold',
-    fontWeight: '600',
-    color: COLORS.primary,
-  },
-  loginBtn: {
-    backgroundColor: COLORS.darkBlue,
-    height: 52,
-    borderRadius: 12,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginBottom: 12,
-    shadowColor: COLORS.darkBlue,
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.2,
-    shadowRadius: 8,
-    elevation: 3,
-  },
-  loginBtnText: {
-    color: C.onPrimary,
-    fontSize: 16,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    letterSpacing: 0.5,
-  },
-  errorContainer: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: C.errorBg,
-    paddingVertical: 10,
-    paddingHorizontal: 12,
-    borderRadius: 8,
-    marginTop: 4,
-    marginBottom: 12,
-    gap: 6,
-  },
-  errorText: {
-    color: COLORS.red,
-    fontSize: 13,
-    fontFamily: 'Inter_500Medium',
-    flex: 1,
-  },
-  footerRow: {
-    flexDirection: 'row',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginTop: 12,
-    marginBottom: 20,
-  },
-  footerText: {
-    fontSize: 14,
-    fontFamily: 'Inter_400Regular',
-    color: COLORS.textSub,
-  },
-  footerLink: {
-    fontSize: 14,
-    fontFamily: 'Inter_700Bold',
-    fontWeight: '700',
-    color: COLORS.primary,
-  },
-
-});

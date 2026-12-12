@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 import { useAppTheme } from '../../../theme';
 import React, { useRef, useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
@@ -56,13 +57,13 @@ export function OrderFeedbackCard({ order, disabled }) {
   </View>;
 }
 const createStyles = C => StyleSheet.create({
-  card: { backgroundColor: C.surface, borderWidth: 1, borderColor: C.border, borderRadius: 16, padding: 16, gap: 12 },
-  heading: { flexDirection: 'row', alignItems: 'center', gap: 8 }, title: { flex: 1, fontSize: 16, fontWeight: '700', color: C.textDark },
-  description: { fontSize: 13, lineHeight: 20, color: C.textSub }, label: { fontSize: 13, color: C.textBody, fontWeight: '600' },
-  categories: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 }, chip: { paddingVertical: 9, paddingHorizontal: 12, borderRadius: 20, borderWidth: 1, borderColor: C.border }, selectedChip: { backgroundColor: C.primaryLight, borderColor: C.primary }, chipText: { fontSize: 12, color: C.textSub, fontWeight: '600' },
-  input: { padding: 12, borderWidth: 1, borderColor: C.border, borderRadius: 12, backgroundColor: C.inputBg, color: C.textDark, fontSize: 14 }, textarea: { minHeight: 110, textAlignVertical: 'top' }, counter: { color: C.textSub, fontSize: 11, textAlign: 'right' },
-  primary: { minHeight: 50, borderRadius: 12, backgroundColor: C.primary, alignItems: 'center', justifyContent: 'center', padding: 12 }, primaryText: { color: C.onPrimary, fontWeight: '700', fontSize: 14 },
-  outline: { minHeight: 48, borderWidth: 1, borderColor: C.primaryLight, borderRadius: 12, alignItems: 'center', justifyContent: 'center', padding: 12, backgroundColor: C.primaryLight }, outlineText: { color: C.primary, fontSize: 14, fontWeight: '700' },
-  cancel: { minHeight: 44, alignItems: 'center', justifyContent: 'center' }, error: { color: C.amber, fontSize: 13, lineHeight: 19 }, disabled: { opacity: 0.5 },
-  success: { backgroundColor: C.emeraldLight, borderRadius: 12, padding: 12, gap: 5 }, successText: { color: C.emerald, fontWeight: '700', fontSize: 13 },
+  card: { backgroundColor: C.surface, borderWidth: 1, borderColor: C.border, borderRadius: radius.card, padding: spacing.lg, gap: spacing.md },
+  heading: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm }, title: { flex: 1, fontSize: typography.body.fontSize, fontWeight: '700', color: C.textDark },
+  description: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, color: C.textSub }, label: { fontSize: typography.caption.fontSize, color: C.textBody, fontWeight: '600' },
+  categories: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }, chip: { paddingVertical: spacing.sm, paddingHorizontal: spacing.md, borderRadius: radius.card, borderWidth: 1, borderColor: C.border }, selectedChip: { backgroundColor: C.primaryLight, borderColor: C.primary }, chipText: { fontSize: typography.caption.fontSize, color: C.textSub, fontWeight: '600' },
+  input: { padding: spacing.md, borderWidth: 1, borderColor: C.border, borderRadius: radius.control, backgroundColor: C.inputBg, color: C.textDark, fontSize: typography.caption.fontSize }, textarea: { minHeight: 110, textAlignVertical: 'top' }, counter: { color: C.textSub, fontSize: typography.caption.fontSize, textAlign: 'right' },
+  primary: { minHeight: componentSize.input, borderRadius: radius.control, backgroundColor: C.primary, alignItems: 'center', justifyContent: 'center', padding: spacing.md }, primaryText: { color: C.onPrimary, fontWeight: '700', fontSize: typography.caption.fontSize },
+  outline: { minHeight: componentSize.touch, borderWidth: 1, borderColor: C.primaryLight, borderRadius: radius.control, alignItems: 'center', justifyContent: 'center', padding: spacing.md, backgroundColor: C.primaryLight }, outlineText: { color: C.primary, fontSize: typography.caption.fontSize, fontWeight: '700' },
+  cancel: { minHeight: componentSize.touch, alignItems: 'center', justifyContent: 'center' }, error: { color: C.amber, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight }, disabled: { opacity: 0.5 },
+  success: { backgroundColor: C.emeraldLight, borderRadius: radius.control, padding: spacing.md, gap: spacing.xs }, successText: { color: C.emerald, fontWeight: '700', fontSize: typography.caption.fontSize },
 });

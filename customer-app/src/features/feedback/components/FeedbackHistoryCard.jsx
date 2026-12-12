@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, ActivityIndicator, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -63,17 +64,17 @@ export function FeedbackHistoryCard({ feedbacks, loading }) {
 }
 
 const styles = StyleSheet.create({
-  emptyCard: { borderRadius: 20, borderWidth: 1, padding: 24, alignItems: 'center', gap: 6 },
-  emptyTitle: { fontSize: 14.5, fontWeight: '700' },
-  emptySub: { fontSize: 12.5, textAlign: 'center' },
-  listWrap: { gap: 12 },
-  itemCard: { borderRadius: 18, borderWidth: 1, padding: 14, gap: 6 },
-  topRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
-  catBadge: { fontSize: 11.5, fontWeight: '700', paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8 },
-  statusBadge: { fontSize: 11.5, fontWeight: '700', paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999 },
-  title: { fontSize: 14.5, fontWeight: '700' },
-  content: { fontSize: 13, lineHeight: 18 },
-  replyBox: { marginTop: 6, padding: 10, borderRadius: 12, borderLeftWidth: 3, gap: 3 },
-  replyLabel: { fontSize: 12, fontWeight: '700' },
-  replyText: { fontSize: 13, lineHeight: 18 },
+  emptyCard: { borderRadius: radius.card, borderWidth: 1, padding: spacing.section, alignItems: 'center', gap: spacing.xs },
+  emptyTitle: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  emptySub: { fontSize: typography.caption.fontSize, textAlign: 'center' },
+  listWrap: { gap: spacing.md },
+  itemCard: { borderRadius: radius.card, borderWidth: 1, padding: spacing.md, gap: spacing.xs },
+  topRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: spacing.sm },
+  catBadge: { fontSize: typography.caption.fontSize, fontWeight: '700', paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.compact },
+  statusBadge: { fontSize: typography.caption.fontSize, fontWeight: '700', paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
+  title: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  content: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  replyBox: { marginTop: spacing.xs, padding: spacing.sm, borderRadius: radius.control, borderLeftWidth: 3, gap: spacing.xs },
+  replyLabel: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  replyText: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
 });

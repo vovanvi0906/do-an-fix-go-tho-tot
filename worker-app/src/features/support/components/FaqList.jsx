@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React, { useState } from 'react';
 import { View, Text } from 'react-native';
 import { SearchX } from 'lucide-react-native';
@@ -16,13 +17,13 @@ export function FaqList({ items, query, onAction, onTicket }) {
     );
   }
   return (
-    <View nativeID="help-faq-list" style={{ backgroundColor: C.paper, borderRadius: 16, borderWidth: 1, borderColor: C.line, paddingHorizontal: 16 }}>
+    <View nativeID="help-faq-list" style={{ backgroundColor: C.paper, borderRadius: radius.card, borderWidth: 1, borderColor: C.line, paddingHorizontal: spacing.lg }}>
       {items.map((item, index) => (
         <FaqItem key={item.id} item={item} last={index === items.length - 1}
           expanded={openId === item.id} onToggle={(id) => setOpenId((cur) => (cur === id ? null : id))}
           onAction={onAction} onTicket={onTicket} />
       ))}
-      {query ? <Text style={{ fontSize: 12, color: C.muted, paddingBottom: 12 }}>{items.length} kết quả</Text> : null}
+      {query ? <Text style={{ fontSize: typography.caption.fontSize, color: C.muted, paddingBottom: spacing.md }}>{items.length} kết quả</Text> : null}
     </View>
   );
 }

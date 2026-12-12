@@ -1,0 +1,96 @@
+{
+  "auditName": "FIXGO_FULL_PAYMENT_WORKER_WALLET_FINANCIAL_AUDIT",
+  "mode": "AUDIT_ONLY",
+  "status": "COMPLETED",
+  "completedAt": "2026-12-09T20:30:00+07:00",
+  "repository": "/home/vanvi/Work/do-an-fix-go-tho-tot",
+  "gitBranch": "feat/object-detection-pipeline",
+  "constraintsRespected": {
+    "noBusinessCodeModified": true,
+    "noSchemaModified": true,
+    "noProjectDbWrites": true,
+    "readOnlyDbTransactionsUsed": true,
+    "noRealFinancialTransactions": true,
+    "secretsMasked": true,
+    "noGitCommitPushMerge": true,
+    "noAiOrFaceIdTouched": true
+  },
+  "deliverables": {
+    "directory": "docs/payment-wallet-audit",
+    "fileCount": 23,
+    "files": [
+      "00-README.md",
+      "01-EXECUTIVE-SUMMARY.md",
+      "02-CURRENT-PAYMENT-ARCHITECTURE.md",
+      "03-CUSTOMER-PAYMENT-FLOW.md",
+      "04-ORDER-AND-PAYMENT-FSM.md",
+      "05-PAYMENT-METHODS-AUDIT.md",
+      "06-CURRENT-MONEY-FLOW.md",
+      "07-WORKER-WALLET-AUDIT.md",
+      "08-COMMISSION-AND-PLATFORM-REVENUE.md",
+      "09-WITHDRAWAL-AND-PAYOUT.md",
+      "10-DATABASE-FINANCIAL-AUDIT.md",
+      "11-ADMIN-FINANCIAL-OPERATIONS.md",
+      "12-FINANCIAL-SECURITY-AUDIT.md",
+      "13-REFUND-CANCELLATION-DISPUTE.md",
+      "14-FINANCIAL-SCENARIOS.md",
+      "15-UI-UX-REVIEW.md",
+      "16-GAP-ANALYSIS.md",
+      "17-PROPOSED-ARCHITECTURE.md",
+      "18-IMPLEMENTATION-ROADMAP.md",
+      "19-TASK-CHECKLIST.md",
+      "20-EVIDENCE-INDEX.md",
+      "HANDOVER.md",
+      "checkpoint.json"
+    ]
+  },
+  "databaseAudit": {
+    "target": "ondemand_db (container: ondemand_postgres, READ ONLY)",
+    "tableCounts": {
+      "users": 11,
+      "worker_profiles": 6,
+      "customer_profiles": 4,
+      "orders": 14,
+      "payments": 4,
+      "commission_records": 4,
+      "worker_wallets": 6,
+      "wallets_legacy": 8,
+      "wallet_transactions": 5,
+      "worker_wallet_requests": 2,
+      "platform_bank_accounts": 1,
+      "worker_bank_accounts": 1,
+      "worker_bank_account_versions": 1,
+      "system_settings": 1,
+      "vouchers": 0,
+      "support_tickets": 0
+    },
+    "criticalFindings": [
+      "6/6 worker_wallets have +500000.00 VND drift vs SUM(wallet_transactions.amount) caused by seed.ts direct balance upsert",
+      "system_settings.workerMinimumBalance is currently 1 VND instead of 500000 VND",
+      "1 APPROVED DEPOSIT request (FG7AB0E4C7AB, 10000 VND) has bankTransferRef = NULL",
+      "4/4 payments are CASH + PAID totaling 100003.00 VND (one 100000 VND order, three 1 VND test orders)",
+      "WalletTransactionType enum lacks REFUND"
+    ]
+  },
+  "testVerification": {
+    "mode": "mocked_unit_tests_only",
+    "server": { "suitesPassed": 6, "suitesTotal": 6, "testsPassed": 43, "testsTotal": 43 },
+    "customerApp": { "suitesPassed": 4, "suitesTotal": 4, "testsPassed": 18, "testsTotal": 18 },
+    "workerApp": { "suitesPassed": 4, "suitesTotal": 4, "testsPassed": 42, "testsTotal": 42 },
+    "adminWeb": { "filesPassed": 3, "filesTotal": 3, "testsPassed": 12, "testsTotal": 12 },
+    "totalTestsPassed": 115
+  },
+  "gapsSummary": {
+    "P0": 5,
+    "P1": 8,
+    "P2": 6,
+    "P3": 3,
+    "total": 22
+  },
+  "limitations": [
+    "No real money transfer or live payment gateway calls executed",
+    "Disposable DB test suite (test:wallet:disposable) and concurrency-order-race.test.js were audited via code rather than executed",
+    "AdminService.getDashboardOverview and getDashboardActivitiesV1 (customer.fullName select on User) marked NEEDS_RUNTIME_VERIFICATION via live HTTP call",
+    "WITHDRAW flow has 0 runtime rows in ondemand_db so verified via code + unit specs only"
+  ]
+}

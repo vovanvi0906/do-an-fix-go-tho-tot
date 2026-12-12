@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useEffect, useState } from "react";
 import { View, Text, TextInput, Alert, Modal } from "react-native";
 import { useRouter } from "expo-router";
@@ -59,8 +60,8 @@ export default function EditWorkerProfileScreen() {
   return (
     <Page nativeID="worker-profile-edit-screen">
       <Heading title="Sửa thông tin tài khoản" />
-      <Card style={{ gap: 14 }}>
-        <View style={{ gap: 6 }}>
+      <Card style={{ gap: spacing.md }}>
+        <View style={{ gap: spacing.xs }}>
           <Text style={u.body}>Họ và tên</Text>
           <TextInput
             value={fullName}
@@ -71,14 +72,14 @@ export default function EditWorkerProfileScreen() {
             style={{
               borderWidth: 1,
               borderColor: C.line,
-              borderRadius: 12,
-              padding: 12,
+              borderRadius: radius.control,
+              padding: spacing.md,
               color: C.ink,
-              fontSize: 15,
+              fontSize: typography.body.fontSize,
             }}
           />
         </View>
-        <View style={{ gap: 6 }}>
+        <View style={{ gap: spacing.xs }}>
           <Text style={u.body}>Số điện thoại</Text>
           <TextInput
             value={phone}
@@ -90,17 +91,17 @@ export default function EditWorkerProfileScreen() {
             style={{
               borderWidth: 1,
               borderColor: C.line,
-              borderRadius: 12,
-              padding: 12,
+              borderRadius: radius.control,
+              padding: spacing.md,
               color: C.ink,
-              fontSize: 15,
+              fontSize: typography.body.fontSize,
             }}
           />
         </View>
-        <View style={{ gap: 6 }}>
+        <View style={{ gap: spacing.xs }}>
           <View style={{ flexDirection: "row", justifyContent: "space-between" }}>
             <Text style={u.body}>Giới thiệu / Kinh nghiệm</Text>
-            <Text style={{ fontSize: 12, color: C.muted }}>{bio.length}/150</Text>
+            <Text style={{ fontSize: typography.caption.fontSize, color: C.muted }}>{bio.length}/150</Text>
           </View>
           <TextInput
             value={bio}
@@ -114,10 +115,10 @@ export default function EditWorkerProfileScreen() {
             style={{
               borderWidth: 1,
               borderColor: C.line,
-              borderRadius: 12,
-              padding: 12,
+              borderRadius: radius.control,
+              padding: spacing.md,
               color: C.ink,
-              fontSize: 14,
+              fontSize: typography.caption.fontSize,
               minHeight: 84,
               textAlignVertical: "top",
             }}
@@ -128,14 +129,14 @@ export default function EditWorkerProfileScreen() {
         </Button>
       </Card>
       <Modal visible={savedModal} transparent animationType="fade">
-        <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.55)", justifyContent: "center", padding: 24 }}>
-          <View style={{ backgroundColor: C.paper, borderRadius: 20, padding: 24, alignItems: "center", gap: 12, borderWidth: 1, borderColor: C.line }}>
+        <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.55)", justifyContent: "center", padding: spacing.section }}>
+          <View style={{ backgroundColor: C.paper, borderRadius: radius.card, padding: spacing.section, alignItems: "center", gap: spacing.md, borderWidth: 1, borderColor: C.line }}>
             <View style={{ width: 56, height: 56, borderRadius: 28, backgroundColor: C.mint, alignItems: "center", justifyContent: "center" }}>
               <CheckCircle2 size={30} color={C.green} />
             </View>
-            <Text style={{ fontSize: 18, fontWeight: "700", color: C.ink }}>Cập nhật thành công</Text>
+            <Text style={{ fontSize: typography.section.fontSize, fontWeight: "700", color: C.ink }}>Cập nhật thành công</Text>
             <Text style={[u.body, { textAlign: "center" }]}>Thông tin tài khoản của bạn đã được lưu.</Text>
-            <View style={{ width: "100%", marginTop: 6 }}>
+            <View style={{ width: "100%", marginTop: spacing.xs }}>
               <Button onPress={() => { setSavedModal(false); router.back(); }}>Hoàn tất</Button>
             </View>
           </View>

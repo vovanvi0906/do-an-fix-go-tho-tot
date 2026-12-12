@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -65,7 +66,7 @@ export function ArrivedStepSection({
       )}
       {!isFaceChecked ? (
         <TouchableOpacity accessibilityRole="button" style={[styles.btnPrimary, pending && styles.btnDisabled]} disabled={pending} onPress={onOpenFace} activeOpacity={0.8}>
-          <Ionicons name="finger-print" size={18} color={C.onPrimary} style={{ marginRight: 6 }} />
+          <Ionicons name="finger-print" size={18} color={C.onPrimary} style={{ marginRight: spacing.xs }} />
           <Text style={styles.btnText}>CHECK-IN KHUÔN MẶT THỢ (AI FACE)</Text>
         </TouchableOpacity>
       ) : null}
@@ -93,28 +94,28 @@ export function ArrivedStepSection({
 }
 
 const createStyles = (C) => StyleSheet.create({
-  section: { backgroundColor: C.paper, borderRadius: 16, padding: 14, gap: 10, borderWidth: 1, borderColor: C.primary, marginBottom: 16 },
-  headingRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  headingIcon: { width: 48, height: 48, borderRadius: 14, backgroundColor: C.mint, alignItems: 'center', justifyContent: 'center' },
-  headingCopy: { flex: 1, gap: 4 },
-  eyebrow: { color: C.green, fontSize: 11, fontWeight: '800', letterSpacing: 1 },
-  description: { color: C.ink, fontSize: 14, lineHeight: 21 },
-  checklist: { flexDirection: 'row', paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: C.line },
-  checkItem: { flex: 1, alignItems: 'center', gap: 7 },
-  stepCircle: { width: 28, height: 28, borderRadius: 14, backgroundColor: C.bg, borderWidth: 1, borderColor: C.line, alignItems: 'center', justifyContent: 'center' },
+  section: { backgroundColor: C.paper, borderRadius: radius.card, padding: spacing.md, gap: spacing.sm, borderWidth: 1, borderColor: C.primary, marginBottom: spacing.lg },
+  headingRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  headingIcon: { width: 48, height: 48, borderRadius: radius.control, backgroundColor: C.mint, alignItems: 'center', justifyContent: 'center' },
+  headingCopy: { flex: 1, gap: spacing.xs },
+  eyebrow: { color: C.green, fontSize: typography.caption.fontSize, fontWeight: '700', letterSpacing: 1 },
+  description: { color: C.ink, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
+  checklist: { flexDirection: 'row', paddingVertical: spacing.md, borderBottomWidth: 1, borderBottomColor: C.line },
+  checkItem: { flex: 1, alignItems: 'center', gap: spacing.sm },
+  stepCircle: { width: 28, height: 28, borderRadius: radius.control, backgroundColor: C.bg, borderWidth: 1, borderColor: C.line, alignItems: 'center', justifyContent: 'center' },
   doneCircle: { backgroundColor: C.primary, borderColor: C.primary },
   activeCircle: { backgroundColor: C.primary, borderColor: C.primary },
-  stepNumber: { fontSize: 12, color: C.muted, fontWeight: '800' },
-  checkLabel: { color: C.muted, fontSize: 11, textAlign: 'center' },
+  stepNumber: { fontSize: typography.caption.fontSize, color: C.muted, fontWeight: '700' },
+  checkLabel: { color: C.muted, fontSize: typography.caption.fontSize, textAlign: 'center' },
   lockedButton: { backgroundColor: C.bg, borderWidth: 1, borderColor: C.line },
-  lockHint: { color: C.muted, fontSize: 12, textAlign: 'center' },
-  stepTitle: { fontSize: 21, fontWeight: '800', color: C.ink },
-  checkedBanner: { fontSize: 13, lineHeight: 19, color: C.amber, fontWeight: '600', backgroundColor: C.warningBg, padding: 10, borderRadius: 10 },
-  pendingHint: { fontSize: 12.5, lineHeight: 18, color: C.amber },
-  metaText: { fontSize: 13, color: C.ink },
-  savedText: { fontSize: 13.5, fontWeight: '700', color: C.green },
-  refreshText: { paddingVertical: 12, textAlign: 'center', fontSize: 13, fontWeight: '600', color: C.info },
-  btnPrimary: { minHeight: 54, padding: 12, gap: 8, borderRadius: 14, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
+  lockHint: { color: C.muted, fontSize: typography.caption.fontSize, textAlign: 'center' },
+  stepTitle: { fontSize: typography.section.fontSize, fontWeight: '700', color: C.ink },
+  checkedBanner: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, color: C.amber, fontWeight: '600', backgroundColor: C.warningBg, padding: spacing.sm, borderRadius: radius.control },
+  pendingHint: { fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, color: C.amber },
+  metaText: { fontSize: typography.caption.fontSize, color: C.ink },
+  savedText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: C.green },
+  refreshText: { paddingVertical: spacing.md, textAlign: 'center', fontSize: typography.caption.fontSize, fontWeight: '600', color: C.info },
+  btnPrimary: { minHeight: componentSize.input, padding: spacing.md, gap: spacing.sm, borderRadius: radius.control, backgroundColor: C.primary, flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
   btnDisabled: { opacity: 0.6 },
-  btnText: { flexShrink: 1, textAlign: 'center', color: C.onPrimary, fontSize: 14, fontWeight: '800' },
+  btnText: { flexShrink: 1, textAlign: 'center', color: C.onPrimary, fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

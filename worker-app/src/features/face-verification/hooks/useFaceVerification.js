@@ -19,6 +19,12 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
   const [cameraVisible, setCameraVisible] = useState(false);
   const imageRef = useRef(null);
   const [imageUri, setRawImageUri] = useState(null);
+  const documentRef = useRef(null), evidenceConsent = useRef(false);
+  const [documentUri, setRawDocumentUri] = useState(null);
+  const setDocumentUri = useCallback(uri => {
+    if (documentRef.current && documentRef.current !== uri) void deleteCaptureFile(documentRef.current);
+    documentRef.current = uri; setRawDocumentUri(uri);
+  }, []);
   const setImageUri = useCallback(uri => {
     if (imageRef.current && imageRef.current !== uri) void deleteCaptureFile(imageRef.current);
     imageRef.current = uri; setRawImageUri(uri);
@@ -39,7 +45,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
     setCameraVisible(false);
     captureSession.current = null; requestKey.current = null;
     setStatus(null); setStatusError(''); setLoadingStatus(true); setImageUri(null);
-    setResult(null); setShowModal(false);
+    setResult(null); setShowModal(false); setDocumentUri(null); evidenceConsent.current = false;
     try {
       const response = await apiClient.get('/workers/me/face/status', { signal: controller.signal, ...(orderId ? { params: { orderId } } : {}) });
       if (attempt === generation.current) setStatus(response.data || response);
@@ -52,7 +58,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
   const cancel = useCallback(() => {
     ++generation.current; pending.current?.abort(); captureSession.current = null; requestKey.current = null;
     lock.current = false; setIsAnalyzing(false); setLoadingStatus(false);
-    setCameraVisible(false); setImageUri(null); setResult(null); setShowModal(false); setStatus(null);
+    setCameraVisible(false); setImageUri(null); setDocumentUri(null); evidenceConsent.current = false; setResult(null); setShowModal(false); setStatus(null);
   }, []);
   useEffect(() => {
     refresh();
@@ -63,14 +69,43 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       } else if (nativeCameraOpen.current) nativeCameraSuspended.current = true;
       else cancel();
     });
-    return () => { ++generation.current; pending.current?.abort(); listener.remove(); void deleteCaptureFile(imageRef.current); };
+    return () => { ++generation.current; pending.current?.abort(); listener.remove(); void deleteCaptureFile(imageRef.current); void deleteCaptureFile(documentRef.current); };
   }, [refresh, cancel, orderId, mode]);
 
   const report = useCallback((message, retryCapture = false) => {
     setResult({ verified: false, message, retryCapture }); setShowModal(true);
   }, []);
+  const takeDocument = useCallback(async consent => {
+    if (lock.current) return;
+    if (consent !== true) { report('Vui lòng đồng ý lưu tạm ảnh khuôn mặt và giấy tờ trước khi chụp.'); return; }
+    const attempt = generation.current;
+    lock.current = true; nativeCameraOpen.current = true; setIsAnalyzing(true);
+    try {
+      const permission = await ImagePicker.requestCameraPermissionsAsync();
+      if (attempt !== generation.current) return;
+      if (!permission.granted) { report('Cần quyền camera để chụp giấy tờ.'); return; }
+      // Native editor returns the confirmed crop, so preview and upload use the
+      // same file. Android keeps a landscape ID-card frame with pan/pinch/resize.
+      const capture = await ImagePicker.launchCameraAsync({
+        cameraType: ImagePicker.CameraType.back,
+        allowsEditing: true,
+        aspect: [856, 540],
+        quality: .9,
+      });
+      if (attempt !== generation.current) { void deleteCaptureFile(capture.assets?.[0]?.uri); return; }
+      if (!capture.canceled && capture.assets?.[0]?.uri) {
+        setDocumentUri(capture.assets[0].uri); setImageUri(null);
+        captureSession.current = null; requestKey.current = null;
+      }
+    } catch (_) { if (attempt === generation.current) report('Chưa chụp được giấy tờ. Vui lòng thử lại.'); }
+    finally { nativeCameraOpen.current = false; if (attempt === generation.current) { lock.current = false; setIsAnalyzing(false); } }
+  }, [report, setDocumentUri, setImageUri]);
   const takeSelfie = useCallback(async consent => {
     if (lock.current) return;
+    if (mode === 'enrollment' && status?.enrollmentMethod === 'REMOTE_IDENTITY_REVIEW' && (consent !== true || !documentRef.current)) {
+      report('Đồng ý lưu tạm hai ảnh và chụp mặt giấy tờ có chân dung trước khi chụp khuôn mặt.'); return;
+    }
+    evidenceConsent.current = mode === 'enrollment' && consent === true;
     // Reuse persisted authorization; do not collect a second face capture for a valid proof.
     if (mode !== 'enrollment' && orderId && status?.canUseOrderProof === true &&
         isCurrentFaceProof(status.orderProof, 'ORDER', orderId)) {
@@ -128,14 +163,25 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
     setImageUri(uri);
   }, [report, setImageUri]);
   const closeCamera = useCallback(() => { setCameraVisible(false); }, []);
-  const verify = useCallback(async () => {
+  const verify = useCallback(async consent => {
     if (lock.current) return;
+    if (mode === 'enrollment' && status?.enrollmentMethod === 'REMOTE_IDENTITY_REVIEW' && consent !== true) {
+      report('Vui lòng xác nhận đồng ý lưu tạm hai ảnh trước khi gửi hồ sơ.'); return;
+    }
     const session = captureSession.current;
     if (!session || !imageUri || Date.parse(session.expiresAt) <= serverNow()) { report('Phiên xác thực chưa sẵn sàng hoặc đã hết hạn. Vui lòng chụp lại.'); return; }
     lock.current = true; setIsAnalyzing(true);
     const attempt = generation.current, controller = new AbortController(); pending.current = controller;
     try {
       const form = new FormData(); form.append('nonce', session.nonce);
+      if (mode === 'enrollment' && status?.enrollmentMethod === 'REMOTE_IDENTITY_REVIEW') {
+        if (!documentRef.current || evidenceConsent.current !== true) throw new Error('REMOTE_EVIDENCE_REQUIRED');
+        const uri = documentRef.current;
+        if (uri.startsWith('blob:') || uri.startsWith('data:')) form.append('identityDocument', await (await fetch(uri)).blob(), 'identity-document.jpg');
+        else if (/^(file|content):/.test(uri)) form.append('identityDocument', { uri, name: 'identity-document.jpg', type: 'image/jpeg' });
+        else throw new Error('LOCAL_CAPTURE_REQUIRED');
+        form.append('evidenceConsent', 'true');
+      }
       if (imageUri.startsWith('blob:') || imageUri.startsWith('data:')) form.append('image', await (await fetch(imageUri)).blob(), 'capture.jpg');
       else if (/^(file|content):/.test(imageUri)) form.append('image', { uri: imageUri, name: 'capture.jpg', type: 'image/jpeg' });
       else throw new Error('LOCAL_CAPTURE_REQUIRED');
@@ -148,14 +194,14 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       let result;
       if (mode === 'enrollment') {
         if (!outcome.enrolled || !['ENROLLED', 'PENDING_IDENTITY_REVIEW'].includes(current.enrollmentStatus) || current.templateVersion !== session.templateVersion) throw new Error('ENROLLMENT_NOT_CONFIRMED');
-        result = { enrolled: true, verified: false, trusted: current.enrollmentStatus === 'ENROLLED', message: current.enrollmentStatus === 'PENDING_IDENTITY_REVIEW' ? 'Mẫu đã lưu và đang chờ Admin đối chiếu danh tính có giám sát. Chưa thể xác thực theo đơn cho đến khi được xác nhận.' : 'Mẫu đã được xác nhận. Xác thực riêng cho từng đơn khi đã đến nơi.' };
+        result = { enrolled: true, verified: false, trusted: current.enrollmentStatus === 'ENROLLED', message: current.enrollmentStatus === 'PENDING_IDENTITY_REVIEW' ? 'Mẫu và ảnh đối chiếu đã gửi, đang chờ Admin duyệt danh tính. Chưa thể xác thực theo đơn cho đến khi được xác nhận.' : 'Mẫu đã được xác nhận. Xác thực riêng cho từng đơn khi đã đến nơi.' };
       } else {
         const proof = orderId ? current.orderProof : current.dailyProof;
         if (!outcome.verified || outcome.proof?.id !== proof?.id || proof?.templateVersion !== session.templateVersion || !isCurrentFaceProof(proof, orderId ? 'ORDER' : 'DAILY', orderId || null)) throw new Error('PROOF_NOT_CONFIRMED');
         result = { verified: true, proof, message: orderId ? 'Máy chủ đã xác nhận bằng chứng riêng cho công việc này (hiệu lực 5 phút). Quay lại đơn để chụp ảnh BEFORE và bấm Bắt đầu công việc.' : 'Máy chủ đã xác nhận check-in đầu ca.' };
       }
       captureSession.current = null; requestKey.current = null;
-      setResult(result); setShowModal(true); setImageUri(null);
+      setResult(result); setShowModal(true); setImageUri(null); setDocumentUri(null); evidenceConsent.current = false;
       onSuccess?.(result);
     } catch (error) {
       if (attempt === generation.current && !controller.signal.aborted) {
@@ -169,7 +215,7 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
       }
     }
     finally { if (attempt === generation.current) { lock.current = false; setIsAnalyzing(false); } }
-  }, [imageUri, mode, orderId, report, onSuccess]);
+  }, [imageUri, mode, orderId, report, onSuccess, status?.enrollmentMethod, setDocumentUri]);
 
   const recordConsent = useCallback(async consent => {
     if (consent !== true || !status?.requiredConsentVersion || lock.current) return;
@@ -217,6 +263,6 @@ export const useFaceVerification = (orderId, onSuccess, mode = 'daily', { embedd
     // Preserve request key/session/capture for an idempotent retry after network failure.
     setShowModal(false); setResult(null);
   }, []);
-  return { cameraVisible, acceptCapture, closeCamera, imageUri, isAnalyzing, result, showModal, status, statusError, loadingStatus,
-    takeSelfie, verify, recordConsent, withdraw, preflight, refresh, cancel, reset };
+  return { cameraVisible, acceptCapture, closeCamera, imageUri, documentUri, isAnalyzing, result, showModal, status, statusError, loadingStatus,
+    takeDocument, takeSelfie, verify, recordConsent, withdraw, preflight, refresh, cancel, reset };
 };

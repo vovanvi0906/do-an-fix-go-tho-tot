@@ -21,7 +21,7 @@ export default function CategoryToast({ toast }: CategoryToastProps) {
       ) : (
         <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
       )}
-      <span className="text-xs font-semibold">{toast.message}</span>
+      <span className="text-caption font-semibold">{toast.message}</span>
     </div>
   );
 }

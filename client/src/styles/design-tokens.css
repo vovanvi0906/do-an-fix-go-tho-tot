@@ -1,0 +1,84 @@
+/* DESIGN-SYSTEM.md: semantic vocabulary shared with native adapters. */
+@theme {
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-brand: #2563EB;
+  --color-brand-pressed: #1D4ED8;
+  --color-brand-tint: #EFF6FF;
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F9;
+  --color-surface-hover: #E2E8F0;
+  --color-text: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+  --color-border: #E2E8F0;
+  --color-control-border: #64748B;
+  --color-disabled-bg: #F1F5F9;
+  --color-disabled-text: #64748B;
+  --color-success: #15803D;
+  --color-success-bg: #F0FDF4;
+  --color-warning: #B45309;
+  --color-warning-bg: #FFFBEB;
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEF2F2;
+  --color-info: #0369A1;
+  --color-info-bg: #F0F9FF;
+  --color-on-brand: #FFFFFF;
+  --color-focus: #2563EB;
+  --color-scrim: rgba(15,23,42,0.48);
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --spacing-control: 40px;
+  --spacing-touch: 44px;
+  --text-body: 14px;
+  --text-body--line-height: 22px;
+  --text-caption: 12px;
+  --text-caption--line-height: 18px;
+  --text-page: 24px;
+  --text-page--line-height: 32px;
+  /* Existing semantic utility names remain source-compatible. */
+  --color-bg-base: var(--color-canvas);
+  --color-bg-surface: var(--color-surface);
+  --color-border-subtle: var(--color-border);
+  --color-text-primary: var(--color-text);
+  --color-accent-blue: var(--color-brand);
+  --color-accent-purple: var(--color-info);
+  --color-accent-green: var(--color-success);
+  --color-accent-amber: var(--color-warning);
+  --color-accent-red: var(--color-danger);
+  --color-blue-600: var(--color-brand);
+  --color-blue-700: var(--color-brand-pressed);
+}
+:root {
+  --motion-feedback: 120ms;
+  --motion-transition: 200ms;
+  --motion-sheet: 280ms;
+  --control-border-width: 1px;
+  --focus-width: 2px;
+  --shadow-floating: 0 2px 8px rgba(15,23,42,0.08);
+}
+:root.dark {
+  --color-canvas: #0F172A;
+  --color-surface: #162032;
+  --color-surface-muted: #1E293B;
+  --color-surface-hover: #334155;
+  --color-brand-tint: #172D50;
+  --color-success: #4ADE80;
+  --color-success-bg: #112D25;
+  --color-warning: #FBBF24;
+  --color-warning-bg: #332711;
+  --color-danger: #FB7185;
+  --color-danger-bg: #3A1B2A;
+  --color-info: #7DD3FC;
+  --color-info-bg: #122D40;
+  --color-scrim: rgba(2,6,23,0.72);
+  --shadow-floating: 0 8px 24px rgba(0,0,0,0.24);
+  --color-text: #F1F5F9;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted: #94A3B8;
+  --color-border: #334155;
+  --color-control-border: #94A3B8;
+  --color-disabled-bg: #1E293B;
+  --color-disabled-text: #94A3B8;
+  --color-focus: #93C5FD;
+}

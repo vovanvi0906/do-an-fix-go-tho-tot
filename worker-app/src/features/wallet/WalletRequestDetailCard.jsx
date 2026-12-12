@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../theme/tokens';
 import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { CheckCircle2, Clock, X, XCircle } from 'lucide-react-native';
@@ -60,7 +61,7 @@ export function WalletRequestDetailCard({ request, onCancel, cancelling, onDismi
   const borderTone = request.status === 'APPROVED' ? C.green : request.status === 'PENDING' ? C.amber : C.line;
 
   return (
-    <Card nativeID="wallet-request-detail-card" style={{ gap: 12, borderColor: borderTone }}>
+    <Card nativeID="wallet-request-detail-card" style={{ gap: spacing.md, borderColor: borderTone }}>
       <View style={s.head}>
         <View style={s.headLeft}><StatusBadge status={request.status} /><Text style={[s.title, { color: C.ink }]}>{title}</Text></View>
         {onDismiss ? <TouchableOpacity accessibilityRole="button" accessibilityLabel="Đóng chi tiết" onPress={onDismiss} style={s.close}><X size={16} color={C.muted} /></TouchableOpacity> : null}
@@ -75,19 +76,19 @@ export function WalletRequestDetailCard({ request, onCancel, cancelling, onDismi
 }
 
 const s = StyleSheet.create({
-  head: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: 10 },
-  headLeft: { flex: 1, gap: 6 },
-  close: { padding: 4 },
-  pill: { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 5, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
-  pillText: { fontSize: 11.5, fontWeight: '700' },
-  title: { fontSize: 16, fontWeight: '800' },
-  amountRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: 12, borderRadius: 12, borderWidth: 1 },
-  amount: { fontSize: 20, fontWeight: '800' },
-  subMeta: { fontSize: 12, fontWeight: '600' },
-  receiptList: { gap: 8 },
-  kvRow: { flexDirection: 'row', justifyContent: 'space-between', gap: 12 },
-  kvLabel: { fontSize: 12.5 },
-  kvVal: { fontSize: 12.5, fontWeight: '700', flexShrink: 1, textAlign: 'right' },
-  cancelBtn: { minHeight: 42, borderRadius: 12, borderWidth: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, marginTop: 4 },
-  cancelText: { fontSize: 13, fontWeight: '700' },
+  head: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: spacing.sm },
+  headLeft: { flex: 1, gap: spacing.xs },
+  close: { padding: spacing.xs },
+  pill: { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: spacing.xs, paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.pill },
+  pillText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
+  title: { fontSize: typography.body.fontSize, fontWeight: '700' },
+  amountRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: spacing.md, borderRadius: radius.control, borderWidth: 1 },
+  amount: { fontSize: typography.section.fontSize, fontWeight: '700' },
+  subMeta: { fontSize: typography.caption.fontSize, fontWeight: '600' },
+  receiptList: { gap: spacing.sm },
+  kvRow: { flexDirection: 'row', justifyContent: 'space-between', gap: spacing.md },
+  kvLabel: { fontSize: typography.caption.fontSize },
+  kvVal: { fontSize: typography.caption.fontSize, fontWeight: '700', flexShrink: 1, textAlign: 'right' },
+  cancelBtn: { minHeight: 42, borderRadius: radius.control, borderWidth: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, marginTop: spacing.xs },
+  cancelText: { fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

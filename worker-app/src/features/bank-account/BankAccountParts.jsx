@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../theme/tokens';
 import React, { useState } from "react";
 import {
   View,
@@ -16,29 +18,29 @@ export function AccountVersion({ title, item, children }) {
   const { C, u } = useWorkerUI();
   if (!item) return null;
   return (
-    <Card style={{ padding: 0, gap: 0, overflow: "hidden", borderRadius: 20 }}>
-      <View style={{ padding: 20, gap: 20 }}>
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
-          <View style={{ width: 44, height: 44, borderRadius: 14, backgroundColor: C.input, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: C.line }}><Landmark size={23} color={C.green} /></View>
-          <View style={{ flex: 1, gap: 3 }}>
-            <Text style={[u.rowTitle, { fontSize: 15 }]}>{item.bankName}</Text>
-            <Text style={[u.body, { fontSize: 12 }]}>{title}</Text>
+    <Card style={{ padding: spacing.none, gap: spacing.none, overflow: "hidden", borderRadius: radius.card }}>
+      <View style={{ padding: spacing.xl, gap: spacing.xl }}>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: spacing.md }}>
+          <View style={{ width: 44, height: 44, borderRadius: radius.control, backgroundColor: C.input, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: C.line }}><Landmark size={23} color={C.green} /></View>
+          <View style={{ flex: 1, gap: spacing.xs }}>
+            <Text style={[u.rowTitle, { fontSize: typography.body.fontSize }]}>{item.bankName}</Text>
+            <Text style={[u.body, { fontSize: typography.caption.fontSize }]}>{title}</Text>
           </View>
         </View>
-        <View style={{ gap: 7 }}>
-          <Text style={{ color: C.ink, fontSize: 27, fontWeight: "600", letterSpacing: 3 }}>{item.maskedAccountNumber}</Text>
-          <Text style={{ color: C.muted, fontSize: 13, fontWeight: "600", letterSpacing: 1 }}>{normalizeHolder(item.holderName)}</Text>
+        <View style={{ gap: spacing.sm }}>
+          <Text style={{ color: C.ink, fontSize: typography.display.fontSize, fontWeight: "600", letterSpacing: 3 }}>{item.maskedAccountNumber}</Text>
+          <Text style={{ color: C.muted, fontSize: typography.caption.fontSize, fontWeight: "600", letterSpacing: 1 }}>{normalizeHolder(item.holderName)}</Text>
         </View>
-        <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 8 }}>
-          <View style={{ flexDirection: "row", gap: 6, alignItems: "center", backgroundColor: C.input, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 20 }}>
+        <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: spacing.sm }}>
+          <View style={{ flexDirection: "row", gap: spacing.xs, alignItems: "center", backgroundColor: C.input, paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, borderRadius: radius.card }}>
             <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: item.status === "REJECTED" ? C.amber : C.green }} />
-            <Text style={{ color: item.status === "REJECTED" ? C.amber : C.green, fontSize: 12, fontWeight: "600" }}>{bankStatusLabels[item.status] || item.status}</Text>
+            <Text style={{ color: item.status === "REJECTED" ? C.amber : C.green, fontSize: typography.caption.fontSize, fontWeight: "600" }}>{bankStatusLabels[item.status] || item.status}</Text>
           </View>
-          <Text style={{ color: C.muted, fontSize: 11 }}>Cập nhật {dateLabel(item.updatedAt)}</Text>
+          <Text style={{ color: C.muted, fontSize: typography.caption.fontSize }}>Cập nhật {dateLabel(item.updatedAt)}</Text>
         </View>
         {item.rejectionReason ? <Text accessibilityRole="alert" style={{ color: C.error }}>Cần bổ sung: {item.rejectionReason}</Text> : null}
       </View>
-      {children ? <View style={{ borderTopWidth: 1, borderTopColor: C.line, padding: 6 }}>{children}</View> : null}
+      {children ? <View style={{ borderTopWidth: 1, borderTopColor: C.line, padding: spacing.xs }}>{children}</View> : null}
     </Card>
   );
 }
@@ -60,14 +62,14 @@ export function BankPicker({ banks, value, onChange, disabled }) {
         disabled={disabled}
         onPress={() => setOpen(true)}
         style={{
-          padding: 14,
+          padding: spacing.md,
           borderWidth: 1,
           borderColor: C.line,
-          borderRadius: 12,
+          borderRadius: radius.control,
           flexDirection: "row",
           alignItems: "center",
-          gap: 8,
-          minHeight: 48,
+          gap: spacing.sm,
+          minHeight: componentSize.touch,
         }}
       >
         <Landmark size={20} color={C.green} />
@@ -87,16 +89,16 @@ export function BankPicker({ banks, value, onChange, disabled }) {
             flex: 1,
             backgroundColor: C.overlay,
             justifyContent: "center",
-            padding: 20,
+            padding: spacing.xl,
           }}
         >
           <View
             style={{
               backgroundColor: C.paper,
-              padding: 20,
-              borderRadius: 16,
+              padding: spacing.xl,
+              borderRadius: radius.card,
               maxHeight: "80%",
-              gap: 14,
+              gap: spacing.md,
             }}
           >
             <View style={u.heading}>
@@ -107,7 +109,7 @@ export function BankPicker({ banks, value, onChange, disabled }) {
                 onPress={() => setOpen(false)}
                 style={{
                   minWidth: 48,
-                  minHeight: 48,
+                  minHeight: componentSize.touch,
                   alignItems: "center",
                   justifyContent: "center",
                 }}
@@ -124,8 +126,8 @@ export function BankPicker({ banks, value, onChange, disabled }) {
               style={{
                 color: C.ink,
                 backgroundColor: C.input,
-                padding: 14,
-                borderRadius: 12,
+                padding: spacing.md,
+                borderRadius: radius.control,
               }}
             />
             <ScrollView keyboardShouldPersistTaps="handled" style={{ flexShrink: 1 }}>
@@ -142,15 +144,15 @@ export function BankPicker({ banks, value, onChange, disabled }) {
                     setSearch("");
                   }}
                   style={{
-                    minHeight: 56,
-                    paddingVertical: 14,
+                    minHeight: componentSize.input,
+                    paddingVertical: spacing.md,
                     borderBottomWidth: 1,
                     borderBottomColor: C.line,
                     flexDirection: "row",
-                    gap: 12,
+                    gap: spacing.md,
                   }}
                 >
-                  <View style={{ flex: 1, gap: 4 }}><Text style={u.rowTitle}>{bank.shortName || bank.name}</Text><Text style={u.body}>{bank.code} · {bank.name}</Text></View>
+                  <View style={{ flex: 1, gap: spacing.xs }}><Text style={u.rowTitle}>{bank.shortName || bank.name}</Text><Text style={u.body}>{bank.code} · {bank.name}</Text></View>
                   {value === bank.id ? (
                     <Check size={20} color={C.green} />
                   ) : null}

@@ -1,10 +1,10 @@
 # Nhật Ký Kiểm Thử Thực Tế Trên Điện Thoại — FixGo Customer App (V2 Experimental Preview)
 
 **Môi trường phiên kiểm thử**:
-- **LAN IP**: `192.168.0.104`
-- **Backend**: `http://192.168.0.104:3000/api` (PostgreSQL `6` categories / `70` targets / `693` services + Redis)
+- **LAN IP**: `172.16.0.117` (cập nhật sau khởi động lại server; `customer-app/.env.local` giữ nguyên `127.0.0.1`)
+- **Backend**: `http://172.16.0.117:3000/api` (PostgreSQL `6` categories / `70` targets / `693` services + Redis)
 - **AI Service**: `http://0.0.0.0:8000` (`EXPERIMENTAL_PREVIEW`, `modelVersion: fixgo-mc10-v2-experimental`)
-- **Metro / Expo**: `exp+doan-kltn-mobile://expo-development-client/?url=http%3A%2F%2F192.168.0.104%3A8081` (hoặc `exp://192.168.0.104:8081` nếu chuyển Expo Go)
+- **Metro / Expo**: `exp+doan-kltn-mobile://expo-development-client/?url=http%3A%2F%2F172.16.0.117%3A8081` (hoặc `exp://172.16.0.117:8081` nếu chuyển Expo Go)
 
 ## A. Kịch bản kiểm thử 10 đối tượng đã huấn luyện
 

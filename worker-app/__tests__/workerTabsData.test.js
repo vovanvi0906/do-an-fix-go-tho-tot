@@ -15,7 +15,7 @@ jest.mock("../src/features/auth", () => ({
   useAuth: () => ({ user: { id: "worker" } }),
 }));
 jest.mock("../src/services/api/apiClient", () => ({
-  apiClient: { get: jest.fn() },
+  apiClient: { get: jest.fn(), patch: jest.fn() },
 }));
 jest.mock("../src/services/socket/socketService", () => ({
   socketService: { on: jest.fn(), off: jest.fn() },
@@ -63,10 +63,11 @@ it("updates show actual order status and a retry after network failure", async (
   apiClient.get.mockRejectedValue(Error("Mất kết nối"));
   const ui = render(<Notifications />);
   await waitFor(() => expect(ui.getByText("Mất kết nối")).toBeTruthy());
-  apiClient.get.mockResolvedValue(result([order]));
+  apiClient.get.mockResolvedValue({ items: [{ id: 'notification-order', category: 'JOB', type: 'ORDER_COMPLETED', title: 'Hoàn thành', body: 'Sửa điện', target: 'ORDER', targetId: order.id, createdAt: order.updatedAt, readAt: order.updatedAt }], unreadCount: 0, pagination: { page: 1, totalPages: 1, total: 1 } });
   fireEvent.press(ui.getByText("Thử lại"));
   await waitFor(() => expect(ui.getByText("Hoàn thành")).toBeTruthy());
   fireEvent.press(ui.getByText("Hoàn thành"));
+  await waitFor(() => expect(mockPush).toHaveBeenCalled());
   expect(mockPush).toHaveBeenCalledWith("/(worker)/job/order-123456");
 });
 

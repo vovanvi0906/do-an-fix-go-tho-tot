@@ -1,3 +1,4 @@
+import { cancellationPolicy } from './cancellation-policy';
 // sizefile-exception: Legacy OrdersService exceeds line limit; edits scoped strictly to including service on createOrder.
 import { getMinimumBalance } from '../worker-wallet/wallet.domain';
 import { orderAmounts } from '../worker-wallet/wallet.domain';
@@ -26,6 +27,8 @@ import { eligibleServiceSql } from '../worker-services/domain/eligibility';
 import { Prisma } from '@prisma/client';
 import { expandOrderSearch } from './radius-expansion';
 import { getWorkerOffers } from './worker-offers';
+import { checkVoucher, payableAmount } from '../vouchers/voucher.domain';
+import { configuredCommissionRate, SYSTEM_SETTING_ORDER } from '../worker-wallet/commission-policy';
 
 /**
  * OrdersService
@@ -105,6 +108,8 @@ export class OrdersService {
    * 2. POST /orders: Khởi tạo đơn hàng dịch vụ mới (Trạng thái ban đầu: SEARCHING_WORKER)
    */
   async createOrder(userId, createOrderDto) {
+    if (createOrderDto.voucherCode != null && (typeof createOrderDto.voucherCode !== 'string' || createOrderDto.voucherCode.length > 40))
+      throw new BadRequestException('Mã voucher không hợp lệ.');
     const actor = await this.orderWorkflowService.actor(this.prisma, userId);
     if (actor.role !== 'CUSTOMER') throw new ForbiddenException('CUSTOMER_REQUIRED');
     const {
@@ -157,12 +162,19 @@ export class OrdersService {
     if (!category) {
       throw new BadRequestException('Vui lòng chọn danh mục hoặc dịch vụ hợp lệ');
     }
-    const commissionPercent = Number(category.commissionPercent ?? 15);
     // Giá tham khảo lấy từ catalog server, không tin giá do client gửi.
     const finalEstimatedPrice = Number(service?.basePrice ?? category.basePrice);
 
     // 2. Dùng Prisma $transaction tạo đơn và ghi log trạng thái ban đầu SEARCHING_WORKER
     const order = await this.prisma.$transaction(async (tx) => {
+      const policy = await tx.systemSetting.findFirst({ orderBy: SYSTEM_SETTING_ORDER });
+      const commissionPercent = configuredCommissionRate(policy);
+      let promotion = null;
+      if (createOrderDto.voucherCode?.trim()) {
+        // Customer first, then voucher: protects first-order eligibility across concurrent bookings.
+        await tx.$queryRaw`SELECT id FROM users WHERE id = ${userId} FOR UPDATE`;
+        promotion = await checkVoucher(tx, createOrderDto.voucherCode, userId, finalEstimatedPrice, category.id, true);
+      }
       const newOrder = await tx.order.create({
         data: {
           customerId: userId,
@@ -176,8 +188,11 @@ export class OrdersService {
           aiSuggestedCategoryId: aiSuggestedCategoryId || null,
           aiConfidence: aiConfidence ? parseFloat(aiConfidence) : null,
           estimatedPrice: finalEstimatedPrice,
-          totalPrice: finalEstimatedPrice,
+          totalPrice: promotion?.payableAmount ?? finalEstimatedPrice,
+          voucherCode: promotion?.code || null,
+          voucherDiscount: promotion?.discountAmount || 0,
           commissionPercent,
+          commissionRate: commissionPercent / 100,
           scheduledAt: scheduledAt ? new Date(scheduledAt) : null,
         },
         include: {
@@ -188,6 +203,12 @@ export class OrdersService {
           },
         },
       });
+
+      if (promotion) {
+        await tx.voucherRedemption.create({ data: { voucherId: promotion.voucher.id, orderId: newOrder.id,
+          customerId: userId, discountAmount: promotion.discountAmount } });
+        await tx.voucher.update({ where: { id: promotion.voucher.id }, data: { usedCount: { increment: 1 } } });
+      }
 
       await tx.orderStatusHistory.create({
         data: {
@@ -274,13 +295,15 @@ export class OrdersService {
       throw new NotFoundException('Không tìm thấy đơn hàng');
     }
 
+    const detail = { ...order, cancellation: cancellationPolicy(order) };
+
     // Kiểm tra quyền truy cập nghiêm ngặt
     if (userRole === 'ADMIN') {
-      return order;
+      return detail;
     }
 
     if (userRole === 'CUSTOMER' && order.customerId === userId) {
-      return order;
+      return detail;
     }
 
     if (userRole === 'WORKER') {
@@ -291,7 +314,7 @@ export class OrdersService {
       if (
         workerProfile && order.workerId === workerProfile.id
       ) {
-        return order;
+        return detail;
       }
     }
 
@@ -382,8 +405,8 @@ export class OrdersService {
   /**
    * 5. PATCH /orders/:id/cancel: Khách huỷ đơn kèm tính phí phạt nếu huỷ sau khi đã MATCHED
    */
-  async cancelOrder(orderId, userId, userRole, reason = 'Hủy theo yêu cầu') {
-    return this.orderWorkflowService.transition(orderId, userId, 'CANCELLED', { reason, chargeCancellationFee: true });
+  async cancelOrder(orderId, userId, userRole, reason = 'Hủy theo yêu cầu', expectedCancellationFee) {
+    return this.orderWorkflowService.transition(orderId, userId, 'CANCELLED', { reason, chargeCancellationFee: true, expectedCancellationFee });
   }
 
   // minRadiusKm > 0 restricts to the ring (minRadiusKm, radiusKm] so a radius expansion only
@@ -760,6 +783,7 @@ export class OrdersService {
             where: { id: orderId },
             data: {
               finalPrice: newFinalPrice,
+              totalPrice: payableAmount({ ...order, finalPrice: newFinalPrice }),
             },
           });
 

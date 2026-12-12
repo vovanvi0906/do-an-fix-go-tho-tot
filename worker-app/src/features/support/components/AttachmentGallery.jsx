@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React, { useState } from 'react';
 import { View, Text, Image, TouchableOpacity, Modal } from 'react-native';
 import { X } from 'lucide-react-native';
@@ -9,14 +10,14 @@ export function AttachmentGallery({ attachments }) {
   const [preview, setPreview] = useState(null);
   if (!attachments?.length) return null;
   return (
-    <View nativeID="support-ticket-attachments" style={{ gap: 8 }}>
-      <Text style={{ fontSize: 13, fontWeight: '700', color: C.ink }}>Hình ảnh đính kèm</Text>
-      <View style={{ flexDirection: 'row', gap: 10 }}>
+    <View nativeID="support-ticket-attachments" style={{ gap: spacing.sm }}>
+      <Text style={{ fontSize: typography.caption.fontSize, fontWeight: '700', color: C.ink }}>Hình ảnh đính kèm</Text>
+      <View style={{ flexDirection: 'row', gap: spacing.sm }}>
         {attachments.map((a, i) => (
           <TouchableOpacity key={a.id} nativeID={`support-attachment-${a.id}`} accessibilityRole="imagebutton"
             accessibilityLabel={`Xem ảnh ${i + 1}`} disabled={!a.url} onPress={() => setPreview(a.url)}>
-            {a.url ? <Image source={{ uri: a.url }} style={{ width: 80, height: 80, borderRadius: 12, backgroundColor: C.input }} />
-              : <View style={{ width: 80, height: 80, borderRadius: 12, backgroundColor: C.input, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 11, color: C.muted }}>Không tải được</Text></View>}
+            {a.url ? <Image source={{ uri: a.url }} style={{ width: 80, height: 80, borderRadius: radius.control, backgroundColor: C.input }} />
+              : <View style={{ width: 80, height: 80, borderRadius: radius.control, backgroundColor: C.input, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: typography.caption.fontSize, color: C.muted }}>Không tải được</Text></View>}
           </TouchableOpacity>
         ))}
       </View>

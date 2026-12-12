@@ -1,4 +1,5 @@
 import { OrdersModule } from '../orders/orders.module';
+import { AdminOperationsModule } from '../admin-operations/admin-operations.module';
 import { Module } from '@nestjs/common';
 import { PrismaModule } from '../../infrastructure/database/prisma.module';
 import { AdminController } from './admin.controller';
@@ -9,7 +10,7 @@ import { AdminService } from './admin.service';
 import { AdminGateway } from './admin.gateway';
 
 @Module({
-  imports: [PrismaModule, OrdersModule],
+  imports: [PrismaModule, OrdersModule, AdminOperationsModule],
   controllers: [
     AdminController,
     DashboardV1Controller,

@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React, { useMemo, useState } from 'react';
 import { View, Text } from 'react-native';
 import { useWorkerUI } from '../../workbench/WorkerUI';
@@ -13,10 +14,10 @@ export function ServiceSelector({ services, selected, onToggle, disabled, idPref
   const autoOpen = expandAll || services.length <= 15;
   if (!services.length) return null;
   return (
-    <View nativeID={`${idPrefix}-selector`} style={{ gap: 12 }}>
+    <View nativeID={`${idPrefix}-selector`} style={{ gap: spacing.md }}>
       {tree.map(({ category, targets }) => (
-        <View key={category.id} style={{ backgroundColor: C.paper, borderRadius: 14, borderWidth: 1, borderColor: C.line, paddingHorizontal: 14, paddingTop: 12 }}>
-          <Text accessibilityRole="header" style={{ fontSize: 16, fontWeight: '700', color: C.ink, paddingBottom: 8 }}>{category.name}</Text>
+        <View key={category.id} style={{ backgroundColor: C.paper, borderRadius: radius.control, borderWidth: 1, borderColor: C.line, paddingHorizontal: spacing.md, paddingTop: spacing.md }}>
+          <Text accessibilityRole="header" style={{ fontSize: typography.body.fontSize, fontWeight: '700', color: C.ink, paddingBottom: spacing.sm }}>{category.name}</Text>
           {targets.map((group) => {
             const key = `${category.id}:${group.target.id}`;
             const expanded = open[key] ?? autoOpen;

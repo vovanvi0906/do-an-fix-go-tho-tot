@@ -1,156 +1,327 @@
-import BankNotifications from '../../../src/features/bank-account/BankNotifications';
-import { ServiceNotifications } from '../../../src/features/my-services';
-import React, { useCallback, useMemo, useState } from "react";
-import { ScrollView, View, Text, TouchableOpacity } from "react-native";
-import { useFocusEffect, useRouter } from "expo-router";
-import { Bell, Briefcase, Wallet, CheckCircle, ChevronRight } from "lucide-react-native";
-import { Page, Heading, Card, Empty, LoadingCards, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
-import { useWorkerOrders } from "../../../src/features/workbench/useWorkerOrders";
-import { getOrderFsmMeta } from "../../../src/utils/orderFsm";
-
+import React, { useMemo, useState } from 'react';
+import { ScrollView, View, Text, TouchableOpacity } from 'react-native';
+import { useRouter } from 'expo-router';
+import {
+  Bell,
+  Briefcase,
+  Wallet,
+  ShieldCheck,
+  ChevronRight,
+  CheckCheck,
+  Check,
+} from 'lucide-react-native';
+import {
+  Page,
+  Heading,
+  Empty,
+  LoadingCards,
+  Button,
+  useWorkerUI,
+} from '../../../src/features/workbench/WorkerUI';
+import { useNotificationInbox } from '../../../src/features/notifications/useNotificationInbox';
+import { notificationDestination } from '../../../src/features/notifications/notificationService';
 const FILTERS = [
-  { key: "ALL", label: "Tất cả" },
-  { key: "JOB", label: "Công việc" },
-  { key: "EARNING", label: "Thu nhập" },
+  { key: 'ALL', label: 'Tất cả' },
+  { key: 'JOB', label: 'Công việc' },
+  { key: 'ACCOUNT', label: 'Tài khoản' },
+  { key: 'EARNING', label: 'Thu nhập & ví' },
 ];
-
-function groupLabel(dateStr, now) {
-  const d = new Date(dateStr);
-  if (Number.isNaN(d.getTime())) return "Trước đó";
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const target = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-  const diffDays = Math.round((today - target) / 86400000);
-  if (diffDays === 0) return "Hôm nay";
-  if (diffDays === 1) return "Hôm qua";
-  return "Trước đó";
-}
-
-export default function WorkerNotificationsScreen() {
-  const { C, u } = useWorkerUI();
-  const router = useRouter();
-  const [filter, setFilter] = useState("ALL");
-  const { data, loading, error, reload } = useWorkerOrders({ limit: 20 });
-
-  useFocusEffect(
-    useCallback(() => {
-      reload();
-    }, [reload]),
+function groupLabel(value) {
+  const now = new Date(),
+    day = new Date(value);
+  const days = Math.round(
+    (new Date(now.getFullYear(), now.getMonth(), now.getDate()) -
+      new Date(day.getFullYear(), day.getMonth(), day.getDate())) /
+      86400000,
   );
-
+  return days === 0 ? 'Hôm nay' : days === 1 ? 'Hôm qua' : 'Trước đó';
+}
+export default function WorkerNotificationsScreen() {
+  const { C, u } = useWorkerUI(),
+    router = useRouter();
+  const [category, setCategory] = useState('ALL'),
+    [unreadOnly, setUnreadOnly] = useState(false);
+  const inbox = useNotificationInbox(category, unreadOnly);
   const grouped = useMemo(() => {
-    const now = new Date();
-    const list = [...(data?.data || [])]
-      .sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt))
-      .filter((o) => {
-        if (filter === "EARNING") return o.payment?.status === "PAID";
-        return true;
-      });
-    const buckets = { "Hôm nay": [], "Hôm qua": [], "Trước đó": [] };
-    list.forEach((o) => {
-      buckets[groupLabel(o.updatedAt, now)].push(o);
-    });
-    return Object.entries(buckets).filter(([, items]) => items.length > 0);
-  }, [data, filter]);
-
-  const emptyTitle =
-    filter === "EARNING"
-      ? "Chưa có thông báo thu nhập"
-      : filter === "JOB"
-        ? "Chưa có thông báo công việc"
-        : "Chưa có thông báo";
-
+    const groups = new Map();
+    for (const item of inbox.data?.items || []) {
+      const label = groupLabel(item.createdAt);
+      if (!groups.has(label)) groups.set(label, []);
+      groups.get(label).push(item);
+    }
+    return [...groups];
+  }, [inbox.data]);
+  const open = async (item) => {
+    await inbox.markRead(item);
+    router.push(notificationDestination(item));
+  };
   return (
-    <Page nativeID="worker-notifications-screen" refreshing={loading} onRefresh={reload}>
-      <Heading title="Thông báo" />
-      <BankNotifications />
-      <ServiceNotifications />
-
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
-        {FILTERS.map((item) => {
-          const selected = filter === item.key;
-          return (
-            <TouchableOpacity
-              key={item.key}
-              accessibilityRole="button"
-              accessibilityState={{ selected }}
-              onPress={() => setFilter(item.key)}
+    <Page
+      nativeID="worker-notifications-screen"
+      refreshing={inbox.loading && !!inbox.data}
+      onRefresh={inbox.reload}
+    >
+      <Heading
+        title="Thông báo"
+        subtitle={
+          inbox.data
+            ? `${inbox.data.unreadCount} thông báo chưa đọc`
+            : 'Cập nhật công việc, hồ sơ và ví của bạn'
+        }
+        right={
+          <View
+            style={{
+              width: 48,
+              height: 48,
+              borderRadius: 16,
+              backgroundColor: C.mint,
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Bell size={24} color={C.green} />
+          </View>
+        }
+      />
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        style={{ flexGrow: 0 }}
+        contentContainerStyle={{ gap: 8, paddingBottom: 2 }}
+      >
+        {FILTERS.map((item) => (
+          <TouchableOpacity
+            key={item.key}
+            accessibilityRole="button"
+            accessibilityState={{ selected: category === item.key }}
+            onPress={() => {
+              setCategory(item.key);
+              inbox.setPage(1);
+            }}
+            style={{
+              paddingHorizontal: 16,
+              minHeight: 48,
+              justifyContent: 'center',
+              paddingVertical: 12,
+              borderRadius: 999,
+              borderWidth: 1,
+              borderColor: category === item.key ? C.green : C.line,
+              backgroundColor: category === item.key ? C.green : C.paper,
+            }}
+          >
+            <Text
               style={{
-                paddingHorizontal: 16,
-                paddingVertical: 10,
-                borderRadius: 12,
-                backgroundColor: selected ? C.navy : C.paper,
-                borderWidth: 1,
-                borderColor: selected ? C.navy : C.line,
+                fontSize: 14,
+                fontWeight: '600',
+                color: category === item.key ? C.onPrimary : C.muted,
               }}
             >
-              <Text style={{ fontSize: 13, fontWeight: "600", color: selected ? C.onHero : C.muted }}>
-                {item.label}
-              </Text>
-            </TouchableOpacity>
-          );
-        })}
+              {item.label}
+            </Text>
+          </TouchableOpacity>
+        ))}
       </ScrollView>
-
-      {loading ? (
+      <View
+        style={{
+          flexDirection: 'row',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 10,
+          flexWrap: 'wrap',
+        }}
+      >
+        <TouchableOpacity
+          accessibilityRole="checkbox"
+          accessibilityLabel="Chỉ hiện chưa đọc"
+          accessibilityState={{ checked: unreadOnly }}
+          onPress={() => {
+            setUnreadOnly((value) => !value);
+            inbox.setPage(1);
+          }}
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: 8,
+            minHeight: 48,
+          }}
+        >
+          <View
+            style={{
+              width: 18,
+              height: 18,
+              borderRadius: 5,
+              borderWidth: 1,
+              borderColor: unreadOnly ? C.green : C.line,
+              backgroundColor: unreadOnly ? C.green : C.paper,
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            {unreadOnly && <Check size={14} color={C.onPrimary} />}
+          </View>
+          <Text style={{ color: C.muted, fontSize: 14 }}>Chỉ hiện chưa đọc</Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          accessibilityRole="button"
+          disabled={inbox.busy || !inbox.data?.unreadCount}
+          onPress={inbox.readAll}
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: 5,
+            minHeight: 48,
+            opacity: inbox.busy || !inbox.data?.unreadCount ? 0.4 : 1,
+          }}
+        >
+          <CheckCheck size={16} color={C.green} />
+          <Text style={{ color: C.green, fontSize: 14, fontWeight: '600' }}>
+            {inbox.busy ? 'Đang lưu…' : 'Đọc tất cả'}
+          </Text>
+        </TouchableOpacity>
+      </View>
+      {inbox.actionError ? (
+        <Text
+          accessibilityRole="alert"
+          style={{ color: C.error, fontSize: 12 }}
+        >
+          {inbox.actionError}
+        </Text>
+      ) : null}
+      {inbox.loading && !inbox.data ? (
         <LoadingCards />
-      ) : error ? (
-        <Empty title="Không thể tải thông báo" description={error} action="Thử lại" onPress={reload} />
+      ) : inbox.error ? (
+        <Empty
+          title="Không thể tải thông báo"
+          description={inbox.error}
+          action="Thử lại"
+          onPress={inbox.reload}
+        />
       ) : !grouped.length ? (
         <Empty
           icon={Bell}
-          title={emptyTitle}
-          description="Các cập nhật mới về công việc và thanh toán sẽ xuất hiện tại đây."
+          title={
+            unreadOnly
+              ? 'Không có thông báo chưa đọc trong mục này'
+              : 'Chưa có thông báo trong mục này'
+          }
+          description="Các cập nhật về đơn hàng, hồ sơ, FaceID, dịch vụ, ngân hàng và ví sẽ được lưu tại đây."
         />
       ) : (
-        grouped.map(([sectionTitle, items]) => (
-          <View key={sectionTitle} style={{ gap: 8 }}>
-            <Text style={u.eyebrow}>{sectionTitle.toUpperCase()}</Text>
-            <Card style={{ paddingVertical: 4 }}>
-              {items.map((o, i) => {
-                const meta = getOrderFsmMeta(o.status);
-                const isPaid = o.payment?.status === "PAID";
+        grouped.map(([label, items]) => (
+          <View key={label} style={{ gap: 10 }}>
+            <Text style={u.eyebrow}>{label.toUpperCase()}</Text>
+            <View style={{ gap: 12 }}>
+              {items.map((item) => {
+                const Icon =
+                  item.category === 'JOB'
+                    ? Briefcase
+                    : item.category === 'EARNING'
+                      ? Wallet
+                      : ShieldCheck;
                 return (
                   <TouchableOpacity
-                    key={o.id}
+                    key={item.id}
                     accessibilityRole="button"
-                    onPress={() => router.push(`/(worker)/job/${o.id}`)}
+                    accessibilityLabel={`${item.title}${item.readAt ? ', đã đọc' : ', chưa đọc'}`}
+                    onPress={() => open(item)}
                     style={{
-                      paddingVertical: 14,
-                      flexDirection: "row",
+                      flexDirection: 'row',
+                      alignItems: 'flex-start',
                       gap: 12,
-                      alignItems: "center",
-                      borderBottomWidth: i < items.length - 1 ? 1 : 0,
-                      borderBottomColor: C.line,
+                      padding: 16,
+                      backgroundColor: C.paper,
+                      borderRadius: 16,
+                      borderWidth: 1,
+                      borderColor: C.line,
+                      borderLeftWidth: item.readAt ? 1 : 3,
+                      borderLeftColor: item.readAt ? C.line : C.green,
                     }}
                   >
-                    <View style={u.icon}>
-                      {isPaid ? (
-                        <Wallet size={19} color={C.green} />
-                      ) : o.status === "COMPLETED" ? (
-                        <CheckCircle size={19} color={C.green} />
-                      ) : (
-                        <Briefcase size={19} color={C.green} />
+                    <View
+                      style={{
+                        width: 40,
+                        height: 40,
+                        borderRadius: 13,
+                        backgroundColor: item.category === 'EARNING' ? C.successBg : item.category === 'ACCOUNT' ? C.infoBg : C.mint,
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                      }}
+                    >
+                      <Icon size={20} color={item.category === 'EARNING' ? C.success : item.category === 'ACCOUNT' ? C.info : C.green} />
+                    </View>
+                    <View style={{ flex: 1, gap: 6 }}>
+                      <Text
+                        style={{
+                          color: C.ink,
+                          fontSize: 14,
+                          lineHeight: 20,
+                          fontWeight: item.readAt ? '500' : '700',
+                        }}
+                      >
+                        {item.title}
+                      </Text>
+                      <Text
+                        style={{ color: C.muted, fontSize: 14, lineHeight: 21 }}
+                      >
+                        {item.body}
+                      </Text>
+                      <Text style={{ color: C.textMuted, fontSize: 12, marginTop: 4 }}>
+                        {new Date(item.createdAt).toLocaleString('vi-VN')}
+                      </Text>
+                    </View>
+                    <View
+                      style={{ alignItems: 'center', gap: 12, paddingTop: 4 }}
+                    >
+                      {!item.readAt && (
+                        <View
+                          style={{
+                            width: 7,
+                            height: 7,
+                            borderRadius: 4,
+                            backgroundColor: C.green,
+                          }}
+                        />
                       )}
+                      <ChevronRight size={16} color={C.muted} />
                     </View>
-                    <View style={{ flex: 1, gap: 3 }}>
-                      <Text style={u.rowTitle} numberOfLines={1}>
-                        {meta.label}
-                      </Text>
-                      <Text style={u.body} numberOfLines={1}>
-                        {o.service?.name || o.category?.name || "Dịch vụ tại nhà"} · #
-                        {String(o.id).slice(-6).toUpperCase()}
-                      </Text>
-                      <Text style={{ fontSize: 11, color: C.muted }}>
-                        {o.updatedAt ? new Date(o.updatedAt).toLocaleString("vi-VN") : ""}
-                      </Text>
-                    </View>
-                    <ChevronRight size={17} color={C.muted} />
                   </TouchableOpacity>
                 );
               })}
-            </Card>
+            </View>
           </View>
         ))
+      )}
+      {inbox.data?.pagination?.totalPages > 1 && (
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 10,
+          }}
+        >
+          <Button
+            secondary
+            disabled={inbox.loading || inbox.data.pagination.page <= 1}
+            onPress={() => inbox.setPage(inbox.data.pagination.page - 1)}
+          >
+            Trước
+          </Button>
+          <Text style={u.body}>
+            Trang {inbox.data.pagination.page}/
+            {inbox.data.pagination.totalPages}
+          </Text>
+          <Button
+            secondary
+            disabled={
+              inbox.loading ||
+              inbox.data.pagination.page >= inbox.data.pagination.totalPages
+            }
+            onPress={() => inbox.setPage(inbox.data.pagination.page + 1)}
+          >
+            Sau
+          </Button>
+        </View>
       )}
     </Page>
   );

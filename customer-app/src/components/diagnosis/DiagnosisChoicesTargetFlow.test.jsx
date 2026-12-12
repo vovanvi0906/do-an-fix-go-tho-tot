@@ -111,11 +111,11 @@ it('shows progress then a confirmed state and prevents duplicate confirmations',
   fireEvent.press(screen.getByText('Đang xác nhận...'));
   expect(diagnoseIssueImage).toHaveBeenCalledTimes(1);
   await act(async () => finish(mockResultWithTarget));
-  expect(screen.getByText('✓ Đã xác nhận')).toBeTruthy();
+  expect(screen.getByText('Đã xác nhận')).toBeTruthy();
   expect(screen.queryByText('Đúng thiết bị này')).toBeNull();
-  expect(screen.getByText('Tiếp theo: chọn một dịch vụ hiện có bên dưới.')).toBeTruthy();
+  expect(screen.getByText('Chọn dịch vụ bạn cần hỗ trợ')).toBeTruthy();
   expect(screen.queryByText('Không hoạt động')).toBeNull();
-  fireEvent.press(screen.getByText('✓ Đã xác nhận'));
+  fireEvent.press(screen.getByText('Đã xác nhận'));
   expect(diagnoseIssueImage).toHaveBeenCalledTimes(1);
   fireEvent.press(screen.getByText('Đổi thiết bị'));
   expect(screen.getByLabelText('Tìm thiết bị')).toBeTruthy();
@@ -128,5 +128,5 @@ it('keeps the device unconfirmed when confirmation fails and allows retry', asyn
   fireEvent.press(screen.getByText('Đúng thiết bị này'));
   await waitFor(() => expect(screen.getByText('Mất kết nối')).toBeTruthy());
   expect(screen.getByText('Đúng thiết bị này')).toBeTruthy();
-  expect(screen.queryByText('✓ Đã xác nhận')).toBeNull();
+  expect(screen.queryByText('Đã xác nhận')).toBeNull();
 });

@@ -1,0 +1,190 @@
+[
+  {
+    "file": "client/src/features/analytics/components/CategoryDistributionCard.jsx",
+    "replacements": 14
+  },
+  {
+    "file": "client/src/features/analytics/components/TopWorkersCard.jsx",
+    "replacements": 19
+  },
+  {
+    "file": "client/src/features/dashboard/components/DashboardStates.jsx",
+    "replacements": 12
+  },
+  {
+    "file": "client/src/features/dashboard/components/ServiceDistributionChart.jsx",
+    "replacements": 11
+  },
+  {
+    "file": "client/src/features/feedback/components/FeedbackStatsBar.jsx",
+    "replacements": 4
+  },
+  {
+    "file": "client/src/features/feedback/components/FeedbackTable.jsx",
+    "replacements": 6
+  },
+  {
+    "file": "client/src/features/orders/components/CancelOrderModal.jsx",
+    "replacements": 12
+  },
+  {
+    "file": "client/src/features/payments/WalletDialog.jsx",
+    "replacements": 7
+  },
+  {
+    "file": "client/src/features/services/components/CategoryColumn.tsx",
+    "replacements": 15
+  },
+  {
+    "file": "client/src/features/services/components/CategoryFilterPills.tsx",
+    "replacements": 8
+  },
+  {
+    "file": "client/src/features/services/components/CategoryPageHeader.tsx",
+    "replacements": 9
+  },
+  {
+    "file": "client/src/features/services/components/CategoryServiceCard.tsx",
+    "replacements": 9
+  },
+  {
+    "file": "client/src/features/services/components/CategoryStatsCards.tsx",
+    "replacements": 15
+  },
+  {
+    "file": "client/src/features/services/components/CategoryTable.tsx",
+    "replacements": 12
+  },
+  {
+    "file": "client/src/features/services/components/CategoryToast.tsx",
+    "replacements": 1
+  },
+  {
+    "file": "client/src/features/services/components/CategoryToolbar.tsx",
+    "replacements": 11
+  },
+  {
+    "file": "client/src/features/services/components/DeleteCategoryModal.jsx",
+    "replacements": 17
+  },
+  {
+    "file": "client/src/features/services/components/DeleteServiceModal.jsx",
+    "replacements": 17
+  },
+  {
+    "file": "client/src/features/services/components/HierarchyBreadcrumb.tsx",
+    "replacements": 9
+  },
+  {
+    "file": "client/src/features/services/components/HierarchyDetailFooter.tsx",
+    "replacements": 19
+  },
+  {
+    "file": "client/src/features/services/components/HierarchyHeader.tsx",
+    "replacements": 22
+  },
+  {
+    "file": "client/src/features/services/components/ServiceColumn.tsx",
+    "replacements": 15
+  },
+  {
+    "file": "client/src/features/services/components/ServiceDetailModal.jsx",
+    "replacements": 24
+  },
+  {
+    "file": "client/src/features/services/components/TargetColumn.tsx",
+    "replacements": 14
+  },
+  {
+    "file": "client/src/features/services/components/TargetFilterPills.tsx",
+    "replacements": 8
+  },
+  {
+    "file": "client/src/features/support/components/SupportFilters.jsx",
+    "replacements": 6
+  },
+  {
+    "file": "client/src/features/support/components/SupportPagination.jsx",
+    "replacements": 1
+  },
+  {
+    "file": "client/src/features/support/components/SupportStatsCards.jsx",
+    "replacements": 4
+  },
+  {
+    "file": "client/src/features/support/components/SupportTicketTable.jsx",
+    "replacements": 7
+  },
+  {
+    "file": "client/src/features/support/components/TicketActions.jsx",
+    "replacements": 6
+  },
+  {
+    "file": "client/src/features/support/components/TicketConversation.jsx",
+    "replacements": 10
+  },
+  {
+    "file": "client/src/features/support/components/TicketDetailPanel.jsx",
+    "replacements": 5
+  },
+  {
+    "file": "client/src/features/support/components/TicketHistory.jsx",
+    "replacements": 5
+  },
+  {
+    "file": "client/src/features/support/components/TicketInfoSection.jsx",
+    "replacements": 13
+  },
+  {
+    "file": "client/src/features/support/pages/SupportManagementPage.jsx",
+    "replacements": 10
+  },
+  {
+    "file": "client/src/features/symptoms/components/MappingEditor.jsx",
+    "replacements": 4
+  },
+  {
+    "file": "client/src/features/symptoms/components/SymptomForm.jsx",
+    "replacements": 1
+  },
+  {
+    "file": "client/src/features/symptoms/pages/SymptomManagementPage.jsx",
+    "replacements": 5
+  },
+  {
+    "file": "client/src/features/users/components/DeleteConfirmModal.jsx",
+    "replacements": 8
+  },
+  {
+    "file": "client/src/features/worker-services/components/RejectReasonDialog.jsx",
+    "replacements": 8
+  },
+  {
+    "file": "client/src/features/worker-services/components/RequestTable.jsx",
+    "replacements": 8
+  },
+  {
+    "file": "client/src/features/worker-services/components/RequestToolbar.jsx",
+    "replacements": 5
+  },
+  {
+    "file": "client/src/features/worker-services/components/WorkerServicesPanel.jsx",
+    "replacements": 15
+  },
+  {
+    "file": "client/src/features/worker-services/pages/WorkerServiceRequestsPage.jsx",
+    "replacements": 13
+  },
+  {
+    "file": "client/src/features/workers/components/ConfirmActionModal.jsx",
+    "replacements": 7
+  },
+  {
+    "file": "client/src/features/workers/components/RejectWorkerModal.jsx",
+    "replacements": 11
+  },
+  {
+    "file": "client/src/features/workers/components/WorkerStatsPanel.jsx",
+    "replacements": 14
+  }
+]

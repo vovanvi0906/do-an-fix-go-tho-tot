@@ -1,3 +1,5 @@
+import { getOrderStatusDisplay } from '../../../utils/orderStatusDisplay';
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, Image, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -26,7 +28,7 @@ export function formatWorkElapsed(start, now) {
     .map(value => String(value).padStart(2, '0')).join(':');
 }
 
-export function WorkTimerSection({ order, now, pending, onFinish }) {
+export function WorkTimerSection({ order, now, pending, onFinish, onGoHome }) {
   const { colors: C } = useAppTheme();
   const start = getWorkStart(order);
   const end = getWorkEnd(order);
@@ -39,9 +41,9 @@ export function WorkTimerSection({ order, now, pending, onFinish }) {
       <Ionicons name="time-outline" size={24} color={C.green} />
       <Text style={styles.title}>{active ? 'Đang thực hiện công việc.' : 'Đã kết thúc công việc'}</Text>
     </View>
-    {!active ? <Text style={styles.statusBadge}>{['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION'].includes(order.status) ? 'CHỜ KHÁCH NGHIỆM THU' : order.status === 'AWAITING_PAYMENT' ? 'CHỜ THANH TOÁN' : 'ĐÃ HOÀN TẤT'}</Text> : null}
+    {!active ? <Text style={styles.statusBadge}>{getOrderStatusDisplay(order.status).label}</Text> : null}
     <Text style={styles.label}>THỜI GIAN ĐÃ LÀM</Text>
-    <Text nativeID="worker-work-elapsed" accessibilityLabel="Thời gian đã làm" style={[styles.clock, !active && { fontSize: 34 }]}>{formatWorkElapsed(start, active ? now : end)}</Text>
+    <Text nativeID="worker-work-elapsed" accessibilityLabel="Thời gian đã làm" style={[styles.clock, !active && { fontSize: typography.display.fontSize }]}>{formatWorkElapsed(start, active ? now : end)}</Text>
     <Text style={styles.description}>{!active ? (end === null ? 'Chưa tải được mốc kết thúc công việc.' : 'Đồng hồ đã dừng. Thời gian chờ khách nghiệm thu không được tính.') : start === null
       ? 'Chưa tải được thời điểm bắt đầu. Thử tải lại đơn để cập nhật thời gian.'
       : `Đã bắt đầu lúc ${new Date(start).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}. Thời gian đang được ghi nhận.`}</Text>
@@ -72,26 +74,32 @@ export function WorkTimerSection({ order, now, pending, onFinish }) {
           ? 'Khách đã nghiệm thu và đơn hàng đã hoàn tất.'
           : 'Kết quả đã gửi cho khách. Trạng thái sẽ cập nhật khi khách phản hồi.'}
       </Text>
+      {['COMPLETED', 'PAID'].includes(order.status) && onGoHome ? (
+        <TouchableOpacity nativeID="worker-order-go-home" accessibilityRole="button" onPress={onGoHome} style={styles.finishButton}>
+          <Ionicons name="home-outline" size={20} color={C.onPrimary} />
+          <Text style={styles.finishText}>Về trang chủ</Text>
+        </TouchableOpacity>
+      ) : null}
     </>}
 
 
   </View>;
 }
 const createStyles = C => StyleSheet.create({
-  statusBadge: { alignSelf: 'center', backgroundColor: C.mint, color: C.green, paddingVertical: 7, paddingHorizontal: 12, borderRadius: 20, fontSize: 11, fontWeight: '800' },
-  evidenceRow: { flexDirection: 'row', gap: 10 },
-  evidenceItem: { flex: 1, gap: 6 },
-  evidenceImage: { width: '100%', aspectRatio: 1.15, borderRadius: 12, backgroundColor: C.bg },
-  evidenceLabel: { color: C.muted, textAlign: 'center', fontSize: 12 },
-  cancelButton: { minHeight: 44, justifyContent: 'center' },
-  finishButton: { minHeight: 54, padding: 12, gap: 8, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', borderRadius: 14, backgroundColor: C.primary },
-  finishText: { flexShrink: 1, color: C.onPrimary, fontSize: 15, fontWeight: '800', textAlign: 'center' },
-  card: { backgroundColor: C.paper, borderWidth: 1, borderColor: C.primary, borderRadius: 16, padding: 18, marginBottom: 16, gap: 12 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  title: { flex: 1, color: C.green, fontWeight: '800', fontSize: 17 },
-  label: { color: C.muted, fontSize: 11, fontWeight: '700', letterSpacing: 1, textAlign: 'center', marginTop: 8 },
-  clock: { color: C.ink, fontSize: 44, fontWeight: '800', fontVariant: ['tabular-nums'], textAlign: 'center' },
-  description: { color: C.muted, fontSize: 13, lineHeight: 20, textAlign: 'center' },
-  hint: { flexDirection: 'row', gap: 10, padding: 12, borderRadius: 12, backgroundColor: C.mint },
-  hintText: { color: C.ink, fontSize: 14, lineHeight: 21 },
+  statusBadge: { alignSelf: 'center', backgroundColor: C.mint, color: C.green, paddingVertical: spacing.sm, paddingHorizontal: spacing.md, borderRadius: radius.card, fontSize: typography.caption.fontSize, fontWeight: '700' },
+  evidenceRow: { flexDirection: 'row', gap: spacing.sm },
+  evidenceItem: { flex: 1, gap: spacing.xs },
+  evidenceImage: { width: '100%', aspectRatio: 1.15, borderRadius: radius.control, backgroundColor: C.bg },
+  evidenceLabel: { color: C.muted, textAlign: 'center', fontSize: typography.caption.fontSize },
+  cancelButton: { minHeight: componentSize.touch, justifyContent: 'center' },
+  finishButton: { minHeight: componentSize.input, padding: spacing.md, gap: spacing.sm, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', borderRadius: radius.control, backgroundColor: C.primary },
+  finishText: { flexShrink: 1, color: C.onPrimary, fontSize: typography.body.fontSize, fontWeight: '700', textAlign: 'center' },
+  card: { backgroundColor: C.paper, borderWidth: 1, borderColor: C.primary, borderRadius: radius.card, padding: spacing.lg, marginBottom: spacing.lg, gap: spacing.md },
+  row: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  title: { flex: 1, color: C.green, fontWeight: '700', fontSize: typography.body.fontSize },
+  label: { color: C.muted, fontSize: typography.caption.fontSize, fontWeight: '700', letterSpacing: 1, textAlign: 'center', marginTop: spacing.sm },
+  clock: { color: C.ink, fontSize: typography.display.fontSize, fontWeight: '700', fontVariant: ['tabular-nums'], textAlign: 'center' },
+  description: { color: C.muted, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight, textAlign: 'center' },
+  hint: { flexDirection: 'row', gap: spacing.sm, padding: spacing.md, borderRadius: radius.control, backgroundColor: C.mint },
+  hintText: { color: C.ink, fontSize: typography.caption.fontSize, lineHeight: typography.caption.lineHeight },
 });

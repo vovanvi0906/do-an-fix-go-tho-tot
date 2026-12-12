@@ -1,4 +1,6 @@
-// sizefile-exception: Legacy dashboard screen exceeds line limit; edits scoped strictly to realtime wallet threshold banner.
+import { AvailabilityCard } from '../../../src/features/home/components/AvailabilityCard';
+import { radius, spacing, typography } from '../../../src/theme/tokens';
+// sizefile-exception: Legacy dashboard retains availability and offer logic; presentation is extracted into home components.
 import { getAvailabilityPosition } from '../../../src/features/availability/getAvailabilityPosition';
 import { availabilityChange } from '../../../src/features/availability/availabilityChange';
 import { prepareBackgroundAvailability, startBackgroundAvailability, stopBackgroundAvailability } from '../../../src/features/availability/backgroundAvailability';
@@ -12,7 +14,6 @@ import {
   StyleSheet,
   TouchableOpacity,
   ScrollView,
-  Switch,
   Modal,
   ActivityIndicator,
   Alert,
@@ -20,18 +21,7 @@ import {
 import * as Location from "expo-location";
 import { apiClient } from "../../../src/services/api/apiClient";
 import { useRouter, useFocusEffect } from "expo-router";
-import {
-  Radio,
-  PauseCircle,
-  Bell,
-  TriangleAlert,
-  ScanLine,
-  ArrowUpRight,
-  ChevronRight,
-  Briefcase,
-  Star,
-  Wrench,
-} from "lucide-react-native";
+import { Radio, PauseCircle, Bell, TriangleAlert, ArrowUpRight, Briefcase, Star, Wrench } from 'lucide-react-native';
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Card, Section, money, orderStatus, useWorkerUI } from "../../../src/features/workbench/WorkerUI";
 import { useWorkerPresenceLocation } from "../../../src/hooks/useWorkerPresenceLocation";
@@ -39,6 +29,7 @@ const ICONS = {
   radio: Radio,
   "pause-circle": PauseCircle,
   notifications: Bell,
+  "notifications-outline": Bell,
   "alert-circle": TriangleAlert,
 };
 const Ionicons = ({ name, ...props }) => {
@@ -300,11 +291,16 @@ export default function WorkerDashboardScreen() {
 
   return (
     <View nativeID="worker-home-container" style={styles.container}>
+      <ScrollView
+        nativeID="worker-home-scroll"
+        contentContainerStyle={styles.scrollContent}
+        showsVerticalScrollIndicator={false}
+      >
       <View
         nativeID="worker-home-header"
-        style={[styles.header, { paddingTop: insets.top + 12 }]}
+        style={[styles.header, { paddingTop: insets.top + spacing.lg }]}
       >
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: spacing.md }}>
           <TouchableOpacity
             accessibilityRole="button"
             accessibilityLabel="Mở hồ sơ cá nhân"
@@ -331,70 +327,21 @@ export default function WorkerDashboardScreen() {
             accessibilityRole="button"
             accessibilityLabel="Mở thông báo"
             onPress={() => router.push("/(worker)/(tabs)/notifications")}
-            style={styles.avatar}
+            style={[styles.avatar, { backgroundColor: C.paper, borderWidth: 1, borderColor: C.line }]}
           >
             <Ionicons name="notifications-outline" size={20} color={C.ink} />
           </TouchableOpacity>
         </View>
-        <View
-          nativeID="worker-toggle-online-switch"
-          style={styles.onlineToggleBox}
-        >
-          <View style={{ flex: 1, gap: 7 }}>
-            <Text style={styles.heroEyebrow}>TRẠNG THÁI LÀM VIỆC</Text>
-            <Text style={isOnline ? styles.onlineText : styles.offlineText}>
-              {isOnline ? "ĐANG BẬT NHẬN ĐƠN" : "TẠM NGHỈ"}
-            </Text>
-            <Text style={styles.heroSub}>
-              {isChangingStatus ? "Đang cập nhật trạng thái…" : isOnline
-                ? "Sẵn sàng cho công việc tiếp theo"
-                : "Bật nhận việc khi bạn đã sẵn sàng"}
-            </Text>
-            <TouchableOpacity
-              onPress={() =>
-                router.push({
-                  pathname: "/(worker)/verification/face",
-                  params: { mode: "enrollment" },
-                })
-              }
-              style={{ marginTop: 4 }}
-              nativeID="worker-home-face-status"
-              accessibilityRole="button"
-            >
-              <Text style={{ color: "#A7F3D0", fontSize: 12, fontWeight: "600" }}>
-                {(() => {
-                  const face = faceShortLabel({ loading: faceLoading, error: faceError, status: faceStatus });
-                  return face.enrolled ? `✓ ${face.text}` : face.tone === "muted" ? face.text : `${face.text} — Bấm để xem ›`;
-                })()}
-              </Text>
-            </TouchableOpacity>
-          </View>
-          {isChangingStatus && <ActivityIndicator accessibilityLabel="Đang cập nhật trạng thái nhận đơn" color={C.paper} />}
-          <Switch
-            accessibilityLabel="Bật nhận đơn"
-            accessibilityState={{ busy: isChangingStatus }}
-            value={isOnline}
-            onValueChange={changeAvailability}
-            disabled={
-              isChangingStatus ||
-              (!isOnline && profileLoading) ||
-              (!isOnline &&
-                (!!profileRestriction(profile) ||
-                  !!activeOrder ||
-                  activeLoading ||
-                  !!activeError))
-            }
-            trackColor={{ false: "#42645B", true: "#7EE8BF" }}
-            thumbColor={C.paper}
-          />
-        </View>
+        <AvailabilityCard
+          online={isOnline}
+          busy={isChangingStatus}
+          disabled={isChangingStatus || (!isOnline && (profileLoading || !!profileRestriction(profile) || !!activeOrder || activeLoading || !!activeError))}
+          onChange={changeAvailability}
+          face={faceShortLabel({ loading: faceLoading, error: faceError, status: faceStatus })}
+          onFacePress={() => router.push({ pathname: "/(worker)/verification/face", params: { mode: "enrollment" } })}
+        />
       </View>
-
-      <ScrollView
-        nativeID="worker-home-scroll"
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
-      >
+      <View style={{ paddingHorizontal: spacing.xl }}>
         {profileError ? (
           <TouchableOpacity onPress={reloadProfile}>
             <Text>{profileError} — Thử lại</Text>
@@ -434,31 +381,18 @@ export default function WorkerDashboardScreen() {
           </TouchableOpacity>
         ) : null}
         {!activeLoading && !activeError && !activeOrder ? (
-          <Card style={{ alignItems: "center", gap: 6, paddingVertical: 16 }}>
-            <View style={u.icon}>
-              <Briefcase size={24} color={C.green} />
+          <Card style={{ padding: spacing.lg }}>
+            <View style={{ flexDirection: "row", gap: spacing.md, alignItems: "center" }}>
+              <View style={u.icon}><Briefcase size={22} color={C.green} /></View>
+              <View style={{ flex: 1, gap: spacing.xs }}>
+                <Text style={[u.rowTitle, { fontSize: 16 }]}>{isOnline ? "Đang tìm công việc phù hợp" : "Công việc tiếp theo đang chờ"}</Text>
+                <Text style={{ color: C.muted, fontSize: 14, lineHeight: 20 }}>{isOnline ? "Bạn sẽ nhận được thông báo khi có đơn mới." : "Lịch hẹn và công việc đã nhận nằm ở đây."}</Text>
+              </View>
             </View>
-            <Text style={u.section}>
-              {isOnline ? "Đang chờ công việc mới" : "Đang ngoại tuyến"}
-            </Text>
-            <Text style={[u.body, { textAlign: "center" }]}>
-              {isOnline
-                ? "Đơn phù hợp sẽ được gửi đến bạn ngay."
-                : "Bật công tắc nhận đơn ở trên để bắt đầu làm việc."}
-            </Text>
-            <TouchableOpacity
-              onPress={() => router.push("/(worker)/(tabs)/jobs")}
-              style={{
-                flexDirection: "row",
-                gap: 6,
-                alignItems: "center",
-                padding: 8,
-              }}
-            >
-              <Text style={{ color: C.green, fontWeight: "700", fontSize: 13 }}>
-                Xem công việc của bạn
-              </Text>
-              <ArrowUpRight size={16} color={C.green} />
+            <TouchableOpacity accessibilityRole="button" onPress={() => router.push("/(worker)/(tabs)/jobs")}
+              style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", minHeight: 48, borderTopWidth: 1, borderTopColor: C.line, marginTop: spacing.md, paddingTop: spacing.sm }}>
+              <Text style={{ color: C.green, fontWeight: "600", fontSize: 14 }}>Xem công việc của bạn</Text>
+              <ArrowUpRight size={18} color={C.green} />
             </TouchableOpacity>
           </Card>
         ) : null}
@@ -478,10 +412,10 @@ export default function WorkerDashboardScreen() {
 
             <Text
               style={{
-                fontSize: 12,
+                fontSize: typography.caption.fontSize,
                 color: C.green,
                 fontWeight: "600",
-                marginBottom: 8,
+                marginBottom: spacing.sm,
               }}
             >
               {orderStatus[activeOrder.status] || "Đang cập nhật"}
@@ -508,7 +442,7 @@ export default function WorkerDashboardScreen() {
         ) : null}
 
         {/* Hoạt động hôm nay */}
-        <View style={{ marginTop: 14, marginBottom: 10 }}>
+        <View style={{ marginTop: spacing.md, marginBottom: spacing.sm }}>
           <Section title="Hoạt động hôm nay" />
         </View>
         <View nativeID="worker-stats-row" style={styles.statsRow}>
@@ -531,6 +465,7 @@ export default function WorkerDashboardScreen() {
             <Text style={styles.statLabel}>Đang xử lý</Text>
           </View>
         </View>
+      </View>
       </ScrollView>
 
       {/* POPUP MODAL NHẬN ĐƠN MỚI KÈM BỘ ĐẾM NGƯỢC 30s */}
@@ -548,7 +483,7 @@ export default function WorkerDashboardScreen() {
               <View style={styles.bellBadge}>
                 <Ionicons name="notifications" size={24} color={C.amber} />
               </View>
-              <View style={{ flex: 1, marginLeft: 10 }}>
+              <View style={{ flex: 1, marginLeft: spacing.sm }}>
                 <Text style={styles.incomingTitle}>CÓ ĐƠN HÀNG MỚI!</Text>
                 <Text style={styles.incomingDistance}>
                   Cách bạn ~ {incomingOrder?.distanceKm ?? "—"} km
@@ -646,73 +581,42 @@ const createStyles = (C) => StyleSheet.create({
   },
   header: {
     backgroundColor: C.bg,
-    paddingHorizontal: 22,
-    paddingTop: 18,
-    paddingBottom: 16,
+    paddingHorizontal: spacing.xl,
+    paddingTop: spacing.lg,
+    paddingBottom: spacing.lg,
     borderBottomWidth: 0,
   },
   welcomeText: {
-    fontSize: 24,
-    fontWeight: "800",
+    fontSize: typography.section.fontSize,
+    fontWeight: '700',
     letterSpacing: -0.5,
     color: C.ink,
   },
   subText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: C.muted,
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   avatar: {
     width: 46,
     height: 46,
-    borderRadius: 17,
+    borderRadius: radius.card,
     backgroundColor: C.mint,
     alignItems: "center",
     justifyContent: "center",
   },
-  avatarText: { fontSize: 22, fontWeight: "700", color: C.green },
-  heroEyebrow: {
-    fontSize: 9,
-    color: C.heroMuted,
-    fontWeight: "700",
-    letterSpacing: 1.4,
-  },
-  heroSub: { fontSize: 12, color: C.heroMuted, lineHeight: 18 },
-  onlineToggleBox: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 12,
-    backgroundColor: C.navy,
-    borderRadius: 24,
-    padding: 23,
-    marginTop: 22,
-  },
-  onlineText: { fontSize: 18, fontWeight: "800", color: C.onHero },
-  offlineText: { fontSize: 20, fontWeight: "800", color: C.onHero },
-  faceShortcut: {
-    flexDirection: "row",
-    gap: 12,
-    alignItems: "center",
-    backgroundColor: C.paper,
-    borderRadius: 20,
-    padding: 17,
-    marginBottom: 16,
-    borderWidth: 1,
-    borderColor: C.line,
-  },
+  avatarText: { fontSize: typography.title.fontSize, fontWeight: "700", color: C.green },
   scrollContent: {
-    padding: 22,
-    paddingTop: 4,
-    paddingBottom: 32,
+    paddingBottom: spacing.xxl,
   },
   bannerOnline: {
     flexDirection: "row",
     alignItems: "center",
     backgroundColor: C.mint,
     borderWidth: 0,
-    borderRadius: 16,
-    padding: 16,
-    marginBottom: 16,
+    borderRadius: radius.card,
+    padding: spacing.lg,
+    marginBottom: spacing.lg,
   },
   bannerOffline: {
     flexDirection: "row",
@@ -720,32 +624,32 @@ const createStyles = (C) => StyleSheet.create({
     backgroundColor: C.input,
     borderWidth: 1.5,
     borderColor: C.line,
-    borderRadius: 16,
-    padding: 16,
-    marginBottom: 16,
+    borderRadius: radius.card,
+    padding: spacing.lg,
+    marginBottom: spacing.lg,
   },
   bannerTitleOnline: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontWeight: "700",
     color: C.green,
   },
   bannerTitleOffline: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontWeight: "700",
     color: C.muted,
   },
   bannerSub: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: C.muted,
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   activeOrderCard: {
     backgroundColor: C.paper,
-    borderRadius: 18,
-    padding: 18,
+    borderRadius: radius.card,
+    padding: spacing.lg,
     borderWidth: 1.5,
     borderColor: C.line,
-    marginBottom: 16,
+    marginBottom: spacing.lg,
     shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
@@ -756,86 +660,87 @@ const createStyles = (C) => StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   activeBadge: {
     backgroundColor: C.infoBg,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: 8,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.compact,
   },
   activeBadgeText: {
-    fontSize: 11,
-    fontWeight: "800",
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: C.info,
   },
   activeOrderPrice: {
-    fontSize: 18,
-    fontWeight: "800",
+    fontSize: typography.section.fontSize,
+    fontWeight: '700',
     color: C.green,
   },
   activeServiceName: {
-    fontSize: 16,
+    fontSize: typography.body.fontSize,
     fontWeight: "700",
     color: C.ink,
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   activeAddress: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     color: C.muted,
-    marginBottom: 14,
+    marginBottom: spacing.md,
   },
   viewOrderDetailBtn: {
     backgroundColor: C.green,
     height: 48,
-    borderRadius: 12,
+    borderRadius: radius.control,
     justifyContent: "center",
     alignItems: "center",
   },
   viewOrderDetailText: {
-    fontSize: 13,
-    fontWeight: "800",
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: C.onPrimary,
   },
   statsRow: {
     flexDirection: "row",
-    gap: 10,
+    gap: spacing.sm,
   },
   statCard: {
     flex: 1,
     backgroundColor: C.paper,
-    borderRadius: 14,
-    paddingVertical: 19,
-    paddingHorizontal: 8,
-    gap: 9,
-    alignItems: "center",
+    borderRadius: radius.control,
+    paddingVertical: spacing.lg,
+    paddingHorizontal: spacing.md,
+    gap: spacing.sm,
+    alignItems: "flex-start",
     borderWidth: 1,
     borderColor: C.line,
   },
   statNumber: {
-    fontSize: 16,
-    fontWeight: "800",
+    fontSize: typography.section.fontSize,
+    fontWeight: '700',
+    fontVariant: ["tabular-nums"],
     color: C.ink,
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   statLabel: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     color: C.muted,
-    textAlign: "center",
+    lineHeight: typography.caption.lineHeight,
   },
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(15, 23, 42, 0.8)",
     justifyContent: "center",
     alignItems: "center",
-    padding: 20,
+    padding: spacing.xl,
   },
   incomingCard: {
     width: "100%",
     maxWidth: 400,
     backgroundColor: C.paper,
-    borderRadius: 24,
-    padding: 22,
+    borderRadius: radius.card,
+    padding: spacing.xl,
     shadowColor: C.shadow,
     shadowOffset: { width: 0, height: 10 },
     shadowOpacity: 0.3,
@@ -845,30 +750,30 @@ const createStyles = (C) => StyleSheet.create({
   incomingHeader: {
     flexDirection: "row",
     alignItems: "center",
-    marginBottom: 14,
+    marginBottom: spacing.md,
   },
   bellBadge: {
     width: 44,
     height: 44,
-    borderRadius: 22,
+    borderRadius: radius.card,
     backgroundColor: C.warningBg,
     justifyContent: "center",
     alignItems: "center",
   },
   incomingTitle: {
-    fontSize: 16,
-    fontWeight: "800",
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: C.amber,
   },
   incomingDistance: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: C.muted,
     fontWeight: "600",
   },
   countdownBadge: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.card,
     backgroundColor: C.errorBg,
     justifyContent: "center",
     alignItems: "center",
@@ -876,8 +781,8 @@ const createStyles = (C) => StyleSheet.create({
     borderColor: C.error,
   },
   countdownText: {
-    fontSize: 13,
-    fontWeight: "800",
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: C.error,
   },
   conflictBox: {
@@ -886,22 +791,22 @@ const createStyles = (C) => StyleSheet.create({
     backgroundColor: C.errorBg,
     borderWidth: 1.5,
     borderColor: C.line,
-    borderRadius: 12,
-    padding: 12,
-    marginBottom: 14,
+    borderRadius: radius.control,
+    padding: spacing.md,
+    marginBottom: spacing.md,
   },
   conflictText: {
-    marginLeft: 8,
-    fontSize: 13,
+    marginLeft: spacing.sm,
+    fontSize: typography.caption.fontSize,
     fontWeight: "700",
     color: C.error,
   },
   orderDetailsBox: {
     backgroundColor: C.bg,
-    borderRadius: 16,
-    padding: 14,
-    marginBottom: 18,
-    gap: 10,
+    borderRadius: radius.card,
+    padding: spacing.md,
+    marginBottom: spacing.lg,
+    gap: spacing.sm,
     borderWidth: 1,
     borderColor: C.line,
   },
@@ -911,51 +816,51 @@ const createStyles = (C) => StyleSheet.create({
     alignItems: "flex-start",
   },
   detailLabel: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: C.muted,
     width: 100,
   },
   detailValueBold: {
     flex: 1,
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: "700",
     color: C.ink,
     textAlign: "right",
   },
   detailPrice: {
     flex: 1,
-    fontSize: 16,
-    fontWeight: "800",
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: C.green,
     textAlign: "right",
   },
   detailAddress: {
     flex: 1,
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: C.ink,
     textAlign: "right",
   },
   detailNote: {
     flex: 1,
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: C.amber,
     fontStyle: "italic",
     textAlign: "right",
   },
   actionRow: {
     flexDirection: "row",
-    gap: 12,
+    gap: spacing.md,
   },
   declineBtn: {
     flex: 1,
     backgroundColor: C.input,
     height: 48,
-    borderRadius: 14,
+    borderRadius: radius.control,
     justifyContent: "center",
     alignItems: "center",
   },
   declineText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontWeight: "700",
     color: C.muted,
   },
@@ -963,7 +868,7 @@ const createStyles = (C) => StyleSheet.create({
     flex: 2,
     backgroundColor: C.primary,
     height: 48,
-    borderRadius: 14,
+    borderRadius: radius.control,
     justifyContent: "center",
     alignItems: "center",
     shadowColor: C.shadow,
@@ -976,13 +881,13 @@ const createStyles = (C) => StyleSheet.create({
     flex: 2,
     backgroundColor: C.disabled,
     height: 48,
-    borderRadius: 14,
+    borderRadius: radius.control,
     justifyContent: "center",
     alignItems: "center",
   },
   acceptText: {
-    fontSize: 14,
-    fontWeight: "800",
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: C.onPrimary,
     letterSpacing: 0.5,
   },

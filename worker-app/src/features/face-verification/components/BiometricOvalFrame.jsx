@@ -1,3 +1,4 @@
+import { radius, spacing } from '../../../theme/tokens';
 import { useAppTheme } from '../../../theme';
 import React, { useEffect, useRef } from 'react';
 import { View, Image, StyleSheet, Animated } from 'react-native';
@@ -60,14 +61,14 @@ const createStyles = (C) => StyleSheet.create({
   outerGlow: {
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 12,
-    borderRadius: 140,
+    padding: spacing.md,
+    borderRadius: radius.pill,
     backgroundColor: C.infoBg,
   },
   frame: {
     width: 240,
     height: 300,
-    borderRadius: 120,
+    borderRadius: radius.pill,
     borderWidth: 3,
     borderColor: C.green,
     overflow: 'hidden',

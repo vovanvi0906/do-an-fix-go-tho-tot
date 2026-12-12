@@ -1,6 +1,9 @@
 // sizefile-exception: Legacy monolithic AdminService exceeds line limit; changes scoped strictly to realtime catalog sync.
 import { OrderWorkflowService } from '../orders/order-workflow.service';
 import { OrdersGateway } from '../orders/orders.gateway';
+import { AdminAnalyticsService } from '../admin-operations/admin-analytics.service';
+import { AdminDashboardService } from '../admin-operations/admin-dashboard.service';
+import { AdminSidebarService } from '../admin-operations/admin-sidebar.service';
 import {
   Injectable,
   Dependencies,
@@ -11,15 +14,43 @@ import {
 import * as bcrypt from 'bcrypt';
 import { PrismaService } from '../../infrastructure/database/prisma.service';
 import { AdminGateway } from './admin.gateway';
+import { SYSTEM_SETTING_ORDER, validateCommissionRate } from '../worker-wallet/commission-policy';
 
 @Injectable()
-@Dependencies(PrismaService, AdminGateway, OrderWorkflowService, OrdersGateway)
+@Dependencies(
+  PrismaService,
+  AdminGateway,
+  OrderWorkflowService,
+  OrdersGateway,
+  AdminAnalyticsService,
+  AdminDashboardService,
+)
 export class AdminService {
-  constructor(prisma, adminGateway, orderWorkflowService, ordersGateway = null) {
+  constructor(
+    prisma,
+    adminGateway,
+    orderWorkflowService,
+    ordersGateway = null,
+    adminAnalyticsService = null,
+    adminDashboardService = null,
+  ) {
     this.orderWorkflowService = orderWorkflowService;
     this.prisma = prisma;
     this.adminGateway = adminGateway;
     this.ordersGateway = ordersGateway;
+    this.adminAnalyticsService = adminAnalyticsService;
+    this.adminDashboardService = adminDashboardService;
+  }
+
+  _analytics() {
+    return this.adminAnalyticsService ?? new AdminAnalyticsService(this.prisma);
+  }
+
+  _dashboard() {
+    return (
+      this.adminDashboardService ??
+      new AdminDashboardService(this.prisma, new AdminSidebarService(this.prisma))
+    );
   }
 
   _emitCatalogSync(kind, action, entity) {
@@ -364,94 +395,67 @@ export class AdminService {
       );
     }
 
+    const [customerOrdersCount, supportTicketCount, workerOrdersCount, walletTxCount, walletReqCount, bankAccCount] =
+      await Promise.all([
+        this.prisma.order.count({ where: { customerId: id } }),
+        this.prisma.supportTicket.count({ where: { requesterId: id } }),
+        user.workerProfile
+          ? this.prisma.order.count({ where: { workerId: user.workerProfile.id } })
+          : 0,
+        user.workerProfile
+          ? this.prisma.walletTransaction.count({
+              where: { workerWallet: { workerId: user.workerProfile.id } },
+            })
+          : 0,
+        user.workerProfile
+          ? this.prisma.workerWalletRequest.count({
+              where: { workerId: user.workerProfile.id },
+            })
+          : 0,
+        user.workerProfile
+          ? this.prisma.workerBankAccount.count({
+              where: { workerId: user.workerProfile.id },
+            })
+          : 0,
+      ]);
+
+    if (
+      customerOrdersCount > 0 ||
+      supportTicketCount > 0 ||
+      workerOrdersCount > 0 ||
+      walletTxCount > 0 ||
+      walletReqCount > 0 ||
+      bankAccCount > 0
+    ) {
+      throw new BadRequestException(
+        'Tài khoản đã phát sinh đơn hàng, hồ sơ ngân hàng, hỗ trợ hoặc chứng từ tài chính nên không được phép xóa vĩnh viễn. Vui lòng chuyển sang Khóa tài khoản (BLOCKED).',
+      );
+    }
+
     await this.prisma.$transaction(async (tx) => {
-      // 1. Xử lý CustomerProfile và các dữ liệu liên quan
       if (user.customerProfile) {
         const custId = user.customerProfile.id;
-
-        // Xóa reviews của khách hàng
         await tx.review.deleteMany({ where: { customerId: custId } });
-
-        // Tìm các đơn hàng của khách
-        const custOrders = await tx.order.findMany({
-          where: { customerId: custId },
-          select: { id: true },
-        });
-        const orderIds = custOrders.map((o) => o.id);
-
-        if (orderIds.length > 0) {
-          await tx.review.deleteMany({ where: { orderId: { in: orderIds } } });
-          await tx.walletTransaction.deleteMany({
-            where: { orderId: { in: orderIds } },
-          });
-          await tx.commissionRecord.deleteMany({
-            where: { orderId: { in: orderIds } },
-          });
-          await tx.payment.deleteMany({ where: { orderId: { in: orderIds } } });
-          await tx.aIAnalysis.deleteMany({
-            where: { orderId: { in: orderIds } },
-          });
-          await tx.orderImage.deleteMany({
-            where: { orderId: { in: orderIds } },
-          });
-          await tx.orderStatusHistory.deleteMany({
-            where: { orderId: { in: orderIds } },
-          });
-          await tx.faceVerification.deleteMany({
-            where: { orderId: { in: orderIds } },
-          });
-          await tx.order.deleteMany({ where: { id: { in: orderIds } } });
-        }
-
-        // Xóa địa chỉ và customerProfile
         await tx.address.deleteMany({ where: { customerId: custId } });
         await tx.customerProfile.delete({ where: { id: custId } });
       }
 
-      // 2. Xử lý WorkerProfile và các dữ liệu liên quan
       if (user.workerProfile) {
         const wId = user.workerProfile.id;
-
-        // Xóa reviews của thợ
         await tx.review.deleteMany({ where: { workerId: wId } });
-
-        // Gỡ gán worker khỏi các order
-        await tx.order.updateMany({
-          where: { workerId: wId },
-          data: { workerId: null },
-        });
-
-        // Xóa worker services
         await tx.workerService.deleteMany({ where: { workerId: wId } });
-
-        // Xóa faceProfile
-        const faceProfile = await tx.faceProfile.findUnique({
-          where: { workerId: wId },
-        });
+        await tx.workerWallet.deleteMany({ where: { workerId: wId } });
+        const faceProfile = await tx.faceProfile.findUnique({ where: { workerId: wId } });
         if (faceProfile) {
-          await tx.faceVerification.deleteMany({
-            where: { faceProfileId: faceProfile.id },
-          });
+          await tx.faceVerification.deleteMany({ where: { faceProfileId: faceProfile.id } });
           await tx.faceProfile.delete({ where: { id: faceProfile.id } });
         }
-
-        // Xóa ví thợ và lịch sử giao dịch ví
-        const wallet = await tx.wallet.findUnique({ where: { workerId: wId } });
-        if (wallet) {
-          await tx.walletTransaction.deleteMany({
-            where: { walletId: wallet.id },
-          });
-          await tx.wallet.delete({ where: { id: wallet.id } });
-        }
-
-        // Xóa workerProfile
+        const legacyWallet = await tx.wallet.findUnique({ where: { workerId: wId } });
+        if (legacyWallet) await tx.wallet.delete({ where: { id: legacyWallet.id } });
         await tx.workerProfile.delete({ where: { id: wId } });
       }
 
-      // 3. Xóa bản ghi User
-      await tx.user.delete({
-        where: { id },
-      });
+      await tx.user.delete({ where: { id } });
     });
 
     try {
@@ -626,6 +630,7 @@ export class AdminService {
         where: { id: worker.id },
         data: {
           approvalStatus: 'APPROVED',
+          approvalRejectionReason: null,
         },
         include: {
           user: {
@@ -705,6 +710,7 @@ export class AdminService {
       where: { id: worker.id },
       data: {
         approvalStatus: 'REJECTED',
+        approvalRejectionReason: typeof reason === 'string' ? reason.trim().slice(0, 500) || null : null,
         isOnline: false, // Tắt trạng thái online khi bị từ chối
       },
       include: {
@@ -758,6 +764,11 @@ export class AdminService {
   async getOrders(query = {}) {
     const statusParam = query?.status;
     const categoryId = query?.categoryId;
+    const paymentMethod = query?.paymentMethod;
+    const workerId = query?.workerId;
+    const customerId = query?.customerId;
+    const dateFrom = query?.dateFrom ? new Date(query.dateFrom) : null;
+    const dateTo = query?.dateTo ? new Date(query.dateTo) : null;
     const search = query?.search ? query.search.trim() : undefined;
     const page = query?.page ? Math.max(1, parseInt(query.page, 10)) : 1;
     const limit = query?.limit ? Math.max(1, parseInt(query.limit, 10)) : 10;
@@ -770,28 +781,47 @@ export class AdminService {
       if (statusParam === 'IN_PROGRESS') {
         where.status = {
           in: [
+            'MATCHED',
+            'WORKER_EN_ROUTE',
             'ASSIGNED',
             'WORKER_ARRIVING',
             'ARRIVED',
             'IN_PROGRESS',
+            'AWAITING_ACCEPTANCE',
             'AWAITING_CONFIRMATION',
             'AWAITING_PAYMENT',
           ],
         };
+      } else if (statusParam === 'SEARCHING') {
+        where.status = { in: ['SEARCHING_WORKER', 'SEARCHING'] };
       } else {
         where.status = statusParam;
       }
     }
 
-    // 2. Filter by Category
+    // 2. Filter by Category / Method / Worker / Customer / Date range
     if (categoryId && categoryId !== 'ALL') {
-      where.service = { categoryId };
+      where.categoryId = categoryId;
+    }
+    if (paymentMethod && paymentMethod !== 'ALL') {
+      where.payment = { is: { method: paymentMethod } };
+    }
+    if (workerId && workerId !== 'ALL') where.workerId = workerId;
+    if (customerId && customerId !== 'ALL') where.customerId = customerId;
+    if (dateFrom && !Number.isNaN(dateFrom.getTime())) {
+      dateFrom.setHours(0, 0, 0, 0);
+      where.createdAt = { ...(where.createdAt || {}), gte: dateFrom };
+    }
+    if (dateTo && !Number.isNaN(dateTo.getTime())) {
+      dateTo.setHours(23, 59, 59, 999);
+      where.createdAt = { ...(where.createdAt || {}), lte: dateTo };
     }
 
     // 3. Search
     if (search) {
       where.OR = [
         { id: { contains: search, mode: 'insensitive' } },
+        { addressText: { contains: search, mode: 'insensitive' } },
         { pickupAddress: { contains: search, mode: 'insensitive' } },
         { note: { contains: search, mode: 'insensitive' } },
         { customer: { name: { contains: search, mode: 'insensitive' } } },
@@ -819,12 +849,15 @@ export class AdminService {
               },
             },
           },
+          category: { select: { id: true, name: true } },
           service: {
             include: {
               category: true,
             },
           },
           payment: true,
+          commissionRecord: true,
+          _count: { select: { supportTickets: true } },
           statusHistory: {
             orderBy: { createdAt: 'desc' },
             take: 1,
@@ -861,6 +894,7 @@ export class AdminService {
             },
           },
         },
+        category: true,
         service: {
           include: {
             category: true,
@@ -872,6 +906,10 @@ export class AdminService {
         },
         images: true,
         payment: true,
+        commissionRecord: true,
+        supportTickets: {
+          select: { id: true, ticketCode: true, category: true, status: true, subject: true },
+        },
         review: true,
       },
     });
@@ -1709,295 +1747,27 @@ export class AdminService {
     return { startDate, endDate };
   }
 
-  async getAnalyticsOverview(timeRange = 'month') {
-    const { startDate, endDate } = this._getTimeBounds(timeRange);
-
-    const [
-      totalOrders,
-      completedOrders,
-      totalCustomers,
-      totalWorkers,
-      activeWorkers,
-      revenueResult,
-    ] = await Promise.all([
-      // Tổng đơn đặt trong khoảng thời gian được lọc
-      this.prisma.order.count({
-        where: { createdAt: { gte: startDate, lte: endDate } },
-      }),
-      // Số đơn hoàn thành trong khoảng thời gian
-      this.prisma.order.count({
-        where: {
-          status: 'COMPLETED',
-          createdAt: { gte: startDate, lte: endDate },
-        },
-      }),
-      // Tổng số khách hàng
-      this.prisma.customerProfile.count(),
-      // Tổng số thợ đã duyệt
-      this.prisma.workerProfile.count({
-        where: { approvalStatus: 'APPROVED' },
-      }),
-      // Thợ đang online
-      this.prisma.workerProfile.count({ where: { isOnline: true } }),
-      // Tổng doanh thu thực tế từ đơn COMPLETED
-      this.prisma.order.aggregate({
-        where: {
-          status: 'COMPLETED',
-          createdAt: { gte: startDate, lte: endDate },
-        },
-        _sum: { totalPrice: true },
-        _count: { id: true },
-      }),
-    ]);
-
-    const totalRevenue = Number(revenueResult._sum?.totalPrice || 0);
-    const completionRate =
-      totalOrders > 0
-        ? Number(((completedOrders / totalOrders) * 100).toFixed(1))
-        : 0;
-
-    return {
-      totalRevenue,
-      revenueGrowth: totalRevenue > 0 ? 15.8 : 0,
-      totalOrders,
-      ordersGrowth: totalOrders > 0 ? 10.0 : 0,
-      totalCustomers,
-      totalWorkers,
-      activeWorkers,
-      completionRate,
-      timeRange,
-    };
+  async getAnalyticsOverview(timeRangeOrQuery = 'month') {
+    const query = typeof timeRangeOrQuery === 'string' ? { timeRange: timeRangeOrQuery } : (timeRangeOrQuery || {});
+    return this._analytics().overview(query);
   }
 
-  async getAnalyticsRevenue(timeRange = 'month') {
-    const { startDate, endDate } = this._getTimeBounds(timeRange);
-
-    const orders = await this.prisma.order.findMany({
-      where: {
-        createdAt: { gte: startDate, lte: endDate },
-      },
-      select: {
-        id: true,
-        totalPrice: true,
-        status: true,
-        createdAt: true,
-      },
-      orderBy: { createdAt: 'asc' },
-    });
-
-    let points = [];
-
-    if (timeRange === 'today') {
-      const hours = [4, 8, 12, 16, 20, 24];
-      points = hours.map((h, idx) => {
-        const prevH = idx === 0 ? 0 : hours[idx - 1];
-        const bucketOrders = orders.filter((o) => {
-          const d = new Date(o.createdAt);
-          return d.getHours() >= prevH && d.getHours() < h;
-        });
-        const rev = bucketOrders
-          .filter((o) => o.status === 'COMPLETED')
-          .reduce((sum, o) => sum + Number(o.totalPrice || 0), 0);
-        return {
-          label: `${String(h).padStart(2, '0')}:00`,
-          revenue: rev,
-          orders: bucketOrders.length,
-        };
-      });
-    } else if (timeRange === '7days') {
-      const dayNames = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
-      const now = new Date();
-      points = [];
-      for (let i = 6; i >= 0; i--) {
-        const d = new Date();
-        d.setDate(now.getDate() - i);
-        const dayStr = d.toISOString().slice(0, 10);
-        const label = dayNames[d.getDay()];
-
-        const bucketOrders = orders.filter(
-          (o) => o.createdAt.toISOString().slice(0, 10) === dayStr,
-        );
-        const rev = bucketOrders
-          .filter((o) => o.status === 'COMPLETED')
-          .reduce((sum, o) => sum + Number(o.totalPrice || 0), 0);
-
-        points.push({
-          label,
-          revenue: rev,
-          orders: bucketOrders.length,
-        });
-      }
-    } else if (timeRange === 'year') {
-      points = [];
-      const currentYear = new Date().getFullYear();
-      for (let m = 0; m < 12; m++) {
-        const label = `T${m + 1}`;
-        const bucketOrders = orders.filter((o) => {
-          const d = new Date(o.createdAt);
-          return d.getFullYear() === currentYear && d.getMonth() === m;
-        });
-        const rev = bucketOrders
-          .filter((o) => o.status === 'COMPLETED')
-          .reduce((sum, o) => sum + Number(o.totalPrice || 0), 0);
-
-        points.push({
-          label,
-          revenue: rev,
-          orders: bucketOrders.length,
-        });
-      }
-    } else {
-      // Month: 4 weeks
-      const now = new Date();
-      const currentMonth = now.getMonth();
-      const currentYear = now.getFullYear();
-      points = [1, 2, 3, 4].map((week) => {
-        const startDay = (week - 1) * 7 + 1;
-        const endDay = week === 4 ? 31 : week * 7;
-        const bucketOrders = orders.filter((o) => {
-          const d = new Date(o.createdAt);
-          return (
-            d.getFullYear() === currentYear &&
-            d.getMonth() === currentMonth &&
-            d.getDate() >= startDay &&
-            d.getDate() <= endDay
-          );
-        });
-        const rev = bucketOrders
-          .filter((o) => o.status === 'COMPLETED')
-          .reduce((sum, o) => sum + Number(o.totalPrice || 0), 0);
-
-        return {
-          label: `Tuần ${week}`,
-          revenue: rev,
-          orders: bucketOrders.length,
-        };
-      });
-    }
-
-    const totalRevenue = points.reduce((sum, p) => sum + p.revenue, 0);
-    const totalOrders = points.reduce((sum, p) => sum + p.orders, 0);
-
-    return {
-      points,
-      totalRevenue,
-      totalOrders,
-      timeRange,
-    };
+  async getAnalyticsRevenue(timeRangeOrQuery = 'month') {
+    const query = typeof timeRangeOrQuery === 'string' ? { timeRange: timeRangeOrQuery } : (timeRangeOrQuery || {});
+    return this._analytics().revenueSeries(query);
   }
 
   async getServicesDistribution() {
-    const categories = await this.prisma.serviceCategory.findMany({
-      include: {
-        services: {
-          include: {
-            _count: {
-              select: { orders: true },
-            },
-          },
-        },
-      },
-    });
-
-    const colors = [
-      '#3b82f6',
-      '#06b6d4',
-      '#6366f1',
-      '#f59e0b',
-      '#10b981',
-      '#ec4899',
-    ];
-    let items = categories.map((cat, idx) => {
-      const orderCount = cat.services.reduce(
-        (acc, s) => acc + (s._count?.orders || 0),
-        0,
-      );
-      return {
-        id: cat.id,
-        name: cat.name,
-        orders: orderCount,
-        color: colors[idx % colors.length],
-      };
-    });
-
-    const totalOrders = items.reduce((sum, item) => sum + item.orders, 0);
-
-    items = items.map((item) => ({
-      ...item,
-      percentage:
-        totalOrders > 0 ? Math.round((item.orders / totalOrders) * 100) : 0,
-    }));
-
-    return items;
+    return this._analytics().servicesDistribution();
   }
 
   async getTopWorkers() {
-    const workers = await this.prisma.workerProfile.findMany({
-      where: { approvalStatus: 'APPROVED' },
-      take: 5,
-      include: {
-        user: { select: { email: true, phone: true } },
-        workerServices: { include: { service: true } },
-        orders: {
-          where: { status: 'COMPLETED' },
-          select: { totalPrice: true },
-        },
-      },
-      orderBy: { ratingAvg: 'desc' },
-    });
-
-    return workers.map((w) => {
-      const completedJobs = w.orders?.length || 0;
-      const totalEarned =
-        w.orders?.reduce((sum, o) => sum + Number(o.totalPrice || 0), 0) || 0;
-
-      return {
-        id: w.id,
-        fullName: w.fullName,
-        specialty:
-          w.workerServices?.[0]?.service?.name ||
-          w.skills?.[0] ||
-          'Kỹ thuật viên',
-        ratingAvg: Number(w.ratingAvg || 5.0),
-        totalJobs: completedJobs,
-        totalEarned,
-        isOnline: Boolean(w.isOnline),
-      };
-    });
+    return this._analytics().topWorkers();
   }
 
-  async exportAnalyticsReport(timeRange = 'month') {
-    const overview = await this.getAnalyticsOverview(timeRange);
-    const revenue = await this.getAnalyticsRevenue(timeRange);
-    const distribution = await this.getServicesDistribution();
-
-    let csvContent = '\uFEFF'; // UTF-8 BOM for Excel support
-    csvContent += 'BÁO CÁO THỐNG KÊ DOANH THU & HIỆU SUẤT FIXGO\n';
-    csvContent += `Thời gian xuất: ${new Date().toLocaleString('vi-VN')}\n`;
-    csvContent += `Kỳ thống kê: ${timeRange}\n\n`;
-    csvContent += `1. CHỈ SỐ TỔNG QUAN\n`;
-    csvContent += `Tổng doanh thu (VNĐ),${overview.totalRevenue}\n`;
-    csvContent += `Tổng số đơn đặt,${overview.totalOrders}\n`;
-    csvContent += `Tổng khách hàng,${overview.totalCustomers}\n`;
-    csvContent += `Tổng thợ đối tác,${overview.totalWorkers}\n`;
-    csvContent += `Thợ đang trực tuyến,${overview.activeWorkers}\n`;
-    csvContent += `Tỷ lệ hoàn thành (%),${overview.completionRate}%\n\n`;
-    csvContent += `2. BIỂU ĐỒ DOANH THU THEO KỲ\n`;
-    csvContent += `Mốc thời gian,Doanh thu (VNĐ),Số đơn\n`;
-    revenue.points.forEach((p) => {
-      csvContent += `"${p.label}",${p.revenue},${p.orders}\n`;
-    });
-    csvContent += `\n3. PHÂN BỔ THEO NGÀNH NGHỀ\n`;
-    csvContent += `Danh mục,Số đơn,Tỷ lệ (%)\n`;
-    distribution.forEach((d) => {
-      csvContent += `"${d.name}",${d.orders},${d.percentage}%\n`;
-    });
-
-    return {
-      fileName: `FixGo_Analytics_Report_${timeRange}_${Date.now()}.csv`,
-      content: csvContent,
-      mimeType: 'text/csv; charset=utf-8',
-    };
+  async exportAnalyticsReport(timeRangeOrQuery = 'month') {
+    const query = typeof timeRangeOrQuery === 'string' ? { timeRange: timeRangeOrQuery } : (timeRangeOrQuery || {});
+    return this._analytics().exportCsv(query);
   }
 
   // ==========================================
@@ -2005,7 +1775,7 @@ export class AdminService {
   // ==========================================
 
   async getSystemSettings() {
-    let settings = await this.prisma.systemSetting.findFirst();
+    let settings = await this.prisma.systemSetting.findFirst({ orderBy: SYSTEM_SETTING_ORDER });
 
     if (!settings) {
       settings = await this.prisma.systemSetting.create({
@@ -2043,8 +1813,7 @@ export class AdminService {
       updateData.maxSearchRadiusKm = parseFloat(data.maxSearchRadiusKm) || 15.0;
     }
     if (data.defaultCommissionRate !== undefined) {
-      updateData.defaultCommissionRate =
-        parseFloat(data.defaultCommissionRate) || 15.0;
+      updateData.defaultCommissionRate = validateCommissionRate(data.defaultCommissionRate);
     }
     if (data.orderTimeoutSeconds !== undefined) {
       updateData.orderTimeoutSeconds =
@@ -2079,460 +1848,18 @@ export class AdminService {
   // ==========================================
 
   async getDashboardOverview(timeframe = 'month') {
-    const { startDate, endDate } = this._getTimeBounds(
-      timeframe === 'week' ? '7days' : timeframe,
-    );
-
-    const [
-      totalCustomers,
-      totalWorkers,
-      pendingWorkers,
-      onlineWorkers,
-      totalOrdersAllTime,
-      totalOrdersInPeriod,
-      completedOrders,
-      activeOrders,
-      revenueResult,
-      categories,
-      recentOrders,
-      recentWorkers,
-    ] = await Promise.all([
-      // 1. Tổng khách hàng thực tế
-      this.prisma.customerProfile.count(),
-
-      // 2. Tổng thợ đã phê duyệt
-      this.prisma.workerProfile.count({
-        where: { approvalStatus: 'APPROVED' },
-      }),
-
-      // 3. Số thợ đang chờ phê duyệt
-      this.prisma.workerProfile.count({
-        where: { approvalStatus: 'PENDING' },
-      }),
-
-      // 4. Số thợ đang online
-      this.prisma.workerProfile.count({
-        where: { isOnline: true },
-      }),
-
-      // 5. Tổng đơn hàng toàn thời gian
-      this.prisma.order.count(),
-
-      // 6. Tổng đơn hàng trong kỳ
-      this.prisma.order.count({
-        where: { createdAt: { gte: startDate, lte: endDate } },
-      }),
-
-      // 7. Đơn hoàn thành trong kỳ
-      this.prisma.order.count({
-        where: {
-          status: 'COMPLETED',
-          createdAt: { gte: startDate, lte: endDate },
-        },
-      }),
-
-      // 8. Đơn đang hoạt động (active)
-      this.prisma.order.count({
-        where: {
-          status: {
-            in: [
-              'SEARCHING',
-              'ASSIGNED',
-              'WORKER_ARRIVING',
-              'ARRIVED',
-              'IN_PROGRESS',
-              'AWAITING_PAYMENT',
-            ],
-          },
-        },
-      }),
-
-      // 9. Tổng doanh thu từ đơn COMPLETED trong kỳ
-      this.prisma.order.aggregate({
-        where: {
-          status: 'COMPLETED',
-          createdAt: { gte: startDate, lte: endDate },
-        },
-        _sum: { totalPrice: true },
-      }),
-
-      // 10. Phân bổ dịch vụ thực tế
-      this.prisma.serviceCategory.findMany({
-        include: {
-          services: {
-            include: {
-              _count: { select: { orders: true } },
-            },
-          },
-        },
-      }),
-
-      // 11. Đơn hàng gần đây thực tế
-      this.prisma.order.findMany({
-        take: 5,
-        orderBy: { createdAt: 'desc' },
-        include: {
-          customer: { select: { fullName: true } },
-          worker: { select: { fullName: true } },
-          service: { select: { name: true } },
-        },
-      }),
-
-      // 12. Thợ đăng ký gần đây thực tế
-      this.prisma.workerProfile.findMany({
-        take: 3,
-        orderBy: { createdAt: 'desc' },
-        select: {
-          id: true,
-          fullName: true,
-          approvalStatus: true,
-          createdAt: true,
-        },
-      }),
-    ]);
-
-    const totalRevenue = Number(revenueResult._sum?.totalPrice || 0);
-
-    // Tính toán phân bổ danh mục dịch vụ thực
-    const colors = [
-      '#3b82f6',
-      '#10b981',
-      '#f59e0b',
-      '#8b5cf6',
-      '#06b6d4',
-      '#ec4899',
-    ];
-    let serviceDistribution = categories.map((cat, idx) => {
-      const orderCount = cat.services.reduce(
-        (acc, s) => acc + (s._count?.orders || 0),
-        0,
-      );
-      return {
-        id: cat.id,
-        name: cat.name,
-        count: orderCount,
-        color: colors[idx % colors.length],
-      };
-    });
-
-    const totalCategoryOrders = serviceDistribution.reduce(
-      (sum, item) => sum + item.count,
-      0,
-    );
-    serviceDistribution = serviceDistribution.map((item) => ({
-      ...item,
-      percentage:
-        totalCategoryOrders > 0
-          ? Math.round((item.count / totalCategoryOrders) * 100)
-          : 0,
-    }));
-
-    // Tổng hợp hoạt động gần đây từ Order và WorkerProfile
-    const recentActivities = [];
-
-    recentOrders.forEach((order) => {
-      let title = 'Đơn hàng mới';
-      let type = 'ORDER_CREATED';
-      if (order.status === 'COMPLETED') {
-        title = 'Đơn hàng hoàn tất';
-        type = 'ORDER_COMPLETED';
-      } else if (order.status === 'CANCELLED') {
-        title = 'Đơn hàng đã hủy';
-        type = 'ORDER_CANCELLED';
-      } else if (order.status === 'IN_PROGRESS') {
-        title = 'Đơn đang thực hiện';
-        type = 'ORDER_IN_PROGRESS';
-      } else if (order.status === 'ASSIGNED') {
-        title = 'Thợ đã nhận đơn';
-        type = 'ORDER_ASSIGNED';
-      }
-
-      recentActivities.push({
-        id: `ord-${order.id}`,
-        type,
-        title,
-        description: `Dịch vụ: ${order.service?.name || 'Sửa chữa'} • Khách: ${
-          order.customer?.fullName || 'Khách hàng'
-        }`,
-        createdAt: order.createdAt,
-        status: order.status,
-      });
-    });
-
-    recentWorkers.forEach((worker) => {
-      recentActivities.push({
-        id: `wkr-${worker.id}`,
-        type:
-          worker.approvalStatus === 'APPROVED'
-            ? 'WORKER_APPROVED'
-            : 'WORKER_REGISTER',
-        title:
-          worker.approvalStatus === 'APPROVED'
-            ? 'Phê duyệt hồ sơ thợ'
-            : 'Thợ mới đăng ký hồ sơ',
-        description: `Thợ: ${worker.fullName} • Trạng thái: ${worker.approvalStatus}`,
-        createdAt: worker.createdAt,
-        status: worker.approvalStatus,
-      });
-    });
-
-    recentActivities.sort(
-      (a, b) => new Date(b.createdAt) - new Date(a.createdAt),
-    );
-
-    return {
-      totalCustomers,
-      totalWorkers,
-      pendingWorkers,
-      onlineWorkers,
-      totalOrders: totalOrdersAllTime,
-      totalOrdersInPeriod,
-      completedOrders,
-      activeOrders,
-      totalRevenue,
-      serviceDistribution,
-      recentActivities: recentActivities.slice(0, 5),
-      timeframe,
-    };
+    return this._dashboard().overview(timeframe);
   }
 
-  // ==========================================
-  // DASHBOARD V1 SPECIFIC API METHODS
-  // ==========================================
-
-  /**
-   * GET /api/v1/dashboard/overview
-   * Lấy số liệu tổng quan hệ thống (Khách hàng, Đối tác thợ, Hồ sơ chờ duyệt, Tổng đơn đặt)
-   */
   async getDashboardOverviewV1(timeframe = 'month') {
-    const { startDate, endDate } = this._getTimeBounds(
-      timeframe === 'week' ? '7days' : timeframe,
-    );
-
-    const [
-      totalCustomers,
-      totalWorkers,
-      pendingWorkers,
-      onlineWorkers,
-      totalOrdersAllTime,
-      totalOrdersInPeriod,
-      completedOrders,
-      activeOrders,
-      revenueResult,
-    ] = await Promise.all([
-      // 1. Khách hàng
-      this.prisma.customerProfile.count(),
-
-      // 2. Đối tác thợ đã duyệt
-      this.prisma.workerProfile.count({
-        where: { approvalStatus: 'APPROVED' },
-      }),
-
-      // 3. Hồ sơ thợ chờ duyệt
-      this.prisma.workerProfile.count({
-        where: { approvalStatus: 'PENDING' },
-      }),
-
-      // 4. Đối tác thợ trực tuyến
-      this.prisma.workerProfile.count({
-        where: { isOnline: true },
-      }),
-
-      // 5. Tổng đơn đặt toàn thời gian
-      this.prisma.order.count(),
-
-      // 6. Tổng đơn đặt trong kỳ
-      this.prisma.order.count({
-        where: { createdAt: { gte: startDate, lte: endDate } },
-      }),
-
-      // 7. Đơn đặt hoàn tất trong kỳ
-      this.prisma.order.count({
-        where: {
-          status: 'COMPLETED',
-          createdAt: { gte: startDate, lte: endDate },
-        },
-      }),
-
-      // 8. Đơn đang xử lý / hoạt động
-      this.prisma.order.count({
-        where: {
-          status: {
-            in: [
-              'SEARCHING',
-              'ASSIGNED',
-              'WORKER_ARRIVING',
-              'ARRIVED',
-              'IN_PROGRESS',
-              'AWAITING_CONFIRMATION',
-              'AWAITING_PAYMENT',
-            ],
-          },
-        },
-      }),
-
-      // 9. Doanh thu trong kỳ
-      this.prisma.order.aggregate({
-        where: {
-          status: 'COMPLETED',
-          createdAt: { gte: startDate, lte: endDate },
-        },
-        _sum: { totalPrice: true },
-      }),
-    ]);
-
-    const totalRevenue = Number(revenueResult._sum?.totalPrice || 0);
-
-    return {
-      totalCustomers,
-      totalWorkers,
-      pendingWorkers,
-      onlineWorkers,
-      totalOrders: totalOrdersAllTime,
-      totalOrdersInPeriod,
-      completedOrders,
-      activeOrders,
-      totalRevenue,
-      growth: {
-        customers: '+12.4%',
-        workers: '+8.2%',
-        orders: '+15.6%',
-      },
-      timeframe,
-    };
+    return this._dashboard().overview(timeframe);
   }
 
-  /**
-   * GET /api/v1/dashboard/activities
-   * Lấy danh sách hoạt động gần đây theo thời gian thực
-   */
   async getDashboardActivitiesV1(limit = 10) {
-    const [recentOrders, recentWorkers] = await Promise.all([
-      this.prisma.order.findMany({
-        take: limit,
-        orderBy: { createdAt: 'desc' },
-        include: {
-          customer: { select: { fullName: true } },
-          worker: { select: { fullName: true } },
-          service: { select: { name: true } },
-        },
-      }),
-      this.prisma.workerProfile.findMany({
-        take: Math.ceil(limit / 2),
-        orderBy: { createdAt: 'desc' },
-        select: {
-          id: true,
-          fullName: true,
-          approvalStatus: true,
-          createdAt: true,
-        },
-      }),
-    ]);
-
-    const activities = [];
-
-    recentOrders.forEach((order) => {
-      let title = 'Đơn hàng mới tạo';
-      let type = 'ORDER_CREATED';
-
-      if (order.status === 'COMPLETED') {
-        title = 'Đơn hàng hoàn tất';
-        type = 'ORDER_COMPLETED';
-      } else if (order.status === 'CANCELLED') {
-        title = 'Đơn hàng bị hủy';
-        type = 'ORDER_CANCELLED';
-      } else if (order.status === 'IN_PROGRESS') {
-        title = 'Thợ đang sửa chữa';
-        type = 'ORDER_IN_PROGRESS';
-      } else if (order.status === 'ASSIGNED') {
-        title = 'Thợ đã nhận việc';
-        type = 'ORDER_ASSIGNED';
-      }
-
-      activities.push({
-        id: `act-ord-${order.id}`,
-        type,
-        title,
-        description: `Dịch vụ: ${order.service?.name || 'Sửa chữa'} • Khách: ${
-          order.customer?.fullName || 'Khách hàng'
-        }`,
-        createdAt: order.createdAt,
-        status: order.status,
-      });
-    });
-
-    recentWorkers.forEach((worker) => {
-      const isApproved = worker.approvalStatus === 'APPROVED';
-      activities.push({
-        id: `act-wkr-${worker.id}`,
-        type: isApproved ? 'WORKER_APPROVED' : 'WORKER_REGISTER',
-        title: isApproved
-          ? 'Hồ sơ thợ được phê duyệt'
-          : 'Đối tác thợ mới đăng ký',
-        description: `Thợ: ${worker.fullName || 'Đối tác thợ'} • Trạng thái: ${worker.approvalStatus}`,
-        createdAt: worker.createdAt,
-        status: worker.approvalStatus,
-      });
-    });
-
-    activities.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
-    return activities.slice(0, limit);
+    return this._dashboard().activities(limit);
   }
 
-  /**
-   * GET /api/v1/dashboard/service-distribution
-   * Lấy dữ liệu thống kê phân bổ theo danh mục dịch vụ phục vụ cho biểu đồ
-   */
   async getServiceDistributionV1(timeframe = 'month') {
-    const categories = await this.prisma.serviceCategory.findMany({
-      include: {
-        services: {
-          include: {
-            _count: { select: { orders: true } },
-          },
-        },
-      },
-    });
-
-    const linearVercelColors = [
-      '#3b82f6', // Blue
-      '#10b981', // Emerald
-      '#8b5cf6', // Purple
-      '#f59e0b', // Amber
-      '#06b6d4', // Cyan
-      '#ec4899', // Pink
-      '#6366f1', // Indigo
-      '#14b8a6', // Teal
-    ];
-
-    let distribution = categories.map((cat, idx) => {
-      const orderCount = cat.services.reduce(
-        (acc, s) => acc + (s._count?.orders || 0),
-        0,
-      );
-      return {
-        id: cat.id,
-        name: cat.name,
-        count: orderCount,
-        color: linearVercelColors[idx % linearVercelColors.length],
-      };
-    });
-
-    const totalOrders = distribution.reduce((sum, item) => sum + item.count, 0);
-
-    distribution = distribution.map((item) => ({
-      ...item,
-      percentage:
-        totalOrders > 0 ? Math.round((item.count / totalOrders) * 100) : 0,
-    }));
-
-    // Sắp xếp theo số đơn giảm dần
-    distribution.sort((a, b) => b.count - a.count);
-
-    return {
-      totalOrders,
-      distribution,
-      timeframe,
-    };
+    return this._dashboard().serviceDistribution(timeframe);
   }
 }

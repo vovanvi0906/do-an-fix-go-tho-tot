@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { KeyboardAvoidingView, Platform, RefreshControl, ScrollView, View, Text } from 'react-native';
 import { Stack } from 'expo-router';
@@ -17,7 +18,7 @@ export function SupportScreen({ title, nativeID, children, footer, refreshing, o
         {children}
       </ScrollView>
       {footer ? (
-        <View style={{ padding: 12, paddingBottom: Math.max(insets.bottom, 12), borderTopWidth: 1, borderTopColor: C.line, backgroundColor: C.paper }}>{footer}</View>
+        <View style={{ padding: spacing.md, paddingBottom: Math.max(insets.bottom, 12), borderTopWidth: 1, borderTopColor: C.line, backgroundColor: C.paper }}>{footer}</View>
       ) : null}
     </KeyboardAvoidingView>
   );
@@ -27,7 +28,7 @@ export function SectionTitle({ children, right }) {
   const { C } = useSupportTheme();
   return (
     <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: -8 }}>
-      <Text accessibilityRole="header" style={{ fontSize: 18, fontWeight: '700', color: C.ink }}>{children}</Text>
+      <Text accessibilityRole="header" style={{ fontSize: typography.section.fontSize, fontWeight: '700', color: C.ink }}>{children}</Text>
       {right}
     </View>
   );
@@ -37,9 +38,9 @@ export function InlineError({ message, onRetry }) {
   const { C } = useSupportTheme();
   if (!message) return null;
   return (
-    <View accessibilityRole="alert" style={{ padding: 12, borderRadius: 12, backgroundColor: C.errorBg, gap: 6 }}>
-      <Text style={{ fontSize: 14, color: C.error }}>{message}</Text>
-      {onRetry ? <Text accessibilityRole="button" onPress={onRetry} style={{ fontSize: 14, fontWeight: '700', color: C.error }}>Thử lại</Text> : null}
+    <View accessibilityRole="alert" style={{ padding: spacing.md, borderRadius: radius.control, backgroundColor: C.errorBg, gap: spacing.xs }}>
+      <Text style={{ fontSize: typography.caption.fontSize, color: C.error }}>{message}</Text>
+      {onRetry ? <Text accessibilityRole="button" onPress={onRetry} style={{ fontSize: typography.caption.fontSize, fontWeight: '700', color: C.error }}>Thử lại</Text> : null}
     </View>
   );
 }

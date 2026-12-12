@@ -14,7 +14,7 @@ jest.mock('../src/hooks', () => ({
 }));
 jest.mock('@expo-google-fonts/inter', () => ({ useFonts: () => [true] }));
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons', FontAwesome: 'FontAwesome' }));
-jest.mock('../src/services/storage/tokenStorage', () => ({ tokenStorage: {} }));
+jest.mock('../src/services/storage/tokenStorage', () => ({ tokenStorage: { onClear: jest.fn() } }));
 
 beforeEach(() => {
   jest.restoreAllMocks();
@@ -25,14 +25,14 @@ beforeEach(() => {
 
 async function screen() {
   const result = render(<AuthProvider><LoginScreen /></AuthProvider>);
-  await waitFor(() => expect(result.getByPlaceholderText('Số điện thoại hoặc email')).toBeTruthy());
+  await waitFor(() => expect(result.getByLabelText('Số điện thoại hoặc email')).toBeTruthy());
   return result;
 }
 
 it('validates empty credentials without calling the login service', async () => {
   const login = jest.spyOn(authService, 'login');
   const view = await screen();
-  fireEvent.press(view.getByText('Đăng nhập'));
+  fireEvent.press(view.getByRole('button', { name: 'Đăng nhập' }));
   expect(view.getByText('Vui lòng điền đầy đủ tài khoản và mật khẩu!')).toBeTruthy();
   expect(login).not.toHaveBeenCalled();
 });
@@ -43,9 +43,9 @@ it('routes CUSTOMER to customer tabs on successful login', async () => {
     user: { id: '1', role: 'CUSTOMER' },
   });
   const view = await screen();
-  fireEvent.changeText(view.getByPlaceholderText('Số điện thoại hoặc email'), ' customer@example.com ');
-  fireEvent.changeText(view.getByPlaceholderText('Mật khẩu'), 'Password123');
-  fireEvent.press(view.getByText('Đăng nhập'));
+  fireEvent.changeText(view.getByLabelText('Số điện thoại hoặc email'), ' customer@example.com ');
+  fireEvent.changeText(view.getByLabelText('Mật khẩu'), 'Password123');
+  fireEvent.press(view.getByRole('button', { name: 'Đăng nhập' }));
   await waitFor(() => expect(login).toHaveBeenCalledWith('customer@example.com', 'Password123'));
   await waitFor(() => expect(mockReplace).toHaveBeenCalledWith('/(user)/(tabs)'));
 });
@@ -55,9 +55,9 @@ it('blocks WORKER login and does not route to customer or worker tabs', async ()
     new Error('Tài khoản Đối tác/Quản trị viên không thể đăng nhập ứng dụng Khách hàng.')
   );
   const view = await screen();
-  fireEvent.changeText(view.getByPlaceholderText('Số điện thoại hoặc email'), 'worker@example.com');
-  fireEvent.changeText(view.getByPlaceholderText('Mật khẩu'), 'Password123');
-  fireEvent.press(view.getByText('Đăng nhập'));
+  fireEvent.changeText(view.getByLabelText('Số điện thoại hoặc email'), 'worker@example.com');
+  fireEvent.changeText(view.getByLabelText('Mật khẩu'), 'Password123');
+  fireEvent.press(view.getByRole('button', { name: 'Đăng nhập' }));
   await waitFor(() => expect(view.getByText('Tài khoản Đối tác/Quản trị viên không thể đăng nhập ứng dụng Khách hàng.')).toBeTruthy());
   expect(mockReplace).not.toHaveBeenCalled();
 });
@@ -65,15 +65,15 @@ it('blocks WORKER login and does not route to customer or worker tabs', async ()
 it('shows server errors without navigating', async () => {
   jest.spyOn(authService, 'login').mockRejectedValue(new Error('Tài khoản bị khóa'));
   const view = await screen();
-  fireEvent.changeText(view.getByPlaceholderText('Số điện thoại hoặc email'), 'user@example.com');
-  fireEvent.changeText(view.getByPlaceholderText('Mật khẩu'), 'Password123');
-  fireEvent.press(view.getByText('Đăng nhập'));
+  fireEvent.changeText(view.getByLabelText('Số điện thoại hoặc email'), 'user@example.com');
+  fireEvent.changeText(view.getByLabelText('Mật khẩu'), 'Password123');
+  fireEvent.press(view.getByRole('button', { name: 'Đăng nhập' }));
   await waitFor(() => expect(view.getByText('Tài khoản bị khóa')).toBeTruthy());
   expect(mockReplace).not.toHaveBeenCalled();
 });
 
 it('navigates directly to customer registration from footer link', async () => {
   const view = await screen();
-  fireEvent.press(view.getByText('Đăng ký ngay'));
+  fireEvent.press(view.getByRole('button', { name: 'Đăng ký tài khoản' }));
   expect(mockPush).toHaveBeenCalledWith('/(auth)/register-customer');
 });

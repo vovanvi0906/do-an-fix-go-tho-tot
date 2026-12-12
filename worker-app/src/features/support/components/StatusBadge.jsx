@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text } from 'react-native';
 import { TICKET_STATUS } from '../constants/statuses';
@@ -9,9 +10,9 @@ export function StatusBadge({ status }) {
   const { fg, bg } = toneColors(C, meta.tone);
   return (
     <View accessibilityLabel={`Trạng thái: ${meta.label}`}
-      style={{ flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', borderRadius: 20, paddingHorizontal: 10, paddingVertical: 5, backgroundColor: bg }}>
+      style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs, alignSelf: 'flex-start', borderRadius: radius.pill, paddingHorizontal: spacing.sm, paddingVertical: spacing.xs, backgroundColor: bg }}>
       <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: fg }} />
-      <Text style={{ fontSize: 12, fontWeight: '700', color: fg }}>{meta.label}</Text>
+      <Text style={{ fontSize: typography.caption.fontSize, fontWeight: '700', color: fg }}>{meta.label}</Text>
     </View>
   );
 }

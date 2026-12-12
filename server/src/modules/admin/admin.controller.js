@@ -351,9 +351,9 @@ export class AdminController {
     required: false,
     enum: ['today', '7days', 'month', 'year'],
   })
-  @Bind(Query('timeRange'))
-  async getAnalyticsOverview(timeRange) {
-    return this.adminService.getAnalyticsOverview(timeRange);
+  @Bind(Query())
+  async getAnalyticsOverview(query) {
+    return this.adminService.getAnalyticsOverview(query);
   }
 
   @Get('analytics/revenue')
@@ -365,9 +365,9 @@ export class AdminController {
     required: false,
     enum: ['today', '7days', 'month', 'year'],
   })
-  @Bind(Query('timeRange'))
-  async getAnalyticsRevenue(timeRange) {
-    return this.adminService.getAnalyticsRevenue(timeRange);
+  @Bind(Query())
+  async getAnalyticsRevenue(query) {
+    return this.adminService.getAnalyticsRevenue(query);
   }
 
   @Get('analytics/services-distribution')
@@ -391,9 +391,9 @@ export class AdminController {
     required: false,
     enum: ['today', '7days', 'month', 'year'],
   })
-  @Bind(Query('timeRange'))
-  async exportAnalyticsReport(timeRange) {
-    return this.adminService.exportAnalyticsReport(timeRange);
+  @Bind(Query())
+  async exportAnalyticsReport(query) {
+    return this.adminService.exportAnalyticsReport(query);
   }
 
   // ==========================================

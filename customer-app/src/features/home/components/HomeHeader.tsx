@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 /**
  * @file HomeHeader.tsx
  * @description Header Gradient xanh công nghệ cho Trang Chủ FixGo Mobile.
@@ -111,11 +113,11 @@ export default function HomeHeader({
             ]}
             onPress={() => setIsDistrictModalOpen(true)}
           >
-            <Ionicons name="location-sharp" size={13} color="#FFFFFF" style={{ marginRight: 4 }} />
+            <Ionicons name="location-sharp" size={13} color="#FFFFFF" style={{ marginRight: spacing.xs }} />
             <Text style={styles.districtText} numberOfLines={1}>
               {selectedDistrict}
             </Text>
-            <Ionicons name="chevron-down" size={13} color="#E0F2FE" style={{ marginLeft: 3 }} />
+            <Ionicons name="chevron-down" size={13} color="#E0F2FE" style={{ marginLeft: spacing.xs }} />
           </Pressable>
         </View>
 
@@ -134,7 +136,7 @@ export default function HomeHeader({
             ]}
             onPress={() => setIsRewardsModalOpen(true)}
           >
-            <Ionicons name="sparkles" size={12} color="#F59E0B" style={{ marginRight: 4 }} />
+            <Ionicons name="sparkles" size={12} color="#F59E0B" style={{ marginRight: spacing.xs }} />
             <Text style={styles.rewardsText}>{user?.rewardPoints ?? 0} FixCoins</Text>
           </Pressable>
 
@@ -338,9 +340,9 @@ export default function HomeHeader({
 
 const styles = StyleSheet.create({
   container: {
-    paddingTop: 12,
-    paddingBottom: 18,
-    paddingHorizontal: 16,
+    paddingTop: spacing.md,
+    paddingBottom: spacing.lg,
+    paddingHorizontal: spacing.lg,
     borderBottomLeftRadius: 28,
     borderBottomRightRadius: 28,
   },
@@ -348,17 +350,17 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 12,
+    marginBottom: spacing.md,
   },
   topLeftGroup: {
     flex: 1,
-    paddingRight: 8,
+    paddingRight: spacing.sm,
   },
   greetingText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '500',
     color: '#E0F2FE',
-    marginBottom: 2,
+    marginBottom: spacing.none,
   },
   greetingName: {
     fontWeight: '700',
@@ -367,12 +369,12 @@ const styles = StyleSheet.create({
   districtSelector: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginTop: 2,
+    marginTop: spacing.none,
     alignSelf: 'flex-start',
     minHeight: 26,
   },
   districtText: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#FFFFFF',
     maxWidth: 150,
@@ -380,28 +382,28 @@ const styles = StyleSheet.create({
   topRightGroup: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
+    gap: spacing.xs,
   },
   rewardsPill: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(8, 47, 73, 0.35)',
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 18,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.card,
     borderWidth: 1,
     borderColor: 'rgba(255, 255, 255, 0.20)',
     minHeight: 36,
   },
   rewardsText: {
-    fontSize: 11,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#FFFFFF',
   },
   hotlineBtn: {
     width: 36,
     height: 36,
-    borderRadius: 18,
+    borderRadius: radius.card,
     backgroundColor: '#FFFFFF',
     alignItems: 'center',
     justifyContent: 'center',
@@ -414,7 +416,7 @@ const styles = StyleSheet.create({
   bellBtn: {
     width: 36,
     height: 36,
-    borderRadius: 18,
+    borderRadius: radius.card,
     backgroundColor: 'rgba(8, 47, 73, 0.35)',
     alignItems: 'center',
     justifyContent: 'center',
@@ -439,8 +441,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     height: 46,
     backgroundColor: '#FFFFFF',
-    borderRadius: 24,
-    paddingHorizontal: 14,
+    borderRadius: radius.card,
+    paddingHorizontal: spacing.md,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.08,
@@ -448,14 +450,14 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   searchIcon: {
-    marginRight: 8,
+    marginRight: spacing.sm,
   },
   searchInput: {
     flex: 1,
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '500',
     color: '#0F172A',
-    paddingVertical: 0,
+    paddingVertical: spacing.none,
     height: 46,
   },
   clearSearchBtn: {
@@ -475,14 +477,14 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.45)',
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 20,
+    padding: spacing.xl,
   },
   modalContent: {
     width: '100%',
     maxHeight: 400,
     backgroundColor: '#FFFFFF',
-    borderRadius: 24,
-    padding: 16,
+    borderRadius: radius.card,
+    padding: spacing.lg,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.15,
@@ -493,13 +495,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingBottom: 12,
+    paddingBottom: spacing.md,
     borderBottomWidth: 1,
     borderBottomColor: '#F1F5F9',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   modalTitle: {
-    fontSize: 15,
+    fontSize: typography.body.fontSize,
     fontWeight: '700',
     color: '#0F172A',
   },
@@ -507,16 +509,16 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingVertical: 14,
-    paddingHorizontal: 12,
-    borderRadius: 12,
-    minHeight: 48,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.md,
+    borderRadius: radius.control,
+    minHeight: componentSize.touch,
   },
   districtItemSelected: {
     backgroundColor: '#F0F9FF',
   },
   districtItemText: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     fontWeight: '500',
     color: '#334155',
   },
@@ -529,8 +531,8 @@ const styles = StyleSheet.create({
   rewardsModalCard: {
     width: '100%',
     backgroundColor: '#FFFFFF',
-    borderRadius: 24,
-    padding: 20,
+    borderRadius: radius.card,
+    padding: spacing.xl,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.2,
@@ -541,70 +543,70 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   rewardsIconWrap: {
     width: 36,
     height: 36,
-    borderRadius: 18,
+    borderRadius: radius.card,
     backgroundColor: '#FEF3C7',
     alignItems: 'center',
     justifyContent: 'center',
   },
   rewardsModalTitle: {
-    fontSize: 16,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
     flex: 1,
-    marginLeft: 10,
+    marginLeft: spacing.sm,
   },
   rewardsBalanceBox: {
     backgroundColor: '#FFFBEB',
-    borderRadius: 16,
-    padding: 16,
+    borderRadius: radius.card,
+    padding: spacing.lg,
     alignItems: 'center',
     borderWidth: 1,
     borderColor: '#FDE68A',
-    marginBottom: 16,
+    marginBottom: spacing.lg,
   },
   balanceLabel: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '600',
     color: '#92400E',
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   balanceNumber: {
-    fontSize: 28,
-    fontWeight: '900',
+    fontSize: typography.display.fontSize,
+    fontWeight: '700',
     color: '#B45309',
   },
   balanceUnit: {
-    fontSize: 16,
+    fontSize: typography.body.fontSize,
     fontWeight: '700',
     color: '#D97706',
   },
   rulesSectionTitle: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0F172A',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   rulesList: {
-    gap: 8,
-    marginBottom: 20,
+    gap: spacing.sm,
+    marginBottom: spacing.xl,
   },
   ruleItem: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   ruleBullet: {
-    fontSize: 14,
+    fontSize: typography.caption.fontSize,
     color: '#0284C7',
-    marginRight: 6,
-    fontWeight: '900',
+    marginRight: spacing.xs,
+    fontWeight: '700',
   },
   ruleText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     color: '#475569',
     flex: 1,
   },
@@ -614,14 +616,14 @@ const styles = StyleSheet.create({
   },
   rewardsActionBtn: {
     backgroundColor: '#0284C7',
-    paddingVertical: 13,
-    borderRadius: 16,
+    paddingVertical: spacing.md,
+    borderRadius: radius.card,
     alignItems: 'center',
     justifyContent: 'center',
-    minHeight: 46,
+    minHeight: componentSize.touch,
   },
   rewardsActionBtnText: {
-    fontSize: 13,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#FFFFFF',
   },

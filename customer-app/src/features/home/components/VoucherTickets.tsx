@@ -1,3 +1,5 @@
+// sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
+import { componentSize, radius, spacing, typography } from '../../../theme/tokens';
 /**
  * @file VoucherTickets.tsx
  * @description Thẻ voucher ưu đãi phong cách vé răng cưa / khoét khuyết tròn hai bên mép cho React Native FixGo.
@@ -37,7 +39,7 @@ export default function VoucherTickets({
       {/* ── 1. Header Row ─────────────────────────────────────── */}
       <View nativeID="home-voucher-header" style={styles.headerRow}>
         <View style={styles.titleGroup}>
-          <Ionicons name="pricetag" size={16} color="#EA580C" style={{ marginRight: 6 }} />
+          <Ionicons name="pricetag" size={16} color="#EA580C" style={{ marginRight: spacing.xs }} />
           <Text style={[styles.title, { color: colors.textDark }]}>Ưu đãi dành cho bạn</Text>
         </View>
 
@@ -57,6 +59,7 @@ export default function VoucherTickets({
         )}
       </View>
 
+      {vouchers.length === 0 && <Text style={{ color: colors.textSecondary, fontSize: 12, paddingVertical: 8 }}>Hiện chưa có ưu đãi khả dụng.</Text>}
       {/* ── 2. Horizontal Voucher List ────────────────────────── */}
       <ScrollView
         nativeID="home-vouchers-scroll"
@@ -86,7 +89,7 @@ export default function VoucherTickets({
                 {/* Left Info Group */}
                 <View style={styles.ticketLeftInfo}>
                   <View style={styles.codeTag}>
-                    <Ionicons name="sparkles" size={10} color="#FDE68A" style={{ marginRight: 3 }} />
+                    <Ionicons name="sparkles" size={10} color="#FDE68A" style={{ marginRight: spacing.xs }} />
                     <Text style={styles.codeText}>{voucher.code}</Text>
                   </View>
 
@@ -108,7 +111,7 @@ export default function VoucherTickets({
                     nativeID={`btn-claim-voucher-${voucher.code || voucher.id || index}`}
                     accessible={true}
                     accessibilityRole="button"
-                    accessibilityLabel={voucher.isClaimed ? `Mã ${voucher.code} đã lưu` : `Lưu mã ${voucher.code}`}
+                    accessibilityLabel={`Dùng mã ${voucher.code}`}
                     hitSlop={{ top: 12, bottom: 12, left: 10, right: 10 }}
                     style={({ pressed }) => [
                       styles.claimBtn,
@@ -143,43 +146,43 @@ export default function VoucherTickets({
 
 const styles = StyleSheet.create({
   container: {
-    gap: 12,
+    gap: spacing.md,
   },
   headerRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: 2,
+    paddingHorizontal: spacing.none,
   },
   titleGroup: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   title: {
-    fontSize: 16,
-    fontWeight: '800',
+    fontSize: typography.body.fontSize,
+    fontWeight: '700',
     color: '#0F172A',
   },
   walletBtn: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 3,
-    minHeight: 44,
+    gap: spacing.xs,
+    minHeight: componentSize.touch,
     justifyContent: 'center',
   },
   walletText: {
-    fontSize: 12,
+    fontSize: typography.caption.fontSize,
     fontWeight: '700',
     color: '#0284C7',
   },
   scrollContent: {
-    paddingRight: 20,
-    gap: 12,
-    paddingVertical: 2,
+    paddingRight: spacing.xl,
+    gap: spacing.md,
+    paddingVertical: spacing.none,
   },
   ticketOuterWrapper: {
     width: 275,
-    borderRadius: 20,
+    borderRadius: radius.card,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.10,
@@ -189,9 +192,9 @@ const styles = StyleSheet.create({
   ticketCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    borderRadius: 20,
-    paddingVertical: 12,
-    paddingHorizontal: 16,
+    borderRadius: radius.card,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.lg,
     position: 'relative',
     overflow: 'hidden',
   },
@@ -202,7 +205,7 @@ const styles = StyleSheet.create({
     marginTop: -10,
     width: 20,
     height: 20,
-    borderRadius: 10,
+    borderRadius: radius.control,
     backgroundColor: '#F8FAFC',
   },
   rightNotch: {
@@ -212,46 +215,46 @@ const styles = StyleSheet.create({
     marginTop: -10,
     width: 20,
     height: 20,
-    borderRadius: 10,
+    borderRadius: radius.control,
     backgroundColor: '#F8FAFC',
   },
   ticketLeftInfo: {
     flex: 1,
-    paddingRight: 10,
+    paddingRight: spacing.sm,
   },
   codeTag: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: 'rgba(0, 0, 0, 0.22)',
-    paddingHorizontal: 7,
-    paddingVertical: 2,
-    borderRadius: 10,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.none,
+    borderRadius: radius.control,
     alignSelf: 'flex-start',
-    marginBottom: 4,
+    marginBottom: spacing.xs,
   },
   codeText: {
-    fontSize: 9,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#FEF08A',
     letterSpacing: 0.5,
   },
   ticketTitle: {
-    fontSize: 13,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
     color: '#FFFFFF',
     letterSpacing: -0.2,
   },
   ticketSubtitle: {
-    fontSize: 10,
+    fontSize: typography.caption.fontSize,
     fontWeight: '500',
     color: '#FFFFFF',
     opacity: 0.9,
-    marginTop: 2,
+    marginTop: spacing.none,
   },
   ticketExpiry: {
-    fontSize: 9,
+    fontSize: typography.caption.fontSize,
     color: 'rgba(255, 255, 255, 0.75)',
-    marginTop: 2,
+    marginTop: spacing.none,
     fontStyle: 'italic',
   },
   dashedLine: {
@@ -260,7 +263,7 @@ const styles = StyleSheet.create({
     borderLeftWidth: 1,
     borderLeftColor: 'rgba(255, 255, 255, 0.4)',
     borderStyle: 'dashed',
-    marginRight: 12,
+    marginRight: spacing.md,
   },
   ticketRightAction: {
     justifyContent: 'center',
@@ -268,9 +271,9 @@ const styles = StyleSheet.create({
   },
   claimBtn: {
     backgroundColor: '#FFFFFF',
-    paddingHorizontal: 14,
-    paddingVertical: 8,
-    borderRadius: 16,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: radius.card,
     minHeight: 36,
     alignItems: 'center',
     justifyContent: 'center',
@@ -284,8 +287,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.25)',
   },
   claimText: {
-    fontSize: 11,
-    fontWeight: '800',
+    fontSize: typography.caption.fontSize,
+    fontWeight: '700',
   },
   claimTextOrange: {
     color: '#EA580C',

@@ -1,3 +1,4 @@
+import { componentSize, radius, spacing, typography } from '../../theme/tokens';
 import React from 'react';
 import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import { money, useWorkerUI } from '../workbench/WorkerUI';
@@ -66,15 +67,15 @@ export function WalletActionPresets({ data, kind, amount, pending, onChangeAmoun
 }
 
 const createStyles = (C) => StyleSheet.create({
-  wrap: { gap: 12 },
-  chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, borderWidth: 1, borderColor: C.line, backgroundColor: C.bg },
+  wrap: { gap: spacing.md },
+  chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+  chip: { paddingHorizontal: spacing.md, paddingVertical: spacing.sm, borderRadius: radius.control, borderWidth: 1, borderColor: C.line, backgroundColor: C.bg },
   active: { borderColor: C.primary, backgroundColor: C.mint },
-  chipText: { fontSize: 12.5, fontWeight: '700', color: C.ink },
-  inputWrap: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: C.line, borderRadius: 14, backgroundColor: C.bg, paddingHorizontal: 14 },
-  input: { flex: 1, minHeight: 50, color: C.ink, fontSize: 16, fontWeight: '700' },
-  tag: { fontSize: 12, fontWeight: '800', color: C.muted },
-  preview: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
-  previewLeft: { fontSize: 12.5, fontWeight: '700', color: C.ink },
-  previewRight: { fontSize: 12, fontWeight: '700' },
+  chipText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: C.ink },
+  inputWrap: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: C.line, borderRadius: radius.control, backgroundColor: C.bg, paddingHorizontal: spacing.md },
+  input: { flex: 1, minHeight: componentSize.input, color: C.ink, fontSize: typography.body.fontSize, fontWeight: '700' },
+  tag: { fontSize: typography.caption.fontSize, fontWeight: '700', color: C.muted },
+  preview: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: spacing.sm },
+  previewLeft: { fontSize: typography.caption.fontSize, fontWeight: '700', color: C.ink },
+  previewRight: { fontSize: typography.caption.fontSize, fontWeight: '700' },
 });

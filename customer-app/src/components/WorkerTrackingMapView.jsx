@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../theme/tokens';
 import { useAppTheme } from '../theme';
 /**
  * @file WorkerTrackingMapView.jsx
@@ -54,13 +55,13 @@ export default function WorkerTrackingMapView({
 const createStyles = C => StyleSheet.create({
   container: {
     height: 220,
-    borderRadius: 16,
+    borderRadius: radius.card,
     overflow: 'hidden',
     position: 'relative',
     backgroundColor: C.border,
     borderWidth: 1,
     borderColor: C.border,
-    marginVertical: 12,
+    marginVertical: spacing.md,
   },
   map: { flex: 1 },
   floatingEtaBadge: {
@@ -69,18 +70,18 @@ const createStyles = C => StyleSheet.create({
     left: 12,
     right: 12,
     backgroundColor: C.surface,
-    borderRadius: 12,
-    paddingVertical: 8,
-    paddingHorizontal: 12,
+    borderRadius: radius.control,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.md,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: spacing.sm,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
     shadowRadius: 4,
     elevation: 3,
   },
-  etaText: { fontSize: 12.5, fontWeight: '700', color: C.textDark },
+  etaText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: C.textDark },
 });
 

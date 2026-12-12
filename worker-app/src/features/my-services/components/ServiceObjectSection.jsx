@@ -1,3 +1,4 @@
+import { componentSize, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity } from 'react-native';
 import { ChevronDown, ChevronUp } from 'lucide-react-native';
@@ -10,9 +11,9 @@ export function ServiceObjectSection({ group, expanded, onToggleSection, selecte
   return (
     <View style={{ borderTopWidth: 1, borderTopColor: C.line }}>
       <TouchableOpacity accessibilityRole="button" accessibilityState={{ expanded }} onPress={onToggleSection}
-        style={{ flexDirection: 'row', alignItems: 'center', minHeight: 48, gap: 8 }}>
-        <Text style={{ flex: 1, fontSize: 15, fontWeight: '600', color: C.ink }}>{group.target.name}</Text>
-        <Text style={{ fontSize: 12, color: count ? C.green : C.muted }}>{count ? `Đã chọn ${count}/` : ''}{group.services.length}</Text>
+        style={{ flexDirection: 'row', alignItems: 'center', minHeight: componentSize.touch, gap: spacing.sm }}>
+        <Text style={{ flex: 1, fontSize: typography.body.fontSize, fontWeight: '600', color: C.ink }}>{group.target.name}</Text>
+        <Text style={{ fontSize: typography.caption.fontSize, color: count ? C.green : C.muted }}>{count ? `Đã chọn ${count}/` : ''}{group.services.length}</Text>
         {expanded ? <ChevronUp size={18} color={C.muted} /> : <ChevronDown size={18} color={C.muted} />}
       </TouchableOpacity>
       {expanded ? group.services.map((s) => (

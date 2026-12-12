@@ -14,6 +14,7 @@ import { TargetModal } from '../components/TargetModal';
 import ServiceModal from '../components/ServiceModal';
 import DeleteCategoryModal from '../components/DeleteCategoryModal';
 import DeleteServiceModal from '../components/DeleteServiceModal';
+import ConfirmDialog from '../../../components/feedback/ConfirmDialog';
 import type { CategoryItem } from '../../../types/category';
 import type { ServiceTargetItem, ServiceItem } from '../../../types/service';
 
@@ -55,6 +56,7 @@ export default function CategoryManagementPage() {
   const [editingService, setEditingService] = useState<ServiceItem | null>(null);
 
   const [deleteCatTarget, setDeleteCatTarget] = useState<CategoryItem | null>(null);
+  const [deleteTargetConfirm, setDeleteTargetConfirm] = useState<ServiceTargetItem | null>(null);
   const [deleteServiceTarget, setDeleteServiceTarget] = useState<ServiceItem | null>(null);
 
   // Auto select default category khi có categories
@@ -139,10 +141,15 @@ export default function CategoryManagementPage() {
     }
   };
 
-  const handleDeleteTarget = async (tgt: ServiceTargetItem) => {
-    if (!window.confirm(`Bạn có chắc muốn xóa đối tượng "${tgt.name}"?`)) return;
+  const handleDeleteTarget = (tgt: ServiceTargetItem) => {
+    setDeleteTargetConfirm(tgt);
+  };
+
+  const confirmDeleteTarget = async () => {
+    if (!deleteTargetConfirm) return;
     try {
-      const res = await adminServicesService.deleteTarget(tgt.id);
+      const res = await adminServicesService.deleteTarget(deleteTargetConfirm.id);
+      setDeleteTargetConfirm(null);
       if (selectedCategory) fetchTargets(selectedCategory.id);
       fetchCategories();
       const syncWarn = res?.aiSync?.status === 'unavailable' ? ' (AI Service chưa đồng bộ được)' : '';
@@ -296,6 +303,15 @@ export default function CategoryManagementPage() {
           if (selectedCategory) fetchServices(selectedCategory.id, selectedTarget?.id);
         }}
         serviceName={deleteServiceTarget?.name}
+      />
+
+      <ConfirmDialog
+        isOpen={Boolean(deleteTargetConfirm)}
+        onClose={() => setDeleteTargetConfirm(null)}
+        title="Xác nhận xóa đối tượng dịch vụ"
+        message={`Bạn có chắc muốn xóa đối tượng "${deleteTargetConfirm?.name}"? Lưu ý không xóa cứng đối tượng đang được đơn hàng hoặc AI tham chiếu.`}
+        confirmLabel="Xóa đối tượng"
+        onConfirm={confirmDeleteTarget}
       />
     </div>
   );

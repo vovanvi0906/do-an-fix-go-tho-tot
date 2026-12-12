@@ -1,5 +1,6 @@
 // sizefile-exception: Existing wallet domain rules exceed helper limit; edit adds safe optional chaining on getMinimumBalance.
 import { BadRequestException, ConflictException } from '@nestjs/common';
+import { payableAmount } from '../vouchers/voucher.domain';
 export const MIN_WORKER_BALANCE = 500000;
 export async function getMinimumBalance(db) {
   const policy = await db.systemSetting?.findFirst?.({
@@ -104,14 +105,18 @@ export async function settleDirectPayment(tx, order, actorId, method) {
       'Chọn tiền mặt hoặc chuyển khoản trực tiếp cho thợ.',
     );
   const { gross, fee, net, percent } = orderAmounts(order);
+  const payable = payableAmount(order);
+  const discount = gross - payable;
   if (order.payment?.status === 'PAID') {
     if (
-      Number(order.payment.amount) !== gross ||
+      Number(order.payment.amount) !== payable ||
       order.payment.method !== method
     )
       throw new ConflictException('Đơn đã được thanh toán với thông tin khác.');
     return;
   }
+  if (discount > 0) await postLedger(tx, order.workerId, discount, 'BONUS', `order-voucher:${order.id}`, actorId,
+    `FixGo bù voucher ${order.voucherCode || ''} · Khách giảm ${discount.toLocaleString('vi-VN')} đ`, order.id);
   await postLedger(
     tx,
     order.workerId,
@@ -126,7 +131,7 @@ export async function settleDirectPayment(tx, order, actorId, method) {
     where: { orderId: order.id },
     create: {
       orderId: order.id,
-      amount: gross,
+      amount: payable,
       commissionAmount: fee,
       workerPayoutAmount: net,
       method,
@@ -134,7 +139,7 @@ export async function settleDirectPayment(tx, order, actorId, method) {
       paidAt: new Date(),
     },
     update: {
-      amount: gross,
+      amount: payable,
       commissionAmount: fee,
       workerPayoutAmount: net,
       method,

@@ -1,3 +1,4 @@
+import { radius, spacing, typography } from '../../src/theme/tokens';
 import React from 'react';
 import { View, Text, TouchableOpacity, ScrollView, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -59,16 +60,16 @@ const styles = StyleSheet.create({
   safeArea: { flex: 1 },
   header: {
     flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between',
-    paddingHorizontal: 16, paddingVertical: 12, borderBottomWidth: 1,
+    paddingHorizontal: spacing.lg, paddingVertical: spacing.md, borderBottomWidth: 1,
   },
   backBtn: {
-    width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center', borderWidth: 1,
+    width: 38, height: 38, borderRadius: radius.card, alignItems: 'center', justifyContent: 'center', borderWidth: 1,
   },
-  headerTitle: { fontSize: 16.5, fontWeight: '700' },
+  headerTitle: { fontSize: typography.body.fontSize, fontWeight: '700' },
   headerSpacer: { width: 38 },
-  scrollContent: { padding: 16, paddingBottom: 36 },
+  scrollContent: { padding: spacing.lg, paddingBottom: spacing.xxl },
   sectionTitle: {
-    fontSize: 12.5, fontWeight: '700', textTransform: 'uppercase',
-    letterSpacing: 0.6, marginBottom: 10, marginLeft: 4,
+    fontSize: typography.caption.fontSize, fontWeight: '700', textTransform: 'uppercase',
+    letterSpacing: 0.6, marginBottom: spacing.sm, marginLeft: spacing.xs,
   },
 });

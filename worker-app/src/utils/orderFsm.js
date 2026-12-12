@@ -1,73 +1,17 @@
-/**
- * Shared FSM mapping for Worker order statuses and primary actions.
- */
-export const ORDER_FSM_MAP = {
-  MATCHED: {
-    label: 'Đã nhận đơn',
-    actionLabel: 'Bắt đầu di chuyển',
-    color: '#0284C7',
-    bg: '#E0F2FE',
-    group: 'active',
-  },
-  WORKER_EN_ROUTE: {
-    label: 'Đang di chuyển',
-    actionLabel: 'Xác nhận đã đến',
-    color: '#0284C7',
-    bg: '#E0F2FE',
-    group: 'active',
-  },
-  ARRIVED: {
-    label: 'Đã đến nơi',
-    actionLabel: 'Xác thực & Bắt đầu',
-    color: '#C48B32',
-    bg: '#FEF3C7',
-    group: 'active',
-  },
-  IN_PROGRESS: {
-    label: 'Đang thực hiện',
-    actionLabel: 'Hoàn tất công việc',
-    color: '#328475',
-    bg: '#E3F0E8',
-    group: 'active',
-  },
-  AWAITING_ACCEPTANCE: {
-    label: 'Chờ nghiệm thu',
-    actionLabel: 'Xem trạng thái nghiệm thu',
-    color: '#7C3AED',
-    bg: '#EDE9FE',
-    group: 'active',
-  },
-  AWAITING_PAYMENT: {
-    label: 'Chờ thanh toán',
-    actionLabel: 'Xem trạng thái thanh toán',
-    color: '#D97706',
-    bg: '#FEF3C7',
-    group: 'active',
-  },
-  COMPLETED: {
-    label: 'Hoàn thành',
-    actionLabel: 'Xem chi tiết',
-    color: '#249665',
-    bg: '#DCFCE7',
-    group: 'completed',
-  },
-  CANCELLED: {
-    label: 'Đã hủy',
-    actionLabel: 'Xem chi tiết',
-    color: '#C94E4E',
-    bg: '#FEE2E2',
-    group: 'cancelled',
-  },
+import { lightColors } from '../theme/palettes';
+import { getOrderStatusDisplay, orderStatusLabels } from './orderStatusDisplay';
+const actions = {
+  MATCHED: 'Bắt đầu di chuyển', WORKER_EN_ROUTE: 'Xác nhận đã đến',
+  ARRIVED: 'Xác thực & Bắt đầu', IN_PROGRESS: 'Hoàn tất công việc',
+  AWAITING_ACCEPTANCE: 'Xem trạng thái nghiệm thu', AWAITING_PAYMENT: 'Xem trạng thái thanh toán',
 };
-
-export function getOrderFsmMeta(status) {
-  return (
-    ORDER_FSM_MAP[status] || {
-      label: status || 'Không rõ',
-      actionLabel: 'Xem chi tiết',
-      color: '#64786E',
-      bg: '#F1F5F9',
-      group: 'active',
-    }
-  );
-}
+const displayMeta = status => {
+  const { label, tone } = getOrderStatusDisplay(status);
+  return { label, actionLabel: actions[status] || 'Xem chi tiết',
+    color: tone === 'neutral' ? lightColors.textSecondary : lightColors[tone],
+    bg: tone === 'neutral' ? lightColors.disabledBg : lightColors[`${tone}Bg`],
+    group: status === 'COMPLETED' ? 'completed' : status === 'CANCELLED' ? 'cancelled' : 'active' };
+};
+// Preserve existing filter grouping and CTA contracts; aliases here are display only.
+export const ORDER_FSM_MAP = Object.fromEntries(Object.keys(orderStatusLabels).map(status => [status, displayMeta(status)]));
+export function getOrderFsmMeta(status) { return displayMeta(status); }
