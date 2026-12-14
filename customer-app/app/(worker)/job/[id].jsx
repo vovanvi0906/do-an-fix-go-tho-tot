@@ -1,7 +1,8 @@
 // sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
 import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Alert, Image } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Image } from 'react-native';
+import { AppAlert as Alert } from '../../../src/components/feedback/appAlert';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../../src/features/auth';

@@ -1,5 +1,15 @@
-import { manipulateAsync, SaveFormat } from 'expo-image-manipulator';
 import { EVIDENCE_MAX_EDGE, EVIDENCE_JPEG_QUALITY } from './evidencePhotoSettings';
+
+function loadImageManipulator() {
+  try {
+    // Older development APKs may not include this native dependency yet.
+    // Load only when needed so opening an order remains available.
+    return require('expo-image-manipulator');
+  } catch (error) {
+    if (!error.message?.includes('ExpoImageManipulator')) throw error;
+    throw new Error('Bản ứng dụng hiện tại thiếu bộ xử lý ảnh. Vui lòng build và cài lại ứng dụng thợ.');
+  }
+}
 
 // The frame is normalized against the contained image, excluding letterbox space.
 export async function cropEvidencePhoto(sourceUri, selection) {
@@ -20,6 +30,7 @@ export async function cropEvidencePhoto(sourceUri, selection) {
   if (Math.max(width, height) > EVIDENCE_MAX_EDGE)
     actions.push({ resize: width >= height ? { width: EVIDENCE_MAX_EDGE } : { height: EVIDENCE_MAX_EDGE } });
   // Crop and resize in one native pass, with a single JPEG encode.
+  const { manipulateAsync, SaveFormat } = loadImageManipulator();
   const result = await manipulateAsync(sourceUri, actions, {
     compress: EVIDENCE_JPEG_QUALITY, format: SaveFormat.JPEG,
   });

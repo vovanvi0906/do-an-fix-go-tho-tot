@@ -1,5 +1,6 @@
 import React, { useCallback } from 'react';
-import { TextInput, Alert } from 'react-native';
+import { TextInput} from 'react-native';
+import { AppAlert as Alert } from '../../../src/components/feedback/appAlert';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import * as WorkerUI from '../../../src/features/workbench/WorkerUI';
 import { SUPPORT_LIMITS } from '../../../src/features/support/constants/statuses';

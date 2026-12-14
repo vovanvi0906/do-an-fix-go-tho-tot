@@ -15,8 +15,8 @@ import {
   Modal,
   FlatList,
   Linking,
-  Alert,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';

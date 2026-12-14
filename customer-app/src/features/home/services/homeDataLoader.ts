@@ -14,7 +14,7 @@ export function mapStoredUser(storedUser: any): UserProfile {
     avatarUrl: storedUser.avatarUrl || MOCK_USER.avatarUrl,
     role: storedUser.role || 'CUSTOMER',
     rewardPoints: storedUser.rewardPoints ?? 0,
-    currentDistrict: '606/20, Hiệp Bình, Hồ Chí Minh',
+    currentDistrict: '',
   };
 }
 

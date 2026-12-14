@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert } from 'react-native';
+import { AppAlert as Alert } from '../src/components/feedback/appAlert';
 import { fireEvent, render, waitFor } from '@testing-library/react-native';
 
 const mockPush = jest.fn();

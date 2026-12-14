@@ -2,6 +2,11 @@ import { IsNotEmpty, IsString, IsOptional, IsIn } from 'class-validator';
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 
 export class UpdateOrderStatusDto {
+  @ApiPropertyOptional({ type: String, enum: ['MOTORCYCLE', 'CAR'] })
+  @IsOptional()
+  @IsIn(['MOTORCYCLE', 'CAR'])
+  travelMode;
+
   @ApiProperty({
     type: String,
     description: 'Trạng thái tiến độ mới của đơn hàng',

@@ -1,3 +1,4 @@
+import { WorkerTravelLifecycle } from "../../src/features/travel/WorkerTravelLifecycle";
 import React from 'react';
 import { useAppTheme } from '../../src/theme';
 import { WorkerBackgroundAvailability } from '../../src/features/availability/WorkerBackgroundAvailability';
@@ -24,7 +25,8 @@ export default function WorkerLayout() {
     >
       <Stack
         key={`worker-stack:${user.id}`}
-        screenOptions={{ headerShown: false, statusBarStyle: isDark ? "light" : "dark", statusBarColor: C.bg }}
+        screenOptions={{ headerShown: false, statusBarStyle: isDark ? "light" : "dark", statusBarColor: C.bg,
+        }}
       >
         <Stack.Screen name="wallet" options={{ headerShown: false }} />
         <Stack.Screen name="bank-account" options={{ headerShown: false }} />
@@ -47,6 +49,7 @@ export default function WorkerLayout() {
         key={`background-availability:${user.id}`}
         userId={user.id}
       />
+      <WorkerTravelLifecycle userId={user.id} />
       <WorkerNotificationBanner />
     </WorkerNotificationsProvider>
   );

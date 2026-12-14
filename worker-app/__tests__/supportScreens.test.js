@@ -1,6 +1,7 @@
 import React from 'react';
 import { render, waitFor, fireEvent, act } from '@testing-library/react-native';
-import { Alert } from 'react-native';
+
+import { AppAlert as Alert } from '../src/components/feedback/appAlert';
 import HelpCenter from '../app/(worker)/support/index';
 import CreateTicket from '../app/(worker)/support/new';
 import MyTickets from '../app/(worker)/support/tickets';

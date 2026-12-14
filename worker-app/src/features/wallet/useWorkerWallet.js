@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Alert } from 'react-native';
+
+import { AppAlert as Alert } from '../../components/feedback/appAlert';
 import { useFocusEffect } from 'expo-router';
 import { cancelWalletRequest, fetchWalletSummary, prepareWalletPayload, submitIdempotentRequest, subscribeWalletRealtime } from './walletApi';
 import { detectWalletTransition, extractWalletBanks, resolveActiveRequest, triggerWalletHaptic } from './walletTransition';

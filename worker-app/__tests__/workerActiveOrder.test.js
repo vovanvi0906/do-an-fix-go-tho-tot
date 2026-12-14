@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert } from 'react-native';
+import { AppAlert as Alert } from '../src/components/feedback/appAlert';
 import { apiClient } from '../src/services/api/apiClient';
 import * as Location from 'expo-location';
 import { render, waitFor, act, fireEvent } from '@testing-library/react-native';

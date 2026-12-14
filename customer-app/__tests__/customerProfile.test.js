@@ -200,7 +200,7 @@ describe('═══════════════════════�
         fireEvent.press(screen.getByText('Họ'));
         expect(mockPush).toHaveBeenCalledWith({
           pathname: '/(user)/profile/edit-field',
-          params: { field: 'surname', value: 'Lu' },
+          params: { field: 'surname', value: '' },
         });
       });
     });

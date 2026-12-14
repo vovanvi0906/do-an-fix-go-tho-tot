@@ -1,11 +1,14 @@
+import { stopTravelTracking } from "../../travel/travelTracking";
 import { stopBackgroundAvailability } from '../../availability/backgroundAvailability';
 import { AppState } from 'react-native';
 import { sessionEpoch } from '../services/sessionEpoch';
 import { socketService } from '../../../services/socket/socketService';
-import React, { createContext, useContext, useState, useEffect, useCallback, useMemo } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback, useMemo,
+} from 'react';
 import { authService } from '../services/authService';
 import { tokenStorage } from '../../../services/storage/tokenStorage';
-import { apiClient, setOnUnauthorizedCallback } from '../../../services/api/apiClient';
+import { apiClient, setOnUnauthorizedCallback,
+} from '../../../services/api/apiClient';
 
 const AuthContext = createContext(null);
 
@@ -17,9 +20,11 @@ export function AuthProvider({ children }) {
   useEffect(() => {
     // Đăng ký nhận thông báo khi apiClient gặp 401 Unauthorized
     setOnUnauthorizedCallback(() => {
-      console.warn('🔒 [AuthContext] Nhận tín hiệu 401 -> Reset phiên đăng nhập về null');
+      console.warn('🔒 [AuthContext] Nhận tín hiệu 401 -> Reset phiên đăng nhập về null',
+      );
       socketService.disconnect();
       void stopBackgroundAvailability().catch(() => {});
+      void stopTravelTracking().catch(() => {});
       setToken(null);
       setUser(null);
     });
@@ -28,7 +33,8 @@ export function AuthProvider({ children }) {
     const initialEpoch = sessionEpoch.current();
     const checkSession = async () => {
       try {
-        console.log('🔄 [AuthContext] Đang kiểm tra phiên đăng nhập lưu trong máy...');
+        console.log('🔄 [AuthContext] Đang kiểm tra phiên đăng nhập lưu trong máy...',
+        );
         const session = await authService.getCurrentSession();
         sessionEpoch.assert(initialEpoch);
         if (session.token && session.user?.role?.toUpperCase() === 'WORKER') {
@@ -42,7 +48,8 @@ export function AuthProvider({ children }) {
           await sessionEpoch.write(initialEpoch, () => tokenStorage.clearAll());
         }
       } catch (err) {
-        console.warn('⚠️ [AuthContext] Không thể tải phiên đăng nhập ban đầu:', err);
+        console.warn('⚠️ [AuthContext] Không thể tải phiên đăng nhập ban đầu:', err,
+        );
       } finally {
         setIsLoading(false);
       }
@@ -52,7 +59,8 @@ export function AuthProvider({ children }) {
   }, []);
 
   const login = async (identifier, password) => {
-    console.log('🚀 [AuthContext] Bắt đầu gọi đăng nhập từ UI:', { identifier });
+    console.log('🚀 [AuthContext] Bắt đầu gọi đăng nhập từ UI:', { identifier,
+    });
     const pending = authService.login(identifier, password);
     const epoch = sessionEpoch.current();
     const res = await pending;
@@ -70,6 +78,7 @@ export function AuthProvider({ children }) {
   const logout = async () => {
     console.log('👋 [AuthContext] Thực hiện đăng xuất...');
     await stopBackgroundAvailability().catch(() => {});
+    await stopTravelTracking().catch(() => {});
     await apiClient.patch('/workers/status', { isOnline: false }).catch(() => {});
     setToken(null);
     setUser(null);
@@ -105,7 +114,8 @@ export function AuthProvider({ children }) {
     if (accessToken && user) {
       setToken(accessToken);
       setUser(user);
-      console.log('✨ [AuthContext] State đã cập nhật user & token từ googleLogin');
+      console.log('✨ [AuthContext] State đã cập nhật user & token từ googleLogin',
+      );
     }
     return res;
   };
@@ -121,7 +131,8 @@ export function AuthProvider({ children }) {
     if (accessToken && user) {
       setToken(accessToken);
       setUser(user);
-      console.log('✨ [AuthContext] State đã cập nhật user & token từ firebaseGoogleLogin');
+      console.log('✨ [AuthContext] State đã cập nhật user & token từ firebaseGoogleLogin',
+      );
     }
     return res;
   };
@@ -144,7 +155,8 @@ export function AuthProvider({ children }) {
 
   const refreshProfile = useCallback(async () => {
     try {
-      console.log('🔄 [AuthContext] Đang làm mới dữ liệu người dùng từ Database...');
+      console.log('🔄 [AuthContext] Đang làm mới dữ liệu người dùng từ Database...',
+      );
       const epoch = sessionEpoch.current();
       const profile = await authService.getProfile();
       sessionEpoch.assert(epoch);
@@ -155,14 +167,15 @@ export function AuthProvider({ children }) {
         return profile;
       }
     } catch (err) {
-      console.warn('⚠️ [AuthContext] Không thể làm mới dữ liệu người dùng:', err);
+      console.warn('⚠️ [AuthContext] Không thể làm mới dữ liệu người dùng:', err,
+      );
     }
     return null;
   }, []);
 
   useEffect(() => {
     if (!user?.id) return;
-    const subscription = AppState.addEventListener('change', state => {
+    const subscription = AppState.addEventListener('change', (state) => {
       if (state === 'active') void refreshProfile();
     });
     return () => subscription.remove();
@@ -185,7 +198,7 @@ export function AuthProvider({ children }) {
       updatePhone,
       refreshProfile,
     }),
-    [user, token, isLoading, refreshProfile]
+    [user, token, isLoading, refreshProfile],
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

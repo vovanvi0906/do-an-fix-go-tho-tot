@@ -10,10 +10,10 @@ import {
   SafeAreaView,
   KeyboardAvoidingView,
   Platform,
-  Alert,
   ScrollView,
   ActivityIndicator,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../src/components/feedback/appAlert';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { Ionicons, FontAwesome } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
@@ -25,6 +25,7 @@ import {
   Inter_700Bold,
 } from '@expo-google-fonts/inter';
 import { useAuth, otpService } from '../../../src/features/auth';
+import { profileService } from '../../../src/features/auth/services/profileService';
 
 const COLORS = {
   primary: '#0084FF',
@@ -75,6 +76,7 @@ export default function EditFieldScreen() {
   const [showPassword, setShowPassword] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const saveLock = useRef(false);
 
   // Bộ đếm ngược gửi lại OTP (60s)
   const [countdown, setCountdown] = useState(60);
@@ -324,20 +326,22 @@ export default function EditFieldScreen() {
   };
 
   const executeSaveProfile = async (targetValue) => {
+    if (saveLock.current) return;
+    saveLock.current = true;
     setIsSubmitting(true);
     try {
-      const currentFullName = user?.fullName || user?.customerProfile?.fullName || 'Lu Dai';
-      const nameParts = currentFullName.trim().split(/\s+/);
+      const currentFullName = user?.customerProfile?.fullName || user?.fullName || user?.name || '';
+      const nameParts = currentFullName.trim().split(/\s+/).filter(Boolean);
 
       let newFullName = currentFullName;
       let newPhone = user?.phone || user?.customerProfile?.phone || '';
       let newEmail = user?.email || user?.customerProfile?.email || '';
 
       if (fieldType === 'surname') {
-        const currentName = nameParts.length > 1 ? nameParts.slice(1).join(' ') : 'Dai';
+        const currentName = nameParts.slice(1).join(' ');
         newFullName = `${targetValue} ${currentName}`.trim();
       } else if (fieldType === 'name') {
-        const currentSurname = nameParts.length > 0 ? nameParts[0] : 'Lu';
+        const currentSurname = nameParts[0] || '';
         newFullName = `${currentSurname} ${targetValue}`.trim();
       } else if (fieldType === 'phone') {
         newPhone = targetValue;
@@ -345,7 +349,12 @@ export default function EditFieldScreen() {
         newEmail = targetValue;
       }
 
-      await updateUser({
+      if (fieldType === 'surname' || fieldType === 'name') {
+        const saved = await profileService.updateName(newFullName);
+        await updateUser({ ...user, fullName: saved.fullName,
+          customerProfile: { ...user?.customerProfile, fullName: saved.fullName },
+        });
+      } else await updateUser({
         ...user,
         fullName: newFullName,
         phone: newPhone,
@@ -361,14 +370,15 @@ export default function EditFieldScreen() {
           : config.label;
 
       Alert.alert(
-        'Xác minh thành công',
-        `Đã cập nhật và xác thực ${fieldNameSuccess} thành công!`,
+        'Cập nhật thành công',
+        `Đã cập nhật ${fieldNameSuccess.toLowerCase()} của bạn.`,
         [{ text: 'Hoàn tất', onPress: () => router.back() }]
       );
     } catch (err) {
       console.error('❌ [EditField Error]:', err);
-      Alert.alert('Lỗi', 'Không thể cập nhật thông tin lúc này. Vui lòng thử lại.');
+      Alert.alert('Chưa cập nhật được thông tin', err.message || 'Vui lòng thử lại.');
     } finally {
+      saveLock.current = false;
       setIsSubmitting(false);
     }
   };

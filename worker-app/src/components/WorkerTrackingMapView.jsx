@@ -1,13 +1,8 @@
-import { radius, spacing, typography } from '../theme/tokens';
-/**
- * @file WorkerTrackingMapView.jsx
- * @description Component hien thi ban do Leaflet truc tiep tren WebView cho khach hang.
- */
-
-import React, { useMemo } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import React, { useMemo, useRef, useState, useEffect } from 'react';
+import { View, Text, StyleSheet, Pressable } from 'react-native';
 import { WebView } from 'react-native-webview';
-import { Ionicons } from '@expo/vector-icons';
+import { useAppTheme } from "../theme";
+import { radius, spacing, typography, componentSize } from "../theme/tokens";
 import { isValidCoordinate } from '../services/api/routingService';
 import { getTrackingMapHtml } from './trackingMapHtml';
 
@@ -16,69 +11,218 @@ export default function WorkerTrackingMapView({
   workerCoord,
   routeCoordinates = [],
   formattedEta,
+  history = [],
+  capturedAt,
+  stale = false,
+  offline = false,
+  perspective = "customer",
+  motorcycle = false,
+  onRetry,
 }) {
-  const validCustomer = isValidCoordinate(customerCoord);
-  const validWorker = isValidCoordinate(workerCoord);
-  const custLat = validCustomer ? customerCoord.latitude : null;
-  const custLng = validCustomer ? customerCoord.longitude : null;
-  const workLat = validWorker ? workerCoord.latitude : null;
-  const workLng = validWorker ? workerCoord.longitude : null;
-  const polylineJson = useMemo(() => JSON.stringify(routeCoordinates.length >= 2 ? routeCoordinates : []), [routeCoordinates]);
-
-  const mapHtml = useMemo(
-    () => getTrackingMapHtml(custLat, custLng, workLat, workLng, polylineJson),
-    [custLat, custLng, workLat, workLng, polylineJson]
+  const { colors: C } = useAppTheme();
+  const web = useRef(null),
+    [ready, setReady] = useState(false),
+    [mapError, setMapError] = useState(false),
+    [revision, setRevision] = useState(0);
+  // Stable document: GPS updates never reload the map or reset the user's zoom.
+  const source = useMemo(
+    () => ({ html: getTrackingMapHtml(null, null, null, null, "[]") }),
+    [],
   );
+  const validCustomer = isValidCoordinate(customerCoord),
+    validWorker = isValidCoordinate(workerCoord);
+  const data = useMemo(() => {
+    const segments = [];
+    let segment = [],
+      previous;
+    for (const point of history) {
+      if (!Number.isFinite(point.lat) || !Number.isFinite(point.lng)) continue;
+      const gap =
+        previous && new Date(point.capturedAt) - new Date(previous.capturedAt);
+      if (gap > 30000 || gap < 0) {
+        if (segment.length >= 2) segments.push(segment);
+        segment = [];
+      }
+      segment.push([point.lat, point.lng]);
+      previous = point;
+    }
+    if (segment.length >= 2) segments.push(segment);
+    return {
+      customer: validCustomer ? customerCoord : null,
+      worker: validWorker ? workerCoord : null,
+      route: routeCoordinates.filter(
+        (p) =>
+          Array.isArray(p) &&
+          isValidCoordinate({ latitude: p[0], longitude: p[1] }),
+      ),
+      trail: segments,
+    };
+  }, [
+    customerCoord?.latitude,
+    customerCoord?.longitude,
+    workerCoord?.latitude,
+    workerCoord?.longitude,
+    routeCoordinates,
+    history,
+  ]);
+  useEffect(() => {
+    if (ready)
+      web.current?.injectJavaScript(
+        `window.updateTrackingMap && window.updateTrackingMap(${JSON.stringify(data)});true;`,
+      );
+  }, [ready, data]);
+  useEffect(() => {
+    if (ready) return;
+    const timer = setTimeout(() => setMapError(true), 15000);
+    return () => clearTimeout(timer);
+  }, [ready, revision]);
 
-  if (!validCustomer) return <View style={styles.container}><Text style={styles.etaText}>Chưa có tọa độ địa chỉ khách hàng.</Text></View>;
+  const action = (name) =>
+    web.current?.injectJavaScript(
+      `window.trackingMapAction && window.trackingMapAction('${name}');true;`,
+    );
+  const status = offline
+    ? "Mất kết nối · đang hiển thị vị trí cuối cùng"
+    : !validWorker
+      ? "Đang chờ vị trí GPS của thợ"
+      : stale
+        ? "GPS đã cũ · chưa thể cập nhật thời gian đến"
+        : formattedEta
+          ? `Thời gian dự kiến: ${formattedEta}`
+          : motorcycle
+            ? "Theo dõi GPS · chưa có thời gian dự kiến cho xe máy"
+            : "Chưa tải được tuyến đường";
+
+  if (!validCustomer) return (
+      <Text style={{ color: C.textSecondary }}>
+        Chưa có tọa độ địa chỉ khách hàng.
+      </Text>
+    );
   return (
-    <View style={styles.container}>
-      <WebView
-        originWhitelist={['*']}
-        source={{ html: mapHtml }}
-        style={styles.map}
-        javaScriptEnabled={true}
-        domStorageEnabled={true}
-        scrollEnabled={false}
-      />
-      <View style={styles.floatingEtaBadge}>
-        <Ionicons name="bicycle" size={16} color="#0284C7" />
-        <Text style={styles.etaText}>{!validWorker ? 'Đang chờ vị trí GPS của thợ' : formattedEta ? `Thợ đang đến: ${formattedEta}` : 'Chưa tải được tuyến đường · Đang thử lại'}</Text>
+    <View style={[s.card, { backgroundColor: C.surface, borderColor: C.border }]}>
+      <Text
+        accessibilityLiveRegion="polite"
+        style={[s.status, { color: offline || stale ? C.warning : C.text }]}
+      >
+        {status}
+      </Text>
+      {!!capturedAt && (
+        <Text style={[s.caption, { color: C.textMuted }]}>
+          GPS cập nhật lúc {new Date(capturedAt).toLocaleTimeString("vi-VN")}
+        </Text>
+      )}
+      <View style={s.map}>
+        <WebView
+          key={revision}
+          ref={web}
+          source={source}
+          originWhitelist={['*']}
+          style={{ flex: 1 }}
+          javaScriptEnabled
+          domStorageEnabled
+          onMessage={(event) => {
+            if (event.nativeEvent.data === "map-ready") {
+              setReady(true);
+              setMapError(false);
+            }
+          }}
+          onError={() => {
+            setReady(false);
+            setMapError(true);
+          }}
+          onHttpError={() => setMapError(true)}
+        />
+        {mapError && (
+          <View style={[s.error, { backgroundColor: C.surface }]}>
+            <Text style={{ color: C.danger }}>
+              Chưa tải được bản đồ. Kiểm tra kết nối và thử lại.
+            </Text>
+          </View>
+        )}
       </View>
+      <View style={s.controls}>
+        {[
+          ["fit", "Toàn tuyến"],
+          [
+            "worker",
+            perspective === "worker" ? "Vị trí của tôi" : "Vị trí thợ",
+          ],
+        ].map(([name, label]) => (
+          <Pressable
+            key={name}
+            accessibilityRole="button"
+            onPress={() => action(name)}
+            style={[s.button, { backgroundColor: C.brandTint }]}
+          >
+            <Text style={{ color: C.brand, fontWeight: "600", fontSize: 12 }}>
+              {label}
+            </Text>
+          </Pressable>
+        ))}
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => {
+            onRetry?.();
+            if (mapError || !ready) {
+              setReady(false);
+              setRevision((value) => value + 1);
+            }
+          }}
+          style={[s.button, { backgroundColor: C.brandTint }]}
+        >
+          <Text style={{ color: C.brand, fontSize: 12, fontWeight: "600" }}>
+            Thử lại
+          </Text>
+        </Pressable>
+      </View>
+      <View style={s.legend}>
+        {!!routeCoordinates.length && (
+          <Text style={[s.caption, { color: C.brand }]}>━ Tuyến dự kiến</Text>
+        )}
+        <Text style={[s.caption, { color: C.success }]}>
+          ┄ Đường đã di chuyển (GPS)
+        </Text>
+      </View>
+      {motorcycle && !routeCoordinates.length && (
+        <Text style={[s.caption, { color: C.textMuted }]}>
+          Chưa cấu hình tuyến xe máy trong FixGo. Thợ dùng Google Maps để dẫn
+          đường.
+        </Text>
+      )}
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    height: 220,
-    borderRadius: radius.card,
-    overflow: 'hidden',
-    position: 'relative',
-    backgroundColor: '#E2E8F0',
+const s = StyleSheet.create({
+  card: {
     borderWidth: 1,
-    borderColor: '#CBD5E1',
+    borderRadius: radius.card,
+    padding: spacing.md,
+    gap: spacing.sm,
     marginVertical: spacing.md,
   },
-  map: { flex: 1 },
-  floatingEtaBadge: {
-    position: 'absolute',
-    top: 12,
-    left: 12,
-    right: 12,
-    backgroundColor: 'rgba(255, 255, 255, 0.95)',
-    borderRadius: radius.control,
-    paddingVertical: spacing.sm,
-    paddingHorizontal: spacing.md,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
-    shadowRadius: 4,
-    elevation: 3,
+  status: {
+    fontSize: typography.label.fontSize,
+    lineHeight: typography.label.lineHeight,
+    fontWeight: "700",
   },
-  etaText: { fontSize: typography.caption.fontSize, fontWeight: '700', color: '#0F172A' },
+  caption: { fontSize: typography.caption.fontSize,
+    lineHeight: typography.caption.lineHeight,
+  },
+  map: { height: 300, borderRadius: radius.control, overflow: "hidden" },
+  controls: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm },
+  button: {
+    minHeight: componentSize.touch,
+    paddingHorizontal: spacing.md,
+    alignItems: "center",
+    justifyContent: "center",
+    borderRadius: radius.control,
+  },
+  legend: { flexDirection: "row", flexWrap: "wrap", gap: spacing.md },
+  error: {
+    ...StyleSheet.absoluteFillObject,
+    padding: spacing.md,
+    justifyContent: "center",
+  },
 });
 

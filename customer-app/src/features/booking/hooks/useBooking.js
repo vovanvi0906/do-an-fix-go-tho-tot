@@ -26,7 +26,7 @@ export function useBooking(initialService = null, context = {}) {
 
   // ─── Form fields ──────────────────────────────────────────────────
   const [address, setAddress] = useState(
-    '268 Lý Thường Kiệt, Phường 14, Quận 10, TP. Hồ Chí Minh'
+    context.address || ''
   );
   const [lat, setLat] = useState(null);
   const [lng, setLng] = useState(null);

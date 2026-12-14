@@ -1,6 +1,7 @@
 // FaceID UI regression tests for 21fc72b: fail-closed states, cancel, permission, retry.
 import React from 'react';
-import { Alert, AppState } from 'react-native';
+import { AppState } from 'react-native';
+import { AppAlert as Alert } from '../src/components/feedback/appAlert';
 import { render, waitFor, fireEvent, act } from '@testing-library/react-native';
 import * as ImagePicker from 'expo-image-picker';
 import FaceScreen from '../app/(worker)/verification/face';

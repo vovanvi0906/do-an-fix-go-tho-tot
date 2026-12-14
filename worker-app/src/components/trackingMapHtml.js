@@ -1,51 +1,45 @@
-export const getTrackingMapHtml = (custLat, custLng, workLat, workLng, polylineJson) => `
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body, #map { width: 100%; height: 100%; background: #f8fafc; }
-    .customer-pin {
-      background: #0284C7; color: white; font-size: 16px; width: 34px; height: 34px;
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      border: 3px solid white; box-shadow: 0 4px 10px rgba(2, 132, 199, 0.4);
-    }
-    .worker-pin-wrap {
-      position: relative; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
-    }
-    .worker-pulse {
-      position: absolute; width: 44px; height: 44px; border-radius: 50%;
-      background: rgba(16, 185, 129, 0.35); animation: pulse 1.8s infinite ease-out;
-    }
-    .worker-pin {
-      background: #10B981; color: white; font-size: 18px; width: 36px; height: 36px;
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      border: 3px solid white; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.5); z-index: 2;
-    }
-    @keyframes pulse { 0% { transform: scale(0.6); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
-  </style>
-</head>
-<body>
-  <div id="map"></div>
-  <script>
-    var map = L.map('map', { zoomControl: false, attributionControl: true });
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
-    var custIcon = L.divIcon({ className: '', html: '<div class="customer-pin">🏠</div>', iconSize: [34, 34], iconAnchor: [17, 17] });
-    L.marker([${custLat}, ${custLng}], { icon: custIcon }).addTo(map);
-    var workIcon = L.divIcon({ className: '', html: '<div class="worker-pin-wrap"><div class="worker-pulse"></div><div class="worker-pin">🛵</div></div>', iconSize: [40, 40], iconAnchor: [20, 20] });
-    if (${workLat} !== null && ${workLng} !== null) L.marker([${workLat}, ${workLng}], { icon: workIcon }).addTo(map);
-    var coords = ${polylineJson};
-    if (coords.length >= 2) L.polyline(coords, { color: '#0284C7', weight: 5, opacity: 0.9, lineJoin: 'round' }).addTo(map);
-    var points = [[${custLat}, ${custLng}]];
-    if (${workLat} !== null && ${workLng} !== null) points.push([${workLat}, ${workLng}]);
-    var bounds = L.latLngBounds(coords.length >= 2 ? coords : points);
-    map.fitBounds(bounds, { padding: [48, 48], maxZoom: 16 });
-  </script>
-</body>
-</html>
-`;
+export const getTrackingMapHtml = (custLat, custLng, workLat, workLng, polylineJson,
+) => `
+<!DOCTYPE html><html><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html,body,#map{height:100%;width:100%;margin:0;background:#e2e8f0}.pin{border:3px solid white;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px #0005;color:white;font-size:18px}.customer{background:#2563eb}.worker{background:#059669}</style>
+</head><body><div id="map"></div><script>
+var map=L.map('map',{zoomControl:true}).setView([10.7769,106.7009],13);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+var customer=null,worker=null,road=L.polyline([],{color:'#2563eb',weight:5}).addTo(map),trail=L.polyline([],{color:'#059669',weight:4,dashArray:'7 7'}).addTo(map);
+var initialized=false,current={},animation;
+var coords = ${polylineJson};
+if (coords.length >= 2) L.polyline(coords,{color:'#2563eb',weight:5}).addTo(map);
+if (${workLat} !== null && ${workLng} !== null) L.marker([${workLat},${workLng}]).addTo(map);
+function pin(type,text){return L.divIcon({className:'',html:'<div class="pin '+type+'">'+text+'</div>',iconSize:[36,36],iconAnchor:[18,18]});}
+function valid(p){return p && Number.isFinite(p.latitude) && Number.isFinite(p.longitude) && Math.abs(p.latitude)<=90 && Math.abs(p.longitude)<=180;}
+window.updateTrackingMap=function(data){
+ current=data;
+ if(valid(data.customer)){
+  var cp=[data.customer.latitude,data.customer.longitude];
+  if(!customer)customer=L.marker(cp,{icon:pin('customer','⌂')}).addTo(map);else customer.setLatLng(cp);
+ }
+ if(valid(data.worker)){
+  var wp=[data.worker.latitude,data.worker.longitude];
+  if(!worker)worker=L.marker(wp,{icon:pin('worker','●')}).addTo(map);
+  else {
+   cancelAnimationFrame(animation);var from=worker.getLatLng(),began=performance.now();
+   function move(now){var t=Math.min(1,(now-began)/450);worker.setLatLng([from.lat+(wp[0]-from.lat)*t,from.lng+(wp[1]-from.lng)*t]);if(t<1)animation=requestAnimationFrame(move);}
+   animation=requestAnimationFrame(move);
+  }
+ }else if(worker){map.removeLayer(worker);worker=null;}
+ road.setLatLngs(data.route || []);trail.setLatLngs(data.trail || []);
+ if(!initialized && customer){window.trackingMapAction('fit');initialized=true;}
+};
+window.trackingMapAction=function(action){
+ if(action==='worker' && worker){map.setView(worker.getLatLng(),17);return;}
+ var points=[];if(customer)points.push(customer.getLatLng());if(worker)points.push(worker.getLatLng());
+ (current.route || []).forEach(function(p){points.push(p);});
+ if(points.length)map.fitBounds(L.latLngBounds(points),{padding:[35,35],maxZoom:16});
+};
+window.updateTrackingMap({customer:${custLat === null ? "null" : `{latitude:${custLat},longitude:${custLng}}`},route:coords});
+window.ReactNativeWebView && window.ReactNativeWebView.postMessage('map-ready');
+</script></body></html>`;
 

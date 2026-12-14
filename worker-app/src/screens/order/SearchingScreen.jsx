@@ -6,12 +6,12 @@ import {
   TouchableOpacity,
   Animated,
   Easing,
-  Alert,
   ActivityIndicator,
   SafeAreaView,
   StatusBar,
   Modal,
 } from 'react-native';
+import { AppAlert as Alert } from '../../components/feedback/appAlert';
 import { Ionicons } from '@expo/vector-icons';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { useOrderStore } from '../../store/useOrderStore';

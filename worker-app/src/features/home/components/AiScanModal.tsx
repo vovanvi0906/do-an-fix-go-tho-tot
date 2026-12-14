@@ -17,10 +17,10 @@ import {
   Animated,
   Easing,
   Platform,
-  Alert,
   ScrollView,
   Dimensions,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import * as ImagePicker from 'expo-image-picker';

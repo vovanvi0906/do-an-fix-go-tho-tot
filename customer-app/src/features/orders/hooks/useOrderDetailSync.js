@@ -24,17 +24,22 @@ export function useOrderDetailSync(orderId) {
     if (status === 403 || status === 404) {
       if (userId) await orderStorage.removeLocalOrder(orderId, userId);
       setOrder(null);
-      setError({ status, message: status === 403 ? 'Bạn không có quyền truy cập đơn hàng này' : 'Không tìm thấy đơn hàng', type: status === 403 ? 'FORBIDDEN' : 'NOT_FOUND' });
+      setError({ status, message: status === 403 ? 'Bạn không có quyền truy cập đơn hàng này' : 'Không tìm thấy đơn hàng', type: status === 403 ? 'FORBIDDEN' : 'NOT_FOUND',
+        });
     } else if (status === 401) {
       setOrder(null);
-      setError({ status: 401, message: 'Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại!', type: 'UNAUTHORIZED' });
+      setError({ status: 401, message: 'Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại!', type: 'UNAUTHORIZED',
+        });
     } else if (err.message?.includes('kết nối') || err.message?.includes('Network Error') || !status) {
       setIsOffline(true);
-      if (!orderRef.current) setError({ status: 0, message: 'Không thể kết nối đến máy chủ', type: 'OFFLINE' });
+      if (!orderRef.current) setError({ status: 0, message: 'Không thể kết nối đến máy chủ', type: 'OFFLINE',
+          });
     } else {
-      setError({ status: status || 500, message: err.message || 'Lỗi tải đơn hàng', type: 'SERVER_ERROR' });
+      setError({ status: status || 500, message: err.message || 'Lỗi tải đơn hàng', type: 'SERVER_ERROR',
+        });
     }
-  }, [orderId]);
+  }, [orderId],
+  );
 
   const fetchSnapshot = useCallback(async (isPull = false) => {
     if (!orderId) { setLoading(false); return; }
@@ -57,7 +62,8 @@ export function useOrderDetailSync(orderId) {
     } finally {
       setLoading(false); setRefreshing(false);
     }
-  }, [orderId, handleFetchError]);
+  }, [orderId, handleFetchError],
+  );
 
   useEffect(() => {
     fetchSnapshot();
@@ -76,8 +82,10 @@ export function useOrderDetailSync(orderId) {
       socketService.off('order:status_changed', onStatus);
       socketService.off('order:price_adjusted', onStatus);
       sub.remove();
+      if (orderId) socketService.leaveOrderRoom?.(orderId);
     };
   }, [orderId, fetchSnapshot]);
 
-  return { order, loading, refreshing, error, isOffline, refetch: fetchSnapshot };
+  return { order, loading, refreshing, error, isOffline, refetch: fetchSnapshot,
+  };
 }

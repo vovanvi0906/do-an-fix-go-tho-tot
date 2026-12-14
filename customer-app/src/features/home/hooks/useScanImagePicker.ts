@@ -1,5 +1,6 @@
 import { useRef, type MutableRefObject } from 'react';
-import { Alert } from 'react-native';
+
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import * as ImagePicker from 'expo-image-picker';
 
 export function useScanImagePicker(onSelected: (uri: string) => void, generation: MutableRefObject<number>) {

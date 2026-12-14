@@ -9,9 +9,9 @@ import {
   ScrollView,
   Modal,
   TextInput,
-  Alert,
   Platform,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../src/components/feedback/appAlert';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Ionicons, FontAwesome5, MaterialCommunityIcons } from '@expo/vector-icons';

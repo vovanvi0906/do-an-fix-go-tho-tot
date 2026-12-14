@@ -2,6 +2,15 @@ import { apiClient } from '../../../services/api/apiClient';
 import { tokenStorage } from '../../../services/storage/tokenStorage';
 
 export const profileService = {
+  async updateName(fullName) {
+    const value = fullName.trim().replace(/\s+/g, ' ');
+    if (!value) throw new Error('Vui lòng nhập họ và tên.');
+    const response = await apiClient.patch('/customers/me', { fullName: value });
+    const profile = response?.data || response;
+    if (!profile?.id || profile.fullName !== value)
+      throw new Error('Máy chủ chưa xác nhận tên mới. Vui lòng thử lại.');
+    return profile;
+  },
   async uploadAvatar(imageUri) {
     const filename = imageUri.split('/').pop() || 'avatar.jpg';
     const match = /\.(\w+)$/.exec(filename);
@@ -40,7 +49,8 @@ export const profileService = {
 
   async getProfile() {
     const response = await apiClient.get('/users/profile');
-    const profile = response?.data || response;
+    const raw = response?.data || response;
+    const profile = raw?.id ? { ...raw, fullName: raw.customerProfile?.fullName || raw.fullName || raw.name || '' } : raw;
     if (profile && profile.id) {
       await tokenStorage.saveUser(profile);
     }

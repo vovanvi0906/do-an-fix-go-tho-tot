@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Linking } from 'react-native';
+import { Linking } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { feedbackApi } from '../services/feedbackApi';
 
 export function useCustomerFeedback() {

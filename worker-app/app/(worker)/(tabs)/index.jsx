@@ -16,8 +16,8 @@ import {
   ScrollView,
   Modal,
   ActivityIndicator,
-  Alert,
 } from "react-native";
+import { AppAlert as Alert } from '../../../src/components/feedback/appAlert';
 import * as Location from "expo-location";
 import { apiClient } from "../../../src/services/api/apiClient";
 import { useRouter, useFocusEffect } from "expo-router";
