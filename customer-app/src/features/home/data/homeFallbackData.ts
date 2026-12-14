@@ -8,7 +8,7 @@ export const MOCK_USER: UserProfile = {
   avatarUrl: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150',
   role: 'CUSTOMER',
   rewardPoints: 0,
-  currentDistrict: '606/20, Hiệp Bình, Hồ Chí Minh',
+  currentDistrict: '',
 };
 
 export const MOCK_CATEGORIES: CategoryItem[] = [

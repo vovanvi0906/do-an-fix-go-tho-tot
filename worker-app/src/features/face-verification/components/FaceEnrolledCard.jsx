@@ -1,6 +1,7 @@
 import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
-import { View, Text, TouchableOpacity, Alert, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { useAppTheme } from '../../../theme';
 import { FACE_BLOCKERS } from '../utils/faceStatus';
 

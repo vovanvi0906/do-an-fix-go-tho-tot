@@ -1,5 +1,6 @@
 import { useState, useCallback } from 'react';
-import { Alert, Linking } from 'react-native';
+import { Linking } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { useRouter, useFocusEffect } from 'expo-router';
 import { useAuth } from '../../auth';
 

@@ -7,11 +7,11 @@ import {
   ScrollView,
   Image,
   TextInput,
-  Alert,
   ActivityIndicator,
   SafeAreaView,
   StatusBar,
 } from 'react-native';
+import { AppAlert as Alert } from '../../components/feedback/appAlert';
 import { Ionicons } from '@expo/vector-icons';
 import { useMutation } from '@tanstack/react-query';
 import { useOrderStore } from '../../store/useOrderStore';

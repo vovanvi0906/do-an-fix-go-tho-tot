@@ -10,11 +10,11 @@ import {
   ScrollView,
   Platform,
   Image,
-  Alert,
   Modal,
   TouchableWithoutFeedback,
   ActivityIndicator,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../src/components/feedback/appAlert';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
@@ -30,6 +30,8 @@ import * as ImagePicker from 'expo-image-picker';
 import { useAuth } from '../../../src/features/auth';
 import { otpService } from '../../../src/features/auth/services/otpService';
 import { useAppTheme } from '../../../src/theme';
+import AvatarSourceSheet from '../../../src/features/profile/components/AvatarSourceSheet';
+import DefaultAddressField from '../../../src/features/profile/components/DefaultAddressField';
 
 const COLORS = {
   primary: '#0084FF',
@@ -55,6 +57,7 @@ export default function EditCustomerProfileScreen() {
   const [actionModal, setActionModal] = useState({ visible: false, type: 'email' });
   const [isUploadingAvatar, setIsUploadingAvatar] = useState(false);
   const [previewAvatar, setPreviewAvatar] = useState(null);
+  const [avatarSourceVisible, setAvatarSourceVisible] = useState(false);
 
   // ─── Tự động làm mới dữ liệu người dùng khi quay lại từ luồng OTP ──────────
   useFocusEffect(
@@ -84,10 +87,10 @@ export default function EditCustomerProfileScreen() {
   });
 
   // Tách Họ và Tên từ fullName chuẩn tiếng Việt
-  const rawFullName = user?.fullName || user?.customerProfile?.fullName || 'Lu Dai';
-  const nameParts = rawFullName.trim().split(/\s+/);
-  const surname = nameParts.length > 0 ? nameParts[0] : 'Lu';
-  const firstName = nameParts.length > 1 ? nameParts.slice(1).join(' ') : 'Dai';
+  const rawFullName = user?.customerProfile?.fullName || user?.fullName || user?.name || '';
+  const nameParts = rawFullName.trim().split(/\s+/).filter(Boolean);
+  const surname = nameParts[0] || '';
+  const firstName = nameParts.slice(1).join(' ');
 
   // Lấy chính xác số điện thoại và trạng thái (không dùng số giả định)
   const rawPhone = user?.phone || user?.customerProfile?.phone || '';
@@ -226,25 +229,7 @@ export default function EditCustomerProfileScreen() {
   };
 
   const handleUploadAvatar = () => {
-    Alert.alert(
-      'Tải ảnh đại diện',
-      'Chọn phương thức chụp hoặc lấy ảnh:',
-      [
-        {
-          text: 'Chụp ảnh mới',
-          onPress: handleTakePhoto,
-        },
-        {
-          text: 'Chọn từ thư viện',
-          onPress: handlePickFromLibrary,
-        },
-        {
-          text: 'Hủy',
-          style: 'cancel',
-        },
-      ],
-      { cancelable: true }
-    );
+    setAvatarSourceVisible(true);
   };
 
   const handleTakePhoto = async () => {
@@ -358,7 +343,7 @@ export default function EditCustomerProfileScreen() {
             activeOpacity={0.8}
             disabled={isUploadingAvatar}
           >
-            <View style={styles.avatarCircle}>
+            <View style={[styles.avatarCircle, { backgroundColor: colors.brandTint, borderColor: colors.border }]}>
               {previewAvatar || avatarUrl ? (
                 <Image
                   source={{ uri: previewAvatar || avatarUrl }}
@@ -373,8 +358,8 @@ export default function EditCustomerProfileScreen() {
                 </View>
               )}
             </View>
-            <View style={styles.cameraBadge}>
-              <Ionicons name="camera" size={16} color={COLORS.white} />
+            <View style={[styles.cameraBadge, { backgroundColor: colors.brand, borderColor: colors.surface }]}>
+              <Ionicons name="camera" size={16} color={colors.onBrand} />
             </View>
           </TouchableOpacity>
 
@@ -384,7 +369,7 @@ export default function EditCustomerProfileScreen() {
             activeOpacity={0.7}
             disabled={isUploadingAvatar}
           >
-            <Text style={styles.uploadText}>
+            <Text style={[styles.uploadText, { color: colors.brand }]}>
               {isUploadingAvatar ? 'Đang tải lên...' : 'Tải ảnh lên'}
             </Text>
           </TouchableOpacity>
@@ -407,7 +392,7 @@ export default function EditCustomerProfileScreen() {
           >
             <View style={styles.fieldLeft}>
               <Text style={[styles.fieldLabel, { color: colors.textSub }]}>Họ</Text>
-              <Text style={[styles.fieldValue, { color: colors.textDark }]}>{surname}</Text>
+              <Text style={[styles.fieldValue, { color: colors.textDark }]}>{surname || 'Chưa cập nhật'}</Text>
             </View>
             <Ionicons name="chevron-forward" size={20} color={colors.textMuted} />
           </TouchableOpacity>
@@ -427,7 +412,7 @@ export default function EditCustomerProfileScreen() {
           >
             <View style={styles.fieldLeft}>
               <Text style={[styles.fieldLabel, { color: colors.textSub }]}>Tên</Text>
-              <Text style={[styles.fieldValue, { color: colors.textDark }]}>{firstName}</Text>
+              <Text style={[styles.fieldValue, { color: colors.textDark }]}>{firstName || 'Chưa cập nhật'}</Text>
             </View>
             <Ionicons name="chevron-forward" size={20} color={colors.textMuted} />
           </TouchableOpacity>
@@ -548,8 +533,13 @@ export default function EditCustomerProfileScreen() {
               </TouchableOpacity>
             </View>
           </View>
+          <View style={[styles.divider, { backgroundColor: colors.divider }]} />
+          <DefaultAddressField key={user?.id} userId={user?.id} />
         </View>
       </ScrollView>
+      <AvatarSourceSheet visible={avatarSourceVisible} onClose={() => setAvatarSourceVisible(false)}
+        onCamera={() => { setAvatarSourceVisible(false); void handleTakePhoto(); }}
+        onLibrary={() => { setAvatarSourceVisible(false); void handlePickFromLibrary(); }} />
 
       {/* ═════════════════════════════════════════════════════════════════════
           MODAL QUẢN LÝ EMAIL & SỐ ĐIỆN THOẠI (THAY THẾ ALERT MẶC ĐỊNH)

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert } from 'react-native';
+import { AppAlert as Alert } from '../src/components/feedback/appAlert';
 import { render, fireEvent, waitFor, act } from '@testing-library/react-native';
 import WorkerJobDetailScreen from '../app/(worker)/job/[id]';
 import { apiClient } from '../src/services/api/apiClient';

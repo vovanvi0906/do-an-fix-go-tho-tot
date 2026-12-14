@@ -30,7 +30,7 @@ export function useHomeData(): UseHomeDataReturn {
   const [popularServices, setPopularServices] = useState<ServiceItem[]>([]);
   const [vouchers, setVouchers] = useState<VoucherItem[]>([]);
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [selectedDistrict, setSelectedDistrict] = useState<string>('Q. Bình Thạnh, TP.HCM');
+  const [selectedDistrict, setSelectedDistrict] = useState<string>('');
   const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
 
   const hasLoadedOnceRef = useRef(false);

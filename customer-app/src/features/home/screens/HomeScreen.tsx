@@ -20,9 +20,9 @@ import {
   StyleSheet,
   ScrollView,
   RefreshControl,
-  Alert,
   TouchableOpacity,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { useRouter } from 'expo-router';
@@ -142,7 +142,7 @@ export default function HomeScreen() {
         serviceName: service.name,
         price: String(service.basePrice),
         categoryName: service.categoryName,
-        address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
+        address: data.user.currentDistrict || '',
       },
     });
   };
@@ -169,7 +169,7 @@ export default function HomeScreen() {
             categorySlug: cat.slug,
             categoryName: 'Dịch vụ khác',
             serviceName: '', // Khách hàng tự nhập tiêu đề dịch vụ muốn đặt (VD: Chơi với mèo)
-            address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
+            address: data.user.currentDistrict || '',
           },
         });
         return;
@@ -205,7 +205,7 @@ export default function HomeScreen() {
         targetId: subService.targetId || '',
         targetName: subService.targetName || '',
         basePrice: subService.basePrice != null ? String(subService.basePrice) : '',
-        address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
+        address: data.user.currentDistrict || '',
       },
     });
   };
@@ -232,7 +232,7 @@ export default function HomeScreen() {
         note: diagnosis.issueDescription || (diagnosis.suggestedServiceName
           ? `[Dịch vụ đề xuất: ${diagnosis.suggestedServiceName}] ${diagnosis.notes}`
           : diagnosis.notes),
-        address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
+        address: data.user.currentDistrict || '',
       },
     });
   };
@@ -365,7 +365,7 @@ export default function HomeScreen() {
                   serviceId: service.id,
                   serviceName: service.name,
                   basePrice: String(service.basePrice || 0),
-                  address: data.user.currentDistrict || '606/20, Hiệp Bình, Hồ Chí Minh',
+                  address: data.user.currentDistrict || '',
                 },
               });
             }}

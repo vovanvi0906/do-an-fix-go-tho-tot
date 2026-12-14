@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Alert, AppState } from 'react-native';
+import { AppState } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { clearCustomerLocalCache } from '../services/customerSettingsStorage';
 import { useCustomerSettingsStore } from '../store/customerSettingsStore';
 import {

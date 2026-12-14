@@ -5,7 +5,6 @@ import {
   StyleSheet,
   TouchableOpacity,
   Image,
-  Alert,
   Linking,
   ActivityIndicator,
   SafeAreaView,
@@ -14,6 +13,7 @@ import {
   Platform,
   Modal,
 } from 'react-native';
+import { AppAlert as Alert } from '../../components/feedback/appAlert';
 import { Ionicons } from '@expo/vector-icons';
 import { useQuery, useMutation } from '@tanstack/react-query';
 import { useOrderStore } from '../../store/useOrderStore';

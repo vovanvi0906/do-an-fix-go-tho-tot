@@ -1,3 +1,5 @@
+import { OrderTravelController } from './order-travel.controller';
+import { OrderTravelService } from './order-travel.service';
 import { OrderAfterMediaService } from './order-after-media.service';
 import { OrderBeforeMediaService } from './order-before-media.service';
 import { OrderBeforeMediaGuard } from './order-before-media.guard';
@@ -18,8 +20,9 @@ import { RedisModule } from '../../infrastructure/redis/redis.module';
 
 @Module({
   imports: [PrismaModule, UsersModule, RedisModule, AiModule, FaceCoreModule],
-  controllers: [OrdersController],
+  controllers: [OrdersController, OrderTravelController],
   providers: [
+    OrderTravelService,
     OrderBeforeMediaService,
     OrderAfterMediaService,
     OrderBeforeMediaGuard,

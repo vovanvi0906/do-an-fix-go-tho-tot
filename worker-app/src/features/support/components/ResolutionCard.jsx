@@ -1,6 +1,7 @@
 import { radius, spacing, typography } from '../../../theme/tokens';
 import React from 'react';
-import { View, Text, Alert } from 'react-native';
+import { View, Text} from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { CircleCheckBig } from 'lucide-react-native';
 import * as WorkerUI from '../../workbench/WorkerUI';
 import { useSupportTheme } from '../hooks/useSupportTheme';

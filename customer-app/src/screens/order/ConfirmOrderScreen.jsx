@@ -7,8 +7,8 @@ import {
   ScrollView,
   TextInput,
   ActivityIndicator,
-  Alert,
 } from 'react-native';
+import { AppAlert as Alert } from '../../components/feedback/appAlert';
 import { Ionicons } from '@expo/vector-icons';
 import { useMutation } from '@tanstack/react-query';
 import { orderService } from '../../services/api/orderService';

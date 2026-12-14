@@ -14,4 +14,4 @@ fi
 
 echo "Building and installing worker-app via USB..."
 bash scripts/dev-usb-connect.sh "$@"
-(cd worker-app && npx expo run:android --no-bundler "$@")
+(cd worker-app && npx expo run:android --no-bundler --port 8082 "$@")

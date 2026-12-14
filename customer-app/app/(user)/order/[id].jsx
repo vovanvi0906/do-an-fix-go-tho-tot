@@ -1,8 +1,10 @@
+import { useTravelSnapshot } from "../../../src/features/travel/useTravelSnapshot";
 import { CancelOrderAction } from '../../../src/features/orders/components/CancelOrderAction';
 import { OrderStatusBadge } from '../../../src/features/orders/components/OrderStatusBadge';
 import { formatCurrency } from '../../../src/utils/formatCurrency';
 // sizefile-exception: Legacy order detail screen; cancellation is extracted into CancelOrderAction.
-import { componentSize, radius, spacing, typography } from '../../../src/theme/tokens';
+import { componentSize, radius, spacing, typography,
+} from '../../../src/theme/tokens';
 import { DirectPaymentCard } from '../../../src/features/orders/components/DirectPaymentCard';
 import { useAppTheme } from '../../../src/theme';
 import { OrderFeedbackCard } from '../../../src/features/orders/components/OrderFeedbackCard';
@@ -46,23 +48,16 @@ export default function UserOrderDetailScreen() {
 
   const { order, loading, refreshing, error, isOffline, refetch } = useOrderDetailSync(id);
 
-  const [workerLocation, setWorkerLocation] = useState(null);
-  const tracking = ['WORKER_EN_ROUTE', 'WORKER_ARRIVING'].includes(order?.status);
+  const tracking = ['WORKER_EN_ROUTE', 'WORKER_ARRIVING'].includes(order?.status,
+  );
+  const travel = useTravelSnapshot(id, tracking);
   const customerCoord = coordinateFrom(order?.lat, order?.lng);
-  const workerCoord = (workerLocation?.orderId === id ? workerLocation.point : null) || coordinateFrom(order?.worker?.currentLat, order?.worker?.currentLng);
-  const routeInfo = useWorkerRoute(workerCoord, customerCoord, tracking, id);
-
-  useEffect(() => {
-    setWorkerLocation(null);
-    if (!tracking) return;
-    const handleLocationUpdate = data => {
-      if (data?.orderId !== id) return;
-      const point = coordinateFrom(data.lat, data.lng);
-      if (point) setWorkerLocation({ orderId: id, point });
-    };
-    socketService.on('worker:location_update', handleLocationUpdate);
-    return () => socketService.off('worker:location_update', handleLocationUpdate);
-  }, [id, tracking]);
+  // Only an order-scoped GPS sample may stand for this worker's journey.
+  const workerCoord = coordinateFrom(travel.latest?.lat, travel.latest?.lng);
+  const routeInfo = useWorkerRoute(workerCoord, customerCoord, tracking, id,
+    order?.travelMode || "MOTORCYCLE",
+    travel.latest?.capturedAt,
+  );
 
   if (loading && !order) {
     return (
@@ -82,7 +77,8 @@ export default function UserOrderDetailScreen() {
     return (
       <SafeAreaView nativeID="order-detail-error-container" style={styles.centerContainer} edges={['top']}>
         <View style={styles.errorCard}>
-          <View style={[styles.errorIconCircle, (isForbidden || isNotFound) && { backgroundColor: C.dangerLight }]}>
+          <View style={[styles.errorIconCircle, (isForbidden || isNotFound) && { backgroundColor: C.dangerLight },
+            ]}>
             <Ionicons
               name={isForbidden ? 'shield-outline' : isNotFound ? 'alert-circle-outline' : isAuth ? 'log-in-outline' : isOfflineErr ? 'cloud-offline-outline' : 'warning-outline'}
               size={36}
@@ -92,7 +88,9 @@ export default function UserOrderDetailScreen() {
           <Text style={styles.errorTitle}>
             {isForbidden ? 'Không có quyền truy cập' : isNotFound ? 'Không tìm thấy đơn hàng' : isAuth ? 'Phiên đăng nhập hết hạn' : isOfflineErr ? 'Mất kết nối mạng' : 'Có lỗi xảy ra'}
           </Text>
-          <Text style={styles.errorSub}>{error.message || 'Không thể tải thông tin đơn hàng.'}</Text>
+          <Text style={styles.errorSub}>
+            {error.message || 'Không thể tải thông tin đơn hàng.'}
+          </Text>
           <View style={styles.errorBtnRow}>
             {isAuth ? (
               <TouchableOpacity style={styles.primaryBtn} onPress={() => router.replace('/(auth)/login')}>
@@ -184,20 +182,33 @@ export default function UserOrderDetailScreen() {
           </View>
         )}
 
-        {isCompleted && <View nativeID="order-completed-home-card" style={styles.card}>
-          <View style={styles.completedHeading}>
-            <Ionicons name="checkmark-circle" size={24} color={C.success} />
-            <Text style={styles.completedTitle}>Đơn hàng đã hoàn tất</Text>
-          </View>
-          <TouchableOpacity nativeID="customer-order-go-home" accessibilityRole="button"
+        {isCompleted && (
+          <View nativeID="order-completed-home-card" style={styles.card}>
+            <View style={styles.completedHeading}>
+              <Ionicons name="checkmark-circle" size={24} color={C.success} />
+              <Text style={styles.completedTitle}>Đơn hàng đã hoàn tất</Text>
+            </View>
+            <TouchableOpacity nativeID="customer-order-go-home" accessibilityRole="button"
             onPress={() => router.replace('/(user)/(tabs)')} style={styles.homeButton} activeOpacity={0.7}>
-            <Ionicons name="home-outline" size={20} color={C.onPrimary} />
-            <Text style={styles.homeButtonText}>Về trang chủ</Text>
-          </TouchableOpacity>
-        </View>}
+              <Ionicons name="home-outline" size={20} color={C.onPrimary} />
+              <Text style={styles.homeButtonText}>Về trang chủ</Text>
+            </TouchableOpacity>
+          </View>
+        )}
 
-        {isAwaitingAcceptance ? <OrderAcceptanceCard key={`acceptance:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} /> : null}
-        {isAwaitingPayment ? <><View style={styles.awaitingBanner}><Text style={styles.awaitingTitle}>Đã nghiệm thu · Chờ thanh toán</Text></View><DirectPaymentCard key={`payment:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} /></> : null}
+        {isAwaitingAcceptance ? (
+          <OrderAcceptanceCard key={`acceptance:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} />
+        ) : null}
+        {isAwaitingPayment ? (
+          <>
+            <View style={styles.awaitingBanner}>
+              <Text style={styles.awaitingTitle}>
+                Đã nghiệm thu · Chờ thanh toán
+              </Text>
+            </View>
+            <DirectPaymentCard key={`payment:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onUpdated={refetch} />
+          </>
+        ) : null}
 
         {/* ── 1. BANNER TRẠNG THÁI: CHỜ ADMIN DUYỆT ──────────────────── */}
         {isAwaitingConfirm && (
@@ -213,7 +224,8 @@ export default function UserOrderDetailScreen() {
                 </View>
               </View>
               <Text style={styles.awaitingSub}>
-                Admin đang xem xét yêu cầu dịch vụ để phân công thợ có tay nghề phù hợp nhất quanh khu vực của bạn.
+                Admin đang xem xét yêu cầu dịch vụ để phân công thợ có tay nghề
+                phù hợp nhất quanh khu vực của bạn.
               </Text>
             </View>
           </View>
@@ -222,7 +234,8 @@ export default function UserOrderDetailScreen() {
         {/* ── BANNER NẾU ĐƠN ĐÃ HỦY / HẾT HẠN ───────────────────────── */}
         {isCancelled && (
           <View nativeID="order-detail-cancelled-banner" style={styles.cancelledBanner}>
-            <View style={[styles.bannerIconCircle, { backgroundColor: C.dangerLight }]}>
+            <View style={[styles.bannerIconCircle, { backgroundColor: C.dangerLight },
+              ]}>
               <Ionicons name="close-circle" size={24} color={C.danger} />
             </View>
             <View style={{ flex: 1 }}>
@@ -253,7 +266,8 @@ export default function UserOrderDetailScreen() {
               <View style={styles.aiIncidentBadge}>
                 <Ionicons name="sparkles" size={14} color={C.primary} />
                 <Text style={styles.aiIncidentBadgeText}>
-                  AI Chẩn đoán sự cố • Điểm nhận diện nhóm: {order?.aiConfidence ? `${Math.round(Number(order.aiConfidence) * 100)}%` : 'Chưa xác định'}
+                  AI Chẩn đoán sự cố • Điểm nhận diện nhóm:{" "}
+                  {order?.aiConfidence ? `${Math.round(Number(order.aiConfidence) * 100)}%` : 'Chưa xác định'}
                 </Text>
               </View>
               <Image source={{ uri: order.imageUrl }} style={styles.aiIncidentImg} />
@@ -282,7 +296,8 @@ export default function UserOrderDetailScreen() {
             <Ionicons name="person-outline" size={17} color={C.primary} style={styles.infoIcon} />
             <Text style={styles.infoLabel}>Người đặt:</Text>
             <Text style={styles.infoValue}>
-              {order?.customer?.name || order?.customerName || 'Khách hàng'}{order?.customer?.phone || order?.customerPhone ? ` • ${order?.customer?.phone || order?.customerPhone}` : ''}
+              {order?.customer?.name || order?.customerName || 'Khách hàng'}
+              {order?.customer?.phone || order?.customerPhone ? ` • ${order?.customer?.phone || order?.customerPhone}` : ''}
             </Text>
           </View>
 
@@ -299,7 +314,10 @@ export default function UserOrderDetailScreen() {
           <View style={styles.priceRow}>
             <Text style={styles.priceLabel}>Dự toán chi phí:</Text>
             <Text style={styles.priceValue}>
-              {formatCurrency(Math.max(0, Number(order?.finalPrice ?? order?.estimatedPrice ?? order?.price) - Number(order?.voucherDiscount || 0)))}
+              {formatCurrency(Math.max(0, Number(order?.finalPrice ?? order?.estimatedPrice ?? order?.price,
+                  ) - Number(order?.voucherDiscount || 0),
+                ),
+              )}
             </Text>
           </View>
         </View>
@@ -307,34 +325,49 @@ export default function UserOrderDetailScreen() {
         {/* ── 3. THÔNG TIN THỢ PHỤ TRÁCH (Khi đã có thợ hoặc đang tiến hành) ─────── */}
         {!isAwaitingConfirm && !isCancelled && (order?.worker || isMatched || isEnRoute || isArrived || isInProgress || isAwaitingAcceptance || isAwaitingPayment) && (
           <>
-            {/* Bản đồ định vị và lộ trình thời gian thực OSRM */}
-            {isEnRoute ? <WorkerTrackingMapView customerCoord={customerCoord} workerCoord={workerCoord}
-              routeCoordinates={routeInfo?.coordinates || []} formattedEta={routeInfo?.formattedEta} /> : null}
+              {/* Bản đồ định vị và lộ trình thời gian thực OSRM */}
+              {isEnRoute ? (
+                <WorkerTrackingMapView customerCoord={customerCoord} workerCoord={workerCoord}
+              routeCoordinates={routeInfo?.coordinates || []} formattedEta={
+                    !travel.stale && !travel.offline
+                      ? routeInfo?.formattedEta
+                      : null
+                  }
+                  history={travel.history}
+                  capturedAt={travel.latest?.capturedAt}
+                  stale={travel.stale}
+                  offline={travel.offline}
+                  motorcycle={order?.travelMode !== "CAR"}
+                  onRetry={routeInfo?.retry} />
+              ) : null}
 
-            <View nativeID="order-detail-worker-card" style={styles.workerCard}>
-              <View style={styles.workerAvatarCircle}>
-                <Ionicons name="person-outline" size={24} color={C.primary} />
-              </View>
-              <View style={{ flex: 1, marginLeft: spacing.md }}>
-                <Text style={styles.workerName}>
-                  {order?.worker?.fullName || order?.worker?.user?.name || order?.assignedWorker?.fullName || 'Kỹ thuật viên FixGo'}
-                </Text>
-                <Text style={styles.workerPhone}>
-                  SĐT: {order?.worker?.phone || order?.worker?.user?.phone || order?.assignedWorker?.phone || 'Chưa có số điện thoại'}
-                </Text>
-                <Text style={styles.workerRating}>{Number(order.worker?.totalReviews) > 0
+              <View nativeID="order-detail-worker-card" style={styles.workerCard}>
+                <View style={styles.workerAvatarCircle}>
+                  <Ionicons name="person-outline" size={24} color={C.primary} />
+                </View>
+                <View style={{ flex: 1, marginLeft: spacing.md }}>
+                  <Text style={styles.workerName}>
+                    {order?.worker?.fullName || order?.worker?.user?.name || order?.assignedWorker?.fullName || 'Kỹ thuật viên FixGo'}
+                  </Text>
+                  <Text style={styles.workerPhone}>
+                    SĐT:{" "}
+                    {order?.worker?.phone || order?.worker?.user?.phone || order?.assignedWorker?.phone || 'Chưa có số điện thoại'}
+                  </Text>
+                  <Text style={styles.workerRating}>
+                    {Number(order.worker?.totalReviews) > 0
                   ? `Đánh giá: ${Number(order.worker.ratingAvg ?? order.worker.rating ?? 0).toFixed(1)} (${order.worker.totalReviews} đánh giá)`
-                  : 'Chưa có đánh giá'}</Text>
-              </View>
-              <TouchableOpacity
+                  : 'Chưa có đánh giá'}
+                  </Text>
+                </View>
+                <TouchableOpacity
                 nativeID="btn-call-assigned-worker"
                 style={styles.callBtn}
                 activeOpacity={0.8}
               >
-                <Ionicons name="call" size={18} color={C.onPrimary} />
-              </TouchableOpacity>
-            </View>
-          </>
+                  <Ionicons name="call" size={18} color={C.onPrimary} />
+                </TouchableOpacity>
+              </View>
+            </>
         )}
 
         <OrderReviewCard key={`review:${order.id}`} order={order} disabled={isOffline || refreshing || !!error} onSaved={refetch} />
@@ -347,8 +380,12 @@ export default function UserOrderDetailScreen() {
           <View style={styles.timelineItem}>
             <View style={styles.dotCompleted} />
             <View style={styles.timelineContent}>
-              <Text style={styles.stepTitleActive}>1. Đã tiếp nhận yêu cầu</Text>
-              <Text style={styles.stepSub}>Đơn hàng đã được ghi nhận trên hệ thống</Text>
+              <Text style={styles.stepTitleActive}>
+                1. Đã tiếp nhận yêu cầu
+              </Text>
+              <Text style={styles.stepSub}>
+                Đơn hàng đã được ghi nhận trên hệ thống
+              </Text>
             </View>
           </View>
 
@@ -372,7 +409,9 @@ export default function UserOrderDetailScreen() {
               <Text style={isInProgress || isCompleted || isAwaitingAcceptance || isAwaitingPayment ? styles.stepTitleActive : styles.stepTitle}>
                 3. Thợ đến làm việc
               </Text>
-              <Text style={styles.stepSub}>Kiểm tra sự cố, khảo sát và sửa chữa tận nơi</Text>
+              <Text style={styles.stepSub}>
+                Kiểm tra sự cố, khảo sát và sửa chữa tận nơi
+              </Text>
             </View>
           </View>
 
@@ -382,13 +421,21 @@ export default function UserOrderDetailScreen() {
               <Text style={isCompleted ? styles.stepTitleActive : isAwaitingAcceptance || isAwaitingPayment ? styles.stepTitleAmber : styles.stepTitle}>
                 4. Nghiệm thu & Hoàn tất
               </Text>
-              <Text style={styles.stepSub}>Khách hàng nghiệm thu hoàn tất dịch vụ và bảo hành</Text>
+              <Text style={styles.stepSub}>
+                Khách hàng nghiệm thu hoàn tất dịch vụ và bảo hành
+              </Text>
             </View>
           </View>
         </View>
 
         {/* ── 5. CÁC NÚT THAO TÁC ───────────────────────────────────── */}
-        {status === 'CANCELLED' && order.cancellationReason ? <View style={styles.card}><Text style={{ color: C.textBody }}>Lý do hủy: {order.cancellationReason}</Text></View> : null}
+        {status === 'CANCELLED' && order.cancellationReason ? (
+          <View style={styles.card}>
+            <Text style={{ color: C.textBody }}>
+              Lý do hủy: {order.cancellationReason}
+            </Text>
+          </View>
+        ) : null}
         <CancelOrderAction key={order.id} order={order} disabled={isOffline || refreshing || !!error}
           onCancel={(reason, fee) => orderService.cancelOrder(order.id, reason, fee)} onRefresh={refetch} />
       </ScrollView>
@@ -396,11 +443,15 @@ export default function UserOrderDetailScreen() {
   );
 }
 
-const createStyles = C => StyleSheet.create({
-  completedHeading: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.md },
-  completedTitle: { flex: 1, color: C.textDark, fontSize: typography.body.fontSize, fontWeight: '700' },
-  homeButton: { minHeight: componentSize.button, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, backgroundColor: C.primary, borderRadius: radius.control, padding: spacing.md },
-  homeButtonText: { color: C.onPrimary, fontSize: typography.label.fontSize, fontWeight: '700' },
+const createStyles = (C) => StyleSheet.create({
+  completedHeading: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.md,
+    },
+  completedTitle: { flex: 1, color: C.textDark, fontSize: typography.body.fontSize, fontWeight: '700',
+    },
+  homeButton: { minHeight: componentSize.button, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, backgroundColor: C.primary, borderRadius: radius.control, padding: spacing.md,
+    },
+  homeButtonText: { color: C.onPrimary, fontSize: typography.label.fontSize, fontWeight: '700',
+    },
   container: {
     flex: 1,
     backgroundColor: C.bg,

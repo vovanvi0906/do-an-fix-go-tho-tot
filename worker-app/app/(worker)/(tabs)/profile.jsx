@@ -1,7 +1,7 @@
 // sizefile-exception: Existing screen structure retained to preserve business handlers; this batch changes presentation tokens only.
 import { radius, spacing, typography } from '../../../src/theme/tokens';
 import React, { useCallback, useState } from "react";
-import { View, Text, TouchableOpacity, Modal } from "react-native";
+import { View, Text, TouchableOpacity, Modal, Image } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import {
   ScanFace,
@@ -27,18 +27,19 @@ const APPROVAL = {
 
 export default function WorkerProfileScreen() {
   const { C, u } = useWorkerUI();
-  const { user, logout, refreshUser } = useAuth();
+  const { user, logout, refreshProfile } = useAuth();
   const [logoutModal, setLogoutModal] = useState(false);
   const router = useRouter();
   const { status, profile, loading, error, reload } = useWorkerFaceStatus();
   const name =
     profile?.fullName || user?.fullName || user?.name || "Đối tác FixGo";
+  const avatarUrl = user?.avatarUrl || user?.workerProfile?.avatarUrl || profile?.avatarUrl;
 
   useFocusEffect(
     useCallback(() => {
       reload();
-      refreshUser?.();
-    }, [reload, refreshUser]),
+      refreshProfile?.();
+    }, [reload, refreshProfile]),
   );
 
   const faceSubtitle = faceShortLabel({ loading, error, status }).text;
@@ -63,9 +64,9 @@ export default function WorkerProfileScreen() {
               justifyContent: "center",
             }}
           >
-            <Text style={{ fontSize: typography.title.fontSize, fontWeight: "700", color: C.green }}>
+            {avatarUrl ? <Image accessibilityLabel="Ảnh đại diện thợ" source={{ uri: avatarUrl }} style={{ width: 60, height: 60, borderRadius: radius.card }} /> : <Text style={{ fontSize: typography.title.fontSize, fontWeight: "700", color: C.green }}>
               {name.trim().slice(0, 1)}
-            </Text>
+            </Text>}
           </View>
           <View style={{ flex: 1, gap: spacing.xs }}>
             <Text

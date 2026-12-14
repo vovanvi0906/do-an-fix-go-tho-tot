@@ -1,6 +1,7 @@
 import { socialSignup, isProofInvalid } from '../features/auth/services/registrationFlow';
 import { useState, useRef } from 'react';
-import { Platform, Alert } from 'react-native';
+import { Platform} from 'react-native';
+import { AppAlert as Alert } from '../components/feedback/appAlert';
 import { useRouter } from 'expo-router';
 import { GoogleSignin, statusCodes } from '@react-native-google-signin/google-signin';
 import { useAuth } from '../features/auth';

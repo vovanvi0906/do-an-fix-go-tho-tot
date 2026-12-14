@@ -10,6 +10,7 @@ import { AuthProvider } from '../src/features/auth';
 import { GlobalErrorBoundary } from '../src/components/GlobalErrorBoundary';
 import { AppThemeProvider, useAppTheme } from '../src/theme';
 import { initRemoteLogger, setLogRoute } from '../src/utils/remoteLogger';
+import AppAlertHost from '../src/components/feedback/AppAlertHost';
 
 WebBrowser.maybeCompleteAuthSession();
 initRemoteLogger();
@@ -66,6 +67,7 @@ function ThemedRootLayout() {
             <Stack.Screen name="common/settings" options={{ presentation: 'modal', headerShown: false, title: 'Cài đặt' }} />
             <Stack.Screen name="common/help" options={{ presentation: 'modal', headerShown: false, title: 'Đóng góp ý kiến & Hỗ trợ' }} />
           </Stack>
+          <AppAlertHost />
         </AuthProvider>
       </NavigationThemeProvider>
     </GlobalErrorBoundary>

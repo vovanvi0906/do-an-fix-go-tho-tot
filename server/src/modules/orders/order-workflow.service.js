@@ -1,6 +1,8 @@
+import { assertArrival } from './travel-domain';
 import { cancellationPolicy } from './cancellation-policy';
 // sizefile-exception: Existing workflow state machine; edits add wallet sync emission on direct settlement.
-import { assertWalletCanAccept, settleDirectPayment } from '../worker-wallet/wallet.domain';
+import { assertWalletCanAccept, settleDirectPayment,
+} from '../worker-wallet/wallet.domain';
 import { payableAmount, releaseVoucher } from '../vouchers/voucher.domain';
 import { FaceCoreService } from '../workers/face/face-core.service';
 import { hasTrustedFaceProof } from '../../infrastructure/external/ai/face-result';
@@ -94,7 +96,8 @@ export class OrderWorkflowService {
       // Admin start must use the same worker->order lock order as withdrawal/workers.
       let lockedFaceWorkerId;
       if ((actor.role === 'ADMIN' && target === 'IN_PROGRESS' && this.faceCore?.enabled()) || (target === 'COMPLETED' && actor.role !== 'WORKER')) {
-        const assigned = await tx.order.findUnique({ where: { id: orderId }, select: { workerId: true } });
+        const assigned = await tx.order.findUnique({ where: { id: orderId }, select: { workerId: true },
+        });
         lockedFaceWorkerId = assigned?.workerId;
         if (lockedFaceWorkerId) await tx.$queryRaw`SELECT id FROM worker_profiles WHERE id = ${lockedFaceWorkerId} FOR UPDATE`;
       }
@@ -151,7 +154,8 @@ export class OrderWorkflowService {
       const current = normalizeOrderStatus(order.status);
       if (target === 'COMPLETED') {
         if (options.directPayment) {
-          if (!['AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT', 'COMPLETED'].includes(current)) throw new ConflictException('PAYMENT_STAGE_REQUIRED');
+          if (!['AWAITING_ACCEPTANCE', 'AWAITING_PAYMENT', 'COMPLETED'].includes(current,
+            )) throw new ConflictException('PAYMENT_STAGE_REQUIRED');
           if (!order.workerId) throw new BadRequestException('ORDER_WORKER_REQUIRED');
           await settleDirectPayment(tx, order, actor.id, options.directPayment);
         }
@@ -192,6 +196,17 @@ export class OrderWorkflowService {
           return { order, changed: false };
       } else OrderTransitionValidator.validateTransition(current, target);
       const data = { status: target };
+      if (target === 'WORKER_EN_ROUTE') {
+        if (
+          options.travelMode &&
+          !['MOTORCYCLE', 'CAR'].includes(options.travelMode)
+        )
+          throw new BadRequestException('INVALID_TRAVEL_MODE');
+        data.travelMode =
+          options.travelMode || order.travelMode || 'MOTORCYCLE';
+      }
+      if (target === 'ARRIVED' && actor.role === 'WORKER')
+        await assertArrival(tx, order, options.note);
       let cancellationFee;
       if (accepting) {
         const worker = await tx.workerProfile.findUnique({
@@ -201,7 +216,8 @@ export class OrderWorkflowService {
           throw new BadRequestException('WORKER_NOT_AVAILABLE');
         // Re-checked at accept time (worker row is locked): the order's service must be
         // approved, not paused and still offered for this worker. Not just "any service".
-        if (!await tx.workerService.count({ where: eligibleWorkerServiceWhere(worker.id, order) }))
+        if (!(await tx.workerService.count({ where: eligibleWorkerServiceWhere(worker.id, order),
+          })))
           throw new BadRequestException('WORKER_SERVICE_NOT_ELIGIBLE');
         const busy = await tx.order.findFirst({
           where: { workerId: worker.id, status: { in: ACTIVE_STATUSES } },
@@ -267,7 +283,8 @@ export class OrderWorkflowService {
           if (!Number.isSafeInteger(options.expectedCancellationFee) || options.expectedCancellationFee < 0)
             throw new BadRequestException('INVALID_CANCELLATION_FEE');
           if (options.expectedCancellationFee !== cancellationFee)
-            throw new ConflictException('CANCELLATION_FEE_CHANGED: Phí hủy đã thay đổi. Tải lại đơn hàng và xác nhận lại.');
+            throw new ConflictException('CANCELLATION_FEE_CHANGED: Phí hủy đã thay đổi. Tải lại đơn hàng và xác nhận lại.',
+            );
         }
         data.cancellationReason = options.chargeCancellationFee
           ? `${options.reason} (Phí hủy: ${cancellationFee} đ)`

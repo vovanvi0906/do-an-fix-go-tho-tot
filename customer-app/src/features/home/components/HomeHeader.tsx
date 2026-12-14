@@ -17,8 +17,8 @@ import {
   Modal,
   FlatList,
   Linking,
-  Alert,
 } from 'react-native';
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -105,7 +105,7 @@ export default function HomeHeader({
             nativeID="home-header-btn-district"
             accessible={true}
             accessibilityRole="button"
-            accessibilityLabel={`Khu vực hiện tại: ${selectedDistrict}. Chạm để đổi khu vực.`}
+            accessibilityLabel={`Khu vực hiện tại: ${selectedDistrict || 'Chọn khu vực'}. Chạm để đổi khu vực.`}
             hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
             style={({ pressed }) => [
               styles.districtSelector,
@@ -115,7 +115,7 @@ export default function HomeHeader({
           >
             <Ionicons name="location-sharp" size={13} color="#FFFFFF" style={{ marginRight: spacing.xs }} />
             <Text style={styles.districtText} numberOfLines={1}>
-              {selectedDistrict}
+              {selectedDistrict || 'Chọn khu vực'}
             </Text>
             <Ionicons name="chevron-down" size={13} color="#E0F2FE" style={{ marginLeft: spacing.xs }} />
           </Pressable>

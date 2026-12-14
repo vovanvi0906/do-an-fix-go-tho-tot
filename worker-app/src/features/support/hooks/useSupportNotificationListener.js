@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { Alert } from 'react-native';
+
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { usePathname, useRouter } from 'expo-router';
 import { socketService } from '../../../services/socket/socketService';
 import { SUPPORT_SOCKET_EVENT, TICKET_STATUS } from '../constants/statuses';

@@ -1,5 +1,6 @@
 import { useCallback, useRef, useState } from 'react';
-import { Alert } from 'react-native';
+
+import { AppAlert as Alert } from '../../../components/feedback/appAlert';
 import { useFocusEffect } from 'expo-router';
 import { socketService } from '../../../services/socket/socketService';
 import { supportService } from '../services/supportService';

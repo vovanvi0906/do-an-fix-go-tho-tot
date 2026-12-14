@@ -1,3 +1,5 @@
+import { randomUUID } from 'crypto';
+import { OrderTravelService } from './order-travel.service';
 // sizefile-exception: Legacy WebSocket gateway exceeds line limit; edits scoped strictly to emitCatalogUpdated.
 import { persistWorkerOfferNotifications } from '../worker-notifications/worker-offer-notifications';
 import { JwtService } from '@nestjs/jwt';
@@ -34,12 +36,14 @@ import { PrismaService } from '../../infrastructure/database/prisma.service';
   },
 })
 @Injectable()
-@Dependencies(RedisService, PrismaService)
+@Dependencies(RedisService, PrismaService, OrderTravelService)
 export class OrderGateway {
   @WebSocketServer()
   server;
 
-  constructor(redisService, prisma) {
+  constructor(redisService, prisma, travel) {
+    this.travel = travel;
+    this.instanceId = randomUUID();
     this.redisService = redisService;
     this.prisma = prisma;
     this.logger = new Logger(OrderGateway.name);
@@ -74,16 +78,20 @@ export class OrderGateway {
           try {
             const payload = JSON.parse(message);
             if (channel === 'worker:notifications:changed') {
-              if (typeof payload.workerId === 'string') this.server?.to(`worker:${payload.workerId}`).emit('worker-notifications:changed', { workerId: payload.workerId, profileChanged: payload.profileChanged === true });
+              if (typeof payload.workerId === 'string') this.server?.to(`worker:${payload.workerId}`).emit('worker-notifications:changed', { workerId: payload.workerId, profileChanged: payload.profileChanged === true,
+                  });
             } else if (channel === 'order:broadcast:new') {
               this.handleRedisNewOrder(payload);
             } else if (channel === 'order:broadcast:status') {
               this.emitStatusChanged(payload.orderId, payload.status);
             } else if (channel === 'order:broadcast:location') {
-              this.emitWorkerLocationUpdate(
+              if (payload.source !== this.instanceId)
+                this.emitWorkerLocationUpdate(
                 payload.orderId,
                 payload.lat,
                 payload.lng,
+                  payload.point || {},
+                  true,
               );
             }
           } catch (e) {
@@ -100,10 +108,13 @@ export class OrderGateway {
   }
 
   async authenticate(client) {
-    const token = String(client.handshake?.auth?.token || '').replace(/^Bearer /i, '');
-    const payload = new JwtService({ secret: process.env.JWT_SECRET || 'super-secret' }).verify(token);
+    const token = String(client.handshake?.auth?.token || '').replace(/^Bearer /i, '',
+    );
+    const payload = new JwtService({ secret: process.env.JWT_SECRET || 'super-secret',
+    }).verify(token);
     if (payload.type === 'refresh' || !payload.sub) throw new WsException('ACCESS_TOKEN_REQUIRED');
-    const actor = await this.prisma.user.findUnique({ where: { id: payload.sub }, include: { workerProfile: true } });
+    const actor = await this.prisma.user.findUnique({ where: { id: payload.sub }, include: { workerProfile: true },
+    });
     if (!actor || actor.status !== 'ACTIVE' || !['CUSTOMER', 'WORKER', 'ADMIN'].includes(actor.role)) throw new WsException('ACTIVE_ACCOUNT_REQUIRED');
     client.data = { ...client.data, actor, tokenExpiresAt: payload.exp * 1000 };
     return actor;
@@ -111,7 +122,8 @@ export class OrderGateway {
 
   async orderAccess(client, orderId) {
     const actor = await this.authenticate(client);
-    const order = await this.prisma.order.findUnique({ where: { id: orderId } });
+    const order = await this.prisma.order.findUnique({ where: { id: orderId },
+    });
     if (!order || !(actor.role === 'ADMIN' ||
       (actor.role === 'CUSTOMER' && order.customerId === actor.id) ||
       (actor.role === 'WORKER' && actor.workerProfile && order.workerId === actor.workerProfile.id))) {
@@ -143,7 +155,8 @@ export class OrderGateway {
       client.join('workers');
       this.trackWorkerConnect(workerId, client.id);
     }
-    client.authExpiryTimer = setTimeout(() => client.disconnect(true), Math.max(0, client.data.tokenExpiresAt - Date.now()));
+    client.authExpiryTimer = setTimeout(() => client.disconnect(true), Math.max(0, client.data.tokenExpiresAt - Date.now()),
+    );
     client.orderRooms = new Set();
   }
 
@@ -265,53 +278,18 @@ export class OrderGateway {
   @SubscribeMessage('worker:update_location')
   @Bind(ConnectedSocket(), MessageBody())
   async handleWorkerUpdateLocation(client, data) {
-    const { orderId, lat, lng } = data || {};
-    const { actor, order } = await this.orderAccess(client, orderId);
-    if (actor.role !== 'WORKER' || !['WORKER_EN_ROUTE', 'WORKER_ARRIVING'].includes(order.status)) throw new WsException('GPS_STAGE_NOT_ALLOWED');
-    const workerId = actor.workerProfile.id;
-
-    if (!orderId || lat === undefined || lng === undefined) {
-      return {
-        status: 'error',
-        message: 'Thiếu thông tin orderId, lat hoặc lng',
-      };
-    }
-
-    const parsedLat = parseFloat(lat);
-    const parsedLng = parseFloat(lng);
-
-    if (!Number.isFinite(parsedLat) || Math.abs(parsedLat) > 90 || !Number.isFinite(parsedLng) || Math.abs(parsedLng) > 180) {
-      return { status: 'error', message: 'Tọa độ GPS lat, lng không hợp lệ' };
-    }
-
-    // Áp dụng cơ chế Throttling: Tối đa 1 lần mỗi 3 giây (3000ms)
-    const throttleKey = `${client.id}:${orderId}`;
-    const now = Date.now();
-    const lastUpdateTime = this.throttleMap.get(throttleKey) || 0;
-    const elapsed = now - lastUpdateTime;
-
-    if (elapsed < 3000) {
-      return {
-        status: 'throttled',
-        message: 'Tần suất gửi vị trí quá nhanh. Tối đa 1 lần / 3 giây.',
-        retryAfterMs: 3000 - elapsed,
-      };
-    }
-
-    // Cập nhật timestamp gần nhất
-    this.throttleMap.set(throttleKey, now);
-
-    await this.prisma.workerProfile.update({ where: { id: workerId }, data: { currentLat: parsedLat, currentLng: parsedLng } });
-    this.emitWorkerLocationUpdate(orderId, parsedLat, parsedLng);
-    this.emitNearbyWorkersChanged({ workerId, isOnline: true, lat: parsedLat, lng: parsedLng });
+    const { actor } = await this.orderAccess(client, data?.orderId);
+    const result = await this.travel.record(actor.id, data.orderId, data);
+    if (result.accepted)
+      this.emitWorkerLocationUpdate(
+        data.orderId,
+        result.point.lat,
+        result.point.lng,
+        result.point,
+      );
 
     return {
-      status: 'ok',
-      orderId,
-      lat: parsedLat,
-      lng: parsedLng,
-      timestamp: new Date().toISOString(),
-    };
+      status: result.accepted ? 'ok' : 'ignored', ...result };
   }
 
   /**
@@ -352,8 +330,10 @@ export class OrderGateway {
       where: { id: workerId },
       data: { currentLat: parsedLat, currentLng: parsedLng },
     });
-    this.emitNearbyWorkersChanged({ workerId, isOnline: true, lat: parsedLat, lng: parsedLng });
-    return { status: 'ok', workerId, lat: parsedLat, lng: parsedLng, timestamp: new Date().toISOString() };
+    this.emitNearbyWorkersChanged({ workerId, isOnline: true, lat: parsedLat, lng: parsedLng,
+    });
+    return { status: 'ok', workerId, lat: parsedLat, lng: parsedLng, timestamp: new Date().toISOString(),
+    };
   }
 
   // ==========================================
@@ -370,7 +350,13 @@ export class OrderGateway {
       orderId,
       status,
       ...(updatedAt ? { updatedAt } : {}),
-      timestamp: new Date().toISOString(),
+      capturedAt: point.capturedAt
+        ? new Date(point.capturedAt).toISOString()
+        : null,
+      accuracy: point.accuracy ?? null,
+      timestamp: point.receivedAt
+        ? new Date(point.receivedAt).toISOString()
+        : new Date().toISOString(),
     };
 
     const roomName = `order:${orderId}`;
@@ -407,19 +393,41 @@ export class OrderGateway {
   /**
    * 2. Server -> Client: worker:location_update { orderId, lat, lng }
    */
-  emitWorkerLocationUpdate(orderId, lat, lng) {
+  emitWorkerLocationUpdate(orderId, lat, lng, point = {}, remote = false) {
     if (!orderId) return;
 
     const payload = {
       orderId,
       lat: parseFloat(lat),
       lng: parseFloat(lng),
-      timestamp: new Date().toISOString(),
+      capturedAt: point.capturedAt
+        ? new Date(point.capturedAt).toISOString()
+        : null,
+      accuracy: point.accuracy ?? null,
+      timestamp: point.receivedAt
+        ? new Date(point.receivedAt).toISOString()
+        : new Date().toISOString(),
     };
 
     const roomName = `order:${orderId}`;
     if (this.server) {
       this.server.to(roomName).emit('worker:location_update', payload);
+    }
+    if (!remote) {
+      const redis = this.redisService?.getClient?.();
+      if (redis)
+        void redis
+          .publish(
+            'order:broadcast:location',
+            JSON.stringify({
+              orderId,
+              lat,
+              lng,
+              point,
+              source: this.instanceId,
+            }),
+          )
+          .catch(() => {});
     }
   }
 
@@ -486,7 +494,13 @@ export class OrderGateway {
         avatarUrl: worker?.avatarUrl,
         rating: worker?.ratingAvg || worker?.rating || 5.0,
       },
-      timestamp: new Date().toISOString(),
+      capturedAt: point.capturedAt
+        ? new Date(point.capturedAt).toISOString()
+        : null,
+      accuracy: point.accuracy ?? null,
+      timestamp: point.receivedAt
+        ? new Date(point.receivedAt).toISOString()
+        : new Date().toISOString(),
     };
 
     const roomName = `order:${orderId}`;
@@ -550,7 +564,8 @@ export class OrderGateway {
   broadcastNewOrderToWorkers(workers, orderData, { notifyAdmins = true } = {}) {
     if (!workers || workers.length === 0) return;
     if (orderData?.id && this.prisma?.workerNotification) {
-      void persistWorkerOfferNotifications(this.prisma, workers, orderData).catch(() => this.logger.warn('Could not store new-order inbox offers'));
+      void persistWorkerOfferNotifications(this.prisma, workers, orderData,
+      ).catch(() => this.logger.warn('Could not store new-order inbox offers'));
     }
     this.logger.log(
       `📡 [Emit order.new] Bắn tín hiệu đơn ${orderData?.id} tới ${workers.length} thợ`,
@@ -568,7 +583,7 @@ export class OrderGateway {
 
       };
 
-      workers.forEach(worker => {
+      workers.forEach((worker) => {
         const workerId = worker.workerId || worker.id;
         if (workerId) this.server.to(`worker:${workerId}`).emit('order.new', payload);
       });

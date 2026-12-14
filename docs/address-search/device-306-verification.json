@@ -1,0 +1,8 @@
+{
+  "query": "306 Lê Đức Thọ, Gò Vấp, Hồ Chí Minh",
+  "provider": "device",
+  "status": "TIMEOUT",
+  "verified": false,
+  "results": [],
+  "reason": "The in-app probe did not complete within 30 seconds. No candidate coordinates were verified."
+}

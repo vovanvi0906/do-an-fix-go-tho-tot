@@ -28,7 +28,8 @@ import { Prisma } from '@prisma/client';
 import { expandOrderSearch } from './radius-expansion';
 import { getWorkerOffers } from './worker-offers';
 import { checkVoucher, payableAmount } from '../vouchers/voucher.domain';
-import { configuredCommissionRate, SYSTEM_SETTING_ORDER } from '../worker-wallet/commission-policy';
+import { configuredCommissionRate, SYSTEM_SETTING_ORDER,
+} from '../worker-wallet/commission-policy';
 
 /**
  * OrdersService
@@ -101,7 +102,8 @@ export class OrdersService {
    * Business Rule Fallback: Nếu confidence < 0.6 (ngưỡng cấu hình) thì fallback cho khách tự chọn category thủ công, không chặn luồng
    */
   async diagnose(userId, diagnoseDto) {
-    return catalogRead(() => resolveDiagnosis(this.prisma, this.fastApiAiClient, diagnoseDto));
+    return catalogRead(() => resolveDiagnosis(this.prisma, this.fastApiAiClient, diagnoseDto),
+    );
   }
 
   /**
@@ -143,13 +145,16 @@ export class OrdersService {
     if (serviceId) {
       service = await this.prisma.service.findFirst({
         where: { id: serviceId, isActive: true, category: { isActive: true },
-          OR: [{ targetId: null }, { target: { isActive: true, category: { isActive: true } } }] },
+          OR: [{ targetId: null }, { target: { isActive: true, category: { isActive: true } } },
+          ],
+        },
         include: { category: true, target: true },
       });
       if (!service || (categoryId && categoryId !== service.categoryId) ||
           (targetId && targetId !== service.targetId) ||
           (service.targetId && (!service.target?.isActive || service.target.categoryId !== service.categoryId))) {
-        throw new BadRequestException('Dịch vụ không khả dụng hoặc không thuộc danh mục đã chọn');
+        throw new BadRequestException('Dịch vụ không khả dụng hoặc không thuộc danh mục đã chọn',
+        );
       }
       category = service.category;
     } else if (targetId) {
@@ -160,20 +165,24 @@ export class OrdersService {
       });
     }
     if (!category) {
-      throw new BadRequestException('Vui lòng chọn danh mục hoặc dịch vụ hợp lệ');
+      throw new BadRequestException('Vui lòng chọn danh mục hoặc dịch vụ hợp lệ',
+      );
     }
     // Giá tham khảo lấy từ catalog server, không tin giá do client gửi.
-    const finalEstimatedPrice = Number(service?.basePrice ?? category.basePrice);
+    const finalEstimatedPrice = Number(service?.basePrice ?? category.basePrice,
+    );
 
     // 2. Dùng Prisma $transaction tạo đơn và ghi log trạng thái ban đầu SEARCHING_WORKER
     const order = await this.prisma.$transaction(async (tx) => {
-      const policy = await tx.systemSetting.findFirst({ orderBy: SYSTEM_SETTING_ORDER });
+      const policy = await tx.systemSetting.findFirst({ orderBy: SYSTEM_SETTING_ORDER,
+      });
       const commissionPercent = configuredCommissionRate(policy);
       let promotion = null;
       if (createOrderDto.voucherCode?.trim()) {
         // Customer first, then voucher: protects first-order eligibility across concurrent bookings.
         await tx.$queryRaw`SELECT id FROM users WHERE id = ${userId} FOR UPDATE`;
-        promotion = await checkVoucher(tx, createOrderDto.voucherCode, userId, finalEstimatedPrice, category.id, true);
+        promotion = await checkVoucher(tx, createOrderDto.voucherCode, userId, finalEstimatedPrice, category.id, true,
+        );
       }
       const newOrder = await tx.order.create({
         data: {
@@ -206,8 +215,11 @@ export class OrdersService {
 
       if (promotion) {
         await tx.voucherRedemption.create({ data: { voucherId: promotion.voucher.id, orderId: newOrder.id,
-          customerId: userId, discountAmount: promotion.discountAmount } });
-        await tx.voucher.update({ where: { id: promotion.voucher.id }, data: { usedCount: { increment: 1 } } });
+          customerId: userId, discountAmount: promotion.discountAmount,
+          },
+        });
+        await tx.voucher.update({ where: { id: promotion.voucher.id }, data: { usedCount: { increment: 1 } },
+        });
       }
 
       await tx.orderStatusHistory.create({
@@ -346,7 +358,8 @@ export class OrdersService {
       if ((from && !Number.isFinite(from.getTime())) || (to && !Number.isFinite(to.getTime())) || (from && to && from > to)) {
         throw new BadRequestException('Khoảng ngày không hợp lệ');
       }
-      where.createdAt = { ...(from ? { gte: from } : {}), ...(to ? { lt: to } : {}) };
+      where.createdAt = { ...(from ? { gte: from } : {}), ...(to ? { lt: to } : {}),
+      };
     }
 
     if (userRole === 'CUSTOMER') {
@@ -405,8 +418,10 @@ export class OrdersService {
   /**
    * 5. PATCH /orders/:id/cancel: Khách huỷ đơn kèm tính phí phạt nếu huỷ sau khi đã MATCHED
    */
-  async cancelOrder(orderId, userId, userRole, reason = 'Hủy theo yêu cầu', expectedCancellationFee) {
-    return this.orderWorkflowService.transition(orderId, userId, 'CANCELLED', { reason, chargeCancellationFee: true, expectedCancellationFee });
+  async cancelOrder(orderId, userId, userRole, reason = 'Hủy theo yêu cầu', expectedCancellationFee,
+  ) {
+    return this.orderWorkflowService.transition(orderId, userId, 'CANCELLED', { reason, chargeCancellationFee: true, expectedCancellationFee,
+    });
   }
 
   // minRadiusKm > 0 restricts to the ring (minRadiusKm, radiusKm] so a radius expansion only
@@ -508,10 +523,12 @@ export class OrdersService {
    * - Business Rule 2: Chống Race Condition tranh chấp nhận đơn bằng transaction SELECT ... FOR UPDATE
    */
   async acceptOrder(orderId, workerUserId) {
-    const result = await this.orderWorkflowService.transition(orderId, workerUserId, 'MATCHED');
+    const result = await this.orderWorkflowService.transition(orderId, workerUserId, 'MATCHED',
+    );
     if (result.changed) {
       try {
-        const worker = await this.prisma.workerProfile.findUnique({ where: { userId: workerUserId } });
+        const worker = await this.prisma.workerProfile.findUnique({ where: { userId: workerUserId },
+        });
         this.ordersGateway.emitOrderMatched(orderId, worker);
       }
       catch (error) { console.warn('Order matched broadcast failed:', error.message); }
@@ -520,8 +537,10 @@ export class OrdersService {
   }
 
   async verifyFace(orderId, workerUserId, faceVerifyDto) {
-    const access = await this.orderWorkflowService.access(orderId, workerUserId, ['WORKER']);
-    if (!['MATCHED', 'ASSIGNED', 'WORKER_EN_ROUTE', 'WORKER_ARRIVING', 'ARRIVED', 'IN_PROGRESS'].includes(access.order.status)) throw new ConflictException('FACE_STAGE_NOT_ALLOWED');
+    const access = await this.orderWorkflowService.access(orderId, workerUserId, ['WORKER'],
+    );
+    if (!['MATCHED', 'ASSIGNED', 'WORKER_EN_ROUTE', 'WORKER_ARRIVING', 'ARRIVED', 'IN_PROGRESS',
+      ].includes(access.order.status)) throw new ConflictException('FACE_STAGE_NOT_ALLOWED');
     const { photoUrl } = faceVerifyDto;
     if (!photoUrl) throw new BadRequestException('SELFIE_REQUIRED');
     const worker = await this.prisma.workerProfile.findUnique({
@@ -530,7 +549,8 @@ export class OrdersService {
     if (!worker) throw new BadRequestException('WORKER_NOT_FOUND');
     const reference = worker.faceProfile?.facePhotoUrl;
     if (!reference) throw new BadRequestException('REFERENCE_MISSING');
-    const result = await this.fastApiAiClient.verifyFace(worker.id, photoUrl, reference);
+    const result = await this.fastApiAiClient.verifyFace(worker.id, photoUrl, reference,
+    );
     if (!validFaceResult(result) || result.status !== 'MATCH') {
       throw new BadRequestException('FACE_NOT_VERIFIED');
     }
@@ -542,7 +562,8 @@ export class OrdersService {
    * 9. PATCH /orders/:id/status: Cập nhật trạng thái tiến độ (EN_ROUTE, IN_PROGRESS, AWAITING_ACCEPTANCE)
    */
   async updateStatus(orderId, workerUserId, dto) {
-    return this.orderWorkflowService.transition(orderId, workerUserId, dto.status, { note: dto.note });
+    return this.orderWorkflowService.transition(orderId, workerUserId, dto.status, { note: dto.note, travelMode: dto.travelMode },
+    );
   }
 
   async uploadImage(orderId, uploadDto, userId) {
@@ -552,14 +573,18 @@ export class OrdersService {
       await this.beforeMedia.verify(uploadDto.url, context);
       const image = await this.beforeMedia.authorize(userId, orderId, async (tx, fresh) => {
         if (this.beforeMedia.prefix(fresh) !== this.beforeMedia.prefix(context)) throw new BadRequestException('BEFORE_MEDIA_NOT_VERIFIED');
-        const existing = await tx.orderImage.findFirst({ where: { orderId, type: 'BEFORE', url: uploadDto.url } });
+        const existing = await tx.orderImage.findFirst({ where: { orderId, type: 'BEFORE', url: uploadDto.url },
+          });
         if (existing) return existing;
         return tx.orderImage.create({ data: { orderId, type: 'BEFORE', url: uploadDto.url,
-          imageUrl: uploadDto.url, imageType: 'BEFORE', uploadedAt: await this.beforeMedia.core.now(tx) } });
-      });
+          imageUrl: uploadDto.url, imageType: 'BEFORE', uploadedAt: await this.beforeMedia.core.now(tx),
+            },
+          });
+      },
+      );
       return { success: true, image };
     }
-    const image = await this.prisma.$transaction(async tx => {
+    const image = await this.prisma.$transaction(async (tx) => {
       await tx.$queryRaw`SELECT id FROM orders WHERE id = ${orderId} FOR UPDATE`;
       const actor = await this.orderWorkflowService.actor(tx, userId);
       const order = await tx.order.findUnique({ where: { id: orderId } });
@@ -570,10 +595,13 @@ export class OrdersService {
         : actor.role === 'CUSTOMER' && uploadDto.type === 'ISSUE' && ['CREATED', 'SEARCHING', 'SEARCHING_WORKER'].includes(order.status);
       if (!permitted) throw new ForbiddenException('PHOTO_ACTION_NOT_ALLOWED');
       if (!/^https?:\/\//i.test(uploadDto.url)) throw new BadRequestException('INVALID_PHOTO_URL');
-      const existing = await tx.orderImage.findFirst({ where: { orderId, type: uploadDto.type, url: uploadDto.url } });
+      const existing = await tx.orderImage.findFirst({ where: { orderId, type: uploadDto.type, url: uploadDto.url },
+      });
       if (existing) return existing;
       return tx.orderImage.create({ data: { orderId, type: uploadDto.type, url: uploadDto.url,
-        imageUrl: uploadDto.url, imageType: uploadDto.type, uploadedAt: new Date() } });
+        imageUrl: uploadDto.url, imageType: uploadDto.type, uploadedAt: new Date(),
+        },
+      });
     });
     return { success: true, image };
   }
@@ -583,7 +611,8 @@ export class OrdersService {
    */
   async verifyCompletion(orderId, userId) {
     const access = await this.orderWorkflowService.access(orderId, userId);
-    if (!['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION', 'AWAITING_PAYMENT', 'COMPLETED', 'PAID', 'DISPUTED'].includes(access.order.status)) throw new ConflictException('ACCEPTANCE_STAGE_REQUIRED');
+    if (!['AWAITING_ACCEPTANCE', 'AWAITING_CONFIRMATION', 'AWAITING_PAYMENT', 'COMPLETED', 'PAID', 'DISPUTED',
+      ].includes(access.order.status)) throw new ConflictException('ACCEPTANCE_STAGE_REQUIRED');
     const images = await this.prisma.orderImage.findMany({
       where: { orderId },
       orderBy: { uploadedAt: 'desc' },
@@ -646,11 +675,13 @@ export class OrdersService {
 
   async disputeOrder(orderId, userId, dto) {
     if (typeof dto.reason !== 'string' || !dto.reason.trim()) throw new BadRequestException('DISPUTE_REASON_REQUIRED');
-    return this.orderWorkflowService.transition(orderId, userId, 'DISPUTED', { reason: dto.reason, evidenceImages: dto.evidenceImages || [] });
+    return this.orderWorkflowService.transition(orderId, userId, 'DISPUTED', { reason: dto.reason, evidenceImages: dto.evidenceImages || [],
+    });
   }
 
   async processPayment(orderId, userId, method) {
-    return this.orderWorkflowService.transition(orderId, userId, 'COMPLETED', method ? { directPayment: method } : {});
+    return this.orderWorkflowService.transition(orderId, userId, 'COMPLETED', method ? { directPayment: method } : {},
+    );
   }
 
   async reviewOrder(orderId, customerUserId, reviewDto) {
@@ -757,7 +788,9 @@ export class OrdersService {
         { note: { startsWith: '[YÊU CẦU ĐIỀU CHỈNH GIÁ]' } },
         { note: { startsWith: '[ĐÃ DUYỆT ĐIỀU CHỈNH GIÁ]' } },
         { note: { startsWith: '[TỪ CHỐI ĐIỀU CHỈNH GIÁ]' } },
-      ] }, orderBy: { createdAt: 'desc' } });
+      ],
+          }, orderBy: { createdAt: 'desc' },
+        });
       if (!pending?.note.startsWith('[YÊU CẦU')) throw new ConflictException('NO_PENDING_QUOTE');
 
       if (userRole !== 'ADMIN' && order.customerId !== userId) {
@@ -767,23 +800,28 @@ export class OrdersService {
       }
 
       if (action === 'ACCEPT') {
-        const recordedAmount = pending.note.match(/phát sinh thêm ([\d.]+) đ/);
-        const additionalPrice = Number(recordedAmount?.[1]?.replace(/\./g, ''));
+        const recordedAmount = pending.note.match(/phát sinh thêm ([\d.]+) đ/,
+          );
+        const additionalPrice = Number(recordedAmount?.[1]?.replace(/\./g, ''),
+          );
         if (!Number.isFinite(additionalPrice) || additionalPrice <= 0 || (adjustPriceDto.additionalPrice != null && Number(adjustPriceDto.additionalPrice) !== additionalPrice)) throw new BadRequestException('QUOTE_AMOUNT_MISMATCH');
         const currentPrice = Number(
           order.finalPrice || order.estimatedPrice || 150000,
         );
         const newFinalPrice = currentPrice + additionalPrice;
-        const wallet = await lockedTx.workerWallet.findUnique({ where: { workerId: order.workerId } });
+        const wallet = await lockedTx.workerWallet.findUnique({ where: { workerId: order.workerId },
+          });
         if (Number(wallet?.balance || 0) < orderAmounts({ ...order, finalPrice: newFinalPrice }).fee)
-          throw new BadRequestException('Thợ cần nạp thêm ví để đủ phí FixGo của báo giá mới.');
+          throw new BadRequestException('Thợ cần nạp thêm ví để đủ phí FixGo của báo giá mới.',
+            );
 
         const updatedOrder = await (async (tx) => {
           const updated = await tx.order.update({
             where: { id: orderId },
             data: {
               finalPrice: newFinalPrice,
-              totalPrice: payableAmount({ ...order, finalPrice: newFinalPrice }),
+              totalPrice: payableAmount({ ...order, finalPrice: newFinalPrice,
+                }),
             },
           });
 
@@ -888,7 +926,8 @@ export class OrdersService {
   async scheduleOrder(orderId, userId, scheduledAt) {
     const date = new Date(scheduledAt);
     if (!Number.isFinite(date.getTime()) || date.getTime() <= Date.now()) throw new BadRequestException('INVALID_SCHEDULE');
-    return this.orderWorkflowService.transition(orderId, userId, 'SEARCHING_WORKER', { schedule: date });
+    return this.orderWorkflowService.transition(orderId, userId, 'SEARCHING_WORKER', { schedule: date },
+    );
   }
 
   async getCurrentWorkerOrder(userId) {

@@ -273,31 +273,31 @@ model WorkerServiceAudit {
 }
 
 model Order {
-  id                    String               @id @default(uuid())
+  id                    String                @id @default(uuid())
   customerId            String
   workerId              String?
   categoryId            String
-  status                OrderStatus          @default(PENDING_AI)
+  status                OrderStatus           @default(PENDING_AI)
   addressText           String
   lat                   Float
   lng                   Float
   note                  String?
   aiSuggestedCategoryId String?
   aiConfidence          Float?
-  estimatedPrice        Decimal              @db.Decimal(12, 2)
-  finalPrice            Decimal?             @db.Decimal(12, 2)
+  estimatedPrice        Decimal               @db.Decimal(12, 2)
+  finalPrice            Decimal?              @db.Decimal(12, 2)
   voucherCode           String?
-  voucherDiscount       Decimal              @default(0) @db.Decimal(12, 2)
+  voucherDiscount       Decimal               @default(0) @db.Decimal(12, 2)
   voucherRedemption     VoucherRedemption?
-  commissionPercent     Float                @default(15.0)
+  commissionPercent     Float                 @default(15.0)
   scheduledAt           DateTime?
-  createdAt             DateTime             @default(now())
-  updatedAt             DateTime             @updatedAt
+  createdAt             DateTime              @default(now())
+  updatedAt             DateTime              @updatedAt
   pickupAddress         String?
   pickupLat             Float?
   pickupLng             Float?
-  totalPrice            Decimal?             @db.Decimal(12, 2)
-  commissionRate        Float?               @default(0.15)
+  totalPrice            Decimal?              @db.Decimal(12, 2)
+  commissionRate        Float?                @default(0.15)
   serviceId             String?
   customerProfileId     String?
   addressId             String?
@@ -312,17 +312,19 @@ model Order {
   faceVerifications     FaceVerification[]
   images                OrderImage[]
   statusHistory         OrderStatusHistory[]
-  address               Address?             @relation(fields: [addressId], references: [id])
-  aiSuggestedCategory   ServiceCategory?     @relation("AISuggestedCategoryOrders", fields: [aiSuggestedCategoryId], references: [id])
-  category              ServiceCategory      @relation("CategoryOrders", fields: [categoryId], references: [id])
-  customer              User                 @relation("CustomerOrders", fields: [customerId], references: [id])
-  customerProfile       CustomerProfile?     @relation("CustomerProfileOrders", fields: [customerProfileId], references: [id])
-  service               Service?             @relation(fields: [serviceId], references: [id])
-  worker                WorkerProfile?       @relation("WorkerOrders", fields: [workerId], references: [id])
+  address               Address?              @relation(fields: [addressId], references: [id])
+  aiSuggestedCategory   ServiceCategory?      @relation("AISuggestedCategoryOrders", fields: [aiSuggestedCategoryId], references: [id])
+  category              ServiceCategory       @relation("CategoryOrders", fields: [categoryId], references: [id])
+  customer              User                  @relation("CustomerOrders", fields: [customerId], references: [id])
+  customerProfile       CustomerProfile?      @relation("CustomerProfileOrders", fields: [customerProfileId], references: [id])
+  service               Service?              @relation(fields: [serviceId], references: [id])
+  worker                WorkerProfile?        @relation("WorkerOrders", fields: [workerId], references: [id])
   payment               Payment?
   review                Review?
   walletTransactions    WalletTransaction[]
   supportTickets        SupportTicket[]
+  travelMode            String                @default("MOTORCYCLE")
+  travelLocations       OrderTravelLocation[]
 
   @@index([status])
   @@index([workerId])
@@ -1240,4 +1242,21 @@ model AdminNotificationRead {
   @@id([adminId, notificationId])
   @@index([notificationId])
   @@map("admin_notification_reads")
+}
+
+// Only locations captured while the assigned worker is travelling to this order.
+model OrderTravelLocation {
+  id         String   @id @default(uuid())
+  orderId    String
+  workerId   String
+  lat        Float
+  lng        Float
+  accuracy   Float
+  capturedAt DateTime
+  receivedAt DateTime @default(now())
+  order      Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@unique([orderId, capturedAt])
+  @@index([orderId, workerId, capturedAt])
+  @@map("order_travel_locations")
 }

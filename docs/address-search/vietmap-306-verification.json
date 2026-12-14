@@ -1,0 +1,7 @@
+{
+  "query": "306 Lê Đức Thọ, Gò Vấp, Hồ Chí Minh",
+  "provider": "vietmap",
+  "status": "NOT_CONFIGURED",
+  "verified": false,
+  "reason": "VIETMAP_API_KEY is required for live verification."
+}
