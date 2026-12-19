@@ -154,6 +154,7 @@ export default function SearchingScreen({ navigation, onNext, onCancel }) {
 
     // Lắng nghe sự kiện không tìm thấy thợ sau khi mở rộng bán kính
     const handleNoWorkerFound = (data) => {
+      if (data?.orderId !== orderId) return;
       console.log('⚠️ [SearchingScreen] Nhận sự kiện order:no_worker_found:', data);
       setIsTimeoutModalVisible(true);
     };
@@ -170,12 +171,13 @@ export default function SearchingScreen({ navigation, onNext, onCancel }) {
     };
   }, [orderId]);
 
-  // Kích hoạt dialog timeout sau 90 giây nếu vẫn chưa tìm thấy thợ
+  // Valid until the appointment, or 24 hours from creation for an instant order.
   useEffect(() => {
-    if (secondsElapsed >= 90 && !matchedWorkerInfo && !isTimeoutModalVisible) {
+    const deadline = currentOrder?.scheduledAt ? Date.parse(currentOrder.scheduledAt) : Date.parse(currentOrder?.createdAt) + 86400000;
+    if (Date.now() >= deadline && !matchedWorkerInfo && !isTimeoutModalVisible) {
       setIsTimeoutModalVisible(true);
     }
-  }, [secondsElapsed, matchedWorkerInfo]);
+  }, [secondsElapsed, matchedWorkerInfo, currentOrder]);
 
   // 3. Polling dự phòng: Check chi tiết đơn mỗi 5 giây phòng trường hợp rớt socket
   const { data: polledOrder } = useQuery({
@@ -186,6 +188,7 @@ export default function SearchingScreen({ navigation, onNext, onCancel }) {
   });
 
   useEffect(() => {
+    if (polledOrder?.status === 'CANCELLED' && polledOrder.cancellationReason?.startsWith('Hết thời hạn tìm thợ')) setIsTimeoutModalVisible(true);
     if (polledOrder && polledOrder.status && polledOrder.status !== 'SEARCHING_WORKER') {
       if (polledOrder.worker) {
         setMatchedWorker(polledOrder.worker);

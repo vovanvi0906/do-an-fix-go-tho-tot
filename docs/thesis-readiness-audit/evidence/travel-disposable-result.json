@@ -1,0 +1,7 @@
+{
+  "command": "node scripts/test-travel-disposable.cjs",
+  "cwd": "server",
+  "exit_code": 0,
+  "duration_seconds": 3.05,
+  "isolation": "new unique fixgo_travel_qa_* database, removed in finally; no application database rows changed"
+}

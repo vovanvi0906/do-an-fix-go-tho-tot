@@ -27,6 +27,7 @@ import { eligibleServiceSql } from '../worker-services/domain/eligibility';
 import { Prisma } from '@prisma/client';
 import { expandOrderSearch } from './radius-expansion';
 import { getWorkerOffers } from './worker-offers';
+import { orderMatchingDeadline } from './worker-offer-window';
 import { checkVoucher, payableAmount } from '../vouchers/voucher.domain';
 import { configuredCommissionRate, SYSTEM_SETTING_ORDER,
 } from '../worker-wallet/commission-policy';
@@ -131,6 +132,9 @@ export class OrdersService {
       scheduledAt,
       imageUrl,
     } = createOrderDto;
+    if (scheduledAt && (!Number.isFinite(Date.parse(scheduledAt)) || Date.parse(scheduledAt) <= Date.now())) {
+      throw new BadRequestException('Giờ hẹn phải ở trong tương lai');
+    }
 
     const finalLat = parseFloat(lat || pickupLat);
     const finalLng = parseFloat(lng || pickupLng);
@@ -246,6 +250,7 @@ export class OrdersService {
     });
 
     // 3. Lên lịch BullMQ delayed job 3 phút: Nếu chưa có thợ nhận -> tự động mở rộng +2km
+    await this.orderQueueService.scheduleMatchingExpiry?.(order);
     await this.orderQueueService.scheduleRadiusExpansion(
       order.id,
       1,
@@ -269,6 +274,7 @@ export class OrdersService {
     return {
       ...order,
       nearbyWorkersCount: nearbyWorkers.length,
+      matchingExpiresAt: new Date(orderMatchingDeadline(order)).toISOString(),
       message: `Tạo đơn thành công! Đang quét thợ trong bán kính 5km (${nearbyWorkers.length} thợ online)`,
     };
   }
@@ -307,7 +313,7 @@ export class OrdersService {
       throw new NotFoundException('Không tìm thấy đơn hàng');
     }
 
-    const detail = { ...order, cancellation: cancellationPolicy(order) };
+    const detail = { ...order, cancellation: cancellationPolicy(order), matchingExpiresAt: new Date(orderMatchingDeadline(order)).toISOString() };
 
     // Kiểm tra quyền truy cập nghiêm ngặt
     if (userRole === 'ADMIN') {
@@ -926,8 +932,10 @@ export class OrdersService {
   async scheduleOrder(orderId, userId, scheduledAt) {
     const date = new Date(scheduledAt);
     if (!Number.isFinite(date.getTime()) || date.getTime() <= Date.now()) throw new BadRequestException('INVALID_SCHEDULE');
-    return this.orderWorkflowService.transition(orderId, userId, 'SEARCHING_WORKER', { schedule: date },
-    );
+    const result = await this.orderWorkflowService.transition(orderId, userId, 'SEARCHING_WORKER', { schedule: date });
+    const order = result.order || result;
+    await this.orderQueueService.scheduleMatchingExpiry?.(order);
+    return result;
   }
 
   async getCurrentWorkerOrder(userId) {

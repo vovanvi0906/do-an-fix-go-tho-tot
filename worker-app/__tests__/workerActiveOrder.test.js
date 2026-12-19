@@ -6,8 +6,8 @@ import { render, waitFor, act, fireEvent } from '@testing-library/react-native';
 import WorkerDashboardScreen from '../app/(worker)/(tabs)/index';
 import { orderService } from '../src/services/api/orderService';
 import { socketService } from '../src/services/socket/socketService';
-// Idle card copy changed in 1143934 ("Không có công việc đang thực hiện." → online/offline idle text).
-const IDLE = /^(Đang chờ công việc mới|Đang ngoại tuyến)$/;
+import { startBackgroundAvailability, stopBackgroundAvailability } from '../src/features/availability/backgroundAvailability';
+const IDLE = /^(Đang tìm công việc phù hợp|Công việc tiếp theo đang chờ)$/;
 const mockPush = jest.fn();
 jest.mock('expo-router', () => ({
   useRouter: () => ({ push: mockPush }),
@@ -15,8 +15,12 @@ jest.mock('expo-router', () => ({
 }));
 jest.mock('@expo/vector-icons', () => ({ Ionicons: 'Ionicons' }));
 jest.mock('../src/features/availability/backgroundAvailability', () => ({ prepareBackgroundAvailability: jest.fn(async () => {}), startBackgroundAvailability: jest.fn(async () => true), stopBackgroundAvailability: jest.fn(async () => {}) }));
-jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(), getLastKnownPositionAsync: jest.fn(async () => null), getCurrentPositionAsync: jest.fn(), Accuracy: { High: 1, Balanced: 2 } }));
+jest.mock('expo-location', () => ({ requestForegroundPermissionsAsync: jest.fn(), hasServicesEnabledAsync: jest.fn(async () => true), getLastKnownPositionAsync: jest.fn(async () => null), getCurrentPositionAsync: jest.fn(), Accuracy: { High: 1, Balanced: 2 } }));
 jest.mock('expo-image-picker', () => ({}));
+jest.mock('../src/features/face-verification/hooks/useWorkerFaceStatus', () => ({
+  useWorkerFaceStatus: () => ({ status: null, loading: false, error: '', reload: mockReloadFaceStatus }),
+}));
+const mockReloadFaceStatus = jest.fn();
 jest.mock('../src/features/auth', () => ({ useAuth: () => ({ user: { id: 'worker-1' } }) }));
 jest.mock('../src/services/api/apiClient', () => ({ apiClient: { get: jest.fn(), patch: jest.fn() } }));
 jest.mock('../src/services/api/orderService', () => ({ orderService: { getCurrentWorkerOrder: jest.fn(), acceptOrder: jest.fn() } }));
@@ -56,7 +60,7 @@ it('shows loading then recoverable error without an active card', async () => {
 });
 
 afterEach(() => jest.restoreAllMocks());
-it('online waits for backend ACK and never flips after permission denial', async () => {
+it('restores the switch after permission denial without sending a status request', async () => {
   orderService.getCurrentWorkerOrder.mockResolvedValue(null);
   // Isolate availability permission behavior; actual face gate is covered below.
   Location.requestForegroundPermissionsAsync.mockResolvedValueOnce({ status: 'denied' });
@@ -66,8 +70,49 @@ it('online waits for backend ACK and never flips after permission denial', async
   fireEvent(ui.getByRole('switch'), 'valueChange', true);
   await waitFor(() => expect(alert).toHaveBeenCalled());
   expect(apiClient.patch).not.toHaveBeenCalled();
-  expect(ui.queryByText('ĐANG BẬT NHẬN ĐƠN')).toBeNull();
+  expect(ui.queryByText('Đang nhận đơn')).toBeNull();
   alert.mockRestore();
+});
+
+it.each([true, false])('immediately switches to %s without a spinner, then restores on network failure', async online => {
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  apiClient.get.mockResolvedValue({ ...eligible, isOnline: !online });
+  let rejectStatus;
+  apiClient.patch.mockImplementationOnce(() => new Promise((_resolve, reject) => { rejectStatus = reject; }));
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+  const ui = render(<WorkerDashboardScreen />);
+  await waitFor(() => expect(ui.getByRole('switch').props.value).toBe(!online));
+  await waitFor(() => expect(ui.getByRole('switch').props.disabled).toBe(false));
+  const reads = apiClient.get.mock.calls.filter(([url]) => url === '/workers/me').length;
+  fireEvent(ui.getByRole('switch'), 'valueChange', online);
+  expect(ui.getByRole('switch').props.value).toBe(online);
+  expect(ui.queryByLabelText('Đang cập nhật trạng thái nhận đơn')).toBeNull();
+  expect(ui.getByText(online ? 'Đang bật nhận đơn…' : 'Đang tắt nhận đơn…')).toBeTruthy();
+  await waitFor(() => expect(rejectStatus).toBeDefined());
+  expect(apiClient.get.mock.calls.filter(([url]) => url === '/workers/me')).toHaveLength(reads);
+  expect(startBackgroundAvailability).not.toHaveBeenCalled();
+  expect(stopBackgroundAvailability).not.toHaveBeenCalled();
+  const handler = socketService.on.mock.calls.filter(([event]) => event === 'order.new').slice(-1)[0][1];
+  act(() => handler({ orderId: 'pending-offer', service: { name: 'Đơn khi chưa xác nhận' } }));
+  expect(ui.queryByText('Đơn khi chưa xác nhận')).toBeNull();
+  await act(async () => rejectStatus(new Error('Mất kết nối')));
+  expect(ui.getByRole('switch').props.value).toBe(!online);
+  expect(ui.getByRole('switch').props.disabled).toBe(false);
+  expect(alert).toHaveBeenCalledWith('Chưa cập nhật trạng thái', 'Mất kết nối');
+});
+
+it('restores offline when starting background availability fails after an online ACK', async () => {
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  apiClient.patch.mockImplementation(async (_url, body) => ({ isOnline: body.isOnline }));
+  startBackgroundAvailability.mockRejectedValueOnce(new Error('Không khởi động được vị trí nền'));
+  jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+  const ui = render(<WorkerDashboardScreen />);
+  await waitFor(() => expect(ui.getByRole('switch').props.disabled).toBe(false));
+  fireEvent(ui.getByRole('switch'), 'valueChange', true);
+  expect(ui.getByRole('switch').props.value).toBe(true);
+  await waitFor(() => expect(ui.getByRole('switch').props.disabled).toBe(false));
+  expect(ui.getByRole('switch').props.value).toBe(false);
+  expect(apiClient.patch).toHaveBeenLastCalledWith('/workers/status', { isOnline: false });
 });
 it('requires a matching availability ACK', async () => {
   orderService.getCurrentWorkerOrder.mockResolvedValue(null);
@@ -78,7 +123,7 @@ it('requires a matching availability ACK', async () => {
   fireEvent(ui.getByRole('switch'), 'valueChange', true);
   await waitFor(() => expect(apiClient.patch).toHaveBeenCalledWith('/workers/status', { isOnline: true, lat: 10, lng: 106 }));
   await waitFor(() => expect(alert).toHaveBeenCalled());
-  expect(ui.queryByText('ĐANG BẬT NHẬN ĐƠN')).toBeNull();
+  expect(ui.queryByText('Đang nhận đơn')).toBeNull();
   alert.mockRestore();
 });
 
@@ -91,7 +136,7 @@ it('AC-03 goes online without Daily proof and without starting any face session'
   const ui = render(<WorkerDashboardScreen />);
   await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
   fireEvent(ui.getByRole('switch'), 'valueChange', true);
-  await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('Đang nhận đơn')).toBeTruthy());
   expect(apiClient.get).not.toHaveBeenCalledWith('/workers/me/face/status');
   expect(apiClient.patch).toHaveBeenCalledWith('/workers/status', { isOnline: true, lat: 10, lng: 106 });
 });
@@ -101,11 +146,11 @@ it('keeps online UI while a reconnect refresh is still loading', async () => {
   orderService.getCurrentWorkerOrder.mockResolvedValue(null);
   apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });
   const ui = render(<WorkerDashboardScreen />);
-  await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('Đang nhận đơn')).toBeTruthy());
   apiClient.get.mockImplementation(() => new Promise(() => {}));
   const reconnects = socketService.on.mock.calls.filter(([event]) => event === 'connect').map(([, handler]) => handler);
   act(() => { reconnects.forEach(handler => { void handler(); }); });
-  expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy();
+  expect(ui.getByText('Đang nhận đơn')).toBeTruthy();
 });
 
 it('can toggle online, offline, then online again without duplicate status requests', async () => {
@@ -127,12 +172,60 @@ it('can toggle online, offline, then online again without duplicate status reque
   expect(apiClient.patch).toHaveBeenCalledTimes(3);
 });
 
+it.each(['MATCHED', 'WORKER_EN_ROUTE', 'ARRIVED', 'IN_PROGRESS', 'AWAITING_PAYMENT'])(
+  'can turn availability off and back on with an active %s job without receiving another offer',
+  async status => {
+    apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });
+    orderService.getCurrentWorkerOrder.mockResolvedValue({
+      id: 'current-job', status, service: { name: 'Công việc hiện tại' },
+    });
+    apiClient.patch.mockImplementation(async (_url, body) => {
+      apiClient.get.mockResolvedValue({ ...eligible, isOnline: body.isOnline });
+      return { isOnline: body.isOnline };
+    });
+    const ui = render(<WorkerDashboardScreen />);
+    await waitFor(() => {
+      expect(ui.getByText('Công việc hiện tại')).toBeTruthy();
+      expect(ui.getByRole('switch').props.value).toBe(true);
+    });
+    for (const online of [false, true]) {
+      fireEvent(ui.getByRole('switch'), 'valueChange', online);
+      await waitFor(() => {
+        expect(ui.getByRole('switch').props.value).toBe(online);
+        expect(ui.getByRole('switch').props.disabled).toBe(false);
+      });
+    }
+    expect(apiClient.patch.mock.calls).toEqual([
+      ['/workers/status', { isOnline: false }],
+      ['/workers/status', { isOnline: true, lat: 10, lng: 106 }],
+    ]);
+    const handler = socketService.on.mock.calls.filter(([event]) => event === 'order.new').slice(-1)[0][1];
+    act(() => handler({ orderId: 'another-job', service: { name: 'Đơn khác' } }));
+    expect(ui.queryByText('Đơn khác')).toBeNull();
+    expect(apiClient.get).not.toHaveBeenCalledWith('/orders/worker/offers');
+    expect(ui.getByText('Công việc hiện tại')).toBeTruthy();
+    expect(orderService.acceptOrder).not.toHaveBeenCalled();
+  },
+);
+
 async function showIncomingOffer(ui) {
-  await waitFor(() => expect(ui.getByText('ĐANG BẬT NHẬN ĐƠN')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('Đang nhận đơn')).toBeTruthy());
   await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
   const handler = socketService.on.mock.calls.filter(([event]) => event === 'order.new').slice(-1)[0][1];
-  act(() => handler({ orderId: 'accepted-order-1', service: { name: 'Dịch vụ mới' } }));
+  act(() => handler({ orderId: 'accepted-order-1', createdAt: new Date().toISOString(), service: { name: 'Dịch vụ mới' } }));
 }
+
+it('does not show a new-order popup for a stale socket event', async () => {
+  apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });
+  orderService.getCurrentWorkerOrder.mockResolvedValue(null);
+  const ui = render(<WorkerDashboardScreen />);
+  await waitFor(() => expect(ui.getByText('Đang nhận đơn')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(IDLE)).toBeTruthy());
+  const handler = socketService.on.mock.calls.filter(([event]) => event === 'order.new').slice(-1)[0][1];
+  act(() => handler({ orderId: 'stale', createdAt: new Date(Date.now() - 86400000).toISOString(), service: { name: 'Đơn cũ từ hôm trước' } }));
+  expect(ui.queryByText('Đơn cũ từ hôm trước')).toBeNull();
+  expect(ui.queryByText(/NHẬN ĐƠN NGAY/)).toBeNull();
+});
 
 it('opens the accepted job immediately without waiting for active-order refresh', async () => {
   apiClient.get.mockResolvedValue({ ...eligible, isOnline: true });

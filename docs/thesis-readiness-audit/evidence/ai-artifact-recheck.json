@@ -1,0 +1,29 @@
+{
+  "manifest": ".detector-data/models/fixgo-mc10-v2-experimental/model-manifest.json",
+  "modelSha256Matches": true,
+  "evaluationSha256Matches": true,
+  "v2TrainingResults": {
+    "path": ".detector-data/gpu-imports-v2/8d7b1aea43555eee58c68965973bc2f8c41ae0c67dc739213426e9db96e46156/run/results.csv",
+    "epochRows": 60,
+    "lastRow": "60,1329.44,0.58425,0.42838,0.98389,0.68915,0.59685,0.61771,0.40044,1.36907,1.19604,1.62944,2.53255e-05,2.53255e-05,2.53255e-05"
+  },
+  "classificationDataset": {
+    "train": {
+      "files": 840,
+      "uniqueHashes": 646
+    },
+    "val": {
+      "files": 240,
+      "uniqueHashes": 213
+    },
+    "test": {
+      "files": 120,
+      "uniqueHashes": 114
+    }
+  },
+  "crossSplitDistinctHashes": {
+    "train/val": 210,
+    "train/test": 109,
+    "val/test": 109
+  }
+}

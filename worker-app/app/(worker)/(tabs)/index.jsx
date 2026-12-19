@@ -40,6 +40,7 @@ import { orderService } from "../../../src/services/api/orderService";
 import { socketService } from "../../../src/services/socket/socketService";
 import { useOrderRecovery } from "../../../src/features/orders/hooks/useOrderRecovery";
 import { useWorkerOfferRecovery } from "../../../src/features/orders/hooks/useWorkerOfferRecovery";
+import { workerOfferRemaining } from "../../../src/features/orders/utils/workerOffer";
 import { useIncomingOrderAlert } from "../../../src/features/settings/useIncomingOrderAlert";
 import { useAuth } from "../../../src/features/auth";
 import { useWorkerFaceStatus } from "../../../src/features/face-verification/hooks/useWorkerFaceStatus";
@@ -54,6 +55,7 @@ export default function WorkerDashboardScreen() {
 
   // State
   const [isOnline, setIsOnline] = useState(false);
+  const [isChangingStatus, setIsChangingStatus] = useState(false);
   const statusLock = useRef(false);
   const confirmedOnline = useRef(null);
   const loadProfile = useCallback(async () => {
@@ -105,14 +107,16 @@ export default function WorkerDashboardScreen() {
     error: activeError,
     reload: reloadActive,
   } = useOrderRecovery(loadActive, user?.id);
-  useWorkerPresenceLocation(isOnline, Boolean(activeOrder));
+  useWorkerPresenceLocation(isOnline && !isChangingStatus, Boolean(activeOrder));
   const showOffer = useCallback(offer => {
+    const remaining = workerOfferRemaining(offer);
+    if (!remaining) return;
     setIncomingOrder(offer);
-    setCountdown(offer.countdownSeconds || 30);
+    setCountdown(remaining);
     setConflictMessage("");
   }, []);
   useWorkerOfferRecovery(
-    isOnline && !activeLoading && !activeError && !activeOrder && !incomingOrder && !isAccepting,
+    isOnline && !isChangingStatus && !activeLoading && !activeError && !activeOrder && !incomingOrder && !isAccepting,
     seenOffers,
     showOffer,
   );
@@ -125,20 +129,15 @@ export default function WorkerDashboardScreen() {
     }, [activeOrder?.id]),
   );
 
-  const [isChangingStatus, setIsChangingStatus] = useState(false);
-
   const changeAvailability = async (online) => {
     if (statusLock.current) return;
     statusLock.current = true;
     availabilityChange.begin();
     setIsChangingStatus(true);
+    setIsOnline(online);
+    if (!online) setIncomingOrder(null);
     try {
       if (online) {
-        if (activeLoading || activeError || activeOrder)
-          throw new Error(
-            "Cần hoàn tất hoặc kiểm tra công việc hiện tại trước khi nhận đơn mới",
-          );
-        const profile = await loadProfile();
         const restriction = profileRestriction(profile);
         if (restriction) throw new Error(restriction);
       }
@@ -162,6 +161,7 @@ export default function WorkerDashboardScreen() {
       const ack = response.data || response;
       if (ack.isOnline !== online)
         throw new Error("Máy chủ chưa xác nhận trạng thái nhận đơn");
+      confirmedOnline.current = ack.isOnline;
       if (online) {
         try {
           if (!await startBackgroundAvailability(user.id)) throw new Error('Chưa khởi động được nhận đơn nền. Kiểm tra quyền vị trí của FixGo.');
@@ -174,9 +174,8 @@ export default function WorkerDashboardScreen() {
       } else await stopBackgroundAvailability();
       confirmedOnline.current = ack.isOnline;
       setIsOnline(ack.isOnline);
-      void reloadProfile();
-      if (!online) setIncomingOrder(null);
     } catch (error) {
+      setIsOnline(confirmedOnline.current ?? false);
       Alert.alert("Chưa cập nhật trạng thái", error.message);
     } finally {
       availabilityChange.end();
@@ -192,12 +191,10 @@ export default function WorkerDashboardScreen() {
     // 2. Lắng nghe đơn hàng mới được broadcast tới thợ (order.new)
     const handleNewOrder = (orderData) => {
       console.log("🔔 [Worker Socket] Có đơn hàng mới phát sóng:", orderData);
-      if (isOnline && !activeLoading && !activeError && !activeOrder) {
-        if (!orderData?.orderId || seenOffers.current.has(orderData.orderId)) return;
+      if (isOnline && !statusLock.current && !activeLoading && !activeError && !activeOrder) {
+        if (!orderData?.orderId || !workerOfferRemaining(orderData) || seenOffers.current.has(orderData.orderId)) return;
         seenOffers.current.add(orderData.orderId);
-        setIncomingOrder(orderData);
-        setCountdown(orderData.countdownSeconds || 30);
-        setConflictMessage("");
+        showOffer(orderData);
       }
     };
 
@@ -228,7 +225,7 @@ export default function WorkerDashboardScreen() {
       socketService.off("wallet:policy_updated", handleWalletSync);
       socketService.off("wallet:updated", handleWalletSync);
     };
-  }, [isOnline, incomingOrder, activeLoading, activeError, activeOrder, reloadProfile]);
+  }, [isOnline, incomingOrder, activeLoading, activeError, activeOrder, reloadProfile, showOffer]);
 
   // Bộ đếm ngược 30 giây cho đơn hàng đến
   useEffect(() => {
@@ -251,6 +248,8 @@ export default function WorkerDashboardScreen() {
   const handleAcceptOrder = async () => {
     if (
       !incomingOrder ||
+      statusLock.current ||
+      !isOnline ||
       isAccepting ||
       activeOrder ||
       activeLoading ||
@@ -335,7 +334,7 @@ export default function WorkerDashboardScreen() {
         <AvailabilityCard
           online={isOnline}
           busy={isChangingStatus}
-          disabled={isChangingStatus || (!isOnline && (profileLoading || !!profileRestriction(profile) || !!activeOrder || activeLoading || !!activeError))}
+          disabled={isChangingStatus || (!isOnline && (profileLoading || !!profileRestriction(profile)))}
           onChange={changeAvailability}
           face={faceShortLabel({ loading: faceLoading, error: faceError, status: faceStatus })}
           onFacePress={() => router.push({ pathname: "/(worker)/verification/face", params: { mode: "enrollment" } })}

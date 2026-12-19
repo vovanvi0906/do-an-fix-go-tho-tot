@@ -350,13 +350,7 @@ export class OrderGateway {
       orderId,
       status,
       ...(updatedAt ? { updatedAt } : {}),
-      capturedAt: point.capturedAt
-        ? new Date(point.capturedAt).toISOString()
-        : null,
-      accuracy: point.accuracy ?? null,
-      timestamp: point.receivedAt
-        ? new Date(point.receivedAt).toISOString()
-        : new Date().toISOString(),
+      timestamp: new Date().toISOString(),
     };
 
     const roomName = `order:${orderId}`;
@@ -543,7 +537,7 @@ export class OrderGateway {
   /**
    * 5. Server -> Client: order:no_worker_found { orderId, canScheduleLater, canCancelFree }
    */
-  emitNoWorkerFound(orderId) {
+  emitNoWorkerFound(orderId, options = {}) {
     if (!orderId) return;
     const roomName = `order:${orderId}`;
     this.logger.log(
@@ -557,6 +551,7 @@ export class OrderGateway {
         canScheduleLater: true,
         canCancelFree: true,
         timestamp: new Date().toISOString(),
+        ...options,
       });
     }
   }
@@ -580,6 +575,7 @@ export class OrderGateway {
         addressText: orderData?.addressText,
         status: orderData?.status || 'SEARCHING',
         createdAt: orderData?.createdAt || new Date().toISOString(),
+        scheduledAt: orderData?.scheduledAt,
 
       };
 

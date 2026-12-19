@@ -1,0 +1,30 @@
+{
+  "3000": {
+    "tcp_reachable": false
+  },
+  "5173": {
+    "tcp_reachable": false
+  },
+  "8000": {
+    "tcp_reachable": false
+  },
+  "5432": {
+    "tcp_reachable": true
+  },
+  "6379": {
+    "tcp_reachable": true
+  },
+  "http://127.0.0.1:3000/api/health": {
+    "error_type": "URLError"
+  },
+  "http://127.0.0.1:8000/health": {
+    "error_type": "URLError"
+  },
+  "http://127.0.0.1:5173/": {
+    "error_type": "URLError"
+  },
+  "adb": {
+    "exit_code": 0,
+    "authorized_devices": 0
+  }
+}

@@ -8,7 +8,7 @@ describe('radius expansion wiring', () => {
     const queue = Object.create(OrderQueueService.prototype);
     queue.setGateway = jest.fn();
     const gateway = { broadcastNewOrderToWorkers: jest.fn() };
-    const order = { id: 'o1', status: 'SEARCHING_WORKER', workerId: null };
+    const order = { createdAt: new Date(), id: 'o1', status: 'SEARCHING_WORKER', workerId: null };
     const prisma = { order: { findUnique: jest.fn(async () => order) } };
     const service = new OrdersService(
       null,

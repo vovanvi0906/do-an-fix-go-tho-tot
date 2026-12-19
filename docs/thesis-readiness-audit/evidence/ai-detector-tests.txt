@@ -1,0 +1,14 @@
+test_checksum_and_task_rejected_before_load (test_detector_runtime.DetectorRuntimeTests.test_checksum_and_task_rejected_before_load) ... ok
+test_experimental_preview_blocked_by_default_and_allowed_only_in_dev_opt_in (test_detector_runtime.DetectorRuntimeTests.test_experimental_preview_blocked_by_default_and_allowed_only_in_dev_opt_in) ... ok
+test_flag_off_does_not_load (test_detector_runtime.DetectorRuntimeTests.test_flag_off_does_not_load) ... ok
+test_invalid_outputs (test_detector_runtime.DetectorRuntimeTests.test_invalid_outputs) ... ok
+test_loader_class_mismatch_and_valid_factory (test_detector_runtime.DetectorRuntimeTests.test_loader_class_mismatch_and_valid_factory) ... ok
+test_one_instance_many_business_targets_ambiguous (test_detector_runtime.DetectorRuntimeTests.test_one_instance_many_business_targets_ambiguous) ... ok
+test_timeout_does_not_queue_unbounded_work (test_detector_runtime.DetectorRuntimeTests.test_timeout_does_not_queue_unbounded_work) ... ok
+test_unapproved_release_not_production (test_detector_runtime.DetectorRuntimeTests.test_unapproved_release_not_production) ... ok
+test_unavailable_or_empty_uses_clip_fallback (test_detector_runtime.DetectorRuntimeTests.test_unavailable_or_empty_uses_clip_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.047s
+
+OK

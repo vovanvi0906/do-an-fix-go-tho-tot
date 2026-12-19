@@ -1,4 +1,5 @@
 import { assertArrival } from './travel-domain';
+import { orderMatchingDeadline } from './worker-offer-window';
 import { cancellationPolicy } from './cancellation-policy';
 // sizefile-exception: Existing workflow state machine; edits add wallet sync emission on direct settlement.
 import { assertWalletCanAccept, settleDirectPayment,
@@ -209,6 +210,8 @@ export class OrderWorkflowService {
         await assertArrival(tx, order, options.note);
       let cancellationFee;
       if (accepting) {
+        const deadline = orderMatchingDeadline(order);
+        if (deadline !== null && deadline <= Date.now()) throw new ConflictException('ORDER_MATCHING_EXPIRED');
         const worker = await tx.workerProfile.findUnique({
           where: { id: actor.workerProfile.id },
         });

@@ -1,0 +1,12 @@
+test_experimental_crop_matches_upstream_expansion_without_mutating_evaluated (test_pad_threshold.ThresholdTests.test_experimental_crop_matches_upstream_expansion_without_mutating_evaluated) ... ok
+test_experimental_threshold_sixty_accepts_indoor_real_and_rejects_spoof (test_pad_threshold.ThresholdTests.test_experimental_threshold_sixty_accepts_indoor_real_and_rejects_spoof) ... ok
+test_invalid_thresholds_and_production_rejected (test_pad_threshold.ThresholdTests.test_invalid_thresholds_and_production_rejected) ... ok
+test_low_spoof_and_invalid_scores_never_pass (test_pad_threshold.ThresholdTests.test_low_spoof_and_invalid_scores_never_pass) ... ok
+test_missing_model_and_exceptions_do_not_pass (test_pad_threshold.ThresholdTests.test_missing_model_and_exceptions_do_not_pass) ... ok
+test_real_model_decision_is_not_evaluation_approval (test_pad_threshold.ThresholdTests.test_real_model_decision_is_not_evaluation_approval) ... ok
+test_revised_experimental_boundary_keeps_lower_scores_rejected (test_pad_threshold.ThresholdTests.test_revised_experimental_boundary_keeps_lower_scores_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.031s
+
+OK

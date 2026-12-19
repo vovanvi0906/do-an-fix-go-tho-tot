@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useState } from 'react';
 import { ScrollView, View, Text, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
 import {
@@ -20,37 +20,20 @@ import {
 } from '../../../src/features/workbench/WorkerUI';
 import { useNotificationInbox } from '../../../src/features/notifications/useNotificationInbox';
 import { notificationDestination } from '../../../src/features/notifications/notificationService';
+import { groupNotificationsByDay, notificationTime } from '../../../src/features/notifications/notificationDates';
 const FILTERS = [
   { key: 'ALL', label: 'Tất cả' },
   { key: 'JOB', label: 'Công việc' },
   { key: 'ACCOUNT', label: 'Tài khoản' },
   { key: 'EARNING', label: 'Thu nhập & ví' },
 ];
-function groupLabel(value) {
-  const now = new Date(),
-    day = new Date(value);
-  const days = Math.round(
-    (new Date(now.getFullYear(), now.getMonth(), now.getDate()) -
-      new Date(day.getFullYear(), day.getMonth(), day.getDate())) /
-      86400000,
-  );
-  return days === 0 ? 'Hôm nay' : days === 1 ? 'Hôm qua' : 'Trước đó';
-}
 export default function WorkerNotificationsScreen() {
   const { C, u } = useWorkerUI(),
     router = useRouter();
   const [category, setCategory] = useState('ALL'),
     [unreadOnly, setUnreadOnly] = useState(false);
   const inbox = useNotificationInbox(category, unreadOnly);
-  const grouped = useMemo(() => {
-    const groups = new Map();
-    for (const item of inbox.data?.items || []) {
-      const label = groupLabel(item.createdAt);
-      if (!groups.has(label)) groups.set(label, []);
-      groups.get(label).push(item);
-    }
-    return [...groups];
-  }, [inbox.data]);
+  const grouped = groupNotificationsByDay(inbox.data?.items || []);
   const open = async (item) => {
     await inbox.markRead(item);
     router.push(notificationDestination(item));
@@ -266,7 +249,7 @@ export default function WorkerNotificationsScreen() {
                         {item.body}
                       </Text>
                       <Text style={{ color: C.textMuted, fontSize: 12, marginTop: 4 }}>
-                        {new Date(item.createdAt).toLocaleString('vi-VN')}
+                        {notificationTime(item.createdAt)}
                       </Text>
                     </View>
                     <View

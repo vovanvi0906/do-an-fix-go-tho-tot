@@ -143,7 +143,10 @@ export default function CustomerNotificationsScreen() {
                           <Ionicons name={isPay ? 'card-outline' : 'clipboard-outline'} size={20} color={colors.primary} />
                         </View>
                         <View style={{ flex: 1, gap: spacing.none }}>
-                          <Text style={[styles.itemTitle, { color: colors.textDark }]} numberOfLines={1}>{STATUS_TITLE[st] || 'Cập nhật đơn hàng'}</Text>
+                          <Text style={[styles.itemTitle, { color: colors.textDark }]}>{o.cancellationReason?.startsWith('Hết thời hạn tìm thợ') ? 'Hết thời hạn: chưa tìm được thợ nhận đơn' : STATUS_TITLE[st] || 'Cập nhật đơn hàng'}</Text>
+                          {o.cancellationReason?.startsWith('Hết thời hạn tìm thợ') && (
+                            <Text style={[styles.itemSub, { color: colors.textSub }]}>{o.cancellationReason}</Text>
+                          )}
                           <Text style={[styles.itemSub, { color: colors.textSub }]} numberOfLines={1}>
                             {o.service?.name || o.category?.name || 'Dịch vụ tại nhà'} · #{String(o.id).slice(-6).toUpperCase()}
                           </Text>

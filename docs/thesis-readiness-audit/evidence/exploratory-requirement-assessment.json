@@ -1,0 +1,511 @@
+{
+  "basis": "26 outcome groups reconstructed from user survey list and repository, unapproved provisional baseline",
+  "weighting": "equal per outcome; no PARTIAL credit; no production or full mobile E2E verification implied",
+  "rows": [
+    {
+      "id": "R01",
+      "requirement": "Đăng ký, đăng nhập, refresh theo vai trò",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/auth/auth.service.js::login/refreshToken",
+      "test_evidence": "backend-unit-results.json; customerLogin.test.js; loginWorker.test.js"
+    },
+    {
+      "id": "R02",
+      "requirement": "Hồ sơ, địa chỉ, tài khoản và cài đặt",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/customers/customers.service.js; server/src/modules/workers/workers.service.js",
+      "test_evidence": "customerProfile.test.js; customerSettings.test.js"
+    },
+    {
+      "id": "R03",
+      "requirement": "Danh mục → đối tượng → dịch vụ active",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/services/services.service.js; server/prisma/schema.prisma:148",
+      "test_evidence": "bookingCatalog.test.js; catalogPresentation.test.js"
+    },
+    {
+      "id": "R04",
+      "requirement": "Nhận diện đối tượng từ ảnh, thể hiện uncertainty",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "B",
+        "I"
+      ],
+      "source": "ai-service/main.py; ai-service/clip_classifier.py; server/src/modules/orders/diagnosis",
+      "test_evidence": "ai-contract-tests.txt; xem 07, chưa fresh runtime"
+    },
+    {
+      "id": "R05",
+      "requirement": "Đề xuất dịch vụ từ catalog, khách xác nhận",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "B",
+        "I"
+      ],
+      "source": "server/src/modules/orders/diagnosis; ai-service/service_catalog.py",
+      "test_evidence": "objectRecognitionFlow.test.jsx; ai-contract-tests.txt"
+    },
+    {
+      "id": "R06",
+      "requirement": "Tạo đơn, giá server và lịch hẹn",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "B"
+      ],
+      "source": "server/src/modules/orders/orders.service.js:112",
+      "test_evidence": "bookingCatalog.test.js; backend-unit-results.json"
+    },
+    {
+      "id": "R07",
+      "requirement": "Tìm thợ hợp lệ, mở rộng bán kính",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/orders.service.js:433; radius-expansion.js:7",
+      "test_evidence": "radius-expansion.spec.js; worker-offers.spec.js"
+    },
+    {
+      "id": "R08",
+      "requirement": "Nhận đơn duy nhất, kiểm dịch vụ và số dư",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/order-workflow.service.js:81",
+      "test_evidence": "orders.service.spec.js; workerWallet.test.js"
+    },
+    {
+      "id": "R09",
+      "requirement": "FaceID có consent/template/proof đúng đơn",
+      "status": "PARTIAL",
+      "modules": [
+        "W",
+        "A",
+        "B",
+        "I"
+      ],
+      "source": "server/src/modules/workers/face/face-core.service.js; ai-service/face_models.py",
+      "test_evidence": "backend-unit-results.json; ai-face-real-model-tests.txt; chưa thiết bị/PAD production"
+    },
+    {
+      "id": "R10",
+      "requirement": "Tracking GPS, arrival, snapshot đúng quyền",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/order-travel.service.js:13",
+      "test_evidence": "travel-disposable.log: 2 PASS; travel-domain.spec.js"
+    },
+    {
+      "id": "R11",
+      "requirement": "Khảo sát và duyệt điều chỉnh giá trước Start",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/orders.service.js:765; order-workflow.service.js:252",
+      "test_evidence": "API/guard có; UI PROPOSE/ACCEPT chưa truy vết được route thật"
+    },
+    {
+      "id": "R12",
+      "requirement": "BEFORE của thợ sau ARRIVED, Start có proof",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/order-before-media.service.js; order-workflow.service.js:229",
+      "test_evidence": "order-before-media.spec.js; oneScanBefore.test.js"
+    },
+    {
+      "id": "R13",
+      "requirement": "Thực hiện, thời gian và AFTER trước gửi kết quả",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/order-workflow.service.js:267; worker-app/app/(worker)/job/[id].jsx",
+      "test_evidence": "workFinishFlow.test.js; afterPhoto.test.js"
+    },
+    {
+      "id": "R14",
+      "requirement": "So sánh BEFORE/AFTER không giả kết quả AI",
+      "status": "BROKEN",
+      "modules": [
+        "C",
+        "W",
+        "B",
+        "I"
+      ],
+      "source": "ai-service/main.py:532; server/src/modules/orders/orders.service.js:639",
+      "test_evidence": "reproduce-compare-fallback.log: 2 lỗi tái hiện"
+    },
+    {
+      "id": "R15",
+      "requirement": "Khách nghiệm thu theo snapshot backend",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "B"
+      ],
+      "source": "server/src/modules/orders/orders.service.js:669; customer-app/src/features/orders/components/OrderAcceptanceCard.jsx",
+      "test_evidence": "orderAcceptance.test.js; backend-unit-results.json"
+    },
+    {
+      "id": "R16",
+      "requirement": "Ghi nhận tiền mặt/chuyển khoản trực tiếp",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/worker-wallet/wallet.domain.js:102; orders.service.js:682",
+      "test_evidence": "directPayment.test.js; backend-unit-results.json"
+    },
+    {
+      "id": "R17",
+      "requirement": "Hoa hồng, sổ ví và thu nhập nhất quán",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/worker-wallet/wallet.domain.js:47; schema.prisma:429",
+      "test_evidence": "workerWallet.test.js; workerWalletRealtimeFlow.test.js"
+    },
+    {
+      "id": "R18",
+      "requirement": "Yêu cầu nạp/rút và duyệt ví vận hành",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/worker-wallet/worker-wallet.service.js",
+      "test_evidence": "backend-unit-results.json; chưa chuyển tiền ngân hàng thật"
+    },
+    {
+      "id": "R19",
+      "requirement": "Hủy đơn, báo phí và lưu lịch sử",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/orders/cancellation-policy.js; order-workflow.service.js:278",
+      "test_evidence": "order-cancellation.spec.js; orderCancellation.test.jsx"
+    },
+    {
+      "id": "R20",
+      "requirement": "Khiếu nại và giải quyết vòng đời đơn tranh chấp",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/modules/orders/constants/order-status.js:59; server/src/modules/support",
+      "test_evidence": "DisputesPage + support có code; thiếu cạnh resolve DISPUTED"
+    },
+    {
+      "id": "R21",
+      "requirement": "Đánh giá sau đơn và lịch sử",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "source": "server/src/modules/orders/orders.service.js:687",
+      "test_evidence": "backend-unit-results.json; workerTabsData.test.js"
+    },
+    {
+      "id": "R22",
+      "requirement": "Admin CRUD tài khoản/catalog và duyệt thợ",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "A",
+        "B"
+      ],
+      "source": "client/src/routers/routes.jsx:65; server/src/modules/admin/admin.service.js",
+      "test_evidence": "admin-vitest.json; runtime từng action NOT_VERIFIED"
+    },
+    {
+      "id": "R23",
+      "requirement": "Admin vận hành đơn, giao dịch, thống kê, cài đặt",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "A",
+        "B"
+      ],
+      "source": "client/src/routers/routes.jsx:74; server/src/modules/admin/admin.service.js",
+      "test_evidence": "admin-vitest.json; chưa kiểm đối soát DB live"
+    },
+    {
+      "id": "R24",
+      "requirement": "Hỗ trợ, phản hồi, thông báo theo người dùng",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "server/src/app.module.js:41; modules/support; modules/worker-notifications",
+      "test_evidence": "supportScreens.test.js; workerNotifications.test.jsx; admin-vitest.json"
+    },
+    {
+      "id": "R25",
+      "requirement": "Bảo mật token, ownership, dữ liệu và tài chính",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B",
+        "I"
+      ],
+      "source": "server/src/modules/auth/auth.module.js:24; server/src/main.js:18; Face template-crypto",
+      "test_evidence": "unit quyền có PASS; chưa pentest/rotation evidence/production config"
+    },
+    {
+      "id": "R26",
+      "requirement": "Phục hồi kết nối, lỗi trung thực, đồng bộ đa client",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "source": "worker-app/src/features/orders/hooks/useOrderRecovery.js; server/src/modules/orders/orders.service.js:248",
+      "test_evidence": "socketConnection.test.js; workerOfferRecovery.test.js; chưa fault-injection E2E"
+    }
+  ],
+  "summary": {
+    "Customer App": {
+      "numerator": 12,
+      "denominator": 18,
+      "percent": 66.67,
+      "included_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R14",
+        "R15",
+        "R16",
+        "R19",
+        "R20",
+        "R21",
+        "R24",
+        "R25",
+        "R26"
+      ],
+      "implemented_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R15",
+        "R16",
+        "R19",
+        "R21",
+        "R24"
+      ]
+    },
+    "Worker App": {
+      "numerator": 14,
+      "denominator": 20,
+      "percent": 70.0,
+      "included_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R24",
+        "R25",
+        "R26"
+      ],
+      "implemented_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R07",
+        "R08",
+        "R10",
+        "R12",
+        "R13",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R21",
+        "R24"
+      ]
+    },
+    "Admin Web": {
+      "numerator": 9,
+      "denominator": 13,
+      "percent": 69.23,
+      "included_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R09",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26"
+      ],
+      "implemented_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R17",
+        "R18",
+        "R19",
+        "R22",
+        "R23",
+        "R24"
+      ]
+    },
+    "Backend": {
+      "numerator": 19,
+      "denominator": 26,
+      "percent": 73.08,
+      "included_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26"
+      ],
+      "implemented_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R10",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R21",
+        "R22",
+        "R23",
+        "R24"
+      ]
+    },
+    "AI Service": {
+      "numerator": 1,
+      "denominator": 5,
+      "percent": 20.0,
+      "included_ids": [
+        "R04",
+        "R05",
+        "R09",
+        "R14",
+        "R25"
+      ],
+      "implemented_ids": [
+        "R05"
+      ]
+    },
+    "Toàn hệ thống": {
+      "numerator": 19,
+      "denominator": 26,
+      "percent": 73.08
+    }
+  }
+}

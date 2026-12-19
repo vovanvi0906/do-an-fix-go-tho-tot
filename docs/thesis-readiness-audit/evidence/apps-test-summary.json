@@ -1,0 +1,180 @@
+[
+  {
+    "artifact": "customer-jest.json",
+    "total": 305,
+    "pass": 296,
+    "fail": 9,
+    "skip": 0,
+    "test_result_files": 62,
+    "failed": [
+      {
+        "file": "customer-app/__tests__/customerProfile.test.js",
+        "tests": []
+      },
+      {
+        "file": "customer-app/__tests__/bookingBackgroundMatching.test.js",
+        "tests": [
+          {
+            "name": "waits for initial GPS on the first submit and blocks duplicate submissions",
+            "error": "Error: thrown: \"Exceeded timeout of 5000 ms for a test."
+          }
+        ]
+      },
+      {
+        "file": "customer-app/src/components/diagnosis/DiagnosisChoices.test.jsx",
+        "tests": [
+          {
+            "name": "chooses a canonical service without sending symptoms",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          },
+          {
+            "name": "retains failed selection for retry",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          },
+          {
+            "name": "category change clears target and service",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          },
+          {
+            "name": "blocks double taps and ignores responses for an old image",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          },
+          {
+            "name": "requires explicit target confirmation before showing services",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          },
+          {
+            "name": "preserves a manual note when selecting a service",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          }
+        ]
+      },
+      {
+        "file": "customer-app/src/components/diagnosis/SymptomQuestionSection.test.jsx",
+        "tests": [
+          {
+            "name": "does not require or display old symptom questions",
+            "error": "TypeError: loadedNativeFonts.forEach is not a function"
+          }
+        ]
+      },
+      {
+        "file": "customer-app/src/components/diagnosis/VisualAnalysisSummary.test.jsx",
+        "tests": [
+          {
+            "name": "ignores obsolete sign overlays even if an older server sends proposals",
+            "error": "Error: Unable to find an element with text: 1. Xác nhận đối tượng → 2. Chọn dịch vụ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "artifact": "worker-jest.json",
+    "total": 379,
+    "pass": 363,
+    "fail": 16,
+    "skip": 0,
+    "test_result_files": 63,
+    "failed": [
+      {
+        "file": "worker-app/__tests__/registerWorker.test.js",
+        "tests": [
+          {
+            "name": "═══════════════════════════════════════════════════════════════ FIXGO REGISTER WORKER (FIGMA SCREENS 22, 40-46) - TEST SUITE Step 1: Phone Number Input (Figma Screen 22) 1.1: Render tiêu đề, cờ VN, ô SĐT, các nút Social và điều khoản",
+            "error": "Error: Unable to find an element with text: Đăng nhập bằng Facebook"
+          }
+        ]
+      },
+      {
+        "file": "worker-app/__tests__/workerActiveOrder.test.js",
+        "tests": [
+          {
+            "name": "restores backend active card on launch, navigates by ID only, clears completed work after reconnect",
+            "error": "Error: Unable to find an element with text: /^(Đang chờ công việc mới|Đang ngoại tuyến)$/"
+          },
+          {
+            "name": "shows loading then recoverable error without an active card",
+            "error": "Error: Unable to find an element with text: /^(Đang chờ công việc mới|Đang ngoại tuyến)$/"
+          },
+          {
+            "name": "online waits for backend ACK and never flips after permission denial",
+            "error": "Error: Unable to find an element with text: /^(Đang chờ công việc mới|Đang ngoại tuyến)$/"
+          },
+          {
+            "name": "requires a matching availability ACK",
+            "error": "Error: Unable to find an element with text: /^(Đang chờ công việc mới|Đang ngoại tuyến)$/"
+          },
+          {
+            "name": "AC-03 goes online without Daily proof and without starting any face session",
+            "error": "Error: Unable to find an element with text: /^(Đang chờ công việc mới|Đang ngoại tuyến)$/"
+          },
+          {
+            "name": "keeps online UI while a reconnect refresh is still loading",
+            "error": "Error: Unable to find an element with text: ĐANG BẬT NHẬN ĐƠN"
+          },
+          {
+            "name": "can toggle online, offline, then online again without duplicate status requests",
+            "error": "Error: expect(received).toBe(expected) // Object.is equality"
+          },
+          {
+            "name": "opens the accepted job immediately without waiting for active-order refresh",
+            "error": "Error: Unable to find an element with text: ĐANG BẬT NHẬN ĐƠN"
+          },
+          {
+            "name": "stays on the dashboard when acceptance fails",
+            "error": "Error: Unable to find an element with text: ĐANG BẬT NHẬN ĐƠN"
+          }
+        ]
+      },
+      {
+        "file": "worker-app/__tests__/workerWallet.test.js",
+        "tests": [
+          {
+            "name": "shows actual balance and creates pending deposit with the receiving bank and reference",
+            "error": "Error: Unable to find an element with text: 600.000 đ"
+          },
+          {
+            "name": "updates minimumBalance realtime on wallet:policy_updated and allows cancelling a pending deposit",
+            "error": "Error: Unable to find an element with text: /Ngưỡng nhận đơn hiện tại: > 500\\.000 đ/"
+          },
+          {
+            "name": "renders WalletStatusBanner warning when balance is below or equal minimumBalance",
+            "error": "Error: Unable to find an element with text: Ví FixGo: 500.000 đ"
+          }
+        ]
+      },
+      {
+        "file": "worker-app/__tests__/workerWalletRealtimeFlow.test.js",
+        "tests": [
+          {
+            "name": "transitions live from PENDING QR card to APPROVED receipt + success banner when admin approves",
+            "error": "Error: Unable to find an element with text: 500.000 đ"
+          },
+          {
+            "name": "auto-surfaces active PENDING deposit on screen open and supports quick shortfall preset",
+            "error": "Error: Unable to find an element with text: Đủ ngưỡng"
+          }
+        ]
+      },
+      {
+        "file": "worker-app/__tests__/workerTabsData.test.js",
+        "tests": [
+          {
+            "name": "earnings uses the server aggregate instead of summing one page",
+            "error": "Error: Unable to find an element with text: 170.000 đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "artifact": "admin-vitest.json",
+    "total": 121,
+    "pass": 121,
+    "fail": 0,
+    "skip": 0,
+    "test_result_files": 32,
+    "failed": []
+  }
+]

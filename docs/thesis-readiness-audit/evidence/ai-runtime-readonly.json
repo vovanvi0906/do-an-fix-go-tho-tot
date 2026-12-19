@@ -1,0 +1,16 @@
+{
+  "observedAt": "2026-12-16T00:41:24.562056+00:00",
+  "scope": "read-only localhost HTTP GET only",
+  "requests": [
+    {
+      "endpoint": "http://127.0.0.1:8000/health",
+      "result": "NOT_VERIFIED",
+      "errorType": "URLError"
+    },
+    {
+      "endpoint": "http://127.0.0.1:8000/ai/v2/catalog/status",
+      "result": "NOT_VERIFIED",
+      "errorType": "URLError"
+    }
+  ]
+}

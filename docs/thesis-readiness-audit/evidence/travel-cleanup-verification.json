@@ -1,0 +1,5 @@
+{
+  "check": "read-only pg_database lookup of exact audit-created QA database",
+  "cleanupConfirmed": true,
+  "applicationRowsReadOrWritten": false
+}
