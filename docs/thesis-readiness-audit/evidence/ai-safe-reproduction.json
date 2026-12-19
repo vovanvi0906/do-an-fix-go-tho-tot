@@ -1,0 +1,17 @@
+{
+  "case": "missing_nonexistent_images",
+  "result": {
+    "matchScore": 0.92,
+    "passed": true,
+    "notes": "Nghiệm thu đạt chuẩn: Sự cố đã được xử lý triệt để, bề mặt sạch sẽ và an toàn kỹ thuật.",
+    "engine": "heuristic",
+    "alignmentScore": null,
+    "inliersCount": null,
+    "ssimScore": null,
+    "changeScore": null,
+    "cleanlinessScore": null,
+    "diffRatio": null,
+    "histScore": null
+  },
+  "scope": "pure direct function; no database no network no model lifespan"
+}

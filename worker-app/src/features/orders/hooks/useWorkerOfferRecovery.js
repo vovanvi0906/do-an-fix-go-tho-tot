@@ -3,6 +3,7 @@ import { AppState } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { apiClient } from '../../../services/api/apiClient';
 import { socketService } from '../../../services/socket/socketService';
+import { workerOfferRemaining } from '../utils/workerOffer';
 
 export function useWorkerOfferRecovery(enabled, seen, onOffer) {
   useFocusEffect(useCallback(() => {
@@ -16,7 +17,7 @@ export function useWorkerOfferRecovery(enabled, seen, onOffer) {
         const response = await apiClient.get('/orders/worker/offers');
         const offers = response?.data;
         if (!active || !Array.isArray(offers)) return;
-        const offer = offers.find(item => item.orderId && !seen.current.has(item.orderId));
+        const offer = offers.find(item => item.orderId && workerOfferRemaining(item) > 0 && !seen.current.has(item.orderId));
         if (offer) {
           seen.current.add(offer.orderId);
           onOffer(offer);

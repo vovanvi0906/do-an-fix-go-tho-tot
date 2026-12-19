@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, Switch, TouchableOpacity, StyleSheet, ActivityIndicator } from 'react-native';
+import { View, Text, Switch, TouchableOpacity, StyleSheet } from 'react-native';
 import { Radio, Pause, ShieldCheck, ChevronRight } from 'lucide-react-native';
 import { useWorkerUI } from '../../workbench/WorkerUI';
 import { radius, spacing, typography } from '../../../theme/tokens';
@@ -13,7 +13,7 @@ export function AvailabilityCard({ online, busy, disabled, onChange, face, onFac
       <View style={s.top}>
         <View style={[s.badge, { backgroundColor: online ? C.successBg : C.mint }]}>
           <Icon size={16} color={tone} />
-          <Text style={[s.badgeText, { color: tone }]}>{online ? 'Đang nhận đơn' : 'Đang tạm nghỉ'}</Text>
+          <Text style={[s.badgeText, { color: tone }]}>{busy ? (online ? 'Đang bật nhận đơn…' : 'Đang tắt nhận đơn…') : online ? 'Đang nhận đơn' : 'Đang tạm nghỉ'}</Text>
         </View>
         <Text style={[s.caption, { color: C.textMuted }]}>TRẠNG THÁI LÀM VIỆC</Text>
       </View>
@@ -25,10 +25,9 @@ export function AvailabilityCard({ online, busy, disabled, onChange, face, onFac
       </Text>
       <View style={[s.control, { backgroundColor: C.bg }]}>
         <View style={{ flex: 1, gap: spacing.xs }}>
-          <Text style={[s.controlLabel, { color: C.ink }]}>{online ? 'Bạn đang trực tuyến' : 'Bật nhận công việc'}</Text>
+          <Text style={[s.controlLabel, { color: C.ink }]}>{busy ? (online ? 'Bật nhận công việc' : 'Tắt nhận công việc') : online ? 'Bạn đang trực tuyến' : 'Bật nhận công việc'}</Text>
           <Text style={[s.helper, { color: C.muted }]}>{busy ? 'Đang cập nhật trạng thái…' : online ? 'Tắt khi bạn cần nghỉ ngơi' : 'Bắt đầu khi bạn đã sẵn sàng'}</Text>
         </View>
-        {busy && <ActivityIndicator accessibilityLabel="Đang cập nhật trạng thái nhận đơn" color={C.green} />}
         <Switch accessibilityLabel="Bật nhận đơn" accessibilityState={{ busy }} value={online} onValueChange={onChange} disabled={disabled}
           trackColor={{ false: C.controlBorder, true: C.green }} thumbColor={online ? C.onPrimary : C.paper} />
       </View>

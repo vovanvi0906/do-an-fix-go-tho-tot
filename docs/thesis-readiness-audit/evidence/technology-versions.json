@@ -1,0 +1,122 @@
+{
+  "server": {
+    "@nestjs/core": {
+      "lock_version": "11.1.28",
+      "installed_version": "11.1.28"
+    },
+    "@prisma/client": {
+      "lock_version": "6.19.3",
+      "installed_version": "6.19.3"
+    },
+    "socket.io": {
+      "lock_version": "4.8.3",
+      "installed_version": "4.8.3"
+    },
+    "bullmq": {
+      "lock_version": "6.3.4",
+      "installed_version": "6.3.4"
+    },
+    "ioredis": {
+      "lock_version": "6.0.0",
+      "installed_version": "6.0.0"
+    },
+    "bcrypt": {
+      "lock_version": "6.0.0",
+      "installed_version": "6.0.0"
+    },
+    "cloudinary": {
+      "lock_version": "1.41.3",
+      "installed_version": "1.41.3"
+    },
+    "jest": {
+      "lock_version": "29.7.0",
+      "installed_version": "29.7.0"
+    }
+  },
+  "client": {
+    "react": {
+      "lock_version": "18.3.1",
+      "installed_version": "18.3.1"
+    },
+    "vite": {
+      "lock_version": "5.4.21",
+      "installed_version": "5.4.21"
+    },
+    "axios": {
+      "lock_version": "1.20.0",
+      "installed_version": "1.20.0"
+    },
+    "react-router-dom": {
+      "lock_version": "7.18.3",
+      "installed_version": "7.18.3"
+    },
+    "vitest": {
+      "lock_version": "4.1.12",
+      "installed_version": "4.1.12"
+    },
+    "@mediapipe/tasks-vision": {
+      "lock_version": "0.10.32",
+      "installed_version": "0.10.32"
+    }
+  },
+  "customer-app": {
+    "expo": {
+      "lock_version": "52.0.49",
+      "installed_version": "52.0.49"
+    },
+    "react-native": {
+      "lock_version": "0.76.9",
+      "installed_version": "0.76.9"
+    },
+    "react": {
+      "lock_version": "18.3.1",
+      "installed_version": "18.3.1"
+    },
+    "expo-location": {
+      "lock_version": "18.0.10",
+      "installed_version": "18.0.10"
+    },
+    "expo-router": {
+      "lock_version": "4.0.22",
+      "installed_version": "4.0.22"
+    },
+    "jest": {
+      "lock_version": "29.7.0",
+      "installed_version": "29.7.0"
+    },
+    "typescript": {
+      "lock_version": "5.9.3",
+      "installed_version": "5.9.3"
+    }
+  },
+  "worker-app": {
+    "expo": {
+      "lock_version": "52.0.49",
+      "installed_version": "52.0.49"
+    },
+    "react-native": {
+      "lock_version": "0.76.9",
+      "installed_version": "0.76.9"
+    },
+    "expo-camera": {
+      "lock_version": "16.0.18",
+      "installed_version": "16.0.18"
+    },
+    "@react-native-ml-kit/face-detection": {
+      "lock_version": "2.0.1",
+      "installed_version": "2.0.1"
+    },
+    "@mediapipe/tasks-vision": {
+      "lock_version": "0.10.32",
+      "installed_version": "0.10.32"
+    },
+    "expo-task-manager": {
+      "lock_version": "12.0.6",
+      "installed_version": "12.0.6"
+    },
+    "expo-notifications": {
+      "lock_version": "0.29.14",
+      "installed_version": "0.29.14"
+    }
+  }
+}

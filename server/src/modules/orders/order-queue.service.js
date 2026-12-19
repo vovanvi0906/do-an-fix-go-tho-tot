@@ -7,6 +7,8 @@ import {
 import { Queue, Worker } from 'bullmq';
 import { ConfigService } from '@nestjs/config';
 import { PrismaService } from '../../infrastructure/database/prisma.service';
+import { orderMatchingDeadline, workerOfferExpiresAt } from './worker-offer-window';
+import { expireOrderMatching, reconcileExpiredMatching } from './order-matching-expiry';
 
 /**
  * OrderQueueService
@@ -55,6 +57,10 @@ export class OrderQueueService {
   }
 
   async onModuleInit() {
+    const sweep = () => reconcileExpiredMatching(this).catch(error => console.warn('[Matching expiry]', error.message));
+    void sweep();
+    this.expiryTimer = setInterval(sweep, 30000);
+    this.expiryTimer.unref();
     try {
       this.queue = new Queue(this.queueName, { connection: this.connection });
 
@@ -82,8 +88,23 @@ export class OrderQueueService {
   }
 
   async onModuleDestroy() {
+    clearInterval(this.expiryTimer);
     if (this.worker) await this.worker.close();
     if (this.queue) await this.queue.close();
+  }
+
+  async scheduleMatchingExpiry(order) {
+    const deadline = orderMatchingDeadline(order);
+    if (!this.queue || deadline === null) return;
+    try {
+      await this.queue.add('expire-order-matching', { orderId: order.id }, {
+        delay: Math.max(0, deadline - Date.now()), jobId: `expiry-${order.id}-${deadline}`,
+        attempts: 5, backoff: { type: 'exponential', delay: 1000 }, removeOnComplete: true, removeOnFail: 100,
+      });
+    } catch (error) {
+      // The order is already committed; the DB sweep will still expire it.
+      console.warn('[Matching expiry] Using database reconciliation:', error.message);
+    }
   }
 
   /**
@@ -124,6 +145,7 @@ export class OrderQueueService {
    * Xử lý delayed job mở rộng bán kính tìm kiếm
    */
   async processJob(job) {
+    if (job.name === 'expire-order-matching') return expireOrderMatching(this, job.data.orderId);
     const { orderId, attempt, currentRadius } = job.data;
     console.log(
       `🔍 [BullMQ Worker] Đang kiểm tra đơn ${orderId} (attempt: ${attempt})...`,
@@ -135,6 +157,10 @@ export class OrderQueueService {
     });
 
     if (!order) return;
+    if (['SEARCHING_WORKER', 'SEARCHING'].includes(order.status) && !order.workerId && !workerOfferExpiresAt(order)) {
+      await expireOrderMatching(this, orderId);
+      return;
+    }
 
     // Chỉ mở rộng nếu đơn hàng vẫn đang ở trạng thái tìm thợ và chưa có ai nhận
     if (

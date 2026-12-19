@@ -1,0 +1,10 @@
+test_empty_never_becomes_zero_error (test_face_metrics.MetricsTests.test_empty_never_becomes_zero_error) ... ok
+test_identity_denominators_keep_nonacquisition_separate (test_face_metrics.MetricsTests.test_identity_denominators_keep_nonacquisition_separate) ... ok
+test_invalid_duplicate_and_image_payloads_reject (test_face_metrics.MetricsTests.test_invalid_duplicate_and_image_payloads_reject) ... ok
+test_latency_uses_observed_values_only (test_face_metrics.MetricsTests.test_latency_uses_observed_values_only) ... ok
+test_pad_species_denominators (test_face_metrics.MetricsTests.test_pad_species_denominators) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

@@ -1,0 +1,391 @@
+{
+  "basis": "18 outcomes traced to user-provided registered topic on 2026-12-16, see18; acceptance refinement and advisor approval outstanding",
+  "weighting": "equal outcome weights; PARTIAL/BROKEN/NOT_IMPLEMENTED receive no credit; IMPLEMENTED is source, not E2E",
+  "rows": [
+    {
+      "id": "B01",
+      "requirement": "Tìm/chọn dịch vụ, ảnh sự cố và tạo đơn On-Demand",
+      "source_section": "Mô tả; sản phẩm Customer; chuẩn đầu ra",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "B"
+      ],
+      "audit_mapping": "R03,R06",
+      "evidence": "OrdersService.createOrder:112; bookingService.createBooking",
+      "limitation": "Catalog active, giá server, order/history; runtime chưa full"
+    },
+    {
+      "id": "B02",
+      "requirement": "GPS tìm/phát đơn cho thợ phù hợp gần nhất",
+      "source_section": "Mô tả; mục tiêu nền tảng",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "audit_mapping": "R07,R08",
+      "evidence": "OrdersService.matchNearbyWorkers:433; radius-expansion.js:7",
+      "limitation": "SQL distance+eligibility+queue; chưa DB race dispatch"
+    },
+    {
+      "id": "B03",
+      "requirement": "Theo dõi vị trí thợ, điều hướng/tiến độ realtime",
+      "source_section": "Sản phẩm Customer/Worker; mục tiêu đa nền tảng",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "audit_mapping": "R10,R13,R26",
+      "evidence": "OrderTravelService; travelTracking.js; job/[id].jsx",
+      "limitation": "2GPS DBtests PASS; native/navigation/reconnect chưa runtime"
+    },
+    {
+      "id": "B04",
+      "requirement": "Đăng ký hồ sơ người lao động và Admin duyệt",
+      "source_section": "Sản phẩm Worker/Admin",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R01,R02,R22",
+      "evidence": "AuthService; AdminService; WorkerApprovalForm",
+      "limitation": "Có route/API/action thật, unit không chứng minh KYC thật"
+    },
+    {
+      "id": "B05",
+      "requirement": "Người lao động nhận/từ chối đơn và cập nhật công việc",
+      "source_section": "Sản phẩm Worker; chuẩn đầu ra",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "B"
+      ],
+      "audit_mapping": "R08,R12,R13",
+      "evidence": "OrderWorkflowService.transition; worker dashboard:544",
+      "limitation": "Bỏ qua offer là từ chối tại UI; chưa ledger từ chối riêng; Start guards có"
+    },
+    {
+      "id": "B06",
+      "requirement": "Face Verification người lao động trước ca làm",
+      "source_section": "Mô tả; mục tiêu AI; chuẩn đầu ra",
+      "status": "PARTIAL",
+      "modules": [
+        "W",
+        "A",
+        "B",
+        "I"
+      ],
+      "audit_mapping": "R09,R12",
+      "evidence": "FaceCoreService; face_models.py; workflow:229",
+      "limitation": "Pretrained identity+proof; PAD experimental; chưa thực nghiệm người thật đủ và thời điểm ca cần chốt"
+    },
+    {
+      "id": "B07",
+      "requirement": "Nhận diện/phân loại sự cố từ ảnh, gợi ý dịch vụ và chi phí",
+      "source_section": "Mô tả; mục tiêu AI",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "B",
+        "I"
+      ],
+      "audit_mapping": "R04,R05,R06",
+      "evidence": "recommendation/router.py; clip_classifier.py; OrdersService.createOrder",
+      "limitation": "Có object/category→catalog+giá; chưa chứng minh phân loại fault/hư hỏng"
+    },
+    {
+      "id": "B08",
+      "requirement": "Before–After validation hỗ trợ nghiệm thu chất lượng",
+      "source_section": "Mô tả; mục tiêu AI; chuẩn đầu ra",
+      "status": "BROKEN",
+      "modules": [
+        "C",
+        "W",
+        "B",
+        "I"
+      ],
+      "audit_mapping": "R14,R15",
+      "evidence": "main.py:311/532; FastApiAiClient.compareBeforeAfter; verifyCompletion:639",
+      "limitation": "Heuristic/CV không quality classifier;2lỗi giả PASS tái hiện"
+    },
+    {
+      "id": "B09",
+      "requirement": "Thanh toán và kết thúc đơn theo nghiệp vụ",
+      "source_section": "Mô tả; sản phẩm Customer; chuẩn đầu ra",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "audit_mapping": "R15,R16",
+      "evidence": "OrdersService.acceptCompletion:669; wallet.domain:settleDirectPayment",
+      "limitation": "Có direct receipt và COMPLETED; không bank/gateway proof; B11 đánh giá riêng phần chuyển ví"
+    },
+    {
+      "id": "B10",
+      "requirement": "Tự tính/khấu trừ hoa hồng cấu hình theo đơn",
+      "source_section": "Mô tả; Admin; mục tiêu giao dịch",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "W",
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R17,R23",
+      "evidence": "wallet.domain:orderAmounts/postLedger; adminCommissions.service.js",
+      "limitation": "Có commission record/debit và setting; fee chưa phải tiền đã chuyển ra ngân hàng"
+    },
+    {
+      "id": "B11",
+      "requirement": "Sau thanh toán chuyển thu nhập ròng vào ví người lao động",
+      "source_section": "Mô tả câu dòng tiền",
+      "status": "NOT_IMPLEMENTED",
+      "modules": [
+        "W",
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R16,R17",
+      "evidence": "wallet.domain.js:102–162; AppModule:25",
+      "limitation": "Flow active trừfee khỏi ví vận hành, không creditnet; legacy payout chưa active"
+    },
+    {
+      "id": "B12",
+      "requirement": "Quản lý thu nhập và rút tiền của người lao động",
+      "source_section": "Sản phẩm Worker; mục tiêu đa nền tảng",
+      "status": "PARTIAL",
+      "modules": [
+        "W",
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R17,R18",
+      "evidence": "worker-wallet.service.js; earnings.jsx; WalletActionForm.jsx",
+      "limitation": "Có earnings/withdraw operating balance; thiếu liên hệ rút income credit B11"
+    },
+    {
+      "id": "B13",
+      "requirement": "Khách đánh giá sau sử dụng dịch vụ",
+      "source_section": "Sản phẩm Customer",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "audit_mapping": "R21",
+      "evidence": "OrdersService.reviewOrder:687; OrderReviewCard.jsx",
+      "limitation": "Có owner/stage logic và UI; HTTP DB chưa runtime mới"
+    },
+    {
+      "id": "B14",
+      "requirement": "Admin quản lý danh mục dịch vụ",
+      "source_section": "Sản phẩm Admin",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R03,R22",
+      "evidence": "adminCategories.service.js; adminServices.service.js; AdminService",
+      "limitation": "List/detail/filter/CRUD/status source; chưa browser CRUDlive"
+    },
+    {
+      "id": "B15",
+      "requirement": "Admin quản lý giao dịch và dòng tiền",
+      "source_section": "Sản phẩm Admin; mục tiêu giao dịch",
+      "status": "IMPLEMENTED",
+      "modules": [
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R17,R18,R23",
+      "evidence": "financeService.js; walletService.js; AdminService",
+      "limitation": "Có ledger/reconciliation/review; cần reconcile theo mô hình đề tài B11"
+    },
+    {
+      "id": "B16",
+      "requirement": "Admin giải quyết tranh chấp",
+      "source_section": "Sản phẩm Admin",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B"
+      ],
+      "audit_mapping": "R20,R24",
+      "evidence": "order-status.js:59; adminDisputes.service.js; SupportService",
+      "limitation": "Ticket workflow có, Order.DISPUTED không outgoing; chưa end-to-end resolution"
+    },
+    {
+      "id": "B17",
+      "requirement": "Chat thời gian thực qua WebSocket",
+      "source_section": "Sản phẩm Backend định vị/chat",
+      "status": "NOT_IMPLEMENTED",
+      "modules": [
+        "C",
+        "W",
+        "B"
+      ],
+      "audit_mapping": "R26",
+      "evidence": "AppModule; orders.gateway.js SubscribeMessage inventory",
+      "limitation": "Có support messages nhưng chưa chat Customer–Worker; không tính socket GPS thành chat"
+    },
+    {
+      "id": "B18",
+      "requirement": "Bàn giao source, tài liệu PT-TK/DB/API và kết quả test",
+      "source_section": "Chuẩn đầu ra/bàn giao",
+      "status": "PARTIAL",
+      "modules": [
+        "C",
+        "W",
+        "A",
+        "B",
+        "I"
+      ],
+      "audit_mapping": "R01–R26",
+      "evidence": "docs; schema; Swagger;08;10",
+      "limitation": "Có source/tài liệu/test,thiếu đồng bộ baseline,báo cáo KLTN/thực nghiệm đầy đủ"
+    }
+  ],
+  "summary": {
+    "Customer App": {
+      "numerator": 5,
+      "denominator": 10,
+      "percent": 50.0,
+      "included_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B07",
+        "B08",
+        "B09",
+        "B13",
+        "B16",
+        "B17",
+        "B18"
+      ],
+      "implemented_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B09",
+        "B13"
+      ]
+    },
+    "Worker App": {
+      "numerator": 7,
+      "denominator": 14,
+      "percent": 50.0,
+      "included_ids": [
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B16",
+        "B17",
+        "B18"
+      ],
+      "implemented_ids": [
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B09",
+        "B10",
+        "B13"
+      ]
+    },
+    "Admin Web": {
+      "numerator": 4,
+      "denominator": 9,
+      "percent": 44.44,
+      "included_ids": [
+        "B04",
+        "B06",
+        "B10",
+        "B11",
+        "B12",
+        "B14",
+        "B15",
+        "B16",
+        "B18"
+      ],
+      "implemented_ids": [
+        "B04",
+        "B10",
+        "B14",
+        "B15"
+      ]
+    },
+    "Backend": {
+      "numerator": 10,
+      "denominator": 18,
+      "percent": 55.56,
+      "included_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17",
+        "B18"
+      ],
+      "implemented_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B09",
+        "B10",
+        "B13",
+        "B14",
+        "B15"
+      ]
+    },
+    "AI Service": {
+      "numerator": 0,
+      "denominator": 4,
+      "percent": 0.0,
+      "included_ids": [
+        "B06",
+        "B07",
+        "B08",
+        "B18"
+      ],
+      "implemented_ids": []
+    },
+    "Toàn hệ thống": {
+      "numerator": 10,
+      "denominator": 18,
+      "percent": 55.56
+    }
+  }
+}

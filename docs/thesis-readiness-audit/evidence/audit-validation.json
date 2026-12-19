@@ -1,0 +1,79 @@
+{
+  "sourceFilesCompared": 1631,
+  "applicationSourceChangesSinceSnapshot": [],
+  "requirementCount": 18,
+  "requirementStatusCounts": {
+    "IMPLEMENTED": 10,
+    "PARTIAL": 5,
+    "BROKEN": 1,
+    "NOT_IMPLEMENTED": 2
+  },
+  "jsonTestCounts": [
+    [
+      "backend-unit-results.json",
+      467,
+      0,
+      0
+    ],
+    [
+      "customer-jest.json",
+      296,
+      9,
+      0
+    ],
+    [
+      "worker-jest.json",
+      363,
+      16,
+      0
+    ],
+    [
+      "admin-vitest.json",
+      121,
+      0,
+      0
+    ]
+  ],
+  "finalAiUniquePass": 29,
+  "finalTravelDbPass": 2,
+  "totalTestsReported": 1303,
+  "totalPass": 1278,
+  "totalFail": 25,
+  "brokenMarkdownLinks": [],
+  "gitTrackedChanges": [
+    "build-run/run-worker-app.sh"
+  ],
+  "requiredDocumentsPresent": [
+    "README.md",
+    "00-executive-summary.md",
+    "01-iuh-evaluation-rubric.md",
+    "02-requirement-traceability-matrix.md",
+    "03-technology-evaluation.md",
+    "04-business-analysis-modeling.md",
+    "05-system-design-evaluation.md",
+    "06-implementation-audit.md",
+    "07-ai-evaluation.md",
+    "08-testing-evaluation.md",
+    "09-test-cases.md",
+    "10-thesis-report-readiness.md",
+    "11-defense-questions.md",
+    "12-defense-demo-script.md",
+    "13-scoring-assessment.md",
+    "14-gap-analysis.md",
+    "15-prioritized-action-plan.md",
+    "16-progress-checklist.md",
+    "17-evidence-index.md"
+  ],
+  "testCaseCount": 35,
+  "testCaseStatuses": {
+    "PASS": 7,
+    "FAIL": 2,
+    "NOT_RUN": 26
+  },
+  "credentialShapeFindings": [],
+  "requiredDocumentCount": 19,
+  "supplementalBaseline": "18-user-provided-baseline.md",
+  "finalTrackedChanges": [
+    "build-run/run-worker-app.sh"
+  ]
+}

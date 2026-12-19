@@ -14,7 +14,7 @@ import { apiClient } from '../../../services/api/apiClient';
 import { bookingService } from '../services/bookingService';
 import { orderService } from '../../../services/api/orderService';
 
-const MATCHING_TIMEOUT_SECONDS = 120;
+const MATCHING_TIMEOUT_SECONDS = 24 * 60 * 60;
 
 
 export function useBooking(initialService = null, context = {}) {
@@ -158,11 +158,15 @@ export function useBooking(initialService = null, context = {}) {
         const order = await orderService.getOrderById(id);
         // A late response cannot override cancellation, a match or a newer order.
         if (!isCurrent(id) || pendingSync !== request) return;
+        if (order.matchingExpiresAt && Number.isFinite(Date.parse(order.matchingExpiresAt))) {
+          deadlineRef.current = Date.parse(order.matchingExpiresAt);
+          updateCountdown();
+        }
         if (order.worker && !['CANCELLED', 'EXPIRED'].includes(order.status)) {
           handleOrderAccepted({ orderId: id, worker: order.worker });
         } else if (['CANCELLED', 'EXPIRED'].includes(order.status)) {
           clearInterval(countdownRef.current);
-          matchingStatusRef.current = order.status === 'CANCELLED' ? 'CANCELLED' : 'TIMEOUT';
+          matchingStatusRef.current = order.status === 'CANCELLED' && !order.cancellationReason?.startsWith('Hết thời hạn tìm thợ') ? 'CANCELLED' : 'TIMEOUT';
           setMatchingStatus(matchingStatusRef.current);
         } else if (['SEARCHING', 'SEARCHING_WORKER'].includes(order.status) && updateCountdown() === 0) {
           // Read the server first: an acceptance event may have been missed while
@@ -341,8 +345,9 @@ export function useBooking(initialService = null, context = {}) {
       setOrderId(newOrderId);
       matchingStatusRef.current = 'SEARCHING';
       setMatchingStatus('SEARCHING');
-      setRemainingSeconds(MATCHING_TIMEOUT_SECONDS);
-      deadlineRef.current = Date.now() + MATCHING_TIMEOUT_SECONDS * 1000;
+      deadlineRef.current = Date.parse(result.matchingExpiresAt || payload.scheduledAt || '') ||
+        (Date.parse(result.createdAt || '') || Date.now()) + MATCHING_TIMEOUT_SECONDS * 1000;
+      setRemainingSeconds(Math.max(0, Math.ceil((deadlineRef.current - Date.now()) / 1000)));
 
       // Only redraw the wall-clock countdown. Do not depend on JS running in background.
       clearInterval(countdownRef.current);

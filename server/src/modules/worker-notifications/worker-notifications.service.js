@@ -74,8 +74,62 @@ export class WorkerNotificationsService {
           skip: (currentPage - 1) * limit,
           take: limit,
         });
+        // Resolve only targets from this worker's inbox, in one query for the page.
+        // Enrich at read time so existing notifications gain the same useful context.
+        const jobItems = items.filter(
+          (item) =>
+            item.category === 'JOB' &&
+            ['ORDER', 'AVAILABLE_JOBS'].includes(item.target) &&
+            item.targetId,
+        );
+        const orderIds = [...new Set(jobItems.map((item) => item.targetId))];
+        const orders = orderIds.length
+          ? await tx.order.findMany({
+              where: { id: { in: orderIds } },
+              select: {
+                id: true,
+                addressText: true,
+                service: { select: { name: true } },
+                category: { select: { name: true } },
+                customerProfile: { select: { fullName: true } },
+                customer: {
+                  select: {
+                    name: true,
+                    customerProfile: { select: { fullName: true } },
+                  },
+                },
+              },
+            })
+          : [];
+        const byId = new Map(orders.map((order) => [order.id, order]));
+        const enrichedItems = items.map((item) => {
+          if (!jobItems.includes(item)) return item;
+          const order = byId.get(item.targetId);
+          const detail =
+            item.target === 'ORDER'
+              ? item.body
+                  .replace(/^Công việc #[A-Za-z0-9-]+\.?\s*/, '')
+                  .replace('Mở chi tiết để xem cập nhật.', '')
+                  .trim()
+              : '';
+          return {
+            ...item,
+            body: order
+              ? [
+                  order.service?.name ||
+                    order.category?.name ||
+                    'Dịch vụ tại nhà',
+                  `Khách hàng: ${order.customerProfile?.fullName || order.customer?.customerProfile?.fullName || order.customer?.name || 'Chưa có tên'}`,
+                  `Địa chỉ: ${order.addressText || 'Chưa có địa chỉ'}`,
+                  detail,
+                ]
+                  .filter(Boolean)
+                  .join('\n')
+              : 'Thông tin công việc không còn khả dụng. Mở chi tiết để kiểm tra.',
+          };
+        });
         return {
-          items,
+          items: enrichedItems,
           unreadCount,
           pagination: { page: currentPage, limit, total, totalPages },
         };

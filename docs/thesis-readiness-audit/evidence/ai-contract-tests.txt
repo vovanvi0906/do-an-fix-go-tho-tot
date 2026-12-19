@@ -1,0 +1,8 @@
+test_no_fault_or_service_fields (test_diagnose_contract.DiagnoseContractTests.test_no_fault_or_service_fields) ... ok
+test_public_paths_and_invalid_bytes_are_invalid_images (test_diagnose_contract.DiagnoseContractTests.test_public_paths_and_invalid_bytes_are_invalid_images) ... ok
+test_remote_catalog_sync_is_forbidden (test_diagnose_contract.DiagnoseContractTests.test_remote_catalog_sync_is_forbidden) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.098s
+
+OK

@@ -61,12 +61,12 @@ afterEach(() => {
 it('counts real time after JS timers were suspended in another app without cancelling the search', async () => {
   const { result } = await start();
   await act(async () => { jest.advanceTimersByTime(21000); });
-  expect(result.current.remainingSeconds).toBe(99);
+  expect(result.current.remainingSeconds).toBe(86379);
   AppState.currentState = 'background';
   await act(async () => { changeAppState('background'); });
   // Advance the clock, but deliver no JS interval callbacks, as Android does.
   await resumeAt(81);
-  expect(result.current.remainingSeconds).toBe(39);
+  expect(result.current.remainingSeconds).toBe(86319);
   expect(result.current.matchingStatus).toBe('SEARCHING');
   expect(bookingService.cancelBooking).not.toHaveBeenCalled();
   expect(bookingService.createBooking).toHaveBeenCalledTimes(1);
@@ -78,7 +78,7 @@ it('recovers a worker who accepted while the app was suspended, even after the c
   AppState.currentState = 'background';
   const worker = { id: 'worker', fullName: 'Thợ điện' };
   orderService.getOrderById.mockResolvedValue({ id: 'order-1', status: 'MATCHED', worker });
-  await resumeAt(180);
+  await resumeAt(86500);
   expect(result.current.remainingSeconds).toBe(0);
   expect(result.current.matchingStatus).toBe('FOUND');
   expect(result.current.assignedWorker).toEqual(worker);
@@ -88,16 +88,42 @@ it('recovers a worker who accepted while the app was suspended, even after the c
 it('finishes the wait immediately on return when the real deadline passed and server confirms no match', async () => {
   const { result } = await start();
   AppState.currentState = 'background';
-  await resumeAt(180);
+  await resumeAt(86500);
   expect(result.current.remainingSeconds).toBe(0);
   expect(result.current.matchingStatus).toBe('TIMEOUT');
   expect(bookingService.cancelBooking).not.toHaveBeenCalled();
 });
 
+it('keeps an instant request open after two minutes and expires at 24 hours', async () => {
+  const { result } = await start();
+  await resumeAt(180);
+  expect(result.current.matchingStatus).toBe('SEARCHING');
+  expect(result.current.remainingSeconds).toBe(86220);
+  await resumeAt(86400);
+  expect(result.current.matchingStatus).toBe('TIMEOUT');
+});
+
+it('searches scheduled requests immediately and stops at the appointment', async () => {
+  const hook = renderHook(() => useBooking(service));
+  await act(async () => {});
+  await act(async () => hook.result.current.submitOrder({ lat: 10.8, lng: 106.7, scheduleType: 'SCHEDULED', scheduledAt: new Date(startTime + 3600000).toISOString() }));
+  expect(hook.result.current.remainingSeconds).toBe(3600);
+  expect(hook.result.current.matchingStatus).toBe('SEARCHING');
+  await resumeAt(3600);
+  expect(hook.result.current.matchingStatus).toBe('TIMEOUT');
+});
+
+it('shows timeout when the server persists a no-worker expiry while the app was closed', async () => {
+  const { result } = await start();
+  orderService.getOrderById.mockResolvedValue({ status: 'CANCELLED', cancellationReason: 'Hết thời hạn tìm thợ nhưng chưa có thợ nhận đơn.' });
+  await emit('connect');
+  expect(result.current.matchingStatus).toBe('TIMEOUT');
+});
+
 it('keeps matching through temporary network loss and recovers the server result on reconnect', async () => {
   const { result } = await start();
   orderService.getOrderById.mockRejectedValueOnce(new Error('Network Error'));
-  await resumeAt(180);
+  await resumeAt(86500);
   expect(result.current.matchingStatus).toBe('SEARCHING');
   expect(result.current.remainingSeconds).toBe(0);
   const worker = { id: 'worker' };
@@ -123,7 +149,7 @@ it('refreshes on return even when a pre-background request is still suspended', 
   AppState.currentState = 'background';
   await act(async () => { changeAppState('background'); });
   orderService.getOrderById.mockResolvedValue({ status: 'MATCHED', worker: { id: 'worker' } });
-  await resumeAt(180);
+  await resumeAt(86500);
   expect(result.current.matchingStatus).toBe('FOUND');
   await act(async () => { resolveStaleSnapshot({ status: 'SEARCHING_WORKER' }); });
   expect(result.current.matchingStatus).toBe('FOUND');
@@ -168,7 +194,7 @@ it('waits for initial GPS on the first submit and blocks duplicate submissions',
   expect(bookingService.createBooking).not.toHaveBeenCalled();
   await act(async () => { expect(await result.current.submitOrder()).toBeNull(); });
   await act(async () => {
-    resolvePosition({ coords: { latitude: 10.8397724, longitude: 106.6792366 } });
+    resolvePosition({ timestamp: Date.now(), coords: { latitude: 10.8397724, longitude: 106.6792366, accuracy: 10 } });
     await submission;
   });
   expect(Location.getCurrentPositionAsync).toHaveBeenCalledTimes(1);
