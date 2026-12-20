@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "services": [
+    "ai-service",
+    "backend",
+    "caddy",
+    "postgres",
+    "redis"
+  ],
+  "published_ports": [
+    {
+      "mode": "ingress",
+      "host_ip": "127.0.0.1",
+      "target": 80,
+      "published": "18080",
+      "protocol": "tcp"
+    },
+    {
+      "mode": "ingress",
+      "host_ip": "127.0.0.1",
+      "target": 443,
+      "published": "18443",
+      "protocol": "tcp"
+    }
+  ],
+  "network_internal": {
+    "app": true,
+    "data": true,
+    "egress": false
+  },
+  "note": "Schema and port boundary validation only; no image build/startup."
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "Current Node22 production image after production-baseline migrate deploy. Synthetic actors only; no development data or provider requests.",
+  "tests": {
+    "startup_and_health": {
+      "status": "PASS",
+      "http": [
+        [
+          "/api/health",
+          200
+        ],
+        [
+          "/api/health/ready",
+          200
+        ],
+        [
+          "/api/docs",
+          404
+        ]
+      ]
+    },
+    "restart": {
+      "status": "PASS"
+    }
+  },
+  "network_checks": [
+    {
+      "label": "root rejects anonymous",
+      "status": "PASS"
+    },
+    {
+      "label": "root rejects customer",
+      "status": "PASS"
+    },
+    {
+      "label": "root rejects refresh",
+      "status": "PASS"
+    },
+    {
+      "label": "root allows active admin",
+      "status": "PASS"
+    },
+    {
+      "label": "websocket rejects unapproved Origin",
+      "status": "PASS"
+    },
+    {
+      "label": "/orders allows admin",
+      "status": "PASS"
+    },
+    {
+      "label": "/orders rejects anonymous",
+      "status": "PASS"
+    },
+    {
+      "label": "/face-reviews allows admin",
+      "status": "PASS"
+    },
+    {
+      "label": "/face-reviews rejects anonymous",
+      "status": "PASS"
+    },
+    {
+      "label": "/admin-notifications allows admin",
+      "status": "PASS"
+    },
+    {
+      "label": "/admin-notifications rejects anonymous",
+      "status": "PASS"
+    },
+    {
+      "label": "REST CORS exact origin",
+      "status": "PASS"
+    }
+  ],
+  "node": "v22.24.0",
+  "user": "1000",
+  "resource_snapshot": {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.32%",
+    "Container": "fixgo-image-qa-aab9badb-backend",
+    "ID": "84dbe0fab30b",
+    "MemPerc": "7.56%",
+    "MemUsage": "77.39MiB / 1GiB",
+    "Name": "fixgo-image-qa-aab9badb-backend",
+    "NetIO": "68.3kB / 42.7kB",
+    "PIDs": "26"
+  },
+  "image_id": "sha256:f586926093f9bcf149d39658dc86d82bc553fd6420d8172cbb4a76ac08691b33"
+}

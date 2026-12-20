@@ -1,0 +1,104 @@
+{
+  "tests": {
+    "staged_artifacts": {
+      "status": "PASS",
+      "verified_files": 30
+    },
+    "startup_inference_face_refusal": {
+      "status": "PASS"
+    },
+    "restart_liveness": {
+      "status": "PASS"
+    },
+    "no_public_ports": {
+      "status": "PASS"
+    },
+    "image_allowlist_and_cpu": {
+      "status": "PASS"
+    }
+  },
+  "image": "fixgo/ai-service:aws-phase2-local-dce7336",
+  "source_env_modified": false,
+  "probe": {
+    "scope": "Production Python3.12 CPU image; synthetic existing fixtures; backend intentionally unavailable in this standalone check.",
+    "liveness_http": 200,
+    "readiness_http": 503,
+    "readiness": {
+      "status": "not_ready",
+      "checks": {
+        "clip": true,
+        "yolo_cls": true,
+        "opencv_cv": true,
+        "face_detector": true,
+        "face_recognizer": true,
+        "backend_catalog": false,
+        "pad_approved": false
+      }
+    },
+    "models_loaded": {
+      "yolo_cls": true,
+      "face_detector": true,
+      "face_recognizer": true,
+      "opencv_cv": true,
+      "clip": true
+    },
+    "inference": [
+      {
+        "fixture": "sample_appliance.jpg",
+        "seconds": 0.13384206800037646,
+        "recognitionStatus": "AMBIGUOUS",
+        "candidate_ids": [
+          "cong-tac-thong-minh-relay",
+          "cong-tac-dien",
+          "tu-lanh-tu-lanh-side-by-side"
+        ]
+      },
+      {
+        "fixture": "sample_garden.jpg",
+        "seconds": 0.29364917100065213,
+        "recognitionStatus": "UNKNOWN",
+        "candidate_ids": []
+      },
+      {
+        "fixture": "sample_face.jpg",
+        "seconds": 0.20740099500017095,
+        "recognitionStatus": "UNKNOWN",
+        "candidate_ids": []
+      }
+    ],
+    "face": {
+      "identityModelReady": true,
+      "padEvaluated": false,
+      "padErrorCode": "PAD_BLOCKED_DATA",
+      "blank_enrollment_rejected": true,
+      "unauthorized_internal_call_rejected": true
+    },
+    "pad_technical_measurement": {
+      "seconds": 0.00278835000062827,
+      "finite": true,
+      "approval": "NOT_EVALUATED"
+    },
+    "versions": {
+      "torch": "2.14.1+cpu",
+      "torchvision": "0.29.1+cpu",
+      "openvino": "2026.4.1",
+      "numpy": "2.5.4",
+      "transformers": "5.20.2"
+    },
+    "torch_cuda": null,
+    "server_rss_bytes": 1223630848,
+    "quality_equivalence": "NOT_EVALUATED: technical semantic smoke only; no actual presentation-attack or identity trials"
+  },
+  "resources": {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.15%",
+    "Container": "fixgo-ai-image-qa-9efa6b6e",
+    "ID": "5ea82f4690b3",
+    "MemPerc": "14.16%",
+    "MemUsage": "434.9MiB / 3GiB",
+    "Name": "fixgo-ai-image-qa-9efa6b6e",
+    "NetIO": "0B / 0B",
+    "PIDs": "10"
+  },
+  "container_inspect": {}
+}

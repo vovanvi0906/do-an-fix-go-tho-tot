@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "staging_directory": "/tmp/fixgo-production-model-bundle-verified-dce7336",
+  "artifacts": 30,
+  "bytes": 676135689,
+  "verification": "source and copy SHA256 match inventory",
+  "scope": "Local model artifacts only; no transfer or cloud deployment."
+}

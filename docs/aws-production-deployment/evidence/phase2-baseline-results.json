@@ -1,0 +1,68 @@
+{
+  "scope": "CANDIDATE only. Schema-only local snapshot; synthetic catalog rows; no real database writes or business data export.",
+  "tests": {
+    "fresh_migrate_deploy": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "schema_drift": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "foreign_keys_validated": {
+      "status": "PASS"
+    },
+    "interrupted_archive_keeps_legacy_history": {
+      "status": "PASS"
+    },
+    "backup_restore_adopt_migrate": {
+      "status": "PASS",
+      "exit_code": 0,
+      "archived_history_records": 20
+    },
+    "idempotent_resume": {
+      "status": "PASS"
+    },
+    "custom_objects_indexes_constraints_extensions_preserved": {
+      "status": "PASS",
+      "counts": {
+        "functions": 28,
+        "triggers": 51,
+        "constraints": 168,
+        "indexes": 159,
+        "requiredExtensions": 2
+      }
+    },
+    "catalog_target_data_preserved": {
+      "status": "PASS",
+      "categories": 1,
+      "targets": 1,
+      "services": 2,
+      "nullable_legacy_target_preserved": true
+    },
+    "reviewed_metadata_recovery": {
+      "status": "PASS",
+      "business_data_changed": false
+    },
+    "future_migration_and_safe_rollback_refusal": {
+      "status": "PASS"
+    },
+    "baseline_approval": {
+      "status": "PASS",
+      "scope": "User approved source workflow and disposable testing only; no real database operation."
+    }
+  },
+  "extensions": [
+    "btree_gist",
+    "fuzzystrmatch",
+    "plpgsql",
+    "postgis",
+    "postgis_tiger_geocoder",
+    "postgis_topology"
+  ],
+  "foreign_keys_unvalidated": 0,
+  "custom_objects": {
+    "triggers": 52,
+    "checks": 23
+  }
+}

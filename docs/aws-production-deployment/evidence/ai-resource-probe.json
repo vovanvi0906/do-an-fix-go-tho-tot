@@ -1,0 +1,24 @@
+{
+  "clip_load_seconds": 4.138359008999942,
+  "category_load_seconds": 0.029896704999828216,
+  "pad_capabilities": {
+    "padEvaluated": false,
+    "padModelVersion": null,
+    "padEvaluationReference": null,
+    "padErrorCode": "PAD_BLOCKED_DATA"
+  },
+  "pad_inference_seconds": 0.004108850000193343,
+  "pad_measurement_finite": true,
+  "clip_inference_seconds": 0.05875626800025202,
+  "category_inference_seconds": 0.023036606999994547,
+  "observer_explicit_load_seconds": 0.1260518740000407,
+  "observer_explicit_inference_seconds": 0.16826414200022555,
+  "observer_status": "no_detection",
+  "max_rss_kib": 1620844,
+  "torch_version": "2.14.1+cu130",
+  "torch_cuda_build": "13.0",
+  "device": "cpu",
+  "python": "3.14.4",
+  "threads": 8,
+  "scope": "Local CPU technical smoke on existing synthetic fixture. Observer explicitly loaded in probe, not in serving pipeline. No quality equivalence claim."
+}

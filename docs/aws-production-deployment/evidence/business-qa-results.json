@@ -1,0 +1,33 @@
+{
+  "scope": "Existing scripts against uniquely-created tmpfs PostgreSQL. No development database, real users or provider transactions.",
+  "tests": {
+    "symptoms": {
+      "status": "FAIL",
+      "exit_code": 1
+    },
+    "support": {
+      "status": "FAIL",
+      "exit_code": 1
+    },
+    "bank-accounts": {
+      "status": "FAIL",
+      "exit_code": 1
+    },
+    "worker-services": {
+      "status": "FAIL",
+      "exit_code": 1
+    },
+    "worker-wallet": {
+      "status": "FAIL",
+      "exit_code": 1
+    },
+    "vouchers": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "admin-notifications": {
+      "status": "PASS",
+      "exit_code": 0
+    }
+  }
+}

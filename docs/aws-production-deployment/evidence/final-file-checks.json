@@ -1,0 +1,8 @@
+{
+  "documentation_files": 16,
+  "internal_markdown_links": "PASS",
+  "new_private_key_dump_weight_files": "absent",
+  "private_key_markers_in_new_files": "absent",
+  "credentialed_urls": "only safe placeholders/template expressions",
+  "note": "Targeted inspection and image allowlists, not a comprehensive external secret scanner."
+}

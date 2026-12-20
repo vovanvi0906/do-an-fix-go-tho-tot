@@ -1,0 +1,18 @@
+{
+  "install": {
+    "status": "PASS",
+    "exit_code": 0
+  },
+  "generate": {
+    "status": "PASS",
+    "exit_code": 0
+  },
+  "build": {
+    "status": "PASS",
+    "exit_code": 0
+  },
+  "unit": {
+    "status": "PASS",
+    "exit_code": 0
+  }
+}

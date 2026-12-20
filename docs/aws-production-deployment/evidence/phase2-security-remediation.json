@@ -1,0 +1,1470 @@
+{
+  "before_runtime": {
+    "info": 0,
+    "low": 0,
+    "moderate": 12,
+    "high": 14,
+    "critical": 3,
+    "total": 29
+  },
+  "after_runtime_image": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "after_full_including_dev": {
+    "info": 0,
+    "low": 0,
+    "moderate": 22,
+    "high": 0,
+    "critical": 0,
+    "total": 22
+  },
+  "findings": [
+    {
+      "package": "@nestjs/platform-express",
+      "before_versions": [
+        "11.1.28"
+      ],
+      "severity": "high",
+      "direct": true,
+      "nodes": [
+        "node_modules/@nestjs/platform-express"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/platform-express"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "multer"
+      ],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "11.2.14"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "@nestjs/swagger",
+      "before_versions": [
+        "11.4.6"
+      ],
+      "severity": "high",
+      "direct": true,
+      "nodes": [
+        "node_modules/@nestjs/swagger"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/swagger"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "js-yaml"
+      ],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "11.4.8"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "@prisma/config",
+      "before_versions": [
+        "6.19.3"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/@prisma/config"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "prisma",
+            "@prisma/config"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "deepmerge-ts",
+        "effect"
+      ],
+      "assessment": "Propagation từ deepmerge/effect; fix scoped children, không upgrade Prisma7.",
+      "after_versions": [
+        "6.19.3"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "body-parser",
+      "before_versions": [
+        "2.3.0"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/body-parser"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/platform-express",
+            "express",
+            "body-parser"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-27r3-jxmh-p828",
+          "url": "https://github.com/advisories/GHSA-27r3-jxmh-p828",
+          "title": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
+          "range": ">=2.0.0 <2.4.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "2.4.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "bullmq",
+      "before_versions": [
+        "6.3.4"
+      ],
+      "severity": "moderate",
+      "direct": true,
+      "nodes": [
+        "node_modules/bullmq"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "bullmq"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "semver"
+      ],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "6.9.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "cloudinary",
+      "before_versions": [
+        "1.41.3"
+      ],
+      "severity": "high",
+      "direct": true,
+      "nodes": [
+        "node_modules/cloudinary"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "cloudinary"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-g4mf-96x5-5m2c",
+          "url": "https://github.com/advisories/GHSA-g4mf-96x5-5m2c",
+          "title": "Cloudinary Node SDK is vulnerable to Arbitrary Argument Injection through parameters that include an ampersand",
+          "range": "<2.7.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "SDK upload runtime; nâng SDK2.12 và scoped peer override, test stream/options/metadata/errors/delete không gọi provider thật.",
+      "after_versions": [
+        "2.12.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "cross-spawn",
+      "before_versions": [
+        "7.0.6"
+      ],
+      "severity": "critical",
+      "direct": false,
+      "nodes": [
+        "node_modules/cross-spawn"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "development",
+          "chain": [
+            "eslint",
+            "cross-spawn"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-ghv9-86vm-4v8m",
+          "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+          "title": "cross-spawn: Command injection on Windows when spawning batch files",
+          "range": ">=7.0.0 <7.1.0"
+        },
+        {
+          "id": "GHSA-m6qr-m48x-3xhh",
+          "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+          "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+          "range": ">=7.0.4 <7.1.0"
+        },
+        {
+          "id": "GHSA-w3gc-668g-rf8f",
+          "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+          "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+          "range": ">=7.0.0 <7.1.1"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Tooling/process spawn trong dependency chain; không tìm thấy API nhận command trực tiếp từ người dùng. Patch transitive.",
+      "after_versions": [
+        "7.1.2"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "deepmerge-ts",
+      "before_versions": [
+        "7.1.5"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/deepmerge-ts"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "prisma",
+            "@prisma/config",
+            "deepmerge-ts"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-ggr8-5vv4-36mx",
+          "url": "https://github.com/advisories/GHSA-ggr8-5vv4-36mx",
+          "title": "DeepmergeTS has stack exhaustion when merging recursive object graphs",
+          "range": "<8.0.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Prisma config CLI; pin8.0.3 có breaking-major nên kiểm generate/migrate/diff/adoption thực tế.",
+      "after_versions": [
+        "8.0.3"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "effect",
+      "before_versions": [
+        "3.21.0"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/effect"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "prisma",
+            "@prisma/config",
+            "effect"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-7589-6fvf-x4pw",
+          "url": "https://github.com/advisories/GHSA-7589-6fvf-x4pw",
+          "title": "Effect: ReDoS in Schema.TemplateLiteral compiled regex",
+          "range": "<=3.22.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Prisma config CLI; cấu hình từ source tin cậy, không phải request endpoint. Pin bản3.22.6, giữ Prisma6.",
+      "after_versions": [
+        "3.22.6"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "engine.io",
+      "before_versions": [
+        "6.6.9"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/engine.io"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "socket.io",
+            "engine.io"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-2gc4-cqfq-p2gv",
+          "url": "https://github.com/advisories/GHSA-2gc4-cqfq-p2gv",
+          "title": "Socket.IO: Engine.IO Protocol Revision Mismatch DoS",
+          "range": ">=6.6.0 <6.6.10"
+        },
+        {
+          "id": "GHSA-v775-f652-7rv6",
+          "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+          "title": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+          "range": "<6.6.12"
+        },
+        {
+          "id": "GHSA-c8pq-854x-25q2",
+          "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2",
+          "title": "Socket.IO: Engine.IO DoS via memory exhaustion",
+          "range": "<6.6.13"
+        }
+      ],
+      "via_packages": [
+        "ws"
+      ],
+      "assessment": "Socket.IO ingress có thể nhận traffic không tin cậy; Caddy không thay parser validation. Ưu tiên cập nhật.",
+      "after_versions": [
+        "6.6.13"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "fast-xml-parser",
+      "before_versions": [
+        "5.11.2"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/fast-xml-parser"
+      ],
+      "dependency_chains": [],
+      "advisories": [
+        {
+          "id": "GHSA-474x-hrwr-fgx4",
+          "url": "https://github.com/advisories/GHSA-474x-hrwr-fgx4",
+          "title": "fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags",
+          "range": "<=5.11.2"
+        },
+        {
+          "id": "GHSA-7cfw-w2rf-f3jc",
+          "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc",
+          "title": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+          "range": "<=5.12.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "5.12.1"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "gaxios",
+      "before_versions": [
+        "6.7.1",
+        "7.1.3"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/@google-cloud/firestore-api/node_modules/gaxios",
+        "node_modules/@google-cloud/storage/node_modules/gaxios"
+      ],
+      "dependency_chains": [],
+      "advisories": [],
+      "via_packages": [
+        "rimraf",
+        "uuid"
+      ],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "6.7.1",
+        "7.1.3",
+        "7.3.1"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "gcp-metadata",
+      "before_versions": [
+        "8.1.4"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/@google-cloud/firestore-api/node_modules/gcp-metadata"
+      ],
+      "dependency_chains": [],
+      "advisories": [],
+      "via_packages": [
+        "gaxios"
+      ],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "6.1.1",
+        "8.1.4",
+        "9.0.4"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "glob",
+      "before_versions": [
+        "10.5.0"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/rimraf/node_modules/glob"
+      ],
+      "dependency_chains": [],
+      "advisories": [
+        {
+          "id": "GHSA-3g3m-2fjr-6pw4",
+          "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+          "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+          "range": ">=9.0.0 <13.0.7"
+        },
+        {
+          "id": "GHSA-c6wh-w8c3-cv3g",
+          "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+          "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+          "range": "<=14.0.5"
+        }
+      ],
+      "via_packages": [
+        "minimatch"
+      ],
+      "assessment": "Tooling filesystem traversal, input repo/config. Runtime branch patched14.0.9; dev branches cũ còn moderate.",
+      "after_versions": [
+        "13.0.6",
+        "14.0.9",
+        "7.2.3"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "google-gax",
+      "before_versions": [
+        "5.0.8"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/@google-cloud/firestore-api/node_modules/google-gax"
+      ],
+      "dependency_chains": [],
+      "advisories": [],
+      "via_packages": [
+        "rimraf"
+      ],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "5.0.8",
+        "6.10.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "js-yaml",
+      "before_versions": [
+        "5.2.1"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/@nestjs/swagger/node_modules/js-yaml"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/swagger",
+            "js-yaml"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-pm4m-ph32-ghv5",
+          "url": "https://github.com/advisories/GHSA-pm4m-ph32-ghv5",
+          "title": "js-yaml: Exponential parsing time in flow collections leads to denial of service",
+          "range": ">=5.0.0 <=5.2.1"
+        },
+        {
+          "id": "GHSA-r3ph-w7gj-g6xm",
+          "url": "https://github.com/advisories/GHSA-r3ph-w7gj-g6xm",
+          "title": "js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources",
+          "range": ">=5.0.0 <=5.4.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Swagger/tooling parser; Swagger disabled production, parser vẫn cập nhật trong compatible group.",
+      "after_versions": [
+        "3.15.3",
+        "4.3.3",
+        "5.5.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "minimatch",
+      "before_versions": [
+        "9.0.9"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/rimraf/node_modules/minimatch"
+      ],
+      "dependency_chains": [],
+      "advisories": [
+        {
+          "id": "GHSA-g3hv-75wg-m249",
+          "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+          "title": "minimatch has potential denial of service via globparts amplification",
+          "range": ">=7.0.0 <11.0.1"
+        },
+        {
+          "id": "GHSA-c859-jr93-m5j4",
+          "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+          "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "range": ">=7.4.0 <=11.0.7"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Tooling glob matching. Runtime branch patched; dev branches cũ còn moderate.",
+      "after_versions": [
+        "10.2.6",
+        "11.0.19",
+        "3.1.5"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "multer",
+      "before_versions": [
+        "2.2.0",
+        "2.4.0"
+      ],
+      "severity": "high",
+      "direct": true,
+      "nodes": [
+        "node_modules/@nestjs/platform-express/node_modules/multer",
+        "node_modules/multer"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/platform-express",
+            "multer"
+          ]
+        },
+        {
+          "kind": "runtime",
+          "chain": [
+            "multer"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-wc9g-mqfw-jrwm",
+          "url": "https://github.com/advisories/GHSA-wc9g-mqfw-jrwm",
+          "title": "multer vulnerable to Denial of Service via crafted multipart field names",
+          "range": "<2.3.0"
+        },
+        {
+          "id": "GHSA-qfvm-cv95-jqjf",
+          "url": "https://github.com/advisories/GHSA-qfvm-cv95-jqjf",
+          "title": "multer vulnerable to Denial of Service via file descriptor leak on aborted uploads",
+          "range": "=2.2.0"
+        },
+        {
+          "id": "GHSA-qvfw-j98x-7q72",
+          "url": "https://github.com/advisories/GHSA-qvfw-j98x-7q72",
+          "title": "multer vulnerable to file size limit bypass via async fileFilter race condition",
+          "range": "<2.3.0"
+        },
+        {
+          "id": "GHSA-535w-7cp7-47q4",
+          "url": "https://github.com/advisories/GHSA-535w-7cp7-47q4",
+          "title": "multer vulnerable to Denial of Service via oversized array index in field names",
+          "range": "<2.3.0"
+        },
+        {
+          "id": "GHSA-3pph-fpjx-jg34",
+          "url": "https://github.com/advisories/GHSA-3pph-fpjx-jg34",
+          "title": "multer vulnerable to Denial of Service via orphaned disk writes on aborted uploads",
+          "range": ">=2.2.0 <2.4.0"
+        },
+        {
+          "id": "GHSA-q7qp-rjg7-q26m",
+          "url": "https://github.com/advisories/GHSA-q7qp-rjg7-q26m",
+          "title": "multer vulnerable to Denial of Service via a pending asynchronous fileFilter after request teardown",
+          "range": ">=2.0.0 <2.5.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Multipart upload endpoints nhận bytes từ client; cập nhật tương thích trước rollout.",
+      "after_versions": [
+        "2.5.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "multer-storage-cloudinary",
+      "before_versions": [
+        "4.0.0"
+      ],
+      "severity": "high",
+      "direct": true,
+      "nodes": [
+        "node_modules/multer-storage-cloudinary"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "multer-storage-cloudinary"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "cloudinary"
+      ],
+      "assessment": "Phụ thuộc peer Cloudinary1 bị advisory; giữ API storage4, override về direct Cloudinary2 và kiểm thử contract.",
+      "after_versions": [
+        "4.0.0"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "nodemailer",
+      "before_versions": [
+        "10.0.13"
+      ],
+      "severity": "moderate",
+      "direct": true,
+      "nodes": [
+        "node_modules/nodemailer"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "nodemailer"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-8c8m-p3m8-cjg8",
+          "url": "https://github.com/advisories/GHSA-8c8m-p3m8-cjg8",
+          "title": "Nodemailer: A nested comment ends early in addressparser, releasing the rest of the comment as a recipient",
+          "range": ">=3.0.0 <10.1.4"
+        },
+        {
+          "id": "GHSA-m943-m63m-w62w",
+          "url": "https://github.com/advisories/GHSA-m943-m63m-w62w",
+          "title": "Nodemailer: A \";\" inside a quoted string or comment ends an address group early in addressparser, turning display text into a recipient",
+          "range": ">=3.0.0 <10.1.4"
+        },
+        {
+          "id": "GHSA-85x2-q946-cp5h",
+          "url": "https://github.com/advisories/GHSA-85x2-q946-cp5h",
+          "title": "Nodemailer: A \">\" inside a quoted local part ends an angle-addr early in addressparser, delivering to a domain the header does not name",
+          "range": ">=3.0.0 <10.1.4"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "SMTP address parsing; patch trong range hiện tại, chưa gửi email thật.",
+      "after_versions": [
+        "10.6.8"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "prisma",
+      "before_versions": [
+        "6.19.3"
+      ],
+      "severity": "high",
+      "direct": true,
+      "nodes": [
+        "node_modules/prisma"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "prisma"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@prisma/config"
+      ],
+      "assessment": "CLI migration có trong production image; không nhận input trực tiếp từ public API. Fixed transitive nodes, giữ6.19.3.",
+      "after_versions": [
+        "6.19.3"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "proxy-addr",
+      "before_versions": [
+        "2.0.7"
+      ],
+      "severity": "critical",
+      "direct": false,
+      "nodes": [
+        "node_modules/proxy-addr"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/platform-express",
+            "express",
+            "proxy-addr"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-jqcg-44mw-7w3h",
+          "url": "https://github.com/advisories/GHSA-jqcg-44mw-7w3h",
+          "title": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+          "range": ">=1.1.0 <2.0.8"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Express qua Caddy, trust proxy=1 hop; không dùng trust subnet thuộc advisory. Vẫn patch để bỏ dependency dễ tổn thương.",
+      "after_versions": [
+        "2.0.8"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "qs",
+      "before_versions": [
+        "6.15.3"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/qs"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "@nestjs/platform-express",
+            "express",
+            "qs"
+          ]
+        },
+        {
+          "kind": "development",
+          "chain": [
+            "supertest",
+            "superagent",
+            "qs"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-x5fp-wj9c-mxmx",
+          "url": "https://github.com/advisories/GHSA-x5fp-wj9c-mxmx",
+          "title": "qs array-limit bypass via bracket-key comma parsing",
+          "range": ">=6.14.2 <=6.15.3"
+        },
+        {
+          "id": "GHSA-4mjr-xmp4-gh2g",
+          "url": "https://github.com/advisories/GHSA-4mjr-xmp4-gh2g",
+          "title": "qs: Denial of Service via Attacker Controlled isBuffer",
+          "range": ">=2.2.5 <6.16.0"
+        },
+        {
+          "id": "GHSA-6pq8-jhm2-2vcw",
+          "url": "https://github.com/advisories/GHSA-6pq8-jhm2-2vcw",
+          "title": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+          "range": ">=6.7.0 <=6.16.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Vendor dependency chain; advisory propagation được loại bằng cập nhật/override tương thích và regression. Không chạy exploit hoặc giao dịch provider.",
+      "after_versions": [
+        "6.17.2"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "rimraf",
+      "before_versions": [
+        "5.0.10"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/rimraf"
+      ],
+      "dependency_chains": [],
+      "advisories": [],
+      "via_packages": [
+        "glob"
+      ],
+      "assessment": "Propagation qua glob/minimatch. Scoped glob14 override, Node22 CLI/migration checks.",
+      "after_versions": [
+        "5.0.10"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "semver",
+      "before_versions": [
+        "7.8.5"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/semver"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "bullmq",
+            "semver"
+          ]
+        },
+        {
+          "kind": "development",
+          "chain": [
+            "nodemon",
+            "semver"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-rfgr-cjwv-66j6",
+          "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+          "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+          "range": ">=7.0.0 <7.8.6"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Range parsing trong tooling/runtime vendor dependencies; scoped7.8.6, không ép semver5/6 sang major7.",
+      "after_versions": [
+        "5.7.3",
+        "6.3.2",
+        "7.8.6"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "socket.io-adapter",
+      "before_versions": [
+        "2.5.8"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/socket.io-adapter"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "socket.io",
+            "socket.io-adapter"
+          ]
+        }
+      ],
+      "advisories": [],
+      "via_packages": [
+        "ws"
+      ],
+      "assessment": "Socket.IO runtime; cập nhật dependency chain.",
+      "after_versions": [
+        "2.5.9"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "uuid",
+      "before_versions": [
+        "9.0.1"
+      ],
+      "severity": "moderate",
+      "direct": false,
+      "nodes": [
+        "node_modules/uuid"
+      ],
+      "dependency_chains": [],
+      "advisories": [
+        {
+          "id": "GHSA-w5hq-g745-h8pq",
+          "url": "https://github.com/advisories/GHSA-w5hq-g745-h8pq",
+          "title": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+          "range": "<11.1.1"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Runtime vendor SDK identifier generation chain; pin11.1.1 (CJS) và test SDK/startup. Không dùng như bằng chứng cryptographic hardness.",
+      "after_versions": [
+        "11.1.1"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "websocket-driver",
+      "before_versions": [
+        "0.7.5"
+      ],
+      "severity": "critical",
+      "direct": false,
+      "nodes": [
+        "node_modules/websocket-driver"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "firebase-admin",
+            "@firebase/database-compat",
+            "@firebase/database",
+            "faye-websocket",
+            "websocket-driver"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-c4gv-fww2-jp3r",
+          "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
+          "title": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+          "range": "<0.8.0"
+        },
+        {
+          "id": "GHSA-v36f-rjg3-3v46",
+          "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+          "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+          "range": "<0.8.0"
+        },
+        {
+          "id": "GHSA-9g4r-f5gq-qjrr",
+          "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr",
+          "title": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+          "range": "<0.8.0"
+        },
+        {
+          "id": "GHSA-7487-9gcw-9w8w",
+          "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w",
+          "title": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+          "range": "<0.8.1"
+        },
+        {
+          "id": "GHSA-v674-7268-hvqh",
+          "url": "https://github.com/advisories/GHSA-v674-7268-hvqh",
+          "title": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+          "range": "<0.8.1"
+        },
+        {
+          "id": "GHSA-j7r2-xppq-m353",
+          "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
+          "title": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+          "range": "<0.8.2"
+        },
+        {
+          "id": "GHSA-mxfr-rg9v-vp3c",
+          "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c",
+          "title": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+          "range": "<0.8.3"
+        },
+        {
+          "id": "GHSA-pgmr-8h6h-x8vv",
+          "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv",
+          "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+          "range": "<0.8.3"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "Firebase/outbound WebSocket client chain, không phải Socket.IO ingress parser. Patch transitive; không coi private network là bản vá.",
+      "after_versions": [
+        "0.8.3"
+      ],
+      "runtime_status": "PASS"
+    },
+    {
+      "package": "ws",
+      "before_versions": [
+        "8.21.3"
+      ],
+      "severity": "high",
+      "direct": false,
+      "nodes": [
+        "node_modules/ws"
+      ],
+      "dependency_chains": [
+        {
+          "kind": "runtime",
+          "chain": [
+            "socket.io",
+            "engine.io",
+            "ws"
+          ]
+        },
+        {
+          "kind": "development",
+          "chain": [
+            "socket.io-client",
+            "engine.io-client",
+            "ws"
+          ]
+        }
+      ],
+      "advisories": [
+        {
+          "id": "GHSA-37g9-w4hg-h9qr",
+          "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+          "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+          "range": ">=8.0.0 <8.23.0"
+        }
+      ],
+      "via_packages": [],
+      "assessment": "WebSocket runtime; cập nhật parser/dependency chain.",
+      "after_versions": [
+        "8.23.4"
+      ],
+      "runtime_status": "PASS"
+    }
+  ],
+  "residual_development_findings": [
+    {
+      "package": "@babel/cli",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@babel/cli"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "glob"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "@jest/core",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@jest/core"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/reporters",
+        "@jest/transform",
+        "jest-config",
+        "jest-resolve-dependencies",
+        "jest-runner",
+        "jest-runtime",
+        "jest-snapshot"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "@jest/expect",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@jest/expect"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "jest-snapshot"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "@jest/globals",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@jest/globals"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/expect"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "@jest/reporters",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@jest/reporters"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/transform",
+        "glob"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "@jest/transform",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@jest/transform"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "babel-plugin-istanbul"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "@nestjs/cli",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@nestjs/cli"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "glob"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "babel-jest",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/babel-jest"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/transform",
+        "babel-plugin-istanbul"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "babel-plugin-istanbul",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/babel-plugin-istanbul"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "test-exclude"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "create-jest",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/create-jest"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "jest-config"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "glob",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/@babel/cli/node_modules/glob",
+        "node_modules/@jest/reporters/node_modules/glob",
+        "node_modules/glob",
+        "node_modules/jest-config/node_modules/glob",
+        "node_modules/jest-runtime/node_modules/glob",
+        "node_modules/test-exclude/node_modules/glob"
+      ],
+      "advisories": [
+        {
+          "source": 1250742,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+          "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-400"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=9.0.0 <13.0.7"
+        },
+        {
+          "source": 1250818,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+          "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-400",
+            "CWE-405",
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=13.0.5 <=14.0.5"
+        },
+        {
+          "source": 1251594,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+          "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-20",
+            "CWE-693"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=14.0.5"
+        }
+      ],
+      "via_packages": [
+        "minimatch"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/core",
+        "jest-cli"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-circus",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-circus"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/expect",
+        "jest-runtime",
+        "jest-snapshot"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-cli",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-cli"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/core",
+        "create-jest",
+        "jest-config"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-config",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-config"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "babel-jest",
+        "glob",
+        "jest-circus",
+        "jest-runner"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-resolve-dependencies",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-resolve-dependencies"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "jest-snapshot"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-runner",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-runner"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/transform",
+        "jest-runtime"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-runtime",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-runtime"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/globals",
+        "@jest/transform",
+        "glob",
+        "jest-snapshot"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "jest-snapshot",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/jest-snapshot"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "@jest/transform"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "minimatch",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/glob/node_modules/minimatch",
+        "node_modules/nodemon/node_modules/minimatch"
+      ],
+      "advisories": [
+        {
+          "source": 1244623,
+          "name": "minimatch",
+          "dependency": "minimatch",
+          "title": "minimatch has potential denial of service via globparts amplification",
+          "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-405"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=7.0.0 <11.0.1"
+        },
+        {
+          "source": 1251034,
+          "name": "minimatch",
+          "dependency": "minimatch",
+          "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-116"
+          ],
+          "cvss": {
+            "score": 5.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+          },
+          "range": ">=7.4.0 <=11.0.7"
+        }
+      ],
+      "via_packages": [],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "nodemon",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/nodemon"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "minimatch"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    },
+    {
+      "package": "test-exclude",
+      "severity": "moderate",
+      "nodes": [
+        "node_modules/test-exclude"
+      ],
+      "advisories": [],
+      "via_packages": [
+        "glob"
+      ],
+      "reason": "Không có remediation compatible được audit đưa ra cho toàn tree Jest29/Babel7/NestCLI hiện tại; không downgrade Jest19 hoặc upgrade Babel8/NestCLI12 một cách mù quáng. Dev-only, pruned khỏi runtime image; không chạy untrusted source/patterns với secrets. Cần task nâng toolchain và coverage regression riêng."
+    }
+  ],
+  "dev_node_modules": "Không thay node_modules development. Mọi install/regression mới dùng Node22 + thư mục isolated; production image đã patch.",
+  "scope": "Backend dependency audit, không phải penetration test hoặc chứng nhận toàn hệ thống."
+}

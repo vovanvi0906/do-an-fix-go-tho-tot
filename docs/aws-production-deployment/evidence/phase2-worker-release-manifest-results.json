@@ -1,0 +1,12 @@
+{
+  "task": "Worker release manifest merge, local only, no APK/signing/cloud build",
+  "free_before_bytes": 2872270848,
+  "exit_code": 0,
+  "free_after_bytes": 1970995200,
+  "merged_manifests": [
+    {
+      "path": "worker-app/android/app/build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml",
+      "cleartext_false": true
+    }
+  ]
+}

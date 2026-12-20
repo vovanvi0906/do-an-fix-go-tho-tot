@@ -1,0 +1,198 @@
+{
+  "status": "EAS_IDENTITY_PASS_FIREBASE_SIGNING_PUSH_FEATURES_BLOCKED",
+  "account": "vanvi1906",
+  "worker": {
+    "name": "FixGo Đối Tác Thợ",
+    "owner": "vanvi1906",
+    "slug": "fixgo-worker",
+    "scheme": "fixgoworker",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {}
+    },
+    "android_package": "com.fixgo.worker"
+  },
+  "native_firebase_project": "fixgo-mobile-app",
+  "native_clients": [
+    {
+      "package": "com.fixgo.app",
+      "app_id": "1:579509931869:android:da9c78e79bb71a2363e2b4",
+      "android_oauth": [
+        {
+          "client_id": "579509931869-mo02sd37kaoe3gsqj3henruemodj4gt1.apps.googleusercontent.com",
+          "package_name": "com.fixgo.app",
+          "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+        },
+        {
+          "client_id": "579509931869-rfn5qh0rdapucbadnqk71ht2d2fcrtoq.apps.googleusercontent.com",
+          "package_name": "com.fixgo.app",
+          "certificate_hash": "e95eedb7566dcd5acba76b0c7119099bfca9866e"
+        }
+      ]
+    },
+    {
+      "package": "com.fixgo.customer",
+      "app_id": "1:579509931869:android:da9c78e79bb71a2363e2b4",
+      "android_oauth": [
+        {
+          "client_id": "579509931869-mo02sd37kaoe3gsqj3henruemodj4gt1.apps.googleusercontent.com",
+          "package_name": "com.fixgo.customer",
+          "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+        },
+        {
+          "client_id": "579509931869-rfn5qh0rdapucbadnqk71ht2d2fcrtoq.apps.googleusercontent.com",
+          "package_name": "com.fixgo.customer",
+          "certificate_hash": "e95eedb7566dcd5acba76b0c7119099bfca9866e"
+        }
+      ]
+    },
+    {
+      "package": "com.fixgo.worker",
+      "app_id": "1:579509931869:android:da9c78e79bb71a2363e2b4",
+      "android_oauth": [
+        {
+          "client_id": "579509931869-mo02sd37kaoe3gsqj3henruemodj4gt1.apps.googleusercontent.com",
+          "package_name": "com.fixgo.worker",
+          "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+        },
+        {
+          "client_id": "579509931869-rfn5qh0rdapucbadnqk71ht2d2fcrtoq.apps.googleusercontent.com",
+          "package_name": "com.fixgo.worker",
+          "certificate_hash": "e95eedb7566dcd5acba76b0c7119099bfca9866e"
+        }
+      ]
+    }
+  ],
+  "source_fallback_project": "fixgo-a0c01",
+  "eas_preview_project": "fixgo-mobile-app",
+  "sha256_signing": "NOT_VERIFIED",
+  "firebase_console": "NOT_ACCESSED",
+  "signing_push_credentials": "NOT_ACCESSED_OR_MODIFIED",
+  "resources_created": [],
+  "builds_run": [],
+  "findings": [
+    "Worker EAS not found or inaccessible, no fake UUID",
+    "Native package entries share appId/OAuth client IDs; console verification required",
+    "Source fallback Firebase project differs from preview/native project",
+    "Signing fingerprints and FCMv1 project binding not verified"
+  ],
+  "historical_status_before_eas_link": "NEEDS_APPROVAL",
+  "final_blocker_review": {
+    "scope": "Read-only public certificate/credential presence metadata only; no key bytes/password/private JSON requested, no mutation",
+    "cloud_metadata": [
+      {
+        "fullName": "@vanvi1906/doan-kltn-mobile",
+        "projectId": "8c2161b8-c8d6-48f0-a368-b3265441210b",
+        "package": "com.fixgo.app",
+        "credentials": [
+          {
+            "package": "com.fixgo.app",
+            "legacyFcmPresent": false,
+            "fcmV1Present": false,
+            "buildCredentials": [
+              {
+                "name": "Build Credentials RvVz4xCTYM",
+                "isDefault": true,
+                "androidKeystore": {
+                  "type": "JKS",
+                  "sha1CertificateFingerprint": "e95eedb7566dcd5acba76b0c7119099bfca9866e",
+                  "sha256CertificateFingerprint": "3baee775789ee506f8d364f77379a1887c0dff69fa362912b25579e2c5d1ddac",
+                  "__typename": "AndroidKeystore"
+                },
+                "__typename": "AndroidAppBuildCredentials"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fullName": "@vanvi1906/fixgo-worker",
+        "projectId": "7870510e-0a6a-4c9d-b924-d84dd3a9dd7a",
+        "package": "com.fixgo.worker",
+        "credentials": []
+      }
+    ],
+    "local_debug_certificates": [
+      {
+        "app": "customer-app",
+        "scope": "Existing generated local debug certificate only; no keystore export/write",
+        "fingerprints": {
+          "SHA1": "5E:8F:16:06:2E:A3:CD:2C:4A:0D:54:78:76:BA:A6:F3:8C:AB:F6:25",
+          "SHA256": "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
+        }
+      },
+      {
+        "app": "worker-app",
+        "scope": "Existing generated local debug certificate only; no keystore export/write",
+        "fingerprints": {
+          "SHA1": "5E:8F:16:06:2E:A3:CD:2C:4A:0D:54:78:76:BA:A6:F3:8C:AB:F6:25",
+          "SHA256": "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
+        }
+      }
+    ],
+    "firebase_console": "NOT_ACCESSED_NO_VERIFIED_FIREBASE_CLI_SESSION",
+    "push_source": "Socket.IO event to local scheduleNotificationAsync; no token-registration/remote dispatch pipeline found in app/server source",
+    "native_release_config": "Generated local Gradle uses debug signing; does not prove EAS build signing certificate",
+    "operator_instructions": "09-mobile-production-build.md final blocker review section",
+    "credentials_created_modified_deleted": false
+  },
+  "thesis_demo_scope_review": {
+    "date": "2026-12-20",
+    "eas_identity": "PASS, reuse existing independent projects; no relink",
+    "manifest_reproducibility": {
+      "status": "PASS",
+      "method": "Isolated copy of tracked test/plugin/app.json, no android directory, existing Jest packages, no installs/prebuilds; 4 tests per app",
+      "results": {
+        "customer-app": {
+          "exit_code": 0,
+          "native_directory_exists": false,
+          "output": "PASS ../../../../tmp/fixgo-manifest-repro-urievnp5/customer-app/__tests__/productionConfig.test.js\n  ✓ rejects Android cleartext traffic in production prebuilds (2 ms)\n  ✓ rejects Android cleartext traffic in production-apk prebuilds\n  ✓ rejects Android cleartext traffic in preview prebuilds\n  ✓ keeps local development networking without generated native files\n\nTest Suites: 1 passed, 1 total\nTests:       4 passed, 4 total\nSnapshots:   0 total\nTime:        0.232 s\nRan all test suites.\n"
+        },
+        "worker-app": {
+          "exit_code": 0,
+          "native_directory_exists": false,
+          "output": "PASS ../../../../tmp/fixgo-manifest-repro-urievnp5/worker-app/__tests__/productionConfig.test.js\n  ✓ rejects Android cleartext traffic in production prebuilds (2 ms)\n  ✓ rejects Android cleartext traffic in production-apk prebuilds\n  ✓ rejects Android cleartext traffic in preview prebuilds (1 ms)\n  ✓ keeps local development networking without generated native files\n\nTest Suites: 1 passed, 1 total\nTests:       4 passed, 4 total\nSnapshots:   0 total\nTime:        0.207 s\nRan all test suites.\n"
+        }
+      },
+      "native_validator_cases": [
+        {
+          "case": "cleartext-true",
+          "exit_code": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "missing-attribute",
+          "exit_code": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "malformed",
+          "exit_code": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "cleartext-false",
+          "exit_code": 0,
+          "status": "PASS"
+        },
+        {
+          "case": "missing-file",
+          "exit_code": 1,
+          "status": "PASS"
+        }
+      ],
+      "existing_source_overlays": "Both explicitly disable cleartext; NOT a new merged manifest/APK/EAS build verification"
+    },
+    "firebase_local_env_projects": {
+      "backend": "fixgo-mobile-app",
+      "customer": "fixgo-mobile-app",
+      "worker": "fixgo-mobile-app"
+    },
+    "firebase_runtime_console": "NOT_VERIFIED; source fallback mismatch alone does not establish local runtime failure",
+    "remote_push": "OUT_OF_SCOPE for existing Socket.IO/local notification demo; not implemented or certified",
+    "credentials_changed": false,
+    "builds_run": false
+  }
+}

@@ -1,0 +1,980 @@
+{
+  "branch": "deploy/aws-production",
+  "head": "dce73368cdbd95a1a7d51d3dfa3f72227d12b5da",
+  "committed_or_staged_by_this_task": false,
+  "diff_stat": " .gitignore                                         |    13 +\n ai-service/main.py                                 |     8 +\n customer-app/__tests__/customerProfile.test.js     |    62 +-\n customer-app/eas.json                              |     6 +\n customer-app/jest.setup.js                         |     8 +\n customer-app/package.json                          |     5 +-\n customer-app/plugins/withCleartextTraffic.js       |     3 +-\n .../diagnosis/VisualAnalysisSummary.test.jsx       |     2 +-\n scripts/check-mobile-build.cjs                     |    16 +-\n server/package-lock.json                           | 13033 +++++++------------\n server/package.json                                |    16 +-\n server/prisma/schema.prisma                        |     5 +-\n server/src/health/health.controller.js             |    20 +-\n server/src/main.js                                 |    16 +-\n .../admin-notifications.gateway.js                 |     3 +-\n server/src/modules/admin/admin.gateway.js          |    31 +-\n server/src/modules/orders/orders.gateway.js        |     5 +-\n .../modules/workers/face/face-review.gateway.js    |     3 +-\n server/test/symptoms/catalog.integration.js        |    23 +-\n .../dispatch-and-profile.integration.js            |    11 +\n server/test/worker-services/harness.js             |     2 +\n .../radius-expansion.integration.js                |     1 +\n server/test/worker-wallet/wallet.integration.js    |     4 +\n worker-app/__tests__/registerWorker.test.js        |     4 +-\n worker-app/__tests__/workerTabsData.test.js        |     2 +-\n worker-app/__tests__/workerWallet.test.js          |    16 +-\n .../__tests__/workerWalletRealtimeFlow.test.js     |    14 +-\n worker-app/app.json                                |     6 +-\n worker-app/eas.json                                |     6 +\n worker-app/plugins/withCleartextTraffic.js         |     3 +-\n .../src/features/home/screens/HomeScreen.tsx       |   487 -\n .../services/hooks/useSelectServiceWizard.ts       |    90 -\n 32 files changed, 5212 insertions(+), 8712 deletions(-)\n",
+  "planned_commit_files": [
+    {
+      "path": ".gitignore",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1202
+    },
+    {
+      "path": "ai-service/Dockerfile.production",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1387
+    },
+    {
+      "path": "ai-service/Dockerfile.production.dockerignore",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 338
+    },
+    {
+      "path": "ai-service/eval/test_production_readiness.py",
+      "change": "new",
+      "category": "test code",
+      "bytes": 2148
+    },
+    {
+      "path": "ai-service/main.py",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 25977
+    },
+    {
+      "path": "ai-service/production_readiness.py",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1293
+    },
+    {
+      "path": "ai-service/requirements.production.lock",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1557
+    },
+    {
+      "path": "client/vercel.json",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 308
+    },
+    {
+      "path": "customer-app/__tests__/customerProfile.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 15749
+    },
+    {
+      "path": "customer-app/__tests__/productionConfig.test.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1350
+    },
+    {
+      "path": "customer-app/eas.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1142
+    },
+    {
+      "path": "customer-app/jest.setup.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1695
+    },
+    {
+      "path": "customer-app/package.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2717
+    },
+    {
+      "path": "customer-app/plugins/withCleartextTraffic.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 469
+    },
+    {
+      "path": "customer-app/src/components/diagnosis/VisualAnalysisSummary.test.jsx",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 787
+    },
+    {
+      "path": "deploy/production/Caddyfile",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 559
+    },
+    {
+      "path": "deploy/production/admin.env.example",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 82
+    },
+    {
+      "path": "deploy/production/ai.env.example",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 657
+    },
+    {
+      "path": "deploy/production/backend.env.example",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1691
+    },
+    {
+      "path": "deploy/production/compose.env.example",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 690
+    },
+    {
+      "path": "deploy/production/mobile.env.example",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 481
+    },
+    {
+      "path": "docker-compose.prod.yml",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 4546
+    },
+    {
+      "path": "docs/aws-production-deployment/00-executive-summary.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 1465
+    },
+    {
+      "path": "docs/aws-production-deployment/01-codebase-audit.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 7206
+    },
+    {
+      "path": "docs/aws-production-deployment/02-production-architecture.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 2305
+    },
+    {
+      "path": "docs/aws-production-deployment/03-environment-inventory.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 53050
+    },
+    {
+      "path": "docs/aws-production-deployment/04-ai-model-artifacts.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 24088
+    },
+    {
+      "path": "docs/aws-production-deployment/05-database-migration-backup.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 3909
+    },
+    {
+      "path": "docs/aws-production-deployment/06-docker-production.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 4706
+    },
+    {
+      "path": "docs/aws-production-deployment/07-aws-deployment-runbook.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 7625
+    },
+    {
+      "path": "docs/aws-production-deployment/08-vercel-admin-deployment.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 1723
+    },
+    {
+      "path": "docs/aws-production-deployment/09-mobile-production-build.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 2975
+    },
+    {
+      "path": "docs/aws-production-deployment/10-security-checklist.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 6514
+    },
+    {
+      "path": "docs/aws-production-deployment/11-test-plan-and-results.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 5760
+    },
+    {
+      "path": "docs/aws-production-deployment/12-update-and-rollback.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 4220
+    },
+    {
+      "path": "docs/aws-production-deployment/13-progress-tracker.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 2124
+    },
+    {
+      "path": "docs/aws-production-deployment/14-handover.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 3424
+    },
+    {
+      "path": "docs/aws-production-deployment/16-blocker-remediation.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 12285
+    },
+    {
+      "path": "docs/aws-production-deployment/README.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 2072
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/ai-resource-probe.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 906
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/ai-startup-probe.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 992
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/artifact-staging.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 277
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-image-content-check.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 118
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-image-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1924
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-runtime-npm-audit.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 33036
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-runtime-vulnerability-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1265
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/baseline-location.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 203
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/business-qa-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 673
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/compose-validation.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 589
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/development-migration-checksums.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 2039
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/disposable-db-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1798
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/final-file-checks.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 336
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/git-diff-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 550
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/model-artifacts.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 30367
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-additional-cleanup-proposal.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3794
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-ai-image-build-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3022
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-ai-image-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 2752
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-ai-local-parity.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 888
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-approved-additional-cleanup.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 2848
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-approved-image-cleanup.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1377
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-approved-npm-cache-clean.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 664
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-adoption-source-check.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 195
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-compatible-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 243
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-image-build-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1324
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-image-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1931
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-security-targeted-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 243
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-baseline-custom-diff.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3222
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-baseline-drift.sql",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 32
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-baseline-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1660
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-business-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 681
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-cpu-wheel-availability.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 479
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-dangling-images-after-approved-cleanup.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 7206
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-disk-inventory.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 883
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-disposable-db-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1604
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-eas-readonly-projects.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 653
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-git-review.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 31898
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-isolated-backend.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 231
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-mobile-build-config.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 409
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-production-artifacts.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3234
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-regression-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 4439
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-runtime-image-npm-audit.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 367
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-runtime-inventory.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1505
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-secret-scan.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 223028
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-after-full.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 13014
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-after-runtime.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 367
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-compatible-lock.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 10098
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-findings-before.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 30519
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-remediation.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 47990
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-targeted-lock.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3077
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-worker-dead-code.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 587
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-worker-release-manifest-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 375
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/security-phase2-before.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 33036
+    },
+    {
+      "path": "scripts/check-mobile-build.cjs",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2209
+    },
+    {
+      "path": "scripts/production/ai-http-probe.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 3967
+    },
+    {
+      "path": "scripts/production/ai-image-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 4382
+    },
+    {
+      "path": "scripts/production/ai-local-parity.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2042
+    },
+    {
+      "path": "scripts/production/ai-runtime-probe.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2679
+    },
+    {
+      "path": "scripts/production/ai-startup-probe.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1258
+    },
+    {
+      "path": "scripts/production/artifact-inventory.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2347
+    },
+    {
+      "path": "scripts/production/backend-image-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 7322
+    },
+    {
+      "path": "scripts/production/backend-network-probe.cjs",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 3674
+    },
+    {
+      "path": "scripts/production/backup.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1380
+    },
+    {
+      "path": "scripts/production/baseline-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 13657
+    },
+    {
+      "path": "scripts/production/build-ai-local.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2148
+    },
+    {
+      "path": "scripts/production/business-baseline-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 5078
+    },
+    {
+      "path": "scripts/production/business-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 5098
+    },
+    {
+      "path": "scripts/production/common.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 599
+    },
+    {
+      "path": "scripts/production/environment-inventory.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 5411
+    },
+    {
+      "path": "scripts/production/isolated-backend-check.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2358
+    },
+    {
+      "path": "scripts/production/local-db-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 8774
+    },
+    {
+      "path": "scripts/production/preflight.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 718
+    },
+    {
+      "path": "scripts/production/prepare-isolated-backend.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1271
+    },
+    {
+      "path": "scripts/production/release.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2156
+    },
+    {
+      "path": "scripts/production/restore.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1252
+    },
+    {
+      "path": "scripts/production/review-worktree.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 5175
+    },
+    {
+      "path": "scripts/production/smoke.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 764
+    },
+    {
+      "path": "scripts/production/stage-artifacts.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2981
+    },
+    {
+      "path": "scripts/production/validate-compose.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1628
+    },
+    {
+      "path": "scripts/production/validate-inputs.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 6084
+    },
+    {
+      "path": "server/.dockerignore",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 435
+    },
+    {
+      "path": "server/Dockerfile",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1797
+    },
+    {
+      "path": "server/package-lock.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 577976
+    },
+    {
+      "path": "server/package.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 4196
+    },
+    {
+      "path": "server/prisma/production-baseline/20261220000000_verified_baseline/migration.sql",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 144278
+    },
+    {
+      "path": "server/prisma/production-baseline/README.md",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 5724
+    },
+    {
+      "path": "server/prisma/production-baseline/custom-objects-roundtrip.json",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 80167
+    },
+    {
+      "path": "server/prisma/production-baseline/custom-objects.json",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 78006
+    },
+    {
+      "path": "server/prisma/production-baseline/custom-objects.sql",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 1379
+    },
+    {
+      "path": "server/prisma/production-baseline/legacy-checksums.json",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 2159
+    },
+    {
+      "path": "server/prisma/production-baseline/migration_lock.toml",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 24
+    },
+    {
+      "path": "server/prisma/schema.prisma",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 47289
+    },
+    {
+      "path": "server/scripts/production/adopt-baseline.cjs",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 6766
+    },
+    {
+      "path": "server/src/config/cloudinary-storage.compat.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 2353
+    },
+    {
+      "path": "server/src/config/production.config.js",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1709
+    },
+    {
+      "path": "server/src/config/production.config.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1780
+    },
+    {
+      "path": "server/src/health/health.controller.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 924
+    },
+    {
+      "path": "server/src/health/health.controller.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 794
+    },
+    {
+      "path": "server/src/main.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2635
+    },
+    {
+      "path": "server/src/modules/admin-notifications/admin-notifications.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2028
+    },
+    {
+      "path": "server/src/modules/admin/admin-deployment-security.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1675
+    },
+    {
+      "path": "server/src/modules/admin/admin.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 6265
+    },
+    {
+      "path": "server/src/modules/orders/orders.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 21535
+    },
+    {
+      "path": "server/src/modules/workers/face/face-review.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 4025
+    },
+    {
+      "path": "server/test/symptoms/catalog.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 11825
+    },
+    {
+      "path": "server/test/worker-services/dispatch-and-profile.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 7410
+    },
+    {
+      "path": "server/test/worker-services/harness.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5498
+    },
+    {
+      "path": "server/test/worker-services/radius-expansion.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5490
+    },
+    {
+      "path": "server/test/worker-wallet/wallet.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 21474
+    },
+    {
+      "path": "worker-app/__tests__/productionConfig.test.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1350
+    },
+    {
+      "path": "worker-app/__tests__/registerWorker.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 20060
+    },
+    {
+      "path": "worker-app/__tests__/workerTabsData.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 4702
+    },
+    {
+      "path": "worker-app/__tests__/workerWallet.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5918
+    },
+    {
+      "path": "worker-app/__tests__/workerWalletRealtimeFlow.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5104
+    },
+    {
+      "path": "worker-app/app.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2452
+    },
+    {
+      "path": "worker-app/eas.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1142
+    },
+    {
+      "path": "worker-app/plugins/withCleartextTraffic.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 469
+    },
+    {
+      "path": "worker-app/src/features/home/screens/HomeScreen.tsx",
+      "change": "deleted",
+      "category": "production source/configuration",
+      "bytes": 0
+    },
+    {
+      "path": "worker-app/src/features/services/hooks/useSelectServiceWizard.ts",
+      "change": "deleted",
+      "category": "production source/configuration",
+      "bytes": 0
+    }
+  ],
+  "counts_by_category": {
+    "production source/configuration": 36,
+    "test code": 18,
+    "documentation": 17,
+    "test evidence (metadata/generated summary)": 53,
+    "deployment/QA scripts": 27,
+    "production database DDL/metadata (review required; no business rows)": 7
+  },
+  "deletions_verified_dead_worker_customer_copies": [
+    {
+      "worker_file": "worker-app/src/features/home/screens/HomeScreen.tsx",
+      "maintained_customer_file": "customer-app/src/features/home/screens/HomeScreen.tsx",
+      "reason": "No imports/re-exports in Worker app; all ten invalid routes belong to customer-only flows."
+    },
+    {
+      "worker_file": "worker-app/src/features/services/hooks/useSelectServiceWizard.ts",
+      "maintained_customer_file": "customer-app/src/features/services/hooks/useSelectServiceWizard.ts",
+      "reason": "No imports/re-exports in Worker app; all ten invalid routes belong to customer-only flows."
+    }
+  ],
+  "excluded_from_commit": "Raw .log files, .env/private credentials/dumps, generated native/build/cache outputs, local QA fixtures/workdirs, original weights/datasets/training results; preserved on disk. Existing tracked model is unchanged.",
+  "legacy_migration_count": 20,
+  "secret_scan_status": "PASS",
+  "review_limits": "Heuristic indicators and file classification, not blanket security approval. Owner review/commit authorization remains required."
+}

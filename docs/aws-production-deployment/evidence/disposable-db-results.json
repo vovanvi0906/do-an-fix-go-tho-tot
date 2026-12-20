@@ -1,0 +1,49 @@
+{
+  "project": "fixgo-qa-01166279",
+  "database_storage": "tmpfs",
+  "tests": {
+    "migrate_deploy": {
+      "exit_code": 1,
+      "status": "FAIL"
+    },
+    "redis_auth": {
+      "status": "PASS"
+    },
+    "redis_rejects_anonymous": {
+      "status": "PASS"
+    },
+    "backup_checksum_restore": {
+      "status": "PASS"
+    },
+    "restore_refuses_nonempty": {
+      "status": "PASS"
+    }
+  },
+  "postgres_version": "PostgreSQL 16.4 on x86_64-pc-linux-musl, compiled by gcc (Alpine 13.2.1_git20240309) 13.2.1 20240309, 64-bit",
+  "postgis_version": "POSTGIS=\"3.4.3 0\" [EXTENSION] PGSQL=\"160\" GEOS=\"3.12.2-CAPI-1.18.2\" PROJ=\"9.4.0 NETWORK_ENABLED=OFF URL_ENDPOINT=https://cdn.proj.org USER_WRITABLE_DIRECTORY=/var/lib/postgresql/.local/share/proj DATABASE_PATH=/usr/share/proj/proj.db\" LIBXML=\"2.12.7\" LIBJSON=\"0.17\" LIBPROTOBUF=\"1.5.0\" WAGYU=\"0.5.0 (Internal)\" TOPOLOGY",
+  "migration_history": "20260827130333_init|finished\n20260828165045_add_postgis|finished\n20261112000000_registration_proof|finished\n20261113190000_face_core_v2|finished\n20261113200000_face_binding_hardening|finished\n20261114000000_symptom_catalog_v3|failed",
+  "resource_snapshot": [
+    {
+      "BlockIO": "1.9MB / 8.19kB",
+      "CPUPerc": "0.04%",
+      "Container": "fixgo-qa-01166279-postgres",
+      "ID": "b896b5177d4d",
+      "MemPerc": "19.70%",
+      "MemUsage": "151.3MiB / 768MiB",
+      "Name": "fixgo-qa-01166279-postgres",
+      "NetIO": "57.8kB / 13.5kB",
+      "PIDs": "6"
+    },
+    {
+      "BlockIO": "0B / 0B",
+      "CPUPerc": "0.36%",
+      "Container": "fixgo-qa-01166279-redis",
+      "ID": "b57ccc73218c",
+      "MemPerc": "3.02%",
+      "MemUsage": "3.867MiB / 128MiB",
+      "Name": "fixgo-qa-01166279-redis",
+      "NetIO": "7.06kB / 126B",
+      "PIDs": "6"
+    }
+  ]
+}

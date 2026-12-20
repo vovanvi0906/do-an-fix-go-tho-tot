@@ -1,0 +1,684 @@
+{
+  "schema": "fixgo.production-artifacts.v1",
+  "artifacts": [
+    {
+      "path": "weights/blaze_face_short_range.tflite",
+      "source": "ai-service/weights/blaze_face_short_range.tflite",
+      "bytes": 229746,
+      "sha256": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f",
+      "required": false
+    },
+    {
+      "path": "weights/face_detection_yunet_2023mar.onnx",
+      "source": "ai-service/weights/face_detection_yunet_2023mar.onnx",
+      "bytes": 232589,
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "required": true
+    },
+    {
+      "path": "weights/face_recognition_sface_2021dec.onnx",
+      "source": "ai-service/weights/face_recognition_sface_2021dec.onnx",
+      "bytes": 38696353,
+      "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v1/crack/SOURCE-REPOSITORY-README.md",
+      "source": "ai-service/weights/multiservice-observer-v1/crack/SOURCE-REPOSITORY-README.md",
+      "bytes": 1760,
+      "sha256": "0023ae4330ea7f5380b37c20a156fbdde3d6fee7c72c7f6e029b572802d1eaa0",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/crack/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v1/crack/evaluation.json",
+      "bytes": 30368,
+      "sha256": "079c28646224a9b1d09f1f56ebae8fe563b5890467387c8067b1cf974e95e4c9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/crack/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v1/crack/model-manifest.json",
+      "bytes": 864,
+      "sha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/crack/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v1/crack/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/crack/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v1/crack/taxonomy.json",
+      "bytes": 1946,
+      "sha256": "2a8a70ec2b7a240bb12f82e78b04de9b08df727d455ba804f29ea018255b3d91",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/crack/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v1/crack/weights/best.pt",
+      "bytes": 6470954,
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/ATTRIBUTION.txt",
+      "source": "ai-service/weights/multiservice-observer-v1/general/ATTRIBUTION.txt",
+      "bytes": 6958,
+      "sha256": "94b08064723e5c76b32b1f4f0fc65a708fec66da7bed29967a1208be34a1681f",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v1/general/evaluation.json",
+      "bytes": 41812,
+      "sha256": "ef7acf92ddce5f4e0c720592dd9c97770eb82241c5b7fdaca773c6ae33ae016c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/external-test-reference.json",
+      "source": "ai-service/weights/multiservice-observer-v1/general/external-test-reference.json",
+      "bytes": 688,
+      "sha256": "c53ac8fab35a8115b3552981f6233fd8defcf6eb84282a2cecc67ad514e17b2c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v1/general/model-manifest.json",
+      "bytes": 1683,
+      "sha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v1/general/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v1/general/taxonomy.json",
+      "bytes": 7006,
+      "sha256": "d000249a95ddffff213cf7bb9ade5dc8e5dc2e89d6165ae9b0c95f42646f523b",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/general/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v1/general/weights/best.pt",
+      "bytes": 6466730,
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v1/release.json",
+      "source": "ai-service/weights/multiservice-observer-v1/release.json",
+      "bytes": 8656,
+      "sha256": "36e895a1dc92eace0328a372839857fe29eda82c315f325066f77775f80779f7",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/crack/SOURCE-REPOSITORY-README.md",
+      "source": "ai-service/weights/multiservice-observer-v2/crack/SOURCE-REPOSITORY-README.md",
+      "bytes": 1760,
+      "sha256": "0023ae4330ea7f5380b37c20a156fbdde3d6fee7c72c7f6e029b572802d1eaa0",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/crack/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v2/crack/evaluation.json",
+      "bytes": 30368,
+      "sha256": "079c28646224a9b1d09f1f56ebae8fe563b5890467387c8067b1cf974e95e4c9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/crack/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v2/crack/model-manifest.json",
+      "bytes": 864,
+      "sha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/crack/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v2/crack/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/crack/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v2/crack/taxonomy.json",
+      "bytes": 1946,
+      "sha256": "2a8a70ec2b7a240bb12f82e78b04de9b08df727d455ba804f29ea018255b3d91",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/crack/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v2/crack/weights/best.pt",
+      "bytes": 6470954,
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/ATTRIBUTION.txt",
+      "source": "ai-service/weights/multiservice-observer-v2/general/ATTRIBUTION.txt",
+      "bytes": 6958,
+      "sha256": "94b08064723e5c76b32b1f4f0fc65a708fec66da7bed29967a1208be34a1681f",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v2/general/evaluation.json",
+      "bytes": 41812,
+      "sha256": "ef7acf92ddce5f4e0c720592dd9c97770eb82241c5b7fdaca773c6ae33ae016c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/external-test-reference.json",
+      "source": "ai-service/weights/multiservice-observer-v2/general/external-test-reference.json",
+      "bytes": 688,
+      "sha256": "c53ac8fab35a8115b3552981f6233fd8defcf6eb84282a2cecc67ad514e17b2c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v2/general/model-manifest.json",
+      "bytes": 1683,
+      "sha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v2/general/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v2/general/taxonomy.json",
+      "bytes": 7006,
+      "sha256": "d000249a95ddffff213cf7bb9ade5dc8e5dc2e89d6165ae9b0c95f42646f523b",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/general/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v2/general/weights/best.pt",
+      "bytes": 6466730,
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2/release.json",
+      "source": "ai-service/weights/multiservice-observer-v2/release.json",
+      "bytes": 34101,
+      "sha256": "d373e0b23fcc907626ad86af675fe4d2b05dae6da185fb0287b62ad1f0756df8",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/crack/SOURCE-REPOSITORY-README.md",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/crack/SOURCE-REPOSITORY-README.md",
+      "bytes": 1760,
+      "sha256": "0023ae4330ea7f5380b37c20a156fbdde3d6fee7c72c7f6e029b572802d1eaa0",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/crack/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/crack/evaluation.json",
+      "bytes": 30368,
+      "sha256": "079c28646224a9b1d09f1f56ebae8fe563b5890467387c8067b1cf974e95e4c9",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/crack/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/crack/model-manifest.json",
+      "bytes": 864,
+      "sha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/crack/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/crack/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/crack/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/crack/taxonomy.json",
+      "bytes": 1946,
+      "sha256": "2a8a70ec2b7a240bb12f82e78b04de9b08df727d455ba804f29ea018255b3d91",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/crack/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/crack/weights/best.pt",
+      "bytes": 6470954,
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/evaluation/per-sign-results.csv",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/evaluation/per-sign-results.csv",
+      "bytes": 1857,
+      "sha256": "268f468534935031f3e4beb34029d98c75fa3b3c0f0db0a037efb140ea8281c0",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/evaluation/protocol.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/evaluation/protocol.json",
+      "bytes": 1878,
+      "sha256": "8fe677500f97863f74209ecb2ea843e68693edb71dd23b7df70871eb1b36337a",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/evaluation/report.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/evaluation/report.json",
+      "bytes": 20179,
+      "sha256": "b8ac2c5062cdd454f5561c29a3b66376d0d6d9565e30cee8b6b1334a37a7174a",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/ATTRIBUTION.txt",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/ATTRIBUTION.txt",
+      "bytes": 6958,
+      "sha256": "94b08064723e5c76b32b1f4f0fc65a708fec66da7bed29967a1208be34a1681f",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/evaluation.json",
+      "bytes": 41812,
+      "sha256": "ef7acf92ddce5f4e0c720592dd9c97770eb82241c5b7fdaca773c6ae33ae016c",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/external-test-reference.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/external-test-reference.json",
+      "bytes": 688,
+      "sha256": "c53ac8fab35a8115b3552981f6233fd8defcf6eb84282a2cecc67ad514e17b2c",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/model-manifest.json",
+      "bytes": 1683,
+      "sha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/taxonomy.json",
+      "bytes": 7006,
+      "sha256": "d000249a95ddffff213cf7bb9ade5dc8e5dc2e89d6165ae9b0c95f42646f523b",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/general/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/general/weights/best.pt",
+      "bytes": 6466730,
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-gated/release.json",
+      "source": "ai-service/weights/multiservice-observer-v2-gated/release.json",
+      "bytes": 35641,
+      "sha256": "2bbe78ba3306d0ff8222d08a118dac50d1a24757706c66a7f8ad23858e747734",
+      "required": true
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/crack/SOURCE-REPOSITORY-README.md",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/crack/SOURCE-REPOSITORY-README.md",
+      "bytes": 1760,
+      "sha256": "0023ae4330ea7f5380b37c20a156fbdde3d6fee7c72c7f6e029b572802d1eaa0",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/crack/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/crack/evaluation.json",
+      "bytes": 30368,
+      "sha256": "079c28646224a9b1d09f1f56ebae8fe563b5890467387c8067b1cf974e95e4c9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/crack/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/crack/model-manifest.json",
+      "bytes": 864,
+      "sha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/crack/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/crack/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/crack/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/crack/taxonomy.json",
+      "bytes": 1946,
+      "sha256": "2a8a70ec2b7a240bb12f82e78b04de9b08df727d455ba804f29ea018255b3d91",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/crack/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/crack/weights/best.pt",
+      "bytes": 6470954,
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/evaluation/protocol.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/evaluation/protocol.json",
+      "bytes": 1878,
+      "sha256": "8fe677500f97863f74209ecb2ea843e68693edb71dd23b7df70871eb1b36337a",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/evaluation/report.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/evaluation/report.json",
+      "bytes": 20179,
+      "sha256": "b8ac2c5062cdd454f5561c29a3b66376d0d6d9565e30cee8b6b1334a37a7174a",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/ATTRIBUTION.txt",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/ATTRIBUTION.txt",
+      "bytes": 6958,
+      "sha256": "94b08064723e5c76b32b1f4f0fc65a708fec66da7bed29967a1208be34a1681f",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/evaluation.json",
+      "bytes": 41812,
+      "sha256": "ef7acf92ddce5f4e0c720592dd9c97770eb82241c5b7fdaca773c6ae33ae016c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/external-test-reference.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/external-test-reference.json",
+      "bytes": 688,
+      "sha256": "c53ac8fab35a8115b3552981f6233fd8defcf6eb84282a2cecc67ad514e17b2c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/model-manifest.json",
+      "bytes": 1683,
+      "sha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/taxonomy.json",
+      "bytes": 7006,
+      "sha256": "d000249a95ddffff213cf7bb9ade5dc8e5dc2e89d6165ae9b0c95f42646f523b",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/general/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/general/weights/best.pt",
+      "bytes": 6466730,
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v2-tested/release.json",
+      "source": "ai-service/weights/multiservice-observer-v2-tested/release.json",
+      "bytes": 34730,
+      "sha256": "3720bb9532cb3d9ad3d4b623b76eb7ca398720a3ef6701c4446cb4a99bfaa4c7",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/crack/SOURCE-REPOSITORY-README.md",
+      "source": "ai-service/weights/multiservice-observer-v3/crack/SOURCE-REPOSITORY-README.md",
+      "bytes": 1760,
+      "sha256": "0023ae4330ea7f5380b37c20a156fbdde3d6fee7c72c7f6e029b572802d1eaa0",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/crack/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v3/crack/evaluation.json",
+      "bytes": 30368,
+      "sha256": "079c28646224a9b1d09f1f56ebae8fe563b5890467387c8067b1cf974e95e4c9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/crack/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v3/crack/model-manifest.json",
+      "bytes": 864,
+      "sha256": "d95712ebc6c962d451f33f81925a8da0eeabc7b73b128be77c7f6f8fade66cb3",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/crack/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v3/crack/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/crack/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v3/crack/taxonomy.json",
+      "bytes": 1946,
+      "sha256": "2a8a70ec2b7a240bb12f82e78b04de9b08df727d455ba804f29ea018255b3d91",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/crack/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v3/crack/weights/best.pt",
+      "bytes": 6470954,
+      "sha256": "09752b4af514bc59a6c365ca3c63a546ac9e18f182dd6c4349453c298137e86e",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/ATTRIBUTION.txt",
+      "source": "ai-service/weights/multiservice-observer-v3/general/ATTRIBUTION.txt",
+      "bytes": 6958,
+      "sha256": "94b08064723e5c76b32b1f4f0fc65a708fec66da7bed29967a1208be34a1681f",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/evaluation.json",
+      "source": "ai-service/weights/multiservice-observer-v3/general/evaluation.json",
+      "bytes": 41812,
+      "sha256": "ef7acf92ddce5f4e0c720592dd9c97770eb82241c5b7fdaca773c6ae33ae016c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/external-test-reference.json",
+      "source": "ai-service/weights/multiservice-observer-v3/general/external-test-reference.json",
+      "bytes": 688,
+      "sha256": "c53ac8fab35a8115b3552981f6233fd8defcf6eb84282a2cecc67ad514e17b2c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/model-manifest.json",
+      "source": "ai-service/weights/multiservice-observer-v3/general/model-manifest.json",
+      "bytes": 1683,
+      "sha256": "d753f23673081813abcb6c9765c8a6942e0f19e8773271cf3cd26948a186a1ca",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/ontology.json",
+      "source": "ai-service/weights/multiservice-observer-v3/general/ontology.json",
+      "bytes": 4108,
+      "sha256": "abbafe923b85a5496ee6e270524559b2dee59c3877c7e2593fa584bd87d826f9",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/taxonomy.json",
+      "source": "ai-service/weights/multiservice-observer-v3/general/taxonomy.json",
+      "bytes": 7006,
+      "sha256": "d000249a95ddffff213cf7bb9ade5dc8e5dc2e89d6165ae9b0c95f42646f523b",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/general/weights/best.pt",
+      "source": "ai-service/weights/multiservice-observer-v3/general/weights/best.pt",
+      "bytes": 6466730,
+      "sha256": "69494714549dd0511415798106ce738054c0e0e656c9c637f9d2ffb922ca5d5c",
+      "required": false
+    },
+    {
+      "path": "weights/multiservice-observer-v3/release.json",
+      "source": "ai-service/weights/multiservice-observer-v3/release.json",
+      "bytes": 33947,
+      "sha256": "ee9ee3fbb4ea21390a237fefcc4c8ae5bc10c0eae23789e712c1945bfc0e8ebf",
+      "required": false
+    },
+    {
+      "path": "weights/yolov8n-cls-fixgo.pt",
+      "source": "ai-service/weights/yolov8n-cls-fixgo.pt",
+      "bytes": 2974408,
+      "sha256": "959d3e9823c55ae0948ce08d75261dca630678d22228404ae03dd4ee7dc7532d",
+      "required": true
+    },
+    {
+      "path": "weights/yolov8n.pt",
+      "source": "ai-service/weights/yolov8n.pt",
+      "bytes": 6549796,
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "required": false
+    },
+    {
+      "path": "cache/pad/anti-spoof-mn3.onnx",
+      "source": "~/.cache/fixgo-pad-mn3/anti-spoof-mn3.onnx",
+      "bytes": 12270179,
+      "sha256": "c4c99af04603b62d7e44f6f4daeb33e0daeccc696008c0b1d62f6f5cebbb3262",
+      "required": true
+    },
+    {
+      "path": "cache/pad/mn3-bgr-fp32.xml",
+      "source": "~/.cache/fixgo-pad-mn3/mn3-bgr-fp32.xml",
+      "bytes": 370874,
+      "sha256": "cfe4e5b5125715d2fe837af41453f96049747793bc9c6af44ca23cba1666847e",
+      "required": false
+    },
+    {
+      "path": "cache/pad/mn3-bgr-fp32.bin",
+      "source": "~/.cache/fixgo-pad-mn3/mn3-bgr-fp32.bin",
+      "bytes": 12226172,
+      "sha256": "d777cee4902145e984b17875b2b383df10ce5a6bf72d55d5c00b829514fdedfc",
+      "required": false
+    },
+    {
+      "path": "cache/pad/mn3-fp32.xml",
+      "source": "~/.cache/fixgo-pad-mn3/mn3-fp32.xml",
+      "bytes": 450318,
+      "sha256": "74c534aa95d1b0256aee6108fe252d101ca547f0ace2818d5e0dc981e0da7a4d",
+      "required": false
+    },
+    {
+      "path": "cache/pad/mn3-fp32.bin",
+      "source": "~/.cache/fixgo-pad-mn3/mn3-fp32.bin",
+      "bytes": 12226212,
+      "sha256": "8be627ebf2cd218a29c282edeab52cfd2262c3d6a7d53ffdb2dfae69e8fa74f4",
+      "required": false
+    },
+    {
+      "path": "cache/pad/manifest.json",
+      "source": "~/.cache/fixgo-pad-mn3/manifest.json",
+      "bytes": 403,
+      "sha256": "1da875d3e39dea4fc2e6977972421cc7df14ccd0e00de0046ad2d284fd347adf",
+      "required": false
+    },
+    {
+      "path": "cache/pad/descriptor-license.txt",
+      "source": "~/.cache/fixgo-pad-mn3/descriptor-license.txt",
+      "bytes": 10255,
+      "sha256": "4d10fe5f3aa176b05b229a248866bad70b834c173f1252a814ff4748d8a13837",
+      "required": false
+    },
+    {
+      "path": "cache/pad/upstream-MIT.txt",
+      "source": "~/.cache/fixgo-pad-mn3/upstream-MIT.txt",
+      "bytes": 1072,
+      "sha256": "36bbbe52e0602c3ce36f4ecfd6f8cd7d1ae334217e436ed4692a8de27e3de6a8",
+      "required": false
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/refs/main",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/refs/main",
+      "bytes": 40,
+      "sha256": "8fc3c24cb66a342cff181840732deef7ecfe19c388c08b980ec47fef6bfaacf0",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+      "bytes": 4186,
+      "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt",
+      "bytes": 524657,
+      "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+      "bytes": 316,
+      "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+      "bytes": 605247071,
+      "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json",
+      "bytes": 389,
+      "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json",
+      "bytes": 2224041,
+      "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json",
+      "bytes": 592,
+      "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+      "required": true
+    },
+    {
+      "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json",
+      "source": "~/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json",
+      "bytes": 862328,
+      "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+      "required": true
+    }
+  ]
+}

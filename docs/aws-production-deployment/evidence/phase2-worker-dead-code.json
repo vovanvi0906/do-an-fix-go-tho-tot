@@ -1,0 +1,12 @@
+[
+  {
+    "worker_file": "worker-app/src/features/home/screens/HomeScreen.tsx",
+    "maintained_customer_file": "customer-app/src/features/home/screens/HomeScreen.tsx",
+    "reason": "No imports/re-exports in Worker app; all ten invalid routes belong to customer-only flows."
+  },
+  {
+    "worker_file": "worker-app/src/features/services/hooks/useSelectServiceWizard.ts",
+    "maintained_customer_file": "customer-app/src/features/services/hooks/useSelectServiceWizard.ts",
+    "reason": "No imports/re-exports in Worker app; all ten invalid routes belong to customer-only flows."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "scope": "Node22 patched dependencies + new production baseline; synthetic business fixtures only. Legacy harness failures remain Phase1 evidence.",
+  "tests": {
+    "symptoms": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "support": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "bank-accounts": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "worker-services": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "wallet": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "vouchers": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "admin-notifications": {
+      "status": "PASS",
+      "exit_code": 0
+    }
+  }
+}

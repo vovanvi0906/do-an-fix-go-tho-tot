@@ -1,0 +1,33 @@
+{
+  "root_free_before": "~2.6 GiB",
+  "build_cache": "0B (legacy builder image layers only)",
+  "sizes": {
+    "ai-service/.venv": "6.6G",
+    "ai-service/weights": "110M",
+    ".detector-data": "6.4G",
+    "ai-service/training": "2.0M",
+    "/tmp/fixgo-production-model-bundle-verified-dce7336": "645M"
+  },
+  "cleanup_proposal": {
+    "image_ids": [
+      "b8088484cffa",
+      "3705c1cfaf55",
+      "f507e574ab02"
+    ],
+    "estimated_reclaim": "1.2\u20132.5 GiB; shared layers make exact reclaim uncertain",
+    "approval": "PENDING; no deletion performed"
+  },
+  "never_delete": [
+    "all existing Docker volumes",
+    "model weights",
+    "datasets",
+    "training outputs",
+    "development images in use",
+    "private .env / keys"
+  ],
+  "reproducible_but_keep_without_approval": [
+    "virtual environments",
+    "staged model copy",
+    "unused historical images"
+  ]
+}

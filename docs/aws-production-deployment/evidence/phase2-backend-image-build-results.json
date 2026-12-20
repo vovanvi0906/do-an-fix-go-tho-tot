@@ -1,0 +1,67 @@
+{
+  "free_before_bytes": 2774114304,
+  "reserve_bytes": 786432000,
+  "build_tag": "fixgo/backend:aws-phase2-local-dce7336",
+  "snapshots": [
+    {
+      "elapsed_seconds": 0,
+      "free_bytes": 2774114304
+    },
+    {
+      "elapsed_seconds": 5,
+      "free_bytes": 2752917504
+    },
+    {
+      "elapsed_seconds": 10,
+      "free_bytes": 2495582208
+    },
+    {
+      "elapsed_seconds": 15,
+      "free_bytes": 2134515712
+    },
+    {
+      "elapsed_seconds": 20,
+      "free_bytes": 1996926976
+    },
+    {
+      "elapsed_seconds": 25,
+      "free_bytes": 1890652160
+    },
+    {
+      "elapsed_seconds": 30,
+      "free_bytes": 2193735680
+    },
+    {
+      "elapsed_seconds": 35,
+      "free_bytes": 2132000768
+    },
+    {
+      "elapsed_seconds": 40,
+      "free_bytes": 1826549760
+    },
+    {
+      "elapsed_seconds": 45,
+      "free_bytes": 1605820416
+    },
+    {
+      "elapsed_seconds": 50,
+      "free_bytes": 1545003008
+    },
+    {
+      "elapsed_seconds": 55,
+      "free_bytes": 1448857600
+    },
+    {
+      "elapsed_seconds": 60,
+      "free_bytes": 1009459200
+    },
+    {
+      "elapsed_seconds": 65,
+      "free_bytes": 1007706112
+    }
+  ],
+  "exit_code": 0,
+  "free_after_bytes": 1497399296,
+  "image": "sha256:f586926093f9bcf149d39658dc86d82bc553fd6420d8172cbb4a76ac08691b33",
+  "status": "PASS"
+}

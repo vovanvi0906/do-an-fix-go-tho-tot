@@ -1,0 +1,22 @@
+{
+  "branch": "deploy/aws-production",
+  "HEAD": "dce73368cdbd95a1a7d51d3dfa3f72227d12b5da",
+  "tracked_modified": 11,
+  "new_files": 105,
+  "tracked_line_additions": 96,
+  "tracked_line_deletions": 18,
+  "new_text_lines": 22019,
+  "by_component": {
+    ".gitignore": 1,
+    "ai-service": 6,
+    "customer-app": 1,
+    "scripts": 18,
+    "server": 12,
+    "worker-app": 1,
+    "client": 1,
+    "deploy": 6,
+    "docker-compose.prod.yml": 1,
+    "docs": 69
+  },
+  "note": "Snapshot before rewriting this summary. No git add, commit, merge or push."
+}
