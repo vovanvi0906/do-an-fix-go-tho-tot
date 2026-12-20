@@ -1,0 +1,34 @@
+{
+  "scope": "Local Python3.14 CUDA-build executing CPU vs production Python3.12 CPU-build, same hashes and three existing synthetic fixtures. No identity, PAD or general accuracy equivalence claim.",
+  "checks": [
+    {
+      "fixture": "sample_appliance.jpg",
+      "status": "PASS",
+      "actual": {
+        "recognitionStatus": "AMBIGUOUS",
+        "candidate_ids": [
+          "cong-tac-thong-minh-relay",
+          "cong-tac-dien",
+          "tu-lanh-tu-lanh-side-by-side"
+        ]
+      }
+    },
+    {
+      "fixture": "sample_garden.jpg",
+      "status": "PASS",
+      "actual": {
+        "recognitionStatus": "UNKNOWN",
+        "candidate_ids": []
+      }
+    },
+    {
+      "fixture": "sample_face.jpg",
+      "status": "PASS",
+      "actual": {
+        "recognitionStatus": "UNKNOWN",
+        "candidate_ids": []
+      }
+    }
+  ],
+  "quality_equivalence": "NOT_EVALUATED"
+}

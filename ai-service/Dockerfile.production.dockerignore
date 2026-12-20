@@ -1,0 +1,14 @@
+# Allowlist shared by development and production Dockerfiles.
+**
+!Dockerfile
+!Dockerfile.production
+!requirements.txt
+!requirements.production.lock
+!*.py
+!recommendation/
+!recommendation/**
+# Production COPY selects only code; production weights are a separate read-only mount.
+**/__pycache__/
+**/*.pyc
+**/.env*
+**/*service-account*.json

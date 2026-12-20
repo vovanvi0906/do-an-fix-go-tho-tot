@@ -48,6 +48,8 @@ async function fixtures(db, tag) {
   const worker = async (name, approvalStatus, extra = {}) => {
     const u = await user('WORKER', name);
     const p = await db.workerProfile.create({ data: { userId: u.id, approvalStatus, fullName: `${name} ${tag}`, idCardNumber: '012345678901', ...extra } });
+    // Positive matching fixtures must satisfy the wallet prerequisite introduced after this harness.
+    await db.workerWallet.create({ data: { workerId: p.id, balance: 1000000 } });
     return { ...u, profile: p };
   };
   const cat = await db.serviceCategory.create({ data: { name: `Điện lạnh ${tag}`, slug: `dl-${tag}` } });

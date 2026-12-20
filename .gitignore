@@ -69,3 +69,17 @@ eval/results/
 # Isolated detector tooling and local data/checkpoints
 .venv-detector/
 .detector-data/
+
+# Production private inputs and backups (examples remain reviewable)
+.env.*
+!.env.example
+!*.env.example
+deploy/production/private/
+deploy/demo/private/
+*.dump
+*.dump.sha256
+*.pem
+**/firebase-service-account.json
+**/serviceAccountKey.json
+
+# Raw QA logs stay local; sanitized JSON summaries and reproducible scripts are reviewed.

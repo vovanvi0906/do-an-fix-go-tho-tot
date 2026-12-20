@@ -1,0 +1,15 @@
+# FixGo — AWS Demo đã chuẩn bị cấu hình
+
+20/12/2026. Chủ dự án đã phê duyệt **PAD experimental/0.60 chỉ trong AWS Demo khóa luận**. Scope `thesis-demo` đã được triển khai riêng, giữ NODE_ENV/APP_ENV=production; commercial mặc định vẫn evaluated-only. Không thay model/crop/threshold, Face proof, consent theo worker, JWT/authorization/keyrings hoặc nghiệp vụ cash/direct/commission/wallet/ledger. Không sửa Customer/Worker/Admin trong lượt phê duyệt này.
+
+**Cấu hình demo đã hoàn thiện và kiểm thử local có kiểm soát.** `docker-compose.demo.yml` override production qua common.sh khi private compose.env có FIXGO_DEPLOYMENT_SCOPE=thesis-demo; project/volumes riêng fixgo-demo. Caddy yêu cầu IP/VPN allowlist, không tin X-Forwarded-For hoặc shell override để mở rộng access. Database/Redis/AI/Backend không public. Production thương mại tiếp tục từ chối experimental và empty evaluated approval registry.
+
+**Targeted results:** Backend64testsPASS; Python31testsPASS gồm2actual-model tests và2live Nest→FastAPI transport tests; deployment config9testsPASS; Bash syntaxPASS. Smoke bằng image có sẵn + bind updated source: normal dependency startupPASS, real AI/catalog ready200, padEvaluated=false/NOT_EVALUATED, HTTPS/WSS với trusted localCA PASS, auth/private routes và deniedpeer/spoofedheaderPASS. Không rebuild/pull image, dataset, venv, biometric capture, business DB write hoặc cleanup. QA containers đã stop, volumes/privatefiles giữ lại; không AWS/production acceptance.
+
+**Local parity:** exact ThresholdMn3Pad/crop và real MN3 scores khớp local trên dữ liệu tổng hợp; real YuNet/SFace load/infer và nonface rejectionPASS. Không có thử nghiệm positive identity/PAD accuracy bằng người mới, không claim accuracy hay human Face E2E. Existing recognition/recommendation/proof/FSM/finance source giữ nguyên; commercial PAD metrics chưa approved.
+
+**Merge:** portability blocker đã sửa từ lượt trước, không còn blocker kỹ thuật đã biết từ demo policy sau targeted checks. Review toànbranch186paths (+12so với174) + six commit groups; secret-indicator scanPASS/0findings,20legacy migrations giữchecksums và owner approval vẫn bắt buộc; chưa commit/stage/push/merge. Main/HEAD/remote cùngbaseline tại read-only check; temporary-index full-patch apply checkPASS,0stagedfiles/realindexunchanged, ghi trong final evidence. Không phải merge đã được thực hiện.
+
+**Sau merge/push được duyệt:** chốt AWS host/domain/TLS/IPallowlist, chuyển reviewed source/modelsubset13files663037149bytes + notices, DBtest/approvedsnapshot và compatible privatekeyrings/config. Build image theo reviewed SHA trên máy/AWS đủdisk; deploy/buildAPK/Vercel/data operations cần approval riêng. Không cần corpus60người/1.200trial, provider mới hoặc remote push mới để demo. AWS full order/device/consenting-human Face acceptance còn NOT_RUN.
+
+Xem [runbook](07-aws-deployment-runbook.md), [tracker](13-progress-tracker.md), [handover](14-handover.md) và [test evidence](11-test-plan-and-results.md). Dừng tại xin phê duyệt commit/merge.

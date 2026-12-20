@@ -1,0 +1,27 @@
+{
+  "scope": "Read-only project identity lookup; no signing/push credential access or mutation.",
+  "projects": [
+    {
+      "fullName": "@vanvi1906/doan-kltn-mobile",
+      "status": "FOUND",
+      "id": "8c2161b8-c8d6-48f0-a368-b3265441210b",
+      "slug": "doan-kltn-mobile"
+    },
+    {
+      "fullName": "@vanvi1906/fixgo-worker",
+      "status": "NOT_FOUND_OR_NOT_ACCESSIBLE",
+      "codes": [
+        "EXPERIENCE_NOT_FOUND"
+      ],
+      "networkError": false
+    },
+    {
+      "fullName": "@vanvi1906s-team/fixgo-worker",
+      "status": "NOT_FOUND_OR_NOT_ACCESSIBLE",
+      "codes": [
+        "EXPERIENCE_NOT_FOUND"
+      ],
+      "networkError": false
+    }
+  ]
+}

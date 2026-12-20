@@ -1,0 +1,82 @@
+[
+  {
+    "migration": "20260827130333_init",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20260828165045_add_postgis",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261112000000_registration_proof",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261113190000_face_core_v2",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261113200000_face_binding_hardening",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261114000000_symptom_catalog_v3",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261115000000_face_self_enrollment",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261130000000_support_tickets",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261130010000_worker_bank_accounts",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261130020000_worker_service_approval",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261130030000_bank_account_management",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261202000000_worker_operating_wallet",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261202010000_wallet_minimum_policy",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261206000000_supervised_face_enrollment",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261209000000_remote_face_review",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261209010000_worker_notifications",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261209020000_worker_payment_notifications",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261210000000_voucher_orders",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261210010000_admin_notifications",
+    "source_matches_db_history": true
+  },
+  {
+    "migration": "20261212010000_order_travel_tracking",
+    "source_matches_db_history": true
+  }
+]

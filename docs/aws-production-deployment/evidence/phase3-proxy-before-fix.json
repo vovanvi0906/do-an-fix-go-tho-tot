@@ -1,0 +1,1618 @@
+{
+  "project": "fixgo-phase3-98bcc99a",
+  "workdir": "/tmp/fixgo-phase3-yafuk4sv",
+  "tests": {
+    "ai_readiness": {
+      "http": 503,
+      "body": {
+        "status": "not_ready",
+        "checks": {
+          "clip": true,
+          "yolo_cls": true,
+          "opencv_cv": true,
+          "face_detector": true,
+          "face_recognizer": true,
+          "backend_catalog": true,
+          "pad_approved": false
+        }
+      }
+    },
+    "production_start_gate": {
+      "status": "BLOCKED_PAD",
+      "exit_code": 1,
+      "caddy_running": false
+    },
+    "tls": {
+      "status": "PASS_LOCAL_CA",
+      "verification": "Trusted session CA and localhost hostname; no insecure TLS flag."
+    },
+    "http": {
+      "/api/health": 200
+    }
+  },
+  "resources": [
+    {
+      "offset_s": 12.92,
+      "containers": [
+        {
+          "BlockIO": "23.2MB / 151MB",
+          "CPUPerc": "13.47%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "6.10%",
+          "MemUsage": "46.86MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "171kB / 6.09kB",
+          "PIDs": "7"
+        },
+        {
+          "BlockIO": "1.08MB / 12.3kB",
+          "CPUPerc": "0.29%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.43%",
+          "MemUsage": "3.648MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "20.5kB / 126B",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1761648640
+    },
+    {
+      "offset_s": 17.0,
+      "containers": [
+        {
+          "BlockIO": "41MB / 0B",
+          "CPUPerc": "0.58%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "9.90%",
+          "MemUsage": "101.4MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "87.9kB / 46.9kB",
+          "PIDs": "15"
+        },
+        {
+          "BlockIO": "23.2MB / 156MB",
+          "CPUPerc": "0.17%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "6.24%",
+          "MemUsage": "47.92MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "196kB / 25kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.09MB / 20.5kB",
+          "CPUPerc": "0.68%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.69%",
+          "MemUsage": "4.332MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "44kB / 56.3kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1758072832
+    },
+    {
+      "offset_s": 21.09,
+      "containers": [
+        {
+          "BlockIO": "41.2MB / 0B",
+          "CPUPerc": "0.18%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "8.20%",
+          "MemUsage": "84.01MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "105kB / 49.7kB",
+          "PIDs": "15"
+        },
+        {
+          "BlockIO": "27.6MB / 165MB",
+          "CPUPerc": "2.30%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "5.02%",
+          "MemUsage": "38.55MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "199kB / 25.9kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.09MB / 20.5kB",
+          "CPUPerc": "0.33%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.71%",
+          "MemUsage": "4.367MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "45.1kB / 56.4kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757765632
+    },
+    {
+      "offset_s": 25.19,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "100.71%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.55%",
+          "MemUsage": "539MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "24.1kB / 2.9kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "48.9MB / 0B",
+          "CPUPerc": "1.00%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "8.92%",
+          "MemUsage": "91.29MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "111kB / 56.2kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "28.3MB / 188MB",
+          "CPUPerc": "0.31%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "3.31%",
+          "MemUsage": "25.38MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "205kB / 28.9kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.09MB / 20.5kB",
+          "CPUPerc": "0.38%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.61%",
+          "MemUsage": "4.117MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "47kB / 56.6kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757609984
+    },
+    {
+      "offset_s": 29.26,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.14%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.8MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "26.4kB / 2.94kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "49.1MB / 0B",
+          "CPUPerc": "0.20%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "9.01%",
+          "MemUsage": "92.29MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "116kB / 59kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "28.7MB / 188MB",
+          "CPUPerc": "0.11%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "3.53%",
+          "MemUsage": "27.12MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "207kB / 30.1kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.09MB / 20.5kB",
+          "CPUPerc": "0.30%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.61%",
+          "MemUsage": "4.117MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "48.9kB / 56.8kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757601792
+    },
+    {
+      "offset_s": 33.34,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.13%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.53%",
+          "MemUsage": "538.6MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "26.9kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "50.9MB / 0B",
+          "CPUPerc": "0.13%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "8.33%",
+          "MemUsage": "85.29MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "118kB / 62.1kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "29.8MB / 188MB",
+          "CPUPerc": "0.10%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "3.54%",
+          "MemUsage": "27.18MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "209kB / 31.1kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.12MB / 20.5kB",
+          "CPUPerc": "0.33%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.64%",
+          "MemUsage": "4.188MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "50.5kB / 57.1kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757552640
+    },
+    {
+      "offset_s": 37.42,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.14%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.7MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "27.3kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "50.9MB / 0B",
+          "CPUPerc": "0.10%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "8.37%",
+          "MemUsage": "85.72MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "120kB / 64.5kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "33MB / 189MB",
+          "CPUPerc": "0.10%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "3.81%",
+          "MemUsage": "29.28MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "212kB / 32.3kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.12MB / 20.5kB",
+          "CPUPerc": "0.31%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.64%",
+          "MemUsage": "4.191MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "51.5kB / 57.3kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757552640
+    },
+    {
+      "offset_s": 41.5,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.11%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.53%",
+          "MemUsage": "538.7MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "27.3kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "72.6MB / 0B",
+          "CPUPerc": "0.16%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "10.45%",
+          "MemUsage": "107.1MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "121kB / 67.7kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "33MB / 189MB",
+          "CPUPerc": "0.11%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "3.84%",
+          "MemUsage": "29.47MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "214kB / 33.6kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.12MB / 20.5kB",
+          "CPUPerc": "2.38%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "2.01%",
+          "MemUsage": "5.152MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "52.6kB / 57.6kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757499392
+    },
+    {
+      "offset_s": 45.57,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.14%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.53%",
+          "MemUsage": "538.6MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.1kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "72.7MB / 0B",
+          "CPUPerc": "0.41%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "10.51%",
+          "MemUsage": "107.6MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "124kB / 72.1kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "33.7MB / 189MB",
+          "CPUPerc": "0.27%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "3.89%",
+          "MemUsage": "29.89MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "216kB / 35.1kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.36%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.74%",
+          "MemUsage": "4.461MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "54.3kB / 58kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757499392
+    },
+    {
+      "offset_s": 49.66,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.15%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.9MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.1kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "72.7MB / 0B",
+          "CPUPerc": "0.26%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "10.51%",
+          "MemUsage": "107.6MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "126kB / 74kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "45.9MB / 190MB",
+          "CPUPerc": "0.13%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.16%",
+          "MemUsage": "31.93MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "218kB / 36.2kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.32%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.63%",
+          "MemUsage": "4.168MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "54.4kB / 58.1kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757462528
+    },
+    {
+      "offset_s": 53.75,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.13%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.55%",
+          "MemUsage": "539.1MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.6kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "72.7MB / 0B",
+          "CPUPerc": "0.18%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "10.49%",
+          "MemUsage": "107.5MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "127kB / 76.3kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "45.9MB / 190MB",
+          "CPUPerc": "0.08%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.18%",
+          "MemUsage": "32.1MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "220kB / 37.1kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.31%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.70%",
+          "MemUsage": "4.34MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "55.4kB / 58.3kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757265920
+    },
+    {
+      "offset_s": 57.83,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.13%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.9MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.6kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "72.7MB / 0B",
+          "CPUPerc": "0.14%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "10.47%",
+          "MemUsage": "107.3MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "128kB / 79.2kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "46MB / 200MB",
+          "CPUPerc": "0.09%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.12%",
+          "MemUsage": "31.67MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "222kB / 38.2kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.35%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.70%",
+          "MemUsage": "4.34MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "56.3kB / 58.5kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757265920
+    },
+    {
+      "offset_s": 61.92,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.11%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.55%",
+          "MemUsage": "539.2MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.6kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "79.9MB / 0B",
+          "CPUPerc": "0.17%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.19%",
+          "MemUsage": "114.6MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "130kB / 82.4kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "46.1MB / 200MB",
+          "CPUPerc": "0.08%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.21%",
+          "MemUsage": "32.34MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "224kB / 39.6kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "2.34%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "2.01%",
+          "MemUsage": "5.145MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "57.4kB / 58.8kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757261824
+    },
+    {
+      "offset_s": 66.0,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "9.62%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.91%",
+          "MemUsage": "550.1MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.6kB / 2.99kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.15%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.70%",
+          "MemUsage": "119.8MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "131kB / 84.8kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "47MB / 200MB",
+          "CPUPerc": "0.06%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.22%",
+          "MemUsage": "32.4MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "226kB / 40.5kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.42%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.71%",
+          "MemUsage": "4.387MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "58kB / 58.8kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757102080
+    },
+    {
+      "offset_s": 70.08,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.12%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.7MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "28.6kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.23%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.73%",
+          "MemUsage": "120.1MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "133kB / 86.6kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "47MB / 200MB",
+          "CPUPerc": "0.10%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.23%",
+          "MemUsage": "32.46MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "228kB / 41.6kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.33%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.73%",
+          "MemUsage": "4.418MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "59kB / 59kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757102080
+    },
+    {
+      "offset_s": 74.16,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.15%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.53%",
+          "MemUsage": "538.6MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "29kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.20%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.74%",
+          "MemUsage": "120.2MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "134kB / 89.5kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "47.1MB / 200MB",
+          "CPUPerc": "0.07%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.31%",
+          "MemUsage": "33.06MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "229kB / 42.8kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 24.6kB",
+          "CPUPerc": "0.34%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.66%",
+          "MemUsage": "4.25MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "60kB / 59.2kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757114368
+    },
+    {
+      "offset_s": 78.23,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.13%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.55%",
+          "MemUsage": "539MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "29.4kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.23%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.81%",
+          "MemUsage": "121MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "138kB / 95.5kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "48.3MB / 200MB",
+          "CPUPerc": "0.78%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.49%",
+          "MemUsage": "34.46MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "234kB / 45.1kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 28.7kB",
+          "CPUPerc": "0.30%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.63%",
+          "MemUsage": "4.172MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "61.8kB / 59.7kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757147136
+    },
+    {
+      "offset_s": 82.36,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "20.41%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.7MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "29.4kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.09%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.75%",
+          "MemUsage": "120.3MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "140kB / 98.4kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "48.4MB / 200MB",
+          "CPUPerc": "0.06%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.40%",
+          "MemUsage": "33.77MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "235kB / 46.2kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 28.7kB",
+          "CPUPerc": "2.23%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.89%",
+          "MemUsage": "4.836MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "62.9kB / 60kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757114368
+    },
+    {
+      "offset_s": 86.46,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.13%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "17.54%",
+          "MemUsage": "538.7MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "29.8kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.20%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.72%",
+          "MemUsage": "120MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "141kB / 101kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "48.5MB / 200MB",
+          "CPUPerc": "0.09%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.43%",
+          "MemUsage": "33.98MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "237kB / 47.3kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 28.7kB",
+          "CPUPerc": "0.33%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.63%",
+          "MemUsage": "4.172MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "62.9kB / 60kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1757040640
+    },
+    {
+      "offset_s": 90.57,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.14%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "16.54%",
+          "MemUsage": "508MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "29.9kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.26%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.77%",
+          "MemUsage": "120.6MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "143kB / 104kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "48.6MB / 200MB",
+          "CPUPerc": "0.84%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.90%",
+          "MemUsage": "37.64MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "239kB / 48.6kB",
+          "PIDs": "15"
+        },
+        {
+          "BlockIO": "1.13MB / 28.7kB",
+          "CPUPerc": "0.32%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.63%",
+          "MemUsage": "4.176MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "63.9kB / 60.2kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1754279936
+    },
+    {
+      "offset_s": 94.66,
+      "containers": [
+        {
+          "BlockIO": "375MB / 12.3kB",
+          "CPUPerc": "0.17%",
+          "Container": "23034b5061dbe183535a2b1229f2f5eb1107c1bfe0f3d961ba01d76bcaf2f55e",
+          "ID": "23034b5061db",
+          "MemPerc": "16.54%",
+          "MemUsage": "508MiB / 3GiB",
+          "Name": "fixgo-phase3-98bcc99a-ai-service-1",
+          "NetIO": "30.3kB / 2.99kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "85.6MB / 0B",
+          "CPUPerc": "0.07%",
+          "Container": "1a5676ca74dc1a218a0ce98338b99a8ed53566cae6a19eec46f4aa2b0a7b13f2",
+          "ID": "1a5676ca74dc",
+          "MemPerc": "11.77%",
+          "MemUsage": "120.5MiB / 1GiB",
+          "Name": "fixgo-phase3-98bcc99a-backend-1",
+          "NetIO": "145kB / 107kB",
+          "PIDs": "14"
+        },
+        {
+          "BlockIO": "44.9MB / 53.2kB",
+          "CPUPerc": "0.00%",
+          "Container": "887d9eec3221efe1412919095335604271e28ae7df7b8e25591815005d6f0146",
+          "ID": "887d9eec3221",
+          "MemPerc": "30.27%",
+          "MemUsage": "38.74MiB / 128MiB",
+          "Name": "fixgo-phase3-98bcc99a-caddy-1",
+          "NetIO": "12.8kB / 8.37kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "48.6MB / 200MB",
+          "CPUPerc": "0.09%",
+          "Container": "7f72dc00f7830a1cab6ab29d0331bc59a9e496b09e010c9c323738d281b55c20",
+          "ID": "7f72dc00f783",
+          "MemPerc": "4.43%",
+          "MemUsage": "34.05MiB / 768MiB",
+          "Name": "fixgo-phase3-98bcc99a-postgres-1",
+          "NetIO": "241kB / 49.6kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "1.13MB / 28.7kB",
+          "CPUPerc": "0.33%",
+          "Container": "09c90ed3666a95bdde3cbd04ae28fa3408f48ffa32f5d6a54917c0ed8a5d2700",
+          "ID": "09c90ed3666a",
+          "MemPerc": "1.73%",
+          "MemUsage": "4.426MiB / 256MiB",
+          "Name": "fixgo-phase3-98bcc99a-redis-1",
+          "NetIO": "65kB / 60.5kB",
+          "PIDs": "6"
+        }
+      ],
+      "disk_free": 1753931776
+    }
+  ],
+  "scope": "Local diagnostic, synthetic fixture, unchanged production healthchecks; not release acceptance.",
+  "disk_free_before": 1877344256,
+  "mem_available_kib_before": 6865368,
+  "images": [
+    {
+      "Id": "sha256:f586926093f9bcf149d39658dc86d82bc553fd6420d8172cbb4a76ac08691b33",
+      "RepoTags": [
+        "fixgo/backend:aws-phase2-local-dce7336"
+      ],
+      "RepoDigests": [
+        "fixgo/backend@sha256:f586926093f9bcf149d39658dc86d82bc553fd6420d8172cbb4a76ac08691b33"
+      ],
+      "Size": 202159596
+    },
+    {
+      "Id": "sha256:d4ab0abec70cb975f0cf2a24c60bacf424d5dea65f93b427ea7e98b3517e3a92",
+      "RepoTags": [
+        "fixgo/ai-service:aws-phase2-local-dce7336"
+      ],
+      "RepoDigests": [
+        "fixgo/ai-service@sha256:d4ab0abec70cb975f0cf2a24c60bacf424d5dea65f93b427ea7e98b3517e3a92"
+      ],
+      "Size": 672389204
+    },
+    {
+      "Id": "sha256:681931a625df344215e9b8998bf34daf146b6a395ceacee4439eb9c85869239f",
+      "RepoTags": [
+        "postgis/postgis:16-3.4-alpine"
+      ],
+      "RepoDigests": [
+        "postgis/postgis@sha256:681931a625df344215e9b8998bf34daf146b6a395ceacee4439eb9c85869239f"
+      ],
+      "Size": 162110539
+    },
+    {
+      "Id": "sha256:57e4255cc971b1c8d6f8a6ca283ac01bc3ecdd914273ef6bfaede87aaecd6541",
+      "RepoTags": [
+        "redis:7-alpine"
+      ],
+      "RepoDigests": [
+        "redis@sha256:57e4255cc971b1c8d6f8a6ca283ac01bc3ecdd914273ef6bfaede87aaecd6541"
+      ],
+      "Size": 16259731
+    },
+    {
+      "Id": "sha256:4c6e91c6ed0e2fa03efd5b44747b625fec79bc9cd06ac5235a779726618e530d",
+      "RepoTags": [
+        "caddy:2.10-alpine"
+      ],
+      "RepoDigests": [
+        "caddy@sha256:4c6e91c6ed0e2fa03efd5b44747b625fec79bc9cd06ac5235a779726618e530d"
+      ],
+      "Size": 22520098
+    }
+  ],
+  "status": "FAILED_DIAGNOSTIC",
+  "failure": {
+    "type": "AssertionError",
+    "message": "('/api/health/ready', 200)"
+  },
+  "containers_before_stop": [
+    {
+      "Name": "/fixgo-phase3-98bcc99a-ai-service-1",
+      "State": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 204248,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:45:16.107039552Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "starting",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:46:08.200992778+07:00",
+              "End": "2026-12-20T16:46:08.394399008+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:13.395633405+07:00",
+              "End": "2026-12-20T16:46:13.585409386+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:18.586826046+07:00",
+              "End": "2026-12-20T16:46:18.792753964+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:23.793730803+07:00",
+              "End": "2026-12-20T16:46:24.046911034+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:29.047368718+07:00",
+              "End": "2026-12-20T16:46:29.254473737+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-backend-1",
+      "State": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 203722,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:45:10.891871805Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "healthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:45:15.982780627+07:00",
+              "End": "2026-12-20T16:45:16.05557383+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:45:36.056852253+07:00",
+              "End": "2026-12-20T16:45:36.182686788+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:45:56.184097384+07:00",
+              "End": "2026-12-20T16:45:56.269567688+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:16.270769574+07:00",
+              "End": "2026-12-20T16:46:16.336482256+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-backend-run-2f81d7d8a5b5",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:45:08.100317918Z",
+        "FinishedAt": "2026-12-20T09:45:10.132633633Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": []
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-caddy-1",
+      "State": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 207351,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:46:28.489291289Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "starting",
+          "FailingStreak": 0,
+          "Log": []
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-postgres-1",
+      "State": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 202917,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:44:57.345137194Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "healthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:45:47.542396984+07:00",
+              "End": "2026-12-20T16:45:47.573558452+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:45:57.574022858+07:00",
+              "End": "2026-12-20T16:45:57.605088578+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:07.605758707+07:00",
+              "End": "2026-12-20T16:46:07.627655419+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:17.628722316+07:00",
+              "End": "2026-12-20T16:46:17.66140403+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:27.662515845+07:00",
+              "End": "2026-12-20T16:46:27.688684356+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-redis-1",
+      "State": {
+        "Status": "running",
+        "Running": true,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 202910,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:44:57.344814185Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Health": {
+          "Status": "healthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:45:47.528892562+07:00",
+              "End": "2026-12-20T16:45:47.584239078+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:45:57.584730129+07:00",
+              "End": "2026-12-20T16:45:57.608027901+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:07.608278858+07:00",
+              "End": "2026-12-20T16:46:07.629959761+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:17.630996573+07:00",
+              "End": "2026-12-20T16:46:17.654145961+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:27.654399575+07:00",
+              "End": "2026-12-20T16:46:27.677225466+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    }
+  ],
+  "containers_after_stop": [
+    {
+      "Name": "/fixgo-phase3-98bcc99a-ai-service-1",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 143,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:45:16.107039552Z",
+        "FinishedAt": "2026-12-20T09:46:32.300655049Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:46:08.200992778+07:00",
+              "End": "2026-12-20T16:46:08.394399008+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:13.395633405+07:00",
+              "End": "2026-12-20T16:46:13.585409386+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:18.586826046+07:00",
+              "End": "2026-12-20T16:46:18.792753964+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:23.793730803+07:00",
+              "End": "2026-12-20T16:46:24.046911034+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:29.047368718+07:00",
+              "End": "2026-12-20T16:46:29.254473737+07:00",
+              "ExitCode": 1,
+              "Output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-backend-1",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 143,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:45:10.891871805Z",
+        "FinishedAt": "2026-12-20T09:46:32.44798982Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:45:15.982780627+07:00",
+              "End": "2026-12-20T16:45:16.05557383+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:45:36.056852253+07:00",
+              "End": "2026-12-20T16:45:36.182686788+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:45:56.184097384+07:00",
+              "End": "2026-12-20T16:45:56.269567688+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:16.270769574+07:00",
+              "End": "2026-12-20T16:46:16.336482256+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-backend-run-2f81d7d8a5b5",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:45:08.100317918Z",
+        "FinishedAt": "2026-12-20T09:45:10.132633633Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": []
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-caddy-1",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:46:28.489291289Z",
+        "FinishedAt": "2026-12-20T09:46:31.921782122Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": []
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-postgres-1",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:44:57.345137194Z",
+        "FinishedAt": "2026-12-20T09:46:32.616980797Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:45:47.542396984+07:00",
+              "End": "2026-12-20T16:45:47.573558452+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:45:57.574022858+07:00",
+              "End": "2026-12-20T16:45:57.605088578+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:07.605758707+07:00",
+              "End": "2026-12-20T16:46:07.627655419+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:17.628722316+07:00",
+              "End": "2026-12-20T16:46:17.66140403+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            },
+            {
+              "Start": "2026-12-20T16:46:27.662515845+07:00",
+              "End": "2026-12-20T16:46:27.688684356+07:00",
+              "ExitCode": 0,
+              "Output": "/var/run/postgresql:5432 - accepting connections\n"
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    },
+    {
+      "Name": "/fixgo-phase3-98bcc99a-redis-1",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-12-20T09:44:57.344814185Z",
+        "FinishedAt": "2026-12-20T09:46:32.671302067Z",
+        "Health": {
+          "Status": "unhealthy",
+          "FailingStreak": 0,
+          "Log": [
+            {
+              "Start": "2026-12-20T16:45:47.528892562+07:00",
+              "End": "2026-12-20T16:45:47.584239078+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:45:57.584730129+07:00",
+              "End": "2026-12-20T16:45:57.608027901+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:07.608278858+07:00",
+              "End": "2026-12-20T16:46:07.629959761+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:17.630996573+07:00",
+              "End": "2026-12-20T16:46:17.654145961+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            },
+            {
+              "Start": "2026-12-20T16:46:27.654399575+07:00",
+              "End": "2026-12-20T16:46:27.677225466+07:00",
+              "ExitCode": 0,
+              "Output": ""
+            }
+          ]
+        }
+      },
+      "RestartCount": 0
+    }
+  ],
+  "disk_free_after": 1753731072,
+  "elapsed_s": 95.64
+}

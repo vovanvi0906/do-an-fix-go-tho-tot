@@ -1,0 +1,159 @@
+{
+  "free_before_bytes": 4863242240,
+  "reserve_bytes": 786432000,
+  "build_tag": "fixgo/ai-service:aws-phase2-local-dce7336",
+  "snapshots": [
+    {
+      "elapsed_seconds": 0,
+      "free_bytes": 4863242240
+    },
+    {
+      "elapsed_seconds": 5,
+      "free_bytes": 4646817792
+    },
+    {
+      "elapsed_seconds": 10,
+      "free_bytes": 4572139520
+    },
+    {
+      "elapsed_seconds": 15,
+      "free_bytes": 4526333952
+    },
+    {
+      "elapsed_seconds": 20,
+      "free_bytes": 4331933696
+    },
+    {
+      "elapsed_seconds": 25,
+      "free_bytes": 4275707904
+    },
+    {
+      "elapsed_seconds": 30,
+      "free_bytes": 4268609536
+    },
+    {
+      "elapsed_seconds": 35,
+      "free_bytes": 4212510720
+    },
+    {
+      "elapsed_seconds": 40,
+      "free_bytes": 4155617280
+    },
+    {
+      "elapsed_seconds": 45,
+      "free_bytes": 4104220672
+    },
+    {
+      "elapsed_seconds": 50,
+      "free_bytes": 4054544384
+    },
+    {
+      "elapsed_seconds": 55,
+      "free_bytes": 3964239872
+    },
+    {
+      "elapsed_seconds": 60,
+      "free_bytes": 3419156480
+    },
+    {
+      "elapsed_seconds": 65,
+      "free_bytes": 3031625728
+    },
+    {
+      "elapsed_seconds": 70,
+      "free_bytes": 3011465216
+    },
+    {
+      "elapsed_seconds": 75,
+      "free_bytes": 3011440640
+    },
+    {
+      "elapsed_seconds": 80,
+      "free_bytes": 3242737664
+    },
+    {
+      "elapsed_seconds": 85,
+      "free_bytes": 3240898560
+    },
+    {
+      "elapsed_seconds": 90,
+      "free_bytes": 3206197248
+    },
+    {
+      "elapsed_seconds": 95,
+      "free_bytes": 3150331904
+    },
+    {
+      "elapsed_seconds": 100,
+      "free_bytes": 3097059328
+    },
+    {
+      "elapsed_seconds": 105,
+      "free_bytes": 3046301696
+    },
+    {
+      "elapsed_seconds": 110,
+      "free_bytes": 2998665216
+    },
+    {
+      "elapsed_seconds": 115,
+      "free_bytes": 2756788224
+    },
+    {
+      "elapsed_seconds": 120,
+      "free_bytes": 2240475136
+    },
+    {
+      "elapsed_seconds": 125,
+      "free_bytes": 2103373824
+    },
+    {
+      "elapsed_seconds": 130,
+      "free_bytes": 2332041216
+    },
+    {
+      "elapsed_seconds": 135,
+      "free_bytes": 2254524416
+    },
+    {
+      "elapsed_seconds": 140,
+      "free_bytes": 2178605056
+    },
+    {
+      "elapsed_seconds": 145,
+      "free_bytes": 2102030336
+    },
+    {
+      "elapsed_seconds": 150,
+      "free_bytes": 2038956032
+    },
+    {
+      "elapsed_seconds": 155,
+      "free_bytes": 1976184832
+    },
+    {
+      "elapsed_seconds": 160,
+      "free_bytes": 1902100480
+    },
+    {
+      "elapsed_seconds": 165,
+      "free_bytes": 1834242048
+    },
+    {
+      "elapsed_seconds": 170,
+      "free_bytes": 899682304
+    },
+    {
+      "elapsed_seconds": 175,
+      "free_bytes": 1810710528
+    },
+    {
+      "elapsed_seconds": 180,
+      "free_bytes": 1809707008
+    }
+  ],
+  "exit_code": 0,
+  "free_after_bytes": 2026643456,
+  "image": "sha256:d4ab0abec70cb975f0cf2a24c60bacf424d5dea65f93b427ea7e98b3517e3a92",
+  "status": "PASS"
+}

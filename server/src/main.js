@@ -5,9 +5,13 @@ import { NestFactory } from '@nestjs/core';
 import { ValidationPipe } from '@nestjs/common';
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 import { AppModule } from './app.module';
+import { allowedOrigins, validateProduction } from './config/production.config';
 
 async function bootstrap() {
+  validateProduction();
   const app = await NestFactory.create(AppModule);
+  app.enableShutdownHooks();
+  if (process.env.NODE_ENV === 'production') app.getHttpAdapter().getInstance().set('trust proxy', 1);
 
   app.use(requestLogging);
 
@@ -16,7 +20,7 @@ async function bootstrap() {
 
   // 2. Kích hoạt CORS hỗ trợ mọi kết nối từ Mobile LAN, Web, Emulator
   app.enableCors({
-    origin: true,
+    origin: process.env.NODE_ENV === 'production' ? allowedOrigins() : true,
     credentials: true,
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     allowedHeaders: 'Content-Type,Accept,Authorization,X-Requested-With,X-Request-ID,ngrok-skip-browser-warning',
@@ -45,8 +49,10 @@ async function bootstrap() {
     .addBearerAuth()
     .build();
 
-  const document = SwaggerModule.createDocument(app, config);
-  SwaggerModule.setup('api/docs', app, document);
+  if (process.env.NODE_ENV !== 'production') {
+    const document = SwaggerModule.createDocument(app, config);
+    SwaggerModule.setup('api/docs', app, document);
+  }
 
   const port = process.env.PORT || 3000;
   const httpServer = await app.listen(port, '0.0.0.0');
@@ -56,9 +62,9 @@ async function bootstrap() {
   console.log(
     `🚀 Backend Server running on: http://localhost:${port}/api and http://0.0.0.0:${port}/api`,
   );
-  console.log(
+  if (process.env.NODE_ENV !== 'production') console.log(
     `📚 Swagger API Docs available at: http://localhost:${port}/api/docs`,
   );
 }
 
-bootstrap();
+bootstrap().catch(() => { console.error('Backend startup failed; inspect private service logs.'); process.exitCode = 1; });

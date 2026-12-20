@@ -1,0 +1,16 @@
+{
+  "constraints": {
+    "missing": [
+      "admin_notifications:admin_notifications_section:CHECK (((section)::text = ANY ((ARRAY['users'::character varying, 'workers'::character varying, 'worker-services'::character varying, 'face-reviews'::character varying, 'bank-accounts'::character varying, 'categories'::character varying, 'services'::character varying, 'orders'::character varying, 'payments'::character varying, 'vouchers'::character varying, 'commissions'::character varying, 'disputes'::character varying, 'support'::character varying, 'feedback'::character varying, 'reports'::character varying, 'settings'::character varying])::text[])))",
+      "order_travel_locations:order_travel_location_coords:CHECK ((((lat >= ('-90'::integer)::double precision) AND (lat <= (90)::double precision)) AND ((lng >= ('-180'::integer)::double precision) AND (lng <= (180)::double precision)) AND ((accuracy >= (0)::double precision) AND (accuracy <= (100)::double precision))))",
+      "worker_notifications:worker_notifications_category:CHECK (((category)::text = ANY ((ARRAY['JOB'::character varying, 'ACCOUNT'::character varying, 'EARNING'::character varying])::text[])))",
+      "worker_notifications:worker_notifications_target:CHECK (((target)::text = ANY ((ARRAY['ORDER'::character varying, 'AVAILABLE_JOBS'::character varying, 'PROFILE'::character varying, 'FACE'::character varying, 'SERVICES'::character varying, 'BANK'::character varying, 'WALLET'::character varying, 'SUPPORT'::character varying])::text[])))"
+    ],
+    "extra": [
+      "admin_notifications:admin_notifications_section:CHECK (((section)::text = ANY (ARRAY[('users'::character varying)::text, ('workers'::character varying)::text, ('worker-services'::character varying)::text, ('face-reviews'::character varying)::text, ('bank-accounts'::character varying)::text, ('categories'::character varying)::text, ('services'::character varying)::text, ('orders'::character varying)::text, ('payments'::character varying)::text, ('vouchers'::character varying)::text, ('commissions'::character varying)::text, ('disputes'::character varying)::text, ('support'::character varying)::text, ('feedback'::character varying)::text, ('reports'::character varying)::text, ('settings'::character varying)::text])))",
+      "order_travel_locations:order_travel_location_coords:CHECK (((lat >= ('-90'::integer)::double precision) AND (lat <= (90)::double precision) AND ((lng >= ('-180'::integer)::double precision) AND (lng <= (180)::double precision)) AND ((accuracy >= (0)::double precision) AND (accuracy <= (100)::double precision))))",
+      "worker_notifications:worker_notifications_category:CHECK (((category)::text = ANY (ARRAY[('JOB'::character varying)::text, ('ACCOUNT'::character varying)::text, ('EARNING'::character varying)::text])))",
+      "worker_notifications:worker_notifications_target:CHECK (((target)::text = ANY (ARRAY[('ORDER'::character varying)::text, ('AVAILABLE_JOBS'::character varying)::text, ('PROFILE'::character varying)::text, ('FACE'::character varying)::text, ('SERVICES'::character varying)::text, ('BANK'::character varying)::text, ('WALLET'::character varying)::text, ('SUPPORT'::character varying)::text])))"
+    ]
+  }
+}

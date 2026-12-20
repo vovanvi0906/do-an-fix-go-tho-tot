@@ -504,6 +504,10 @@ it('changed policy applies to wallet summary, dispatch and final acceptance chec
     await service.updatePolicy(admin.id, { minimumBalance: 700000 });
     expect((await service.summary(worker.id, {})).canAcceptOrders).toBe(false);
     expect((await orders.matchNearbyWorkers(job.id)).some(w => w.workerId === profile.id)).toBe(false);
+    // Policy changes correctly switch underfunded workers offline. Simulate a stale online
+    // flag to verify final acceptance still enforces the updated wallet threshold.
+    expect((await db.workerProfile.findUnique({ where: { id: profile.id } })).isOnline).toBe(false);
+    await db.workerProfile.update({ where: { id: profile.id }, data: { isOnline: true } });
     await expect(workflow.transition(job.id, worker.id, 'MATCHED')).rejects.toThrow('700.000');
     await setBalance(700001);
     expect((await service.summary(worker.id, {})).canAcceptOrders).toBe(true);

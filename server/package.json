@@ -48,7 +48,7 @@
     "bullmq": "^6.3.4",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1",
-    "cloudinary": "^1.41.3",
+    "cloudinary": "^2.12.0",
     "firebase-admin": "^14.5.0",
     "google-auth-library": "^11.1.0",
     "ioredis": "^6.0.0",
@@ -107,5 +107,19 @@
   },
   "prisma": {
     "seed": "node prisma/seed.js"
+  },
+  "overrides": {
+    "multer-storage-cloudinary": {
+      "cloudinary": "$cloudinary"
+    },
+    "@prisma/config": {
+      "deepmerge-ts": "8.0.3",
+      "effect": "3.22.6"
+    },
+    "semver@^7.0.0": "7.8.6",
+    "uuid@<11.1.1": "11.1.1",
+    "rimraf": {
+      "glob": "14.0.9"
+    }
   }
 }

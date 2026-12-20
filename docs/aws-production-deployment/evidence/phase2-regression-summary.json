@@ -1,0 +1,122 @@
+{
+  "scope": "Actual Phase2 isolated/local checks; logs are local ignored files, SHA256 pins outcomes. No real database/env writes, provider transactions or cloud deployments.",
+  "checks": {
+    "backend-security-targeted-unit": {
+      "status": "PASS",
+      "tests_passed": 496,
+      "suites_or_files_passed": 58,
+      "local_log": "phase2-backend-security-targeted-unit.log",
+      "log_sha256": "203876a0c86283474d67f66bad8fdb331236104e509edb2df493407c88fb1fbf"
+    },
+    "customer-tests": {
+      "status": "PASS",
+      "tests_passed": 327,
+      "suites_or_files_passed": 64,
+      "local_log": "phase2-customer-tests.log",
+      "log_sha256": "008a865f3bc4c09d36f42479357fa7e67ee175dc87ec10c188283ebf7f43d203"
+    },
+    "worker-tests": {
+      "status": "PASS",
+      "tests_passed": 399,
+      "suites_or_files_passed": 66,
+      "local_log": "phase2-worker-tests.log",
+      "log_sha256": "768bc7bc7f3240ce65bd86dfb219bb569816b6cded4557729fb830c4fc89f533"
+    },
+    "admin-tests": {
+      "status": "PASS",
+      "tests_passed": 118,
+      "suites_or_files_passed": 30,
+      "local_log": "phase2-admin-tests.log",
+      "log_sha256": "f80d189bd5d0add4b390c99d0b783acf8f5b2f7526202e91c3268b6d2431952f"
+    },
+    "ai-tests": {
+      "status": "PASS",
+      "tests_passed": 88,
+      "skipped": 0,
+      "local_log": "phase2-ai-tests.log",
+      "log_sha256": "6fd2da5b50ac397787ee09f3d30d9e40f6b2c4c1dd3f0b0d7f94771240bb39a3"
+    },
+    "customer-typecheck": {
+      "status": "PASS",
+      "command": "npx tsc --noEmit",
+      "exit_code": 0,
+      "verification": "Completion exit0 inspected in tool session; no diagnostics"
+    },
+    "worker-typecheck": {
+      "status": "PASS",
+      "command": "npx tsc --noEmit",
+      "exit_code": 0,
+      "verification": "Completion exit0 inspected in tool session; no diagnostics"
+    },
+    "admin-build": {
+      "status": "PASS",
+      "command": "npm run build",
+      "limitation": "Vite bundle-size warning remains; no separate Admin tsc configured"
+    },
+    "business-symptoms": {
+      "status": "PASS",
+      "tests_passed": 11,
+      "log_sha256": "231300c5144b1249ff7834c5cbbdae41e8980f96e0e88dbc1b898e2d9bea6044"
+    },
+    "business-support": {
+      "status": "PASS",
+      "tests_passed": 22,
+      "log_sha256": "931f902df5d4d128e4d7b6ef0a2737bbb20a7294dd9ceea985e86ba22ee50141"
+    },
+    "business-bank-accounts": {
+      "status": "PASS",
+      "tests_passed": 11,
+      "log_sha256": "ef630e2aa0ca04c0d273f5a01e2e5dab03892ec5dcabead4d60bc0320fbf5fb6"
+    },
+    "business-worker-services": {
+      "status": "PASS",
+      "tests_passed": 31,
+      "log_sha256": "90e9d0bbe95161656b0d894e601103d2ac63813ec79c3e10470d74539be0e192"
+    },
+    "business-wallet": {
+      "status": "PASS",
+      "tests_passed": 21,
+      "log_sha256": "79a86bfb58a827678dc12917c702755610b7f8b4b5da56a82c1e0a1d45ce319d"
+    },
+    "business-vouchers": {
+      "status": "PASS",
+      "tests_passed": 14,
+      "log_sha256": "d08f7da697f5ae389fc200d0dc253216f8e968bc24730fb382a67dd5e63c1096"
+    },
+    "business-admin-notifications": {
+      "status": "PASS",
+      "tests_passed": 13,
+      "log_sha256": "16ab2145f79508735a00db03e2279a554cc71185bc120eb9d22b11993fbb6d29"
+    },
+    "compose-validation": {
+      "status": "PASS",
+      "evidence": "compose-validation.json",
+      "command": "python3 scripts/production/validate-compose.py"
+    },
+    "caddy-validation": {
+      "status": "PASS",
+      "command": "API_SITE=https://api.example.invalid /tmp/fixgo-qa-caddy validate --config deploy/production/Caddyfile",
+      "limitation": "Parser/config only, not ACME/proxy/HTTPS endpoint test"
+    },
+    "shell-static": {
+      "status": "PASS",
+      "commands": [
+        "bash -n scripts/production/{release,backup,restore,preflight}.sh",
+        "docker run --rm --pull=never --network none -v <repo>:/mnt:ro -w /mnt koalaman/shellcheck:v0.10.0 -x -P scripts/production scripts/production/*.sh"
+      ],
+      "exit_code": 0
+    },
+    "python-static": {
+      "status": "PASS",
+      "command": "python3 -m py_compile scripts/production/*.py"
+    },
+    "production-readiness": {
+      "status": "BLOCKED",
+      "reason": "PAD approval missing; AI standalone catalog offline. No bypass."
+    },
+    "cloud-signed-apk-fullstack-persistence-load": {
+      "status": "NOT_RUN",
+      "reason": "Required owner identities/data/config/authorization absent"
+    }
+  }
+}

@@ -1,8 +1,9 @@
+import { socketOptions } from '../../config/production.config';
 import { Dependencies } from '@nestjs/common';
 import { WebSocketGateway, WebSocketServer } from '@nestjs/websockets';
 import { JwtService } from '@nestjs/jwt';
 import { PrismaService } from '../../infrastructure/database/prisma.service';
-@WebSocketGateway({ namespace: '/admin-notifications', cors: { origin: true, credentials: true } })
+@WebSocketGateway({ namespace: '/admin-notifications', ...socketOptions() })
 @Dependencies(JwtService, PrismaService)
 export class AdminNotificationsGateway {
   @WebSocketServer() server;

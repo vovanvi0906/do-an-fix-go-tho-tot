@@ -1,0 +1,18 @@
+[
+  {
+    "app": "customer-app",
+    "exit_code": 0,
+    "status": "PASS",
+    "reason": "Local URL/identity validation only; cloud project/signing not queried"
+  },
+  {
+    "app": "worker-app",
+    "exit_code": 1,
+    "status": "NEEDS_APPROVAL",
+    "reason": "Real separate Worker Expo project ID required; none fabricated"
+  },
+  {
+    "check": "Worker rejects Customer EAS ID",
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,28 @@
+{$API_SITE} {
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		X-Frame-Options DENY
+	}
+	request_body {
+		max_size 20MB
+	}
+	route {
+		# Use the actual peer address. Do not trust a caller's X-Forwarded-For.
+		@outside not remote_ip {$DEMO_ALLOWED_CIDRS}
+		respond @outside 403
+		@private path /api/docs* /api/health/ready /api/test-face* /api/payments/webhook/mock-success /api/ai/v2/internal/*
+		respond @private 404
+		@backend path /api/* /socket.io /socket.io/*
+		handle @backend {
+			reverse_proxy backend:3000 {
+				transport http {
+					dial_timeout 5s
+					response_header_timeout 180s
+				}
+			}
+		}
+		respond 404
+	}
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "Actual local QA images from uncommitted worktree, not published release artifacts",
+  "images": [
+    {
+      "tag": "fixgo/ai-service:aws-phase2-local-dce7336",
+      "id": "sha256:d4ab0abec70cb975f0cf2a24c60bacf424d5dea65f93b427ea7e98b3517e3a92",
+      "docker_image_inspect_Size_bytes": 672389204,
+      "docker_image_ls_Size": "2.95GB",
+      "architecture": "amd64",
+      "user": "ai",
+      "note": "Docker API and CLI size accounting differ on this host; neither is unique disk delta nor measured transfer size."
+    },
+    {
+      "tag": "fixgo/backend:aws-phase2-local-dce7336",
+      "id": "sha256:f586926093f9bcf149d39658dc86d82bc553fd6420d8172cbb4a76ac08691b33",
+      "docker_image_inspect_Size_bytes": 202159596,
+      "docker_image_ls_Size": "937MB",
+      "architecture": "amd64",
+      "user": "node",
+      "note": "Docker API and CLI size accounting differ on this host; neither is unique disk delta nor measured transfer size."
+    }
+  ],
+  "disk": {
+    "free_bytes": 1963970560,
+    "df_h": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/nvme0n1p5  113G  105G  1.9G  99% /\ntmpfs           7.4G  1.9G  5.5G  26% /tmp\n"
+  },
+  "containers_retained": [
+    "ondemand_redis",
+    "ondemand_postgres"
+  ],
+  "resources_evidence": [
+    "phase2-backend-image-results.json",
+    "phase2-ai-image-results.json",
+    "phase2-disposable-db-results.json"
+  ],
+  "production_load_test": "NOT_RUN",
+  "extra_cleanup": "None beyond approved exact3+15imageIDs/npmcache"
+}

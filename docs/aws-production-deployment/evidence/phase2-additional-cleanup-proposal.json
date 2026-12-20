@@ -1,0 +1,83 @@
+{
+  "images": [
+    {
+      "id": "sha256:8df81975cecd35c52cccef3b7e580ada10f92a52c0e8cc9c59a80c3dae5436ff",
+      "created": "2026-12-20T14:36:41.953858673+07:00",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:30dc941022013b2ef03a23ebbc8d396aa21eb9f7d305d38a3021098cdbb4e3e0",
+      "created": "2026-12-20T14:36:41.101060981+07:00",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:5a92603b46f70b44af365cd86be7b950e71203c5761554583133daf353dfdc1b",
+      "created": "2026-12-20T14:36:40.194301925+07:00",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:8a8183981e9f57cb5bbc0a37e72011520a5a01ea4edc9413a40ad1a18a2e183c",
+      "created": "2026-12-20T14:35:57.432383122+07:00",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:5674d87f926a27b5afc61480d8191ab428273d981ed549592df906375eab1e34",
+      "created": "2026-12-20T14:35:11.177562963+07:00",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:df1622b790251b2271a9104eff69a15b9610764dd1fe2a7a85f517d34631f3c1",
+      "created": "2026-12-20T14:34:48.132552484+07:00",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:e304127d30c607ab1aab471147d6c73c15d26d8c779340ca3ef020fc0b868b3a",
+      "created": "2026-12-20T07:37:41.842893437Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:1b142cd76866df08fab203c132e1b1144127fcad395a899c3dc7f69ef8e112b8",
+      "created": "2026-12-20T07:36:39.27439138Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:b2599d0ef846e4984eb29a3cb9958d4f6eb2a7d4ed01336c80cfe7a5b76512e4",
+      "created": "2026-12-20T07:36:38.386199818Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:f306cb92bf740fdd29b665915b956b7e712b8a3b47ec99d0d3bc19bb0f585a95",
+      "created": "2026-12-20T07:36:37.516255403Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:de1142921a531c1e92d386ee258ac985dd897c6d7acc58cb6aeba50e1c08986b",
+      "created": "2026-12-20T07:36:36.605367175Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:52ab72ca7fa2012811a4512f36fce3db20f58113298f0135ce09b1b0a6505a4d",
+      "created": "2026-12-20T07:36:07.630805777Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:ace473cb88f26538017c43e2b5e872430cf102069499e76a86b4d586d28e4f59",
+      "created": "2026-12-20T07:36:05.726873972Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:d0ffe6cdabed02e1e2e7ae1915723bae94b51a7ffb81fe07594fbdc0f5214d36",
+      "created": "2026-12-20T07:35:13.190354473Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    },
+    {
+      "id": "sha256:ad766942463116725fa1bc407e68d863a59b43ff9d46090b2c49740850ba5408",
+      "created": "2026-12-20T07:35:12.805684798Z",
+      "reason": "Phase1 build layer; not an ancestor of any tagged/rollback image"
+    }
+  ],
+  "cache_directory": "/home/vanvi/.npm/_cacache",
+  "cache_size": "~1.3GiB",
+  "approval": "PENDING",
+  "excluded": "All tagged images and their ancestors, containers, volumes, model/dataset/training files, ~/.npmrc, all .env files"
+}

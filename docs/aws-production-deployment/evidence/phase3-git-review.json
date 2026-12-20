@@ -1,0 +1,1735 @@
+{
+  "branch": "deploy/aws-production",
+  "head": "dce73368cdbd95a1a7d51d3dfa3f72227d12b5da",
+  "committed_or_staged_by_this_task": false,
+  "diff_stat": " .gitignore                                         |    14 +\n ai-service/eval/test_face_live_bridge.py           |    21 +-\n ai-service/eval/test_pad_threshold.py              |    79 +-\n ai-service/face_pad.py                             |     4 +-\n ai-service/main.py                                 |     8 +\n customer-app/__tests__/customerProfile.test.js     |    62 +-\n customer-app/eas.json                              |     6 +\n customer-app/jest.setup.js                         |     8 +\n customer-app/package.json                          |     5 +-\n customer-app/plugins/withCleartextTraffic.js       |     3 +-\n .../diagnosis/VisualAnalysisSummary.test.jsx       |     2 +-\n docs/faceid-improvement/PAD-DATA-AND-COLLECTION.md |   178 +\n scripts/check-mobile-build.cjs                     |    16 +-\n server/package-lock.json                           | 13033 +++++++------------\n server/package.json                                |    16 +-\n server/prisma/schema.prisma                        |     5 +-\n server/src/health/health.controller.js             |    20 +-\n server/src/main.js                                 |    16 +-\n .../admin-notifications.gateway.js                 |     3 +-\n server/src/modules/admin/admin.gateway.js          |    31 +-\n server/src/modules/orders/orders.gateway.js        |     5 +-\n .../src/modules/workers/face/face-core.config.js   |     6 +-\n .../modules/workers/face/face-review.gateway.js    |     3 +-\n server/test/symptoms/catalog.integration.js        |    23 +-\n .../dispatch-and-profile.integration.js            |    11 +\n server/test/worker-services/harness.js             |     2 +\n .../radius-expansion.integration.js                |     1 +\n server/test/worker-wallet/wallet.integration.js    |     4 +\n worker-app/__tests__/registerWorker.test.js        |     4 +-\n worker-app/__tests__/workerTabsData.test.js        |     2 +-\n worker-app/__tests__/workerWallet.test.js          |    16 +-\n .../__tests__/workerWalletRealtimeFlow.test.js     |    14 +-\n worker-app/app.json                                |     4 +-\n worker-app/eas.json                                |     6 +\n worker-app/plugins/withCleartextTraffic.js         |     3 +-\n .../src/features/home/screens/HomeScreen.tsx       |   487 -\n .../services/hooks/useSelectServiceWizard.ts       |    90 -\n 37 files changed, 5497 insertions(+), 8714 deletions(-)\n",
+  "planned_commit_files": [
+    {
+      "path": ".gitignore",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1223,
+      "sha256": "226baa27a19856a6e79b4d47ebaf98a544426b6136432abcb3558b1cca60e241"
+    },
+    {
+      "path": "ai-service/Dockerfile.production",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 1387,
+      "sha256": "e97e87c4ab1698f711e04f5b35380d5c180d036cdb36eff43ffaf06a3d847336"
+    },
+    {
+      "path": "ai-service/Dockerfile.production.dockerignore",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 338,
+      "sha256": "f3186cd59ea5b806c7c1e2dc7ca3a0c342b76d18843be857f84d88e6e4445514"
+    },
+    {
+      "path": "ai-service/demo_scope.py",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 1005,
+      "sha256": "76e2fd85f0981f9f6b1d407a76e69ee6b1100e9ba6e98180fc3c60370d7a8b7d"
+    },
+    {
+      "path": "ai-service/eval/test_face_live_bridge.py",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 3812,
+      "sha256": "d477ab3c6b4c7ad6fa5f6287f2b91888c9881f4380b095953055229f4d86319f"
+    },
+    {
+      "path": "ai-service/eval/test_pad_threshold.py",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 9205,
+      "sha256": "17bc302eadf52c873dddbaeb701663bfbdeb446c114d20e6650a2a8279fc084c"
+    },
+    {
+      "path": "ai-service/eval/test_production_readiness.py",
+      "change": "new",
+      "category": "test code",
+      "bytes": 5520,
+      "sha256": "d82c38d8667b893525822cffc59453877830944db29cb21c25865fc311ec818a"
+    },
+    {
+      "path": "ai-service/face_pad.py",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 4874,
+      "sha256": "efc539c866017ed0ec747deea0ad97f4bde4aae45c5e408bb4d6d19b19b26e30"
+    },
+    {
+      "path": "ai-service/main.py",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 25977,
+      "sha256": "75a99ed86cab1b566d859d803399b3a821e8df150017f07647fd24dfcd590349"
+    },
+    {
+      "path": "ai-service/production_readiness.py",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 2468,
+      "sha256": "dd27e01a52a6b69e152fdcdcb6584ecefa8b6aeca51761990db2c706f9c5fa8a"
+    },
+    {
+      "path": "ai-service/requirements.production.lock",
+      "change": "new",
+      "category": "dependency/configuration updates",
+      "bytes": 1557,
+      "sha256": "41a7efa5ce346adc06ad6e5721cd09f394c4abfc9b0850fd2395a3ee68972596"
+    },
+    {
+      "path": "client/vercel.json",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 308,
+      "sha256": "ca71f4cf901f83e25e75a7eba79469b572b79acaa57e9f2f11bf89a04d688fbd"
+    },
+    {
+      "path": "customer-app/__tests__/customerProfile.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 15749,
+      "sha256": "a8920cf60b7df0e6afdadc2ed1e0de1681178a79a95c8ae350720b3e59970d2e"
+    },
+    {
+      "path": "customer-app/__tests__/productionConfig.test.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1265,
+      "sha256": "bd2c02f56e055d706246d2023c180a528eca79c8ba406c9eadb0c2ad38e243f2"
+    },
+    {
+      "path": "customer-app/eas.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1142,
+      "sha256": "ad375a51416e4b22918b9b7710206d0c61c96445ddbeaf955981c5cea3b78a8f"
+    },
+    {
+      "path": "customer-app/jest.setup.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1695,
+      "sha256": "e4cbf0830f8e2471f7aa88f87be0b3c505fa131477d50874c7573ac054bc7ee9"
+    },
+    {
+      "path": "customer-app/package.json",
+      "change": "modified",
+      "category": "dependency/configuration updates",
+      "bytes": 2717,
+      "sha256": "3e60f4749755bc8d02dfc87e1ee56b61d70d6f05d902c6639a336c109997975d"
+    },
+    {
+      "path": "customer-app/plugins/withCleartextTraffic.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 469,
+      "sha256": "1895dd428a4c77caa3caad3d2e3ee7478c15589e117f22e60555ac0766b0be0a"
+    },
+    {
+      "path": "customer-app/src/components/diagnosis/VisualAnalysisSummary.test.jsx",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 787,
+      "sha256": "c9f38183ff0fff56e05a0f1f86abe4e1f4aa5ef4fd72b7ea9f8f1222d62ae7d1"
+    },
+    {
+      "path": "deploy/demo/Caddyfile",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 661,
+      "sha256": "276773b518a90ccf5ce2258bff0f5016f524f11ab0acaa16c7f99bd124ec4584"
+    },
+    {
+      "path": "deploy/demo/ai.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 831,
+      "sha256": "a7d5bb7a9f2087fcc45ab88b5a87dbda40831cf42ef5ee97caf764a1b136e3c5"
+    },
+    {
+      "path": "deploy/demo/backend.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 1900,
+      "sha256": "dd2446d0ef9cd329d67887870ffdbf2e7cc9b572299ae76358bad8fdb5cca2a1"
+    },
+    {
+      "path": "deploy/demo/compose.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 1018,
+      "sha256": "7903df93d7d1e1bfb63759e0f64ec980b41ee9e9f3ac1f428579431051b4af8c"
+    },
+    {
+      "path": "deploy/production/Caddyfile",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 669,
+      "sha256": "9760d76c1acc103c8f49195dbe08367822e8b80ae5b61a7fe3a881709594efa8"
+    },
+    {
+      "path": "deploy/production/admin.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 82,
+      "sha256": "c0915dd913fc3ad995293e12594d39883c2988bcf617437c64c6859851de7a22"
+    },
+    {
+      "path": "deploy/production/ai.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 820,
+      "sha256": "ad0969c4086f0b32ba7e74ad1416880f2f80cdbe73e62dac100fff0b323b555e"
+    },
+    {
+      "path": "deploy/production/backend.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 1905,
+      "sha256": "5176f945e4d77db159771acf6ad4c05b1cf070ddb51cd303721693a8a9e1707c"
+    },
+    {
+      "path": "deploy/production/compose.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 724,
+      "sha256": "6295b1e56ffe64778d3dd3338e2988b9e82ab171a9222a488d8b09741e5b7eeb"
+    },
+    {
+      "path": "deploy/production/mobile.env.example",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 481,
+      "sha256": "426e27c33e4b771dd1b741931d53753efd640e0dfefe099444d38d93b51e128b"
+    },
+    {
+      "path": "docker-compose.demo.yml",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 783,
+      "sha256": "e3174aec0510aaa444f45eedc8ef79b408d2df172a6bfa2d87953cba786a81a5"
+    },
+    {
+      "path": "docker-compose.prod.yml",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 4654,
+      "sha256": "8601224b008a7fa243b50a810f8cd5f382b49ed74c1c57709cec866b320c11b8"
+    },
+    {
+      "path": "docs/aws-production-deployment/00-executive-summary.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 3263,
+      "sha256": "fb771bde21e691b7a42e300832d24a4b2d0df02e592c3d47b0b5ca6f7480cece"
+    },
+    {
+      "path": "docs/aws-production-deployment/01-codebase-audit.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 7206,
+      "sha256": "a05a1ace99fd0381c3f426fe888e792b7fb5794a590f9b464ee356cd95169ec0"
+    },
+    {
+      "path": "docs/aws-production-deployment/02-production-architecture.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 2305,
+      "sha256": "fab0c7060cfa38203ca7ba472b37a1a6a5d62c1e8d23a6ad23fc896bbb780dd2"
+    },
+    {
+      "path": "docs/aws-production-deployment/03-environment-inventory.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 40548,
+      "sha256": "071c0aa9b5c8df77359c41becd8c5b0e2dc912c3faa2bfd8ae695e3aac148e97"
+    },
+    {
+      "path": "docs/aws-production-deployment/04-ai-model-artifacts.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 24088,
+      "sha256": "bc9d82be7dbb15c0c2d2ecb5360e6b82897b2135a35b44a068e492d94e21c617"
+    },
+    {
+      "path": "docs/aws-production-deployment/05-database-migration-backup.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 3909,
+      "sha256": "f14ac3d6b8c742b5cc3c9900a4e0cbaaec7bb163259a5240445d96c8187bf537"
+    },
+    {
+      "path": "docs/aws-production-deployment/06-docker-production.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 4706,
+      "sha256": "3d1f06070435fe5da99607266c9739a4be7de4849e41129549cd66e6cf91719a"
+    },
+    {
+      "path": "docs/aws-production-deployment/07-aws-deployment-runbook.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 15948,
+      "sha256": "39fbdc5bd11c22be6b300c2fdeaf072be9549d5875a2b5ba9e35d36cc00e817e"
+    },
+    {
+      "path": "docs/aws-production-deployment/08-vercel-admin-deployment.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 1723,
+      "sha256": "84914ad76a9cd16d2ddad94a17353bfbc1c2541762da6127ba7151f02da8f720"
+    },
+    {
+      "path": "docs/aws-production-deployment/09-mobile-production-build.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 19195,
+      "sha256": "1c0a811529187d4d7250480adf82faa65eb1beec11c8d8a90763cc14ff68d2fa"
+    },
+    {
+      "path": "docs/aws-production-deployment/10-security-checklist.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 6514,
+      "sha256": "44bd027b4c88a0b64fdc95986703e67901a1d2f0696886fb5740e791b3df90b5"
+    },
+    {
+      "path": "docs/aws-production-deployment/11-test-plan-and-results.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 20646,
+      "sha256": "0c0d0a6d513168fcb4afc962f8d1b5f5a6fca6d3cb2e3ac8d873d7c674017b73"
+    },
+    {
+      "path": "docs/aws-production-deployment/12-update-and-rollback.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 6622,
+      "sha256": "cdd5d97d756a795c06d098f701c89e1d7a0b33a1ba76161ce85f672e9be8adb6"
+    },
+    {
+      "path": "docs/aws-production-deployment/13-progress-tracker.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 3008,
+      "sha256": "51a377f8eab51c1427c91f9a75eceab370f41c1e41191c23efbbdfb81e20e8aa"
+    },
+    {
+      "path": "docs/aws-production-deployment/14-handover.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 4727,
+      "sha256": "8a5783ee4c8bf7ce5942e904c62e594425c281aac84026b5f16fa5220f162edf"
+    },
+    {
+      "path": "docs/aws-production-deployment/16-blocker-remediation.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 12762,
+      "sha256": "b39542ff06cd96913c6224381c978c1c17ca48ef2a54cc8e2776836527f205a9"
+    },
+    {
+      "path": "docs/aws-production-deployment/17-phase3-release-readiness.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 31961,
+      "sha256": "3a34bd382ffeba881f014a88433c2ae67572a320f123b460de28cce3429d2bcc"
+    },
+    {
+      "path": "docs/aws-production-deployment/README.md",
+      "change": "new",
+      "category": "documentation",
+      "bytes": 2664,
+      "sha256": "032cda914f4c3cbe431c909c8a15d204da783cda920a4396e3025978ee4b1ef5"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/ai-resource-probe.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 906,
+      "sha256": "cab52bad37ea395692f513cf8dce3ff3f2e33c735a63324a9366de429f877f7c"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/ai-startup-probe.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 992,
+      "sha256": "7f0d89ab383d72ce5adee9d581d8a38e9e0e229c8a7c180fe5ce3c4667a44ca4"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/artifact-staging.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 277,
+      "sha256": "5fced937867fc737a89af70d57522a3986125eaf6505dde5e29d4b9cb5e26147"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-image-content-check.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 118,
+      "sha256": "89ed56025513455ab1bcc96496c07798fd484ea35ee33684d9b4d11b3ee6939f"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-image-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1924,
+      "sha256": "4000ec18037bc10ada63177606adbf40a4ebf9d4001cdf645613b201f541cf7c"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-runtime-npm-audit.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 33036,
+      "sha256": "1a3c0b619744402bbccbf709c46d615b393b82c2f7e69058e9f2e214e4d91ac8"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/backend-runtime-vulnerability-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1265,
+      "sha256": "6145d3a0b8d258e23356c0f53d8145749ce3c9629f81c0ffb248884ce31c50bd"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/baseline-location.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 203,
+      "sha256": "7b5074aeaea9d37f1031b18850d6f9016b64805c2f9fe770a020ff5b0837a28a"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/business-qa-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 673,
+      "sha256": "050628876079ab3b76a1138aec9bc626299e3ca9bca509a71f925fd125d80181"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/compose-validation.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 589,
+      "sha256": "7d9c18eb4d9cc68eedd56509acdf2934117f726aca1ac6eb487791cd561fd3bc"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/development-migration-checksums.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 2039,
+      "sha256": "5e6f1fbf8ae2473ff8fca3c673d0d331a50d12f515d9abc605df89795033a93e"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/disposable-db-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1798,
+      "sha256": "bfff3efcdc3b00dea1b8bc8f68f6685f5882d79d445bc5dbb0df9b2d2451004a"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/final-file-checks.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 336,
+      "sha256": "dc7a72fe3082edc67d791a4e0836284ae38532ca57686a1ea3ed6ccad2d86c44"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/git-diff-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 550,
+      "sha256": "9de566a744afb280db33b3ee8a919bdd96e9c3d27335fd824eb3900935ea8555"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/model-artifacts.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 30367,
+      "sha256": "25b72501fca4ebca8dc1815d0c5193bec91cbd245813791608587d74676bc690"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-additional-cleanup-proposal.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3794,
+      "sha256": "1922cf3818a08866e607cc1c8912f06ada9ac89bdd70b94e707d665a1cca2231"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-ai-image-build-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3022,
+      "sha256": "6ad232ee6ff155280716d369335bc6c2a4f5a4898b896ddb56db45d0ada60b9a"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-ai-image-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 2752,
+      "sha256": "52683065f24cd323126625d22e59171c15c6d552a4f5a50be0e9b976fea14ead"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-ai-local-parity.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 888,
+      "sha256": "dc2ac550b248f338dafe92bc54478e65fc588cb570273957114297660bdf1536"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-approved-additional-cleanup.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 2848,
+      "sha256": "e0165f7ca378524c7452ab515b6c6e29f205b6c9ee9f3233d80dc83b9341897c"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-approved-image-cleanup.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1377,
+      "sha256": "1f521d4dd35545724764d28ceee374b17b99cf9f57f5c4617881601fcdf55fca"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-approved-npm-cache-clean.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 664,
+      "sha256": "a545c11a398c388020570c42e23d21c3b12ef3cf550212ceff6c33cc838e5670"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-adoption-source-check.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 195,
+      "sha256": "6ce98944bfd4a0957af5098ae2438ea1b2a7d87e0ff28b587446b02b4472b099"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-compatible-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 243,
+      "sha256": "867698de45dd175c25c2b376806a04fe4bf0caec61f48869bb1efa031f9add49"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-image-build-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1324,
+      "sha256": "5eecab32e8c862d05d2604b3554433eebe6cf165a255a4aebad24773677ffcc2"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-image-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1931,
+      "sha256": "0fa398d6319e6ec1a235ad2c0905ce7e8f58fce51f68a6bcadf08e6b24a628ae"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-backend-security-targeted-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 243,
+      "sha256": "867698de45dd175c25c2b376806a04fe4bf0caec61f48869bb1efa031f9add49"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-baseline-custom-diff.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3222,
+      "sha256": "1a8be56732221566459c0929076296ba6cf1ed23fb29565abb474cbb2f76c642"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-baseline-drift.sql",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 31,
+      "sha256": "0983c8c2474f18152b093842104ef9aef25f03fb78861c9e681da2249a64a385"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-baseline-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1660,
+      "sha256": "5ff88f1acb4bb3a6666aad44327c98332f2d43f2cfbea8dd5f563ce817055399"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-business-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 681,
+      "sha256": "4d32382885be921437c7f835d42e09e9cc1078d6eeb826dc01c42ca3eb261ba3"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-cpu-wheel-availability.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 479,
+      "sha256": "a8c65f3da1daf1ad36a6a1d1dd9e5272ac22f99a6c6c84f48984f5d45074d94c"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-dangling-images-after-approved-cleanup.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 7206,
+      "sha256": "03cc36a09f8a235392e72120b210bb1318cc7fb09b22a08d35eb8cb4af7e9091"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-disk-inventory.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 883,
+      "sha256": "4601a84ae84eb8e96a89e8cec4a7d9db19eaa7ac0a31c843250ed828c3c54146"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-disposable-db-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1604,
+      "sha256": "ad3a0e8f344c3322d89ab2b7def741de4148f3b536ed76131c0a17c36a69047f"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-eas-readonly-projects.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 653,
+      "sha256": "014c911ab4acf9f4acdec5a2327da0e60e0c5ec38a205646c15f4b7c24f4b41a"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-git-review.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 31898,
+      "sha256": "e86018f2494e119dc5652dd1652b6fd4a228918143ef47427daa7b048a549602"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-isolated-backend.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 231,
+      "sha256": "936b48a0dcfcd5408b7b9bfc58a5a6803aa7d1737137d9defc65edd5adb2d7e8"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-mobile-build-config.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 409,
+      "sha256": "61a402e8a061fb98e731daffe05ade2ae50fa53c54c295275b5070cfd5c96ac2"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-production-artifacts.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3234,
+      "sha256": "ed23ee19e6b8a041e510ec621b36ecb8308eddccb980bbe8e43bff2784c4a958"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-regression-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 4439,
+      "sha256": "5962689cc0ec26bfd9104903304ff8379d752dcc6e91fffbbe177d31c53ece26"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-runtime-image-npm-audit.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 367,
+      "sha256": "6fd741db146a8586ee570626a9aefe729ab0c45a72ef3e71f4017315dcff31ac"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-runtime-inventory.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1505,
+      "sha256": "e9dc5c0e91b090cfa8902ddbb562b75ed033490d1f186af5552c0b28b9577bd6"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-secret-scan.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 223028,
+      "sha256": "651fabeba4b9086a18058771920a9e549bb28646838c79fbd03caf98233cf39c"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-after-full.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 13014,
+      "sha256": "e6182659774a564fbfabb6f42f217804c9aa4358ddfb88e43ffe29e411599cda"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-after-runtime.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 367,
+      "sha256": "6fd741db146a8586ee570626a9aefe729ab0c45a72ef3e71f4017315dcff31ac"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-compatible-lock.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 10098,
+      "sha256": "0b23390edb50b0794d91476b840abb42e716e22e2ebca0feb9e949cfef46c6ba"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-findings-before.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 30519,
+      "sha256": "cb4a62b4dbecb0da40ed70c04a08c5c33997d702f6790304bae782f7fe0af31b"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-remediation.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 47990,
+      "sha256": "e76174a88dcd4139253248334f39875e76ff5f893c4515682219fb474bd5279a"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-security-targeted-lock.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 3077,
+      "sha256": "dc9eee95cc8da0dcb7cf6a6bfd4b2e3e72f07fdf6d824c86d198198f1b5f1f69"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-worker-dead-code.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 587,
+      "sha256": "00fc51a862b8ada20e679e8718a1bc7f0537852053d6cb29a7d1d3db84d61cff"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase2-worker-release-manifest-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 375,
+      "sha256": "1adc3e21192ebcec5545c5e58453ba818543f6bf9e9d44f26e5273790ea38903"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-eas-readonly.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 677,
+      "sha256": "e08e94eff94c368f86cbab94fb1de300e11edef7d9ae911a405ca60f85afa900"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-git-review.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 74667,
+      "sha256": null
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-host-resources.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1785,
+      "sha256": "24e440735eb40f5d79bfb77975dab2ba7fb653005b590fda5b37f482e33871e5"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-mobile-audit.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 8357,
+      "sha256": "3768ae1c3480b2240591057db327c1ba1c51151b98754fa18e9d42bbaa29a869"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-pad-audit.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 7096,
+      "sha256": "ccf48209ffbd3e01105c13158a5813d4dc088e5f55de5b8598bf161cb9599a84"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-proxy-before-fix.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 62530,
+      "sha256": "eec99f2b61b37e172bd12a4661e0f0ec24a496dca22773ce9931c83bb8f1e642"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-resource-summary.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 1368,
+      "sha256": "77e910052992caf9816036e35ad861b86e7bdd14063e296375bc5cebcb0c8b0d"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-secret-scan.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 223028,
+      "sha256": null
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-stack-results.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 111254,
+      "sha256": "4b3f2e6e80ff094ce941d7997ce49df56af6aace4cdf87bc1026b1076a3e09dd"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/phase3-worker-eas-link.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 54329,
+      "sha256": "9549f3266b821d299ea28ac1308169644a9fcfe0bf10cadd9e0c29fc1d260e1c"
+    },
+    {
+      "path": "docs/aws-production-deployment/evidence/security-phase2-before.json",
+      "change": "new",
+      "category": "test evidence (metadata/generated summary)",
+      "bytes": 33036,
+      "sha256": "1a3c0b619744402bbccbf709c46d615b393b82c2f7e69058e9f2e214e4d91ac8"
+    },
+    {
+      "path": "docs/faceid-improvement/PAD-DATA-AND-COLLECTION.md",
+      "change": "modified",
+      "category": "documentation",
+      "bytes": 32284,
+      "sha256": "74d934b053b3d7dbfb5a9f33e2b54000733ba5ff4c9a94b8616bb69c77559960"
+    },
+    {
+      "path": "scripts/check-mobile-build.cjs",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2209,
+      "sha256": "a884fddb5f23585f11fe30185255abf125a8d2b8c8b933fb09ef046a46bd27a3"
+    },
+    {
+      "path": "scripts/production/ai-http-probe.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 3967,
+      "sha256": "99bd8c9545913dfa1e3a77f0643d9d1b470ade604fd99f8728944933ed612e0f"
+    },
+    {
+      "path": "scripts/production/ai-image-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 4382,
+      "sha256": "f3e7fada34fa95fd2644908fe727dfe5c8317e592a0b6ad1670767e55e38c59b"
+    },
+    {
+      "path": "scripts/production/ai-local-parity.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2042,
+      "sha256": "8c9307ce094f16ef5f149025c928608071cf368a2940de836130b0b34665a40f"
+    },
+    {
+      "path": "scripts/production/ai-runtime-probe.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2679,
+      "sha256": "7773a2e0cbc30eef30ea955b610a88801ecb562622acdeadbd94e175088af0af"
+    },
+    {
+      "path": "scripts/production/ai-startup-probe.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1258,
+      "sha256": "afba87056c26dbd83a6cbc4670118a4373813fb60ba296e06ccc7edda3654f86"
+    },
+    {
+      "path": "scripts/production/artifact-inventory.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2347,
+      "sha256": "364f2873cc50f4d99abb615830a0546e7085649b66f8322eb3583d7577b3e856"
+    },
+    {
+      "path": "scripts/production/backend-image-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 7322,
+      "sha256": "ccc008083aefca0befa9e76b2d5ddb8afaef3b50ba5a5aa9597c897a9ca96c23"
+    },
+    {
+      "path": "scripts/production/backend-network-probe.cjs",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 3674,
+      "sha256": "6c143c490ed7f92c83a2a4bc22ab8b202563f658cd72ef3ccff4c82858a60773"
+    },
+    {
+      "path": "scripts/production/backup.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1380,
+      "sha256": "87cf44696a4d185da0ccf84528a8f80c22141955f4012704dd127cf310f695c2"
+    },
+    {
+      "path": "scripts/production/baseline-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 13657,
+      "sha256": "873e66f9b8a821491803327ec8e695c27239d2a1de4436ad86325a490eb74eb0"
+    },
+    {
+      "path": "scripts/production/build-ai-local.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2148,
+      "sha256": "e2e91ca6da5d184f66e6fdd987a7fff482d3af3ae8833ea3d7426375e417a290"
+    },
+    {
+      "path": "scripts/production/business-baseline-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 5078,
+      "sha256": "9aaec4d7e984243c7b3c3c144df25edaaf25dcbd7bed4275ad201f3ee5d4c406"
+    },
+    {
+      "path": "scripts/production/business-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 5098,
+      "sha256": "da0529149d9fe5f9cfac7c0f87cb88209a0bbb0ab6c0ef7c0d7ea46ce70c1a20"
+    },
+    {
+      "path": "scripts/production/check-android-release-manifest.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1232,
+      "sha256": "183fcac2824a5b269a19faad173dab06c04197011007c10b19e188b96af2565d"
+    },
+    {
+      "path": "scripts/production/common.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1338,
+      "sha256": "aa172a1c192ae5074f47e47935d4eefcf9b2e8a2a8c3838beb7d9142c089265d"
+    },
+    {
+      "path": "scripts/production/demo-config-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 9998,
+      "sha256": "ebbb5e1c0c5187af3c381c45b4c1d22f427e6d896f08be6327c158fde7e766cb"
+    },
+    {
+      "path": "scripts/production/demo-runtime-smoke.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 13161,
+      "sha256": "eb91d7c7bb41fccaf584a87e4a79473d412f938e9d7d7b0256254498d7c543ce"
+    },
+    {
+      "path": "scripts/production/environment-inventory.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 6941,
+      "sha256": "7d3be3da59402257dc1021ee192a1b6394d854976d985fda5c4a3b9eb3eeff4f"
+    },
+    {
+      "path": "scripts/production/isolated-backend-check.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2358,
+      "sha256": "3104cbc5c70b38fb94f8fbab10ff61bc7b183dc107696accbb637b0f361b944e"
+    },
+    {
+      "path": "scripts/production/local-db-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 8774,
+      "sha256": "4c00ff8908e3a2357984620b3baf6c781030a8c1004e37451b73828a357adc2e"
+    },
+    {
+      "path": "scripts/production/phase3-eas-readonly.cjs",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1760,
+      "sha256": "ce678dfc7c62f8b7375347a2824ea45ea96a48c8b18085cd9a94c7bc1760dffa"
+    },
+    {
+      "path": "scripts/production/phase3-stack-probe.cjs",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 8809,
+      "sha256": "43108d6c5d0d01282c1681f0467e5a053f4ff5c60ac43d499bd40838de054727"
+    },
+    {
+      "path": "scripts/production/phase3-stack-qa.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 17828,
+      "sha256": "3573a446abb08b4bf8c83ee35754608a1e18f1050771cf5bf6689cfc84f9bcad"
+    },
+    {
+      "path": "scripts/production/preflight.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 718,
+      "sha256": "e18f5249db9a5720e479d1a544a761dcb211053840a69ca12a6f13cee18577c0"
+    },
+    {
+      "path": "scripts/production/prepare-isolated-backend.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1271,
+      "sha256": "345f10a75e0c2ab7b48bed3499747468f341d6e8444478422b881b6fd7406d0d"
+    },
+    {
+      "path": "scripts/production/release.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2156,
+      "sha256": "2eff09c7973a631c32aa8f08a71480262adb14048167f71a7b5872ca138ee87b"
+    },
+    {
+      "path": "scripts/production/restore.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1252,
+      "sha256": "edcc0c514098fbc0b8c2874122681c4922dde100944d41cdefdec30c8aa02e5a"
+    },
+    {
+      "path": "scripts/production/review-worktree.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 6390,
+      "sha256": "eb851199145a678e8df569150a0793ba0f5ed1bfbb318ebbf197639c1d262b22"
+    },
+    {
+      "path": "scripts/production/smoke.sh",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 764,
+      "sha256": "09a12587f999207fa8cd591cd40004e15ed64f8d065b6cd83d33d180a3563834"
+    },
+    {
+      "path": "scripts/production/stage-artifacts.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 2981,
+      "sha256": "0917564dd11d116a0fbe1fcc21f04ccb0eeb43017833fdce15d0dca02c93b3b9"
+    },
+    {
+      "path": "scripts/production/validate-compose.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 1628,
+      "sha256": "61cdcacf5ccd22eaccffcc284bdc18b048fd998a9f084e6bdb9b8a7f4bd19509"
+    },
+    {
+      "path": "scripts/production/validate-inputs.py",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 8524,
+      "sha256": "d8ebf042252e8dd341e001ad5f37d61d93968b51e8674ae975f1064929c8684e"
+    },
+    {
+      "path": "server/.dockerignore",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 435,
+      "sha256": "85a388a7442f783aa9306cf2d14d9a382f3d1711876f45c5ebda92d9e1e240e8"
+    },
+    {
+      "path": "server/Dockerfile",
+      "change": "new",
+      "category": "Docker/deployment configuration",
+      "bytes": 1797,
+      "sha256": "247f5d8b6491f31f9f1eb34f4eef9fabf3e40d9fa22467ee032ba1c0b0c2973b"
+    },
+    {
+      "path": "server/package-lock.json",
+      "change": "modified",
+      "category": "dependency/configuration updates",
+      "bytes": 577976,
+      "sha256": "0040fa3c1912a6e9a7c993ca3a7d7113c12c8db73c9dba58fa32d15b2d54b57b"
+    },
+    {
+      "path": "server/package.json",
+      "change": "modified",
+      "category": "dependency/configuration updates",
+      "bytes": 4196,
+      "sha256": "92747e38e47f8a1e06aaa2bd669a4483ca6b66cb7d4577aab593f2aa121581ea"
+    },
+    {
+      "path": "server/prisma/production-baseline/20261220000000_verified_baseline/migration.sql",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 144278,
+      "sha256": "0df6203d5dfd9e841ffdd3efa97b359b25ae45d531976ded77c989c01a35d3e4"
+    },
+    {
+      "path": "server/prisma/production-baseline/README.md",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 5724,
+      "sha256": "88dab8e86dacf8d0b0868b9e449c05fa96abd971bf4d3093020a7c0ea2e33651"
+    },
+    {
+      "path": "server/prisma/production-baseline/custom-objects-roundtrip.json",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 80167,
+      "sha256": "7e415ee3f5a12c544906164755f1126d73f47e2b40273b8dfcbbfeffa55b47a9"
+    },
+    {
+      "path": "server/prisma/production-baseline/custom-objects.json",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 78006,
+      "sha256": "99147d6b6c79d357919507f204fc52fef323aa93b6ce159d34bc366b5e4f0f69"
+    },
+    {
+      "path": "server/prisma/production-baseline/custom-objects.sql",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 1379,
+      "sha256": "8335242a60a7f80d5b90264dad5df3058422f93335f04619c795b19199cc03ed"
+    },
+    {
+      "path": "server/prisma/production-baseline/legacy-checksums.json",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 2159,
+      "sha256": "66e68edbaf84cd67614615b15f00d4413b832b60673857c814f9872ae6d5d8fa"
+    },
+    {
+      "path": "server/prisma/production-baseline/migration_lock.toml",
+      "change": "new",
+      "category": "production database DDL/metadata (review required; no business rows)",
+      "bytes": 24,
+      "sha256": "1db17a8d051aa136110736752c5e1f8b7ed92b6ea8e803112fbbe2497047c210"
+    },
+    {
+      "path": "server/prisma/schema.prisma",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 47289,
+      "sha256": "997934d42e3f139093c1cda9af3c7b7745dbef7d29ba40ae0194396a2132114b"
+    },
+    {
+      "path": "server/scripts/production/adopt-baseline.cjs",
+      "change": "new",
+      "category": "deployment/QA scripts",
+      "bytes": 6766,
+      "sha256": "55d3106913a6b2a45e46a3c53f3375e5ca9116fb6c6422277ec99d2d03e031c3"
+    },
+    {
+      "path": "server/src/config/cloudinary-storage.compat.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 2353,
+      "sha256": "c63a64e8fe2e5852ab0c93f660af2d742d862b58ac3bbe113cc705804dfdb23a"
+    },
+    {
+      "path": "server/src/config/production.config.js",
+      "change": "new",
+      "category": "production source/configuration",
+      "bytes": 2634,
+      "sha256": "007ea56320c24bb704db1c6a461a9e72396846a25bbf01637c1c34591128dbe9"
+    },
+    {
+      "path": "server/src/config/production.config.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 3510,
+      "sha256": "8336bdb2a896c1a539b21e1d41da63f72db44e7b2016cfc5e5bea7dbce5987aa"
+    },
+    {
+      "path": "server/src/health/health.controller.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 924,
+      "sha256": "5ca637fefadae6f83bc95c4414a508ebb42a5c37b8d41feaabacff11494af388"
+    },
+    {
+      "path": "server/src/health/health.controller.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 794,
+      "sha256": "a7c177a55e40f53352ff6de3f82d827710cf987331bea45a4bd51fb4fabcb509"
+    },
+    {
+      "path": "server/src/main.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2635,
+      "sha256": "fb054242634731ef8aab02eaf7080c5dcf915748567c65e77b270381fb4864c4"
+    },
+    {
+      "path": "server/src/modules/admin-notifications/admin-notifications.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2028,
+      "sha256": "74e55c6acfd9e3e00d3c3c178befd0c0b88212bac9f5879d9f40771165a9897e"
+    },
+    {
+      "path": "server/src/modules/admin/admin-deployment-security.spec.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1675,
+      "sha256": "b0b81c4e2e91d36b3f7679986ca9db03b3ab436d1b941bc6096bd0d516f1302a"
+    },
+    {
+      "path": "server/src/modules/admin/admin.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 6265,
+      "sha256": "b50790d34266272b79d13c95e7bf92fcb8d771ad6468a5f5f1711949ad6450b8"
+    },
+    {
+      "path": "server/src/modules/orders/orders.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 21535,
+      "sha256": "70b577f04379a1a0207f345ffcda74bd3b3ecab03bd31443e656a19e24d7a84b"
+    },
+    {
+      "path": "server/src/modules/workers/face/face-core.config.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1429,
+      "sha256": "737806eafc0ff58d3958c8e4f22fbb2889b0f1092ee2d16f0c473d3ebac3de78"
+    },
+    {
+      "path": "server/src/modules/workers/face/face-review.gateway.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 4025,
+      "sha256": "94c9904d22a23408f89b1367f04f99e19d97651fae414b58a606e3ebc44889d1"
+    },
+    {
+      "path": "server/test/symptoms/catalog.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 11825,
+      "sha256": "c2492a563e11108390af6e2770ec9c5b011dfdc6424f12a91ae3c9e832c4ad7e"
+    },
+    {
+      "path": "server/test/worker-services/dispatch-and-profile.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 7410,
+      "sha256": "726122ad3a502d3b2cfdcdf64249ac4ed3a18bf159ce19649f59de6b1e09363c"
+    },
+    {
+      "path": "server/test/worker-services/harness.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5498,
+      "sha256": "f341673f413debc9ba20f784e2a73edded90eb9c61787666e1d81ab345739622"
+    },
+    {
+      "path": "server/test/worker-services/radius-expansion.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5490,
+      "sha256": "02c0ee04640b5511255039944908c0873a018551a726173fbc035197e5b0a979"
+    },
+    {
+      "path": "server/test/worker-wallet/wallet.integration.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 21474,
+      "sha256": "736ae24ba4a6fa0cf0963c5b5d6bcc9af6c5fe50467298df8f75578862f097a8"
+    },
+    {
+      "path": "worker-app/__tests__/productionConfig.test.js",
+      "change": "new",
+      "category": "test code",
+      "bytes": 1265,
+      "sha256": "bd2c02f56e055d706246d2023c180a528eca79c8ba406c9eadb0c2ad38e243f2"
+    },
+    {
+      "path": "worker-app/__tests__/registerWorker.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 20060,
+      "sha256": "ebf4e4618df3443c1663a5e7720b5165329cc4f16c4ed2ce7e266b3ca9cf97ec"
+    },
+    {
+      "path": "worker-app/__tests__/workerTabsData.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 4702,
+      "sha256": "f5c9b8c4ddf9b1cc9f21d453db0a973b6bb4b152a1250a82c78cce5a1e601dbe"
+    },
+    {
+      "path": "worker-app/__tests__/workerWallet.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5918,
+      "sha256": "b11fcd7aa66b926d28d86f99f59e0db6fed16366cb123c4d3d165038d53bac09"
+    },
+    {
+      "path": "worker-app/__tests__/workerWalletRealtimeFlow.test.js",
+      "change": "modified",
+      "category": "test code",
+      "bytes": 5104,
+      "sha256": "ad99603e92e15dad753f678b5dba569e1cd51d100511c61d206ebba0046ed571"
+    },
+    {
+      "path": "worker-app/app.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 2519,
+      "sha256": "26a2d6a34469d12f87e3eeebeed00b27310adbdf1f41bd6868d56194434b4140"
+    },
+    {
+      "path": "worker-app/eas.json",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 1142,
+      "sha256": "ad375a51416e4b22918b9b7710206d0c61c96445ddbeaf955981c5cea3b78a8f"
+    },
+    {
+      "path": "worker-app/plugins/withCleartextTraffic.js",
+      "change": "modified",
+      "category": "production source/configuration",
+      "bytes": 469,
+      "sha256": "1895dd428a4c77caa3caad3d2e3ee7478c15589e117f22e60555ac0766b0be0a"
+    },
+    {
+      "path": "worker-app/src/features/home/screens/HomeScreen.tsx",
+      "change": "deleted",
+      "category": "production source/configuration",
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "worker-app/src/features/services/hooks/useSelectServiceWizard.ts",
+      "change": "deleted",
+      "category": "production source/configuration",
+      "bytes": 0,
+      "sha256": null
+    }
+  ],
+  "counts_by_category": {
+    "production source/configuration": 24,
+    "Docker/deployment configuration": 16,
+    "test code": 20,
+    "dependency/configuration updates": 4,
+    "documentation": 19,
+    "test evidence (metadata/generated summary)": 63,
+    "deployment/QA scripts": 33,
+    "production database DDL/metadata (review required; no business rows)": 7
+  },
+  "deletions_verified_dead_worker_customer_copies": [
+    {
+      "worker_file": "worker-app/src/features/home/screens/HomeScreen.tsx",
+      "maintained_customer_file": "customer-app/src/features/home/screens/HomeScreen.tsx",
+      "reason": "No imports/re-exports in Worker app; all ten invalid routes belong to customer-only flows."
+    },
+    {
+      "worker_file": "worker-app/src/features/services/hooks/useSelectServiceWizard.ts",
+      "maintained_customer_file": "customer-app/src/features/services/hooks/useSelectServiceWizard.ts",
+      "reason": "No imports/re-exports in Worker app; all ten invalid routes belong to customer-only flows."
+    }
+  ],
+  "excluded_from_commit": "Raw .log files, .env/private credentials/dumps, generated native/build/cache outputs, local QA fixtures/workdirs, original weights/datasets/training results; preserved on disk. Existing tracked model is unchanged.",
+  "legacy_migration_count": 20,
+  "secret_scan_status": "PASS",
+  "review_limits": "Heuristic indicators and file classification, not blanket security approval. Owner review/commit authorization remains required.",
+  "approved_demo_final_review": {
+    "owner_approval": "Explicit restricted AWS thesis demo experimental/0.60, commercial prohibition preserved",
+    "status": "DEMO_CONFIG_AND_TARGETED_LOCAL_CHECKS_PASS_AWAITING_COMMIT_MERGE_APPROVAL",
+    "review_scope": "Prior174-path review retained; all12added review paths and changed source/config/tests/docs inspected; final186path SHA/category/secret/migration verification",
+    "targeted_tests_passed": 104,
+    "test_breakdown": {
+      "backend": 64,
+      "python_models_policy": 29,
+      "live_nest_fastapi_transport": 2,
+      "demo_private_config_compose": 9
+    },
+    "runtime_smoke": "PASS_LOCAL_TARGETED_DEMO; source-mounted existing QAimages, real models/catalog, normal startup, ready200/PADfalse, trustedlocalCAHTTPS/WSS, auth/deniedpeer/XFF checks; all QA services stopped",
+    "model_or_threshold_changes": false,
+    "commercial_evaluated_acceptance_or_registry_changes": false,
+    "protected_app_web_candidate_paths_unchanged": 18,
+    "business_inference_proof_fsm_finance_core": "11 critical sources byte-identical toHEAD, no manual status/proof/balance writes",
+    "candidate_paths": 186,
+    "prior_candidate_paths": 174,
+    "added_review_paths": [
+      "ai-service/demo_scope.py",
+      "ai-service/eval/test_face_live_bridge.py",
+      "ai-service/eval/test_pad_threshold.py",
+      "ai-service/face_pad.py",
+      "deploy/demo/Caddyfile",
+      "deploy/demo/ai.env.example",
+      "deploy/demo/backend.env.example",
+      "deploy/demo/compose.env.example",
+      "docker-compose.demo.yml",
+      "scripts/production/demo-config-qa.py",
+      "scripts/production/demo-runtime-smoke.py",
+      "server/src/modules/workers/face/face-core.config.js"
+    ],
+    "changed_in_approved_demo_task": [
+      ".gitignore",
+      "ai-service/demo_scope.py",
+      "ai-service/eval/test_face_live_bridge.py",
+      "ai-service/eval/test_pad_threshold.py",
+      "ai-service/eval/test_production_readiness.py",
+      "ai-service/face_pad.py",
+      "ai-service/production_readiness.py",
+      "deploy/demo/Caddyfile",
+      "deploy/demo/ai.env.example",
+      "deploy/demo/backend.env.example",
+      "deploy/demo/compose.env.example",
+      "deploy/production/ai.env.example",
+      "deploy/production/backend.env.example",
+      "deploy/production/compose.env.example",
+      "docker-compose.demo.yml",
+      "docker-compose.prod.yml",
+      "docs/aws-production-deployment/00-executive-summary.md",
+      "docs/aws-production-deployment/03-environment-inventory.md",
+      "docs/aws-production-deployment/07-aws-deployment-runbook.md",
+      "docs/aws-production-deployment/09-mobile-production-build.md",
+      "docs/aws-production-deployment/11-test-plan-and-results.md",
+      "docs/aws-production-deployment/12-update-and-rollback.md",
+      "docs/aws-production-deployment/13-progress-tracker.md",
+      "docs/aws-production-deployment/14-handover.md",
+      "docs/aws-production-deployment/17-phase3-release-readiness.md",
+      "docs/aws-production-deployment/README.md",
+      "docs/aws-production-deployment/evidence/phase3-git-review.json",
+      "docs/aws-production-deployment/evidence/phase3-pad-audit.json",
+      "docs/aws-production-deployment/evidence/phase3-secret-scan.json",
+      "docs/aws-production-deployment/evidence/phase3-stack-results.json",
+      "docs/faceid-improvement/PAD-DATA-AND-COLLECTION.md",
+      "scripts/production/common.sh",
+      "scripts/production/demo-config-qa.py",
+      "scripts/production/demo-runtime-smoke.py",
+      "scripts/production/environment-inventory.py",
+      "scripts/production/review-worktree.py",
+      "scripts/production/validate-inputs.py",
+      "server/src/config/production.config.js",
+      "server/src/config/production.config.spec.js",
+      "server/src/modules/workers/face/face-core.config.js"
+    ],
+    "merge_preparation": {
+      "status": "PASS_PATCH_APPLICABILITY",
+      "local_main": "dce73368cdbd95a1a7d51d3dfa3f72227d12b5da",
+      "remote_main": "dce73368cdbd95a1a7d51d3dfa3f72227d12b5da",
+      "head": "dce73368cdbd95a1a7d51d3dfa3f72227d12b5da",
+      "method": "Complete tracked+untracked binary patch checked with git apply --cached --check against main in temporary GIT_INDEX_FILE",
+      "real_index_unchanged": true,
+      "staged_files": 0,
+      "commit_or_merge_executed": false,
+      "limits": "Not a committed merge tree; recheck if main moves"
+    },
+    "payload": {
+      "source": "Clean reviewed fullSHA after separately approved commit/merge/push; Dockerfiles, bothCompose, demoCaddy/templates, baseline/scripts; no .env/node_modules/venv/buildoutput",
+      "models": [
+        {
+          "path": "weights/face_detection_yunet_2023mar.onnx",
+          "bytes": 232589,
+          "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+        },
+        {
+          "path": "weights/face_recognition_sface_2021dec.onnx",
+          "bytes": 38696353,
+          "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79"
+        },
+        {
+          "path": "weights/yolov8n-cls-fixgo.pt",
+          "bytes": 2974408,
+          "sha256": "959d3e9823c55ae0948ce08d75261dca630678d22228404ae03dd4ee7dc7532d"
+        },
+        {
+          "path": "cache/pad/anti-spoof-mn3.onnx",
+          "bytes": 12270179,
+          "sha256": "c4c99af04603b62d7e44f6f4daeb33e0daeccc696008c0b1d62f6f5cebbb3262"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/refs/main",
+          "bytes": 40,
+          "sha256": "8fc3c24cb66a342cff181840732deef7ecfe19c388c08b980ec47fef6bfaacf0"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+          "bytes": 4186,
+          "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt",
+          "bytes": 524657,
+          "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+          "bytes": 316,
+          "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+          "bytes": 605247071,
+          "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json",
+          "bytes": 389,
+          "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json",
+          "bytes": 2224041,
+          "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json",
+          "bytes": 592,
+          "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad"
+        },
+        {
+          "path": "cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json",
+          "bytes": 862328,
+          "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+        }
+      ],
+      "model_total_bytes": 663037149,
+      "model_notices": "Transfer existing upstream notices/attribution separately; no researchObserver/dataset",
+      "database": "Approvedtestdump+checksum or freshbaseline+approvedtestfixture; realDBexport/import not authorized or performed",
+      "private_configuration": [
+        "compose.env (thesis-demo, reviewedSHA, paths, HTTPSsite and approvedpeer/VPN CIDRs)",
+        "backend.env and ai.env (matching scope/mode/.60, private JWT/internal tokens/DBRedis URLs/consent and compatible bank/Facekeyrings)",
+        "postgres-password and redis-password (matching env URLs)",
+        "existing Firebase service-account/project/audiences as applicable to selected runtime; no new credentials created"
+      ],
+      "permissions": "Sourcepublish/cloudbuild/SSH/transfer/DB/Vercel/EASbuild all pending separate approval"
+    },
+    "remaining_before_merge": "Owner final review and explicit commit/merge authorization; no known technical demo-policy or portability blocker in current tested scope; retain devdependency/license residual reviews already documented",
+    "not_certified": [
+      "Consentinghuman positiveFace/PADaccuracy",
+      "AWSdeployment/publicACME/load/backuprestore",
+      "SignedAPKs/devicefullcashorder/commissionwallet",
+      "Two-release rollback",
+      "Commercial readiness"
+    ],
+    "proposed_commit_groups": [
+      {
+        "group": 1,
+        "name": "production database baseline/adoption",
+        "paths": [
+          "server/prisma/production-baseline/20261220000000_verified_baseline/migration.sql",
+          "server/prisma/production-baseline/README.md",
+          "server/prisma/production-baseline/custom-objects-roundtrip.json",
+          "server/prisma/production-baseline/custom-objects.json",
+          "server/prisma/production-baseline/custom-objects.sql",
+          "server/prisma/production-baseline/legacy-checksums.json",
+          "server/prisma/production-baseline/migration_lock.toml",
+          "server/prisma/schema.prisma",
+          "server/scripts/production/adopt-baseline.cjs"
+        ]
+      },
+      {
+        "group": 2,
+        "name": "runtime dependency remediation",
+        "paths": [
+          "server/package-lock.json",
+          "server/package.json",
+          "server/src/config/cloudinary-storage.compat.spec.js"
+        ]
+      },
+      {
+        "group": 3,
+        "name": "hardened deployment plus approved demo scope/readiness",
+        "paths": [
+          ".gitignore",
+          "ai-service/Dockerfile.production",
+          "ai-service/Dockerfile.production.dockerignore",
+          "ai-service/demo_scope.py",
+          "ai-service/eval/test_face_live_bridge.py",
+          "ai-service/eval/test_pad_threshold.py",
+          "ai-service/eval/test_production_readiness.py",
+          "ai-service/face_pad.py",
+          "ai-service/main.py",
+          "ai-service/production_readiness.py",
+          "ai-service/requirements.production.lock",
+          "client/vercel.json",
+          "deploy/demo/Caddyfile",
+          "deploy/demo/ai.env.example",
+          "deploy/demo/backend.env.example",
+          "deploy/demo/compose.env.example",
+          "deploy/production/Caddyfile",
+          "deploy/production/admin.env.example",
+          "deploy/production/ai.env.example",
+          "deploy/production/backend.env.example",
+          "deploy/production/compose.env.example",
+          "deploy/production/mobile.env.example",
+          "docker-compose.demo.yml",
+          "docker-compose.prod.yml",
+          "server/.dockerignore",
+          "server/Dockerfile",
+          "server/src/config/production.config.js",
+          "server/src/config/production.config.spec.js",
+          "server/src/health/health.controller.js",
+          "server/src/health/health.controller.spec.js",
+          "server/src/main.js",
+          "server/src/modules/admin-notifications/admin-notifications.gateway.js",
+          "server/src/modules/admin/admin-deployment-security.spec.js",
+          "server/src/modules/admin/admin.gateway.js",
+          "server/src/modules/orders/orders.gateway.js",
+          "server/src/modules/workers/face/face-core.config.js",
+          "server/src/modules/workers/face/face-review.gateway.js"
+        ]
+      },
+      {
+        "group": 4,
+        "name": "mobile identity/profiles/reproducible tests (unchanged this task)",
+        "paths": [
+          "customer-app/__tests__/customerProfile.test.js",
+          "customer-app/__tests__/productionConfig.test.js",
+          "customer-app/eas.json",
+          "customer-app/jest.setup.js",
+          "customer-app/package.json",
+          "customer-app/plugins/withCleartextTraffic.js",
+          "customer-app/src/components/diagnosis/VisualAnalysisSummary.test.jsx",
+          "scripts/check-mobile-build.cjs",
+          "worker-app/__tests__/productionConfig.test.js",
+          "worker-app/__tests__/registerWorker.test.js",
+          "worker-app/__tests__/workerTabsData.test.js",
+          "worker-app/__tests__/workerWallet.test.js",
+          "worker-app/__tests__/workerWalletRealtimeFlow.test.js",
+          "worker-app/app.json",
+          "worker-app/eas.json",
+          "worker-app/plugins/withCleartextTraffic.js",
+          "worker-app/src/features/home/screens/HomeScreen.tsx",
+          "worker-app/src/features/services/hooks/useSelectServiceWizard.ts"
+        ]
+      },
+      {
+        "group": 5,
+        "name": "targeted deployment QA/env/manifest tooling",
+        "paths": [
+          "scripts/production/ai-http-probe.py",
+          "scripts/production/ai-image-qa.py",
+          "scripts/production/ai-local-parity.py",
+          "scripts/production/ai-runtime-probe.py",
+          "scripts/production/ai-startup-probe.py",
+          "scripts/production/artifact-inventory.py",
+          "scripts/production/backend-image-qa.py",
+          "scripts/production/backend-network-probe.cjs",
+          "scripts/production/backup.sh",
+          "scripts/production/baseline-qa.py",
+          "scripts/production/build-ai-local.py",
+          "scripts/production/business-baseline-qa.py",
+          "scripts/production/business-qa.py",
+          "scripts/production/check-android-release-manifest.py",
+          "scripts/production/common.sh",
+          "scripts/production/demo-config-qa.py",
+          "scripts/production/demo-runtime-smoke.py",
+          "scripts/production/environment-inventory.py",
+          "scripts/production/isolated-backend-check.py",
+          "scripts/production/local-db-qa.py",
+          "scripts/production/phase3-eas-readonly.cjs",
+          "scripts/production/phase3-stack-probe.cjs",
+          "scripts/production/phase3-stack-qa.py",
+          "scripts/production/preflight.sh",
+          "scripts/production/prepare-isolated-backend.py",
+          "scripts/production/release.sh",
+          "scripts/production/restore.sh",
+          "scripts/production/review-worktree.py",
+          "scripts/production/smoke.sh",
+          "scripts/production/stage-artifacts.py",
+          "scripts/production/validate-compose.py",
+          "scripts/production/validate-inputs.py",
+          "server/test/symptoms/catalog.integration.js",
+          "server/test/worker-services/dispatch-and-profile.integration.js",
+          "server/test/worker-services/harness.js",
+          "server/test/worker-services/radius-expansion.integration.js",
+          "server/test/worker-wallet/wallet.integration.js"
+        ]
+      },
+      {
+        "group": 6,
+        "name": "existing docs and sanitized evidence",
+        "paths": [
+          "docs/aws-production-deployment/00-executive-summary.md",
+          "docs/aws-production-deployment/01-codebase-audit.md",
+          "docs/aws-production-deployment/02-production-architecture.md",
+          "docs/aws-production-deployment/03-environment-inventory.md",
+          "docs/aws-production-deployment/04-ai-model-artifacts.md",
+          "docs/aws-production-deployment/05-database-migration-backup.md",
+          "docs/aws-production-deployment/06-docker-production.md",
+          "docs/aws-production-deployment/07-aws-deployment-runbook.md",
+          "docs/aws-production-deployment/08-vercel-admin-deployment.md",
+          "docs/aws-production-deployment/09-mobile-production-build.md",
+          "docs/aws-production-deployment/10-security-checklist.md",
+          "docs/aws-production-deployment/11-test-plan-and-results.md",
+          "docs/aws-production-deployment/12-update-and-rollback.md",
+          "docs/aws-production-deployment/13-progress-tracker.md",
+          "docs/aws-production-deployment/14-handover.md",
+          "docs/aws-production-deployment/16-blocker-remediation.md",
+          "docs/aws-production-deployment/17-phase3-release-readiness.md",
+          "docs/aws-production-deployment/README.md",
+          "docs/aws-production-deployment/evidence/ai-resource-probe.json",
+          "docs/aws-production-deployment/evidence/ai-startup-probe.json",
+          "docs/aws-production-deployment/evidence/artifact-staging.json",
+          "docs/aws-production-deployment/evidence/backend-image-content-check.json",
+          "docs/aws-production-deployment/evidence/backend-image-results.json",
+          "docs/aws-production-deployment/evidence/backend-runtime-npm-audit.json",
+          "docs/aws-production-deployment/evidence/backend-runtime-vulnerability-summary.json",
+          "docs/aws-production-deployment/evidence/baseline-location.json",
+          "docs/aws-production-deployment/evidence/business-qa-results.json",
+          "docs/aws-production-deployment/evidence/compose-validation.json",
+          "docs/aws-production-deployment/evidence/development-migration-checksums.json",
+          "docs/aws-production-deployment/evidence/disposable-db-results.json",
+          "docs/aws-production-deployment/evidence/final-file-checks.json",
+          "docs/aws-production-deployment/evidence/git-diff-summary.json",
+          "docs/aws-production-deployment/evidence/model-artifacts.json",
+          "docs/aws-production-deployment/evidence/phase2-additional-cleanup-proposal.json",
+          "docs/aws-production-deployment/evidence/phase2-ai-image-build-results.json",
+          "docs/aws-production-deployment/evidence/phase2-ai-image-results.json",
+          "docs/aws-production-deployment/evidence/phase2-ai-local-parity.json",
+          "docs/aws-production-deployment/evidence/phase2-approved-additional-cleanup.json",
+          "docs/aws-production-deployment/evidence/phase2-approved-image-cleanup.json",
+          "docs/aws-production-deployment/evidence/phase2-approved-npm-cache-clean.json",
+          "docs/aws-production-deployment/evidence/phase2-backend-adoption-source-check.json",
+          "docs/aws-production-deployment/evidence/phase2-backend-compatible-results.json",
+          "docs/aws-production-deployment/evidence/phase2-backend-image-build-results.json",
+          "docs/aws-production-deployment/evidence/phase2-backend-image-results.json",
+          "docs/aws-production-deployment/evidence/phase2-backend-security-targeted-results.json",
+          "docs/aws-production-deployment/evidence/phase2-baseline-custom-diff.json",
+          "docs/aws-production-deployment/evidence/phase2-baseline-drift.sql",
+          "docs/aws-production-deployment/evidence/phase2-baseline-results.json",
+          "docs/aws-production-deployment/evidence/phase2-business-results.json",
+          "docs/aws-production-deployment/evidence/phase2-cpu-wheel-availability.json",
+          "docs/aws-production-deployment/evidence/phase2-dangling-images-after-approved-cleanup.json",
+          "docs/aws-production-deployment/evidence/phase2-disk-inventory.json",
+          "docs/aws-production-deployment/evidence/phase2-disposable-db-results.json",
+          "docs/aws-production-deployment/evidence/phase2-eas-readonly-projects.json",
+          "docs/aws-production-deployment/evidence/phase2-git-review.json",
+          "docs/aws-production-deployment/evidence/phase2-isolated-backend.json",
+          "docs/aws-production-deployment/evidence/phase2-mobile-build-config.json",
+          "docs/aws-production-deployment/evidence/phase2-production-artifacts.json",
+          "docs/aws-production-deployment/evidence/phase2-regression-summary.json",
+          "docs/aws-production-deployment/evidence/phase2-runtime-image-npm-audit.json",
+          "docs/aws-production-deployment/evidence/phase2-runtime-inventory.json",
+          "docs/aws-production-deployment/evidence/phase2-secret-scan.json",
+          "docs/aws-production-deployment/evidence/phase2-security-after-full.json",
+          "docs/aws-production-deployment/evidence/phase2-security-after-runtime.json",
+          "docs/aws-production-deployment/evidence/phase2-security-compatible-lock.json",
+          "docs/aws-production-deployment/evidence/phase2-security-findings-before.json",
+          "docs/aws-production-deployment/evidence/phase2-security-remediation.json",
+          "docs/aws-production-deployment/evidence/phase2-security-targeted-lock.json",
+          "docs/aws-production-deployment/evidence/phase2-worker-dead-code.json",
+          "docs/aws-production-deployment/evidence/phase2-worker-release-manifest-results.json",
+          "docs/aws-production-deployment/evidence/phase3-eas-readonly.json",
+          "docs/aws-production-deployment/evidence/phase3-git-review.json",
+          "docs/aws-production-deployment/evidence/phase3-host-resources.json",
+          "docs/aws-production-deployment/evidence/phase3-mobile-audit.json",
+          "docs/aws-production-deployment/evidence/phase3-pad-audit.json",
+          "docs/aws-production-deployment/evidence/phase3-proxy-before-fix.json",
+          "docs/aws-production-deployment/evidence/phase3-resource-summary.json",
+          "docs/aws-production-deployment/evidence/phase3-secret-scan.json",
+          "docs/aws-production-deployment/evidence/phase3-stack-results.json",
+          "docs/aws-production-deployment/evidence/phase3-worker-eas-link.json",
+          "docs/aws-production-deployment/evidence/security-phase2-before.json",
+          "docs/faceid-improvement/PAD-DATA-AND-COLLECTION.md"
+        ]
+      }
+    ],
+    "private_path_guard": "deploy/demo/private/ ignored alongside production/private; real inputs remain outsideGit"
+  }
+}

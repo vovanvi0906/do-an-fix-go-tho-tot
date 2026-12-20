@@ -26,6 +26,7 @@ describe('Radius expansion dispatch', () => {
       const u = await db.user.create({ data: { role: 'WORKER', status: 'ACTIVE', name: `${name} ${tag}` } });
       const p = await db.workerProfile.create({ data: { userId: u.id, approvalStatus: 'APPROVED', isOnline: true, currentLat: 10.8 + km * KM, currentLng: 106.7 } });
       await db.workerService.create({ data: { workerId: p.id, serviceId: svc.id, approvalStatus, isAvailable } });
+      await db.workerWallet.create({ data: { workerId: p.id, balance: 1000000 } });
       return p.id;
     };
     w = {

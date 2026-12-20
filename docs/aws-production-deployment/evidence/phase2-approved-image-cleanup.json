@@ -1,0 +1,32 @@
+{
+  "approved_images": [
+    {
+      "id": "sha256:b8088484cffa35f10ac1b4ded651e98be215021067dc9efef721f0f8e774cd8c",
+      "created": "2026-12-20T14:37:49.756894431+07:00",
+      "bytes": 475783847,
+      "container_references": 0,
+      "rollback_required": false
+    },
+    {
+      "id": "sha256:3705c1cfaf55387448c601a13ba35e18a090b6380ba693ee1b58bfb80ed87732",
+      "created": "2026-12-20T14:36:15.101142657+07:00",
+      "bytes": 475782969,
+      "container_references": 0,
+      "rollback_required": false
+    },
+    {
+      "id": "sha256:f507e574ab02640a3852d91b4e75c94c2e26982c94f2dd4b86fe260d1345e064",
+      "created": "2026-12-20T14:36:42.867663931+07:00",
+      "bytes": 201526849,
+      "container_references": 0,
+      "rollback_required": false
+    }
+  ],
+  "command": "docker image rm --no-prune b8088484cffa 3705c1cfaf55 f507e574ab02",
+  "exit_code": 0,
+  "output": "Deleted: sha256:b8088484cffa35f10ac1b4ded651e98be215021067dc9efef721f0f8e774cd8c\nDeleted: sha256:3705c1cfaf55387448c601a13ba35e18a090b6380ba693ee1b58bfb80ed87732\nDeleted: sha256:f507e574ab02640a3852d91b4e75c94c2e26982c94f2dd4b86fe260d1345e064\n",
+  "free_before_bytes": 2506489856,
+  "free_after_bytes": 2594013184,
+  "retained_rollback_image": "sha256:2f994108620a591122f13b9134c9e0a9ff5b3245eae37eb469f39b5b8ec43672",
+  "other_images_containers_volumes_models_datasets_deleted": false
+}

@@ -1,0 +1,22 @@
+FROM python:3.12-slim-bookworm
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
+    HF_HOME=/opt/models/huggingface HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
+    OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 \
+    NUMEXPR_NUM_THREADS=2 MPLBACKEND=Agg YOLO_CONFIG_DIR=/tmp/ultralytics
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 libgomp1 \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd --uid 10001 --create-home ai
+COPY requirements.production.lock ./
+RUN python -m pip install --no-cache-dir torch==2.14.1+cpu torchvision==0.29.1+cpu --index-url https://download.pytorch.org/whl/cpu \
+    && python -m pip install --no-cache-dir -r requirements.production.lock \
+    && python -m pip check \
+    && python -c "import torch, openvino; assert torch.version.cuda is None; assert openvino.__version__.startswith('2026.4.1')"
+# Models/cache are provisioned separately, read-only; never bake biometrics or private .env into images.
+COPY --chown=ai:ai *.py ./
+COPY --chown=ai:ai recommendation ./recommendation
+USER ai
+EXPOSE 8000
+HEALTHCHECK --interval=20s --timeout=5s --start-period=180s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=4)"
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--no-proxy-headers"]

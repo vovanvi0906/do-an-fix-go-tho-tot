@@ -54,7 +54,7 @@ it("jobs uses backend orders and opens the selected order by ID", async () => {
 it("earnings uses the server aggregate instead of summing one page", async () => {
   apiClient.get.mockResolvedValue({ success: true, data: { summary: { gross: '200000', commission: '30000', net: '170000', count: 55 }, data: [order], pagination: { page: 1, total: 55, totalPages: 3 } } });
   const ui = render(<Earnings />);
-  await waitFor(() => expect(ui.getByText("170.000 đ")).toBeTruthy());
+  await waitFor(() => expect(ui.getByText("170.000 ₫")).toBeTruthy());
   expect(ui.getByText(/Không phải số dư hoặc tiền đã chuyển/)).toBeTruthy();
   expect(apiClient.get).toHaveBeenCalledWith('/workers/me/earnings', expect.objectContaining({ params: expect.objectContaining({ page: 1 }) }));
 });

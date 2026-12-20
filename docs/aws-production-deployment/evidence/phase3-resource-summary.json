@@ -1,0 +1,55 @@
+{
+  "scope": "Container samples across this isolated project, including resumed harness attempts; sampled maxima are not true peaks or EC2 capacity.",
+  "samples": 48,
+  "container_sample_maxima": {
+    "postgres-1": {
+      "cpu_sample_max_percent": 19.79,
+      "memory_sample_max_mib": 62.87
+    },
+    "redis-1": {
+      "cpu_sample_max_percent": 2.93,
+      "memory_sample_max_mib": 5.2
+    },
+    "backend-1": {
+      "cpu_sample_max_percent": 12.63,
+      "memory_sample_max_mib": 89.94
+    },
+    "ai-service-1": {
+      "cpu_sample_max_percent": 117.63,
+      "memory_sample_max_mib": 562.5
+    },
+    "caddy-1": {
+      "cpu_sample_max_percent": 0.03,
+      "memory_sample_max_mib": 39.97
+    }
+  },
+  "load": {
+    "rest": {
+      "concurrency": 4,
+      "requests": 40,
+      "p50_ms": 1.221346000000267,
+      "p95_ms": 5.191567000000077,
+      "errors": 0,
+      "error_rate": 0
+    },
+    "wss": {
+      "concurrency": 5,
+      "requests": 10,
+      "p50_ms": 214.56050400000004,
+      "p95_ms": 226.32788200000005,
+      "errors": 0,
+      "error_rate": 0,
+      "latency_includes_stability_wait_ms": 200
+    }
+  },
+  "ai": {
+    "requests": 8,
+    "concurrency": 2,
+    "p50_ms": 393.660612999156,
+    "p95_ms": 523.15645499948,
+    "errors": 0,
+    "error_rate": 0
+  },
+  "disk_free_before_bytes": 1752838144,
+  "disk_free_after_bytes": 1634336768
+}

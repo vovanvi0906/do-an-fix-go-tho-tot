@@ -299,45 +299,31 @@ describe('═══════════════════════�
     // ─────────────────────────────────────────────────────────────────────────
     // 5. MÀN HÌNH MÃ GIẢM GIÁ (vouchers.jsx - FixGo Services)
     // ─────────────────────────────────────────────────────────────────────────
-    describe('5. Vouchers / My Offers Screen (vouchers.jsx)', () => {
-      it('5.1: Render ô nhập mã và các tab dịch vụ FixGo (Sửa điện, Sửa nước, Điện lạnh, Sửa khóa)', async () => {
-        const screen = render(
-          <AuthProvider>
-            <VouchersScreen />
-          </AuthProvider>
-        );
-
-        expect(screen.getByText('Ưu đãi của tôi')).toBeTruthy();
-        expect(screen.getByPlaceholderText('Nhập mã khuyến mãi')).toBeTruthy();
-        expect(screen.getByText('Áp dụng')).toBeTruthy();
-
-        // Các tabs dịch vụ FixGo
-        expect(screen.getByText('Tất cả (5)')).toBeTruthy();
-        expect(screen.getByText('Sửa điện')).toBeTruthy();
-        expect(screen.getByText('Sửa nước')).toBeTruthy();
-        expect(screen.getByText('Điện lạnh')).toBeTruthy();
-        expect(screen.getByText('Sửa khóa')).toBeTruthy();
-        expect(screen.getByText('Lịch sử dùng')).toBeTruthy();
-
-        // Thẻ Voucher
-        expect(screen.getByText('Giảm 30% đơn đầu')).toBeTruthy();
-        expect(screen.getByText('MỚI')).toBeTruthy();
-        expect(screen.getByText('HSD: 30/10/2026')).toBeTruthy();
+    describe('5. Vouchers from the production API contract', () => {
+      const voucher = { id: 'qa-voucher', code: 'QA30', title: 'Ưu đãi từ API',
+        discountType: 'PERCENTAGE', discountValue: 30, perUserLimit: 1,
+        endDate: '2099-01-01T00:00:00Z' };
+      it('renders server vouchers and forwards the selected code to service selection', async () => {
+        apiClient.get.mockResolvedValue({ data: [voucher] });
+        const screen = render(<AuthProvider><VouchersScreen /></AuthProvider>);
+        await waitFor(() => expect(screen.getByText('Ưu đãi từ API')).toBeTruthy());
+        expect(screen.getByRole('header', { name: 'Ưu đãi của bạn' })).toBeTruthy();
+        expect(apiClient.get).toHaveBeenCalledWith('/vouchers');
+        fireEvent.press(screen.getByText('Chọn dịch vụ để dùng mã'));
+        expect(mockPush).toHaveBeenCalledWith({ pathname: '/(user)/services', params: { voucherCode: 'QA30' } });
       });
-
-      it('5.2: Lọc theo tab danh mục Sửa điện hiển thị đúng voucher', async () => {
-        const screen = render(
-          <AuthProvider>
-            <VouchersScreen />
-          </AuthProvider>
-        );
-
-        fireEvent.press(screen.getByText('Sửa điện'));
-
-        await waitFor(() => {
-          expect(screen.getByText('Sửa chữa điện gia dụng')).toBeTruthy();
-          expect(screen.queryByText('Giảm 30% đơn đầu')).toBeNull();
-        });
+      it('shows the empty state instead of obsolete hardcoded voucher cards', async () => {
+        apiClient.get.mockResolvedValue({ data: [] });
+        const screen = render(<AuthProvider><VouchersScreen /></AuthProvider>);
+        await waitFor(() => expect(screen.getByText('Chưa có voucher khả dụng')).toBeTruthy());
+        expect(screen.queryByText('Giảm 30% đơn đầu')).toBeNull();
+      });
+      it('shows an API failure instead of a fake voucher list', async () => {
+        apiClient.get.mockRejectedValue(new Error('QA API unavailable'));
+        const screen = render(<AuthProvider><VouchersScreen /></AuthProvider>);
+        await waitFor(() => expect(screen.getByText('Không tải được ưu đãi')).toBeTruthy());
+        expect(screen.getByText('QA API unavailable')).toBeTruthy();
+        expect(screen.queryByText('Ưu đãi từ API')).toBeNull();
       });
     });
   });

@@ -273,6 +273,14 @@ from recommendation import recommendation_router
 app.include_router(recommendation_router)
 
 
+@app.get('/ready')
+async def production_ready(request: Request, response: Response):
+    from production_readiness import readiness
+    result = readiness(request.app.state)
+    response.status_code = 200 if result['status'] == 'ready' else 503
+    return result
+
+
 # ==========================================
 # PYDANTIC SCHEMAS (RESPONSE & REQUEST)
 # ==========================================

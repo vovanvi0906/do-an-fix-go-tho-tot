@@ -1,0 +1,67 @@
+{
+  "scope": "Host background samples during Phase3 QA; includes other user workloads, not isolated application attribution",
+  "logical_cpus": 12,
+  "sample_interval_seconds": 1,
+  "samples": [
+    {
+      "cpu_busy_percent_all_cores": 6.83,
+      "mem_available_kib": 6750712,
+      "swap_free_kib": 154776,
+      "disk_free_bytes": 1634725888
+    },
+    {
+      "cpu_busy_percent_all_cores": 11.94,
+      "mem_available_kib": 6895044,
+      "swap_free_kib": 263708,
+      "disk_free_bytes": 1634705408
+    },
+    {
+      "cpu_busy_percent_all_cores": 15.95,
+      "mem_available_kib": 6723624,
+      "swap_free_kib": 263708,
+      "disk_free_bytes": 1634705408
+    },
+    {
+      "cpu_busy_percent_all_cores": 17.7,
+      "mem_available_kib": 6619128,
+      "swap_free_kib": 263708,
+      "disk_free_bytes": 1634701312
+    },
+    {
+      "cpu_busy_percent_all_cores": 16.02,
+      "mem_available_kib": 6518056,
+      "swap_free_kib": 263716,
+      "disk_free_bytes": 1634553856
+    },
+    {
+      "cpu_busy_percent_all_cores": 20.07,
+      "mem_available_kib": 6574400,
+      "swap_free_kib": 264112,
+      "disk_free_bytes": 1634856960
+    },
+    {
+      "cpu_busy_percent_all_cores": 14.3,
+      "mem_available_kib": 6567444,
+      "swap_free_kib": 264120,
+      "disk_free_bytes": 1634844672
+    },
+    {
+      "cpu_busy_percent_all_cores": 19.62,
+      "mem_available_kib": 6550992,
+      "swap_free_kib": 264128,
+      "disk_free_bytes": 1634729984
+    },
+    {
+      "cpu_busy_percent_all_cores": 4.55,
+      "mem_available_kib": 6539452,
+      "swap_free_kib": 264140,
+      "disk_free_bytes": 1634729984
+    },
+    {
+      "cpu_busy_percent_all_cores": 6.23,
+      "mem_available_kib": 6546812,
+      "swap_free_kib": 264140,
+      "disk_free_bytes": 1634729984
+    }
+  ]
+}

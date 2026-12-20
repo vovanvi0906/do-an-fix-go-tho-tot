@@ -4,6 +4,7 @@ import cv2
 from pad_contract import PadEvidence
 from pad_mn3 import ExperimentalMn3Pad, VERSION, PROFILE, SHA256
 from pad_policy import PadDecisionGate
+from demo_scope import thesis_demo
 
 CROP_VERSION = 'yunet-tight-bbox-floor-ceil-clamped-linear-128-v1'
 
@@ -83,12 +84,13 @@ class ThresholdMn3Pad(EvaluatedMn3Pad):
 
 
 def configured_pad(environ):
+    demo = thesis_demo(environ)
     path = environ.get('FACE_PAD_MODEL_PATH')
     if not path:
         return None
     mode = environ.get('FACE_PAD_MODE', 'evaluated')
     if mode == 'experimental':
-        if environ.get('NODE_ENV') == 'production' or environ.get('APP_ENV') == 'production':
+        if not demo and (environ.get('NODE_ENV') == 'production' or environ.get('APP_ENV') == 'production'):
             raise ValueError('EXPERIMENTAL_PAD_NOT_ALLOWED_IN_PRODUCTION')
         return ThresholdMn3Pad(path, float(environ.get('FACE_PAD_THRESHOLD', '.60')))
     if mode != 'evaluated':
