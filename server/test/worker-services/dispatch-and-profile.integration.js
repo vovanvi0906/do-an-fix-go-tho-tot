@@ -22,6 +22,17 @@ describe('Dispatch eligibility + initial application regression', () => {
   const matched = async (o) => (await orders.matchNearbyWorkers(o.id, 5)).map((w) => w.workerId);
   const setRow = (worker, serviceId, data) => h.db.workerService.updateMany({ where: { workerId: worker.profile.id, serviceId }, data });
 
+  it('does not dispatch an approved service until the worker wallet meets the current policy', async () => {
+    const user = await h.db.user.create({ data: { role: 'WORKER' } });
+    const profile = await h.db.workerProfile.create({ data: { userId: user.id, approvalStatus: 'APPROVED', isOnline: true, currentLat: 10.8, currentLng: 106.7 } });
+    await h.db.workerService.create({ data: { workerId: profile.id, serviceId: h.s.clean.id, approvalStatus: 'APPROVED' } });
+    await h.db.workerWallet.create({ data: { workerId: profile.id, balance: 0 } });
+    const pending = await order(h.s.clean.id);
+    expect(await matched(pending)).not.toContain(profile.id);
+    await h.db.workerWallet.update({ where: { workerId: profile.id }, data: { balance: 1000000 } });
+    expect(await matched(pending)).toContain(profile.id);
+  });
+
   it('TC-21: an ACTIVE approved service is dispatched and can be accepted', async () => {
     const o = await order(h.s.clean.id);
     expect(await matched(o)).toEqual(expect.arrayContaining([h.wa.profile.id, h.wb.profile.id]));

@@ -98,14 +98,21 @@ describe('Phase C real disposable PostgreSQL + HTTP + JWT/RBAC', () => {
     await request(app.getHttpServer()).get(`/services?targetId=${fridge.id}&page=0`).expect(400);
   });
   it('diagnosis uses IDs, requires explicit service selection and never creates an order', async () => {
-    const before = await db.order.count(); const input = { imageUrl: 'https://example.test/disposable-only.jpg', answers: { categoryId: category.id, targetId: fridge.id } };
+    const before = await db.order.count(); const input = { imageUrl: 'https://res.cloudinary.com/qa/disposable-only.jpg', answers: { categoryId: category.id, targetId: fridge.id } };
     const confirmed = await resolveDiagnosis(db, {}, input);
-    expect(confirmed.questions[0].id).toBe('symptomId');
-    const recommended = await resolveDiagnosis(db, {}, { ...input, answers: { ...input.answers, symptomId: symptom.id } });
-    expect(recommended.status).toBe('needs_more_info'); expect(recommended.suggestedServiceId).toBeNull(); expect(recommended.suggestedServices.length).toBeLessThanOrEqual(3);
-    const booked = await resolveDiagnosis(db, {}, { ...input, answers: { ...input.answers, symptomIds: [symptom.id], serviceId: recommended.suggestedServices[0].id } });
-    expect(booked.status).toBe('suggested'); expect(booked.estimatedPriceMin).toBe(Number(booked.service.basePrice));
-    await expect(resolveDiagnosis(db, {}, { ...input, answers: { ...input.answers, symptomIds: [foreignSymptom.id], serviceId: services[0].id } })).rejects.toThrow();
+    expect(confirmed.target.id).toBe(fridge.id);
+    expect(confirmed.questions).toBeUndefined();
+    expect(confirmed.requiresConfirmation).toBe(false);
+    expect(confirmed.suggestedServiceId).toBeNull();
+    expect(confirmed.services.length).toBeGreaterThan(0);
+    const chosen = confirmed.services[0];
+    const booked = await resolveDiagnosis(db, {}, { ...input, answers: { ...input.answers, serviceId: chosen.id } });
+    expect(booked.status).toBe('suggested');
+    expect(booked.service.id).toBe(chosen.id);
+    expect(booked.estimatedPriceMin).toBe(Number(booked.service.basePrice));
+    // Removed symptom-answer fields must stay rejected by the current object-only contract.
+    await expect(resolveDiagnosis(db, {}, { ...input, answers: { ...input.answers, symptomId: symptom.id } })).rejects.toThrow();
+    await expect(resolveDiagnosis(db, {}, { ...input, answers: { ...input.answers, serviceId: 'qa-foreign-service' } })).rejects.toThrow();
     expect(await db.order.count()).toBe(before);
   });
   it('no mapping returns empty results; feature off keeps manual/legacy booking working', async () => {
@@ -113,7 +120,7 @@ describe('Phase C real disposable PostgreSQL + HTTP + JWT/RBAC', () => {
     process.env.SYMPTOM_CATALOG_ENABLED = 'false';
     try {
       await request(app.getHttpServer()).get(`/service-targets/${fridge.id}/symptoms`).expect(503);
-      const legacy = await resolveDiagnosis(db, {}, { imageUrl: 'https://example.test/disposable-only.jpg', answers: { categoryId: category.id, targetId: fridge.id, serviceId: services[0].id } }); expect(legacy.status).toBe('suggested');
+      const legacy = await resolveDiagnosis(db, {}, { imageUrl: 'https://res.cloudinary.com/qa/disposable-only.jpg', answers: { categoryId: category.id, targetId: fridge.id, serviceId: services[0].id } }); expect(legacy.status).toBe('suggested');
     } finally { process.env.SYMPTOM_CATALOG_ENABLED = 'true'; }
   });
 });
