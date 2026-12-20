@@ -1,0 +1,156 @@
+name: fixgo-production
+
+x-common: &common
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options:
+      max-size: 10m
+      max-file: '3'
+  security_opt: [no-new-privileges:true]
+
+services:
+  postgres:
+    <<: *common
+    image: postgis/postgis:16-3.4-alpine
+    environment:
+      POSTGRES_USER: fixgo
+      POSTGRES_DB: fixgo
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+    secrets: [postgres_password]
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    networks: [data]
+    mem_limit: 768m
+    cpus: 0.75
+    command: [postgres, -c, shared_buffers=192MB, -c, work_mem=4MB, -c, max_connections=60]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U fixgo -d fixgo']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    <<: *common
+    image: redis:7-alpine
+    entrypoint: [/bin/sh, -ec]
+    command:
+      - |
+        umask 077
+        printf 'requirepass %s\n' "$$(cat /run/secrets/redis_password)" > /tmp/redis.conf
+        exec redis-server /tmp/redis.conf --maxmemory 160mb --maxmemory-policy noeviction --appendonly yes
+    secrets: [redis_password]
+    volumes: [redis_data:/data]
+    networks: [data]
+    mem_limit: 256m
+    cpus: 0.25
+    healthcheck:
+      test: [CMD-SHELL, 'REDISCLI_AUTH="$$(cat /run/secrets/redis_password)" redis-cli ping | grep -qx PONG']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    <<: *common
+    image: fixgo/backend:${RELEASE_ID:?Set immutable RELEASE_ID}
+    build:
+      context: ./server
+    init: true
+    env_file: ['${BACKEND_ENV_FILE:?Set private BACKEND_ENV_FILE}']
+    environment:
+      NODE_ENV: production
+      APP_ENV: production
+      FIXGO_DEPLOYMENT_SCOPE: commercial
+      PORT: '3000'
+      AI_SERVICE_URL: http://ai-service:8000
+      FASTAPI_AI_URL: http://ai-service:8000
+      REDIS_HOST: redis
+      REDIS_PORT: '6379'
+      FIREBASE_SERVICE_ACCOUNT_PATH: /run/secrets/firebase_service_account
+    secrets: [firebase_service_account]
+    volumes: [backend_logs:/logs]
+    networks: [data, app, egress]
+    mem_limit: 1g
+    cpus: 0.75
+    stop_grace_period: 45s
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    # No AI dependency: AI fetches the real catalog from backend during startup.
+
+  ai-service:
+    <<: *common
+    image: fixgo/ai-service:${RELEASE_ID:?Set immutable RELEASE_ID}
+    build:
+      context: ./ai-service
+      dockerfile: Dockerfile.production
+    init: true
+    env_file: ['${AI_ENV_FILE:?Set private AI_ENV_FILE}']
+    environment:
+      NODE_ENV: production
+      APP_ENV: production
+      FIXGO_DEPLOYMENT_SCOPE: commercial
+      BACKEND_API_URL: http://backend:3000/api
+      FACE_MODEL_DIR: /app/weights
+      FACE_PAD_MODEL_PATH: /opt/models/pad/anti-spoof-mn3.onnx
+      FACE_PAD_MODE: evaluated
+      HF_HOME: /opt/models/huggingface
+      MULTISERVICE_OBSERVER_ENABLED: 'false'
+      MULTISERVICE_OBSERVER_MANIFEST: /app/weights/multiservice-observer-v2-gated/release.json
+    volumes:
+      - type: bind
+        source: ${MODEL_WEIGHTS_DIR:?Set verified MODEL_WEIGHTS_DIR}
+        target: /app/weights
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ${MODEL_CACHE_DIR:?Set verified MODEL_CACHE_DIR}
+        target: /opt/models
+        read_only: true
+        bind: {create_host_path: false}
+    networks: [app, egress]
+    mem_limit: 3g
+    cpus: 1.5
+    stop_grace_period: 45s
+    depends_on:
+      backend: {condition: service_healthy}
+
+  caddy:
+    <<: *common
+    image: caddy:2.10-alpine
+    environment:
+      API_SITE: ${API_SITE:?Set API_SITE hostname}
+    ports:
+      - '${CADDY_BIND_IP:-127.0.0.1}:${HTTP_PORT:-80}:80'
+      - '${CADDY_BIND_IP:-127.0.0.1}:${HTTPS_PORT:-443}:443'
+    volumes:
+      - ./deploy/production/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [app, egress]
+    mem_limit: 128m
+    cpus: 0.25
+    depends_on:
+      backend: {condition: service_healthy}
+      ai-service: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, wget, -q, --spider, 'http://127.0.0.1:2019/config/']
+      interval: 20s
+      timeout: 5s
+      retries: 3
+
+networks:
+  data: {internal: true}
+  app: {internal: true}
+  egress: {}
+
+volumes:
+  postgres_data:
+  redis_data:
+  backend_logs:
+  caddy_data:
+  caddy_config:
+
+secrets:
+  postgres_password: {file: '${POSTGRES_PASSWORD_FILE:?Set POSTGRES_PASSWORD_FILE}'}
+  redis_password: {file: '${REDIS_PASSWORD_FILE:?Set REDIS_PASSWORD_FILE}'}
+  firebase_service_account: {file: '${FIREBASE_CREDENTIAL_FILE:?Set FIREBASE_CREDENTIAL_FILE}'}

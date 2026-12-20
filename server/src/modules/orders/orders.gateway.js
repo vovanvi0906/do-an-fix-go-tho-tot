@@ -1,3 +1,4 @@
+import { socketOptions } from '../../config/production.config';
 import { randomUUID } from 'crypto';
 import { OrderTravelService } from './order-travel.service';
 // sizefile-exception: Legacy WebSocket gateway exceeds line limit; edits scoped strictly to emitCatalogUpdated.
@@ -31,9 +32,7 @@ import { PrismaService } from '../../infrastructure/database/prisma.service';
  */
 @WebSocketGateway({
   namespace: '/orders',
-  cors: {
-    origin: '*',
-  },
+  ...socketOptions(),
 })
 @Injectable()
 @Dependencies(RedisService, PrismaService, OrderTravelService)

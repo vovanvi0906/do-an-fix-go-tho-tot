@@ -1,10 +1,14 @@
+import { thesisDemoScope } from '../../../config/production.config';
+
 export function faceCoreConfig() {
+  const demo = thesisDemoScope();
   let keys = {};
   try { keys = Object.fromEntries(Object.entries(JSON.parse(process.env.FACE_TEMPLATE_KEYS_JSON || '{}')).map(([id, value]) => [id, Buffer.from(value, 'base64')])); } catch (_) { /* readiness stays closed */ }
   const number = (name, fallback) => Number(process.env[name] ?? fallback);
   return {
     enabled: process.env.FACE_CORE_ENABLED === 'true',
-    experimentalPad: process.env.FACE_PAD_MODE === 'experimental' && process.env.NODE_ENV !== 'production' && process.env.APP_ENV !== 'production',
+    experimentalPad: process.env.FACE_PAD_MODE === 'experimental' &&
+      (demo || (process.env.NODE_ENV !== 'production' && process.env.APP_ENV !== 'production')),
     padThreshold: number('FACE_PAD_THRESHOLD', .60),
     captureApproved: process.env.FACE_BIOMETRIC_CAPTURE_APPROVED === 'true',
     consentVersion: process.env.FACE_CONSENT_VERSION || 'experimental-v1',

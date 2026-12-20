@@ -1,3 +1,6 @@
+import { JwtService } from '@nestjs/jwt';
+import { PrismaService } from '../../infrastructure/database/prisma.service';
+import { socketOptions } from '../../config/production.config';
 import {
   WebSocketGateway,
   WebSocketServer,
@@ -5,27 +8,42 @@ import {
   MessageBody,
   ConnectedSocket,
 } from '@nestjs/websockets';
-import { Injectable, Logger } from '@nestjs/common';
+import { Injectable, Logger, Dependencies } from '@nestjs/common';
 
 /**
  * AdminGateway (Namespace: /admin hoặc root)
  * Quản lý kết nối Socket.IO thời gian thực cho trang Quản trị Admin
  */
 @WebSocketGateway({
-  cors: {
-    origin: '*',
-  },
+  ...socketOptions(),
 })
 @Injectable()
+@Dependencies(PrismaService)
 export class AdminGateway {
   @WebSocketServer()
   server;
 
-  constructor() {
+  constructor(prisma) {
+    this.prisma = prisma;
     this.logger = new Logger(AdminGateway.name);
   }
 
-  afterInit() {
+  afterInit(server) {
+    if (process.env.NODE_ENV === 'production') {
+      server.use(async (client, next) => {
+        try {
+          const token = String(client.handshake?.auth?.token || '').replace(/^Bearer /i, '');
+          const actor = new JwtService({ secret: process.env.JWT_SECRET }).verify(token);
+          if (actor.type === 'refresh' || typeof actor.sub !== 'string' || !Number.isFinite(actor.exp)) throw Error('ACCESS_TOKEN_REQUIRED');
+          const user = await this.prisma.user.findUnique({ where: { id: actor.sub }, select: { role: true, status: true } });
+          if (user?.role !== 'ADMIN' || user.status !== 'ACTIVE') throw Error('ADMIN_REQUIRED');
+          client.data.adminId = actor.sub;
+          client.authExpiryTimer = setTimeout(() => client.disconnect(true), Math.max(0, actor.exp * 1000 - Date.now()));
+          client.authExpiryTimer.unref?.();
+          next();
+        } catch { next(new Error('UNAUTHORIZED')); }
+      });
+    }
     this.logger.log('📡 [WebSocket Gateway] AdminGateway initialized');
   }
 
@@ -34,6 +52,7 @@ export class AdminGateway {
   }
 
   handleDisconnect(client) {
+    clearTimeout(client.authExpiryTimer);
     this.logger.log(`🔴 [Admin Socket Disconnected] Client ID: ${client.id}`);
   }
 

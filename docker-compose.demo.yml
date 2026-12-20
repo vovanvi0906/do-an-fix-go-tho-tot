@@ -1,0 +1,22 @@
+# Explicit override only; common.sh selects it from the private compose.env scope.
+# NODE_ENV/APP_ENV, healthchecks, internal networks, volumes and JWT/CORS stay production.
+services:
+  backend:
+    environment:
+      FIXGO_DEPLOYMENT_SCOPE: thesis-demo
+      FACE_CORE_ENABLED: 'true'
+      FACE_PAD_MODE: experimental
+      FACE_PAD_THRESHOLD: '0.60'
+      FACE_IDENTITY_THRESHOLD: '0.60'
+  ai-service:
+    environment:
+      FIXGO_DEPLOYMENT_SCOPE: thesis-demo
+      FACE_CORE_ENABLED: 'true'
+      FACE_PAD_MODE: experimental
+      FACE_PAD_THRESHOLD: '0.60'
+      FACE_IDENTITY_THRESHOLD: '0.60'
+  caddy:
+    environment:
+      DEMO_ALLOWED_CIDRS: ${DEMO_ALLOWED_CIDRS:?Set explicit demo client or VPN CIDRs}
+    volumes:
+      - ./deploy/demo/Caddyfile:/etc/caddy/Caddyfile:ro

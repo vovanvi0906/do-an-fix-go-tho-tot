@@ -1,3 +1,4 @@
+import { socketOptions } from '../../../config/production.config';
 import { WebSocketGateway, WebSocketServer } from '@nestjs/websockets';
 import { Dependencies, Injectable, Logger } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
@@ -11,7 +12,7 @@ const ROOM = 'admin_face_reviews';
 const ACTIONS = ['SUBMITTED', 'APPROVED', 'REJECTED', 'WITHDRAWN', 'EXPIRED'];
 
 // An invalidation channel only: images, document details and embeddings never enter sockets.
-@WebSocketGateway({ namespace: '/face-reviews', cors: { origin: '*' } })
+@WebSocketGateway({ namespace: '/face-reviews', ...socketOptions() })
 @Injectable()
 @Dependencies(PrismaService, RedisService)
 export class FaceReviewGateway {
