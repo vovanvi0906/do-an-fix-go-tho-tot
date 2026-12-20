@@ -560,8 +560,9 @@ model VoucherRedemption {
   discountAmount Decimal   @db.Decimal(12, 2)
   createdAt      DateTime  @default(now())
   releasedAt     DateTime?
-  voucher        Voucher   @relation(fields: [voucherId], references: [id])
-  order          Order     @relation(fields: [orderId], references: [id])
+  // Match the original SQL REFERENCES defaults; preserve existing database guards.
+  voucher        Voucher   @relation(fields: [voucherId], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  order          Order     @relation(fields: [orderId], references: [id], onDelete: NoAction, onUpdate: NoAction)
 
   @@index([voucherId, customerId, releasedAt])
   @@map("voucher_redemptions")
