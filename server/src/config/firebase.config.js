@@ -1,4 +1,4 @@
-import * as admin from 'firebase-admin';
+import { cert, getApps, initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -10,8 +10,9 @@ export function getFirebaseAdmin() {
     return firebaseApp;
   }
 
-  if (admin.apps && admin.apps.length > 0) {
-    firebaseApp = admin.apps[0];
+  const apps = getApps();
+  if (apps.length > 0) {
+    firebaseApp = apps[0];
     return firebaseApp;
   }
 
@@ -22,10 +23,10 @@ export function getFirebaseAdmin() {
   if (process.env.FIREBASE_SERVICE_ACCOUNT_KEY) {
     try {
       const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT_KEY);
-      credential = admin.credential.cert(serviceAccount);
+      credential = cert(serviceAccount);
       console.log('🔥 [Firebase Admin] Đã nạp credentials từ biến FIREBASE_SERVICE_ACCOUNT_KEY');
     } catch (err) {
-      console.error('⚠️ [Firebase Admin] Không thể parse FIREBASE_SERVICE_ACCOUNT_KEY:', err.message);
+      console.error('⚠️ [Firebase Admin] Không thể parse FIREBASE_SERVICE_ACCOUNT_KEY:', err.name);
     }
   }
 
@@ -42,11 +43,11 @@ export function getFirebaseAdmin() {
       if (fs.existsSync(filePath)) {
         try {
           const serviceAccount = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-          credential = admin.credential.cert(serviceAccount);
+          credential = cert(serviceAccount);
           console.log(`🔥 [Firebase Admin] Đã nạp credentials từ file: ${filePath}`);
           break;
         } catch (err) {
-          console.warn(`⚠️ [Firebase Admin] Lỗi đọc file ${filePath}:`, err.message);
+          console.warn(`⚠️ [Firebase Admin] Lỗi đọc file ${filePath}:`, err.name);
         }
       }
     }
@@ -56,16 +57,16 @@ export function getFirebaseAdmin() {
   if (!credential) {
     console.log(`🔥 [Firebase Admin] Khởi tạo với projectId: ${projectId} (applicationDefault/projectId)`);
     try {
-      firebaseApp = admin.initializeApp({
+      firebaseApp = initializeApp({
         projectId,
       });
       return firebaseApp;
     } catch (err) {
-      console.warn('⚠️ [Firebase Admin] Khởi tạo fallback projectId:', err.message);
+      console.warn('⚠️ [Firebase Admin] Khởi tạo fallback projectId:', err.name);
     }
   }
 
-  firebaseApp = admin.initializeApp({
+  firebaseApp = initializeApp({
     credential,
     projectId,
   });
