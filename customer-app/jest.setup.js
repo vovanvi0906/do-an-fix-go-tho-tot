@@ -29,3 +29,10 @@ jest.mock('@expo/vector-icons', () => {
   const Icon = ({ name, ...props }) => React.createElement(Text, props, name);
   return { Ionicons: Icon, MaterialIcons: Icon, FontAwesome: Icon, Feather: Icon };
 });
+
+// Disconnect real singleton sockets opened by component tests before Jest tears down its environment.
+// Leave per-test Socket.IO mocks and connection/reconnect assertions intact.
+afterEach(() => {
+  const socketModule = require.cache[require.resolve('./src/services/socket/socketService')];
+  socketModule?.exports.socketService?.disconnect();
+});

@@ -19,3 +19,10 @@ jest.mock('./src/features/auth/services/otpService', () => ({ otpService: {
 
 jest.mock('@react-native-async-storage/async-storage', () =>
   require('@react-native-async-storage/async-storage/jest/async-storage-mock'));
+
+// Disconnect real singleton sockets opened by component tests before Jest tears down its environment.
+// Leave per-test Socket.IO mocks and connection/reconnect assertions intact.
+afterEach(() => {
+  const socketModule = require.cache[require.resolve('./src/services/socket/socketService')];
+  socketModule?.exports.socketService?.disconnect();
+});
