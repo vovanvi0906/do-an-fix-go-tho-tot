@@ -487,13 +487,7 @@ export class OrderGateway {
         avatarUrl: worker?.avatarUrl,
         rating: worker?.ratingAvg || worker?.rating || 5.0,
       },
-      capturedAt: point.capturedAt
-        ? new Date(point.capturedAt).toISOString()
-        : null,
-      accuracy: point.accuracy ?? null,
-      timestamp: point.receivedAt
-        ? new Date(point.receivedAt).toISOString()
-        : new Date().toISOString(),
+      timestamp: new Date().toISOString(),
     };
 
     const roomName = `order:${orderId}`;
