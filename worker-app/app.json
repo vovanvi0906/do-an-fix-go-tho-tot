@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "FixGo Đối Tác Thợ",
-    "slug": "doan-kltn-mobile",
+    "slug": "fixgo-worker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/favicon.png",
@@ -75,7 +75,7 @@
         "origin": false
       },
       "eas": {
-        "projectId": "8c2161b8-c8d6-48f0-a368-b3265441210b"
+        "projectId": "7870510e-0a6a-4c9d-b924-d84dd3a9dd7a"
       }
     },
     "owner": "vanvi1906"

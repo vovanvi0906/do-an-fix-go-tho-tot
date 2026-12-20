@@ -21,3 +21,11 @@ jest.mock('./src/features/auth/services/otpService', () => ({ otpService: {
   sendEmailOtp: jest.fn(async () => ({ message: 'sent' })),
   verifyEmailOtp: jest.fn(async () => ({ verified: true })),
 } }));
+
+// Render icon labels in unit tests without loading native font assets.
+jest.mock('@expo/vector-icons', () => {
+  const React = require('react');
+  const { Text } = require('react-native');
+  const Icon = ({ name, ...props }) => React.createElement(Text, props, name);
+  return { Ionicons: Icon, MaterialIcons: Icon, FontAwesome: Icon, Feather: Icon };
+});

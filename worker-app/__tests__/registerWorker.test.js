@@ -88,12 +88,12 @@ describe('═══════════════════════�
     // ─────────────────────────────────────────────────────────────────────────
     describe('Step 1: Phone Number Input (Figma Screen 22)', () => {
       it('1.1: Render tiêu đề, cờ VN, ô SĐT, các nút Social và điều khoản', async () => {
-        const { getByText, getByPlaceholderText } = renderRegisterWorkerScreen();
+        const { getByText, getByPlaceholderText, queryByText } = renderRegisterWorkerScreen();
 
         expect(getByText('Nhập số điện thoại')).toBeTruthy();
         expect(getByPlaceholderText('Số điện thoại')).toBeTruthy();
         expect(getByText('Tiếp tục')).toBeTruthy();
-        expect(getByText('Đăng nhập bằng Facebook')).toBeTruthy();
+        expect(queryByText('Đăng nhập bằng Facebook')).toBeNull();
         expect(getByText('Đăng nhập bằng Google')).toBeTruthy();
         expect(getByText(/Bằng cách tiếp tục, bạn đồng ý/)).toBeTruthy();
       });

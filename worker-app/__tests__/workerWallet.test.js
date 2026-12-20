@@ -68,7 +68,7 @@ it("shows actual balance and creates pending deposit with the receiving bank and
     },
   });
   const ui = render(<WorkerWalletScreen />);
-  await waitFor(() => expect(ui.getByText("600.000 đ")).toBeTruthy());
+  await waitFor(() => expect(ui.getByText("600.000 ₫")).toBeTruthy());
   fireEvent.press(ui.getByText("FixGo Bank · FIXGO"));
   fireEvent.changeText(ui.getByLabelText("Số tiền nạp hoặc rút"), "200000");
   fireEvent.press(ui.getByText("Tạo yêu cầu nạp tiền"));
@@ -81,7 +81,7 @@ it("shows actual balance and creates pending deposit with the receiving bank and
       platformBankAccountId: "bank-1",
     }),
   );
-  expect(ui.getByText("600.000 đ")).toBeTruthy();
+  expect(ui.getByText("600.000 ₫")).toBeTruthy();
 });
 it("cannot withdraw without a verified bank and never fabricates a successful transfer", async () => {
   const ui = render(<WorkerWalletScreen />);
@@ -105,19 +105,19 @@ it("updates minimumBalance realtime on wallet:policy_updated and allows cancelli
     });
 
   const ui = render(<WorkerWalletScreen />);
-  await waitFor(() => expect(ui.getByText(/Ngưỡng nhận đơn hiện tại: > 500\.000 đ/)).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(/Ngưỡng nhận đơn hiện tại: > 500\.000 ₫/)).toBeTruthy());
 
   await act(async () => {
     mockWalletListeners.get("wallet:policy_updated")?.forEach((cb) => cb({ minimumBalance: 1 }));
     jest.advanceTimersByTime(150);
   });
-  await waitFor(() => expect(ui.getByText(/Ngưỡng nhận đơn hiện tại: > 1 đ/)).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(/Ngưỡng nhận đơn hiện tại: > 1 ₫/)).toBeTruthy());
 
   await act(async () => {
     mockWalletListeners.get("wallet:policy_updated")?.forEach((cb) => cb({ minimumBalance: 1000000 }));
     jest.advanceTimersByTime(150);
   });
-  await waitFor(() => expect(ui.getByText(/Cần số dư trên 1\.000\.000 đ để nhận đơn/)).toBeTruthy());
+  await waitFor(() => expect(ui.getByText(/Cần số dư trên 1\.000\.000 ₫ để nhận đơn/)).toBeTruthy());
 
   apiClient.post
     .mockResolvedValueOnce({
@@ -143,8 +143,8 @@ it("renders WalletStatusBanner warning when balance is below or equal minimumBal
   const ui = render(
     <WalletStatusBanner balance={500000} minimumBalance={1000000} canAcceptOrders={false} onPress={onPress} />,
   );
-  expect(ui.getByText("Ví FixGo: 500.000 đ")).toBeTruthy();
-  expect(ui.getByText(/Cần số dư > 1\.000\.000 đ để nhận đơn/)).toBeTruthy();
-  fireEvent.press(ui.getByText("Ví FixGo: 500.000 đ"));
+  expect(ui.getByText("Ví FixGo: 500.000 ₫")).toBeTruthy();
+  expect(ui.getByText(/Cần số dư > 1\.000\.000 ₫ để nhận đơn/)).toBeTruthy();
+  fireEvent.press(ui.getByText("Ví FixGo: 500.000 ₫"));
   expect(onPress).toHaveBeenCalledTimes(1);
 });

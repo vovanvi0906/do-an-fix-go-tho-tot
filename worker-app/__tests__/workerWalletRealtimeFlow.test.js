@@ -30,8 +30,8 @@ const bank = {
   id: 'bank-1',
   bankName: 'Ngân hàng TMCP Quân đội',
   bankCode: 'MB',
-  holderName: 'VO VAN VI',
-  accountNumber: '0961287077',
+  holderName: 'SYNTHETIC QA',
+  accountNumber: '0000000000',
 };
 
 const pendingReq = {
@@ -65,6 +65,8 @@ const baseSummary = {
 
 beforeEach(() => {
   jest.clearAllMocks();
+  apiClient.get.mockReset();
+  apiClient.post.mockReset();
   mockListeners.clear();
   jest.useFakeTimers();
   jest.spyOn(Alert, 'alert').mockImplementation(() => {});
@@ -92,7 +94,7 @@ it('transitions live from PENDING QR card to APPROVED receipt + success banner w
   apiClient.post.mockResolvedValueOnce({ success: true, data: pendingReq });
 
   const ui = render(<WorkerWalletScreen />);
-  await waitFor(() => expect(ui.getByText('500.000 đ')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('500.000 ₫')).toBeTruthy());
 
   fireEvent.changeText(ui.getByLabelText('Số tiền nạp hoặc rút'), '10000');
   fireEvent.press(ui.getByText('Tạo yêu cầu nạp tiền'));
@@ -104,15 +106,15 @@ it('transitions live from PENDING QR card to APPROVED receipt + success banner w
     jest.advanceTimersByTime(150);
   });
 
-  await waitFor(() => expect(ui.getByText('510.000 đ')).toBeTruthy());
+  await waitFor(() => expect(ui.getByText('510.000 ₫')).toBeTruthy());
   expect(ui.getByText('Nạp tiền thành công')).toBeTruthy();
-  expect(ui.getByText('+10.000 đ vừa cộng')).toBeTruthy();
+  expect(ui.getByText('+10.000 ₫ vừa cộng')).toBeTruthy();
   expect(ui.getByText('Yêu cầu nạp ví đã được duyệt')).toBeTruthy();
   expect(ui.queryByText('Thông tin chuyển khoản nạp ví')).toBeNull();
   expect(ui.queryByText('Hủy yêu cầu nạp')).toBeNull();
 
   fireEvent.press(ui.getByText('Lịch sử ví (1)'));
-  expect(ui.getByText(/Số dư sau: 510\.000 đ/)).toBeTruthy();
+  expect(ui.getByText(/Số dư sau: 510\.000 ₫/)).toBeTruthy();
 
   fireEvent.press(ui.getByLabelText('Đóng chi tiết'));
   expect(ui.queryByText('Yêu cầu nạp ví đã được duyệt')).toBeNull();
